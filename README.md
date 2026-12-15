@@ -1,7 +1,7 @@
 # 听光 Listening Atlas · BBC Learning Easy English 双语精听
 
 把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
-视觉风格参考 [Word Atlas 词光](https://word-atlas.org/) 的设计语言
+视觉风格源自开源项目 [Word Atlas 词光](https://github.com/designfuchen/word-atlas)（MIT，见 NOTICE.md）的设计语言
 （暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题），
 逐句双语对照、单句循环、听写、盲听、点词翻译、XP/等级进度，
 移动端有底部导航栏。

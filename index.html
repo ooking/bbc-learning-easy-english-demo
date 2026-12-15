@@ -36,33 +36,49 @@
     </header>
 
     <main id="app">
+      <header class="greet">
+        <p class="eyebrow" id="greet-date"></p>
+        <h1 class="display" id="greet-title">你好，探索者。</h1>
+      </header>
+
       <!-- 今日旅程 -->
-      <section id="journey" class="card journey">
-        <div class="journey-main">
-          <p class="eyebrow">今日旅程 · BBC Learning Easy English</p>
-          <div class="ep-meta">
+      <section id="journey" class="journey">
+        <img class="journey-art" src="https://ichef.bbci.co.uk/images/ic/1600x900/p0hsrvhm.jpg" alt="" />
+        <div class="journey-body">
+          <p class="eyebrow eyebrow-light">今日旅程 · BBC Learning Easy English</p>
+          <div class="ep-meta light">
             <span id="ep-date"></span>
             <span id="ep-status" class="badge"></span>
             <a id="ep-bbc-link" target="_blank" rel="noopener">BBC 原页 ↗</a>
             <a id="ep-learn-link" target="_blank" rel="noopener">官方 transcript ↗</a>
           </div>
-          <h1 id="ep-title">加载中…</h1>
-          <p id="ep-desc"></p>
+          <h2 id="ep-title">加载中…</h2>
+          <p id="ep-desc" class="journey-lede"></p>
           <div class="journey-actions">
-            <button id="btn-start" class="btn-primary" type="button">▶ 开始精听</button>
-            <button id="btn-episodes" class="btn-ghost" type="button">换一集</button>
+            <button id="btn-start" class="btn-primary btn-xl" type="button">开始今天的旅程 →</button>
+            <button id="btn-episodes" class="btn-glass" type="button">换一集</button>
           </div>
         </div>
-        <div class="journey-side">
-          <img class="cover" src="https://ichef.bbci.co.uk/images/ic/672x672/p0hsrvhm.jpg" alt="BBC Learning Easy English 封面" />
+      </section>
+
+      <div class="today-grid">
+        <section class="card panel" id="word-of-episode">
+          <div class="card-head"><h2>本集一词</h2><span class="muted">点词看翻译</span></div>
+          <p id="woe-term">—</p>
+          <p id="woe-zh"></p>
+          <p id="woe-example"></p>
+        </section>
+        <section class="card panel">
+          <div class="card-head"><h2>这一周</h2><span class="muted" id="week-summary"></span></div>
+          <ol class="week" id="week-bars"></ol>
           <div class="stat-strip">
             <div><strong id="stat-lit">0</strong><span>已点亮句</span></div>
             <div><strong id="hud-level">Lv.1</strong><span>等级</span></div>
             <div><strong id="hud-xp">0 XP</strong><span>经验</span></div>
           </div>
           <div class="xp-bar"><div id="xp-fill"></div></div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       <!-- 本集生词 -->
       <section id="vocab-card" class="card">
@@ -165,7 +181,7 @@
 
       <footer class="footer">
         <p>听光 Listening Atlas · 一集一程，点亮听力</p>
-        <p class="muted">内容来源 BBC Learning English · 个人学习用途 · <a href="https://github.com/ooking/bbc-learning-easy-english" target="_blank" rel="noopener">GitHub ↗</a></p>
+        <p class="muted">内容来源 BBC Learning English · 界面风格源自开源项目 <a href="https://github.com/designfuchen/word-atlas" target="_blank" rel="noopener">Word Atlas 词光</a>（MIT）· 个人学习用途 · <a href="https://github.com/ooking/bbc-learning-easy-english" target="_blank" rel="noopener">GitHub ↗</a></p>
       </footer>
     </main>
 

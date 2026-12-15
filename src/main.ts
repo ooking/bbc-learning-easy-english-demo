@@ -29,6 +29,7 @@ interface Progress {
   completed: Record<string, number[]>;
   wordbook: string[];
   lastEpisode?: string;
+  days?: Record<string, number>;
 }
 const progress: Progress = JSON.parse(
   localStorage.getItem('bbc-easy-progress') ?? '{"xp":0,"completed":{},"wordbook":[]}',
@@ -145,6 +146,7 @@ async function loadEpisode(ep: EpisodeMeta) {
         sentences = data.sentences;
         if (data.audioUrl && data.audioUrl !== ep.audioUrl) audio.src = data.audioUrl;
         renderVocab();
+        renderWordOfEpisode();
       }
     } catch { /* fall through to catalog view */ }
   }
@@ -259,6 +261,10 @@ function markCompleted(i: number) {
     done.add(i);
     progress.completed[current.id] = [...done];
     progress.xp += 10;
+    const day = new Date().toISOString().slice(0, 10);
+    progress.days = progress.days ?? {};
+    progress.days[day] = (progress.days[day] ?? 0) + 1;
+    renderWeek();
     streak += 1;
     saveProgress();
     renderHud();
@@ -525,7 +531,54 @@ function renderWordbook() {
   });
 }
 
+function renderGreeting() {
+  const now = new Date();
+  const h = now.getHours();
+  const greet = h < 5 ? '夜深了' : h < 11 ? '早上好' : h < 14 ? '中午好' : h < 18 ? '下午好' : '晚上好';
+  $('#greet-date').textContent = `${now.getMonth() + 1}月${now.getDate()}日 · 星期${'日一二三四五六'[now.getDay()]}`;
+  $('#greet-title').textContent = `${greet}，探索者。`;
+}
+
+function renderWeek() {
+  const days = progress.days ?? {};
+  const items = Array.from({ length: 7 }, (_, i) => {
+    const d = new Date();
+    d.setDate(d.getDate() - (6 - i));
+    const key = d.toISOString().slice(0, 10);
+    return { label: '日一二三四五六'[d.getDay()], v: days[key] ?? 0, today: i === 6 };
+  });
+  const max = Math.max(10, ...items.map((x) => x.v));
+  $('#week-bars').innerHTML = items.map((x) => `
+    <li class="${x.v ? 'has' : ''} ${x.today ? 'today' : ''}" title="${x.v} 句">
+      <span class="bar" style="height:${Math.max(6, (x.v / max) * 78)}px"></span>
+      <span class="dow">${x.label}</span>
+    </li>`).join('');
+  const total = items.reduce((n, x) => n + x.v, 0);
+  $('#week-summary').textContent = total ? `本周点亮 ${total} 句` : '从今天开始点亮';
+}
+
+function renderWordOfEpisode() {
+  const vocab = data?.vocab ?? [];
+  if (!vocab.length) {
+    $('#woe-term').textContent = '—';
+    $('#woe-zh').textContent = '这一集还没有生词数据';
+    $('#woe-example').textContent = '';
+    return;
+  }
+  const pick = vocab[new Date().getDate() % vocab.length];
+  $('#woe-term').textContent = pick.term;
+  $('#woe-zh').textContent = pick.zh ? `${pick.zh} · ${pick.definition}` : pick.definition;
+  const bare = pick.term.replace(/^a /, '');
+  const example = sentences.find((x) => x.en.toLowerCase().includes(bare.split(' ')[0]));
+  $('#woe-example').innerHTML = example
+    ? escapeHtml(example.en).replace(new RegExp(`(${bare.replace(/[.*+?^${'{}'}()|[\]\\]/g, '\\$&')})`, 'i'), '<mark>$1</mark>')
+    : '';
+  $('#woe-term').onclick = () => lookupWord(bare);
+}
+
 // ---------- boot ----------
+renderGreeting();
+renderWeek();
 renderHud();
 renderStreak();
 renderWordbook();
