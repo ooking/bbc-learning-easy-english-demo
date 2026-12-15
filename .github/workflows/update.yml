@@ -29,7 +29,7 @@ jobs:
           node-version: 22
           cache: npm
       - name: Fetch latest BBC episodes (RSS, MP3 stays on BBC CDN)
-        run: node scripts/fetch-episodes.mjs
+        run: node scripts/fetch-episodes.mjs && node scripts/fetch-xyz.mjs
       - name: Commit catalog if changed
         run: |
           if git diff --quiet -- public/data/episodes.json; then

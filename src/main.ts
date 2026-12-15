@@ -4,7 +4,7 @@ import '@fontsource-variable/fraunces';
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
   duration: number | null; description: string;
-  audioUrl: string; vpid?: string | null; bbcUrl: string; learnUrl: string | null;
+  audioUrl: string; vpid?: string | null; xyzUrl?: string; bbcUrl: string; learnUrl: string | null;
   status: 'catalog' | 'skeleton' | 'ready';
 }
 interface Sentence {
@@ -205,16 +205,17 @@ function renderRoute() {
 }
 
 // ---------- audio sources (all verified CORS: Access-Control-Allow-Origin *) ----------
-type AudioSource = 'download' | 'standard' | 'low' | 'podcast';
+type AudioSource = 'download' | 'standard' | 'low' | 'podcast' | 'xyz';
 let audioSource: AudioSource =
   (localStorage.getItem('listening-atlas:source') as AudioSource) || 'download';
-const MEDIASETS: Record<Exclude<AudioSource, 'download'>, string> = {
+const MEDIASETS: Record<Exclude<AudioSource, 'download' | 'xyz'>, string> = {
   standard: 'audio-nondrm-download',
   low: 'audio-nondrm-download-low',
   podcast: 'audio-nondrm-download-rss',
 };
 function sourceUrl(ep: EpisodeMeta): string {
-  if (audioSource !== 'download' && ep.vpid) {
+  if (audioSource === 'xyz' && ep.xyzUrl) return ep.xyzUrl;
+  if (audioSource !== 'download' && audioSource !== 'xyz' && ep.vpid) {
     return `https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/${MEDIASETS[audioSource]}/proto/https/vpid/${ep.vpid}.mp3`;
   }
   return data?.audioUrl ?? ep.audioUrl;
@@ -239,7 +240,9 @@ document.querySelectorAll<HTMLButtonElement>('.source-btn').forEach((btn) => {
     }, { once: true });
     toast(next === 'podcast'
       ? '⚠ 播客版带广告插入，逐句时间戳会偏移'
-      : `音源已切换：${btn.textContent}`);
+      : next === 'xyz' && !current.xyzUrl
+        ? '这一集还没有小宇宙镜像，已回退 BBC 下载版'
+        : `音源已切换：${btn.textContent}`);
   });
 });
 renderSourceSeg();

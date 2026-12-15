@@ -171,6 +171,13 @@ async function main() {
     }
   }
 
+  // Preserve Xiaoyuzhou mirror URLs mapped by scripts/fetch-xyz.mjs.
+  try {
+    const prev = JSON.parse(await readFile(join(ROOT, 'public/data/episodes.json'), 'utf8'));
+    const xyz = new Map(prev.episodes.filter((e) => e.xyzUrl).map((e) => [e.id, e.xyzUrl]));
+    for (const ep of episodes) if (xyz.has(ep.id)) ep.xyzUrl = xyz.get(ep.id);
+  } catch { /* first run */ }
+
   // Preserve status of episodes already processed locally.
   for (const ep of episodes) {
     const file = join(ROOT, 'public/data/episodes', `${ep.id}.json`);
