@@ -1,4 +1,4 @@
-# 听光 Listening Atlas · BBC Learning Easy English 双语精听
+# 听语 Listening Atlas · BBC Learning Easy English 双语精听
 
 把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
 视觉风格源自开源项目 [Word Atlas 词光](https://github.com/designfuchen/word-atlas)（MIT，见 NOTICE.md）的设计语言
