@@ -1,5 +1,5 @@
 import './style.css';
-import '@fontsource-variable/fraunces';
+import '@fontsource-variable/inter';
 
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
@@ -108,7 +108,7 @@ function renderEpisodeList() {
   list.querySelectorAll<HTMLButtonElement>('.episode-item').forEach((btn) => {
     btn.addEventListener('click', () => {
       const ep = catalog.find((e) => e.id === btn.dataset.id);
-      if (ep) { void loadEpisode(ep); document.querySelector('#journey')?.scrollIntoView({ behavior: 'smooth' }); }
+      if (ep) { void loadEpisode(ep); showView('player'); }
     });
   });
 }
@@ -123,6 +123,7 @@ async function loadEpisode(ep: EpisodeMeta) {
   renderEpisodeList();
 
   $('#ep-title').textContent = ep.title;
+  $('#player-title').textContent = ep.title;
   $('#ep-date').textContent = ep.date;
   $('#ep-desc').textContent = ep.description;
   const badge = $('#ep-status');
@@ -206,7 +207,7 @@ function updateProgressLabel() {
 
 // ---------- sentence card ----------
 function renderSentenceCard() {
-  const card = $('#player-card');
+  const card = $('#stage');
   card.classList.toggle('blind', mode === 'blind');
   const s = sentences[activeIndex];
   if (!s) {
@@ -228,14 +229,32 @@ function renderSentenceCard() {
   $('#dictation').hidden = mode !== 'dictation';
 }
 
+let transcriptHoldUntil = 0;
+function centerActiveLine() {
+  const box = $('#transcript');
+  const el = box.querySelector<HTMLElement>('.line.active');
+  if (!el || Date.now() < transcriptHoldUntil) return;
+  if (box.scrollHeight > box.clientHeight + 4) {
+    // Keep the current sentence in the middle of the list, never pinned
+    // to the bottom edge.
+    box.scrollTo({
+      top: el.offsetTop - box.clientHeight / 2 + el.clientHeight / 2,
+      behavior: 'smooth',
+    });
+  } else if (currentView === 'player' && !audio.paused) {
+    const y = el.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.58;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  }
+}
+
 function setActive(i: number, scroll = true) {
   if (i === activeIndex) { renderSentenceCard(); return; }
   activeIndex = i;
   renderSentenceCard();
   document.querySelectorAll('.line').forEach((el, j) => {
     el.classList.toggle('active', j === i);
-    if (j === i && scroll) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
+  if (scroll) centerActiveLine();
   const input = $<HTMLInputElement>('#dictation-input');
   input.value = '';
   $('#dictation-result').textContent = '';
@@ -423,30 +442,45 @@ $<HTMLInputElement>('#dictation-input').addEventListener('keydown', (e) => {
   e.stopPropagation();
 });
 
-// Navigation (topnav + mobile tabbar)
-document.querySelectorAll<HTMLElement>('[data-goto]').forEach((el) => {
-  el.addEventListener('click', () => {
-    document.getElementById(el.dataset.goto ?? '')?.scrollIntoView({ behavior: 'smooth' });
+// ---------- views ----------
+type View = 'home' | 'player' | 'episodes' | 'wordbook';
+let currentView: View = 'home';
+function showView(view: View) {
+  currentView = view;
+  document.querySelectorAll('.view').forEach((el) =>
+    el.classList.toggle('active', el.id === `view-${view}`));
+  document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) =>
+    el.classList.toggle('active', el.dataset.view === view));
+  history.replaceState(null, '', `#/${view}`);
+  window.scrollTo({ top: 0 });
+  if (view === 'player') requestAnimationFrame(centerActiveLine);
+}
+document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) => {
+  el.addEventListener('click', (e) => {
+    e.preventDefault();
+    showView((el.dataset.view ?? 'home') as View);
   });
 });
-$('#logo-home').addEventListener('click', (e) => {
-  e.preventDefault();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-});
-$('#btn-episodes').addEventListener('click', () =>
-  document.querySelector('#episodes')?.scrollIntoView({ behavior: 'smooth' }));
+$('#btn-episodes').addEventListener('click', () => showView('episodes'));
 $('#btn-start').addEventListener('click', () => {
-  document.querySelector('#player-card')?.scrollIntoView({ behavior: 'smooth' });
-  if (sentences.length && audio.paused && audio.currentTime === 0) seekToSentence(activeIndex < 0 ? 0 : activeIndex);
+  showView('player');
+  if (sentences.length && audio.paused && audio.currentTime === 0) {
+    seekToSentence(activeIndex < 0 ? 0 : activeIndex);
+  }
   play();
 });
-$('#btn-theme').addEventListener('click', () => {
+const toggleTheme = () => {
   const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
   localStorage.setItem('listening-atlas:theme', next);
-});
+};
+$('#btn-theme').addEventListener('click', toggleTheme);
+$('#btn-theme-m').addEventListener('click', toggleTheme);
 $<HTMLInputElement>('#episode-search').addEventListener('input', renderEpisodeList);
 $<HTMLInputElement>('#filter-ready').addEventListener('change', renderEpisodeList);
+// Manual transcript scrolling pauses auto-centering for a few seconds.
+['wheel', 'touchmove'].forEach((evt) =>
+  $('#transcript').addEventListener(evt, () => { transcriptHoldUntil = Date.now() + 6000; }, { passive: true }));
 
 // Keyboard
 window.addEventListener('keydown', (e) => {
@@ -577,6 +611,8 @@ function renderWordOfEpisode() {
 }
 
 // ---------- boot ----------
+const initialView = location.hash.replace('#/', '') as View;
+if (['home', 'player', 'episodes', 'wordbook'].includes(initialView)) showView(initialView);
 renderGreeting();
 renderWeek();
 renderHud();
