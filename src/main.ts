@@ -204,48 +204,25 @@ function renderRoute() {
   });
 }
 
-// ---------- audio sources (all verified CORS: Access-Control-Allow-Origin *) ----------
-type AudioSource = 'download' | 'standard' | 'low' | 'podcast' | 'xyz';
-let audioSource: AudioSource =
-  (localStorage.getItem('listening-atlas:source') as AudioSource) || 'download';
-const MEDIASETS: Record<Exclude<AudioSource, 'download' | 'xyz'>, string> = {
-  standard: 'audio-nondrm-download',
-  low: 'audio-nondrm-download-low',
-  podcast: 'audio-nondrm-download-rss',
-};
-function sourceUrl(ep: EpisodeMeta): string {
-  if (audioSource === 'xyz' && ep.xyzUrl) return ep.xyzUrl;
-  if (audioSource !== 'download' && audioSource !== 'xyz' && ep.vpid) {
-    return `https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/${MEDIASETS[audioSource]}/proto/https/vpid/${ep.vpid}.mp3`;
-  }
-  return data?.audioUrl ?? ep.audioUrl;
+// ---------- audio source: Xiaoyuzhou mirror first, BBC fallback ----------
+// Primary: media.xyzcdn.net (China CDN, direct-linkable). If it fails to
+// load, fall back to the BBC download MP3 for the same episode.
+let fellBack = false;
+function primaryUrl(ep: EpisodeMeta): string {
+  return ep.xyzUrl ?? data?.audioUrl ?? ep.audioUrl;
 }
-function renderSourceSeg() {
-  document.querySelectorAll<HTMLButtonElement>('.source-btn').forEach((b) =>
-    b.classList.toggle('active', b.dataset.source === audioSource));
-}
-document.querySelectorAll<HTMLButtonElement>('.source-btn').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    const next = (btn.dataset.source ?? 'download') as AudioSource;
-    if (next === audioSource || !current) { audioSource = next; renderSourceSeg(); return; }
-    audioSource = next;
-    localStorage.setItem('listening-atlas:source', next);
-    renderSourceSeg();
-    const t = audio.currentTime;
-    const wasPlaying = !audio.paused;
-    audio.src = sourceUrl(current);
-    audio.addEventListener('loadedmetadata', () => {
-      audio.currentTime = t;
-      if (wasPlaying) play();
-    }, { once: true });
-    toast(next === 'podcast'
-      ? '⚠ 播客版带广告插入，逐句时间戳会偏移'
-      : next === 'xyz' && !current.xyzUrl
-        ? '这一集还没有小宇宙镜像，已回退 BBC 下载版'
-        : `音源已切换：${btn.textContent}`);
-  });
+audio.addEventListener('error', () => {
+  if (!current || fellBack || !audio.src.includes('xyzcdn.net')) return;
+  fellBack = true;
+  const t = audio.currentTime;
+  const wasPlaying = !audio.paused;
+  audio.src = data?.audioUrl ?? current.audioUrl;
+  audio.addEventListener('loadedmetadata', () => {
+    audio.currentTime = t;
+    if (wasPlaying) play();
+  }, { once: true });
+  toast('小宇宙源加载失败，已回退 BBC 源');
 });
-renderSourceSeg();
 
 async function loadEpisode(ep: EpisodeMeta) {
   current = ep;
@@ -271,7 +248,8 @@ async function loadEpisode(ep: EpisodeMeta) {
   $('#vocab-row').innerHTML = '';
 
   audio.pause();
-  audio.src = sourceUrl(ep);
+  fellBack = false;
+  audio.src = primaryUrl(ep);
   $('#btn-play').textContent = '▶';
   $('#mini-play').textContent = '▶';
 
@@ -281,7 +259,7 @@ async function loadEpisode(ep: EpisodeMeta) {
       if (res.ok) {
         data = (await res.json()) as EpisodeData;
         sentences = data.sentences;
-        audio.src = sourceUrl(ep);
+        if (!ep.xyzUrl) audio.src = primaryUrl(ep);
         renderVocab();
         renderWordOfEpisode();
       }
