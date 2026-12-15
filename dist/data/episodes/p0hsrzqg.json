@@ -13,445 +13,117 @@
   "sentences": [
     {
       "speaker": "",
-      "en": "This BBC podcast is supported by ads outside the UK.",
-      "zh": "本 BBC 播客在英国以外由广告支持。",
-      "start": 0.0,
-      "end": 3.34
-    },
-    {
-      "speaker": "",
-      "en": "Hosts the holidays with big flavors and peace of mind.",
-      "zh": "举办假期聚会吧，风味十足，又安心。",
-      "start": 5.92,
-      "end": 9.74
-    },
-    {
-      "speaker": "",
-      "en": "Whole Foods market bans more than 500 ingredients store wide.",
-      "zh": "Whole Foods Market 全店禁用 500 多种成分。",
-      "start": 9.96,
-      "end": 13.82
-    },
-    {
-      "speaker": "",
-      "en": "So kick things off with a charcuterie spread made without nitrates or nitrites.",
-      "zh": "所以，先从一份不含硝酸盐或亚硝酸盐的熟食拼盘开始吧。",
-      "start": 14.18,
-      "end": 18.86
-    },
-    {
-      "speaker": "",
-      "en": "Carve into rib roast and dry aged steaks with no antibiotics ever.",
-      "zh": "切开烤肋排和干式熟成牛排，它们从不使用抗生素。",
-      "start": 19.14,
-      "end": 23.58
-    },
-    {
-      "speaker": "",
-      "en": "Serve wild-caught seafood.",
-      "zh": "供应野生捕捞的海鲜。",
-      "start": 24.12,
-      "end": 25.26
-    },
-    {
-      "speaker": "",
-      "en": "And for dessert, a bush do no well with no high fructose corn syrup.",
-      "zh": "甜点则有不含高果糖玉米糖浆的树干蛋糕。",
-      "start": 26.12,
-      "end": 30.44
-    },
-    {
-      "speaker": "",
-      "en": "Host with holiday magic at Whole Foods market.",
-      "zh": "在 Whole Foods Market，用节日的魔力招待客人吧。",
-      "start": 30.44,
-      "end": 33.96
-    },
-    {
-      "speaker": "",
-      "en": "Sometimes we all need an extra helping hand,",
-      "zh": "有时我们都需要多一双援手，",
-      "start": 34.74,
-      "end": 37.34
-    },
-    {
-      "speaker": "",
-      "en": "especially with a tricky business problem you've been putting off.",
-      "zh": "尤其是面对一个你一直拖着的棘手业务问题时。",
-      "start": 37.74,
-      "end": 40.54
-    },
-    {
-      "speaker": "",
-      "en": "Claude is the AI for just that.",
-      "zh": "Claude 就是为此而生的 AI。",
-      "start": 41.06,
-      "end": 43.14
-    },
-    {
-      "speaker": "",
-      "en": "It's the collaborator that understands your entire workflow and thinks with you,",
-      "zh": "它是能理解你整个工作流程、与你一起思考的协作者，",
-      "start": 43.66,
-      "end": 48.1
-    },
-    {
-      "speaker": "",
-      "en": "not for you.",
-      "zh": "而不是替你思考。",
-      "start": 48.32,
-      "end": 49.18
-    },
-    {
-      "speaker": "",
-      "en": "And Claude isn't just for quick questions.",
-      "zh": "而且 Claude 不只是用来回答快速问题的。",
-      "start": 49.44,
-      "end": 51.22
-    },
-    {
-      "speaker": "",
-      "en": "Hand it a whole task like turning a folder of scattered notes into a report",
-      "zh": "把一整项任务交给它，比如把一文件夹散乱的笔记整理成一份报告，",
-      "start": 51.8,
-      "end": 55.56
-    },
-    {
-      "speaker": "",
-      "en": "and it does the work and hands back something finished that you can open and edit.",
-      "zh": "它就会完成工作，并交回一份成品，你可以打开和编辑。",
-      "start": 55.56,
-      "end": 60.0
-    },
-    {
-      "speaker": "",
-      "en": "Claude can now draft a doc or deck right in front of you.",
-      "zh": "Claude 现在可以直接在你面前起草文档或演示文稿。",
-      "start": 60.0,
-      "end": 63.42
-    },
-    {
-      "speaker": "",
-      "en": "And Claude Design now lives right inside Claude.",
-      "zh": "Claude Design 现在也直接内置在 Claude 里。",
-      "start": 63.84,
-      "end": 66.3
-    },
-    {
-      "speaker": "",
-      "en": "Describe the website or prototype your picturing.",
-      "zh": "描述你想象中的网站或原型。",
-      "start": 66.76,
-      "end": 69.3
-    },
-    {
-      "speaker": "",
-      "en": "Attach your design system and it comes back in your own design language,",
-      "zh": "附上你的设计系统，它就会以你自己的设计语言呈现出来，",
-      "start": 69.62,
-      "end": 72.94
-    },
-    {
-      "speaker": "",
-      "en": "ready to edit right on the canvas.",
-      "zh": "可以直接在画布上编辑。",
-      "start": 73.24,
-      "end": 74.88
-    },
-    {
-      "speaker": "",
-      "en": "It works with your files and the tools you already use,",
-      "zh": "它能与你的文件和你已经在用的工具配合，",
-      "start": 75.48,
-      "end": 78.22
-    },
-    {
-      "speaker": "",
-      "en": "like Gmail and Slack.",
-      "zh": "比如 Gmail 和 Slack。",
-      "start": 78.5,
-      "end": 79.6
-    },
-    {
-      "speaker": "",
-      "en": "And whether you're debugging code at midnight,",
-      "zh": "无论你是在午夜调试代码、",
-      "start": 80.04,
-      "end": 81.6
-    },
-    {
-      "speaker": "",
-      "en": "building a financial model or strategizing your next business move,",
-      "zh": "构建财务模型，还是制定下一步业务战略，",
-      "start": 82.1,
-      "end": 85.62
-    },
-    {
-      "speaker": "",
-      "en": "Claude extends your thinking to tackle the problems that matter.",
-      "zh": "Claude 都能拓展你的思考，帮助你解决重要的问题。",
-      "start": 85.72,
-      "end": 88.94
-    },
-    {
-      "speaker": "",
-      "en": "For problems worth solving, get started with Claude at Claude.ai",
-      "zh": "要解决问题，请访问 Claude.ai 开始使用 Claude",
-      "start": 88.94,
-      "end": 93.76
-    },
-    {
-      "speaker": "",
-      "en": "slash solve.",
-      "zh": "/solve。",
-      "start": 93.76,
-      "end": 94.62
-    },
-    {
-      "speaker": "",
-      "en": "That's Claude.ai slash solve and check out Claude Pro,",
-      "zh": "没错，就是 Claude.ai/solve，也看看 Claude Pro，",
-      "start": 94.98,
-      "end": 98.48
-    },
-    {
-      "speaker": "",
-      "en": "which includes access to all of the features mentioned in today's episode,",
-      "zh": "它包含本集提到的所有功能，",
-      "start": 98.92,
-      "end": 102.28
-    },
-    {
-      "speaker": "",
-      "en": "Claude.ai slash solve.",
-      "zh": "Claude.ai/solve。",
-      "start": 102.8,
-      "end": 104.62
-    },
-    {
-      "speaker": "",
       "en": "Hello, I'm Neil and I want to tell you about our new podcast to help you learn English.",
       "zh": "你好，我是 Neil，我想向你介绍我们帮助你学习英语的新播客。",
-      "start": 108.75,
-      "end": 116.43
+      "start": 0.0,
+      "end": 9.27
     },
     {
       "speaker": "",
       "en": "Do you want to improve your English and hear real conversations",
       "zh": "你想提高英语，听到真实对话吗？",
-      "start": 119.31,
-      "end": 123.35
+      "start": 11.75,
+      "end": 16.23
     },
     {
       "speaker": "",
       "en": "with language you can understand?",
       "zh": "而且对话用的语言你都能听懂？",
-      "start": 123.35,
-      "end": 125.25
+      "start": 16.23,
+      "end": 18.23
     },
     {
       "speaker": "",
       "en": "In this podcast, we talk about everyday things in easy English",
       "zh": "在这个播客里，我们用简单的英语聊日常事物，",
-      "start": 126.39,
-      "end": 131.43
+      "start": 19.39,
+      "end": 24.29
     },
     {
       "speaker": "",
       "en": "and explain the words you need to help you speak more English.",
       "zh": "并解释你需要用到的词汇，帮助你说更多英语。",
-      "start": 131.43,
-      "end": 135.71
+      "start": 24.29,
+      "end": 28.59
     },
     {
       "speaker": "",
       "en": "We'll talk about family, friends, journeys, food and much more.",
       "zh": "我们会聊家庭、朋友、旅行、食物，还有很多很多。",
-      "start": 141.5,
-      "end": 148.24
+      "start": 34.54,
+      "end": 41.11
     },
     {
       "speaker": "",
       "en": "I'll be joined by Beth and Georgie for a different conversation each week.",
       "zh": "Beth 和 Georgie 会和我一起，每周进行一场不同的对话。",
-      "start": 155.84,
-      "end": 161.08
+      "start": 48.83,
+      "end": 53.95
     },
     {
       "speaker": "",
       "en": "I think they're disgusting.",
       "zh": "我觉得它们太恶心了。",
-      "start": 162.98,
-      "end": 164.36
+      "start": 56.1,
+      "end": 57.26
     },
     {
       "speaker": "",
       "en": "I can't even the smell of them even makes me feel a bit sick.",
       "zh": "我甚至……光是闻到它们的味道就有点想吐。",
-      "start": 164.36,
-      "end": 169.68
+      "start": 57.78,
+      "end": 62.54
     },
     {
       "speaker": "",
       "en": "It can be very addictive and you can waste a lot of time.",
       "zh": "它可能非常让人上瘾，会浪费你很多时间。",
-      "start": 170.82,
-      "end": 175.18
+      "start": 63.38,
+      "end": 68.04
     },
     {
       "speaker": "",
       "en": "Any kind of dish with seafood in it, I absolutely love.",
       "zh": "任何带海鲜的菜，我都超级喜欢。",
-      "start": 176.06,
-      "end": 179.92
+      "start": 68.04,
+      "end": 72.78
     },
     {
       "speaker": "",
       "en": "Remember these are real conversations at an easy level,",
       "zh": "请记住，这些都是简单水平的真实对话，",
-      "start": 187.09,
-      "end": 191.39
+      "start": 79.96,
+      "end": 84.28
     },
     {
       "speaker": "",
       "en": "so you can improve your listening and language skills.",
       "zh": "所以你可以提高听力和语言技能。",
-      "start": 191.39,
-      "end": 195.11
+      "start": 84.28,
+      "end": 88.06
     },
     {
       "speaker": "",
       "en": "The podcast starts on Friday the 3rd of May",
       "zh": "这个播客于 5 月 3 日星期五开始，",
-      "start": 199.96,
-      "end": 202.8
+      "start": 92.9,
+      "end": 95.68
     },
     {
       "speaker": "",
       "en": "and there will be a new episode every Friday.",
       "zh": "之后每周五都会有一集新的。",
-      "start": 202.8,
-      "end": 206.2
+      "start": 95.68,
+      "end": 99.08
     },
     {
       "speaker": "",
       "en": "Listen on your podcast app or visit our website bbclearningenglish.com.",
       "zh": "在你的播客应用上收听，或访问我们的网站 bbclearningenglish.com。",
-      "start": 207.04,
-      "end": 213.28
-    },
-    {
-      "speaker": "",
-      "en": "It's a great way to put your content into your podcast,",
-      "zh": "这是把你的内容带入播客的好方法，",
-      "start": 248.13,
-      "end": 249.07
-    },
-    {
-      "speaker": "",
-      "en": "and it does the work and hands back something finished that you can open and edit.",
-      "zh": "它会完成工作，并交回一份成品，你可以打开和编辑。",
-      "start": 249.17,
-      "end": 253.05
-    },
-    {
-      "speaker": "",
-      "en": "Claude can add draft a doc or deck right in front of you",
-      "zh": "Claude 可以直接在你面前起草文档或演示文稿，",
-      "start": 253.59,
-      "end": 256.43
-    },
-    {
-      "speaker": "",
-      "en": "and Claude Design now lives right inside Claude.",
-      "zh": "Claude Design 现在也直接内置在 Claude 里。",
-      "start": 256.43,
-      "end": 259.87
-    },
-    {
-      "speaker": "",
-      "en": "Describe the website or prototype your picturing, attach your design system",
-      "zh": "描述你想象中的网站或原型，附上你的设计系统，",
-      "start": 260.25,
-      "end": 263.75
-    },
-    {
-      "speaker": "",
-      "en": "and it comes back in your own design language ready to edit right on the canvas.",
-      "zh": "它就会以你自己的设计语言呈现出来，可以直接在画布上编辑。",
-      "start": 263.75,
-      "end": 268.29
-    },
-    {
-      "speaker": "",
-      "en": "It works with your files and the tools you already use,",
-      "zh": "它能与你的文件和你已经在用的工具配合，",
-      "start": 268.99,
-      "end": 271.31
-    },
-    {
-      "speaker": "",
-      "en": "light Gmail and Slack,",
-      "zh": "比如 Gmail 和 Slack，",
-      "start": 271.55,
-      "end": 272.53
-    },
-    {
-      "speaker": "",
-      "en": "and whether you're debugging code at midnight,",
-      "zh": "无论你是在午夜调试代码、",
-      "start": 272.53,
-      "end": 274.49
-    },
-    {
-      "speaker": "",
-      "en": "building a financial model or strategizing your next business move,",
-      "zh": "构建财务模型，还是制定下一步业务战略，",
-      "start": 275.03,
-      "end": 278.29
-    },
-    {
-      "speaker": "",
-      "en": "Claude extends your thinking to tackle the problems that matter.",
-      "zh": "Claude 都能拓展你的思考，帮助你解决重要的问题。",
-      "start": 278.65,
-      "end": 281.95
-    },
-    {
-      "speaker": "",
-      "en": "For problems worth solving, get started with Claude",
-      "zh": "要解决问题，请使用 Claude 开始，",
-      "start": 282.33,
-      "end": 284.87
-    },
-    {
-      "speaker": "",
-      "en": "at Claude.ai slash solve.",
-      "zh": "访问 Claude.ai/solve。",
-      "start": 284.87,
-      "end": 287.51
-    },
-    {
-      "speaker": "",
-      "en": "That's Claude.ai slash solve and check out Claude Pro,",
-      "zh": "没错，就是 Claude.ai/solve，也看看 Claude Pro，",
-      "start": 288.27,
-      "end": 291.95
-    },
-    {
-      "speaker": "",
-      "en": "which includes access to all of the features mentioned in today's episode,",
-      "zh": "它包含本集提到的所有功能，",
-      "start": 292.27,
-      "end": 295.57
-    },
-    {
-      "speaker": "",
-      "en": "Claude.ai slash solve.",
-      "zh": "Claude.ai/solve。",
-      "start": 295.57,
-      "end": 298.15
+      "start": 99.74,
+      "end": 103.0
     }
   ],
-  "transcriptSource": "whisper"
+  "transcriptSource": "whisper",
+  "duration": 120.06
 }

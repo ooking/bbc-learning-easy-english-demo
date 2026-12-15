@@ -218,6 +218,13 @@ async function main() {
         const html = await fetchText(ep.learnUrl);
         const parsed = parseLearningPage(html);
         if (!parsed.sentences.length) { console.warn(`no transcript: ${ep.id} ${ep.title}`); continue; }
+        // BBC HTML transcripts are occasionally truncated mid-episode by a
+        // promo box (260313 stopped at 47/97 sentences); the PDF is complete.
+        // Normal episodes run ~115-175 words/min of audio.
+        const words = parsed.sentences.reduce((n, s) => n + s.en.split(/\s+/).length, 0);
+        if (ep.duration && words / (ep.duration / 60) < 90) {
+          console.warn(`possibly truncated transcript: ${ep.id} ${words} words / ${ep.duration}s — check transcriptPdf ${parsed.transcriptPdf}`);
+        }
         await writeFile(file, JSON.stringify({
           id: ep.id, pid: ep.pid, title: ep.title, date: ep.date,
           status: 'skeleton',
