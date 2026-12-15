@@ -363,45 +363,48 @@ kbd {
 .learn-count { font: 600 16px var(--serif); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .round-btn.sm { width: 38px; height: 38px; flex: none; }
-#stage { text-align: center; padding: 28px 32px 34px; border-radius: var(--r-xl); }
+/* Control panel (seek / transport / drawer toggles merged) sits above the
+   stage; the stage is its own card below, drawers are cards below that. */
+#control-panel { padding: 0; border-radius: var(--r-xl); }
+#stage { text-align: center; padding: 16px 32px 18px; border-radius: var(--r-xl); }
 .sentence-head {
   display: flex; justify-content: center; align-items: center; gap: 12px;
-  height: 26px; flex-wrap: nowrap; overflow: hidden; white-space: nowrap;
+  height: 24px; flex-wrap: nowrap; overflow: hidden; white-space: nowrap;
 }
 #loop-state { color: var(--terra-ink); font-weight: 600; font-size: 13px; }
-/* Fixed height: short/long sentences swap without the page jumping.
-   Extremely long sentences scroll inside the zone instead of growing it. */
+/* min-height keeps short sentences from jumping; long sentences grow the
+   zone (never clipped, never inner-scrolled) with a slightly smaller size. */
 .subtitle-zone {
-  height: 300px;
+  min-height: 196px;
   display: flex; flex-direction: column; align-items: center;
-  justify-content: safe center;
-  padding: 18px 0 6px; overflow-y: auto; overscroll-behavior: contain;
-  scrollbar-width: none;
+  justify-content: center;
+  padding: 8px 0 2px;
 }
-.subtitle-zone::-webkit-scrollbar { display: none; }
 #sentence-en {
-  max-width: 30ch;
-  font: 600 clamp(28px, 4vw, 40px)/1.4 var(--serif);
+  max-width: 34ch;
+  font: 600 clamp(26px, 3.6vw, 36px)/1.38 var(--serif);
   letter-spacing: -0.015em; font-variation-settings: "opsz" 72; text-wrap: balance;
 }
+#sentence-en.long { font-size: clamp(23px, 3vw, 30px); max-width: 40ch; }
+#sentence-en.xlong { font-size: clamp(20px, 2.6vw, 26px); max-width: 46ch; line-height: 1.45; }
 #sentence-en .word { cursor: pointer; border-radius: 5px; padding: 0 1px; transition: background 0.12s; }
 #sentence-en .word:hover { background: var(--mark); }
-#sentence-zh { min-height: 1.75em; margin-top: 14px; max-width: 42ch; color: var(--ink-2); font-size: 16.5px; line-height: 1.75; }
+#sentence-zh { min-height: 1.75em; margin-top: 10px; max-width: 42ch; color: var(--ink-2); font-size: 16.5px; line-height: 1.75; }
 
-#controls { padding: 14px 22px 12px; }
-/* Drawer open: shared controls stick above the drawer so playback stays reachable. */
-.player-wrap.drawer-open #controls {
+#controls { padding: 8px 20px 8px; border-bottom: 1px solid var(--line); }
+/* Drawer open: the whole control panel sticks under the learn-top bar so
+   playback stays reachable while scrolling the drawer below the stage. */
+.player-wrap.drawer-open #control-panel {
   position: sticky; top: calc(var(--top) + 62px); z-index: 15;
   background: color-mix(in oklab, var(--card) 94%, transparent);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
 }
-.player-wrap.drawer-open .hint { display: none; }
 .player-wrap.drawer-open #transcript { max-height: calc(100dvh - 500px); min-height: 220px; }
-.seek-wrap { padding: 2px 2px 0; }
+.seek-wrap { padding: 0 2px; }
 #seek {
   --fill: 0%;
   -webkit-appearance: none; appearance: none;
-  width: 100%; height: 22px; margin: 0; background: transparent; cursor: pointer;
+  width: 100%; height: 18px; margin: 0; background: transparent; cursor: pointer;
 }
 #seek::-webkit-slider-runnable-track {
   height: 6px; border-radius: 999px;
@@ -424,18 +427,18 @@ kbd {
 }
 .control-bar {
   display: flex; align-items: center; justify-content: space-between;
-  gap: 12px 20px; flex-wrap: wrap; margin-top: 4px;
+  gap: 8px 20px; flex-wrap: wrap; margin-top: 2px;
 }
-.transport { display: flex; align-items: center; gap: 12px; }
+.transport { display: flex; align-items: center; gap: 10px; }
 .round-btn {
-  width: 42px; height: 42px; border-radius: 50%;
+  width: 38px; height: 38px; border-radius: 50%;
   border: 1px solid var(--line-strong); background: var(--card-2); color: var(--ink-2);
   display: grid; place-items: center;
   transition: all 0.2s var(--ease);
 }
 .round-btn:hover { background: var(--ink); color: var(--paper); transform: scale(1.05); }
 #btn-play {
-  width: 58px; height: 58px; border-radius: 50%;
+  width: 50px; height: 50px; border-radius: 50%;
   background: var(--terra); color: #fff; font-size: 21px;
   box-shadow: 0 14px 32px -12px var(--terra);
   transition: transform 0.25s var(--spring), filter 0.2s;
@@ -451,14 +454,32 @@ kbd {
 }
 .pause-toggle { display: inline-flex; gap: 6px; align-items: center; color: var(--ink-2); font-size: 13.5px; cursor: pointer; }
 .pause-toggle input { accent-color: var(--terra); width: 16px; height: 16px; margin: 0; }
-.hint { margin-top: 10px; text-align: center; color: var(--ink-4); font-size: 11.5px; display: flex; gap: 6px; justify-content: center; align-items: center; flex-wrap: wrap; opacity: 0.85; }
+/* Keyboard hint rides on the drawer-toggle row (right side), no extra row. */
+.hint {
+  position: absolute; right: 20px; top: 50%; transform: translateY(-50%);
+  margin: 0; color: var(--ink-4); font-size: 11.5px;
+  display: flex; gap: 5px; align-items: center; white-space: nowrap; opacity: 0.85;
+}
+@media (max-width: 1080px) { .hint { display: none; } }
+@media (max-width: 640px) { .drawer-toggles { justify-content: center; padding: 10px 14px 12px; } }
 @media (max-width: 640px) {
-  #controls { padding: 10px 14px 8px; }
-  .control-bar { justify-content: center; }
-  .control-groups { justify-content: center; margin-left: 0; }
+  #controls { padding: 6px 14px 8px; }
+  .control-bar { justify-content: center; gap: 6px 12px; }
+  .control-groups { justify-content: center; margin-left: 0; gap: 6px 8px; }
+  .transport { gap: 8px; }
+  .transport .round-btn { width: 34px; height: 34px; }
+  #btn-play { width: 46px; height: 46px; }
+  .segmented button { height: 30px; padding: 0 10px; font-size: 13px; }
+  .group { gap: 6px; justify-content: center; }
+  .group .chip-btn { padding: 0 10px; }
+  .group select { height: 32px; padding: 0 8px; }
+  .drawer-toggles { gap: 8px; }
+  .drawer-toggles .chip-btn { height: 32px; padding: 0 12px; font-size: 13px; }
 }
 
-#transcript-card { padding: 22px 12px 12px 22px; }
+#transcript-card { padding: 14px 12px 12px 22px; border-radius: var(--r-xl); }
+#vocab-drawer { padding: 16px 22px 18px; border-radius: var(--r-xl); }
+#vocab-drawer .panel-head { margin-bottom: 12px; }
 #transcript-card .panel-head { padding-right: 10px; }
 #transcript {
   position: relative;
@@ -484,8 +505,8 @@ kbd {
 .empty-note code { background: var(--paper-2); padding: 2px 6px; border-radius: 6px; font: 500 0.9em var(--mono); }
 
 @media (max-width: 900px) {
-  #stage { padding: 20px 20px 22px; }
-  .subtitle-zone { height: 280px; }
+  #stage { padding: 12px 20px 14px; }
+  .subtitle-zone { min-height: 176px; }
   #transcript { max-height: calc(100dvh - 380px); }
   #transcript-card { padding: 14px 8px 8px 14px; }
   .line { grid-template-columns: 60px minmax(0, 1fr); gap: 10px; }
@@ -796,7 +817,7 @@ kbd {
 }
 .course-progress .continue-bar { flex: 1; margin-top: 0; }
 .course-progress span { color: var(--ink-3); font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.player-wrap { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+.player-wrap { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
 .player-crumb {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
 }
@@ -805,9 +826,11 @@ kbd {
 .player-links a:hover { color: var(--terra-ink); text-decoration: underline; }
 .player-wrap .learn-top { margin-bottom: 0; }
 .drawer-toggles {
-  display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;
+  position: relative;
+  display: flex; gap: 10px; justify-content: flex-start; flex-wrap: wrap;
+  padding: 10px 20px 12px;
 }
-.drawer-toggles .chip-btn { height: 38px; padding: 0 20px; font-size: 14px; }
+.drawer-toggles .chip-btn { height: 34px; padding: 0 16px; font-size: 14px; }
 .drawer-toggles .chip-btn:disabled { opacity: 0.45; cursor: default; }
 .drawer { animation: drawer-in 0.4s var(--ease) both; }
 @keyframes drawer-in { from { opacity: 0; transform: translateY(10px); } }

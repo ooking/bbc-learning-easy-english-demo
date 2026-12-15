@@ -472,7 +472,11 @@ function renderSentenceCard() {
   }
   $('#sentence-speaker').textContent = s.speaker;
   $('#sentence-index').textContent = `第 ${activeIndex + 1} / ${sentences.length} 句`;
-  $('#sentence-en').innerHTML = wordSpans(s.en);
+  const enEl = $('#sentence-en');
+  enEl.innerHTML = wordSpans(s.en);
+  // Long sentences step the size down so the stage grows gently, never clips.
+  enEl.classList.toggle('xlong', s.en.length > 300);
+  enEl.classList.toggle('long', s.en.length > 170 && s.en.length <= 300);
   $('#sentence-zh').textContent = s.zh;
   $('#sentence-en').querySelectorAll<HTMLElement>('.word').forEach((el) => {
     el.addEventListener('click', () => lookupWord(el.dataset.word ?? ''));

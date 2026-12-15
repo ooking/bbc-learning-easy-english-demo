@@ -13,8 +13,8 @@
         if (t) document.documentElement.setAttribute('data-theme', t);
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="./assets/index-DJFEloHt.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CO9Maskk.css">
+    <script type="module" crossorigin src="./assets/index-CRsytcw-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CcjZpNxv.css">
   </head>
   <body>
     <!-- Flat line-icon sprite (Lucide-style: 24 viewBox, stroke 1.8, round caps) -->
@@ -203,7 +203,8 @@
               <span class="learn-count" id="progress-label"></span>
             </div>
 
-            <section id="controls" class="panel">
+            <section id="control-panel" class="panel">
+            <div id="controls">
               <div class="seek-wrap">
                 <input id="seek" type="range" min="0" max="1000" value="0" aria-label="进度" />
               </div>
@@ -236,7 +237,15 @@
                   </div>
                 </div>
               </div>
-              <p class="hint">点任意单词查翻译 · <kbd>空格</kbd> 播放/暂停 · <kbd><svg class="icon icon-xs" aria-hidden="true"><use href="#i-arrow-left"/></svg></kbd><kbd><svg class="icon icon-xs" aria-hidden="true"><use href="#i-arrow-right"/></svg></kbd> 上/下一句 · <kbd>L</kbd> 循环 · <kbd>R</kbd> 重播</p>
+            </div>
+
+            <div class="drawer-toggles">
+              <button class="chip-btn drawer-btn" id="toggle-transcript" type="button" aria-expanded="false"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>逐句对照</button>
+              <button class="chip-btn drawer-btn" id="toggle-vocab" type="button" aria-expanded="false"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-bookmark"/></svg>本集生词</button>
+              <button class="chip-btn" id="btn-next-episode" type="button">下一集<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              <p class="hint">点词查义 · <kbd>空格</kbd> 播放 · <kbd><svg class="icon icon-xs" aria-hidden="true"><use href="#i-arrow-left"/></svg></kbd><kbd><svg class="icon icon-xs" aria-hidden="true"><use href="#i-arrow-right"/></svg></kbd> 上下句 · <kbd>L</kbd> 循环 · <kbd>R</kbd> 重播</p>
+            </div>
+
             </section>
 
             <section id="stage" class="panel">
@@ -251,13 +260,7 @@
               </div>
             </section>
 
-            <div class="drawer-toggles">
-              <button class="chip-btn drawer-btn" id="toggle-transcript" type="button" aria-expanded="false"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-list"/></svg>逐句对照</button>
-              <button class="chip-btn drawer-btn" id="toggle-vocab" type="button" aria-expanded="false"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-bookmark"/></svg>本集生词</button>
-              <button class="chip-btn" id="btn-next-episode" type="button">下一集<svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
-            </div>
-
-            <section id="vocab-drawer" class="panel drawer" hidden>
+            <section id="vocab-drawer" class="drawer panel" hidden>
               <div class="panel-head">
                 <h3 class="eyebrow">本集生词</h3>
                 <span class="muted">点一个词，看翻译</span>
@@ -265,9 +268,11 @@
               <div id="vocab-row" class="chips"></div>
             </section>
 
-            <section id="transcript-card" class="panel drawer" hidden>
+
+            <section id="transcript-card" class="drawer panel" hidden>
               <div id="transcript"></div>
             </section>
+
           </div>
         </section>
 
