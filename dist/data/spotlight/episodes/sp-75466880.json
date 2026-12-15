@@ -1,0 +1,901 @@
+{
+  "id": "sp-75466880",
+  "pid": "75466880",
+  "title": "The Plastic Problem",
+  "date": "2026-10-05",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/75466880/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/science-and-technology/the-environment/the-plastic-problem/",
+  "vocab": [
+    {
+      "term": "microplastic",
+      "definition": "a very small piece of plastic",
+      "zh": "微塑料"
+    },
+    {
+      "term": "whale",
+      "definition": "a very large sea animal",
+      "zh": "鲸鱼"
+    },
+    {
+      "term": "stomach",
+      "definition": "the part of the body where food goes",
+      "zh": "胃"
+    },
+    {
+      "term": "recycle",
+      "definition": "to use something again instead of throwing it away",
+      "zh": "回收利用"
+    },
+    {
+      "term": "decay",
+      "definition": "to break down slowly over time",
+      "zh": "腐烂；分解"
+    },
+    {
+      "term": "harmful",
+      "definition": "causing damage or injury",
+      "zh": "有害的"
+    },
+    {
+      "term": "reduce",
+      "definition": "to make something smaller or less",
+      "zh": "减少"
+    },
+    {
+      "term": "avoid",
+      "definition": "to stay away from something",
+      "zh": "避开；避免"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 2.93,
+      "end": 4.79
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "I’m Gillian Woodward.",
+      "zh": "我是 Gillian Woodward。",
+      "start": 5.93,
+      "end": 6.99
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "And I’m Rob Quiring.",
+      "zh": "我是 Rob Quiring。",
+      "start": 9.05,
+      "end": 9.71
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 11.67,
+      "end": 15.99
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们住在世界哪里，这种方式都更容易让人理解。",
+      "start": 17.05,
+      "end": 24.39
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "In March of twenty nineteen, scientists found a dying whale in the Davao Gulf, in the Philippines.",
+      "zh": "2019 年 3 月，科学家在菲律宾的达沃湾发现了一头垂死的鲸鱼。",
+      "start": 31.75,
+      "end": 42.97
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The large sea creature was thin and bleeding.",
+      "zh": "这头大型海洋生物很瘦，还在流血。",
+      "start": 44.41,
+      "end": 49.07
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "When it died, experts opened its stomach.",
+      "zh": "它死后，专家打开了它的胃。",
+      "start": 50.49,
+      "end": 55.13
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "They found thirty-six kilograms, or eighty-eight pounds, of plastic.",
+      "zh": "他们发现了 36 公斤，也就是 88 磅的塑料。",
+      "start": 56.04,
+      "end": 64.65
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The animal had eaten so much that it could not eat real food.",
+      "zh": "这只动物吃得太多，以至于无法吃真正的食物。",
+      "start": 65.79,
+      "end": 72.77
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "It starved, though its stomach was full.",
+      "zh": "尽管它的胃是满的，它还是饿死了。",
+      "start": 73.71,
+      "end": 77.63
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Plastic waste is everywhere on earth.",
+      "zh": "塑料垃圾遍布地球各地。",
+      "start": 82.18,
+      "end": 85.96
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "It is in the oceans, in the cities, and in some of the most remote areas in the world.",
+      "zh": "它在海洋里、城市里，也在世界上一些最偏远的地区。",
+      "start": 85.96,
+      "end": 94.6
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Experts have found microplastics, pieces of plastic less than five millimeters long, on the tallest mountains on Earth.",
+      "zh": "专家在地球上最高的山上发现了微塑料，也就是长度不到 5 毫米的塑料碎片。",
+      "start": 95.44,
+      "end": 107.12
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Japanese scientists once examined water in the clouds above Mount Fuji.",
+      "zh": "日本科学家曾经检查过富士山上方云层中的水。",
+      "start": 108.48,
+      "end": 114.84
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Their findings suggest that there is plastic in the air we breathe.",
+      "zh": "他们的发现表明，我们呼吸的空气中有塑料。",
+      "start": 114.84,
+      "end": 120.86
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Microplastics are probably in all of us.",
+      "zh": "微塑料很可能在我们所有人体内都有。",
+      "start": 121.9,
+      "end": 125.94
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "We eat and drink them, just like the whale that died in the Davao Gulf.",
+      "zh": "我们吃下和喝下它们，就像死在达沃湾的那头鲸鱼一样。",
+      "start": 126.34,
+      "end": 133.66
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "None of us eat plastic bags.",
+      "zh": "我们没有人吃塑料袋。",
+      "start": 136.04,
+      "end": 139.28
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But the microplastics that we do take in are of growing concern to experts.",
+      "zh": "但我们摄入的微塑料正越来越让专家担忧。",
+      "start": 139.28,
+      "end": 148.52
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "We do not yet know how much, or how little, these small pollutants will change our lives.",
+      "zh": "我们还不知道这些小污染物会给我们的生活带来多大或多小的影响。",
+      "start": 149.74,
+      "end": 159.22
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But doctors are already coming to understand their negative influence on our health.",
+      "zh": "但医生已经开始了解它们对我们健康的负面影响。",
+      "start": 160.0,
+      "end": 168.1
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Today’s Spotlight discusses the plastic problem.",
+      "zh": "今天的 Spotlight 讨论塑料问题。",
+      "start": 169.9,
+      "end": 174.08
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Plastic is a new substance on earth.",
+      "zh": "塑料是地球上的一种新物质。",
+      "start": 176.77,
+      "end": 180.99
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Alexander Parkes was a British inventor.",
+      "zh": "Alexander Parkes 是一位英国发明家。",
+      "start": 182.11,
+      "end": 184.91
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "He created the first man-made plastic in 1862, less than two centuries ago.",
+      "zh": "他在 1862 年创造了第一种人造塑料，那是不到两个世纪前。",
+      "start": 185.69,
+      "end": 195.43
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Today, industries use plastic in almost everything.",
+      "zh": "今天，各行各业几乎在所有东西中都使用塑料。",
+      "start": 195.43,
+      "end": 199.89
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "It helped create modern medicine and computer technology.",
+      "zh": "它帮助创造了现代医学和计算机技术。",
+      "start": 201.49,
+      "end": 206.05
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Ian Jamie is a manager at Staeger Clear Packaging, a company in the United Kingdom.",
+      "zh": "Ian Jamie 是英国一家公司 Staeger Clear Packaging 的经理。",
+      "start": 206.99,
+      "end": 215.23
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "He told the British Broadcasting Corporation:",
+      "zh": "他告诉英国广播公司（BBC）：",
+      "start": 215.89,
+      "end": 219.47
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“Plastic is an amazing substance, an amazing invention.",
+      "zh": "“塑料是一种了不起的物质，一项了不起的发明。",
+      "start": 220.43,
+      "end": 226.29
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "It is lightweight.",
+      "zh": "它很轻。",
+      "start": 227.29,
+      "end": 228.33
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "It is strong.",
+      "zh": "它很坚固。",
+      "start": 229.11,
+      "end": 230.37
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "You can see through it.”",
+      "zh": "你可以透过它看到东西。”",
+      "start": 230.81,
+      "end": 232.65
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But plastic’s success is also part of the problem.",
+      "zh": "但塑料的成功也是问题的一部分。",
+      "start": 233.51,
+      "end": 238.15
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The world creates about 450,000,000 tons of plastic every year.",
+      "zh": "全世界每年制造约 4.5 亿吨塑料。",
+      "start": 239.07,
+      "end": 247.89
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Most people do not recycle their plastic or save it for other uses.",
+      "zh": "大多数人不回收他们的塑料，也不把它留作其他用途。",
+      "start": 247.89,
+      "end": 255.63
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "1,000,000 – 2,000,000 tons of plastic enter the ocean every year.",
+      "zh": "每年有 100 万到 200 万吨塑料进入海洋。",
+      "start": 259.13,
+      "end": 264.25
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Much more goes to landfills, large mountains of waste far away from where humans live.",
+      "zh": "更多的塑料进入垃圾填埋场，那是远离人类居住地的大型垃圾山。",
+      "start": 264.99,
+      "end": 274.57
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Most other materials decay over time, but not plastic.",
+      "zh": "大多数其他材料会随着时间腐烂，但塑料不会。",
+      "start": 274.57,
+      "end": 282.15
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "It just breaks down into smaller parts.",
+      "zh": "它只是分解成更小的部分。",
+      "start": 283.01,
+      "end": 286.73
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "A plastic bottle will take four hundred and fifty years to decay.",
+      "zh": "一个塑料瓶需要 450 年才能腐烂。",
+      "start": 287.91,
+      "end": 293.95
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "A plastic toothbrush may take over five hundred.",
+      "zh": "一把塑料牙刷可能需要 500 多年。",
+      "start": 295.39,
+      "end": 298.97
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Even when plastic disappears, it is not fully gone.",
+      "zh": "即使塑料消失了，它也没有完全不见。",
+      "start": 303.75,
+      "end": 309.52
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Most plastics just turn into smaller microplastics.",
+      "zh": "大多数塑料只是变成更小的微塑料。",
+      "start": 310.24,
+      "end": 315.72
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Experts have found microplastics all over the earth.",
+      "zh": "专家在地球各地都发现了微塑料。",
+      "start": 316.66,
+      "end": 321.04
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "But they have also found them in our bodies.",
+      "zh": "但他们也在我们的身体里发现了它们。",
+      "start": 321.62,
+      "end": 326.16
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Experts have found microplastics in different organs, like the liver, kidneys, and the brain.",
+      "zh": "专家在不同的器官中发现了微塑料，比如肝脏、肾脏和大脑。",
+      "start": 326.16,
+      "end": 337.08
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Scientists in China even found microplastics inside human bones.",
+      "zh": "中国的科学家甚至在人的骨头里发现了微塑料。",
+      "start": 337.96,
+      "end": 344.66
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The amount of microplastics in human bodies is also increasing over time.",
+      "zh": "人体内微塑料的数量也随着时间在增加。",
+      "start": 345.76,
+      "end": 353.74
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Microplastics in the brain are particularly concerning.",
+      "zh": "大脑中的微塑料尤其令人担忧。",
+      "start": 353.74,
+      "end": 360.14
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Experts say that patients who die from brain diseases seem to have more microplastics in their brains than others.",
+      "zh": "专家说，死于脑部疾病的患者大脑中的微塑料似乎比其他人更多。",
+      "start": 361.58,
+      "end": 373.98
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Experts do not know if microplastics cause diseases of the mind, but most are concerned.",
+      "zh": "专家不知道微塑料是否会导致精神疾病，但大多数人都很担忧。",
+      "start": 375.12,
+      "end": 384.8
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Matthew Campen studies poisons at the University of New Mexico.",
+      "zh": "Matthew Campen 在新墨西哥大学研究毒物。",
+      "start": 386.26,
+      "end": 391.76
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "He told Smithsonian Magazine:",
+      "zh": "他告诉《史密森尼》杂志：",
+      "start": 393.1,
+      "end": 396.28
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“I have yet to find a single human being who says, ‘There is a lot of plastic in my brain.",
+      "zh": "“我还没有找到一个人会说：‘我的大脑里有很多塑料。",
+      "start": 397.2,
+      "end": 407.04
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "I am totally fine with that.’”",
+      "zh": "我完全没问题。’”",
+      "start": 407.76,
+      "end": 410.48
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Plastics are not usually harmful to people outside of the body.",
+      "zh": "塑料在身体外部通常对人没有害处。",
+      "start": 414.28,
+      "end": 419.54
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "But experts still do not know what plastic does inside the human body.",
+      "zh": "但专家仍然不知道塑料在人体内会做什么。",
+      "start": 420.02,
+      "end": 427.16
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Many plastics are made from dangerous chemicals.",
+      "zh": "许多塑料是由危险的化学物质制成的。",
+      "start": 427.16,
+      "end": 432.4
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Some are like chemicals found in motor oil.",
+      "zh": "有些就像在机油中发现的化学物质。",
+      "start": 433.24,
+      "end": 437.65
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "These chemicals may leak from plastics in some environments.",
+      "zh": "这些化学物质在某些环境中可能会从塑料中泄漏出来。",
+      "start": 438.24,
+      "end": 443.76
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Many are poisonous to humans.",
+      "zh": "许多对人类有毒。",
+      "start": 444.88,
+      "end": 447.32
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "A small amount of chemicals may add up, harming people.",
+      "zh": "少量的化学物质可能会积累起来，伤害人们。",
+      "start": 448.32,
+      "end": 454.3
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "One area where experts can show a health connection to microplastics is heart disease.",
+      "zh": "专家能证明微塑料与健康有关的一个领域是心脏病。",
+      "start": 455.3,
+      "end": 464.24
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "People who have heart disease often have blocked arteries, which bring blood to different parts of the body.",
+      "zh": "患心脏病的人常常动脉堵塞，动脉把血液带到身体的各个部分。",
+      "start": 465.36,
+      "end": 475.3
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Substances can be built in these arteries over time.",
+      "zh": "物质会随着时间在这些动脉中积聚。",
+      "start": 476.22,
+      "end": 481.2
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "These cause inflammation, making the arteries shrink even more.",
+      "zh": "这些会引起炎症，使动脉收缩得更厉害。",
+      "start": 481.2,
+      "end": 488.8
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Microplastics seem to cause both inflammation and blockage in arteries.",
+      "zh": "微塑料似乎会引起动脉炎症和堵塞。",
+      "start": 489.54,
+      "end": 497.2
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Microplastics may also hurt other areas of the body.",
+      "zh": "微塑料也可能伤害身体的其他部位。",
+      "start": 498.5,
+      "end": 503.26
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Over time, layers of these materials may block an organ from working correctly.",
+      "zh": "随着时间推移，这些材料的层层堆积可能会阻止器官正常工作。",
+      "start": 504.3,
+      "end": 511.32
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "They may cause cancer and other diseases.",
+      "zh": "它们可能导致癌症和其他疾病。",
+      "start": 512.2,
+      "end": 515.98
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "But microplastics may also be dangerous for another reason.",
+      "zh": "但微塑料也可能因为另一个原因而危险。",
+      "start": 516.84,
+      "end": 521.62
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Fay Couceiro is a teacher of environmental science at the University of Portsmouth.",
+      "zh": "Fay Couceiro 是朴茨茅斯大学的环境科学教师。",
+      "start": 523.42,
+      "end": 528.98
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "She told the BBC:",
+      "zh": "她告诉 BBC：",
+      "start": 529.92,
+      "end": 531.96
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "“Microplastics are not going to immediately cause harm.",
+      "zh": "“微塑料不会立即造成伤害。",
+      "start": 533.28,
+      "end": 539.44
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "But it is more likely that they are going to damage your cells.",
+      "zh": "但它们更有可能损害你的细胞。",
+      "start": 540.3,
+      "end": 546.88
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "They will create a problem with your overall wellbeing.",
+      "zh": "它们会给你的整体健康带来问题。",
+      "start": 548.1,
+      "end": 553.5
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "This makes you more likely to get illnesses.”",
+      "zh": "这使你更容易生病。”",
+      "start": 554.88,
+      "end": 559.38
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The problem with microplastics may seem overwhelming.",
+      "zh": "微塑料的问题可能看起来令人不知所措。",
+      "start": 559.38,
+      "end": 567.14
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "There is already so much plastic in the environment.",
+      "zh": "环境中已经有太多的塑料了。",
+      "start": 568.68,
+      "end": 573.36
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "It is difficult to avoid.",
+      "zh": "很难避开它。",
+      "start": 574.14,
+      "end": 576.16
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "There are microplastics in even the cleanest places in the world.",
+      "zh": "即使在世界上最干净的地方也有微塑料。",
+      "start": 577.26,
+      "end": 583.06
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "How can you avoid them?",
+      "zh": "你怎么能避开它们呢？",
+      "start": 583.8,
+      "end": 586.22
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Sadly, there is no good answer to this question.",
+      "zh": "遗憾的是，这个问题没有好的答案。",
+      "start": 586.22,
+      "end": 591.9
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Microplastics have been in our bodies longer than we know.",
+      "zh": "微塑料在我们体内的时间比我们知道的更长。",
+      "start": 592.92,
+      "end": 597.9
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Experts think that most of us have enough plastic in our brains to equal the amount in a plastic spoon.",
+      "zh": "专家认为，我们大多数人大脑中的塑料足够等于一把塑料勺子中的量。",
+      "start": 598.82,
+      "end": 608.92
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "We do not know what this will do.",
+      "zh": "我们不知道这会造成什么影响。",
+      "start": 609.6,
+      "end": 612.38
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "It will be a problem many of us will have to face in the future.",
+      "zh": "这将是许多人在未来必须面对的问题。",
+      "start": 612.38,
+      "end": 618.44
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "However, there are ways that you can reduce the number of microplastics in your environment.",
+      "zh": "然而，有一些方法可以减少你环境中微塑料的数量。",
+      "start": 621.38,
+      "end": 629.52
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "One of the best ways is to use less plastic yourself.",
+      "zh": "最好的方法之一是自己少用塑料。",
+      "start": 630.76,
+      "end": 636.26
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Eating and drinking from plastic containers means more microplastics in your body.",
+      "zh": "用塑料容器吃喝意味着你体内有更多的微塑料。",
+      "start": 636.26,
+      "end": 645.56
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Eating less meat may also reduce your exposure to microplastics.",
+      "zh": "少吃肉也可能减少你接触微塑料的机会。",
+      "start": 646.5,
+      "end": 653.3
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Animals eat microplastics just like humans do.",
+      "zh": "动物和人类一样吃微塑料。",
+      "start": 654.14,
+      "end": 659.52
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Animals get them from the plants and animals they eat.",
+      "zh": "动物从它们吃的植物和动物中摄取微塑料。",
+      "start": 660.62,
+      "end": 665.1
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Vegetables, fruits, and grains do not contain as many.",
+      "zh": "蔬菜、水果和谷物中含有的微塑料没有那么多。",
+      "start": 665.1,
+      "end": 672.64
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Reducing the amount of plastic you use is another way of reducing microplastics.",
+      "zh": "减少你使用的塑料量是减少微塑料的另一种方法。",
+      "start": 673.84,
+      "end": 680.84
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "This may not affect you directly, but it will reduce the overall level of microplastics in the environment.",
+      "zh": "这可能不会直接影响你，但它会降低环境中微塑料的总体水平。",
+      "start": 681.66,
+      "end": 691.64
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Efforts like recycling and reusing plastic also reduce the need for new plastic.",
+      "zh": "回收和再利用塑料等努力也减少了对新塑料的需求。",
+      "start": 691.64,
+      "end": 701.94
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Finally, you can talk to your government about the plastic problem.",
+      "zh": "最后，你可以和你的政府谈谈塑料问题。",
+      "start": 702.96,
+      "end": 708.68
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "These issues affect people everywhere on earth.",
+      "zh": "这些问题影响着地球上的每一个人。",
+      "start": 709.8,
+      "end": 714.38
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Speaking up may encourage governments to reduce the amount of plastic in the environment.",
+      "zh": "发声可能鼓励政府减少环境中的塑料量。",
+      "start": 714.38,
+      "end": 722.54
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Today, microplastics are unavoidable.",
+      "zh": "今天，微塑料是不可避免的。",
+      "start": 723.52,
+      "end": 727.3
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "All we can do is reduce our exposure and reduce plastic in the environment.",
+      "zh": "我们能做的就是减少接触，并减少环境中的塑料。",
+      "start": 728.22,
+      "end": 735.72
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "While these issues may seem impossible to deal with, they are not.",
+      "zh": "虽然这些问题看起来可能无法解决，但它们并非如此。",
+      "start": 736.72,
+      "end": 742.88
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Together, we can make our world a better one for every person.",
+      "zh": "一起努力，我们可以为每一个人创造一个更好的世界。",
+      "start": 743.72,
+      "end": 749.52
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Do you fear microplastics?",
+      "zh": "你害怕微塑料吗？",
+      "start": 753.08,
+      "end": 755.5
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Do you think this kind of fear is helpful?",
+      "zh": "你认为这种恐惧有帮助吗？",
+      "start": 756.38,
+      "end": 759.76
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "How would you deal with the plastic problem?",
+      "zh": "你会如何处理塑料问题？",
+      "start": 760.64,
+      "end": 764.7
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www.",
+      "start": 764.7,
+      "end": 770.04
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 770.04,
+      "end": 772.7
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "com.",
+      "zh": "com。",
+      "start": 772.7,
+      "end": 774.68
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你也可以通过我们免费的官方 Spotlight English 应用程序，将 Spotlight 节目直接发送到你的 Android 或 Apple 设备上。",
+      "start": 774.68,
+      "end": 797.32
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The writer of this program was Dan Christmann.",
+      "zh": "本期节目的作者是 Dan Christmann。",
+      "start": 799.31,
+      "end": 802.17
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 803.63,
+      "end": 806.75
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为本期节目进行了改编，并由 Spotlight 配音。",
+      "start": 807.65,
+      "end": 813.89
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "本期节目没有使用 AI 或人工智能。",
+      "start": 813.89,
+      "end": 821.69
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人编写、配音和制作，为真人服务，无论他们住在世界哪里。",
+      "start": 822.53,
+      "end": 835.03
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "This episode is called, “The Plastic Problem.”",
+      "zh": "本期节目叫做《塑料问题》。",
+      "start": 836.13,
+      "end": 840.29
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次收听下一期 Spotlight 节目。",
+      "start": 841.71,
+      "end": 848.55
+    },
+    {
+      "speaker": "Rob Quiring",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 849.33,
+      "end": 849.77
+    }
+  ],
+  "duration": 862.59
+}

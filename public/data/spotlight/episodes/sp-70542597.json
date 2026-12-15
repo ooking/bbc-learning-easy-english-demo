@@ -1,0 +1,952 @@
+{
+  "id": "sp-70542597",
+  "pid": "70542597",
+  "title": "Art Therapy",
+  "date": "2026-03-09",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/70542597/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/health-medicine/art-therapy/",
+  "vocab": [
+    {
+      "definition": "a physical or mental condition that makes some things hard to do",
+      "term": "disability",
+      "zh": "残疾"
+    },
+    {
+      "definition": "to act, sing, or dance for people",
+      "term": "perform",
+      "zh": "表演"
+    },
+    {
+      "definition": "a person who helps heal the body or mind",
+      "term": "therapist",
+      "zh": "治疗师"
+    },
+    {
+      "definition": "having a natural ability to do something well",
+      "term": "gifted",
+      "zh": "有天赋的"
+    },
+    {
+      "definition": "a person who is ill and gets medical care",
+      "term": "patient",
+      "zh": "病人"
+    },
+    {
+      "definition": "the way you think or feel about something",
+      "term": "attitude",
+      "zh": "态度"
+    },
+    {
+      "definition": "good at making new things or ideas",
+      "term": "creative",
+      "zh": "有创意的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Megan Nollet",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.41,
+      "end": 5.51
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "I’m Megan Nollet.",
+      "zh": "我是 Megan Nollet。",
+      "start": 6.93,
+      "end": 7.07
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And I’m Patrick Woodward.",
+      "zh": "我是 Patrick Woodward。",
+      "start": 8.39,
+      "end": 10.59
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "S potlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 12.27,
+      "end": 15.91
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们生活在世界什么地方，这种方式都更容易让他们听懂。",
+      "start": 16.95,
+      "end": 22.49
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "People clap their hands together as another performance finishes.",
+      "zh": "又一个表演结束时，人们鼓起掌来。",
+      "start": 33.16,
+      "end": 39.5
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They wait for the next act.",
+      "zh": "他们等待下一个节目。",
+      "start": 40.32,
+      "end": 43.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "When all the performers finish, the judges will give an award for the ‘best act.’",
+      "zh": "当所有表演者都表演完后，评委将颁发“最佳节目”奖。",
+      "start": 44.28,
+      "end": 52.92
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "There are several creative acts from around the world.",
+      "zh": "有几个来自世界各地的创意节目。",
+      "start": 54.08,
+      "end": 58.48
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It will not be easy to choose the best.",
+      "zh": "选择最好的并不容易。",
+      "start": 59.28,
+      "end": 62.52
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "There are many skilled performers.",
+      "zh": "有许多技艺高超的表演者。",
+      "start": 63.24,
+      "end": 65.6
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "All the performers have some kind of disability.",
+      "zh": "所有表演者都有某种残疾。",
+      "start": 66.6,
+      "end": 71.44
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "For example, one group has hearing problems.",
+      "zh": "例如，有一个团体有听力问题。",
+      "start": 72.32,
+      "end": 76.36
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This group is from Uganda.",
+      "zh": "这个团体来自乌干达。",
+      "start": 77.36,
+      "end": 79.4
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Other performers have other physical or mental problems.",
+      "zh": "其他表演者有其他身体或精神问题。",
+      "start": 80.62,
+      "end": 86.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They are competing at a festival for disabled youth.",
+      "zh": "他们正在一个残疾青年节上比赛。",
+      "start": 87.8,
+      "end": 92.88
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This is an unusual event because of where it is.",
+      "zh": "这是一个不寻常的活动，因为它的举办地点。",
+      "start": 93.76,
+      "end": 98.98
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It is Tehran, the capital city of Iran.",
+      "zh": "它在德黑兰，伊朗的首都。",
+      "start": 99.92,
+      "end": 103.34
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Here, as in many nations, disability is still something that many people do not understand.",
+      "zh": "在这里，和许多国家一样，残疾仍然是许多人不理解的事情。",
+      "start": 104.2,
+      "end": 110.96
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This creates fear.",
+      "zh": "这会产生恐惧。",
+      "start": 111.8,
+      "end": 113.28
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And, for disabled people, life is often difficult.",
+      "zh": "对于残疾人来说，生活常常是困难的。",
+      "start": 114.32,
+      "end": 118.34
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Often, they do not receive the same chances as other people.",
+      "zh": "他们常常得不到和其他人一样的机会。",
+      "start": 119.26,
+      "end": 124.42
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "However, festivals like the one for disabled youth are working to change all this.",
+      "zh": "然而，像残疾青年节这样的节日正在努力改变这一切。",
+      "start": 125.14,
+      "end": 131.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The teacher of the winning group was Hatef Doostar.",
+      "zh": "获胜团体的老师是 Hatef Doostar。",
+      "start": 133.0,
+      "end": 136.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He works as an art and music therapist in Tehran.",
+      "zh": "他在德黑兰担任艺术和音乐治疗师。",
+      "start": 139.5,
+      "end": 145.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He uses art and music to help heal the body and the mind.",
+      "zh": "他用艺术和音乐来帮助治愈身体和心灵。",
+      "start": 145.42,
+      "end": 153.14
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This is not an easy job in Iran.",
+      "zh": "这在伊朗不是一份容易的工作。",
+      "start": 154.22,
+      "end": 158.4
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He says:",
+      "zh": "他说：",
+      "start": 159.16,
+      "end": 160.68
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“Art therapy is very much tied to your culture.",
+      "zh": "“艺术治疗与你的文化密切相关。",
+      "start": 161.64,
+      "end": 165.48
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Cases are completely different here from wealthier countries.",
+      "zh": "这里的情况与更富裕的国家完全不同。",
+      "start": 166.54,
+      "end": 170.74
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Our children all have more than one disability.",
+      "zh": "我们的孩子都有不止一种残疾。",
+      "start": 171.74,
+      "end": 176.1
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "They are disabled economically, mentally, culturally, and physically.”",
+      "zh": "他们在经济、精神、文化和身体上都有残疾。”",
+      "start": 177.14,
+      "end": 184.12
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Hatef works in different ways with disabled people.",
+      "zh": "Hatef 以不同的方式与残疾人一起工作。",
+      "start": 186.08,
+      "end": 190.14
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "One of his jobs is teaching young disabled people creative skills.",
+      "zh": "他的工作之一是教年轻的残疾人创意技能。",
+      "start": 190.58,
+      "end": 196.4
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "For example, he teaches some people how to play musical instruments.",
+      "zh": "例如，他教一些人如何演奏乐器。",
+      "start": 196.4,
+      "end": 202.42
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He teaches others acting skills.",
+      "zh": "他教其他人表演技能。",
+      "start": 203.56,
+      "end": 206.16
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Hatef decided to enter his group into the festival competition for disabled youth in 2008.",
+      "zh": "Hatef 决定在 2008 年让他的团体参加残疾青年节比赛。",
+      "start": 207.7,
+      "end": 214.72
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And his group won.",
+      "zh": "他的团体获胜了。",
+      "start": 214.72,
+      "end": 216.86
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Their winning act was a play.",
+      "zh": "他们获胜的节目是一部戏剧。",
+      "start": 217.68,
+      "end": 219.88
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The play was about a group of students who fell in love with their teacher.",
+      "zh": "这部戏是关于一群爱上了老师的学生。",
+      "start": 221.74,
+      "end": 229.34
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "In fact, the play writer said that she based the play on some of the actors.",
+      "zh": "事实上，剧作家说她是根据一些演员来写这部戏的。",
+      "start": 230.38,
+      "end": 237.56
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Many of them have had this experience.",
+      "zh": "他们中许多人都有过这种经历。",
+      "start": 238.86,
+      "end": 242.3
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The actors worked hard to learn their characters’ words.",
+      "zh": "演员们努力学习他们角色的台词。",
+      "start": 243.64,
+      "end": 248.78
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Some of them had to learn words in ancient Persian.",
+      "zh": "他们中有些人必须学习古代波斯语的词语。",
+      "start": 248.78,
+      "end": 254.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "However, the performers enjoyed acting as their characters.",
+      "zh": "然而，表演者们喜欢扮演他们的角色。",
+      "start": 255.78,
+      "end": 262.38
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "One of the female actors said:",
+      "zh": "一位女演员说：",
+      "start": 263.7,
+      "end": 267.52
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“I really like my part.",
+      "zh": "“我真的很喜欢我的角色。",
+      "start": 267.52,
+      "end": 270.94
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "Everywhere I go, even in my family they call me Fakhro Zaman.",
+      "zh": "无论我走到哪里，即使在我的家人中，他们都叫我 Fakhro Zaman。",
+      "start": 271.64,
+      "end": 278.66
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "That is my character’s name.”",
+      "zh": "那是我角色的名字。”",
+      "start": 281.12,
+      "end": 283.96
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The play had a positive effect on young people.",
+      "zh": "这部戏对年轻人产生了积极的影响。",
+      "start": 285.12,
+      "end": 288.78
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It gave them a chance to show their skills.",
+      "zh": "它给了他们一个展示技能的机会。",
+      "start": 289.7,
+      "end": 292.46
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It gave them a chance to perform.",
+      "zh": "它给了他们一个表演的机会。",
+      "start": 293.46,
+      "end": 296.36
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And to give something to society.",
+      "zh": "也给了他们为社会做贡献的机会。",
+      "start": 296.36,
+      "end": 299.78
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "One of the mothers spoke about the effect the play had on her daughter:",
+      "zh": "一位母亲谈到了这部戏对她女儿的影响：",
+      "start": 301.06,
+      "end": 306.76
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "“At home, my daughter did not believe in herself.",
+      "zh": "“在家里，我女儿不相信自己。",
+      "start": 307.76,
+      "end": 313.26
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "She would always ask, ‘What am I good for?’",
+      "zh": "她总是问：‘我有什么用？’",
+      "start": 314.46,
+      "end": 319.62
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "She does not ask this anymore.",
+      "zh": "她不再问这个问题了。",
+      "start": 320.58,
+      "end": 324.3
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "Now, she wakes up happy.",
+      "zh": "现在，她醒来时很开心。",
+      "start": 325.52,
+      "end": 328.92
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "She repeats her lines for the play.",
+      "zh": "她重复她在戏中的台词。",
+      "start": 330.32,
+      "end": 333.76
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "She is gifted at this work.",
+      "zh": "她在这项工作上很有天赋。",
+      "start": 334.62,
+      "end": 337.56
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "A mother’s wish is to see her child happy.",
+      "zh": "母亲的愿望是看到孩子快乐。",
+      "start": 338.94,
+      "end": 343.62
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "My wish has come true.”",
+      "zh": "我的愿望实现了。”",
+      "start": 344.94,
+      "end": 347.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "One of the young actors explained how performing made her feel:",
+      "zh": "一位年轻演员解释了表演让她有什么感受：",
+      "start": 348.86,
+      "end": 355.96
+    },
+    {
+      "speaker": "Voice 6",
+      "en": "“My disability is not important when I feel that I am useful.",
+      "zh": "“当我觉得自己有用时，我的残疾就不重要了。",
+      "start": 357.4,
+      "end": 363.18
+    },
+    {
+      "speaker": "Voice 6",
+      "en": "And people should not consider my disability a problem in society.”",
+      "zh": "人们不应该把我的残疾看作社会中的一个问题。”",
+      "start": 364.38,
+      "end": 370.78
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "However, at the end of the show, not all the performers were happy.",
+      "zh": "然而，在演出结束时，并不是所有表演者都开心。",
+      "start": 372.34,
+      "end": 378.38
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Tears came from a young girl who did not receive an individual award.",
+      "zh": "一个没有获得个人奖项的年轻女孩流下了眼泪。",
+      "start": 379.42,
+      "end": 384.18
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It is one of the risks of this kind of competition.",
+      "zh": "这是这种比赛的风险之一。",
+      "start": 384.92,
+      "end": 388.68
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Doctor Shaffee is the organizer of the festival for disabled youth.",
+      "zh": "Shaffee 医生是残疾青年节的组织者。",
+      "start": 390.76,
+      "end": 396.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He was also one of the judges.",
+      "zh": "他也是评委之一。",
+      "start": 397.38,
+      "end": 400.88
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He said that the festival is educating Iranians about disability.",
+      "zh": "他说这个节日在教育伊朗人了解残疾。",
+      "start": 400.88,
+      "end": 408.78
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He said:",
+      "zh": "他说：",
+      "start": 409.68,
+      "end": 410.58
+    },
+    {
+      "speaker": "Voice 7",
+      "en": "“Today I met a man who said this to me: ‘Before, I used to think that disabled people were poor and useless.",
+      "zh": "“今天我遇到一个人，他对我说：‘以前，我认为残疾人贫穷而无用。",
+      "start": 411.9,
+      "end": 423.96
+    },
+    {
+      "speaker": "Voice 7",
+      "en": "But now I understand how gifted they are.",
+      "zh": "但现在我明白他们多么有天赋。",
+      "start": 424.82,
+      "end": 428.96
+    },
+    {
+      "speaker": "Voice 7",
+      "en": "Now I see that I was the disabled one.",
+      "zh": "现在我看到，有残疾的是我。",
+      "start": 428.96,
+      "end": 433.96
+    },
+    {
+      "speaker": "Voice 7",
+      "en": "I did not understand what they could do.’”",
+      "zh": "我不理解他们能做什么。’”",
+      "start": 434.76,
+      "end": 439.38
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The art therapist, Hatef Doostar, works in different places across Tehran.",
+      "zh": "艺术治疗师 Hatef Doostar 在德黑兰的不同地方工作。",
+      "start": 440.72,
+      "end": 447.0
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He takes art supplies and music with him.",
+      "zh": "他随身带着艺术用品和音乐。",
+      "start": 448.28,
+      "end": 451.66
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "One place where he works is Rezaei Hospital.",
+      "zh": "他工作的一个地方是 Rezaei 医院。",
+      "start": 452.42,
+      "end": 455.4
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This hospital is for patients with two kinds of severe mental conditions.",
+      "zh": "这家医院收治患有两种严重精神疾病的病人。",
+      "start": 456.4,
+      "end": 462.16
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "One is schizophrenia and the other is severe depression.",
+      "zh": "一种是精神分裂症，另一种是严重抑郁症。",
+      "start": 462.96,
+      "end": 467.02
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Here, Hatef brings a new life to the hospital.",
+      "zh": "在这里，Hatef 给医院带来了新的生命。",
+      "start": 467.74,
+      "end": 471.44
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Hatef walks in, carrying his equipment.",
+      "zh": "Hatef 带着他的设备走进来。",
+      "start": 474.21,
+      "end": 478.03
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He sets up the music.",
+      "zh": "他把音乐准备好。",
+      "start": 479.03,
+      "end": 480.93
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He gets all the patients to stand together, in a circle.",
+      "zh": "他让所有病人站在一起，围成一个圈。",
+      "start": 480.93,
+      "end": 487.89
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Hatef stands with them.",
+      "zh": "Hatef 和他们站在一起。",
+      "start": 488.89,
+      "end": 491.33
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Music plays.",
+      "zh": "音乐响起。",
+      "start": 492.27,
+      "end": 492.99
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The atmosphere in the room changes.",
+      "zh": "房间里的气氛改变了。",
+      "start": 494.05,
+      "end": 497.21
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Slowly, the patients begin to move to the music.",
+      "zh": "慢慢地，病人们开始随着音乐移动。",
+      "start": 498.59,
+      "end": 502.91
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They wave their arms high above their heads.",
+      "zh": "他们把手臂高高举过头顶挥动。",
+      "start": 503.97,
+      "end": 507.67
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "And they move gently from side to side.",
+      "zh": "他们轻轻地左右移动。",
+      "start": 507.67,
+      "end": 512.71
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Smiles begin to appear.",
+      "zh": "微笑开始出现。",
+      "start": 513.31,
+      "end": 515.45
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This is a completely different kind of treatment to the medicine they swallow each day.",
+      "zh": "这与他们每天吞下的药物是完全不同的一种治疗。",
+      "start": 516.57,
+      "end": 525.15
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Doctor Aflatoonie specializes in sicknesses of the mind.",
+      "zh": "Aflatoonie 医生专门治疗精神疾病。",
+      "start": 529.14,
+      "end": 531.78
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He works at Rezaei Hospital.",
+      "zh": "他在 Rezaei 医院工作。",
+      "start": 532.52,
+      "end": 534.56
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Doctor Aflatoonie supports Hatef’s work.",
+      "zh": "Aflatoonie 医生支持 Hatef 的工作。",
+      "start": 537.26,
+      "end": 538.98
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He said:",
+      "zh": "他说：",
+      "start": 539.4,
+      "end": 540.96
+    },
+    {
+      "speaker": "Voice 8",
+      "en": "“Medicine does not create a solution for everyone.",
+      "zh": "“药物并不能为每个人创造解决办法。",
+      "start": 541.48,
+      "end": 544.8
+    },
+    {
+      "speaker": "Voice 8",
+      "en": "For some people, the best thing you can do is to control their condition.",
+      "zh": "对一些人来说，你能做的最好的事情就是控制他们的病情。",
+      "start": 545.66,
+      "end": 551.0
+    },
+    {
+      "speaker": "Voice 8",
+      "en": "But medicine does not create much of a change for them.",
+      "zh": "但药物不会给他们带来太大的改变。",
+      "start": 552.02,
+      "end": 556.38
+    },
+    {
+      "speaker": "Voice 8",
+      "en": "Things like music therapy are of great help.",
+      "zh": "像音乐治疗这样的东西有很大的帮助。",
+      "start": 557.08,
+      "end": 560.36
+    },
+    {
+      "speaker": "Voice 8",
+      "en": "I believe we have had great results.",
+      "zh": "我相信我们已经取得了很好的效果。",
+      "start": 560.36,
+      "end": 564.26
+    },
+    {
+      "speaker": "Voice 8",
+      "en": "The patients recognize a piece of music and move their arms and legs.",
+      "zh": "病人们认出一段音乐，活动他们的手臂和腿。",
+      "start": 565.1,
+      "end": 570.56
+    },
+    {
+      "speaker": "Voice 8",
+      "en": "This is very good.”",
+      "zh": "这非常好。”",
+      "start": 571.34,
+      "end": 573.26
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Hatef’s work is unusual in Iran.",
+      "zh": "Hatef 的工作在伊朗是不寻常的。",
+      "start": 576.62,
+      "end": 579.88
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "And it has greatly improved the lives of many disabled people.",
+      "zh": "它极大地改善了许多残疾人的生活。",
+      "start": 580.54,
+      "end": 587.26
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This helps the disabled people themselves.",
+      "zh": "这帮助了残疾人自己。",
+      "start": 587.26,
+      "end": 592.16
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "And it helps to influence society.",
+      "zh": "它也有助于影响社会。",
+      "start": 593.58,
+      "end": 597.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "When disabled people know their own abilities other people will be able to recognize them too.",
+      "zh": "当残疾人知道自己的能力时，其他人也能认识到它们。",
+      "start": 598.78,
+      "end": 608.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This is a powerful way to change attitudes towards disabilities.",
+      "zh": "这是改变对残疾态度的一种有力方式。",
+      "start": 608.62,
+      "end": 617.46
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Many people form an opinion about a disabled person by what they cannot do.",
+      "zh": "许多人根据残疾人不能做的事情来形成对他们的看法。",
+      "start": 618.86,
+      "end": 626.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Some people say that the very word disabled does this.",
+      "zh": "有些人说“残疾”这个词本身就是这样做的。",
+      "start": 627.32,
+      "end": 633.76
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "But Hatef does not do this.",
+      "zh": "但 Hatef 不这样做。",
+      "start": 634.62,
+      "end": 637.7
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Instead, he concentrates on what a disabled person can do.",
+      "zh": "相反，他专注于残疾人能做的事情。",
+      "start": 637.7,
+      "end": 645.38
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "His desire is to enable them to lead fuller, happier lives.",
+      "zh": "他的愿望是让他们过上更充实、更快乐的生活。",
+      "start": 646.0,
+      "end": 651.08
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "And together, in a small but powerful way, they are making way for new thinking in Iran.",
+      "zh": "他们一起以一种微小但有力的方式，为伊朗的新思想开辟道路。",
+      "start": 651.92,
+      "end": 660.54
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "What creative activities do you enjoy?",
+      "zh": "你喜欢什么创意活动？",
+      "start": 662.51,
+      "end": 665.37
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Do you have any friends who have disabilities or special needs?",
+      "zh": "你有残疾或有特殊需要的朋友吗？",
+      "start": 665.37,
+      "end": 669.97
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www。",
+      "start": 671.09,
+      "end": 674.73
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish。",
+      "start": 674.73,
+      "end": 676.79
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "com.",
+      "zh": "com。",
+      "start": 676.79,
+      "end": 678.27
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，把 Spotlight 节目直接送到你的 Android 或 Apple 设备上。",
+      "start": 678.27,
+      "end": 695.51
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The writer of this episode was part of the Spotlight team.",
+      "zh": "这一集的作者是 Spotlight 团队的一员。",
+      "start": 696.25,
+      "end": 701.11
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 701.87,
+      "end": 704.97
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 706.27,
+      "end": 712.13
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为这一集做了改编，并由 Spotlight 配音。",
+      "start": 712.87,
+      "end": 719.47
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This episode is called, “Art Therapy.”",
+      "zh": "这一集叫作《艺术治疗》。",
+      "start": 719.47,
+      "end": 723.89
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次收听下一集 Spotlight 节目。",
+      "start": 725.09,
+      "end": 728.59
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 729.05,
+      "end": 729.33
+    }
+  ],
+  "duration": 740.86
+}

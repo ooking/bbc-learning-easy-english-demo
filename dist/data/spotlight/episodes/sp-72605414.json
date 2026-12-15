@@ -1,0 +1,936 @@
+{
+  "id": "sp-72605414",
+  "pid": "72605414",
+  "title": "A Miracle for Deaf People",
+  "date": "2026-06-29",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/72605414/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/disability/a-miracle-for-deaf-people/",
+  "vocab": [
+    {
+      "term": "deaf",
+      "definition": "not able to hear",
+      "zh": "聋的；听不见的"
+    },
+    {
+      "term": "courier",
+      "definition": "a person who carries letters or packages to places",
+      "zh": "快递员；信使"
+    },
+    {
+      "term": "sign language",
+      "definition": "a language using hand movements instead of voice",
+      "zh": "手语"
+    },
+    {
+      "term": "communicate",
+      "definition": "to share information or ideas with others",
+      "zh": "交流；沟通"
+    },
+    {
+      "term": "respect",
+      "definition": "treating someone as important and valuable",
+      "zh": "尊重"
+    },
+    {
+      "term": "independent",
+      "definition": "able to do things by yourself",
+      "zh": "独立的"
+    },
+    {
+      "term": "employ",
+      "definition": "to give someone a job",
+      "zh": "雇用"
+    },
+    {
+      "term": "community",
+      "definition": "people who live in the same area",
+      "zh": "社区"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.25,
+      "end": 5.53
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "I’m Alice Irizarry.",
+      "zh": "我是 Alice Irizarry。",
+      "start": 6.81,
+      "end": 7.39
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And I’m Patrick Woodward.",
+      "zh": "我是 Patrick Woodward。",
+      "start": 9.59,
+      "end": 11.41
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 12.09,
+      "end": 15.65
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "这样更容易让人理解，不管他们住在世界哪个地方。",
+      "start": 16.45,
+      "end": 21.41
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "You are in a busy office in India.",
+      "zh": "你在印度一间繁忙的办公室里。",
+      "start": 33.8,
+      "end": 37.52
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Women sit at computers or stand at tables, organizing papers.",
+      "zh": "女人们坐在电脑前或站在桌子旁，整理文件。",
+      "start": 37.52,
+      "end": 45.18
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Young men come and go.",
+      "zh": "年轻男子进进出出。",
+      "start": 46.3,
+      "end": 48.94
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They wear bright orange shirts and black trousers.",
+      "zh": "他们穿着亮橙色衬衫和黑色长裤。",
+      "start": 49.88,
+      "end": 54.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Each one has a black bag, full of papers, over his shoulder.",
+      "zh": "每个人肩上都有一个装满文件的黑色包。",
+      "start": 55.44,
+      "end": 61.92
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "In these ways, it seems like any other business.",
+      "zh": "在这些方面，它看起来像任何其他企业。",
+      "start": 62.92,
+      "end": 68.76
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But something is different: it is very quiet.",
+      "zh": "但有些不同：非常安静。",
+      "start": 70.42,
+      "end": 75.94
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It seems no one is talking.",
+      "zh": "似乎没有人在说话。",
+      "start": 77.12,
+      "end": 80.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The office workers are communicating with each other.",
+      "zh": "办公室工作人员正在互相交流。",
+      "start": 81.56,
+      "end": 86.34
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But they are not using their voices.",
+      "zh": "但他们没有用声音。",
+      "start": 86.58,
+      "end": 90.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They are using their hands!",
+      "zh": "他们在用手！",
+      "start": 91.16,
+      "end": 94.44
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They are communicating using Indian Sign Language.",
+      "zh": "他们在使用印度手语交流。",
+      "start": 95.88,
+      "end": 100.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The workers here are all deaf.",
+      "zh": "这里的工人都是聋人。",
+      "start": 101.3,
+      "end": 104.78
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They cannot hear.",
+      "zh": "他们听不见。",
+      "start": 105.42,
+      "end": 107.4
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This is Mirakle Couriers in Mumbai, India.",
+      "zh": "这是印度孟买的 Mirakle Couriers。",
+      "start": 109.02,
+      "end": 112.22
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This business provides jobs for deaf men and women.",
+      "zh": "这家企业为聋人男女提供工作。",
+      "start": 113.1,
+      "end": 116.82
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They are couriers.",
+      "zh": "他们是快递员。",
+      "start": 117.16,
+      "end": 117.7
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "That means they carry letters or other papers from one place to another across the city.",
+      "zh": "这意味着他们把信件或其他文件从一个地方带到城市的另一个地方。",
+      "start": 118.0,
+      "end": 126.06
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Today’s Spotlight is about the success of Mirakle Couriers and the changes that they are making for deaf people in Mumbai.",
+      "zh": "今天的 Spotlight 讲述 Mirakle Couriers 的成功，以及他们为孟买聋人带来的改变。",
+      "start": 127.6,
+      "end": 136.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Dhruv Lakra started Mirakle Couriers in 2009.",
+      "zh": "Dhruv Lakra 在2009年创办了 Mirakle Couriers。",
+      "start": 139.12,
+      "end": 146.08
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Dhruv was a successful young man.",
+      "zh": "Dhruv 是一个成功的年轻人。",
+      "start": 147.36,
+      "end": 150.6
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He had a business degree from Oxford University in England.",
+      "zh": "他有英格兰牛津大学的商学位。",
+      "start": 151.7,
+      "end": 157.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And he had a good job at a bank.",
+      "zh": "他在一家银行有一份好工作。",
+      "start": 158.2,
+      "end": 162.64
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But he wanted to do some work to help his community.",
+      "zh": "但他想做一些帮助社区的工作。",
+      "start": 163.44,
+      "end": 169.62
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "One day, Dhruv got his chance.",
+      "zh": "有一天，Dhruv 得到了机会。",
+      "start": 170.68,
+      "end": 173.04
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He was riding a bus in the city.",
+      "zh": "他乘坐城市里的公共汽车。",
+      "start": 173.72,
+      "end": 175.96
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He sat next to a boy, who seemed to be struggling.",
+      "zh": "他坐在一个男孩旁边，那个男孩似乎很挣扎。",
+      "start": 176.74,
+      "end": 180.12
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This boy looked out the window.",
+      "zh": "这个男孩看着窗外。",
+      "start": 181.12,
+      "end": 183.36
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He seemed worried.",
+      "zh": "他似乎很担心。",
+      "start": 184.42,
+      "end": 185.52
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He was looking at the signs and the street names.",
+      "zh": "他看着标志和街道名称。",
+      "start": 186.44,
+      "end": 189.76
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "But he could not hear the bus driver.",
+      "zh": "但他听不见公共汽车司机说话。",
+      "start": 189.76,
+      "end": 193.04
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Dhruv tried to talk to the boy to help him.",
+      "zh": "Dhruv 试图和男孩说话来帮助他。",
+      "start": 194.4,
+      "end": 197.7
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "But he could not hear Dhruv.",
+      "zh": "但男孩听不见 Dhruv。",
+      "start": 197.94,
+      "end": 199.6
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The boy was deaf.",
+      "zh": "男孩是聋人。",
+      "start": 200.5,
+      "end": 201.94
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He was not sure where he was.",
+      "zh": "他不确定自己在哪里。",
+      "start": 202.8,
+      "end": 205.3
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Dhruv began to communicate with the boy by writing on a piece of paper.",
+      "zh": "Dhruv 开始通过在一张纸上写字与男孩交流。",
+      "start": 206.44,
+      "end": 211.22
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "He soon understood that the boy faced many problems in life.",
+      "zh": "他很快明白，这个男孩在生活中面临许多问题。",
+      "start": 212.78,
+      "end": 218.0
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Dhruv wondered if he could help other deaf people with similar problems.",
+      "zh": "Dhruv 想知道他是否能帮助其他有类似问题的聋人。",
+      "start": 219.0,
+      "end": 224.0
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "From this experience, Dhruv developed a new business idea: training men and women who were deaf and giving them jobs.",
+      "zh": "从这次经历中，Dhruv 形成了一个新的商业想法：培训聋人男女并给他们工作。",
+      "start": 225.36,
+      "end": 235.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "India has one of the largest deaf populations in the world.",
+      "zh": "印度是世界上聋人人口最多的国家之一。",
+      "start": 237.16,
+      "end": 243.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "About 6 percent of India’s population is deaf.",
+      "zh": "印度约6%的人口是聋人。",
+      "start": 243.02,
+      "end": 249.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They are often given less respect than other members of society.",
+      "zh": "他们往往比社会其他成员受到更少的尊重。",
+      "start": 250.52,
+      "end": 256.52
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And they often face problems when finding work.",
+      "zh": "他们在找工作时也经常面临问题。",
+      "start": 257.56,
+      "end": 262.12
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Only 67 percent of deaf people in India find a job.",
+      "zh": "印度只有67%的聋人能找到工作。",
+      "start": 263.06,
+      "end": 269.84
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "These are not usually good jobs.",
+      "zh": "这些通常不是好工作。",
+      "start": 269.84,
+      "end": 274.52
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Instead, they are informal jobs, like selling things on the street, or cleaning.",
+      "zh": "相反，它们是非正式工作，比如在街上卖东西，或清洁。",
+      "start": 275.5,
+      "end": 283.68
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They are often paid very little money.",
+      "zh": "他们的报酬往往很少。",
+      "start": 285.08,
+      "end": 288.42
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And work is not the only place many deaf people experience problems.",
+      "zh": "工作也不是许多聋人遇到问题的唯一地方。",
+      "start": 289.42,
+      "end": 295.84
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Vandana Sawant is one of 20 women who work in the office of Mirakle Couriers.",
+      "zh": "Vandana Sawant 是在 Mirakle Couriers 办公室工作的20名女性之一。",
+      "start": 299.17,
+      "end": 304.99
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Vandana has experienced many of the problems that other deaf people face.",
+      "zh": "Vandana 经历了其他聋人面临的许多问题。",
+      "start": 306.75,
+      "end": 311.35
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "She lost her hearing as a child.",
+      "zh": "她小时候失去了听力。",
+      "start": 312.41,
+      "end": 314.81
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "She loved school, but she struggled to get an education.",
+      "zh": "她热爱学校，但她努力获得教育。",
+      "start": 315.65,
+      "end": 319.57
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "She even had to hire a private teacher.",
+      "zh": "她甚至不得不聘请私人教师。",
+      "start": 320.71,
+      "end": 323.73
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Then, she trained to work in an office.",
+      "zh": "然后，她接受培训在办公室工作。",
+      "start": 323.73,
+      "end": 328.03
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Vandana is married, and she has a son.",
+      "zh": "Vandana 已婚，她有一个儿子。",
+      "start": 329.69,
+      "end": 333.07
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But her husband’s family does not treat her well because she is deaf.",
+      "zh": "但她丈夫的家人因为她是聋人而对她不好。",
+      "start": 333.91,
+      "end": 340.93
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And employers also treated her badly when she looked for a job.",
+      "zh": "当她找工作时，雇主也对她不好。",
+      "start": 341.83,
+      "end": 347.53
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "No one wanted to give her a job because she could not hear.",
+      "zh": "没有人想给她工作，因为她听不见。",
+      "start": 347.53,
+      "end": 354.13
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She looked for a job for ten years, but no one would employ her.",
+      "zh": "她找了十年工作，但没有人愿意雇用她。",
+      "start": 355.19,
+      "end": 362.23
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But she did not give up.",
+      "zh": "但她没有放弃。",
+      "start": 363.01,
+      "end": 366.35
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Finally, she found a job with Mirakle Couriers.",
+      "zh": "最后，她在 Mirakle Couriers 找到了一份工作。",
+      "start": 367.05,
+      "end": 371.19
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "On the Mirakle Couriers website, she said,",
+      "zh": "在 Mirakle Couriers 网站上，她说，",
+      "start": 372.87,
+      "end": 377.61
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“It is the first time that I can save some money.",
+      "zh": "“这是我第一次能存一些钱。",
+      "start": 377.61,
+      "end": 382.77
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "It is also the first time I can help my husband pay the bills.",
+      "zh": "这也是我第一次能帮助丈夫支付账单。",
+      "start": 383.77,
+      "end": 390.57
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "I can finally go out and buy food, clothes, and enjoy life.”",
+      "zh": "我终于可以出去买食物、衣服，享受生活了。”",
+      "start": 391.93,
+      "end": 398.09
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The women employed at Mirakle Couriers work in the office.",
+      "zh": "受雇于 Mirakle Couriers 的女性在办公室工作。",
+      "start": 402.76,
+      "end": 407.02
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They often work on computers.",
+      "zh": "她们经常在电脑上工作。",
+      "start": 407.88,
+      "end": 409.6
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They are trained to organize packages and papers.",
+      "zh": "她们接受培训来整理包裹和文件。",
+      "start": 410.9,
+      "end": 414.36
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They also use computers to track when packages arrive.",
+      "zh": "她们还用电脑跟踪包裹何时到达。",
+      "start": 415.42,
+      "end": 420.04
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They share this information with the people sending and receiving the papers.",
+      "zh": "她们与发送和接收文件的人分享这些信息。",
+      "start": 421.12,
+      "end": 426.04
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "These women make sure that everything gets to the right place.",
+      "zh": "这些女性确保一切都到达正确的地方。",
+      "start": 426.94,
+      "end": 432.4
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The “couriers” of Mirakle Couriers are deaf men who travel around Mumbai.",
+      "zh": "Mirakle Couriers 的“快递员”是聋人男子，他们在孟买各地旅行。",
+      "start": 432.94,
+      "end": 439.64
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They carry letters, packages, and other communications to individuals and businesses.",
+      "zh": "他们把信件、包裹和其他通讯带给个人和企业。",
+      "start": 440.7,
+      "end": 448.56
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Bala is a young courier who knows his way around Mumbai.",
+      "zh": "Bala 是一个年轻的快递员，他熟悉孟买的道路。",
+      "start": 449.9,
+      "end": 455.04
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He does not even take the bus.",
+      "zh": "他甚至不坐公共汽车。",
+      "start": 455.04,
+      "end": 458.9
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He walks, but he knows the best, fastest paths.",
+      "zh": "他步行，但他知道最好、最快的路径。",
+      "start": 459.62,
+      "end": 465.68
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He carries magazines to a radio station and letters to a bank.",
+      "zh": "他把杂志带到广播电台，把信件带到银行。",
+      "start": 466.86,
+      "end": 472.96
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "At each place, the people do not treat him badly because he is deaf.",
+      "zh": "在每个地方，人们不会因为他是聋人而对他不好。",
+      "start": 474.16,
+      "end": 480.9
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They treat him with respect because he is doing a good job.",
+      "zh": "他们尊重他，因为他做得很好。",
+      "start": 480.9,
+      "end": 488.0
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "At Mirakle Couriers, both men and women are gaining this respect.",
+      "zh": "在 Mirakle Couriers，男女都赢得了这种尊重。",
+      "start": 492.68,
+      "end": 497.82
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They are gaining important experience and financial independence.",
+      "zh": "他们正在获得重要的经验和经济独立。",
+      "start": 498.78,
+      "end": 503.38
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Mirakle Couriers is not an organization that just helps deaf people.",
+      "zh": "Mirakle Couriers 不是一个只帮助聋人的组织。",
+      "start": 505.08,
+      "end": 510.5
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It is a for-profit business that teaches deaf people to help themselves.",
+      "zh": "它是一家营利性企业，教聋人自助。",
+      "start": 510.5,
+      "end": 516.54
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "At Mirakle Couriers, the workers learn many important skills.",
+      "zh": "在 Mirakle Couriers，工人们学习许多重要技能。",
+      "start": 517.84,
+      "end": 522.52
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This includes being on time.",
+      "zh": "这包括守时。",
+      "start": 523.54,
+      "end": 526.02
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They learn to always look their best.",
+      "zh": "他们学习总是保持最佳形象。",
+      "start": 526.92,
+      "end": 529.42
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They learn to concentrate on the details.",
+      "zh": "他们学习专注于细节。",
+      "start": 530.18,
+      "end": 533.06
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Deaf people who want to work do not always get the support they need from their families.",
+      "zh": "想工作的聋人并不总是得到他们需要的家庭支持。",
+      "start": 534.12,
+      "end": 542.62
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Sometimes their families want to protect them.",
+      "zh": "有时他们的家人想保护他们。",
+      "start": 543.7,
+      "end": 548.06
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Dhruv and his team want the families to encourage their deaf members to be independent.",
+      "zh": "Dhruv 和他的团队希望家人鼓励他们的聋人成员独立。",
+      "start": 549.22,
+      "end": 556.6
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "On the Mirakle Couriers website, Dhruv Lakra explains, “Families want the deaf to sit at home instead of working.",
+      "zh": "在 Mirakle Couriers 网站上，Dhruv Lakra 解释说，“家人希望聋人坐在家里而不是工作。",
+      "start": 557.6,
+      "end": 570.18
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The fear of putting them in society is major.”",
+      "zh": "让他们进入社会的恐惧是主要的。”",
+      "start": 571.16,
+      "end": 576.2
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Because of this, Dhruv has worked to create a good relationship with the families of the employees.",
+      "zh": "因此，Dhruv 一直努力与员工家人建立良好关系。",
+      "start": 577.52,
+      "end": 584.88
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "In October 2010, Mirakle Couriers celebrated International Deaf Awareness Week.",
+      "zh": "2010年10月，Mirakle Couriers 庆祝了国际聋人意识周。",
+      "start": 585.88,
+      "end": 593.62
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "All the workers and their families gathered for a celebration.",
+      "zh": "所有工人和他们的家人聚集在一起庆祝。",
+      "start": 594.42,
+      "end": 598.38
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The workers wrote and performed a play about how Mirakle Couriers helped them.",
+      "zh": "工人们写并表演了一部关于 Mirakle Couriers 如何帮助他们的戏剧。",
+      "start": 599.5,
+      "end": 605.84
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "This showed their families the importance of Mirakle Couriers.",
+      "zh": "这向他们的家人展示了 Mirakle Couriers 的重要性。",
+      "start": 606.36,
+      "end": 610.44
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Businesses like Mirakle Couriers help deaf people to become full members of society.",
+      "zh": "像 Mirakle Couriers 这样的企业帮助聋人成为社会的完全成员。",
+      "start": 614.47,
+      "end": 623.53
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They also let the rest of society see the skills that deaf people have to share.",
+      "zh": "它们也让社会其他人看到聋人可以分享的技能。",
+      "start": 624.31,
+      "end": 632.29
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Mirakle Couriers is a success as a business.",
+      "zh": "Mirakle Couriers 作为一家企业是成功的。",
+      "start": 633.95,
+      "end": 637.71
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Large companies and many other banks and non-profit organizations employ Mirakle Couriers.",
+      "zh": "大公司和许多其他银行和非营利组织雇用 Mirakle Couriers。",
+      "start": 638.63,
+      "end": 647.25
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They have also received many awards that recognize this success.",
+      "zh": "他们也获得了许多认可这一成功的奖项。",
+      "start": 648.47,
+      "end": 654.85
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Dhruv Lakra explains that “Social change is a long process.”",
+      "zh": "Dhruv Lakra 解释说“社会变革是一个漫长的过程。”",
+      "start": 657.07,
+      "end": 663.15
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It takes a long time to change people’s opinions.",
+      "zh": "改变人们的看法需要很长时间。",
+      "start": 663.97,
+      "end": 669.55
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Slowly, Mirakle Couriers is helping deaf people take important steps to independence.",
+      "zh": "慢慢地，Mirakle Couriers 正在帮助聋人迈出走向独立的重要步伐。",
+      "start": 670.93,
+      "end": 678.49
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Tell us about support for deaf people where you live!",
+      "zh": "告诉我们你住的地方对聋人的支持！",
+      "start": 682.61,
+      "end": 686.29
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Have you studied sign language for the deaf people in your community?",
+      "zh": "你为你社区的聋人学过手语吗？",
+      "start": 687.17,
+      "end": 690.93
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Where would you have an opportunity to learn sign language?",
+      "zh": "你在哪里有机会学习手语？",
+      "start": 691.83,
+      "end": 695.21
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www.",
+      "start": 695.21,
+      "end": 699.83
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 699.83,
+      "end": 701.91
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "com.",
+      "zh": "com。",
+      "start": 701.91,
+      "end": 703.47
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你也可以通过我们免费的官方 Spotlight English 应用，把 Spotlight 节目直接送到你的 Android 或 Apple 设备上。",
+      "start": 703.47,
+      "end": 721.11
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The writer of this episode was from the Spotlight team.",
+      "zh": "这一集的作者来自 Spotlight 团队。",
+      "start": 721.11,
+      "end": 726.99
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 727.93,
+      "end": 729.67
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 731.67,
+      "end": 737.91
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为这一集进行了改编，并由 Spotlight 配音。",
+      "start": 739.21,
+      "end": 745.03
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "这一集没有使用 AI 或人工智能。",
+      "start": 745.03,
+      "end": 752.97
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真实的人为真实的人编写、配音和制作，不管他们住在世界哪个地方。",
+      "start": 753.53,
+      "end": 765.09
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This episode is called, “A Miracle for Deaf People.”",
+      "zh": "这一集叫做《聋人的奇迹》。",
+      "start": 766.15,
+      "end": 771.43
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次加入我们的下一集 Spotlight。",
+      "start": 771.43,
+      "end": 775.89
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 776.39,
+      "end": 776.67
+    }
+  ],
+  "duration": 787.72
+}

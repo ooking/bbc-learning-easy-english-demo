@@ -1,0 +1,915 @@
+{
+  "id": "sp-76322298",
+  "pid": "76322298",
+  "title": "The Loneliness Problem",
+  "date": "2026-11-16",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/76322298/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/health-medicine/the-loneliness-problem/",
+  "vocab": [
+    {
+      "term": "loneliness",
+      "definition": "the sad feeling of being alone and wanting connection",
+      "zh": "孤独；孤单感"
+    },
+    {
+      "term": "connection",
+      "definition": "a relationship or link with other people",
+      "zh": "连接；联系"
+    },
+    {
+      "term": "belonging",
+      "definition": "the feeling of being part of a group or place",
+      "zh": "归属感"
+    },
+    {
+      "term": "depression",
+      "definition": "a serious mental health condition of deep sadness",
+      "zh": "抑郁症"
+    },
+    {
+      "term": "stress",
+      "definition": "worry or pressure that affects the body and mind",
+      "zh": "压力"
+    },
+    {
+      "term": "community",
+      "definition": "people who live near each other or share interests",
+      "zh": "社区"
+    },
+    {
+      "term": "encounter",
+      "definition": "a meeting with someone, often by chance",
+      "zh": "相遇"
+    },
+    {
+      "term": "overwhelming",
+      "definition": "too strong or too much to deal with",
+      "zh": "令人难以承受的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Roger Basick",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.34,
+      "end": 5.18
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "I’m Roger Basick.",
+      "zh": "我是 Roger Basick。",
+      "start": 6.18,
+      "end": 6.54
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "And I’m Marina Santee.",
+      "zh": "我是 Marina Santee。",
+      "start": 7.54,
+      "end": 8.86
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 10.76,
+      "end": 14.54
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "这种方式更容易让人理解，不管他们住在世界上的什么地方。",
+      "start": 15.68,
+      "end": 22.2
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Alex has gotten used to life in her new country.",
+      "zh": "Alex 已经习惯了在新国家的生活。",
+      "start": 33.33,
+      "end": 37.33
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She wakes up every day around eight in the morning.",
+      "zh": "她每天早上八点左右起床。",
+      "start": 38.11,
+      "end": 41.51
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She researches, exercises, and then writes her research paper in the evening.",
+      "zh": "她做研究、锻炼，然后晚上写研究论文。",
+      "start": 42.37,
+      "end": 49.09
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Every week, she sees her teacher and feels a little less alone.",
+      "zh": "每周，她见老师，感到不那么孤单一点。",
+      "start": 50.05,
+      "end": 55.83
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But the feeling of connection never stays.",
+      "zh": "但连接的感觉从不停留。",
+      "start": 56.77,
+      "end": 60.19
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Sometimes she studies in public places so that she can feel like she is around people.",
+      "zh": "有时她在公共场所学习，这样她能感到自己在人群之中。",
+      "start": 61.33,
+      "end": 68.21
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "This doesn’t work either.",
+      "zh": "这也不管用。",
+      "start": 69.01,
+      "end": 71.51
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Sometimes she walks by tables of people and dreams about joining them.",
+      "zh": "有时她走过一桌桌的人，梦想加入他们。",
+      "start": 72.95,
+      "end": 78.47
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But somehow this just makes her feel more alone.",
+      "zh": "但不知为何，这只让她感到更孤单。",
+      "start": 78.83,
+      "end": 83.53
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She sticks to her work.",
+      "zh": "她坚持自己的工作。",
+      "start": 84.91,
+      "end": 86.49
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She is an ideal student.",
+      "zh": "她是理想的学生。",
+      "start": 86.99,
+      "end": 89.11
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She has no one.",
+      "zh": "她没有人陪伴。",
+      "start": 89.87,
+      "end": 91.91
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Alex is lonely.",
+      "zh": "Alex 很孤单。",
+      "start": 93.52,
+      "end": 95.22
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "She is not the only one.",
+      "zh": "她不是唯一的一个。",
+      "start": 96.68,
+      "end": 98.78
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "The World Health Organization, or WHO, says that loneliness affects one in six people globally.",
+      "zh": "世界卫生组织，也就是 WHO，说孤独影响全球六分之一的人。",
+      "start": 99.7,
+      "end": 110.1
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "And loneliness is not just a personal problem.",
+      "zh": "孤独不仅仅是个人问题。",
+      "start": 111.68,
+      "end": 116.14
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "This negative feeling influences the health and well-being of long-term sufferers.",
+      "zh": "这种负面感觉影响长期受苦者的健康和幸福。",
+      "start": 117.14,
+      "end": 124.44
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Experts now recognize loneliness as a major barrier to global health and well-being.",
+      "zh": "专家现在认识到孤独是全球健康和幸福的主要障碍。",
+      "start": 125.34,
+      "end": 131.08
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Today’s Spotlight is about the world’s loneliness problem.",
+      "zh": "今天的 Spotlight 讲述世界的孤独问题。",
+      "start": 133.94,
+      "end": 137.54
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Some say that loneliness is just a feeling.",
+      "zh": "有些人说孤独只是一种感觉。",
+      "start": 140.96,
+      "end": 144.84
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "To some degree, this is true.",
+      "zh": "在某种程度上，这是真的。",
+      "start": 145.86,
+      "end": 148.68
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The WHO defines loneliness as a “negative emotional state coming from a conflict between a person’s desired and actual experiences of relationships.”",
+      "zh": "WHO 把孤独定义为“一种负面情绪状态，来自一个人期望的关系体验与实际关系体验之间的冲突”。",
+      "start": 149.62,
+      "end": 164.26
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But today experts also acknowledge that emotions matter.",
+      "zh": "但今天专家也承认情绪很重要。",
+      "start": 164.26,
+      "end": 171.44
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Over a long time, negative emotions can influence our health.",
+      "zh": "长期来看，负面情绪会影响我们的健康。",
+      "start": 172.34,
+      "end": 178.62
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Loneliness is no different.",
+      "zh": "孤独也不例外。",
+      "start": 180.93,
+      "end": 183.03
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Feeling alone can lead to many mental health concerns, including depression.",
+      "zh": "感到孤单会导致许多心理健康问题，包括抑郁。",
+      "start": 183.91,
+      "end": 189.77
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "But there is also a physical part to loneliness.",
+      "zh": "但孤独也有身体方面。",
+      "start": 197.97,
+      "end": 202.97
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "A lonely person has higher levels of cortisol in their body – a chemical connected to stress.",
+      "zh": "孤单的人体内皮质醇水平更高——皮质醇是一种与压力有关的化学物质。",
+      "start": 204.25,
+      "end": 211.93
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Cortisol is a good thing in small amounts.",
+      "zh": "少量皮质醇是好事。",
+      "start": 212.85,
+      "end": 216.29
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "It tells the body when something is wrong.",
+      "zh": "它告诉身体什么时候出了问题。",
+      "start": 217.27,
+      "end": 219.75
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "But too much cortisol over a long time causes serious health problems.",
+      "zh": "但长期过多皮质醇会引起严重的健康问题。",
+      "start": 219.75,
+      "end": 229.11
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "This chemical increases the risk of heart disease and diabetes.",
+      "zh": "这种化学物质增加患心脏病和糖尿病的风险。",
+      "start": 230.41,
+      "end": 236.21
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Amy Sullivan is a doctor of the mind.",
+      "zh": "Amy Sullivan 是一位心理医生。",
+      "start": 237.57,
+      "end": 240.75
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "She spoke to the Cleveland Health Clinic.",
+      "zh": "她对克利夫兰健康诊所说。",
+      "start": 241.53,
+      "end": 244.07
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“We know clearly that sitting, smoking, and being overweight are linked to long-term diseases.",
+      "zh": "“我们清楚地知道，久坐、吸烟和超重与长期疾病有关。",
+      "start": 244.99,
+      "end": 255.15
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "But I think of loneliness as another risk factor for long-term conditions.”",
+      "zh": "但我把孤独看作长期疾病的另一个风险因素。”",
+      "start": 256.25,
+      "end": 264.25
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Loneliness is a new area of study in public health.",
+      "zh": "孤独是公共卫生研究的新领域。",
+      "start": 266.35,
+      "end": 270.71
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But already experts are beginning to acknowledge this emotion as a growing problem.",
+      "zh": "但专家已经开始认识到这种情绪是一个日益严重的问题。",
+      "start": 270.71,
+      "end": 278.61
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "More people are feeling lonelier.",
+      "zh": "更多人感到更孤单。",
+      "start": 279.73,
+      "end": 282.03
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "And they feel lonely more often.",
+      "zh": "他们更经常感到孤单。",
+      "start": 283.73,
+      "end": 286.53
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 287.67,
+      "end": 288.09
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The answer may come when we examine what causes loneliness.",
+      "zh": "答案可能来自我们审视孤独的原因时。",
+      "start": 288.85,
+      "end": 293.59
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The WHO says that there are three parts to social connection: structure, function, and quality.",
+      "zh": "WHO 说社会连接有三个部分：结构、功能和质量。",
+      "start": 294.75,
+      "end": 305.15
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "The structure of social connection is the number and kind of connections in a person’s life.",
+      "zh": "社会连接的结构是人生活中连接的数量和种类。",
+      "start": 308.53,
+      "end": 315.21
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "The function part is the good things a person gets from their social connections.",
+      "zh": "功能部分是人从社会连接中得到的好处。",
+      "start": 316.45,
+      "end": 322.09
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "The quality of a social connection is all about how much someone means to you.",
+      "zh": "社会连接的质量完全关乎某人对你有多重要。",
+      "start": 323.31,
+      "end": 331.09
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "People with healthy social connections usually have all three.",
+      "zh": "有健康社会连接的人通常三者都有。",
+      "start": 332.11,
+      "end": 336.65
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "They have different kinds of connections that will help them if they need them.",
+      "zh": "他们有不同种类的连接，在需要时能帮助他们。",
+      "start": 337.55,
+      "end": 343.05
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "And people they feel deeply connected to.",
+      "zh": "还有他们感到深深连接的人。",
+      "start": 343.59,
+      "end": 348.11
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Losing the function, structure, or quality of a person’s connections can lead to social disconnection and loneliness.",
+      "zh": "失去连接的功能、结构或质量会导致社会脱节和孤独。",
+      "start": 349.11,
+      "end": 359.23
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Not all people with lower levels of social connection are lonely.",
+      "zh": "不是所有社会连接较少的人都孤单。",
+      "start": 360.61,
+      "end": 365.29
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But many are.",
+      "zh": "但许多人是。",
+      "start": 365.91,
+      "end": 367.71
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Polina is a Ukrainian student living in Poland.",
+      "zh": "Polina 是住在波兰的乌克兰学生。",
+      "start": 368.67,
+      "end": 372.49
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Her experience robbed her of all three.",
+      "zh": "她的经历夺走了她的这三者。",
+      "start": 373.53,
+      "end": 376.81
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She told the WHO:",
+      "zh": "她对 WHO 说：",
+      "start": 376.81,
+      "end": 379.57
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“Years ago, the war in Ukraine began.",
+      "zh": "“几年前，乌克兰战争开始了。",
+      "start": 381.27,
+      "end": 385.37
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "I survived invasion and removal.",
+      "zh": "我在入侵和被迫迁离中活了下来。",
+      "start": 386.79,
+      "end": 390.69
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "I found myself in a new country with different languages, traditions, and culture.",
+      "zh": "我发现自己在一个有不同语言、传统和文化的国家。",
+      "start": 392.17,
+      "end": 401.45
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "My weak social connections were broken up.",
+      "zh": "我脆弱的社会连接被打破了。",
+      "start": 402.33,
+      "end": 408.23
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "My loneliness was sometimes overwhelming.”",
+      "zh": "我的孤独有时令人难以承受。”",
+      "start": 408.85,
+      "end": 413.05
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "But loneliness does not come just from changing where you live or from major conflict.",
+      "zh": "但孤独不仅仅来自改变居住地或重大冲突。",
+      "start": 417.96,
+      "end": 425.44
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "A person can feel lonely surrounded by people they know!",
+      "zh": "一个人被认识的人包围时也能感到孤单！",
+      "start": 426.46,
+      "end": 430.72
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Loneliness suggests a lack of belonging: it comes from a broken sense of self.",
+      "zh": "孤独暗示缺乏归属感：它来自破碎的自我感。",
+      "start": 430.72,
+      "end": 439.64
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Experts do not know yet if there is a single cause for global loneliness.",
+      "zh": "专家还不知道全球孤独是否有单一原因。",
+      "start": 440.54,
+      "end": 446.04
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But there are global shifts that may explain the increase in those who experience loneliness.",
+      "zh": "但有一些全球变化可能解释经历孤独的人增加。",
+      "start": 447.38,
+      "end": 454.36
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "For example, a smaller percentage of people are getting married in every part of the world.",
+      "zh": "例如，世界每个地区结婚的人比例都在变小。",
+      "start": 455.34,
+      "end": 463.34
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "In most countries, the number of people living alone is also increasing.",
+      "zh": "在大多数国家，独居的人数也在增加。",
+      "start": 464.34,
+      "end": 470.42
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Wealth inequality is also a factor.",
+      "zh": "财富不平等也是一个因素。",
+      "start": 471.7,
+      "end": 474.82
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But there are many other factors that may lead to loneliness, including the rise of the internet, global mobility, and an increasing lack of religious belief.",
+      "zh": "但还有许多其他因素可能导致孤独，包括互联网的兴起、全球流动性增加和宗教信仰日益缺乏。",
+      "start": 476.14,
+      "end": 489.9
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Many experts blame technology for the loneliness problem.",
+      "zh": "许多专家把孤独问题归咎于技术。",
+      "start": 491.14,
+      "end": 494.84
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "The rise of media like the internet, streaming services, and social media does seem connected to rises in loneliness.",
+      "zh": "互联网、流媒体服务和社交媒体等媒体的兴起似乎确实与孤独上升有关。",
+      "start": 495.56,
+      "end": 506.6
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Even new, powerful technologies like AI often remove human factors.",
+      "zh": "甚至 AI 等新的强大技术也常常去除人的因素。",
+      "start": 506.6,
+      "end": 515.52
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Technology often means we can avoid other people if we want.",
+      "zh": "技术常常意味着如果我们想，我们可以避开别人。",
+      "start": 516.9,
+      "end": 521.3
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "But this also means we avoid chance encounters that sometimes lead to friendship.",
+      "zh": "但这也意味着我们避开了有时导致友谊的偶然相遇。",
+      "start": 522.32,
+      "end": 529.04
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But these technologies are not the only factor.",
+      "zh": "但这些技术不是唯一因素。",
+      "start": 530.3,
+      "end": 533.96
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Some people may find it easier to connect with others online than in traditional, in-person spaces.",
+      "zh": "有些人可能发现网上与人连接比在传统的面对面场所更容易。",
+      "start": 534.96,
+      "end": 543.86
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Asa is a disabled person living in the United States.",
+      "zh": "Asa 是住在美国的残障人士。",
+      "start": 545.24,
+      "end": 549.14
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Asa told the WHO:",
+      "zh": "Asa 对 WHO 说：",
+      "start": 550.24,
+      "end": 551.94
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "“Online places saved me when I was still trapped at home.",
+      "zh": "“当我还被困在家里时，网上场所救了我。",
+      "start": 552.94,
+      "end": 559.16
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "That was my very first hope, that life could be different.",
+      "zh": "那是我第一个希望，生活可以不同。",
+      "start": 560.12,
+      "end": 565.8
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "Hanging out online meant I knew I was not the only depressed, socially struggling young person out there.”",
+      "zh": "在网上闲逛意味着我知道我不是唯一抑郁、社交困难的年轻人。”",
+      "start": 566.84,
+      "end": 576.54
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "The problem with loneliness is that it is an individual experience.",
+      "zh": "孤独的问题在于它是个人的体验。",
+      "start": 578.27,
+      "end": 584.17
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "It is a growing problem globally.",
+      "zh": "它在全球是一个日益严重的问题。",
+      "start": 585.17,
+      "end": 587.13
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "But why each person is lonely depends on their individual situation.",
+      "zh": "但每个人为什么孤单取决于他们的个人情况。",
+      "start": 588.33,
+      "end": 594.07
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "However, there are ways that you can fight feelings of loneliness if you have them.",
+      "zh": "然而，如果你有孤独感，有办法与之斗争。",
+      "start": 595.21,
+      "end": 601.25
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "One of the first ways to fight loneliness is to understand that loneliness can be a trap.",
+      "zh": "与孤独斗争的第一种方法之一是理解孤独可能是一个陷阱。",
+      "start": 603.04,
+      "end": 610.94
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "The longer you feel lonely, the harder it is to feel socially connected again.",
+      "zh": "你感到孤单的时间越长，就越难再次感到社会连接。",
+      "start": 612.04,
+      "end": 618.04
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "One small effort to reach out may not work.",
+      "zh": "一次小小的伸手努力可能不管用。",
+      "start": 618.96,
+      "end": 623.16
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Finding a connection may take time.",
+      "zh": "找到连接可能需要时间。",
+      "start": 624.26,
+      "end": 627.18
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "But trying, and continuing to try, can help.",
+      "zh": "但尝试，并继续尝试，可以有所帮助。",
+      "start": 628.04,
+      "end": 633.6
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Another great way to fight loneliness is to find something you enjoy doing.",
+      "zh": "另一个与孤独斗争的好方法是找到你喜欢做的事情。",
+      "start": 634.48,
+      "end": 640.04
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "These special interests often involve others.",
+      "zh": "这些特殊兴趣常常涉及他人。",
+      "start": 641.0,
+      "end": 644.42
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Having a special interest also gives you a way to connect with others who have the same interest.",
+      "zh": "有特殊兴趣也给你一种方式，与有相同兴趣的他人连接。",
+      "start": 645.74,
+      "end": 652.68
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Finding a common gathering place for those who live near you may help.",
+      "zh": "找到你附近人共同的聚集场所可能有帮助。",
+      "start": 653.64,
+      "end": 658.68
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Bars, coffee shops, and other local spaces offer chance encounters with others that may lead to friendship.",
+      "zh": "酒吧、咖啡店和其他本地场所提供与他人偶然相遇的机会，可能导致友谊。",
+      "start": 659.9,
+      "end": 668.06
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Places of worship also bring connection between followers of the same faith.",
+      "zh": "礼拜场所也把同一信仰的信徒连接起来。",
+      "start": 669.24,
+      "end": 674.22
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Finally, if you are feeling lonely, you should know that you are not alone feeling that way.",
+      "zh": "最后，如果你感到孤单，你应该知道，你不是唯一这样感觉的人。",
+      "start": 675.32,
+      "end": 683.64
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "More than a billion people in the world feel the same way.",
+      "zh": "世界上有十多亿人有同样的感觉。",
+      "start": 684.46,
+      "end": 689.06
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "This may not make you feel better, but it does prove one thing: you are not alone.",
+      "zh": "这可能不会让你感觉更好，但它确实证明一件事：你并不孤单。",
+      "start": 690.04,
+      "end": 697.74
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Many others are struggling in the same way you are.",
+      "zh": "许多其他人也在以同样的方式挣扎。",
+      "start": 698.94,
+      "end": 703.04
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Even more have found connections and community in their lives again.",
+      "zh": "甚至更多人已经再次在生活中找到连接和社区。",
+      "start": 703.78,
+      "end": 709.62
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "There is hope for you.",
+      "zh": "对你来说有希望。",
+      "start": 710.5,
+      "end": 712.84
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "There is hope that you will find your home again.",
+      "zh": "有希望你会再次找到你的家。",
+      "start": 713.34,
+      "end": 717.76
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Have you ever felt lonely?",
+      "zh": "你曾经感到孤单吗？",
+      "start": 721.12,
+      "end": 722.72
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "What do you think is causing global loneliness problems?",
+      "zh": "你认为是什么导致全球孤独问题？",
+      "start": 723.74,
+      "end": 727.22
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "You can leave a comment on our website at ww.",
+      "zh": "你可以在我们的网站上留言，网址是 ww.",
+      "start": 727.85,
+      "end": 731.24
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 731.24,
+      "end": 734.8
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "com.",
+      "zh": "com。",
+      "start": 734.8,
+      "end": 736.1
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，把 Spotlight 节目直接送到你的 Android 或 Apple 设备上。",
+      "start": 736.1,
+      "end": 753.5
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The writer of this program was Dan Christmann.",
+      "zh": "本节目作者是 Dan Christmann。",
+      "start": 754.44,
+      "end": 757.0
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 758.34,
+      "end": 760.5
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 761.64,
+      "end": 765.84
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为本集做了改编，并由 Spotlight 配音。",
+      "start": 766.78,
+      "end": 771.2
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "本集没有使用 AI 或人工智能。",
+      "start": 772.56,
+      "end": 777.04
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真实的人为真实的人编写、配音和制作，不管他们住在世界上的什么地方。",
+      "start": 778.04,
+      "end": 788.06
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "This episode is called, “The Loneliness Problem.”",
+      "zh": "本集叫《孤独问题》。",
+      "start": 789.08,
+      "end": 792.1
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次收听下一集 Spotlight。",
+      "start": 793.16,
+      "end": 797.18
+    },
+    {
+      "speaker": "Marina Santee",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 797.58,
+      "end": 797.92
+    }
+  ],
+  "duration": 809.67
+}

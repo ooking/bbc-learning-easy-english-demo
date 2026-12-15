@@ -1,8 +1,8 @@
 # 听语 Listening Atlas · BBC Learning Easy English 双语精听
 
 把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
-多课程双语精听：课程库按 A1–C1 级别排列（当前上线 BBC Learning Easy English，
-其余课程规划中占位），暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题，
+多课程双语精听：课程库按 A1–C1 级别排列（当前上线 Spotlight English（A1）与
+BBC Learning Easy English（A2），其余课程规划中占位），暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题，
 逐句双语对照、单句循环、点词翻译、XP/等级进度，移动端有底部导航栏。
 
 **在线地址**：https://ooking.github.io/bbc-learning-easy-english-demo/
@@ -18,6 +18,10 @@
   中文翻译为本站自译，页面内保留 BBC 原页与官方 transcript 链接。
   音频与英文稿版权归 BBC 所有；本站为个人学习用途，非商业。
   如 BBC 要求下架，请联系仓库维护者，将立即移除对应内容。
+- Spotlight English（A1）：目录来自 Spreaker 官方 RSS，英文稿来自
+  spotlightenglish.com 节目页官方 transcript，中文翻译为本站自译；
+  MP3 直链 Spreaker（api.spreaker.com），不下载、不转存。音频与英文稿
+  版权归 Spotlight 所有；个人学习用途，非商业，如要求下架将立即移除。
 
 ## 当前状态
 
@@ -39,7 +43,9 @@
 ## 定期更新
 
 GitHub Actions 每周六 02:00 UTC（北京时间周六 10:00，BBC 周五更新后）
-自动运行 `scripts/fetch-episodes.mjs` 抓取 RSS 更新目录，有变化则提交并重新部署。
+自动运行 `scripts/fetch-episodes.mjs` 与 `scripts/fetch-spotlight.mjs`
+抓取 RSS 更新目录，有变化则提交并重新部署。新集先以骨架收录，
+双语逐句需人工对齐翻译后才标 ready。
 push 到 main 也会自动构建部署到 GitHub Pages。
 
 ## 生成新一集的双语精听

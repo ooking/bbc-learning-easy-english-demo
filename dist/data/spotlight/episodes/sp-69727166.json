@@ -1,0 +1,908 @@
+{
+  "id": "sp-69727166",
+  "pid": "69727166",
+  "title": "The Fermi Paradox",
+  "date": "2026-02-02",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/69727166/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/science-and-technology/the-fermi-paradox/",
+  "vocab": [
+    {
+      "term": "planet",
+      "definition": "a large round object in space that moves around a star",
+      "zh": "行星"
+    },
+    {
+      "term": "universe",
+      "definition": "everything that exists, including all stars and planets",
+      "zh": "宇宙"
+    },
+    {
+      "term": "alien",
+      "definition": "a living being from another planet",
+      "zh": "外星人"
+    },
+    {
+      "term": "evidence",
+      "definition": "facts that show something is true",
+      "zh": "证据"
+    },
+    {
+      "term": "atmosphere",
+      "definition": "the gases around a planet",
+      "zh": "大气层"
+    },
+    {
+      "term": "intelligent",
+      "definition": "able to think and learn well",
+      "zh": "有智慧的；聪明的"
+    },
+    {
+      "term": "paradox",
+      "definition": "an idea that seems impossible but may be true",
+      "zh": "悖论"
+    },
+    {
+      "term": "rare",
+      "definition": "not common; hard to find",
+      "zh": "罕见的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Roger Basick",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 2.9,
+      "end": 4.56
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "I’m Roger Basick.",
+      "zh": "我是 Roger Basick。",
+      "start": 5.52,
+      "end": 5.88
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "And I’m Gillian Woodward.",
+      "zh": "我是 Gillian Woodward。",
+      "start": 7.08,
+      "end": 8.86
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 9.82,
+      "end": 13.72
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们住在世界哪个地方，都更容易听懂。",
+      "start": 14.82,
+      "end": 21.16
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "In 1950, the scientist Enrico Fermi was having lunch in Los Alamos, New Mexico.",
+      "zh": "1950 年，科学家 Enrico Fermi 正在新墨西哥州的洛斯阿拉莫斯吃午餐。",
+      "start": 32.98,
+      "end": 39.92
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Fermi was one of the most important physicists of his time.",
+      "zh": "Fermi 是他那个时代最重要的物理学家之一。",
+      "start": 40.92,
+      "end": 45.4
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "His work led to the invention of nuclear power.",
+      "zh": "他的工作促成了核能的发明。",
+      "start": 46.2,
+      "end": 49.46
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But in 1950 he and his friends were talking about something even stranger: life on other planets.",
+      "zh": "但在 1950 年，他和朋友们正在谈论一件更奇怪的事：其他星球上的生命。",
+      "start": 50.58,
+      "end": 59.5
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Fermi understood that there were countless stars in the universe.",
+      "zh": "Fermi 明白，宇宙中有数不清的星星。",
+      "start": 60.96,
+      "end": 65.52
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Each star probably had many planets.",
+      "zh": "每颗星星很可能都有许多行星。",
+      "start": 66.46,
+      "end": 69.48
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "If even some of these planets had life, it was possible that they could have cultures like ours.",
+      "zh": "如果这些行星中哪怕有一些有生命，它们就有可能拥有像我们一样的文化。",
+      "start": 70.6,
+      "end": 78.22
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But there was no sign of these otherworldly people.",
+      "zh": "但没有这些外星人的任何迹象。",
+      "start": 79.24,
+      "end": 83.6
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "So, Fermi asked: “Where is everybody?”",
+      "zh": "于是，Fermi 问：“大家都在哪里呢？”",
+      "start": 84.5,
+      "end": 88.44
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Fermi’s question stumped his friends.",
+      "zh": "Fermi 的问题难住了他的朋友们。",
+      "start": 90.42,
+      "end": 92.86
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "None had an answer that made any sense.",
+      "zh": "没有人能给出说得通的答案。",
+      "start": 92.86,
+      "end": 96.92
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "After they ate their lunch and left, they all had the same feeling: that they simply did not know.",
+      "zh": "他们吃完午餐离开后，都有同样的感觉：他们就是不知道。",
+      "start": 97.86,
+      "end": 106.7
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Is there life on other planets?",
+      "zh": "其他星球上有生命吗？",
+      "start": 107.74,
+      "end": 110.2
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "And if so, why have we not seen them?",
+      "zh": "如果有，为什么我们还没有见过他们？",
+      "start": 111.0,
+      "end": 114.46
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "On today’s Spotlight, we hope to discuss these questions.",
+      "zh": "在今天的 Spotlight 中，我们希望讨论这些问题。",
+      "start": 115.24,
+      "end": 119.34
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Today’s Spotlight is called “The Fermi Paradox.”",
+      "zh": "今天的 Spotlight 名为《费米悖论》。",
+      "start": 121.02,
+      "end": 124.72
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "A paradox is a statement that seems impossible but may lead to something true.",
+      "zh": "悖论是一种看似不可能、但可能引向某种真相的说法。",
+      "start": 127.2,
+      "end": 134.58
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Fermi’s Paradox states that there are millions of planets in the universe.",
+      "zh": "费米悖论指出，宇宙中有数百万颗行星。",
+      "start": 136.22,
+      "end": 140.94
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "If conditions on Earth are not special, some of these planets must be enough like earth to support life.",
+      "zh": "如果地球上的条件并不特殊，其中一些行星一定与地球足够相似，能够支持生命。",
+      "start": 141.88,
+      "end": 150.76
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Some of this life could even be intelligent.",
+      "zh": "其中一些生命甚至可能有智慧。",
+      "start": 150.76,
+      "end": 155.12
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But we have not communicated with any other life forms – yet.",
+      "zh": "但我们还没有与任何其他生命形式交流过——至少目前还没有。",
+      "start": 155.98,
+      "end": 161.7
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "People from other planets show up as characters in popular culture.",
+      "zh": "来自其他星球的人作为角色出现在流行文化中。",
+      "start": 163.66,
+      "end": 168.76
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Some of these beings are very different from us.",
+      "zh": "其中一些生物与我们非常不同。",
+      "start": 169.82,
+      "end": 173.08
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "One of the most popular has gray skin and large, black eyes.",
+      "zh": "最受欢迎的形象之一有着灰色皮肤和大大的黑眼睛。",
+      "start": 173.74,
+      "end": 179.54
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But other, more human aliens exist as well.",
+      "zh": "但也有其他更像人类的外星人存在。",
+      "start": 180.4,
+      "end": 184.76
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Superman, one of the most popular heroes from American comic books, is an alien.",
+      "zh": "Superman 是美国漫画中最受欢迎的英雄之一，他就是一个外星人。",
+      "start": 185.98,
+      "end": 191.88
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "His powers come from the fact that he is from a different planet.",
+      "zh": "他的超能力来自他来自另一颗行星这一事实。",
+      "start": 192.9,
+      "end": 197.46
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But evidence of alien life is surprisingly rare.",
+      "zh": "但外星生命的证据却出奇地少。",
+      "start": 198.96,
+      "end": 203.58
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Part of this is because experts have limited resources.",
+      "zh": "部分原因是专家们的资源有限。",
+      "start": 203.58,
+      "end": 209.46
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Space travel costs a lot of money.",
+      "zh": "太空旅行要花很多钱。",
+      "start": 210.84,
+      "end": 213.44
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Scientists have developed long-range devices called space probes.",
+      "zh": "科学家们开发了叫做太空探测器的远程设备。",
+      "start": 214.56,
+      "end": 220.8
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Hundreds of these probes have visited other planets in space.",
+      "zh": "数百个这样的探测器已经访问过太空中的其他行星。",
+      "start": 221.82,
+      "end": 227.32
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But what they can do is limited.",
+      "zh": "但它们能做的事情有限。",
+      "start": 228.48,
+      "end": 232.06
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Many of these probes are too far away from earth to control them effectively.",
+      "zh": "许多探测器离地球太远，无法有效地控制它们。",
+      "start": 232.06,
+      "end": 240.44
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "It takes days to send signals between them and their controllers.",
+      "zh": "在它们和控制者之间发送信号需要好几天。",
+      "start": 241.48,
+      "end": 247.1
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The planets we have searched for are all empty.",
+      "zh": "我们搜索过的行星都是空的。",
+      "start": 248.7,
+      "end": 251.96
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Mars is one of the closest planets to Earth.",
+      "zh": "火星是离地球最近的行星之一。",
+      "start": 253.36,
+      "end": 256.18
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "It has some parts that suggest it could support life.",
+      "zh": "它有一些部分表明它可能支持生命。",
+      "start": 256.48,
+      "end": 260.6
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Mars has water frozen under its surface.",
+      "zh": "火星表面之下有冻结的水。",
+      "start": 260.6,
+      "end": 264.84
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "It is close enough to the sun that it may once have been warm enough.",
+      "zh": "它离太阳足够近，过去可能曾经足够温暖。",
+      "start": 265.96,
+      "end": 270.66
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Experts believe there may have been a change in the planet’s atmosphere.",
+      "zh": "专家们认为，这颗行星的大气层可能发生过变化。",
+      "start": 271.9,
+      "end": 276.14
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "This combination of gases around the planet is what keeps heat from the sun within.",
+      "zh": "行星周围这层气体混合物把太阳的热量留在了里面。",
+      "start": 277.42,
+      "end": 282.8
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "If Mars had a better atmosphere, it could have supported life.",
+      "zh": "如果火星有更好的大气层，它本可以支持生命。",
+      "start": 283.66,
+      "end": 288.28
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Some experts have even found evidence of life on Mars.",
+      "zh": "一些专家甚至找到了火星上存在生命的证据。",
+      "start": 288.28,
+      "end": 295.06
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Imre Friedmann is a scientist with the National Aeronautics and Space Administration, or NASA.",
+      "zh": "Imre Friedmann 是美国国家航空航天局，也就是 NASA 的一位科学家。",
+      "start": 297.4,
+      "end": 305.0
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "In 2021 he and his team found minerals inside a Martian rock.",
+      "zh": "2021 年，他和他的团队在一块火星岩石内部发现了矿物质。",
+      "start": 305.58,
+      "end": 314.08
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The minerals were organized in a way that should not be possible outside of a living thing.",
+      "zh": "这些矿物质的排列方式，在生物体外本不应该可能出现。",
+      "start": 314.08,
+      "end": 323.38
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Friedmann believes they were once part of a bacterium, one of the smallest forms of life.",
+      "zh": "Friedmann 相信它们曾经是细菌的一部分，细菌是最小的生命形式之一。",
+      "start": 324.66,
+      "end": 332.58
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "He said:",
+      "zh": "他说：",
+      "start": 333.26,
+      "end": 334.08
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“Until now, studying alien life has been like trying to connect two points using only one point of information.",
+      "zh": "“直到现在，研究外星生命就像只用一个信息点来连接两个点。",
+      "start": 335.08,
+      "end": 346.72
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "That one point is life on Earth.",
+      "zh": "那一个点就是地球上的生命。",
+      "start": 347.98,
+      "end": 351.66
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Now we have two points to connect.”",
+      "zh": "现在我们有两个点可以连接了。”",
+      "start": 352.5,
+      "end": 356.26
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Unfortunately, if these bacteria did exist, they are long since gone.",
+      "zh": "不幸的是，如果这些细菌确实存在过，它们也早已消失了。",
+      "start": 359.46,
+      "end": 365.24
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Today, experts believe that there could be life below Mars’ surface.",
+      "zh": "今天，专家们认为火星表面之下可能有生命。",
+      "start": 365.24,
+      "end": 371.88
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But if this is true, life is simple, like our bacteria.",
+      "zh": "但如果这是真的，这种生命很简单，就像我们的细菌一样。",
+      "start": 372.84,
+      "end": 378.06
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "It is very different than something like human culture.",
+      "zh": "它与人类文化之类的东西非常不同。",
+      "start": 379.08,
+      "end": 382.7
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Other scientists believe they have found evidence of",
+      "zh": "其他科学家相信他们已经找到了证据，证明存在",
+      "start": 385.71,
+      "end": 390.01
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Earth-like planets outside of our part of space.",
+      "zh": "我们这片太空之外的类地行星。",
+      "start": 390.85,
+      "end": 394.47
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "K2-18b is a planet in the Milky Way Galaxy.",
+      "zh": "K2-18b 是银河系中的一颗行星。",
+      "start": 396.31,
+      "end": 400.75
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "In 2025 experts announced they had identified something interesting in the planet’s atmosphere, a gas called dimethyl sulfide, or DMS.",
+      "zh": "2025 年，专家们宣布，他们在这颗行星的大气层中发现了一种有趣的气体，叫做二甲基硫醚，也就是 DMS。",
+      "start": 401.89,
+      "end": 418.91
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Normally, this chemical only comes from living things.",
+      "zh": "通常，这种化学物质只来自生物。",
+      "start": 419.91,
+      "end": 425.01
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "It goes away quickly.",
+      "zh": "它很快就会消失。",
+      "start": 425.79,
+      "end": 427.59
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "This meant that something was creating a chemical.",
+      "zh": "这意味着有什么东西正在产生这种化学物质。",
+      "start": 428.85,
+      "end": 432.07
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Could this mean life?",
+      "zh": "这可能意味着有生命吗？",
+      "start": 433.03,
+      "end": 434.75
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Many experts remain suspicious.",
+      "zh": "许多专家仍然表示怀疑。",
+      "start": 436.07,
+      "end": 438.65
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Caroline Piaulet-Ghorayeb is a researcher at the University of Chicago.",
+      "zh": "Caroline Piaulet-Ghorayeb 是芝加哥大学的一位研究人员。",
+      "start": 440.13,
+      "end": 445.37
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She explained to space.",
+      "zh": "她向 space.",
+      "start": 445.37,
+      "end": 448.07
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "com that the information discovered about K2 may be different than was first expected.",
+      "zh": "com 解释说，关于 K2 发现的信息可能与最初预期的不同。",
+      "start": 448.07,
+      "end": 456.05
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Experts eager to find life finished their research too early.",
+      "zh": "急于寻找生命的专家们太早结束了他们的研究。",
+      "start": 457.27,
+      "end": 462.41
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She said:",
+      "zh": "她说：",
+      "start": 463.13,
+      "end": 464.37
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“Different information methods always give somewhat different results.",
+      "zh": "“不同的信息方法总是会给出多少有些不同的结果。",
+      "start": 464.37,
+      "end": 471.55
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "It is important to try many methods to see how well the results hold up.",
+      "zh": "尝试许多方法、看看结果有多可靠，这很重要。",
+      "start": 472.79,
+      "end": 482.11
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "We never saw more than small bits of DMS.",
+      "zh": "我们从来没有看到超过一小点 DMS。",
+      "start": 482.23,
+      "end": 488.27
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "Even this small amount was not present in all our data.”",
+      "zh": "即使是这少量 DMS，也没有出现在我们所有的数据中。”",
+      "start": 488.27,
+      "end": 494.77
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Other planets like K2 are out there.",
+      "zh": "像 K2 这样的其他行星就在那里。",
+      "start": 495.83,
+      "end": 499.41
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But experts have yet to get enough information to prove that life exists there.",
+      "zh": "但专家们还没有得到足够的信息来证明那里存在生命。",
+      "start": 499.77,
+      "end": 507.19
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Nothing like human life has been found.",
+      "zh": "还没有发现任何像人类一样的生命。",
+      "start": 507.71,
+      "end": 511.47
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "So, as Fermi asked, “Where is everybody?”",
+      "zh": "那么，正如 Fermi 问的：“大家都在哪里呢？”",
+      "start": 515.3,
+      "end": 519.78
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "There are many different explanations.",
+      "zh": "有许多不同的解释。",
+      "start": 519.78,
+      "end": 523.38
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "One of the most interesting explanations is that the universe is simply too big.",
+      "zh": "最有趣的解释之一是，宇宙实在太大了。",
+      "start": 524.42,
+      "end": 530.46
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "If there is complex alien life, it may not be able to reach us.",
+      "zh": "如果有复杂的外星生命，它可能无法到达我们这里。",
+      "start": 531.0,
+      "end": 536.06
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Or other life may be so different that we cannot understand it.",
+      "zh": "或者，其他生命可能与我们太不同，以至于我们无法理解它。",
+      "start": 536.8,
+      "end": 542.08
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Human-level intelligence may be extremely rare.",
+      "zh": "人类水平的智慧可能极其罕见。",
+      "start": 543.58,
+      "end": 546.88
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Or alien life forms may be so intelligent that they do not care about humans.",
+      "zh": "或者外星生命形式可能太聪明了，根本不在乎人类。",
+      "start": 546.88,
+      "end": 553.94
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "We might not be thinking enough like them.",
+      "zh": "我们可能还没有足够地像他们那样思考。",
+      "start": 555.16,
+      "end": 557.86
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Stephen Jay Gould was an American scientist.",
+      "zh": "Stephen Jay Gould 是一位美国科学家。",
+      "start": 559.44,
+      "end": 561.8
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "He once wrote:",
+      "zh": "他曾经写道：",
+      "start": 562.76,
+      "end": 564.1
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "“I have enough trouble thinking about the plans and reactions of the people closest to me.",
+      "zh": "“思考我最亲近的人的计划和反应，就已经够让我头疼了。",
+      "start": 564.78,
+      "end": 574.24
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "I am usually amazed by the thoughts and achievements of humans in different cultures.",
+      "zh": "不同文化中人类的思想和成就通常让我惊叹。",
+      "start": 574.24,
+      "end": 582.5
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "I will never be sure what some alien form of intelligence might do.”",
+      "zh": "我永远无法确定某种外星智慧生命可能会做什么。”",
+      "start": 584.44,
+      "end": 592.88
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "There are many different reasons we have yet to find the answer to these questions.",
+      "zh": "我们还没有找到这些问题的答案，这有很多不同的原因。",
+      "start": 594.06,
+      "end": 600.08
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Maybe we simply have not looked long enough.",
+      "zh": "也许我们只是还没有寻找足够长的时间。",
+      "start": 600.08,
+      "end": 605.02
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Maybe it is only a matter of time before we find creatures like us.",
+      "zh": "也许只是时间问题，我们终将找到像我们一样的生物。",
+      "start": 606.54,
+      "end": 612.98
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But it is also possible that there is no one out there.",
+      "zh": "但也有可能，外面根本没有人。",
+      "start": 613.94,
+      "end": 621.06
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "And we are truly alone.",
+      "zh": "我们真的孤单一人。",
+      "start": 621.06,
+      "end": 623.36
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "If life on Earth is the only life out there, what does that mean for us?",
+      "zh": "如果地球上的生命是外面唯一的生命，这对我们意味着什么？",
+      "start": 624.72,
+      "end": 630.46
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Why is this planet special?",
+      "zh": "为什么这颗行星如此特别？",
+      "start": 631.62,
+      "end": 633.36
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "What does this mean about our role in protecting it?",
+      "zh": "这对我们保护它的责任意味着什么？",
+      "start": 634.4,
+      "end": 638.4
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Whatever the answer to the Fermi Paradox, it has great importance for the future of humanity.",
+      "zh": "无论费米悖论的答案是什么，它对人类的未来都非常重要。",
+      "start": 638.86,
+      "end": 646.62
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "It may not matter to us today.",
+      "zh": "它今天可能对我们不重要。",
+      "start": 647.78,
+      "end": 650.68
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "But the question of whether there is intelligent life in the universe may one day change everything.",
+      "zh": "但宇宙中是否存在智慧生命这个问题，有一天可能会改变一切。",
+      "start": 651.76,
+      "end": 660.34
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Do you think there is other intelligent life in the universe?",
+      "zh": "你认为宇宙中还有其他智慧生命吗？",
+      "start": 663.86,
+      "end": 667.46
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Do you think there is not?",
+      "zh": "你认为没有吗？",
+      "start": 668.5,
+      "end": 670.24
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Which would be more surprising?",
+      "zh": "哪一种会更令人惊讶？",
+      "start": 670.94,
+      "end": 672.52
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站 www. 上留言。",
+      "start": 673.54,
+      "end": 677.48
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "spotlightenlighs.",
+      "zh": "spotlightenlighs.",
+      "start": 677.48,
+      "end": 679.6
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "com.",
+      "zh": "com。",
+      "start": 679.6,
+      "end": 680.38
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get our programs delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，把节目直接发送到你的安卓或苹果设备上。",
+      "start": 681.24,
+      "end": 697.62
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The writer of this program was Dan Christmann.",
+      "zh": "本节目的作者是 Dan Christmann。",
+      "start": 698.64,
+      "end": 701.32
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 702.68,
+      "end": 705.26
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 706.2,
+      "end": 712.38
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "All quotes were adapted for this program and voiced by Spotlight.",
+      "zh": "所有引言都为本节目做了改编，并由 Spotlight 配音。",
+      "start": 712.38,
+      "end": 718.36
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "No AI or artificial intelligence was used in this program.",
+      "zh": "本节目没有使用人工智能。",
+      "start": 719.34,
+      "end": 725.42
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "Spotlight programs are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人为真人编写、配音和制作，无论他们住在世界哪个地方。",
+      "start": 726.76,
+      "end": 738.38
+    },
+    {
+      "speaker": "Gillian Woodward",
+      "en": "This program is called, “The Fermi Paradox.”",
+      "zh": "本节目名为《费米悖论》。",
+      "start": 738.38,
+      "end": 743.5
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "We hope you can join us again for the next Spotlight program.",
+      "zh": "我们希望你能再次加入我们的下一期 Spotlight 节目。",
+      "start": 744.6,
+      "end": 748.08
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 748.76,
+      "end": 749.0
+    }
+  ],
+  "duration": 760.42
+}

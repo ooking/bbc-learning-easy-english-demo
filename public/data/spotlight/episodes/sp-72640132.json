@@ -1,0 +1,868 @@
+{
+  "id": "sp-72640132",
+  "pid": "72640132",
+  "title": "Steel Pan: Music From the Caribbean",
+  "date": "2026-06-22",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/72640132/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/international-un-days/steel-pan-music-from-the-caribbean/",
+  "vocab": [
+    {
+      "definition": "a thing used to make music",
+      "term": "instrument",
+      "zh": "乐器"
+    },
+    {
+      "definition": "a person owned by another person and forced to work",
+      "term": "slave",
+      "zh": "奴隶"
+    },
+    {
+      "definition": "to officially say something is not allowed",
+      "term": "ban",
+      "zh": "禁止"
+    },
+    {
+      "definition": "a musical instrument you hit to make sounds",
+      "term": "drum",
+      "zh": "鼓"
+    },
+    {
+      "definition": "a box or can used to hold things",
+      "term": "container",
+      "zh": "容器"
+    },
+    {
+      "definition": "free from control by another country",
+      "term": "independent",
+      "zh": "独立的"
+    },
+    {
+      "definition": "a happy event or party for something special",
+      "term": "celebration",
+      "zh": "庆祝活动"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Adam Navis",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.54,
+      "end": 3.8
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "I’m Adam Navis.",
+      "zh": "我是 Adam Navis。",
+      "start": 3.8,
+      "end": 11.8
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "And I’m Katy Blake.",
+      "zh": "我是 Katy Blake。",
+      "start": 12.9,
+      "end": 13.2
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 32.82,
+      "end": 43.08
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们住在世界哪个地方，都更容易听懂。",
+      "start": 44.2,
+      "end": 49.64
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "In the past 100 years people have invented only one popular musical instrument that does not use electricity.",
+      "zh": "在过去 100 年里，人们只发明了一种不用电的流行乐器。",
+      "start": 54.86,
+      "end": 63.88
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Do you know what it is?",
+      "zh": "你知道它是什么吗？",
+      "start": 64.62,
+      "end": 66.2
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "It sounds like this.",
+      "zh": "它听起来是这样的。",
+      "start": 66.8,
+      "end": 68.76
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Have you heard music like this before?",
+      "zh": "你以前听过这样的音乐吗？",
+      "start": 72.46,
+      "end": 75.04
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "It is called a steel pan.",
+      "zh": "它叫做钢鼓（steel pan）。",
+      "start": 75.64,
+      "end": 77.28
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "There are hundreds of different groups playing steel pan music.",
+      "zh": "有几百个不同的乐团演奏钢鼓音乐。",
+      "start": 78.04,
+      "end": 81.78
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "It is played for presidents and for kings.",
+      "zh": "它为总统和国王演奏。",
+      "start": 82.46,
+      "end": 85.12
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "It is played in famous music centres.",
+      "zh": "它在著名的音乐中心演奏。",
+      "start": 85.68,
+      "end": 87.7
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "But steel pan music is connected most closely to one place: the island countries of Trinidad and Tobago.",
+      "zh": "但钢鼓音乐与一个地方联系最紧密：岛国特立尼达和多巴哥。",
+      "start": 89.06,
+      "end": 97.9
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Today’s Spotlight is on steel pan music.",
+      "zh": "今天的 Spotlight 讲的是钢鼓音乐。",
+      "start": 100.1,
+      "end": 102.3
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The history of Trinidad and Tobago is full of struggle.",
+      "zh": "特立尼达和多巴哥的历史充满了斗争。",
+      "start": 105.74,
+      "end": 109.54
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Over the years, many countries have occupied Trinidad and Tobago.",
+      "zh": "多年来，许多国家占领过特立尼达和多巴哥。",
+      "start": 110.14,
+      "end": 115.08
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "At different times, Spain, The Netherlands, France, and Britain have each controlled these islands.",
+      "zh": "在不同时期，西班牙、荷兰、法国和英国都曾控制过这些岛屿。",
+      "start": 115.74,
+      "end": 122.5
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "People also came to the islands to escape from trouble or trial in their home country.",
+      "zh": "人们也来到岛上，逃避家乡的麻烦或磨难。",
+      "start": 123.14,
+      "end": 129.08
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "While many people came because they wanted to, many did not.",
+      "zh": "虽然许多人是自愿来的，但也有许多人不是。",
+      "start": 129.88,
+      "end": 134.2
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "The French brought African people to the island as slaves.",
+      "zh": "法国人把非洲人作为奴隶带到岛上。",
+      "start": 134.72,
+      "end": 138.66
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Soon there were more enslaved people than free people.",
+      "zh": "很快，被奴役的人就比自由人还多了。",
+      "start": 139.38,
+      "end": 142.98
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Around the year 1800 there were about 17,000 people on the islands.",
+      "zh": "大约在 1800 年，岛上约有 17,000 人。",
+      "start": 143.76,
+      "end": 149.14
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Ten thousand of these people were enslaved.",
+      "zh": "其中一万人是被奴役的人。",
+      "start": 150.54,
+      "end": 152.66
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Several years later, Britain took control of the islands and banned the slave trade.",
+      "zh": "几年后，英国控制了这些岛屿，并禁止了奴隶贸易。",
+      "start": 153.82,
+      "end": 159.96
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The French did not only bring slaves to the islands.",
+      "zh": "法国人不只把奴隶带到岛上。",
+      "start": 161.28,
+      "end": 165.12
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "They also brought the tradition of Carnival.",
+      "zh": "他们还带来了狂欢节的传统。",
+      "start": 165.58,
+      "end": 167.16
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Carnival is also called Mardi Gras.",
+      "zh": "狂欢节也叫 Mardi Gras（忏悔星期二）。",
+      "start": 169.08,
+      "end": 170.8
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "It is a celebration before the Christian season of Lent.",
+      "zh": "这是基督教大斋期之前的庆祝活动。",
+      "start": 171.48,
+      "end": 174.88
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "As they did in Paris, French people marched through the streets singing, dancing, and playing music.",
+      "zh": "就像在巴黎一样，法国人在街道上游行，唱歌、跳舞、演奏音乐。",
+      "start": 175.44,
+      "end": 182.4
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The former slaves joined the parade too.",
+      "zh": "以前的奴隶也加入了游行。",
+      "start": 183.12,
+      "end": 185.96
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "They brought their own drums and began adding their own beats to the celebration.",
+      "zh": "他们带来了自己的鼓，开始在庆祝活动中加入自己的节拍。",
+      "start": 186.4,
+      "end": 192.34
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "People usually make drums by stretching animal skin over an open container.",
+      "zh": "人们通常把兽皮绷在敞口容器上做鼓。",
+      "start": 194.99,
+      "end": 200.33
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "On the islands, people used these drums to communicate across great distances.",
+      "zh": "在岛上，人们用这些鼓远距离交流。",
+      "start": 201.25,
+      "end": 206.19
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Although the British ruler had banned the slave trade, the British would not give up control of the islands.",
+      "zh": "虽然英国统治者禁止了奴隶贸易，但英国人不愿放弃对岛屿的控制。",
+      "start": 207.21,
+      "end": 213.11
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "And they were afraid the people would use the drums to send secret messages of revolt.",
+      "zh": "他们害怕人们用鼓发送反抗的秘密消息。",
+      "start": 213.71,
+      "end": 219.63
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "So, in 1883, Carnival was celebrated but the government banned the drums.",
+      "zh": "所以，在 1883 年，人们庆祝了狂欢节，但政府禁止了鼓。",
+      "start": 219.63,
+      "end": 227.59
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Many people did not want to give up their drums.",
+      "zh": "许多人不愿放弃他们的鼓。",
+      "start": 228.75,
+      "end": 232.01
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The enslaved people had lost many things – their families, their own languages, and their religion.",
+      "zh": "被奴役的人失去了许多东西——他们的家人、自己的语言和宗教。",
+      "start": 232.63,
+      "end": 240.19
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Music was one connection to the past.",
+      "zh": "音乐是与过去的一种联系。",
+      "start": 241.01,
+      "end": 244.45
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "And drumming gave them a way to express their emotions without words.",
+      "zh": "打鼓让他们能不用语言表达情感。",
+      "start": 244.45,
+      "end": 250.43
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Also, they missed out on taking part in celebrating Carnival.",
+      "zh": "此外，他们也错过了参加狂欢节庆祝的机会。",
+      "start": 250.95,
+      "end": 254.95
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "So people found a way to keep drumming.",
+      "zh": "所以人们找到了一种继续打鼓的方法。",
+      "start": 257.41,
+      "end": 260.19
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Every time the government banned one kind of drum, the people found a new one.",
+      "zh": "每当政府禁止一种鼓，人们就找到一种新的。",
+      "start": 260.85,
+      "end": 265.71
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "For example, people started to use bamboo.",
+      "zh": "例如，人们开始使用竹子。",
+      "start": 266.19,
+      "end": 269.19
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "This plant grows in a large tube shape.",
+      "zh": "这种植物长成大管子的形状。",
+      "start": 270.07,
+      "end": 272.91
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "The people would cut different sizes of bamboo and strike them together or hit them on the ground.",
+      "zh": "人们把竹子切成不同大小，互相敲击或敲在地上。",
+      "start": 273.53,
+      "end": 280.17
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "This was called Tamboo Bamboo.",
+      "zh": "这叫做 Tamboo Bamboo（竹筒乐）。",
+      "start": 281.11,
+      "end": 283.81
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The Tamboo-Bamboo groups soon became large.",
+      "zh": "Tamboo Bamboo 乐团很快变得很大。",
+      "start": 285.11,
+      "end": 288.71
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "They even began to fight over who was the best.",
+      "zh": "他们甚至开始争谁是最好的。",
+      "start": 289.17,
+      "end": 292.89
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Some even made their instruments into sharp pointed weapons.",
+      "zh": "有些人甚至把乐器做成尖锐的武器。",
+      "start": 293.45,
+      "end": 298.11
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Also, many people were harvesting bamboo illegally.",
+      "zh": "此外，许多人非法砍伐竹子。",
+      "start": 298.87,
+      "end": 302.49
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "So in 1934 the British government banned Tamboo-Bamboo instruments.",
+      "zh": "所以在 1934 年，英国政府禁止了 Tamboo Bamboo 乐器。",
+      "start": 303.35,
+      "end": 310.25
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "This did not stop people from inventing more new drums.",
+      "zh": "这并没有阻止人们发明更多新鼓。",
+      "start": 311.95,
+      "end": 316.05
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "In 1936, a music group brought new steel drums to Carnival.",
+      "zh": "1936 年，一个音乐团体把新的钢鼓带到了狂欢节。",
+      "start": 316.81,
+      "end": 322.35
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "This was the beginning of steel pan.",
+      "zh": "这就是钢鼓的开始。",
+      "start": 323.63,
+      "end": 326.61
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "People made these first steel pans from bread containers, paint containers, or waste containers.",
+      "zh": "人们用面包容器、油漆容器或垃圾容器制作了最早的钢鼓。",
+      "start": 327.47,
+      "end": 333.29
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "They were so popular that soon the young people of Trinidad were stealing every waste container they could find.",
+      "zh": "它们太受欢迎了，以至于特立尼达的年轻人很快开始偷他们能找到的每一个垃圾容器。",
+      "start": 333.89,
+      "end": 341.01
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Young people even took locked waste containers!",
+      "zh": "年轻人甚至拿走了锁着的垃圾容器！",
+      "start": 341.71,
+      "end": 345.25
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Sterling Betancourt grew up in Trinidad and Tobago.",
+      "zh": "Sterling Betancourt 在特立尼达和多巴哥长大。",
+      "start": 347.37,
+      "end": 349.57
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "He told the BBC how people invented the steel pan.",
+      "zh": "他告诉 BBC 人们是如何发明钢鼓的。",
+      "start": 350.53,
+      "end": 354.69
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "It was never a plan.",
+      "zh": "这从来不是一个计划。",
+      "start": 355.43,
+      "end": 357.07
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "He says:",
+      "zh": "他说：",
+      "start": 357.59,
+      "end": 358.55
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“It was a very slow process.",
+      "zh": "“这是一个非常缓慢的过程。",
+      "start": 359.15,
+      "end": 361.55
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Everyone got together and invented the steel pan by using pots and pans and testing them out.",
+      "zh": "大家聚在一起，用锅碗瓢盆试着发明了钢鼓。",
+      "start": 362.27,
+      "end": 370.25
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "The sound and the notes came.",
+      "zh": "声音和音符就这样出现了。",
+      "start": 370.83,
+      "end": 372.91
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "But we did not think about it — we just did it.”",
+      "zh": "但我们没有去想它——我们只是做了。”",
+      "start": 373.51,
+      "end": 378.33
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "They made steel pans by shaping the bottom of the containers with heavy tools.",
+      "zh": "他们用重工具把容器底部敲成形状来制作钢鼓。",
+      "start": 378.71,
+      "end": 384.07
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "They shaped different thicknesses on different parts.",
+      "zh": "他们在不同部位敲出不同的厚度。",
+      "start": 384.61,
+      "end": 388.07
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "This created many notes on a single pan.",
+      "zh": "这在一个钢鼓上创造了许多音符。",
+      "start": 388.53,
+      "end": 391.95
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The steel pan was now able to play whole songs!",
+      "zh": "钢鼓现在能演奏完整的歌曲了！",
+      "start": 392.59,
+      "end": 395.63
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "It was still a drum, but a new kind of drum.",
+      "zh": "它仍然是鼓，但是一种新鼓。",
+      "start": 396.27,
+      "end": 400.47
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "During World War Two the music of steel pan became popular with American soldiers.",
+      "zh": "第二次世界大战期间，钢鼓音乐在美国士兵中流行起来。",
+      "start": 403.25,
+      "end": 409.03
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "They were living at a navy base in Trinidad.",
+      "zh": "他们住在特立尼达的一个海军基地。",
+      "start": 409.85,
+      "end": 412.39
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "The navy base also brought a new resource for making steel pan instruments: oil containers!",
+      "zh": "海军基地还带来了一种制作钢鼓乐器的新资源：油桶！",
+      "start": 413.39,
+      "end": 420.85
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The navy ships needed oil.",
+      "zh": "海军舰船需要油。",
+      "start": 421.81,
+      "end": 423.91
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The oil came in large 208-liter containers.",
+      "zh": "油装在 208 升的大容器里。",
+      "start": 424.41,
+      "end": 428.71
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "When the containers were empty, they were perfect for making steel pans.",
+      "zh": "容器空了以后，正好适合做钢鼓。",
+      "start": 429.51,
+      "end": 434.13
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The oil containers were thick metal and lasted much longer than other materials.",
+      "zh": "油桶是厚金属，比其他材料耐用得多。",
+      "start": 434.81,
+      "end": 439.95
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "After World War Two began the most popular time for steel pan music.",
+      "zh": "第二次世界大战之后，钢鼓音乐迎来了最流行的时期。",
+      "start": 443.44,
+      "end": 448.28
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Music groups set up steel pan music celebrations.",
+      "zh": "音乐团体举办钢鼓音乐庆祝活动。",
+      "start": 449.02,
+      "end": 452.14
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Different steel pan groups would gather and compete against each other.",
+      "zh": "不同的钢鼓乐团聚在一起互相比赛。",
+      "start": 453.26,
+      "end": 456.6
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "As Trinidad and Tobago became more independent, steel pan became a more respected kind of music.",
+      "zh": "随着特立尼达和多巴哥变得更加独立，钢鼓成为了一种更受尊重的音乐。",
+      "start": 457.36,
+      "end": 464.92
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "In 1962, Trinidad and Tobago became an independent nation.",
+      "zh": "1962 年，特立尼达和多巴哥成为独立国家。",
+      "start": 465.58,
+      "end": 471.26
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Steel pan music was played at the national celebration.",
+      "zh": "全国庆祝活动上演奏了钢鼓音乐。",
+      "start": 471.86,
+      "end": 475.1
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "This was an important event for steel pan as well as for Trinidad and Tobago.",
+      "zh": "这对钢鼓和特立尼达和多巴哥来说都是重要事件。",
+      "start": 475.96,
+      "end": 481.4
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "This music was once banned street music.",
+      "zh": "这种音乐曾经是被禁止的街头音乐。",
+      "start": 482.08,
+      "end": 484.94
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "But now it had risen into a respected music form.",
+      "zh": "但现在它上升为一种受尊重的音乐形式。",
+      "start": 484.94,
+      "end": 489.82
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "It was part of Trinidad and Tobago’s national character.",
+      "zh": "它是特立尼达和多巴哥民族性格的一部分。",
+      "start": 490.46,
+      "end": 494.78
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Today, steel pan music has travelled around the world.",
+      "zh": "今天，钢鼓音乐已经传遍世界。",
+      "start": 497.88,
+      "end": 501.8
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Now people outside Trinidad and Tobago play it too.",
+      "zh": "现在特立尼达和多巴哥以外的人也演奏它。",
+      "start": 502.26,
+      "end": 506.56
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "There are more than 800 steel pan groups in the world.",
+      "zh": "世界上共有 800 多个钢鼓乐团。",
+      "start": 507.22,
+      "end": 511.38
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Three hundred are in Britain.",
+      "zh": "其中 300 个在英国。",
+      "start": 512.78,
+      "end": 513.58
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "There are 240 in the United States.",
+      "zh": "美国有 240 个。",
+      "start": 514.0,
+      "end": 517.34
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "In Switzerland, there are 130 groups and 70 percent of Swiss pan players are women.",
+      "zh": "瑞士有 130 个乐团，70% 的瑞士钢鼓演奏者是女性。",
+      "start": 517.98,
+      "end": 526.8
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Even while it is popular around the world, steel pan music is still closely linked with the culture of Trinidad and Tobago.",
+      "zh": "即使它在世界各地流行，钢鼓音乐仍与特立尼达和多巴哥的文化紧密相连。",
+      "start": 527.9,
+      "end": 536.98
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "Steel pan was the music of the poor, of the oppressed, and of former slaves.",
+      "zh": "钢鼓是穷人、被压迫者和前奴隶的音乐。",
+      "start": 537.62,
+      "end": 543.14
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "But like the people of Trinidad and Tobago, steel pan music rose up and demanded to be heard.",
+      "zh": "但就像特立尼达和多巴哥的人民一样，钢鼓音乐站了起来，要求被听见。",
+      "start": 543.76,
+      "end": 551.44
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Do you enjoy steel pan music?",
+      "zh": "你喜欢钢鼓音乐吗？",
+      "start": 554.57,
+      "end": 556.93
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Is there a music in your culture that has a special meaning?",
+      "zh": "你的文化中有一种有特殊意义的音乐吗？",
+      "start": 557.55,
+      "end": 561.75
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Tell us what you think.",
+      "zh": "告诉我们你的想法。",
+      "start": 562.47,
+      "end": 564.09
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "You can leave a comment on our website.",
+      "zh": "你可以在我们的网站上留言。",
+      "start": 564.73,
+      "end": 566.79
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Or email us at radio@radioenglish.",
+      "zh": "或发邮件给我们：radio@radioenglish.",
+      "start": 566.79,
+      "end": 568.99
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "net.",
+      "zh": "net。",
+      "start": 568.99,
+      "end": 576.99
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "You can also comment on Facebook at Facebook.",
+      "zh": "你也可以在 Facebook 上留言：Facebook.",
+      "start": 576.99,
+      "end": 577.59
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "com/spotlightradio.",
+      "zh": "com/spotlightradio。",
+      "start": 577.59,
+      "end": 577.99
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The writer of this program was Adam Navis.",
+      "zh": "本期节目的作者是 Adam Navis。",
+      "start": 577.59,
+      "end": 582.13
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 582.95,
+      "end": 584.59
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 585.21,
+      "end": 589.29
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "All quotes were adapted for this program and voiced by Spotlight.",
+      "zh": "所有引言都为本期节目改编，并由 Spotlight 配音。",
+      "start": 589.29,
+      "end": 594.17
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "You can listen to this program again, and read it, on the internet at www.",
+      "zh": "你可以在网上再次收听和阅读本期节目，网址是 www.",
+      "start": 594.77,
+      "end": 599.71
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "radioenglish.",
+      "zh": "radioenglish.",
+      "start": 599.71,
+      "end": 601.61
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "net.",
+      "zh": "net。",
+      "start": 601.61,
+      "end": 602.69
+    },
+    {
+      "speaker": "Adam Navis",
+      "en": "This program is called, ‘Steel Pan: Music From the Caribbean’.",
+      "zh": "本期节目叫做《钢鼓：来自加勒比的音乐》。",
+      "start": 603.27,
+      "end": 607.75
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Visit our website to download our free official app for Android and Apple devices.",
+      "zh": "访问我们的网站，下载我们为 Android 和 Apple 设备提供的免费官方应用。",
+      "start": 608.87,
+      "end": 615.25
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "We hope you can join us again for the next Spotlight program.",
+      "zh": "希望你能再次加入我们的下一期 Spotlight 节目。",
+      "start": 616.81,
+      "end": 621.49
+    },
+    {
+      "speaker": "Katy Blake",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 622.67,
+      "end": 630.67
+    }
+  ],
+  "duration": 706.53
+}

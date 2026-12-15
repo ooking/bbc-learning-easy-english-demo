@@ -1,0 +1,845 @@
+{
+  "id": "sp-75266810",
+  "pid": "75266810",
+  "title": "The Story of Superman",
+  "date": "2026-09-21",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/75266810/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/film-television/the-story-of-superman/",
+  "vocab": [
+    {
+      "term": "hero",
+      "definition": "a person who does brave, good things",
+      "zh": "英雄"
+    },
+    {
+      "term": "protect",
+      "definition": "to keep someone safe from harm",
+      "zh": "保护"
+    },
+    {
+      "term": "evil",
+      "definition": "very bad; the opposite of good",
+      "zh": "邪恶"
+    },
+    {
+      "term": "comic book",
+      "definition": "a book with pictures that tells a story",
+      "zh": "漫画书"
+    },
+    {
+      "term": "power",
+      "definition": "a special ability or strength",
+      "zh": "力量；超能力"
+    },
+    {
+      "term": "creator",
+      "definition": "a person who makes something new",
+      "zh": "创造者"
+    },
+    {
+      "term": "symbol",
+      "definition": "something that stands for an idea",
+      "zh": "象征"
+    },
+    {
+      "term": "poverty",
+      "definition": "being very poor",
+      "zh": "贫困"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 64.19,
+      "end": 65.57
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "I’m Alice Irizarry.",
+      "zh": "我是 Alice Irizarry。",
+      "start": 67.05,
+      "end": 67.77
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "And I’m Colin Lowther.",
+      "zh": "我是 Colin Lowther。",
+      "start": 69.41,
+      "end": 71.27
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 72.83,
+      "end": 78.11
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们住在世界哪里，这种方式都更容易让人理解。",
+      "start": 79.33,
+      "end": 87.03
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The boy was born on a dying planet.",
+      "zh": "这个男孩出生在一个垂死的星球上。",
+      "start": 91.96,
+      "end": 96.86
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "To protect him, his father sent him in a small ship across the stars.",
+      "zh": "为了保护他，他的父亲把他放在一艘小飞船里，送他穿越星辰。",
+      "start": 97.8,
+      "end": 106.18
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Landing on a small farm in Kansas, the boy is raised by two childless farmers.",
+      "zh": "降落在堪萨斯州的一个小农场后，这个男孩被两个没有孩子的农民抚养长大。",
+      "start": 107.46,
+      "end": 116.92
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "As he grows, he discovers that he is different from others.",
+      "zh": "随着他长大，他发现自己与他人不同。",
+      "start": 117.92,
+      "end": 124.74
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He is stronger, faster, and can fly through the air.",
+      "zh": "他更强壮、更快，还能在空中飞翔。",
+      "start": 125.66,
+      "end": 132.72
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Others might use these powers for their own advantage.",
+      "zh": "其他人可能会利用这些力量为自己谋利。",
+      "start": 134.12,
+      "end": 139.48
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But Clark Kent was raised to do good.",
+      "zh": "但 Clark Kent 从小被教育要做好事。",
+      "start": 140.42,
+      "end": 144.96
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "When evil comes, he puts on a red and blue suit.",
+      "zh": "当邪恶来临时，他穿上红蓝相间的套装。",
+      "start": 145.86,
+      "end": 152.6
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He becomes Superman, the protector of the world.",
+      "zh": "他成为超人，世界的保护者。",
+      "start": 153.52,
+      "end": 160.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Most of us know this story.",
+      "zh": "我们大多数人都知道这个故事。",
+      "start": 160.92,
+      "end": 164.74
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It is possibly one of the most famous comic book stories.",
+      "zh": "它可能是最著名的漫画故事之一。",
+      "start": 165.64,
+      "end": 171.58
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But the story of Superman’s creation, who made him and why, is less well known.",
+      "zh": "但超人创作的故事——谁创造了他、为什么创造——却不那么为人所知。",
+      "start": 171.58,
+      "end": 182.02
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "On today’s Spotlight, we examine the true story of Superman.",
+      "zh": "在今天的 Spotlight 中，我们研究超人的真实故事。",
+      "start": 182.86,
+      "end": 189.84
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The story of Superman was first published by Jerome “Jerry” Siegel and Joseph “Joe” Shuster in 1938.",
+      "zh": "超人的故事最初由 Jerome “Jerry” Siegel 和 Joseph “Joe” Shuster 于 1938 年发表。",
+      "start": 192.18,
+      "end": 208.32
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "As the children of people who had traveled to America for a better life, Siegel and Shuster grew up during the Great Depression.",
+      "zh": "作为为了更好的生活来到美国的人的孩子，Siegel 和 Shuster 在大萧条期间长大。",
+      "start": 209.32,
+      "end": 224.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This time of economic hardship caused extreme poverty.",
+      "zh": "这段经济困难时期造成了极度贫困。",
+      "start": 225.56,
+      "end": 231.54
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But it also led to the creation of comic books.",
+      "zh": "但它也导致了漫画书的诞生。",
+      "start": 231.54,
+      "end": 238.98
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "These books full of pictures often tell the stories of heroes fighting evil criminals.",
+      "zh": "这些充满图片的书经常讲述英雄与邪恶罪犯战斗的故事。",
+      "start": 240.36,
+      "end": 249.98
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They cost very little to produce and were easier for people to read than traditional books.",
+      "zh": "它们制作成本很低，而且比传统书籍更容易阅读。",
+      "start": 249.98,
+      "end": 261.0
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "During the suffering of the Great Depression, these stories of good and evil gave people something to enjoy.",
+      "zh": "在大萧条的苦难中，这些关于善与恶的故事给了人们一些可以享受的东西。",
+      "start": 262.22,
+      "end": 275.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Siegel and Shuster also loved comic books.",
+      "zh": "Siegel 和 Shuster 也喜欢漫画书。",
+      "start": 277.14,
+      "end": 281.38
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They bonded over their shared love of these stories in school.",
+      "zh": "他们在学校因为共同热爱这些故事而结下了友谊。",
+      "start": 282.36,
+      "end": 289.56
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Shuster was the artist of the two.",
+      "zh": "Shuster 是两人中的艺术家。",
+      "start": 291.4,
+      "end": 294.96
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He had been drawing since he was four years old, influenced by artists like Alex Raymond and Hal Foster.",
+      "zh": "他从四岁起就开始画画，受到 Alex Raymond 和 Hal Foster 等艺术家的影响。",
+      "start": 295.46,
+      "end": 309.68
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Siegel was more of a storyteller.",
+      "zh": "Siegel 更像一个讲故事的人。",
+      "start": 311.6,
+      "end": 314.82
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He began writing by copying the style of Edgar Rice Burroughs, the creator of Tarzan.",
+      "zh": "他开始写作时模仿 Edgar Rice Burroughs 的风格，他是泰山的创造者。",
+      "start": 315.7,
+      "end": 326.84
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But Siegel and Shuster were also drawn together by other factors.",
+      "zh": "但 Siegel 和 Shuster 也因其他因素被吸引到一起。",
+      "start": 327.84,
+      "end": 335.04
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They were both young and Jewish.",
+      "zh": "他们都年轻，都是犹太人。",
+      "start": 335.86,
+      "end": 338.98
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Both were bad at sports, thin, and bookish.",
+      "zh": "两人都 不擅长体育，身材瘦弱，爱读书。",
+      "start": 339.9,
+      "end": 345.1
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Both were interested in the idea of a hero with an alter ego, a way of hiding to fit into normal life.",
+      "zh": "两人都对拥有另一个自我的英雄这个想法感兴趣，那是一种隐藏自己以融入正常生活的方式。",
+      "start": 345.9,
+      "end": 359.54
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "In the August 1983 issue of NEMO: The Classic Comics Library, Siegel explained:",
+      "zh": "在 1983 年 8 月的《NEMO：经典漫画图书馆》一期中，Siegel 解释道：",
+      "start": 360.28,
+      "end": 372.06
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“As a high school student, I liked several beautiful girls who either did not know I existed or did not care if I existed.",
+      "zh": "“作为一名高中生，我喜欢几个漂亮的女孩，她们要么不知道我存在，要么不在乎我是否存在。",
+      "start": 373.52,
+      "end": 385.08
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "As a matter of fact, some of them looked like they hoped I did not exist.",
+      "zh": "事实上，她们中的一些人看起来希望我不存在。",
+      "start": 386.2,
+      "end": 391.4
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "I had the thought: What if I was amazing?",
+      "zh": "我想：如果我很了不起会怎么样？",
+      "start": 392.58,
+      "end": 396.28
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "What if I had something special going for me?",
+      "zh": "如果我有什么特别之处会怎么样？",
+      "start": 397.24,
+      "end": 400.52
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "What if I could jump over buildings or throw cars or something like that?",
+      "zh": "如果我能跳过建筑物或扔汽车之类的会怎么样？",
+      "start": 400.52,
+      "end": 406.92
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Then maybe they would notice me.”",
+      "zh": "那也许她们会注意到我。”",
+      "start": 407.76,
+      "end": 409.84
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This idea of a hidden hero brought Siegel and Shuster together.",
+      "zh": "这个隐藏英雄的想法把 Siegel 和 Shuster 带到了一起。",
+      "start": 413.14,
+      "end": 421.06
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "As high schoolers, they were already working on comics together.",
+      "zh": "作为高中生，他们已经一起创作漫画了。",
+      "start": 422.62,
+      "end": 429.3
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "By 1932, the two had already published their own comics.",
+      "zh": "到 1932 年，两人已经出版了自己的漫画。",
+      "start": 430.2,
+      "end": 438.42
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "By 1935, a magazine called New Fun gave them writing jobs.",
+      "zh": "到 1935 年，一本名为 New Fun 的杂志给了他们写作工作。",
+      "start": 439.66,
+      "end": 449.54
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "As growing artists, the two experimented with early versions of Superman, like Doctor Occult and Slam Bradley.",
+      "zh": "作为成长中的艺术家，两人尝试了超人的早期版本，比如 Doctor Occult 和 Slam Bradley。",
+      "start": 450.54,
+      "end": 465.48
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Superman first appeared in Action Comics in 1938.",
+      "zh": "超人于 1938 年首次出现在《Action Comics》中。",
+      "start": 466.76,
+      "end": 473.62
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The publisher later became known as DC Comics, a name that came from another comic series called Detective Comics.",
+      "zh": "出版商后来被称为 DC Comics，这个名字来自另一个漫画系列《Detective Comics》。",
+      "start": 473.62,
+      "end": 489.88
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Superman was an immediate success when his first story went public.",
+      "zh": "超人的第一个故事公开后，他立即获得了成功。",
+      "start": 492.74,
+      "end": 500.42
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The first Superman book sold over two hundred thousand copies.",
+      "zh": "第一本超人书卖出了超过 20 万册。",
+      "start": 500.42,
+      "end": 508.06
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But Siegel and Shuster did not see much of its success.",
+      "zh": "但 Siegel 和 Shuster 并没有看到多少它的成功。",
+      "start": 508.92,
+      "end": 515.2
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "For their work on Superman, DC paid them $130.",
+      "zh": "DC 为他们在超人上的工作支付了 130 美元。",
+      "start": 516.18,
+      "end": 523.1
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They also signed their rights to the character away to the company.",
+      "zh": "他们还把角色的权利签给了公司。",
+      "start": 523.1,
+      "end": 531.82
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They would only get money when they worked on more Superman comics.",
+      "zh": "只有当他们创作更多超人漫画时，他们才能得到钱。",
+      "start": 532.84,
+      "end": 539.4
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But DC could publish Superman without them if it wished.",
+      "zh": "但如果 DC 愿意，它可以在没有他们的情况下出版超人。",
+      "start": 540.28,
+      "end": 546.74
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Because of Superman’s popularity, DC continued to work with Siegel and Shuster.",
+      "zh": "因为超人的受欢迎程度，DC 继续与 Siegel 和 Shuster 合作。",
+      "start": 548.12,
+      "end": 557.48
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But after a legal argument over a character named Superboy, DC fired both.",
+      "zh": "但在关于一个名叫 Superboy 的角色的法律争论之后，DC 解雇了两人。",
+      "start": 559.24,
+      "end": 569.98
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It gave Shuster a job again in 1959.",
+      "zh": "它在 1959 年再次给了 Shuster 一份工作。",
+      "start": 570.98,
+      "end": 577.1
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But by that point Superman was a changed hero.",
+      "zh": "但到那时，超人已经是一个改变了的英雄。",
+      "start": 578.78,
+      "end": 584.42
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He could shoot light from his eyes and fly through space on his own.",
+      "zh": "他可以从眼睛里射出光，还能独自在太空中飞翔。",
+      "start": 585.38,
+      "end": 593.58
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He was no longer just a strong man protecting a single city.",
+      "zh": "他不再只是一个保护一座城市的强壮男人。",
+      "start": 593.58,
+      "end": 602.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He had become the protector of the whole world.",
+      "zh": "他已经成为整个世界的保护者。",
+      "start": 603.24,
+      "end": 608.84
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "By the 1970s, Superman was a media force.",
+      "zh": "到 20 世纪 70 年代，超人成为一股媒体力量。",
+      "start": 612.14,
+      "end": 618.44
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Most people thought superheroes were for children.",
+      "zh": "大多数人认为超级英雄是给孩子看的。",
+      "start": 619.08,
+      "end": 624.14
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But Superman was different.",
+      "zh": "但超人不同。",
+      "start": 624.14,
+      "end": 627.68
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "In 1978, the Warner Brothers film studio released the first of many films based on the character.",
+      "zh": "1978 年，华纳兄弟电影公司发行了基于这个角色的许多电影中的第一部。",
+      "start": 628.42,
+      "end": 640.22
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It was one of the first successful superhero films ever made.",
+      "zh": "它是有史以来第一部成功的超级英雄电影之一。",
+      "start": 641.14,
+      "end": 647.48
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Today, Superman is one of the most recognizable characters in the world.",
+      "zh": "今天，超人是世界上最容易辨认的角色之一。",
+      "start": 647.48,
+      "end": 656.82
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "For many, Superman has become a symbol of the United States of America.",
+      "zh": "对许多人来说，超人已经成为美利坚合众国的象征。",
+      "start": 660.51,
+      "end": 668.87
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But others have argued that Superman’s story is also the story of Jewish people in the United States.",
+      "zh": "但其他人认为，超人的故事也是美国犹太人的故事。",
+      "start": 669.82,
+      "end": 682.05
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "After all, Superman’s first name was not Clark Kent.",
+      "zh": "毕竟，超人的名字最初不是 Clark Kent。",
+      "start": 683.35,
+      "end": 689.09
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It was Kal-El, a name that means “voice of God” in Hebrew.",
+      "zh": "它是 Kal-El，一个在希伯来语中意为“上帝之声”的名字。",
+      "start": 689.09,
+      "end": 698.09
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Like many Jewish people coming to America in the1930s, Superman changed his name to seem more American.",
+      "zh": "就像 20 世纪 30 年代许多来到美国的犹太人一样，超人改了名字，让自己看起来更像美国人。",
+      "start": 699.55,
+      "end": 712.39
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He hid his powers, his true self, from people in the same way many Jews did.",
+      "zh": "他隐藏了他的力量、他真实的自我，就像许多犹太人所做的那样。",
+      "start": 712.39,
+      "end": 724.01
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Miriam Mora is a historian at the University of Michigan.",
+      "zh": "Miriam Mora 是密歇根大学的历史学家。",
+      "start": 724.87,
+      "end": 730.85
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She compares Superman to Moses, one of the founders of the Jewish faith.",
+      "zh": "她把超人比作摩西，犹太信仰的创始人之一。",
+      "start": 732.27,
+      "end": 740.49
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She said:",
+      "zh": "她说：",
+      "start": 760.59,
+      "end": 763.39
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“Moses’ life is saved when his mother floats him down the Nile River in a quickly built boat.",
+      "zh": "“摩西的生命在他母亲把他放在一艘快速建造的船上顺尼罗河漂流时得救了。",
+      "start": 763.39,
+      "end": 764.39
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "Kal-El, too, is sent away to safety on a quickly built ship.",
+      "zh": "Kal-El 也被送到一艘快速建造的飞船上到安全的地方。",
+      "start": 764.39,
+      "end": 764.79
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "Both boys are raised by strangers in a strange land.",
+      "zh": "两个男孩都是在陌生土地上被陌生人抚养长大的。",
+      "start": 764.39,
+      "end": 771.29
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "Both would become heroes to their people.”",
+      "zh": "两人都将成为他们人民的英雄。”",
+      "start": 772.53,
+      "end": 777.45
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Like all characters, Superman came from a particular time and place.",
+      "zh": "和所有角色一样，超人来自一个特定的时间和地点。",
+      "start": 780.86,
+      "end": 788.12
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Who Superman became was influenced by his creators.",
+      "zh": "超人成为什么样的人受到了他的创造者的影响。",
+      "start": 788.92,
+      "end": 794.72
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But it is also true that Superman has become more than Siegel and Schuster could have imagined.",
+      "zh": "但同样真实的是，超人已经变得比 Siegel 和 Shuster 所能想象的更多。",
+      "start": 794.72,
+      "end": 805.32
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "At first, Superman was just another character to fill pages in Detective Comics.",
+      "zh": "起初，超人只是填补《Detective Comics》页面的另一个角色。",
+      "start": 806.46,
+      "end": 815.2
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "His creators did not even know where he came from.",
+      "zh": "他的创造者甚至不知道他来自哪里。",
+      "start": 815.2,
+      "end": 821.56
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They added much of his story later, as Superman grew popular.",
+      "zh": "随着超人变得受欢迎，他们后来增加了他的许多故事。",
+      "start": 822.12,
+      "end": 829.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Today, through the work of many creators, Superman has become a symbol for good in the world.",
+      "zh": "今天，通过许多创造者的工作，超人已经成为世界上善的象征。",
+      "start": 830.68,
+      "end": 841.26
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Though he may no longer be the most popular character, people still turn to him in times of crisis.",
+      "zh": "虽然他可能不再是最受欢迎的角色，但人们在危机时刻仍然转向他。",
+      "start": 841.26,
+      "end": 853.1
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "In difficult times, Superman is a clear force for good.",
+      "zh": "在困难时期，超人是善的明确力量。",
+      "start": 854.34,
+      "end": 860.3
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He does what he believes is right, without compromising who he is.",
+      "zh": "他做他认为正确的事情，不会妥协他是谁。",
+      "start": 861.44,
+      "end": 869.32
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The world does not always permit this kind of easy choice.",
+      "zh": "世界并不总是允许这种简单的选择。",
+      "start": 870.3,
+      "end": 877.08
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It’s not always easy to know what is right and what is wrong.",
+      "zh": "知道什么是对、什么是错并不总是容易的。",
+      "start": 878.36,
+      "end": 884.84
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But Superman shows us that good, above all, is still possible.",
+      "zh": "但超人向我们表明，善，高于一切，仍然是可能的。",
+      "start": 885.9,
+      "end": 893.34
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Books are influenced by the people who create them, even if that influence is not obvious.",
+      "zh": "书籍受到创造它们的人的影响，即使这种影响并不明显。",
+      "start": 898.24,
+      "end": 906.84
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "What other stories can you think of where religion has influenced fiction?",
+      "zh": "你能想到其他宗教影响小说的故事吗？",
+      "start": 907.9,
+      "end": 915.0
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Do you read comic books?",
+      "zh": "你读漫画书吗？",
+      "start": 915.96,
+      "end": 918.68
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Who is your favorite superhero?",
+      "zh": "你最喜欢的超级英雄是谁？",
+      "start": 919.3,
+      "end": 922.56
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 923.28,
+      "end": 923.84
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www.",
+      "start": 923.84,
+      "end": 930.04
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 930.04,
+      "end": 933.62
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "com.",
+      "zh": "com。",
+      "start": 933.62,
+      "end": 935.66
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你也可以通过我们免费的官方 Spotlight English 应用程序，将 Spotlight 节目直接发送到你的 Android 或 Apple 设备上。",
+      "start": 935.66,
+      "end": 959.58
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The writer of this program was Dan Christmann.",
+      "zh": "本期节目的作者是 Dan Christmann。",
+      "start": 961.06,
+      "end": 964.78
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 966.42,
+      "end": 968.82
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 969.5,
+      "end": 979.42
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为本期节目进行了改编，并由 Spotlight 配音。",
+      "start": 980.4,
+      "end": 987.1
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "本期节目没有使用 AI 或人工智能。",
+      "start": 988.08,
+      "end": 994.4
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人编写、配音和制作，为真人服务，无论他们住在世界哪里。",
+      "start": 995.44,
+      "end": 1009.6
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This episode is called, “The Story of Superman.”",
+      "zh": "本期节目叫做《超人的故事》。",
+      "start": 1010.96,
+      "end": 1016.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次收听下一期 Spotlight 节目。",
+      "start": 1017.44,
+      "end": 1022.78
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 1023.4,
+      "end": 1023.8
+    }
+  ],
+  "duration": 1036.8
+}

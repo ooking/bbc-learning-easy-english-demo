@@ -1,0 +1,922 @@
+{
+  "id": "sp-72928398",
+  "pid": "72928398",
+  "title": "Fun in the Sun: Summertime Traditions Around the World",
+  "date": "2026-07-13",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/72928398/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/your-life/fun-in-the-sun-summertime-traditions-around-the-world/",
+  "vocab": [
+    {
+      "term": "tradition",
+      "definition": "something people have done for a long time in the same way",
+      "zh": "传统"
+    },
+    {
+      "term": "summer solstice",
+      "definition": "the day with the most hours of sunlight in summer",
+      "zh": "夏至"
+    },
+    {
+      "term": "beach",
+      "definition": "sand or stones beside the sea",
+      "zh": "海滩"
+    },
+    {
+      "term": "vacation",
+      "definition": "time away from work or school to rest and travel",
+      "zh": "假期"
+    },
+    {
+      "term": "celebrate",
+      "definition": "to do something special for an important day",
+      "zh": "庆祝"
+    },
+    {
+      "term": "bonfire",
+      "definition": "a large outdoor fire",
+      "zh": "篝火"
+    },
+    {
+      "term": "hemisphere",
+      "definition": "half of the earth",
+      "zh": "半球"
+    },
+    {
+      "term": "concert",
+      "definition": "a live public performance of music",
+      "zh": "音乐会"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Andrew Devis",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 64.06,
+      "end": 65.62
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "I’m Andrew Devis.",
+      "zh": "我是 Andrew Devis。",
+      "start": 66.96,
+      "end": 67.48
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "And I’m Megan Nollet.",
+      "zh": "我是 Megan Nollet。",
+      "start": 69.26,
+      "end": 70.66
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 72.18,
+      "end": 76.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "这样更容易让人理解，不管他们住在世界哪个地方。",
+      "start": 77.72,
+      "end": 85.6
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The family of six climbs into their car for their summer vacation.",
+      "zh": "一家六口坐进他们的车，去度暑假。",
+      "start": 92.24,
+      "end": 98.4
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They take the same trip every year during the first two weeks of August.",
+      "zh": "他们每年在八月的前两周都进行同样的旅行。",
+      "start": 99.42,
+      "end": 105.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They bring many bags of clothes and food for their vacation.",
+      "zh": "他们为假期带了很多袋衣服和食物。",
+      "start": 106.3,
+      "end": 110.9
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They drive for several hours to the shore at Cape Cod, Massachusetts.",
+      "zh": "他们开几个小时车到马萨诸塞州 Cape Cod 的海岸。",
+      "start": 112.12,
+      "end": 116.72
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They stay in a house that their family owned for more than a hundred years.",
+      "zh": "他们住在一栋他们家拥有一百多年的房子里。",
+      "start": 116.72,
+      "end": 124.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The house is a two-minute walk from a river.",
+      "zh": "这栋房子离一条河步行两分钟。",
+      "start": 126.06,
+      "end": 129.72
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The ocean is a ten-minute walk away.",
+      "zh": "海洋离那里步行十分钟。",
+      "start": 130.38,
+      "end": 133.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Each day, the family plays outside in the warm sun.",
+      "zh": "每天，这家人都在温暖的阳光下在户外玩耍。",
+      "start": 135.06,
+      "end": 139.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They throw a ball or play with their dogs.",
+      "zh": "他们扔球或和狗玩。",
+      "start": 140.66,
+      "end": 143.9
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In the afternoons, they change into their swim clothes and go to the ocean.",
+      "zh": "下午，他们换上游泳衣，去海边。",
+      "start": 144.81,
+      "end": 152.54
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The beach is over a mile long with thick sand.",
+      "zh": "海滩有一英里多长，沙子很厚。",
+      "start": 153.92,
+      "end": 159.54
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It runs alongside the ocean.",
+      "zh": "它沿着海洋延伸。",
+      "start": 160.22,
+      "end": 163.26
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The family can taste the salty sea air on their tongues.",
+      "zh": "这家人能在舌头上尝到咸咸的海风味道。",
+      "start": 164.38,
+      "end": 170.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "White and grey seagulls fly overhead, calling out.",
+      "zh": "白色和灰色的海鸥在头顶飞翔，发出叫声。",
+      "start": 171.34,
+      "end": 177.74
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The children swim in the cool water.",
+      "zh": "孩子们在凉爽的水里游泳。",
+      "start": 178.34,
+      "end": 181.92
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The mother reads a book.",
+      "zh": "母亲在看书。",
+      "start": 182.86,
+      "end": 185.24
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The father is sleeping.",
+      "zh": "父亲在睡觉。",
+      "start": 186.18,
+      "end": 187.94
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A small boat passes by.",
+      "zh": "一艘小船经过。",
+      "start": 189.52,
+      "end": 192.38
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A nearby radio plays soft music.",
+      "zh": "附近的收音机播放着轻柔的音乐。",
+      "start": 193.32,
+      "end": 197.52
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The family stays at the beach for two hours before leaving.",
+      "zh": "这家人在海滩待两个小时才离开。",
+      "start": 198.3,
+      "end": 204.98
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They do this every day for two weeks until it is time to drive home.",
+      "zh": "他们每天都这样做，持续两周，直到该开车回家了。",
+      "start": 206.1,
+      "end": 213.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "As they drive, they know summer is almost over.",
+      "zh": "开车时，他们知道夏天快结束了。",
+      "start": 214.36,
+      "end": 219.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Soon they will return to school and work.",
+      "zh": "很快他们将回到学校和工作。",
+      "start": 220.64,
+      "end": 225.64
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The weather will become cool.",
+      "zh": "天气会变凉。",
+      "start": 225.64,
+      "end": 229.08
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The tree leaves will change colors.",
+      "zh": "树叶会改变颜色。",
+      "start": 229.7,
+      "end": 232.76
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Autumn will replace summer.",
+      "zh": "秋天将取代夏天。",
+      "start": 233.76,
+      "end": 236.5
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "But their memories are still fresh from their time in Cape Cod.",
+      "zh": "但他们在 Cape Cod 的记忆仍然新鲜。",
+      "start": 237.54,
+      "end": 244.14
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They can taste the salty sea air.",
+      "zh": "他们能尝到咸咸的海风味道。",
+      "start": 245.0,
+      "end": 248.38
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They see the seagulls rising and diving overhead.",
+      "zh": "他们看到海鸥在头顶升起和俯冲。",
+      "start": 249.18,
+      "end": 254.02
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Today’s Spotlight looks at summer traditions from different countries around the world.",
+      "zh": "今天的 Spotlight 来看世界不同国家的夏季传统。",
+      "start": 261.18,
+      "end": 267.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Summer is the warmest season of the year.",
+      "zh": "夏天是一年中最温暖的季节。",
+      "start": 268.4,
+      "end": 272.34
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Summer days have the most hours of sunlight.",
+      "zh": "夏天的日子日照时间最长。",
+      "start": 273.32,
+      "end": 276.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In the Northern Hemisphere, summer runs from June to September.",
+      "zh": "在北半球，夏天从六月到九月。",
+      "start": 278.02,
+      "end": 284.44
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In the Southern Hemisphere, summer lasts from December to March.",
+      "zh": "在南半球，夏天从十二月到三月。",
+      "start": 284.44,
+      "end": 292.06
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The day with most hours of sunlight is called the summer solstice.",
+      "zh": "日照时间最长的那一天叫做夏至。",
+      "start": 293.4,
+      "end": 299.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It is in June in the Northern Hemisphere and in December in the Southern Hemisphere.",
+      "zh": "它在北半球是六月，在南半球是十二月。",
+      "start": 300.38,
+      "end": 307.56
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "In the Northern Hemisphere on the solstice, the North Pole points toward the sun, letting the sun’s light hit the hemisphere most directly.",
+      "zh": "在北半球的夏至，北极指向太阳，让太阳光最直接地照射北半球。",
+      "start": 308.43,
+      "end": 323.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This results in the longest amount of daylight.",
+      "zh": "这导致了最长的白昼时间。",
+      "start": 324.54,
+      "end": 329.56
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Many countries in the Northern Hemisphere (the northern half of the earth) have celebrations on the summer solstice.",
+      "zh": "北半球的许多国家（地球的北半部）在夏至举行庆祝活动。",
+      "start": 330.56,
+      "end": 341.2
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In Austria, people light bonfires, or large outdoor fires, on mountainsides and hills.",
+      "zh": "在奥地利，人们在山坡和丘陵上点燃篝火，也就是大型户外火堆。",
+      "start": 342.66,
+      "end": 350.9
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The bonfires form symbols when seen from far away.",
+      "zh": "从远处看，篝火形成各种符号。",
+      "start": 352.1,
+      "end": 356.8
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Some symbols are Christian or related to their community.",
+      "zh": "一些符号是基督教的，或与他们的社区有关。",
+      "start": 357.72,
+      "end": 363.34
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "People gather around the fires to share food, drink, music, and dance.",
+      "zh": "人们聚集在火堆周围，分享食物、饮料、音乐和舞蹈。",
+      "start": 364.5,
+      "end": 370.32
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "People in Fairbanks, Alaska, hold the Midnight Sun Festival each year on the summer solstice.",
+      "zh": "阿拉斯加州 Fairbanks 的人们每年在夏至举办午夜太阳节。",
+      "start": 371.82,
+      "end": 381.22
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The sun can still be seen at midnight on the solstice because Fairbanks is so far north.",
+      "zh": "夏至午夜时仍能看到太阳，因为 Fairbanks 非常靠北。",
+      "start": 382.14,
+      "end": 392.44
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Thousands of people come to the twelve-hour street fair that runs from noon to midnight.",
+      "zh": "数千人来到这个从中午到午夜持续十二小时的街头集市。",
+      "start": 393.32,
+      "end": 401.72
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In Russia, they celebrate Ivan Kupala Day on the summer solstice.",
+      "zh": "在俄罗斯，他们在夏至庆祝 Ivan Kupala 日。",
+      "start": 402.72,
+      "end": 410.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "One tradition includes young women floating flowers in rivers.",
+      "zh": "一个传统包括年轻女子让花朵漂浮在河里。",
+      "start": 411.44,
+      "end": 416.74
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Young men try to catch the flowers because they believe it will help them get married.",
+      "zh": "年轻男子试图抓住花朵，因为他们相信这将帮助他们结婚。",
+      "start": 418.0,
+      "end": 425.02
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Writer Laurel Brabson said:",
+      "zh": "作家 Laurel Brabson 说：",
+      "start": 426.96,
+      "end": 430.16
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“The summer solstice shows us that we too have seasons of higher energy and strength.",
+      "zh": "“夏至向我们展示，我们也有能量和力量更高的季节。",
+      "start": 457.56,
+      "end": 458.96
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "The longest day brings power to our spirits.”",
+      "zh": "最长的一天给我们的精神带来力量。”",
+      "start": 458.96,
+      "end": 459.36
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "In the Southern Hemisphere, the South Pole tilts toward the sun on the summer solstice.",
+      "zh": "在南半球，夏至时南极朝向太阳倾斜。",
+      "start": 458.96,
+      "end": 459.38
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The solstice happens between December 21 st and December 22 nd, just a few days before Christmas.",
+      "zh": "夏至发生在12月21日到12月22日之间，就在圣诞节前几天。",
+      "start": 459.38,
+      "end": 459.78
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "People in Australia and New Zealand gather on beaches to watch the sun rise on the solstice.",
+      "zh": "澳大利亚和新西兰的人们聚集在海滩上观看夏至日出。",
+      "start": 459.62,
+      "end": 475.4
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They have Christmas parties along with summer solstice celebrations.",
+      "zh": "他们既举办圣诞派对，也举行夏至庆祝活动。",
+      "start": 476.34,
+      "end": 482.44
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In New Zealand, they celebrate the Maori tradition of “hangi” for large gatherings.",
+      "zh": "在新西兰，他们为大型聚会庆祝毛利传统“hangi”。",
+      "start": 482.44,
+      "end": 490.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Hangi is a tradition that dates back centuries.",
+      "zh": "Hangi 是一个可以追溯到几个世纪前的传统。",
+      "start": 492.4,
+      "end": 495.98
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They slowly cook meat and vegetables for three or four hours about one meter below ground.",
+      "zh": "他们在地下约一米深处慢慢烹饪肉和蔬菜三四个小时。",
+      "start": 497.02,
+      "end": 505.62
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They place heated stones at the bottom of the hole to create steam and a smoky taste.",
+      "zh": "他们把加热的石头放在洞底，以产生蒸汽和烟熏味。",
+      "start": 505.62,
+      "end": 514.58
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The food is covered in leaves, placed on the hot stones, and then wet cloths are placed on top.",
+      "zh": "食物用叶子包裹，放在热石头上，然后在上面放湿布。",
+      "start": 515.6,
+      "end": 525.18
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "In Australia, people go on guided tours through the Capricorn Caves.",
+      "zh": "在澳大利亚，人们参加穿过 Capricorn Caves 的导览游。",
+      "start": 525.18,
+      "end": 533.4
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They are one of the biggest cave systems in the country.",
+      "zh": "它们是该国最大的洞穴系统之一。",
+      "start": 534.6,
+      "end": 539.76
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "During the summer solstice, people can see the sun directly overhead through a cave opening.",
+      "zh": "在夏至期间，人们可以通过洞穴开口看到太阳正好在头顶。",
+      "start": 540.84,
+      "end": 550.42
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In Cusco, Peru, they hold the Andean Summer Solstice celebration called Capac Raymi, or Royal Feast.",
+      "zh": "在秘鲁的 Cusco，他们举行安第斯夏至庆祝活动，叫做 Capac Raymi，或皇家盛宴。",
+      "start": 551.54,
+      "end": 561.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Capac Raymi has been celebrated for hundreds of years.",
+      "zh": "Capac Raymi 已经庆祝了数百年。",
+      "start": 562.16,
+      "end": 566.88
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It honors the Sun God, Inti.",
+      "zh": "它纪念太阳神 Inti。",
+      "start": 568.28,
+      "end": 569.36
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "People have parades, music, and dancing.",
+      "zh": "人们举行游行、音乐和舞蹈。",
+      "start": 570.98,
+      "end": 574.68
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They wear traditional clothing from their ancestors.",
+      "zh": "他们穿着祖先的传统服装。",
+      "start": 575.58,
+      "end": 579.14
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "More people go on holiday during the summer than at any other time of year.",
+      "zh": "更多人在夏天度假，比一年中任何其他时候都多。",
+      "start": 581.64,
+      "end": 590.46
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Children are out of school for summer break.",
+      "zh": "孩子们放暑假，不用上学。",
+      "start": 591.7,
+      "end": 595.36
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Parents take time off work.",
+      "zh": "父母休假不上班。",
+      "start": 596.62,
+      "end": 598.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It is a chance for families to spend time together.",
+      "zh": "这是家人一起度过时光的机会。",
+      "start": 599.88,
+      "end": 604.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They travel to the water to swim.",
+      "zh": "他们去水边游泳。",
+      "start": 605.78,
+      "end": 609.5
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Or they go to the mountains up north for a break from the heat.",
+      "zh": "或者他们去北方的山里，躲避炎热。",
+      "start": 609.5,
+      "end": 617.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Some families camp.",
+      "zh": "一些家庭露营。",
+      "start": 618.86,
+      "end": 619.82
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Others go to a lake to fish and to drive boats.",
+      "zh": "另一些去湖边钓鱼和开船。",
+      "start": 621.32,
+      "end": 626.92
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Writer Regina Brett said:",
+      "zh": "作家 Regina Brett 说：",
+      "start": 627.92,
+      "end": 630.94
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“Summer is the yearly permission to do nothing and have it count for something.",
+      "zh": "“夏天是每年允许什么都不做、却让它有意义的许可。",
+      "start": 632.12,
+      "end": 640.38
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "To lie in the grass and count the stars.",
+      "zh": "躺在草地上数星星。",
+      "start": 641.18,
+      "end": 645.2
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "To sit on a branch and study the clouds.”",
+      "zh": "坐在树枝上研究云朵。”",
+      "start": 646.38,
+      "end": 651.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Many musicians play concerts during the summer.",
+      "zh": "许多音乐家在夏天举办音乐会。",
+      "start": 652.28,
+      "end": 656.4
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A concert is a live, public performance of music.",
+      "zh": "音乐会是现场的、公开的音乐表演。",
+      "start": 657.16,
+      "end": 661.48
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "At some outdoor concerts, people bring food and blankets so they can listen to music while they eat.",
+      "zh": "在一些户外音乐会上，人们带来食物和毯子，这样他们可以一边吃东西一边听音乐。",
+      "start": 662.56,
+      "end": 670.9
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Some fans follow their favorite musicians all summer and attend their concerts across the country.",
+      "zh": "一些粉丝整个夏天跟随他们最喜欢的音乐家，参加他们在全国各地的音乐会。",
+      "start": 671.88,
+      "end": 679.66
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Food is also a big part of summer.",
+      "zh": "食物也是夏天的重要组成部分。",
+      "start": 679.66,
+      "end": 684.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Some people make cold ice cream with heavy cream, vanilla, and milk.",
+      "zh": "一些人用浓奶油、香草和牛奶制作冷冰淇淋。",
+      "start": 685.46,
+      "end": 692.3
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Some like to cook outside on a grill.",
+      "zh": "一些人喜欢在烤架上户外烹饪。",
+      "start": 693.44,
+      "end": 696.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A grill is used to cook foods with heat from below.",
+      "zh": "烤架用来用下面的热量烹饪食物。",
+      "start": 697.28,
+      "end": 702.14
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Some people make drinks and sweets with fruit and sell them outside their homes.",
+      "zh": "一些人用水果制作饮料和甜食，在家门外出售。",
+      "start": 703.14,
+      "end": 711.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "People who live near the ocean love to eat fresh fish that they caught that day.",
+      "zh": "住在海边的人喜欢吃当天捕到的新鲜鱼。",
+      "start": 712.82,
+      "end": 722.0
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A perfect summer day is different for everyone.",
+      "zh": "完美的夏日对每个人来说都不同。",
+      "start": 726.76,
+      "end": 730.64
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "One person might enjoy reading a book by an open window at night.",
+      "zh": "一个人可能喜欢晚上在敞开的窗边看书。",
+      "start": 730.64,
+      "end": 737.3
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Another could love sailing on the open seas.",
+      "zh": "另一个人可能喜欢在开阔的海面上航行。",
+      "start": 738.54,
+      "end": 742.34
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Some people enjoy growing flowers and vegetables.",
+      "zh": "一些人喜欢种花和蔬菜。",
+      "start": 743.16,
+      "end": 747.06
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A woman goes for a run in the morning light.",
+      "zh": "一个女人在晨光中跑步。",
+      "start": 748.52,
+      "end": 752.36
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Two older people walk slowly through town while holding hands and remembering all the summers they have spent together.",
+      "zh": "两个老人手牵手慢慢穿过小镇，回忆他们一起度过的所有夏天。",
+      "start": 753.26,
+      "end": 762.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A family of six enjoys an afternoon at the beach on Cape Cod.",
+      "zh": "一家六口在 Cape Cod 的海滩享受下午时光。",
+      "start": 764.16,
+      "end": 770.12
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The mother reads a book while the father sleeps.",
+      "zh": "母亲看书，父亲睡觉。",
+      "start": 771.1,
+      "end": 775.02
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Their children play in the ocean.",
+      "zh": "他们的孩子在海里玩耍。",
+      "start": 775.88,
+      "end": 778.44
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "White and grey birds fly overhead.",
+      "zh": "白色和灰色的鸟在头顶飞翔。",
+      "start": 779.36,
+      "end": 782.24
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A small boat passes by.",
+      "zh": "一艘小船经过。",
+      "start": 783.36,
+      "end": 785.44
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A nearby radio plays a song that is remembered for years.",
+      "zh": "附近的收音机播放着一首多年后仍被记住的歌。",
+      "start": 785.44,
+      "end": 792.46
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "What is your favorite summer tradition?",
+      "zh": "你最喜欢的夏季传统是什么？",
+      "start": 794.36,
+      "end": 797.16
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Have you experienced other countries’ summer activities?",
+      "zh": "你体验过其他国家的夏季活动吗？",
+      "start": 798.24,
+      "end": 802.66
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Which summer activity would you like to experience?",
+      "zh": "你想体验哪种夏季活动？",
+      "start": 803.74,
+      "end": 808.16
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www.",
+      "start": 809.07,
+      "end": 814.96
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 814.96,
+      "end": 817.16
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "com.",
+      "zh": "com。",
+      "start": 817.16,
+      "end": 818.16
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你也可以通过我们免费的官方 Spotlight English 应用，把 Spotlight 节目直接送到你的 Android 或 Apple 设备上。",
+      "start": 818.8,
+      "end": 839.34
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The writer of this episode was Peter Anderson.",
+      "zh": "这一集的作者是 Peter Anderson。",
+      "start": 841.54,
+      "end": 845.14
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 846.46,
+      "end": 849.42
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The voices you heard were from the United Kingdom and the United States.",
+      "zh": "你听到的声音来自英国和美国。",
+      "start": 850.56,
+      "end": 857.38
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为这一集进行了改编，并由 Spotlight 配音。",
+      "start": 858.7,
+      "end": 864.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "这一集没有使用 AI 或人工智能。",
+      "start": 864.26,
+      "end": 871.04
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真实的人为真实的人编写、配音和制作，不管他们住在世界哪个地方。",
+      "start": 872.02,
+      "end": 882.5
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "This episode is called, “Fun in the Sun: Summertime Traditions Around the World.”",
+      "zh": "这一集叫做《阳光下的乐趣：世界各地的夏季传统》。",
+      "start": 883.78,
+      "end": 887.5
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次加入我们的下一集 Spotlight。",
+      "start": 892.3,
+      "end": 899.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 899.72,
+      "end": 907.72
+    }
+  ],
+  "duration": 940.54
+}

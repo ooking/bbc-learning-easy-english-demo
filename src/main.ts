@@ -9,7 +9,9 @@ interface Course {
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
   duration: number | null; description: string;
-  audioUrl: string; vpid?: string | null; xyzUrl?: string; bbcUrl: string; learnUrl: string | null;
+  audioUrl: string; vpid?: string | null; xyzUrl?: string;
+  bbcUrl?: string; learnUrl?: string | null;
+  pageUrl?: string; category?: string;
   status: 'catalog' | 'skeleton' | 'ready';
 }
 interface Sentence {
@@ -52,8 +54,10 @@ function dayStreak(): number {
   while (days[dayKey(d)]) { n += 1; d.setDate(d.getDate() - 1); }
   return n;
 }
-const litEpisodes = () =>
-  Object.values(progress.completed).filter((a) => a.length > 0).length;
+const litEpisodes = (eps?: EpisodeMeta[]) =>
+  eps
+    ? eps.filter((e) => (progress.completed[e.id]?.length ?? 0) > 0).length
+    : Object.values(progress.completed).filter((a) => a.length > 0).length;
 
 function renderHud() {
   const level = Math.floor(Math.sqrt(progress.xp / 60)) + 1;
@@ -86,7 +90,22 @@ function toast(msg: string, iconName?: string) {
 // ---------- state ----------
 let courses: Course[] = [];
 let currentCourse: Course | null = null;
+/** Catalogs of every live course, keyed by course id. */
+let catalogs = new Map<string, EpisodeMeta[]>();
+/** Catalog of the course being browsed (course page / random / filters). */
 let catalog: EpisodeMeta[] = [];
+/** Course the loaded episode belongs to (may differ while browsing). */
+let episodeCourse: Course | null = null;
+const courseOfEpisode = (ep: EpisodeMeta): Course | null =>
+  courses.find((c) => catalogs.get(c.id)?.some((e) => e.id === ep.id)) ?? null;
+const findEpisode = (id?: string): { ep: EpisodeMeta; course: Course } | null => {
+  if (!id) return null;
+  for (const c of courses) {
+    const ep = catalogs.get(c.id)?.find((e) => e.id === id);
+    if (ep) return { ep, course: c };
+  }
+  return null;
+};
 let current: EpisodeMeta | null = null;
 let data: EpisodeData | null = null;
 let sentences: Sentence[] = [];
@@ -125,14 +144,16 @@ const LEVEL_RANK: Record<string, number> = {
   'A1': 1, 'A2': 2, 'A2–B1': 3, 'B1': 4, 'B1–B2': 5, 'B2': 6, 'B2–C1': 7, 'C1': 8,
 };
 const liveCourse = () => courses.find((c) => c.status === 'live') ?? null;
+const liveCourses = () => courses.filter((c) => c.status === 'live' && c.catalogUrl);
 
 function renderCourses() {
   const sorted = [...courses].sort((a, b) =>
     (LEVEL_RANK[a.level] ?? 9) - (LEVEL_RANK[b.level] ?? 9));
   $('#course-grid').innerHTML = sorted.map((c) => {
     const live = c.status === 'live';
+    const eps = catalogs.get(c.id) ?? [];
     const meta = live
-      ? `<span class="tag">${catalog.length} 集</span><span class="tag">已学 ${litEpisodes()}</span>`
+      ? `<span class="tag">${eps.length} 集</span><span class="tag">已学 ${litEpisodes(eps)}</span>`
       : '<span class="tag tag-planned">规划中</span>';
     return `
     <button type="button" class="course-card ${live ? '' : 'planned'}" data-course="${c.id}">
@@ -159,20 +180,28 @@ function renderCourses() {
 }
 
 function renderContinue() {
-  const ep = current ?? catalog[0];
+  const found = current
+    ? { ep: current, course: episodeCourse }
+    : findEpisode(progress.lastEpisode) ??
+      (catalog[0] ? { ep: catalog[0], course: currentCourse } : null);
+  const ep = found?.ep;
   if (!ep) return;
   const total = progress.totals?.[ep.id] ?? sentences.length ?? 0;
   const done = progress.completed[ep.id]?.length ?? 0;
   const pct = total ? Math.min(100, Math.round((done / total) * 100)) : 0;
   $('#continue-course').textContent =
-    `继续学习 · ${currentCourse?.title ?? liveCourse()?.title ?? ''}`;
+    `继续学习 · ${found?.course?.title ?? currentCourse?.title ?? liveCourse()?.title ?? ''}`;
   $('#continue-title').textContent = ep.title;
   $('#continue-fill').style.width = `${pct}%`;
   const remain = ep.duration ? Math.max(0, Math.round(ep.duration * (1 - pct / 100) / 60)) : 0;
   $('#continue-pct').textContent = total ? `${pct}%${remain ? ` · 还剩约 ${remain} 分钟` : ''}` : '';
 }
-$('#continue-card').addEventListener('click', () => {
-  if (!current) return;
+$('#continue-card').addEventListener('click', async () => {
+  if (!current) {
+    const found = findEpisode(progress.lastEpisode);
+    if (!found) return;
+    await loadEpisode(found.ep, found.course);
+  }
   showView('player');
   if (sentences.length && audio.paused && audio.currentTime === 0) {
     seekToSentence(activeIndex < 0 ? 0 : activeIndex);
@@ -218,6 +247,7 @@ const SCENES: Record<string, string[]> = {
 const shortTitle = (t: string) =>
   t.replace(/^Real Easy English:\s*/, '').replace(/^Talking about\s*/i, '');
 const sceneOf = (ep: EpisodeMeta): string => {
+  if (ep.category) return ep.category;
   const t = shortTitle(ep.title);
   for (const [name, titles] of Object.entries(SCENES)) if (titles.includes(t)) return name;
   return '其他';
@@ -229,17 +259,22 @@ const litCount = (id: string) => progress.completed[id]?.length ?? 0;
 
 function openCourse(c: Course) {
   currentCourse = c;
+  catalog = catalogs.get(c.id) ?? [];
+  sceneFilter = 'all';
+  dateFilter = 'all';
   progress.lastCourse = c.id;
   saveProgress();
   $('#course-eyebrow').textContent = `${c.provider} · ${c.level} · ${c.topic}`;
   $('#course-title').textContent = c.title;
   $('#course-desc').textContent = c.description;
   renderCourseProgress();
+  renderSceneChips();
+  renderDateChips();
   renderEpisodeList();
   showView('course');
 }
 function renderCourseProgress() {
-  const lit = litEpisodes();
+  const lit = litEpisodes(catalog);
   const total = catalog.length;
   const pct = total ? Math.round((lit / total) * 100) : 0;
   $('#course-fill').style.width = `${pct}%`;
@@ -250,7 +285,14 @@ function renderCourseProgress() {
 function renderSceneChips() {
   const counts = new Map<string, number>();
   catalog.forEach((ep) => counts.set(sceneOf(ep), (counts.get(sceneOf(ep)) ?? 0) + 1));
-  const names = ['all', ...Object.keys(SCENES).filter((n) => counts.has(n))];
+  // BBC course keeps its curated scene order; other courses use their
+  // own categories, most frequent first. One bucket = no filter row.
+  const ordered = Object.keys(SCENES).filter((n) => counts.has(n));
+  const rest = [...counts.keys()]
+    .filter((n) => !ordered.includes(n))
+    .sort((a, b) => (counts.get(b) ?? 0) - (counts.get(a) ?? 0));
+  const names = counts.size > 1 ? ['all', ...ordered, ...rest] : [];
+  $('#scene-chips').style.display = names.length ? '' : 'none';
   $('#scene-chips').innerHTML = names.map((n) =>
     `<button class="chip-btn scene-chip ${sceneFilter === n ? 'active' : ''}" data-scene="${n}" type="button">${n === 'all' ? '全部场景' : `${n} ${counts.get(n)}`}</button>`,
   ).join('');
@@ -258,6 +300,24 @@ function renderSceneChips() {
     btn.addEventListener('click', () => {
       sceneFilter = btn.dataset.scene ?? 'all';
       renderSceneChips();
+      renderEpisodeList();
+    });
+  });
+}
+
+function renderDateChips() {
+  const years = [...new Set(catalog.map((e) => e.date.slice(0, 4)))].sort().reverse();
+  const chips: [string, string][] = [
+    ['all', '全部时间'], ['recent', '近 3 个月'],
+    ...years.map((y): [string, string] => [y, y]),
+  ];
+  $('#date-chips').innerHTML = chips.map(([v, label]) =>
+    `<button class="chip-btn date-chip ${dateFilter === v ? 'active' : ''}" data-date="${v}" type="button">${label}</button>`,
+  ).join('');
+  $('#date-chips').querySelectorAll<HTMLButtonElement>('.date-chip').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      dateFilter = btn.dataset.date ?? 'all';
+      renderDateChips();
       renderEpisodeList();
     });
   });
@@ -305,20 +365,21 @@ function renderEpisodeList() {
   list.querySelectorAll<HTMLButtonElement>('.tile').forEach((btn) => {
     btn.addEventListener('click', () => {
       const ep = catalog.find((e) => e.id === btn.dataset.id);
-      if (ep) { void loadEpisode(ep); showView('player'); }
+      if (ep) { void loadEpisode(ep, currentCourse ?? undefined); showView('player'); }
     });
   });
 }
 $('#course-back').addEventListener('click', () => showView('home'));
 $('#player-back').addEventListener('click', () => {
-  if (currentCourse) openCourse(currentCourse);
+  if (episodeCourse) openCourse(episodeCourse);
+  else if (currentCourse) openCourse(currentCourse);
   else showView('home');
 });
 $('#btn-random').addEventListener('click', async () => {
   const pool = catalog.filter((e) => e.status === 'ready' && e.id !== current?.id);
   if (!pool.length) return;
   const ep = pool[Math.floor(Math.random() * pool.length)];
-  await loadEpisode(ep);
+  await loadEpisode(ep, currentCourse ?? undefined);
   showView('player');
   seekToSentence(0);
   play();
@@ -331,6 +392,11 @@ function primaryUrl(ep: EpisodeMeta): string {
   return ep.xyzUrl ?? data?.audioUrl ?? ep.audioUrl;
 }
 audio.addEventListener('error', () => {
+  if (current && !audio.src.includes('xyzcdn.net') &&
+      audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+    toast('音频加载失败，检查网络后重试');
+    return;
+  }
   if (!current || fellBack || !audio.src.includes('xyzcdn.net')) return;
   fellBack = true;
   const t = audio.currentTime;
@@ -343,8 +409,9 @@ audio.addEventListener('error', () => {
   toast('小宇宙源加载失败，已回退 BBC 源');
 });
 
-async function loadEpisode(ep: EpisodeMeta) {
+async function loadEpisode(ep: EpisodeMeta, course?: Course) {
   current = ep;
+  episodeCourse = course ?? courseOfEpisode(ep) ?? currentCourse;
   data = null;
   sentences = [];
   activeIndex = -1;
@@ -354,17 +421,19 @@ async function loadEpisode(ep: EpisodeMeta) {
   window.clearTimeout(pauseTimer);
   syncLoopButton();
   progress.lastEpisode = ep.id;
-  if (currentCourse) progress.lastCourse = currentCourse.id;
+  if (episodeCourse) progress.lastCourse = episodeCourse.id;
   saveProgress();
   renderEpisodeList();
   renderContinue();
 
   $('#player-title').textContent = ep.title;
-  $('#player-course').textContent = currentCourse?.title ?? liveCourse()?.title ?? '全部课程';
-  $<HTMLAnchorElement>('#ep-bbc-link').href = ep.bbcUrl;
+  $('#player-course').textContent = episodeCourse?.title ?? liveCourse()?.title ?? '全部课程';
+  const pageUrl = ep.pageUrl ?? ep.bbcUrl ?? '';
+  $<HTMLAnchorElement>('#ep-bbc-link').href = pageUrl;
   const learn = $<HTMLAnchorElement>('#ep-learn-link');
-  learn.style.display = ep.learnUrl ? '' : 'none';
-  if (ep.learnUrl) learn.href = ep.learnUrl;
+  const showLearn = !!ep.learnUrl && ep.learnUrl !== pageUrl;
+  learn.style.display = showLearn ? '' : 'none';
+  if (showLearn) learn.href = ep.learnUrl!;
   $('#vocab-row').innerHTML = '';
   renderNextEpisode();
 
@@ -376,7 +445,7 @@ async function loadEpisode(ep: EpisodeMeta) {
 
   if (ep.status !== 'catalog') {
     try {
-      const dir = currentCourse?.episodesDir ?? liveCourse()?.episodesDir ?? 'data/episodes';
+      const dir = episodeCourse?.episodesDir ?? liveCourse()?.episodesDir ?? 'data/episodes';
       const res = await fetch(`${dir}/${ep.id}.json`);
       if (res.ok) {
         data = (await res.json()) as EpisodeData;
@@ -399,8 +468,9 @@ async function loadEpisode(ep: EpisodeMeta) {
 /** Catalog is newest-first; the next episode to learn is the newer one. */
 const nextEpisode = (): EpisodeMeta | null => {
   if (!current) return null;
-  const i = catalog.findIndex((e) => e.id === current!.id);
-  return i > 0 ? catalog[i - 1] : null;
+  const eps = (episodeCourse && catalogs.get(episodeCourse.id)) || catalog;
+  const i = eps.findIndex((e) => e.id === current!.id);
+  return i > 0 ? eps[i - 1] : null;
 };
 function renderNextEpisode() {
   const next = nextEpisode();
@@ -411,7 +481,7 @@ function renderNextEpisode() {
 $('#btn-next-episode').addEventListener('click', async () => {
   const next = nextEpisode();
   if (!next) return;
-  await loadEpisode(next);
+  await loadEpisode(next, episodeCourse ?? undefined);
   seekToSentence(0);
   play();
 });
@@ -776,13 +846,6 @@ document.querySelectorAll<HTMLButtonElement>('.filter-chip').forEach((btn) => {
     renderEpisodeList();
   });
 });
-document.querySelectorAll<HTMLButtonElement>('.date-chip').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    dateFilter = btn.dataset.date ?? 'all';
-    document.querySelectorAll('.date-chip').forEach((b) => b.classList.toggle('active', b === btn));
-    renderEpisodeList();
-  });
-});
 document.querySelectorAll<HTMLButtonElement>('.sort-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
     sortMode = (btn.dataset.sort ?? 'new') as typeof sortMode;
@@ -813,14 +876,17 @@ window.addEventListener('keydown', (e) => {
 function renderSearchResults() {
   const query = $<HTMLInputElement>('#global-search').value.trim().toLowerCase();
   const box = $('#search-results');
-  const hits = catalog.filter((ep) =>
+  const all = liveCourses().flatMap((course) =>
+    (catalogs.get(course.id) ?? []).map((ep) => ({ ep, course })));
+  const hits = all.filter(({ ep, course }) =>
     !query ||
     ep.title.toLowerCase().includes(query) ||
     ep.description.toLowerCase().includes(query) ||
-    sceneOf(ep).includes(query),
+    sceneOf(ep).includes(query) ||
+    course.title.toLowerCase().includes(query),
   ).sort((a, b) =>
-    Number(b.title.toLowerCase().includes(query)) -
-    Number(a.title.toLowerCase().includes(query)),
+    Number(b.ep.title.toLowerCase().includes(query)) -
+    Number(a.ep.title.toLowerCase().includes(query)),
   ).slice(0, 30);
   if (!hits.length) {
     box.innerHTML = '<p class="search-empty">没找到相关剧集，换个关键词试试。</p>';
@@ -828,17 +894,17 @@ function renderSearchResults() {
   }
   box.innerHTML =
     (query ? '' : '<p class="search-empty" style="padding-bottom:4px">最近更新</p>') +
-    hits.map((ep) => `
-    <button type="button" class="search-hit" data-id="${ep.id}">
+    hits.map(({ ep, course }) => `
+    <button type="button" class="search-hit" data-id="${ep.id}" data-course="${course.id}">
       <b>${escapeHtml(shortTitle(ep.title))}</b>
-      <small><span class="search-scene">${sceneOf(ep)}</span> · ${ep.date}${ep.duration ? ` · ${fmt(ep.duration)}` : ''}</small>
+      <small><span class="search-scene">${escapeHtml(course.title)}</span> · ${sceneOf(ep)} · ${ep.date}${ep.duration ? ` · ${fmt(ep.duration)}` : ''}</small>
     </button>`).join('');
   box.querySelectorAll<HTMLButtonElement>('.search-hit').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const ep = catalog.find((e) => e.id === btn.dataset.id);
-      if (!ep) return;
+      const found = findEpisode(btn.dataset.id);
+      if (!found) return;
       closeSearch();
-      void loadEpisode(ep);
+      void loadEpisode(found.ep, found.course);
       showView('player');
     });
   });
@@ -952,14 +1018,19 @@ window.addEventListener('hashchange', () => {
 renderHud();
 renderWeek();
 renderWordbook();
-Promise.all([
-  fetch('data/courses.json').then((r) => r.json()) as Promise<{ courses: Course[] }>,
-  fetch('data/episodes.json').then((r) => r.json()) as Promise<{ episodes: EpisodeMeta[] }>,
-]).then(([coursesJson, catalogJson]) => {
+(fetch('data/courses.json')
+  .then((r) => r.json()) as Promise<{ courses: Course[] }>)
+  .then(async (coursesJson) => {
   courses = coursesJson.courses;
-  catalog = catalogJson.episodes;
+  await Promise.all(liveCourses().map(async (c) => {
+    try {
+      const j = await (await fetch(c.catalogUrl!)).json() as { episodes: EpisodeMeta[] };
+      catalogs.set(c.id, j.episodes);
+    } catch { catalogs.set(c.id, []); }
+  }));
   currentCourse =
     courses.find((c) => c.id === progress.lastCourse && c.status === 'live') ?? liveCourse();
+  catalog = (currentCourse && catalogs.get(currentCourse.id)) || [];
   if (currentCourse) {
     $('#course-eyebrow').textContent =
       `${currentCourse.provider} · ${currentCourse.level} · ${currentCourse.topic}`;
@@ -968,11 +1039,10 @@ Promise.all([
   }
   renderCourses();
   renderSceneChips();
+  renderDateChips();
   renderEpisodeList();
   renderCourseProgress();
-  const start =
-    catalog.find((e) => e.id === progress.lastEpisode) ??
-    catalog.find((e) => e.status === 'ready') ??
-    catalog[0];
-  if (start) void loadEpisode(start);
+  const found = findEpisode(progress.lastEpisode);
+  const startEp = found?.ep ?? catalog.find((e) => e.status === 'ready') ?? catalog[0];
+  if (startEp) void loadEpisode(startEp, found?.course ?? currentCourse ?? undefined);
 }).catch(() => toast('课程目录加载失败'));

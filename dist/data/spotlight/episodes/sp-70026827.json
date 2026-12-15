@@ -1,0 +1,924 @@
+{
+  "id": "sp-70026827",
+  "pid": "70026827",
+  "title": "Angelina Atyam: The Forgiveness of a Mother",
+  "date": "2026-02-16",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/70026827/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/relationships/angelina-atyam-the-forgiveness-of-a-mother/",
+  "vocab": [
+    {
+      "definition": "to stop being angry with someone who did something wrong",
+      "term": "forgive",
+      "zh": "原谅"
+    },
+    {
+      "definition": "the act of forgiving someone",
+      "term": "forgiveness",
+      "zh": "原谅；宽恕"
+    },
+    {
+      "definition": "a person who fights against the government",
+      "term": "rebel",
+      "zh": "叛军；反叛者"
+    },
+    {
+      "definition": "pain or sadness that lasts a long time",
+      "term": "suffering",
+      "zh": "苦难"
+    },
+    {
+      "definition": "to get away from a place or person",
+      "term": "escape",
+      "zh": "逃脱"
+    },
+    {
+      "definition": "to talk to God",
+      "term": "pray",
+      "zh": "祈祷"
+    },
+    {
+      "definition": "a feeling that good things will happen",
+      "term": "hope",
+      "zh": "希望"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.09,
+      "end": 5.03
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "I’m Alice Irizarry.",
+      "zh": "我是 Alice Irizarry。",
+      "start": 6.15,
+      "end": 6.77
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And I’m Patrick Woodward.",
+      "zh": "我是 Patrick Woodward。",
+      "start": 8.77,
+      "end": 10.57
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 11.45,
+      "end": 15.53
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们生活在世界什么地方，这种方式都更容易让他们听懂。",
+      "start": 16.47,
+      "end": 21.71
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It was October 10, 1996.",
+      "zh": "那是 1996 年 10 月 10 日。",
+      "start": 32.82,
+      "end": 36.38
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Fourteen-year-old Charlotte Awino was sleeping in her room at St. Mary’s College in Aboke, Uganda.",
+      "zh": "十四岁的 Charlotte Awino 正在乌干达 Aboke 的 St. Mary’s College 她的房间里睡觉。",
+      "start": 39.3,
+      "end": 47.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It was very early in the morning.",
+      "zh": "那是清晨很早的时候。",
+      "start": 48.54,
+      "end": 51.52
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Suddenly, Charlotte woke up.",
+      "zh": "突然，Charlotte 醒了。",
+      "start": 53.06,
+      "end": 55.86
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She heard the sound of someone banging on her door.",
+      "zh": "她听到有人敲她门的声音。",
+      "start": 56.24,
+      "end": 61.32
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Next, she heard the breaking of glass windows.",
+      "zh": "接下来，她听到玻璃窗破碎的声音。",
+      "start": 62.32,
+      "end": 67.12
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "On that night, rebels from the Lord’s Resistance Army, or LRA, broke into the school.",
+      "zh": "那天晚上，来自 Lord’s Resistance Army，也就是 LRA 的叛军闯进了学校。",
+      "start": 69.21,
+      "end": 77.37
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They took Charlotte and 138 other girls from the school.",
+      "zh": "他们从学校带走了 Charlotte 和另外 138 名女孩。",
+      "start": 78.27,
+      "end": 84.33
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The rebels tied the girls’ hands.",
+      "zh": "叛军绑住了女孩们的手。",
+      "start": 85.09,
+      "end": 87.89
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They forced the girls to march through the rain and into the jungle.",
+      "zh": "他们强迫女孩们冒雨行进，进入丛林。",
+      "start": 88.89,
+      "end": 94.67
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "When a girl slowed, the rebels would hit her to keep her moving.",
+      "zh": "当一个女孩慢下来时，叛军就会打她，让她继续走。",
+      "start": 95.45,
+      "end": 100.73
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "A teacher named Sister Rachele Fassera followed the group.",
+      "zh": "一位名叫 Sister Rachele Fassera 的老师跟随着这群人。",
+      "start": 101.85,
+      "end": 107.57
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "When they stopped for the night, she spoke to the rebels.",
+      "zh": "当他们停下来过夜时，她和叛军说话。",
+      "start": 108.57,
+      "end": 113.15
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She fell on her knees.",
+      "zh": "她跪了下来。",
+      "start": 113.95,
+      "end": 116.03
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She continued asking again and again for the rebels to release the girls to her.",
+      "zh": "她一次又一次地请求叛军把女孩们放给她。",
+      "start": 116.03,
+      "end": 124.67
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But the rebels refused.",
+      "zh": "但叛军拒绝了。",
+      "start": 125.61,
+      "end": 127.65
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Finally, the rebel leader separated the girls into two groups.",
+      "zh": "最后，叛军首领把女孩们分成了两组。",
+      "start": 128.99,
+      "end": 134.95
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He told the Sister that she could take 109 girls.",
+      "zh": "他告诉这位修女，她可以带走 109 名女孩。",
+      "start": 135.83,
+      "end": 141.31
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But they would keep the other 30.",
+      "zh": "但他们会留下另外 30 名。",
+      "start": 142.01,
+      "end": 145.19
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Sister Fassera said no.",
+      "zh": "Sister Fassera 说不。",
+      "start": 146.19,
+      "end": 149.43
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But the rebels said they would kill the thirty girls if the Sister did not agree.",
+      "zh": "但叛军说，如果修女不同意，他们就会杀死这三十名女孩。",
+      "start": 150.57,
+      "end": 158.09
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "With great sadness, Sister Fassera left with only 109 of her 139 students.",
+      "zh": "带着极大的悲伤，Sister Fassera 只带着她 139 名学生中的 109 名离开了。",
+      "start": 159.25,
+      "end": 169.31
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Charlotte was one of the 30 girls left with the rebels.",
+      "zh": "Charlotte 是留在叛军那里的 30 名女孩之一。",
+      "start": 170.31,
+      "end": 175.35
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Charlotte’s mother, Angelina Atyam, was deeply hurt by the loss of Charlotte.",
+      "zh": "Charlotte 的母亲 Angelina Atyam 因失去 Charlotte 而深受伤害。",
+      "start": 177.11,
+      "end": 182.59
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "She did not know where Charlotte was, or if she was even alive.",
+      "zh": "她不知道 Charlotte 在哪里，甚至不知道她是否还活着。",
+      "start": 183.63,
+      "end": 189.29
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "However, in her sadness, Angelina found great freedom and hope.",
+      "zh": "然而，在悲伤中，Angelina 找到了极大的自由和希望。",
+      "start": 190.31,
+      "end": 196.85
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Today’s Spotlight program is about Angelina Atyam’s story.",
+      "zh": "今天的 Spotlight 节目是关于 Angelina Atyam 的故事。",
+      "start": 198.29,
+      "end": 202.77
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Angelina knew what it meant for Charlotte to be taken by the LRA.",
+      "zh": "Angelina 知道 Charlotte 被 LRA 带走意味着什么。",
+      "start": 205.78,
+      "end": 211.58
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The LRA has been fighting the government of Uganda since the 1990s.",
+      "zh": "LRA 自 1990 年代以来一直在与乌干达政府作战。",
+      "start": 212.5,
+      "end": 220.06
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They have caused terrible suffering for the people of northern Uganda.",
+      "zh": "他们给乌干达北部的人民造成了可怕的苦难。",
+      "start": 220.86,
+      "end": 226.92
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But their worst crimes were against children.",
+      "zh": "但他们最严重的罪行是针对儿童的。",
+      "start": 226.92,
+      "end": 232.42
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The LRA has taken thousands of young children from their families.",
+      "zh": "LRA 已经从家人身边带走了成千上万的年幼孩子。",
+      "start": 233.38,
+      "end": 239.42
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "These children, some as young as seven or eight, were trained to be child soldiers.",
+      "zh": "这些孩子，有些只有七八岁，被训练成儿童兵。",
+      "start": 240.54,
+      "end": 248.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Older girls, like Charlotte, were forced to marry older soldiers.",
+      "zh": "像 Charlotte 这样年龄较大的女孩被强迫嫁给年龄较大的士兵。",
+      "start": 249.34,
+      "end": 255.1
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "After the kidnapping, the parents of the girls taken from St. Mary’s began meeting together.",
+      "zh": "绑架发生后，从 St. Mary’s 被带走的女孩们的父母开始聚在一起。",
+      "start": 257.63,
+      "end": 265.59
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They were all very angry and worried about their girls.",
+      "zh": "他们都非常愤怒，也为他们的女孩担心。",
+      "start": 266.57,
+      "end": 270.81
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "So, they gathered to pray for their daughters’ return.",
+      "zh": "所以，他们聚集在一起，为女儿们的归来祈祷。",
+      "start": 271.97,
+      "end": 275.77
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Angelina said that the group was “wrestling with God.”",
+      "zh": "Angelina 说，这个团体正在“与上帝角力”。",
+      "start": 276.87,
+      "end": 281.69
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The parents were Christians.",
+      "zh": "这些父母是基督徒。",
+      "start": 281.69,
+      "end": 284.57
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They believed in God, and they loved God.",
+      "zh": "他们相信上帝，他们爱上帝。",
+      "start": 285.73,
+      "end": 289.57
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "But they were angry.",
+      "zh": "但他们很愤怒。",
+      "start": 289.83,
+      "end": 291.49
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Angry at the rebels and at God.",
+      "zh": "对叛军愤怒，也对上帝愤怒。",
+      "start": 292.31,
+      "end": 295.17
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And they did not understand why this had happened.",
+      "zh": "他们不理解为什么会发生这种事。",
+      "start": 295.93,
+      "end": 299.95
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Angelina told about a special day when the parents gathered to pray.",
+      "zh": "Angelina 讲述了父母们聚集祈祷的一个特殊日子。",
+      "start": 301.13,
+      "end": 307.65
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "One parent stood up and began to pray the Lord’s Prayer.",
+      "zh": "一位家长站起来，开始祈祷主祷文。",
+      "start": 307.65,
+      "end": 314.29
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This Christian prayer begins with words like these: “Our Father in heaven, you are a holy God.",
+      "zh": "这篇基督教祷文以这样的话开始：“我们在天上的父，你是圣洁的上帝。",
+      "start": 315.31,
+      "end": 326.77
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Make the world a good place.",
+      "zh": "让世界成为一个美好的地方。",
+      "start": 327.81,
+      "end": 330.79
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Do what is best here on earth.",
+      "zh": "在这里的地上做最好的事。",
+      "start": 331.69,
+      "end": 334.93
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Make it like heaven.",
+      "zh": "让它像天堂一样。",
+      "start": 334.93,
+      "end": 337.69
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Give us everything we need for today.",
+      "zh": "给我们今天需要的一切。",
+      "start": 338.67,
+      "end": 342.51
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Forgive the bad things we do.",
+      "zh": "原谅我们做的坏事。",
+      "start": 343.81,
+      "end": 346.51
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Help us to forgive people who do bad things to us.”",
+      "zh": "帮助我们原谅那些对我们做坏事的人。”",
+      "start": 347.31,
+      "end": 352.29
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "After these words, the parent stopped praying.",
+      "zh": "说完这些话后，这位家长停止了祈祷。",
+      "start": 354.18,
+      "end": 358.14
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "All the parents in the room were quiet.",
+      "zh": "房间里所有的父母都安静了。",
+      "start": 359.12,
+      "end": 362.24
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They recognized that they had not forgiven the rebels who had done bad things to them.",
+      "zh": "他们意识到他们还没有原谅那些对他们做坏事的叛军。",
+      "start": 362.24,
+      "end": 369.62
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "After that day, Angelina knew that she needed to forgive the rebels.",
+      "zh": "从那天起，Angelina 知道她需要原谅叛军。",
+      "start": 371.72,
+      "end": 377.74
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She knew freedom from her anger and sadness would only come through forgiveness.",
+      "zh": "她知道，只有通过原谅，她才能从愤怒和悲伤中获得自由。",
+      "start": 378.96,
+      "end": 386.12
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "So, Angelina did an amazing thing!",
+      "zh": "于是，Angelina 做了一件惊人的事！",
+      "start": 387.5,
+      "end": 392.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She met with the mother of Joseph Kony, the rebel leader.",
+      "zh": "她见到了叛军首领 Joseph Kony 的母亲。",
+      "start": 392.94,
+      "end": 398.68
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She said to his mother, “I am here to tell you that I have forgiven your son, although he is still holding my daughter hostage.",
+      "zh": "她对他的母亲说：“我来这里是想告诉你，我已经原谅了你的儿子，尽管他仍然扣押着我的女儿作为人质。",
+      "start": 400.02,
+      "end": 413.58
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "I have forgiven your clan because I need to be free inside.",
+      "zh": "我已经原谅了你的家族，因为我需要内心自由。",
+      "start": 414.58,
+      "end": 422.24
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "I have also forgiven your tribe, and I want you to feel free with me.”",
+      "zh": "我也已经原谅了你的部落，我希望你和我一起感到自由。”",
+      "start": 423.8,
+      "end": 431.46
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Angelina said forgiving was not easy for her or the rebel leader’s mother.",
+      "zh": "Angelina 说，原谅对她和叛军首领的母亲来说都不容易。",
+      "start": 432.6,
+      "end": 439.12
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "However, after their talk was over, the two women held each other close and cried.",
+      "zh": "然而，在谈话结束后，两位妇女紧紧拥抱并哭了起来。",
+      "start": 439.12,
+      "end": 446.86
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "They found peace together.",
+      "zh": "她们一起找到了平安。",
+      "start": 447.5,
+      "end": 449.78
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Angelina and the other parents continued to meet together.",
+      "zh": "Angelina 和其他父母继续聚在一起。",
+      "start": 450.82,
+      "end": 456.22
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This group became known as the Concerned Parents’ Association or CPA.",
+      "zh": "这个团体被称为 Concerned Parents’ Association，也就是 CPA。",
+      "start": 457.2,
+      "end": 464.74
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And Angelina became the group’s leader.",
+      "zh": "Angelina 成为了这个团体的领袖。",
+      "start": 464.74,
+      "end": 469.78
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Soon, CPA grew to over 5,000 family members of children stolen by the LRA.",
+      "zh": "很快，CPA 发展到超过 5,000 名被 LRA 偷走的孩子的家庭成员。",
+      "start": 471.02,
+      "end": 479.66
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Angelina traveled to many places to tell her story.",
+      "zh": "Angelina 去很多地方讲述她的故事。",
+      "start": 480.84,
+      "end": 484.8
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "She even spoke to the United Nations about the problem of child soldiers in Uganda.",
+      "zh": "她甚至向联合国讲述了乌干达儿童兵的问题。",
+      "start": 485.62,
+      "end": 492.1
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "CPA also began helping child soldiers who had escaped from the LRA.",
+      "zh": "CPA 也开始帮助那些从 LRA 逃出来的儿童兵。",
+      "start": 493.72,
+      "end": 501.18
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "When these children returned, they had a very difficult time living a normal life.",
+      "zh": "当这些孩子回来时，他们过正常生活非常困难。",
+      "start": 502.46,
+      "end": 509.96
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They had seen and done terrible things as soldiers.",
+      "zh": "他们作为士兵见过并做过可怕的事情。",
+      "start": 510.68,
+      "end": 515.24
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "So, CPA helped provide care for their mental health.",
+      "zh": "所以，CPA 帮助为他们的心理健康提供关怀。",
+      "start": 516.24,
+      "end": 521.66
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Often, when Angelina met an escaped child soldier, she would ask if they knew Charlotte.",
+      "zh": "通常，当 Angelina 遇到一个逃出来的儿童兵时，她会问他们是否认识 Charlotte。",
+      "start": 524.77,
+      "end": 532.07
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Over the years, she learned that Charlotte had been forced to marry an LRA soldier.",
+      "zh": "多年来，她了解到 Charlotte 被强迫嫁给了一名 LRA 士兵。",
+      "start": 533.39,
+      "end": 540.49
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "She also learned that Charlotte had two children.",
+      "zh": "她还了解到 Charlotte 有两个孩子。",
+      "start": 541.37,
+      "end": 545.03
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This news was both happy and sad at the same time.",
+      "zh": "这个消息同时既令人高兴又令人悲伤。",
+      "start": 546.03,
+      "end": 553.29
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Angelina knew that Charlotte was alive, but she also knew that Charlotte suffered every day.",
+      "zh": "Angelina 知道 Charlotte 还活着，但她也知道 Charlotte 每天都在受苦。",
+      "start": 554.03,
+      "end": 563.29
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "So, Angelina continued to pray to God for Charlotte’s release.",
+      "zh": "所以，Angelina 继续向上帝祈祷 Charlotte 能被释放。",
+      "start": 564.17,
+      "end": 569.89
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "“I prayed and one day was again wrestling with God.",
+      "zh": "“我祈祷，有一天我又在与上帝角力。",
+      "start": 570.87,
+      "end": 576.49
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And I sat on the floor and was telling God, ‘The Bible says you do not change, but seven years and seven months have gone by, and I have not seen my daughter.",
+      "zh": "我坐在地板上，对上帝说：‘圣经说你不会改变，但七年零七个月已经过去了，我还没有见过我的女儿。",
+      "start": 577.33,
+      "end": 594.31
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "In the Bible it says the seventh year is the year of freedom… Lord, are you changing in my situation?’",
+      "zh": "圣经里说第七年是自由之年……主啊，你在我的处境中改变了吗？’",
+      "start": 595.31,
+      "end": 607.77
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "I was wrestling with God.”",
+      "zh": "我正在与上帝角力。”",
+      "start": 609.03,
+      "end": 611.27
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "That was the night of July the 19th, 2004.",
+      "zh": "那是 2004 年 7 月 19 日的晚上。",
+      "start": 613.74,
+      "end": 617.68
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "The next morning, Angelina’s daughter, Charlotte, escaped from the LRA.",
+      "zh": "第二天早上，Angelina 的女儿 Charlotte 从 LRA 逃了出来。",
+      "start": 618.86,
+      "end": 624.72
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Days later, Angelina and Charlotte were reunited.",
+      "zh": "几天后，Angelina 和 Charlotte 团聚了。",
+      "start": 624.72,
+      "end": 630.4
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Angelina was so thankful to God for returning her daughter.",
+      "zh": "Angelina 非常感谢上帝把女儿还给她。",
+      "start": 631.6,
+      "end": 635.98
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Charlotte had lost many years of her life.",
+      "zh": "Charlotte 失去了她生命中的许多年。",
+      "start": 637.02,
+      "end": 640.14
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "She now had two children and no husband.",
+      "zh": "她现在有两个孩子，没有丈夫。",
+      "start": 640.7,
+      "end": 643.56
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "However, Charlotte and Angelina knew that together they could find joy.",
+      "zh": "然而，Charlotte 和 Angelina 知道，他们一起可以找到喜乐。",
+      "start": 644.52,
+      "end": 650.26
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Angelina finally had Charlotte back, but that did not make her forget the thousands of other children still lost.",
+      "zh": "Angelina 终于找回了 Charlotte，但这并没有让她忘记成千上万其他仍然失踪的孩子。",
+      "start": 651.57,
+      "end": 663.35
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Angelina says that 26,000 children were taken by the LRA over many years.",
+      "zh": "Angelina 说，多年来有 26,000 名儿童被 LRA 带走。",
+      "start": 664.53,
+      "end": 671.55
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Of these, 6,000 have not yet been found.",
+      "zh": "其中，6,000 名还没有被找到。",
+      "start": 672.17,
+      "end": 675.89
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "And 5,000 children are thought to have been born to girls while they were kidnapped.",
+      "zh": "据认为，有 5,000 名儿童是在女孩们被绑架期间出生的。",
+      "start": 675.89,
+      "end": 682.57
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Angelina continues to speak out about these lost children of Uganda.",
+      "zh": "Angelina 继续为乌干达这些失踪的孩子发声。",
+      "start": 683.95,
+      "end": 689.27
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "In an appeal to the United Nations, Angelina said, “And my hopes?",
+      "zh": "在向联合国发出的一次呼吁中，Angelina 说：“我的希望是什么？",
+      "start": 690.35,
+      "end": 696.61
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Silence the guns.",
+      "zh": "让枪声停止。",
+      "start": 697.35,
+      "end": 698.47
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Stop the fighting.",
+      "zh": "停止战斗。",
+      "start": 699.19,
+      "end": 700.27
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "End the suffering… Let the children get back to their villages… And we also need your help.",
+      "zh": "结束苦难……让孩子们回到他们的村庄……我们也需要你的帮助。",
+      "start": 701.43,
+      "end": 708.89
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Will you help in any way?",
+      "zh": "你愿意以任何方式帮助吗？",
+      "start": 709.65,
+      "end": 711.71
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Will you?",
+      "zh": "你愿意吗？",
+      "start": 712.09,
+      "end": 712.99
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Alone we cannot stand this… We need to gather the effort of everyone to end human suffering.",
+      "zh": "我们独自无法承受这个……我们需要汇集每个人的努力来结束人类的苦难。",
+      "start": 713.23,
+      "end": 721.35
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Please help us heal our children, with education, mental health programs, and basic health care.",
+      "zh": "请帮助我们治愈我们的孩子，通过教育、心理健康项目和基本医疗保健。",
+      "start": 722.37,
+      "end": 730.35
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "If you act quickly, you can save lives.”",
+      "zh": "如果你迅速行动，你可以拯救生命。”",
+      "start": 730.35,
+      "end": 733.67
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "How would your parents react if you were taken from them?",
+      "zh": "如果你被从父母身边带走，你的父母会如何反应？",
+      "start": 737.15,
+      "end": 742.13
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "How would you react if your child was taken from you?",
+      "zh": "如果你的孩子被从你身边带走，你会如何反应？",
+      "start": 743.19,
+      "end": 748.25
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www。",
+      "start": 749.21,
+      "end": 752.53
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish。",
+      "start": 752.53,
+      "end": 754.45
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "com.",
+      "zh": "com。",
+      "start": 754.45,
+      "end": 754.91
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，把 Spotlight 节目直接送到你的 Android 或 Apple 设备上。",
+      "start": 754.91,
+      "end": 773.59
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This program was written by Spotlight and produced by Michio Ozaki.",
+      "zh": "这个节目由 Spotlight 编写，由 Michio Ozaki 制作。",
+      "start": 774.73,
+      "end": 780.29
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 781.01,
+      "end": 789.45
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为这一集做了改编，并由 Spotlight 配音。",
+      "start": 790.53,
+      "end": 796.67
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "这一集没有使用 AI 或人工智能。",
+      "start": 797.49,
+      "end": 803.59
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人为真人编写、配音和制作，无论他们生活在世界什么地方。",
+      "start": 804.47,
+      "end": 816.21
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This episode is called, “Angelina Atyam: The Forgiveness of a Mother.”",
+      "zh": "这一集叫作《Angelina Atyam：一位母亲的原谅》。",
+      "start": 817.61,
+      "end": 824.65
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "We hope you can join us again for the next Spotlight program.",
+      "zh": "我们希望你能再次收听下一集 Spotlight 节目。",
+      "start": 825.77,
+      "end": 829.85
+    },
+    {
+      "speaker": "Patrick Woodward",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 830.17,
+      "end": 830.45
+    }
+  ],
+  "duration": 841.56
+}

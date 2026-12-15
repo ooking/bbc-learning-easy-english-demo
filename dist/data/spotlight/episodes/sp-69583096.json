@@ -1,0 +1,964 @@
+{
+  "id": "sp-69583096",
+  "pid": "69583096",
+  "title": "Hobbies Make Us Happy",
+  "date": "2026-01-26",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/69583096/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/health-medicine/hobbies-make-us-happy/",
+  "vocab": [
+    {
+      "term": "hobby",
+      "definition": "an activity you enjoy doing in your free time",
+      "zh": "爱好"
+    },
+    {
+      "term": "stressful",
+      "definition": "making you feel worried or under pressure",
+      "zh": "压力大的"
+    },
+    {
+      "term": "collect",
+      "definition": "to get and keep things of the same kind",
+      "zh": "收集"
+    },
+    {
+      "term": "passion",
+      "definition": "a very strong love for something",
+      "zh": "热情；热爱"
+    },
+    {
+      "term": "nervous",
+      "definition": "worried or afraid about something",
+      "zh": "紧张的"
+    },
+    {
+      "term": "improve",
+      "definition": "to become better, or make something better",
+      "zh": "改善；提高"
+    },
+    {
+      "term": "mental health",
+      "definition": "the health of your mind and feelings",
+      "zh": "心理健康"
+    },
+    {
+      "term": "encourage",
+      "definition": "to give someone hope or support to do something",
+      "zh": "鼓励"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Andrew Devis",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.09,
+      "end": 5.51
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "I’m Andrew Devis.",
+      "zh": "我是 Andrew Devis。",
+      "start": 7.03,
+      "end": 7.55
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And I’m Alice Irizarry.",
+      "zh": "我是 Alice Irizarry。",
+      "start": 9.25,
+      "end": 10.09
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 11.93,
+      "end": 15.63
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们住在世界哪个地方，都更容易听懂。",
+      "start": 16.65,
+      "end": 22.81
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Todd Hinson works with computers in the Information Technology field.",
+      "zh": "Todd Hinson 在信息技术领域从事计算机工作。",
+      "start": 32.08,
+      "end": 38.04
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He has done this for almost forty years.",
+      "zh": "他做这份工作已经快四十年了。",
+      "start": 38.04,
+      "end": 43.14
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It is a stressful job.",
+      "zh": "这是一份压力很大的工作。",
+      "start": 44.0,
+      "end": 47.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He manages many big projects.",
+      "zh": "他管理许多大型项目。",
+      "start": 48.02,
+      "end": 51.3
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He often works late at night and on weekends.",
+      "zh": "他经常工作到深夜，周末也要工作。",
+      "start": 52.1,
+      "end": 57.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He must finish projects when they are due.",
+      "zh": "他必须在项目到期时完成它们。",
+      "start": 58.2,
+      "end": 62.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "When he finishes work, he needs to rest.",
+      "zh": "当他完成工作后，他需要休息。",
+      "start": 63.17,
+      "end": 68.2
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "His favorite way to have fun is to play tennis.",
+      "zh": "他最喜欢的娱乐方式是打网球。",
+      "start": 69.22,
+      "end": 74.54
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He is a good tennis player.",
+      "zh": "他是一名优秀的网球选手。",
+      "start": 75.64,
+      "end": 78.46
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He enjoys competing against other players.",
+      "zh": "他喜欢与其他选手比赛。",
+      "start": 79.46,
+      "end": 83.52
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He also joins tennis groups to work on certain skills.",
+      "zh": "他还加入网球团体来练习某些技能。",
+      "start": 84.84,
+      "end": 90.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He practices to improve his weaknesses.",
+      "zh": "他练习是为了改善自己的弱点。",
+      "start": 90.96,
+      "end": 96.06
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Hinson escapes the pressures of his job through tennis.",
+      "zh": "Hinson 通过网球摆脱工作的压力。",
+      "start": 97.24,
+      "end": 103.1
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Tennis makes him happy.",
+      "zh": "网球让他快乐。",
+      "start": 103.84,
+      "end": 106.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Tennis is his hobby.",
+      "zh": "网球是他的爱好。",
+      "start": 107.04,
+      "end": 109.3
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Today’s Spotlight is about hobbies.",
+      "zh": "今天的 Spotlight 是关于爱好的。",
+      "start": 113.19,
+      "end": 115.39
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbies are fun activities that people pursue outside of their main work.",
+      "zh": "爱好是人们在主要工作之外追求的有趣活动。",
+      "start": 115.39,
+      "end": 122.85
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbies are meant for enjoyment and inspiration.",
+      "zh": "爱好是为了享受和获得灵感。",
+      "start": 123.57,
+      "end": 127.11
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Sometimes people pick a hobby in an area that already interests them.",
+      "zh": "有时人们会在自己已经感兴趣的领域选择一个爱好。",
+      "start": 128.11,
+      "end": 134.21
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They might enjoy finding things, so they start collecting unique postage stamps.",
+      "zh": "他们可能喜欢寻找东西，于是开始收集独特的邮票。",
+      "start": 134.81,
+      "end": 141.73
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Stamps are small labels that prove postage was paid to cover the cost of sending the letter or package.",
+      "zh": "邮票是小标签，证明已经支付了寄信或包裹的邮费。",
+      "start": 141.73,
+      "end": 151.53
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "One woman may like working with her hands.",
+      "zh": "一位女士可能喜欢用双手做东西。",
+      "start": 152.59,
+      "end": 155.93
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She starts carving wooden statues or making clothing with woolen yarn.",
+      "zh": "她开始雕刻木雕像，或者用毛线做衣服。",
+      "start": 156.63,
+      "end": 163.11
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Sometimes, people try something completely new.",
+      "zh": "有时，人们会尝试完全新鲜的事物。",
+      "start": 164.03,
+      "end": 168.91
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A friend might encourage him to join a cooking class.",
+      "zh": "朋友可能会鼓励他加入烹饪课。",
+      "start": 169.81,
+      "end": 174.97
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Or he might want to learn how to brew beer.",
+      "zh": "或者他可能想学习如何酿啤酒。",
+      "start": 175.77,
+      "end": 180.27
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Others learn how to play a new sport like golf.",
+      "zh": "其他人学习打高尔夫球这样的新运动。",
+      "start": 181.47,
+      "end": 186.77
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Some go to writing classes.",
+      "zh": "有些人去上写作课。",
+      "start": 188.09,
+      "end": 191.05
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Some people take lessons to learn how to play music.",
+      "zh": "有些人上课学习如何演奏音乐。",
+      "start": 191.89,
+      "end": 196.87
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbyists often make friends with others in clubs or classes.",
+      "zh": "爱好者经常在俱乐部或课堂上与其他人交朋友。",
+      "start": 199.19,
+      "end": 204.15
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "These friends share the same passion.",
+      "zh": "这些朋友有着同样的热情。",
+      "start": 205.13,
+      "end": 208.31
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Often, these new friendships last a long time because of the bond their hobby created.",
+      "zh": "通常，这些新友谊会持续很长时间，因为他们的爱好建立了纽带。",
+      "start": 209.25,
+      "end": 216.75
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "A man named Mark joined a photography club.",
+      "zh": "一位名叫 Mark 的男子加入了一个摄影俱乐部。",
+      "start": 217.75,
+      "end": 221.35
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He had taken pictures with his camera for years.",
+      "zh": "他已经用相机拍照很多年了。",
+      "start": 221.35,
+      "end": 226.23
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But he always worked alone.",
+      "zh": "但他总是独自工作。",
+      "start": 226.75,
+      "end": 229.47
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He wanted to learn more.",
+      "zh": "他想学得更多。",
+      "start": 230.47,
+      "end": 232.49
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He was very nervous on the first day of the photography club.",
+      "zh": "在摄影俱乐部的第一天，他非常紧张。",
+      "start": 233.17,
+      "end": 238.09
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He was scared to walk into the room.",
+      "zh": "他害怕走进那个房间。",
+      "start": 238.91,
+      "end": 242.27
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He did not think he would be as good as the other photographers in the club.",
+      "zh": "他不认为自己会像俱乐部里的其他摄影师一样好。",
+      "start": 242.89,
+      "end": 249.59
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But by the end of the night, he made a few new friends.",
+      "zh": "但到了那天晚上结束时，他交了几个新朋友。",
+      "start": 249.59,
+      "end": 255.17
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He even planned to take pictures that weekend with one of his new friends.",
+      "zh": "他甚至计划那个周末和一位新朋友一起拍照。",
+      "start": 255.77,
+      "end": 261.69
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The hobby blog I’m Coming says:",
+      "zh": "爱好博客 I’m Coming 说：",
+      "start": 262.67,
+      "end": 266.27
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“Hobbies are better when shared.",
+      "zh": "“爱好有人分享时更好。",
+      "start": 267.81,
+      "end": 270.53
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Research shows that 75% of hobbyists make at least one new friend through their activities.",
+      "zh": "研究表明，75% 的爱好者通过他们的活动至少交到一个新朋友。",
+      "start": 271.55,
+      "end": 279.33
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 279.57,
+      "end": 281.01
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Because shared passions give a natural foundation for building connections.",
+      "zh": "因为共同的热情为建立联系提供了自然的基础。",
+      "start": 282.29,
+      "end": 288.97
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "When you are doing something you love, speech comes easy.",
+      "zh": "当你在做你爱的事情时，说话就变得容易。",
+      "start": 290.15,
+      "end": 295.47
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Relationships grow naturally.”",
+      "zh": "关系自然而然地发展。”",
+      "start": 296.27,
+      "end": 298.31
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Hobbies can improve physical health.",
+      "zh": "爱好可以改善身体健康。",
+      "start": 301.2,
+      "end": 305.0
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A man named James struggled with back pain for years.",
+      "zh": "一位名叫 James 的男子多年来一直受背痛困扰。",
+      "start": 305.0,
+      "end": 311.78
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He tried different medical treatments without improvement.",
+      "zh": "他尝试了不同的医疗方法，却没有改善。",
+      "start": 312.78,
+      "end": 317.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He felt helpless.",
+      "zh": "他感到无助。",
+      "start": 319.2,
+      "end": 321.0
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He gave up hope.",
+      "zh": "他放弃了希望。",
+      "start": 321.98,
+      "end": 323.72
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But then he tried a new hobby called yoga.",
+      "zh": "但后来他尝试了一种叫做瑜伽的新爱好。",
+      "start": 324.48,
+      "end": 329.2
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Yoga combines stretching, breathing techniques, and different body positions to improve a person’s overall wellbeing.",
+      "zh": "瑜伽结合了伸展、呼吸技巧和不同的身体姿势，以改善一个人的整体健康状况。",
+      "start": 330.2,
+      "end": 341.96
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "James started slowly with yoga.",
+      "zh": "James 慢慢地开始练瑜伽。",
+      "start": 344.46,
+      "end": 347.8
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He did not believe it would help.",
+      "zh": "他不相信这会有帮助。",
+      "start": 348.48,
+      "end": 351.98
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But he kept doing it.",
+      "zh": "但他坚持了下去。",
+      "start": 352.76,
+      "end": 355.74
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He learned different breathing techniques that allowed him to manage his pain.",
+      "zh": "他学会了不同的呼吸技巧，这让他能够控制自己的疼痛。",
+      "start": 355.74,
+      "end": 364.08
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Instead of resisting his discomfort, he learned to focus his mind on managing it.",
+      "zh": "他不再抵抗自己的不适，而是学会把注意力集中在管理它上。",
+      "start": 365.18,
+      "end": 374.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He became mentally strong.",
+      "zh": "他变得心理强大。",
+      "start": 374.96,
+      "end": 377.7
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He began seeing his physical pain as just another part of life that he could deal with.",
+      "zh": "他开始把身体的疼痛看作生活中另一个他可以应对的部分。",
+      "start": 377.7,
+      "end": 388.18
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "His back pain was no longer an overwhelming obstacle.",
+      "zh": "他的背痛不再是难以克服的障碍。",
+      "start": 389.04,
+      "end": 394.34
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "James grew stronger at every yoga session.",
+      "zh": "James 在每一次瑜伽课上都变得更强壮。",
+      "start": 395.52,
+      "end": 400.66
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Yoga reduced his stress.",
+      "zh": "瑜伽减轻了他的压力。",
+      "start": 401.8,
+      "end": 404.42
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It made him feel like he was in control of his body for the first time in years.",
+      "zh": "它让他多年来第一次感觉自己能控制自己的身体。",
+      "start": 404.42,
+      "end": 413.24
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "His mobility and enthusiasm increased.",
+      "zh": "他的行动能力和热情都提高了。",
+      "start": 414.64,
+      "end": 418.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He returned to favorite activities he had given up because of his pain.",
+      "zh": "他回到了那些因为疼痛而放弃的喜爱的活动中。",
+      "start": 420.06,
+      "end": 427.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbies also improve mental health.",
+      "zh": "爱好也能改善心理健康。",
+      "start": 431.03,
+      "end": 433.79
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbies such as learning a new language, playing chess games, or finishing word puzzles involve problem solving.",
+      "zh": "学习新语言、下棋或完成文字谜题等爱好涉及解决问题。",
+      "start": 434.15,
+      "end": 443.67
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbyists must learn new skills to succeed.",
+      "zh": "爱好者必须学习新技能才能成功。",
+      "start": 445.27,
+      "end": 448.33
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "These hobbies sharpen and strengthen brains.",
+      "zh": "这些爱好使大脑更敏锐、更强壮。",
+      "start": 449.17,
+      "end": 452.35
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This is especially important for older people.",
+      "zh": "这对老年人尤其重要。",
+      "start": 453.27,
+      "end": 457.01
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Sometimes mental abilities decline.",
+      "zh": "有时心理能力会下降。",
+      "start": 457.83,
+      "end": 460.57
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "If an older person exercises their brain, their memory and attention may improve.",
+      "zh": "如果老年人锻炼大脑，他们的记忆力和注意力可能会提高。",
+      "start": 460.57,
+      "end": 468.85
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Dr. Lei Zhang [Lee Jahng] studied the brains of older adults.",
+      "zh": "Lei Zhang 博士研究了老年人的大脑。",
+      "start": 470.39,
+      "end": 474.57
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She said:",
+      "zh": "她说：",
+      "start": 475.41,
+      "end": 476.57
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“We encourage older adults to play a musical instrument or to learn a new language.",
+      "zh": "“我们鼓励老年人演奏乐器或学习新语言。",
+      "start": 476.57,
+      "end": 486.27
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "We want them to exercise regularly.",
+      "zh": "我们希望他们经常锻炼。",
+      "start": 487.41,
+      "end": 490.41
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "They need to pursue other hobbies that can strengthen mental abilities and slow age-related decline.”",
+      "zh": "他们需要追求其他能增强心理能力、减缓与年龄相关的衰退的爱好。”",
+      "start": 491.85,
+      "end": 502.83
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Grandma Moses lived and worked on a farm for most of her life.",
+      "zh": "Grandma Moses 一生大部分时间都在农场生活和工作。",
+      "start": 503.99,
+      "end": 511.17
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "When she was old, she moved in with her daughter.",
+      "zh": "当她年老时，她搬去和女儿一起住。",
+      "start": 512.21,
+      "end": 517.13
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She started to paint pictures.",
+      "zh": "她开始画画。",
+      "start": 518.31,
+      "end": 520.97
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She managed to sell a few paintings at a local store for a little money.",
+      "zh": "她设法在当地一家商店卖了几幅画，赚了一点钱。",
+      "start": 522.39,
+      "end": 529.73
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Then an art collector saw them and loved Moses’ simple yet unique style.",
+      "zh": "然后一位艺术收藏家看到了它们，爱上了 Moses 简单而独特的风格。",
+      "start": 529.73,
+      "end": 539.23
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Moses used bold colors to show American farm life.",
+      "zh": "Moses 用大胆的颜色来表现美国农场生活。",
+      "start": 540.41,
+      "end": 545.61
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The paintings reminded the collector of simpler times long ago.",
+      "zh": "这些画让收藏家想起了很久以前更简单的时光。",
+      "start": 546.77,
+      "end": 553.23
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He bought all of them and went to her house and bought ten more paintings.",
+      "zh": "他买下了全部画作，又去她家买了十幅画。",
+      "start": 553.23,
+      "end": 561.79
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Moses’ paintings were then shown in museums and galleries.",
+      "zh": "Moses 的画后来在博物馆和画廊展出。",
+      "start": 562.83,
+      "end": 568.49
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "By the time she died, each of Moses’ paintings cost eight to ten thousand dollars.",
+      "zh": "到她去世时，Moses 的每幅画价值八千到一万美元。",
+      "start": 569.63,
+      "end": 576.55
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Sometimes, a person has no choice but to start a new hobby.",
+      "zh": "有时，一个人别无选择，只能开始一项新爱好。",
+      "start": 578.15,
+      "end": 587.17
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Emily Kim is from South Korea.",
+      "zh": "Emily Kim 来自韩国。",
+      "start": 588.37,
+      "end": 590.93
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "When she moved to America, she could not find any businesses that served Korean food in her town.",
+      "zh": "当她搬到美国时，她在她的城镇找不到任何提供韩国食物的商家。",
+      "start": 591.65,
+      "end": 600.89
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She started making Korean food and giving it to Korean friends.",
+      "zh": "她开始做韩国食物，并送给韩国朋友。",
+      "start": 601.97,
+      "end": 607.39
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They loved it.",
+      "zh": "他们非常喜欢。",
+      "start": 608.05,
+      "end": 609.49
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Her cooking became very popular.",
+      "zh": "她的烹饪变得非常受欢迎。",
+      "start": 609.49,
+      "end": 613.05
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She began publishing Korean food cooking videos on YouTube.",
+      "zh": "她开始在 YouTube 上发布韩国食物烹饪视频。",
+      "start": 614.03,
+      "end": 618.85
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She now has over 5,000,000 subscribers on YouTube.",
+      "zh": "她现在在 YouTube 上有超过 5,000,000 名订阅者。",
+      "start": 620.01,
+      "end": 624.79
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She also wrote and published a cookbook with her Korean recipes.",
+      "zh": "她还写并出版了一本包含她的韩国食谱的烹饪书。",
+      "start": 625.87,
+      "end": 630.99
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "One of the best hobbies that anyone can do is help others.",
+      "zh": "任何人能做的最好的爱好之一就是帮助他人。",
+      "start": 634.18,
+      "end": 640.2
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A person can use his passion and skills with a particular hobby as a way of helping someone else.",
+      "zh": "一个人可以用他对某种爱好的热情和技能来帮助别人。",
+      "start": 640.2,
+      "end": 651.08
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Someone who loves gardening can help with community gardening projects in local areas.",
+      "zh": "喜欢园艺的人可以帮助当地社区的园艺项目。",
+      "start": 652.38,
+      "end": 659.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A cook can help in kitchens that support homeless people.",
+      "zh": "厨师可以在支持无家可归者的厨房里帮忙。",
+      "start": 660.86,
+      "end": 666.0
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "A teacher can help tutor students who need extra help.",
+      "zh": "老师可以帮助辅导需要额外帮助的学生。",
+      "start": 666.0,
+      "end": 671.82
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbies provide rest and inspiration.",
+      "zh": "爱好提供休息和灵感。",
+      "start": 673.6,
+      "end": 676.46
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Hobbies give opportunities to help others.",
+      "zh": "爱好提供帮助他人的机会。",
+      "start": 677.56,
+      "end": 680.68
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They create friendships.",
+      "zh": "它们创造友谊。",
+      "start": 681.6,
+      "end": 683.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "On the worst days, hobbies offer something to look forward to.",
+      "zh": "在最糟糕的日子里，爱好给人一种期待。",
+      "start": 684.2,
+      "end": 689.3
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "On the best days, they change their lives.",
+      "zh": "在最好的日子里，它们改变人们的生活。",
+      "start": 690.06,
+      "end": 693.56
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Do you have a hobby?",
+      "zh": "你有爱好吗？",
+      "start": 693.56,
+      "end": 697.18
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "How long have you been doing it?",
+      "zh": "你做这件事多久了？",
+      "start": 698.06,
+      "end": 701.3
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Have you heard of any of the hobbies mentioned in this program?",
+      "zh": "你听说过本节目提到的任何爱好吗？",
+      "start": 702.26,
+      "end": 707.48
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站 www. 上留言。",
+      "start": 708.4,
+      "end": 714.54
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 714.54,
+      "end": 717.02
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "com.",
+      "zh": "com。",
+      "start": 717.02,
+      "end": 718.74
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get our programs delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，把节目直接发送到你的安卓或苹果设备上。",
+      "start": 718.74,
+      "end": 740.84
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The writer of this program was Peter Anderson.",
+      "zh": "本节目的作者是 Peter Anderson。",
+      "start": 742.84,
+      "end": 746.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 746.8,
+      "end": 748.7
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The voices you heard were from the United Kingdom and the United States.",
+      "zh": "你听到的声音来自英国和美国。",
+      "start": 749.24,
+      "end": 756.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "All quotes were adapted for this program and voiced by Spotlight.",
+      "zh": "所有引言都为本节目做了改编，并由 Spotlight 配音。",
+      "start": 756.94,
+      "end": 762.3
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "No AI or artificial intelligence was used in this program.",
+      "zh": "本节目没有使用人工智能。",
+      "start": 763.2,
+      "end": 769.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Spotlight programs are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人为真人编写、配音和制作，无论他们住在世界哪个地方。",
+      "start": 769.94,
+      "end": 780.24
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This program is called, “Hobbies Make Us Happy.”",
+      "zh": "本节目名为《爱好让我们快乐》。",
+      "start": 781.56,
+      "end": 785.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "We hope you can join us again for the next Spotlight program.",
+      "zh": "我们希望你能再次加入我们的下一期 Spotlight 节目。",
+      "start": 787.3,
+      "end": 792.82
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 793.5,
+      "end": 793.82
+    }
+  ],
+  "duration": 806.06
+}

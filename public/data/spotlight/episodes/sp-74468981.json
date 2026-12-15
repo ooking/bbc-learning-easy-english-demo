@@ -1,0 +1,929 @@
+{
+  "id": "sp-74468981",
+  "pid": "74468981",
+  "title": "The Birth of Harry Potter",
+  "date": "2026-08-24",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/74468981/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/biography/the-birth-of-harry-potter/",
+  "vocab": [
+    {
+      "term": "poor",
+      "definition": "having little or no money",
+      "zh": "贫穷的"
+    },
+    {
+      "term": "welfare",
+      "definition": "government help for poor people",
+      "zh": "福利"
+    },
+    {
+      "term": "writer",
+      "definition": "a person who writes books",
+      "zh": "作家"
+    },
+    {
+      "term": "wizard",
+      "definition": "a man with magic powers",
+      "zh": "巫师"
+    },
+    {
+      "term": "magic",
+      "definition": "special power to do impossible things",
+      "zh": "魔法"
+    },
+    {
+      "term": "reject",
+      "definition": "to say no to something",
+      "zh": "拒绝"
+    },
+    {
+      "term": "friendship",
+      "definition": "a close relationship between friends",
+      "zh": "友谊"
+    },
+    {
+      "term": "give up",
+      "definition": "to stop trying",
+      "zh": "放弃"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.44,
+      "end": 5.6
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "I’m Alice Irizarry.",
+      "zh": "我是 Alice Irizarry。",
+      "start": 7.02,
+      "end": 7.68
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "And I’m Andrew Devis.",
+      "zh": "我是 Andrew Devis。",
+      "start": 9.34,
+      "end": 10.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 12.88,
+      "end": 16.92
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "这种方式更容易让人们理解，无论他们生活在世界上的哪个地方。",
+      "start": 18.02,
+      "end": 23.22
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She was so sad that she thought about killing herself.",
+      "zh": "她非常悲伤，甚至想过自杀。",
+      "start": 33.04,
+      "end": 38.64
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She was ready to give up.",
+      "zh": "她准备放弃了。",
+      "start": 39.48,
+      "end": 43.08
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She had no money.",
+      "zh": "她没有钱。",
+      "start": 43.66,
+      "end": 45.54
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She had to apply for the welfare system in Scotland.",
+      "zh": "她不得不申请苏格兰的福利制度。",
+      "start": 46.28,
+      "end": 50.96
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Welfare is a government system that gives poor people food, housing, and money.",
+      "zh": "福利是政府为穷人提供食物、住房和金钱的制度。",
+      "start": 52.46,
+      "end": 60.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She spent her days with her young daughter in a small coffee shop called The Elephant House Cafe.",
+      "zh": "她和年幼的女儿在小咖啡馆大象之家咖啡馆（The Elephant House Cafe）度过白天。",
+      "start": 60.64,
+      "end": 69.56
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She could only afford coffee.",
+      "zh": "她只买得起咖啡。",
+      "start": 71.12,
+      "end": 73.78
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She drank it slowly for hours.",
+      "zh": "她慢慢地喝了几个小时。",
+      "start": 74.54,
+      "end": 77.74
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She did not own a computer.",
+      "zh": "她没有电脑。",
+      "start": 78.68,
+      "end": 81.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She wrote page after page in her notepad.",
+      "zh": "她在记事本上一页又一页地写。",
+      "start": 82.32,
+      "end": 85.5
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She was trying to write a book.",
+      "zh": "她试图写一本书。",
+      "start": 86.88,
+      "end": 90.38
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She did not know if anyone would ever read it.",
+      "zh": "她不知道是否有人会读它。",
+      "start": 90.92,
+      "end": 95.56
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She wondered if people would like it.",
+      "zh": "她想知道人们会不会喜欢它。",
+      "start": 96.38,
+      "end": 99.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She hoped she could finish it.",
+      "zh": "她希望自己能完成它。",
+      "start": 100.0,
+      "end": 102.4
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Customers passed her day after day in the small coffee shop.",
+      "zh": "顾客一天又一天地在小咖啡馆里从她身边走过。",
+      "start": 103.92,
+      "end": 109.08
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They had no idea she was writing a book that would become one of the most famous in the world.",
+      "zh": "他们不知道她正在写一本将成为世界上最著名的书之一的书。",
+      "start": 109.08,
+      "end": 120.38
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Today’s Spotlight episode looks at J.K. Rowling.",
+      "zh": "今天的 Spotlight 节目关注 J.K. 罗琳。",
+      "start": 122.0,
+      "end": 125.0
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She is a famous writer who has written 48 books.",
+      "zh": "她是一位著名作家，已经写了48本书。",
+      "start": 125.66,
+      "end": 130.2
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She is worth over a billion dollars.",
+      "zh": "她的身价超过十亿美元。",
+      "start": 131.08,
+      "end": 134.3
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She has won many awards, including the Hans Christian Andersen Literature Award.",
+      "zh": "她赢得了许多奖项，包括汉斯·克里斯蒂安·安徒生文学奖。",
+      "start": 134.3,
+      "end": 142.04
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But none of that seemed possible as she sat in that coffee shop writing in her notepad.",
+      "zh": "但当她坐在那家咖啡馆里在记事本上写作时，这一切似乎都不可能。",
+      "start": 142.72,
+      "end": 148.86
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling was born in Yate, Gloucestershire.",
+      "zh": "罗琳出生在格洛斯特郡的 Yate。",
+      "start": 156.01,
+      "end": 159.31
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She began writing as a young girl.",
+      "zh": "她从小女孩时就开始写作。",
+      "start": 160.33,
+      "end": 163.77
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She loved storytelling.",
+      "zh": "她热爱讲故事。",
+      "start": 164.67,
+      "end": 166.81
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She attended the University of Exeter.",
+      "zh": "她就读于埃克塞特大学。",
+      "start": 166.81,
+      "end": 171.89
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She studied French and the Classics.",
+      "zh": "她学习法语和古典学。",
+      "start": 173.11,
+      "end": 176.29
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The Classics is the study of the ancient Greek and Roman worlds.",
+      "zh": "古典学是研究古希腊和古罗马世界的学科。",
+      "start": 177.37,
+      "end": 183.31
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "After graduating, Rowling spent the late 1980s working different, unsatisfying jobs.",
+      "zh": "毕业后，罗琳在20世纪80年代末做着各种不令人满意的工作。",
+      "start": 184.51,
+      "end": 193.49
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In 1990 Rowling took a train ride that would change her life.",
+      "zh": "1990年，罗琳乘坐了一次将改变她生活的火车。",
+      "start": 193.49,
+      "end": 199.79
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She and the man she was in a relationship with were looking for an apartment in Manchester, England.",
+      "zh": "她和她的男朋友正在英格兰曼彻斯特寻找公寓。",
+      "start": 200.87,
+      "end": 208.19
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They traveled back and forth from London to Manchester.",
+      "zh": "他们在伦敦和曼彻斯特之间来回奔波。",
+      "start": 209.31,
+      "end": 212.97
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "One weekend, Rowling took the train back to London by herself.",
+      "zh": "一个周末，罗琳独自坐火车回伦敦。",
+      "start": 213.99,
+      "end": 218.85
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The train was delayed.",
+      "zh": "火车延误了。",
+      "start": 219.73,
+      "end": 221.71
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling saw a boy waiting on the train platform.",
+      "zh": "罗琳看到一个男孩在火车站台上等候。",
+      "start": 221.71,
+      "end": 226.73
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She suddenly had an idea for a story.",
+      "zh": "她突然有了一个故事的想法。",
+      "start": 227.61,
+      "end": 231.45
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It would be about a boy who is drawn into a world of magical people called wizards.",
+      "zh": "故事讲述一个男孩被卷入一个被称为巫师的魔法人群的世界。",
+      "start": 232.43,
+      "end": 239.79
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The boy eventually fights an evil wizard.",
+      "zh": "这个男孩最终与一个邪恶的巫师战斗。",
+      "start": 240.87,
+      "end": 244.29
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling would later name the boy Harry Potter.",
+      "zh": "罗琳后来给这个男孩起名为哈利·波特。",
+      "start": 245.21,
+      "end": 248.77
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling had nothing to write with on the train.",
+      "zh": "罗琳在火车上没有写作工具。",
+      "start": 249.77,
+      "end": 254.49
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She felt scared to ask anyone for a pen.",
+      "zh": "她害怕向任何人借笔。",
+      "start": 255.19,
+      "end": 259.41
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She was frustrated that she could not start writing her story right away.",
+      "zh": "她感到沮丧，因为她不能马上开始写她的故事。",
+      "start": 260.27,
+      "end": 266.67
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But it ended up helping because it gave Rowling time to think.",
+      "zh": "但这最终有所帮助，因为它给了罗琳思考的时间。",
+      "start": 267.43,
+      "end": 273.77
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She spent the entire four-hour train ride from Manchester to London thinking of ideas for her story.",
+      "zh": "她花了从曼彻斯特到伦敦整整四个小时的火车旅程思考她故事的想法。",
+      "start": 273.77,
+      "end": 285.43
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "When she got home that night, Rowling began writing what would become her first book: Harry Potter and the Philosopher’s Stone.",
+      "zh": "那天晚上回到家后，罗琳开始写后来成为她的第一本书的作品：《哈利·波特与魔法石》。",
+      "start": 286.17,
+      "end": 298.25
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But Rowling faced a great struggle later that year.",
+      "zh": "但罗琳在那一年晚些时候面临了巨大的挣扎。",
+      "start": 302.05,
+      "end": 305.99
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Her mother died at the age of 45 from a terrible disease.",
+      "zh": "她的母亲45岁时死于一种可怕的疾病。",
+      "start": 305.99,
+      "end": 313.05
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling was so sad she needed to move away to a new place.",
+      "zh": "罗琳非常悲伤，她需要搬到一个新地方。",
+      "start": 313.83,
+      "end": 319.17
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She moved to Portugal.",
+      "zh": "她搬到了葡萄牙。",
+      "start": 319.97,
+      "end": 321.51
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She met a newspaper reporter and got married.",
+      "zh": "她遇到了一位报社记者并结婚了。",
+      "start": 322.47,
+      "end": 325.85
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They had a daughter.",
+      "zh": "他们有了一个女儿。",
+      "start": 326.71,
+      "end": 327.73
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But Rowling and her husband had problems.",
+      "zh": "但罗琳和她的丈夫出现了问题。",
+      "start": 328.47,
+      "end": 331.57
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They got divorced.",
+      "zh": "他们离婚了。",
+      "start": 332.25,
+      "end": 333.69
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling moved to Edinburgh, Scotland.",
+      "zh": "罗琳搬到了苏格兰的爱丁堡。",
+      "start": 333.69,
+      "end": 338.37
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She was poor.",
+      "zh": "她很穷。",
+      "start": 339.85,
+      "end": 341.03
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling went on welfare.",
+      "zh": "罗琳靠福利生活。",
+      "start": 342.53,
+      "end": 344.19
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She spent many days in the Elephant House Cafe with her daughter.",
+      "zh": "她和女儿在大象之家咖啡馆度过了许多天。",
+      "start": 345.41,
+      "end": 351.47
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling continued to try to finish her book.",
+      "zh": "罗琳继续努力完成她的书。",
+      "start": 352.95,
+      "end": 357.15
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling later said:",
+      "zh": "罗琳后来表示：",
+      "start": 358.15,
+      "end": 359.95
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“I was as poor as it is possible to be in modern Britain, without being homeless.”",
+      "zh": "“在现代英国，我穷到了极点，只差没有无家可归。”",
+      "start": 359.95,
+      "end": 368.33
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It took Rowling several years to finish her book.",
+      "zh": "罗琳花了几年时间才完成她的书。",
+      "start": 369.69,
+      "end": 373.71
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "When it was done, Rowling sent it to many literary agents and publishing houses.",
+      "zh": "完成后，罗琳把它寄给了许多文学经纪人和出版社。",
+      "start": 374.29,
+      "end": 380.53
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They all rejected it.",
+      "zh": "他们都拒绝了它。",
+      "start": 381.47,
+      "end": 383.45
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling said:",
+      "zh": "罗琳说：",
+      "start": 383.99,
+      "end": 385.05
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“The first agent to whom I sent my first three chapters had sent my manuscript back so fast that it seemed like they sent it back the same day it arrived.”",
+      "zh": "“我寄出前三章的第一个经纪人把我的手稿退回得太快了，好像他们在收到当天就寄回来了。”",
+      "start": 385.05,
+      "end": 399.48
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Twelve publishers and agents turned down Rowling.",
+      "zh": "十二家出版社和经纪人拒绝了罗琳。",
+      "start": 402.34,
+      "end": 406.3
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But one agent, Christopher Little, saw the power of the story.",
+      "zh": "但一位经纪人 Christopher Little 看到了这个故事的力量。",
+      "start": 407.18,
+      "end": 413.56
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He agreed to represent Rowling and submit her book to publishers.",
+      "zh": "他同意代表罗琳，并把她的书提交给出版社。",
+      "start": 413.56,
+      "end": 420.34
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Little said:",
+      "zh": "Little 说：",
+      "start": 421.68,
+      "end": 423.4
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“I loved the story and the heroism.",
+      "zh": "“我喜欢这个故事和英雄主义。",
+      "start": 424.18,
+      "end": 426.82
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "I liked the friendship between the three main characters.",
+      "zh": "我喜欢三个主要角色之间的友谊。",
+      "start": 427.9,
+      "end": 431.46
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "The owls and magic were great.”",
+      "zh": "猫头鹰和魔法太棒了。”",
+      "start": 432.26,
+      "end": 435.12
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "In Rowling’s book, Harry Potter thinks he is just a normal boy.",
+      "zh": "在罗琳的书中，哈利·波特认为自己只是一个普通的男孩。",
+      "start": 436.32,
+      "end": 441.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But he discovers that he is a wizard with magical powers.",
+      "zh": "但他发现自己是一个拥有魔法力量的巫师。",
+      "start": 441.86,
+      "end": 447.68
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He attends a special school called Hogwarts School of Witchcraft and Wizardry.",
+      "zh": "他就读于一所名为霍格沃茨魔法学校的特殊学校。",
+      "start": 448.7,
+      "end": 455.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Potter makes two good friends, Ron Weasley and Hermione Granger.",
+      "zh": "波特交了两个好朋友，罗恩·韦斯莱和赫敏·格兰杰。",
+      "start": 455.88,
+      "end": 461.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "These friends were inspired by Rowling’s own college friends.",
+      "zh": "这些朋友的灵感来自罗琳自己的大学朋友。",
+      "start": 462.84,
+      "end": 467.32
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She simply made Potter, Weasley, and Granger eleven years old.",
+      "zh": "她只是把波特、韦斯莱和格兰杰设定为十一岁。",
+      "start": 467.32,
+      "end": 473.74
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling used some of the buildings surrounding her in Edinburgh, Scotland as inspiration for Hogwarts.",
+      "zh": "罗琳以苏格兰爱丁堡周围的一些建筑作为霍格沃茨的灵感。",
+      "start": 474.74,
+      "end": 483.78
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Victoria Street in Edinburgh inspired the street where Potter buys his first magic wand.",
+      "zh": "爱丁堡的维多利亚街启发了波特购买第一根魔杖的那条街道。",
+      "start": 484.86,
+      "end": 492.88
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling used names found on tombstones at a local graveyard.",
+      "zh": "罗琳使用了当地墓地墓碑上的名字。",
+      "start": 493.87,
+      "end": 499.7
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Greyfriar’s Kirkyard inspired some of the names for the characters in her story.",
+      "zh": "Greyfriar's Kirkyard 为她故事中的一些角色名字提供了灵感。",
+      "start": 502.62,
+      "end": 508.54
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling’s book became popular.",
+      "zh": "罗琳的书变得受欢迎。",
+      "start": 510.46,
+      "end": 512.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It sold 120,000,000 copies.",
+      "zh": "它卖出了120,000,000册。",
+      "start": 513.0,
+      "end": 517.04
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling wrote six more Harry Potter novels.",
+      "zh": "罗琳又写了六部《哈利·波特》小说。",
+      "start": 518.14,
+      "end": 521.4
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They sold a total of more than 600,000,000 copies.",
+      "zh": "它们总共卖出了超过600,000,000册。",
+      "start": 521.4,
+      "end": 527.42
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Today, the books have been translated into more than 85 languages.",
+      "zh": "今天，这些书已被翻译成85多种语言。",
+      "start": 528.42,
+      "end": 534.66
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling’s Harry Potter books were made into films.",
+      "zh": "罗琳的《哈利·波特》书籍被拍成了电影。",
+      "start": 536.52,
+      "end": 539.62
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The films earned almost $8,000,000,000.",
+      "zh": "这些电影赚了将近8,000,000,000美元。",
+      "start": 540.34,
+      "end": 542.16
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling became the richest writer in history.",
+      "zh": "罗琳成为了历史上最富有的作家。",
+      "start": 544.8,
+      "end": 548.88
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling has never forgotten what it was like to be poor.",
+      "zh": "罗琳从未忘记贫穷是什么感觉。",
+      "start": 552.72,
+      "end": 558.24
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She wants to help those in need.",
+      "zh": "她想帮助那些有需要的人。",
+      "start": 559.32,
+      "end": 562.12
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She has been generous with her fortune.",
+      "zh": "她对自己的财富非常慷慨。",
+      "start": 563.06,
+      "end": 565.98
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She started a charity called Lumos to help children in need across the world.",
+      "zh": "她创办了一个名为 Lumos 的慈善机构，帮助世界各地有需要的儿童。",
+      "start": 566.82,
+      "end": 574.82
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling has donated millions of dollars to this foundation.",
+      "zh": "罗琳已向这个基金会捐赠了数百万美元。",
+      "start": 575.8,
+      "end": 580.54
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She has also donated much money to charities that help women and children who are victims of violence.",
+      "zh": "她还向帮助遭受暴力侵害的妇女和儿童的慈善机构捐赠了很多钱。",
+      "start": 580.54,
+      "end": 591.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "She started the Anne Rowling Regenerative Neurology Clinic, named after her mother.",
+      "zh": "她创办了以她母亲命名的 Anne Rowling 再生神经病学诊所。",
+      "start": 592.56,
+      "end": 600.36
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Rowling has contributed to many other charities across the world.",
+      "zh": "罗琳为世界各地的许多其他慈善机构做出了贡献。",
+      "start": 601.68,
+      "end": 607.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling hoped to create a world in her Harry Potter books where readers could escape.",
+      "zh": "罗琳希望在她的《哈利·波特》书籍中创造一个读者可以逃避现实的世界。",
+      "start": 608.22,
+      "end": 615.42
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She filled her books with interesting characters and exciting adventures.",
+      "zh": "她在书中充满了有趣的角色和令人兴奋的冒险。",
+      "start": 616.28,
+      "end": 621.92
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling stressed the importance of friendship and loyalty between Potter, Weasley, and Granger as they fought evil forces.",
+      "zh": "罗琳强调了波特、韦斯莱和格兰杰在与邪恶势力战斗时友谊和忠诚的重要性。",
+      "start": 622.96,
+      "end": 632.7
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling hoped to inspire children and adults to make positive changes to the world.",
+      "zh": "罗琳希望激励儿童和成人为世界带来积极的改变。",
+      "start": 632.7,
+      "end": 640.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "She has always wanted them to understand that anyone can make a difference.",
+      "zh": "她一直希望他们明白，任何人都可以带来改变。",
+      "start": 641.08,
+      "end": 647.08
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They just cannot give up.",
+      "zh": "他们只是不能放弃。",
+      "start": 648.02,
+      "end": 650.62
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Rowling knows this from personal experience.",
+      "zh": "罗琳从亲身经历中知道这一点。",
+      "start": 651.46,
+      "end": 654.9
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Have you read any Harry Potter books or seen any of the films?",
+      "zh": "你读过《哈利·波特》书籍或看过任何一部电影吗？",
+      "start": 658.23,
+      "end": 664.47
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Which is your favorite?",
+      "zh": "哪一部是你最喜欢的？",
+      "start": 665.81,
+      "end": 667.37
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Have you ever wanted to write a book like J.K. Rowling?",
+      "zh": "你曾经想像 J.K. 罗琳一样写一本书吗？",
+      "start": 668.67,
+      "end": 673.61
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www.",
+      "start": 675.03,
+      "end": 680.31
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 680.31,
+      "end": 683.15
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "com.",
+      "zh": "com。",
+      "start": 683.15,
+      "end": 684.89
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get our programs delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的 Spotlight English 官方应用，把我们的节目直接发送到你的安卓或苹果设备上。",
+      "start": 684.89,
+      "end": 706.07
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The writer of this episode was Peter Anderson.",
+      "zh": "本集的作者是 Peter Anderson。",
+      "start": 707.07,
+      "end": 711.41
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 712.43,
+      "end": 715.05
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The voices you heard were from the United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 715.97,
+      "end": 722.29
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为本集做了改编，并由 Spotlight 配音。",
+      "start": 723.05,
+      "end": 728.57
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "本集没有使用 AI 或人工智能。",
+      "start": 729.47,
+      "end": 734.47
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人编写、配音和制作，为真人服务，无论他们生活在世界上的哪个地方。",
+      "start": 734.47,
+      "end": 746.41
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "This Spotlight episode is called “The Birth of Harry Potter.”",
+      "zh": "本集 Spotlight 名为《哈利·波特的诞生》。",
+      "start": 747.35,
+      "end": 752.13
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次加入我们，收听下一集 Spotlight。",
+      "start": 753.67,
+      "end": 758.55
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 759.69,
+      "end": 759.99
+    }
+  ],
+  "duration": 771.37
+}

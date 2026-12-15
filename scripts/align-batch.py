@@ -5,7 +5,7 @@ Same method as align.py (faster-whisper base.en word timestamps matched
 against the official transcript), parallelised across processes. MP3s are
 downloaded to temp files only and deleted after alignment.
 
-Usage: .venv/bin/python scripts/align-batch.py [workers]
+Usage: [EPISODES_DIR=public/data/spotlight/episodes] WHISPER_MODEL=tiny.en .venv/bin/python scripts/align-batch.py [workers]
 """
 import difflib
 import json
@@ -19,7 +19,7 @@ from multiprocessing import Pool
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EP_DIR = ROOT / "public/data/episodes"
+EP_DIR = Path(os.environ.get("EPISODES_DIR", ROOT / "public/data/episodes"))
 MODEL = os.environ.get("WHISPER_MODEL", "base.en")
 
 _model = None

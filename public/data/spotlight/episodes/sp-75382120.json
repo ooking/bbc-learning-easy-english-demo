@@ -1,0 +1,754 @@
+{
+  "id": "sp-75382120",
+  "pid": "75382120",
+  "title": "The World Takes Comfort in Comfort Food",
+  "date": "2026-09-28",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/75382120/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/food-drink/the-world-takes-comfort-in-comfort-food/",
+  "vocab": [
+    {
+      "term": "comfort food",
+      "definition": "food that makes you feel happy and safe",
+      "zh": "慰藉食物；治愈系食物"
+    },
+    {
+      "term": "lonely",
+      "definition": "feeling sad because you are alone",
+      "zh": "孤独的"
+    },
+    {
+      "term": "smell",
+      "definition": "the sense that lets you notice scents; a scent",
+      "zh": "气味；闻"
+    },
+    {
+      "term": "recipe",
+      "definition": "instructions for making a dish",
+      "zh": "食谱；做法"
+    },
+    {
+      "term": "generation",
+      "definition": "people born around the same time; parents, children, etc.",
+      "zh": "一代人"
+    },
+    {
+      "term": "bake",
+      "definition": "to cook food in an oven",
+      "zh": "烘烤"
+    },
+    {
+      "term": "ingredient",
+      "definition": "one of the foods used to make a dish",
+      "zh": "原料；配料"
+    },
+    {
+      "term": "remind",
+      "definition": "to make someone remember something",
+      "zh": "提醒；使想起"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Roger Basick",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 64.36,
+      "end": 65.56
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "I’m Roger Basick.",
+      "zh": "我是 Roger Basick。",
+      "start": 66.7,
+      "end": 67.12
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "And I’m Paula Devis.",
+      "zh": "我是 Paula Devis。",
+      "start": 68.24,
+      "end": 69.58
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 71.44,
+      "end": 76.66
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们住在世界哪里，这种方式都更容易让人理解。",
+      "start": 78.04,
+      "end": 84.16
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "French-fried potatoes covered in meat gravy and fresh cheese curd.",
+      "zh": "炸薯条上面盖着肉汁和新鲜的奶酪凝块。",
+      "start": 94.3,
+      "end": 98.02
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Pickled jalapenos with black beans and creamy avocado fruit.",
+      "zh": "腌制的墨西哥辣椒配黑豆和奶油般的牛油果。",
+      "start": 99.78,
+      "end": 106.3
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Soft pork and corn in warm, spicy broth.",
+      "zh": "柔软的猪肉和玉米放在温暖、辛辣的汤里。",
+      "start": 107.3,
+      "end": 112.1
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Moist sponge cake with dried date fruit.",
+      "zh": "湿润的海绵蛋糕配干枣。",
+      "start": 113.14,
+      "end": 116.9
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "These are comfort foods from around the world.",
+      "zh": "这些是来自世界各地的慰藉食物。",
+      "start": 117.7,
+      "end": 123.34
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Each dish has a different name.",
+      "zh": "每道菜都有不同的名字。",
+      "start": 124.16,
+      "end": 126.74
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But they share a common purpose.",
+      "zh": "但它们有着共同的目的。",
+      "start": 127.38,
+      "end": 130.3
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They make people feel happy.",
+      "zh": "它们让人们感到快乐。",
+      "start": 131.38,
+      "end": 133.46
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They help the lonely remember their homes and families.",
+      "zh": "它们帮助孤独的人记住他们的家和家人。",
+      "start": 134.48,
+      "end": 138.68
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They reconnect adults with their youth.",
+      "zh": "它们让成年人重新联系到他们的青春。",
+      "start": 139.92,
+      "end": 142.98
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They remind everyone that they are not alone.",
+      "zh": "它们提醒每个人，他们并不孤单。",
+      "start": 143.58,
+      "end": 148.16
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They bring comfort to those in need.",
+      "zh": "它们给有需要的人带来安慰。",
+      "start": 149.34,
+      "end": 152.68
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Today’s Spotlight looks at comfort food dishes from different parts of the world.",
+      "zh": "今天的 Spotlight 看看世界不同地方的慰藉食物菜肴。",
+      "start": 153.68,
+      "end": 161.08
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "We explore why these meals mean so much to people.",
+      "zh": "我们探索为什么这些饭菜对人们意义重大。",
+      "start": 162.0,
+      "end": 168.06
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "We talk about why a dish is called “comfort food.”",
+      "zh": "我们谈论为什么一道菜被称为“慰藉食物”。",
+      "start": 168.78,
+      "end": 175.18
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "We examine food instructions that have been passed down through generations.",
+      "zh": "我们研究代代相传的食物做法。",
+      "start": 176.22,
+      "end": 183.62
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "We celebrate the power of food made with love.",
+      "zh": "我们庆祝用爱制作的食物的力量。",
+      "start": 184.92,
+      "end": 190.36
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "What is comfort food?",
+      "zh": "什么是慰藉食物？",
+      "start": 193.88,
+      "end": 196.14
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The term “comfort food” was first used in 1966 in an article in the Palm Beach Post.",
+      "zh": "“慰藉食物”这个词首次在 1966 年《棕榈滩邮报》的一篇文章中使用。",
+      "start": 196.14,
+      "end": 205.7
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Yet the idea behind comfort food has existed for much longer.",
+      "zh": "然而，慰藉食物背后的想法已经存在了很长时间。",
+      "start": 206.72,
+      "end": 212.08
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "There are certain meals that make a person happy.",
+      "zh": "有些饭菜会让一个人快乐。",
+      "start": 213.12,
+      "end": 216.64
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Maybe it is a warm dish that a mother makes for her son when he feels tired.",
+      "zh": "也许是母亲在儿子感到累时为他做的温暖菜肴。",
+      "start": 217.66,
+      "end": 223.58
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Perhaps it is a meal that a family eats together every week.",
+      "zh": "也许是家人每周一起吃的一顿饭。",
+      "start": 224.48,
+      "end": 230.38
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Comfort food dishes are different around the world.",
+      "zh": "世界各地的慰藉食物菜肴各不相同。",
+      "start": 230.8,
+      "end": 234.68
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "But they all make people feel better.",
+      "zh": "但它们都让人们感觉更好。",
+      "start": 235.12,
+      "end": 238.16
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Writer C.A. Pinkham says:",
+      "zh": "作家 C.A. Pinkham 说：",
+      "start": 239.58,
+      "end": 242.34
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“An American might reach for a grilled cheese sandwich.",
+      "zh": "“一个美国人可能会拿一个烤奶酪三明治。",
+      "start": 243.13,
+      "end": 249.46
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Someone in Vietnam might crave a bowl of pho.",
+      "zh": "越南的某个人可能会渴望一碗越南河粉。",
+      "start": 250.88,
+      "end": 255.1
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "An Italian could feel comforted by some risotto.",
+      "zh": "一个意大利人可能会被一些意大利烩饭安慰。",
+      "start": 256.22,
+      "end": 261.78
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "But the idea of food that makes you happy is a basic part of the human condition.”",
+      "zh": "但让食物使你快乐的想法是人类状况的基本部分。”",
+      "start": 262.48,
+      "end": 272.78
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "The smell of a specific dish can make people remember the past.",
+      "zh": "一道特定菜肴的气味可以让人们记住过去。",
+      "start": 277.5,
+      "end": 284.42
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "It could be the smoky smell of meat cooking slowly for hours in Austin, Texas.",
+      "zh": "它可能是在德克萨斯州奥斯汀慢慢烹饪数小时的肉的烟熏味。",
+      "start": 285.18,
+      "end": 295.88
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Or it could be the delicious scent of chicken, rice, garlic, onions, and bell peppers in the Cuban dish arroz con pollo.",
+      "zh": "或者它可能是古巴菜 arroz con pollo 中鸡肉、米饭、大蒜、洋葱和甜椒的美味香气。",
+      "start": 296.86,
+      "end": 311.34
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Some dishes just smell like home.",
+      "zh": "有些菜肴闻起来就像家。",
+      "start": 314.98,
+      "end": 319.1
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Dr. Shahram Heshmat writes:",
+      "zh": "Shahram Heshmat 博士写道：",
+      "start": 320.36,
+      "end": 323.8
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“There is a strong link between scents and emotional memory.",
+      "zh": "“气味和情感记忆之间有着强烈的联系。",
+      "start": 324.68,
+      "end": 330.56
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "The smell of foods can help us remember detailed emotional memories of our past.”",
+      "zh": "食物的气味可以帮助我们记住过去详细的情感记忆。”",
+      "start": 330.56,
+      "end": 339.72
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Shirley Karasawa is a Japanese cooking instructor.",
+      "zh": "Shirley Karasawa 是一名日本烹饪教师。",
+      "start": 343.2,
+      "end": 347.04
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Her mother was a teenager when she first moved to the United States.",
+      "zh": "她的母亲第一次搬到美国时还是个青少年。",
+      "start": 348.06,
+      "end": 352.58
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She learned to bake by watching neighbors.",
+      "zh": "她通过观察邻居学会了烘焙。",
+      "start": 353.5,
+      "end": 356.44
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "She made everything very large.",
+      "zh": "她把所有东西都做得非常大。",
+      "start": 357.46,
+      "end": 359.74
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Her cookies were huge.",
+      "zh": "她的饼干很大。",
+      "start": 360.6,
+      "end": 362.3
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Her cupcakes were too big for the pan.",
+      "zh": "她的纸杯蛋糕对烤盘来说太大了。",
+      "start": 362.3,
+      "end": 366.14
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Later, she taught Shirley her method.",
+      "zh": "后来，她教 Shirley 她的方法。",
+      "start": 367.64,
+      "end": 370.3
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Shirley says:",
+      "zh": "Shirley 说：",
+      "start": 371.36,
+      "end": 372.74
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "“They were not perfect and beautiful like other American moms’ baked goods.",
+      "zh": "“它们不像其他美国妈妈的烘焙食品那样完美漂亮。",
+      "start": 373.36,
+      "end": 381.1
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "But they always tasted the best.",
+      "zh": "但它们总是味道最好。",
+      "start": 382.08,
+      "end": 386.66
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "I asked Mom why she made everything so big.",
+      "zh": "我问妈妈为什么她把所有东西都做得这么大。",
+      "start": 388.61,
+      "end": 394.53
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "She told me, ‘So you do not have to eat so many.",
+      "zh": "她告诉我：‘这样你就不必吃那么多了。",
+      "start": 395.79,
+      "end": 401.63
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "And it is bad luck to make anything too small.”",
+      "zh": "而且把任何东西做得太小都是不吉利的。’”",
+      "start": 402.91,
+      "end": 407.21
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Poutine is a popular comfort food in Canada.",
+      "zh": "Poutine 是加拿大流行的慰藉食物。",
+      "start": 408.57,
+      "end": 413.15
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "It is French-fried potatoes with meat gravy and cheese curd.",
+      "zh": "它是炸薯条配肉汁和奶酪凝块。",
+      "start": 413.15,
+      "end": 423.59
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Chilaquiles are part of many Mexican breakfasts.",
+      "zh": "Chilaquiles 是许多墨西哥早餐的一部分。",
+      "start": 424.89,
+      "end": 429.53
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Cooks prepare them by placing black beans, avocado fruit, pickled jalapenos, cheese, and salsa on thin flatbread.",
+      "zh": "厨师通过在薄的扁面包上放黑豆、牛油果、腌墨西哥辣椒、奶酪和莎莎酱来准备它们。",
+      "start": 430.49,
+      "end": 444.33
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Bobotie is a national obsession in South Africa.",
+      "zh": "Bobotie 是南非的全国痴迷食物。",
+      "start": 445.91,
+      "end": 450.45
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "It has a base of spiced meat and bay leaves.",
+      "zh": "它以加香料的肉和月桂叶为底。",
+      "start": 451.57,
+      "end": 456.13
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Cooks cover the dish with dried fruit and a sweet custard sauce.",
+      "zh": "厨师用干果和甜蛋奶酱覆盖这道菜。",
+      "start": 457.11,
+      "end": 463.89
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Then they bake it.",
+      "zh": "然后他们烘烤它。",
+      "start": 464.55,
+      "end": 467.13
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Pozole dates to the Aztec Empire in the fourteenth century.",
+      "zh": "Pozole 可以追溯到 14 世纪的阿兹特克帝国。",
+      "start": 471.59,
+      "end": 475.91
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "It is a thick soup with pork, corn, garlic, and spicy chiles.",
+      "zh": "它是一种浓汤，有猪肉、玉米、大蒜和辛辣的辣椒。",
+      "start": 477.07,
+      "end": 483.83
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Pho is a comforting Vietnamese broth served with vegetables, noodles, herbs, beef, or chicken.",
+      "zh": "越南河粉是一种令人安慰的越南汤，配蔬菜、面条、香草、牛肉或鸡肉。",
+      "start": 485.83,
+      "end": 494.25
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "In the United Kingdom, sticky toffee pudding is a treat.",
+      "zh": "在英国，太妃糖布丁是一种美味。",
+      "start": 495.15,
+      "end": 500.31
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "It is made with sponge cake, dates, and toffee sauce.",
+      "zh": "它由海绵蛋糕、枣和太妃糖酱制成。",
+      "start": 501.27,
+      "end": 506.39
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "People often serve it with ice cream or custard.",
+      "zh": "人们经常配冰淇淋或蛋奶酱一起吃。",
+      "start": 507.75,
+      "end": 511.21
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Instructions to make these delightful comfort foods are passed down through generations.",
+      "zh": "制作这些美味慰藉食物的做法代代相传。",
+      "start": 512.21,
+      "end": 520.53
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Writer Nancy Mock tells of her grandmother’s recipe for Green Tomato Pie.",
+      "zh": "作家 Nancy Mock 讲述了她祖母的青番茄派食谱。",
+      "start": 522.39,
+      "end": 530.23
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "The simple ingredients include sugar, cinnamon, pie crust dough, and green tomatoes.",
+      "zh": "简单的原料包括糖、肉桂、派皮面团和青番茄。",
+      "start": 531.43,
+      "end": 541.23
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "But when put together in the oven, something special happens.",
+      "zh": "但当它们一起放进烤箱时，一些特别的事情发生了。",
+      "start": 542.19,
+      "end": 548.45
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Nancy says:",
+      "zh": "Nancy 说：",
+      "start": 548.45,
+      "end": 550.91
+    },
+    {
+      "speaker": "Voice 6",
+      "en": "“When green tomatoes are baked with sugar and cinnamon, the change is almost magical.",
+      "zh": "“当青番茄和糖、肉桂一起烘烤时，变化几乎是神奇的。",
+      "start": 552.17,
+      "end": 559.49
+    },
+    {
+      "speaker": "Voice 6",
+      "en": "The tomatoes settle as they cook.",
+      "zh": "番茄在烹饪时沉淀下来。",
+      "start": 560.57,
+      "end": 563.01
+    },
+    {
+      "speaker": "Voice 6",
+      "en": "They lose their sour taste.",
+      "zh": "它们失去了酸味。",
+      "start": 563.71,
+      "end": 565.83
+    },
+    {
+      "speaker": "Voice 6",
+      "en": "But they keep some of their shape.",
+      "zh": "但它们保留了一些形状。",
+      "start": 566.27,
+      "end": 568.25
+    },
+    {
+      "speaker": "Voice 6",
+      "en": "The filling almost tastes like apple pie.”",
+      "zh": "馅料尝起来几乎像苹果派。”",
+      "start": 569.27,
+      "end": 572.65
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The secret of comfort foods is that they really are magical.",
+      "zh": "慰藉食物的秘密是它们真的很神奇。",
+      "start": 576.33,
+      "end": 581.95
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They can never be forgotten or replaced.",
+      "zh": "它们永远不会被忘记或取代。",
+      "start": 583.03,
+      "end": 586.07
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "One smell can carry someone home.",
+      "zh": "一种气味可以把某人带回家。",
+      "start": 587.29,
+      "end": 590.27
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They can feel like a hug from someone you loved years ago.",
+      "zh": "它们感觉就像多年前你爱的人的拥抱。",
+      "start": 591.11,
+      "end": 595.33
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "They are a faithful reminder that no one ever needs to feel alone.",
+      "zh": "它们忠实地提醒我们，没有人需要感到孤单。",
+      "start": 596.55,
+      "end": 602.13
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "What is your favorite comfort food?",
+      "zh": "你最喜欢的慰藉食物是什么？",
+      "start": 603.6,
+      "end": 607.2
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "When do you like to eat it?",
+      "zh": "你喜欢什么时候吃它？",
+      "start": 608.12,
+      "end": 610.82
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Is it a recipe passed down from your parents?",
+      "zh": "它是你父母传下来的食谱吗？",
+      "start": 612.04,
+      "end": 616.2
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www.",
+      "start": 617.54,
+      "end": 623.62
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 623.62,
+      "end": 627.16
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "com.",
+      "zh": "com。",
+      "start": 627.16,
+      "end": 628.8
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你也可以通过我们免费的官方 Spotlight English 应用程序，将 Spotlight 节目直接发送到你的 Android 或 Apple 设备上。",
+      "start": 628.8,
+      "end": 655.62
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The writer of this episode was Peter Anderson.",
+      "zh": "本期节目的作者是 Peter Anderson。",
+      "start": 656.62,
+      "end": 659.76
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 660.78,
+      "end": 662.32
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "The voices you heard were from United States and the United Kingdom.",
+      "zh": "你听到的声音来自美国和英国。",
+      "start": 664.12,
+      "end": 669.34
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为本期节目进行了改编，并由 Spotlight 配音。",
+      "start": 670.34,
+      "end": 675.52
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "本期节目没有使用 AI 或人工智能。",
+      "start": 676.5,
+      "end": 681.14
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人编写、配音和制作，为真人服务，无论他们住在世界哪里。",
+      "start": 681.14,
+      "end": 692.78
+    },
+    {
+      "speaker": "Roger Basick",
+      "en": "This episode is called “The World Takes Comfort in Comfort Food.”",
+      "zh": "本期节目叫做《世界在慰藉食物中找到安慰》。",
+      "start": 693.94,
+      "end": 699.7
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次收听下一期 Spotlight 节目。",
+      "start": 700.78,
+      "end": 706.98
+    },
+    {
+      "speaker": "Paula Devis",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 707.74,
+      "end": 708.14
+    }
+  ],
+  "duration": 719.62
+}

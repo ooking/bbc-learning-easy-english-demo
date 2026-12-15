@@ -1,0 +1,1230 @@
+{
+  "id": "sp-72810963",
+  "pid": "72810963",
+  "title": "Moonwalker: The Life of Michael Jackson",
+  "date": "2026-07-06",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/72810963/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/biography/moonwalker-the-life-of-michael-jackson/",
+  "vocab": [
+    {
+      "term": "album",
+      "definition": "a collection of songs",
+      "zh": "专辑"
+    },
+    {
+      "term": "popular",
+      "definition": "liked by many people",
+      "zh": "受欢迎的；流行的"
+    },
+    {
+      "term": "influential",
+      "definition": "having a strong effect on people",
+      "zh": "有影响力的"
+    },
+    {
+      "term": "moonwalk",
+      "definition": "a dance move sliding backwards while seeming to walk forward",
+      "zh": "太空步"
+    },
+    {
+      "term": "producer",
+      "definition": "a person who guides the recording of music",
+      "zh": "制作人"
+    },
+    {
+      "term": "award",
+      "definition": "a prize for doing something well",
+      "zh": "奖项"
+    },
+    {
+      "term": "accuse",
+      "definition": "to say someone did something wrong",
+      "zh": "指控"
+    },
+    {
+      "term": "fan",
+      "definition": "a person who loves a singer or group",
+      "zh": "粉丝"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Colin Lowther",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.02,
+      "end": 5.22
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "I’m Colin Lowther.",
+      "zh": "我是 Colin Lowther。",
+      "start": 6.8,
+      "end": 7.3
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "And I’m Megan Nollet.",
+      "zh": "我是 Megan Nollet。",
+      "start": 8.52,
+      "end": 10.14
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 11.92,
+      "end": 17.04
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "这样更容易让人理解，不管他们住在世界哪个地方。",
+      "start": 18.36,
+      "end": 25.94
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "A music album is a collection of songs.",
+      "zh": "音乐专辑是歌曲的集合。",
+      "start": 32.31,
+      "end": 37.23
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But this was more than a collection of songs.",
+      "zh": "但这不仅仅是歌曲的集合。",
+      "start": 37.23,
+      "end": 43.09
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It was the collection.",
+      "zh": "它是那个集合。",
+      "start": 43.95,
+      "end": 45.99
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It changed the music industry.",
+      "zh": "它改变了音乐产业。",
+      "start": 47.19,
+      "end": 50.53
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It broke racial barriers.",
+      "zh": "它打破了种族障碍。",
+      "start": 51.63,
+      "end": 54.27
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It lifted the economy.",
+      "zh": "它提升了经济。",
+      "start": 55.39,
+      "end": 57.45
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It changed people’s lives.",
+      "zh": "它改变了人们的生活。",
+      "start": 58.35,
+      "end": 61.39
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But most of all, this album captured a time and place better than any album since The Beatles’ music had in the 1960s.",
+      "zh": "但最重要的是，这张专辑比自20世纪60年代披头士乐队音乐以来的任何专辑都更好地捕捉了一个时间和地点。",
+      "start": 61.39,
+      "end": 79.63
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It defined the decade of the 1980s.",
+      "zh": "它定义了20世纪80年代。",
+      "start": 79.63,
+      "end": 85.87
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Everyone knew its name.",
+      "zh": "每个人都知道它的名字。",
+      "start": 85.87,
+      "end": 88.83
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Everyone owned a copy.",
+      "zh": "每个人都有一份。",
+      "start": 90.05,
+      "end": 92.19
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Its title was just one word.",
+      "zh": "它的标题只有一个词。",
+      "start": 93.17,
+      "end": 96.47
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "And that word became one of the most famous in music history: Thriller.",
+      "zh": "那个词成为音乐史上最著名的词之一：Thriller。",
+      "start": 97.29,
+      "end": 105.59
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Today’s Spotlight looks at Michael Jackson.",
+      "zh": "今天的 Spotlight 来看 Michael Jackson。",
+      "start": 111.59,
+      "end": 114.47
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson was born in 1958 in a small town in the state of Indiana in the United States.",
+      "zh": "Jackson 1958年出生在美国印第安纳州的一个小镇。",
+      "start": 115.37,
+      "end": 125.51
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He was African American.",
+      "zh": "他是非洲裔美国人。",
+      "start": 126.41,
+      "end": 128.51
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He had nine brothers and sisters.",
+      "zh": "他有九个兄弟姐妹。",
+      "start": 129.53,
+      "end": 132.31
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson’s father strongly encouraged his children to learn about music.",
+      "zh": "Jackson 的父亲强烈鼓励他的孩子学习音乐。",
+      "start": 134.23,
+      "end": 140.23
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They sang together, learned how to play instruments, and danced.",
+      "zh": "他们一起唱歌，学习演奏乐器，并跳舞。",
+      "start": 140.23,
+      "end": 147.31
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson was only five years old when he joined his brothers’ group, The Jackson 5.",
+      "zh": "Jackson 只有五岁时就加入了他兄弟们的组合 The Jackson 5。",
+      "start": 148.11,
+      "end": 156.85
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Soon, Jackson became the lead singer because of his great singing ability.",
+      "zh": "很快，Jackson 因出色的歌唱能力成为主唱。",
+      "start": 158.51,
+      "end": 167.15
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "He was fun to watch perform.",
+      "zh": "看他表演很有趣。",
+      "start": 167.15,
+      "end": 171.79
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They had shows at local schools and talent competitions.",
+      "zh": "他们在当地学校和才艺比赛中演出。",
+      "start": 172.69,
+      "end": 178.43
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They won many fans.",
+      "zh": "他们赢得了许多粉丝。",
+      "start": 179.45,
+      "end": 181.85
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson’s father, Joe, managed their group.",
+      "zh": "Jackson 的父亲 Joe 管理他们的组合。",
+      "start": 183.61,
+      "end": 186.53
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He wanted them to succeed.",
+      "zh": "他希望他们成功。",
+      "start": 187.41,
+      "end": 188.93
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He demanded a lot of his children, especially Michael.",
+      "zh": "他对孩子要求很多，尤其是 Michael。",
+      "start": 189.87,
+      "end": 194.29
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson later admitted that his father sometimes hit him.",
+      "zh": "Jackson 后来承认他的父亲有时打他。",
+      "start": 195.16,
+      "end": 201.13
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson said:",
+      "zh": "Jackson 说：",
+      "start": 201.89,
+      "end": 203.41
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“He was very hard on us, very firm.",
+      "zh": "“他对我们非常严厉，非常坚定。",
+      "start": 204.01,
+      "end": 209.05
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "Just a look would frighten you, you know.”",
+      "zh": "只要一个眼神就会吓到你，你知道。”",
+      "start": 210.01,
+      "end": 214.31
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "In 1969, Motown Records in Detroit, Michigan signed The Jackson 5 to record for them.",
+      "zh": "1969年，密歇根州底特律的 Motown Records 签下 The Jackson 5 为他们录音。",
+      "start": 218.15,
+      "end": 232.43
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The group made pop music, short for popular.",
+      "zh": "这个组合制作流行音乐，pop 是 popular 的缩写。",
+      "start": 233.63,
+      "end": 238.89
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Their music appealed to many people.",
+      "zh": "他们的音乐吸引了许多人。",
+      "start": 239.83,
+      "end": 243.71
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The Jackson 5 had several popular songs throughout the 1970s, including “I Want You Back,” “ABC,” and “I’ll Be There.”",
+      "zh": "The Jackson 5 在20世纪70年代有几首受欢迎的歌曲，包括《I Want You Back》、《ABC》和《I’ll Be There》。",
+      "start": 243.71,
+      "end": 262.07
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson became well-known as the main singer for The Jackson 5.",
+      "zh": "Jackson 作为 The Jackson 5 的主唱而出名。",
+      "start": 263.41,
+      "end": 267.91
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He also released two albums without the group during the nineteen seventies, including the popular Off the Wall album.",
+      "zh": "他还在20世纪70年代发行了两张没有组合的专辑，包括受欢迎的 Off the Wall 专辑。",
+      "start": 268.53,
+      "end": 280.29
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Several songs from Off the Wall became popular, including “Rock with You,” “Don’t Stop ‘Til You Get Enough,” and “She’s Out of My Life.”",
+      "zh": "Off the Wall 的几首歌变得受欢迎，包括《Rock with You》、《Don’t Stop ‘Til You Get Enough》和《She’s Out of My Life》。",
+      "start": 281.33,
+      "end": 295.79
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "After his Off the Wall album, Jackson decided to concentrate on his own albums.",
+      "zh": "在 Off the Wall 专辑之后，Jackson 决定专注于自己的专辑。",
+      "start": 298.25,
+      "end": 307.61
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "He stopped playing with The Jackson 5 for several years.",
+      "zh": "他停止与 The Jackson 5 一起演出几年。",
+      "start": 308.31,
+      "end": 314.65
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "He wrote a note to himself about what he wanted to do.",
+      "zh": "他给自己写了一张便条，关于他想做什么。",
+      "start": 315.43,
+      "end": 322.35
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "He wrote:",
+      "zh": "他写道：",
+      "start": 322.35,
+      "end": 324.31
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“I should be a totally different person.",
+      "zh": "“我应该成为一个完全不同的人。",
+      "start": 325.27,
+      "end": 329.71
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "People should never think of me as the kid who sang ‘ABC,’ or ‘I Want You Back.’",
+      "zh": "人们永远不应该把我看作唱《ABC》或《I Want You Back》的那个孩子。",
+      "start": 330.69,
+      "end": 340.97
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "I should be a new, amazing actor/singer/dancer that will shock the world.",
+      "zh": "我应该成为一个全新的、惊人的演员/歌手/舞者，震惊世界。",
+      "start": 342.13,
+      "end": 352.33
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "I will not explain myself.",
+      "zh": "我不会解释自己。",
+      "start": 352.33,
+      "end": 357.33
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "I will be magic.",
+      "zh": "我将是魔法。",
+      "start": 358.79,
+      "end": 360.45
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "I will be a perfectionist, a researcher, a trainer, a master.",
+      "zh": "我将是完美主义者、研究者、训练者、大师。",
+      "start": 362.01,
+      "end": 369.95
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "I will be better than every great actor combined into one.”",
+      "zh": "我将比每一个伟大演员合在一起更好。”",
+      "start": 371.29,
+      "end": 378.33
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson used the same producer, Quincy Jones, who worked on his album Off the Wall to work on his next album, Thriller.",
+      "zh": "Jackson 使用了同一位制作人 Quincy Jones，他曾制作他的专辑 Off the Wall，来制作他的下一张专辑 Thriller。",
+      "start": 460.46,
+      "end": 472.82
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A music producer guides the recording and completion of all the songs that make up an album.",
+      "zh": "音乐制作人指导构成专辑的所有歌曲的录制和完成。",
+      "start": 474.16,
+      "end": 484.8
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jones found other musicians to play different instruments on Jackson’s songs.",
+      "zh": "Jones 找到其他音乐家在 Jackson 的歌曲中演奏不同乐器。",
+      "start": 486.02,
+      "end": 494.98
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson liked Jones because he was an expert at recording songs in a studio.",
+      "zh": "Jackson 喜欢 Jones，因为他是录音室录歌的专家。",
+      "start": 495.96,
+      "end": 505.52
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson also liked him because Jones enjoyed and used different musical styles.",
+      "zh": "Jackson 也喜欢他，因为 Jones 喜欢并使用不同的音乐风格。",
+      "start": 506.54,
+      "end": 513.94
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson and Jones shared the same goal for the album, Thriller: to make every song popular around the world.",
+      "zh": "Jackson 和 Jones 对专辑 Thriller 有共同目标：让每首歌在世界各地受欢迎。",
+      "start": 513.94,
+      "end": 527.74
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "To reach this goal, they brought in the best musicians.",
+      "zh": "为了实现这个目标，他们请来了最好的音乐家。",
+      "start": 528.54,
+      "end": 534.52
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Eddie Van Halen, one of the greatest guitar players in history, played on Jackson’s song, “Beat It.”",
+      "zh": "Eddie Van Halen，历史上最伟大的吉他手之一，在 Jackson 的歌曲《Beat It》中演奏。",
+      "start": 534.52,
+      "end": 545.87
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Paul McCartney, one of the members of The Beatles, sang with Jackson on a song called “The Girl is Mine.”",
+      "zh": "Paul McCartney，披头士乐队成员之一，与 Jackson 合唱了一首叫做《The Girl is Mine》的歌。",
+      "start": 546.62,
+      "end": 558.0
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Several members of the popular group Toto helped write and record other songs like “Human Nature.”",
+      "zh": "受欢迎组合 Toto 的几名成员帮助创作和录制了其他歌曲，如《Human Nature》。",
+      "start": 558.0,
+      "end": 570.12
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson used a new tool in music to help spread the popularity of his songs: music videos.",
+      "zh": "Jackson 使用音乐中的新工具来帮助传播他歌曲的受欢迎程度：音乐视频。",
+      "start": 571.64,
+      "end": 581.96
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Music Television had recently started.",
+      "zh": "Music Television 最近刚刚开始。",
+      "start": 583.18,
+      "end": 586.66
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They showed videos that the artists created to go with their songs.",
+      "zh": "他们展示艺术家为歌曲制作的视频。",
+      "start": 586.66,
+      "end": 593.54
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The music videos Jackson made for his songs “Beat It,” “Billie Jean,” and “Thriller” became huge successes.",
+      "zh": "Jackson 为他的歌曲《Beat It》、《Billie Jean》和《Thriller》制作的音乐视频取得了巨大成功。",
+      "start": 594.74,
+      "end": 605.04
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson’s video for “Thriller” was particularly influential.",
+      "zh": "Jackson 的《Thriller》视频特别有影响力。",
+      "start": 607.52,
+      "end": 612.44
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson wanted to make a short film instead of just a marketing tool to sell his song.",
+      "zh": "Jackson 想制作一部短片，而不仅仅是销售歌曲的营销工具。",
+      "start": 612.44,
+      "end": 623.22
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "He asked successful filmmaker John Landis to direct the video for “Thriller.”",
+      "zh": "他请成功的电影制作人 John Landis 来导演《Thriller》的视频。",
+      "start": 624.14,
+      "end": 632.74
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Together, they created a fourteen-minute music video even though the song “Thriller” was only six minutes long.",
+      "zh": "他们一起创作了一个十四分钟的音乐视频，尽管歌曲《Thriller》只有六分钟长。",
+      "start": 632.74,
+      "end": 646.42
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They added a fully developed storyline with actors and talking.",
+      "zh": "他们加入了完整发展的故事情节，有演员和对话。",
+      "start": 647.26,
+      "end": 653.86
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They also included dancing.",
+      "zh": "他们还加入了舞蹈。",
+      "start": 654.44,
+      "end": 657.58
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "No one had ever made a music video that looked like a short film.",
+      "zh": "没有人制作过看起来像短片的音乐视频。",
+      "start": 657.58,
+      "end": 666.44
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson’s “Thriller” video changed how people thought about music videos.",
+      "zh": "Jackson 的《Thriller》视频改变了人们对音乐视频的看法。",
+      "start": 668.22,
+      "end": 675.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Many artists wanted to create works of art like Jackson.",
+      "zh": "许多艺术家想像 Jackson 一样创作艺术作品。",
+      "start": 675.88,
+      "end": 682.9
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The Grammy is the biggest award a musician can win.",
+      "zh": "格莱美奖是音乐家能赢得的最大奖项。",
+      "start": 686.2,
+      "end": 692.58
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson won eight Grammys for his album Thriller.",
+      "zh": "Jackson 凭专辑 Thriller 赢得了八项格莱美奖。",
+      "start": 693.22,
+      "end": 697.88
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It was the most Grammys ever won for a single album.",
+      "zh": "这是单张专辑赢得的最多格莱美奖。",
+      "start": 699.3,
+      "end": 705.56
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Fans bought 70,000,000 copies of Thriller.",
+      "zh": "粉丝购买了70,000,000份 Thriller。",
+      "start": 706.04,
+      "end": 710.94
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It is the biggest selling album in history.",
+      "zh": "它是历史上最畅销的专辑。",
+      "start": 710.94,
+      "end": 717.02
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson was not just influential with his music videos.",
+      "zh": "Jackson 不仅以音乐视频有影响力。",
+      "start": 718.52,
+      "end": 724.54
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "His songs mixed different styles so they appealed to more people.",
+      "zh": "他的歌曲混合了不同风格，所以吸引了更多人。",
+      "start": 725.36,
+      "end": 732.76
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "His music became so popular that radio stations began playing songs by other African American musicians.",
+      "zh": "他的音乐变得如此受欢迎，以至于广播电台开始播放其他非洲裔美国音乐家的歌曲。",
+      "start": 732.76,
+      "end": 746.14
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "His videos were so well made and successful that MTV started playing more videos by African American artists.",
+      "zh": "他的视频制作得如此好、如此成功，以至于 MTV 开始播放更多非洲裔美国艺术家的视频。",
+      "start": 747.14,
+      "end": 760.48
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson’s clothing style also influenced his generation.",
+      "zh": "Jackson 的服装风格也影响了他那一代人。",
+      "start": 762.74,
+      "end": 767.34
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Many people bought the same coats, hats, and shoes that Jackson wore in his music videos and shows.",
+      "zh": "许多人购买了 Jackson 在音乐视频和演出中穿的相同外套、帽子和鞋子。",
+      "start": 768.86,
+      "end": 779.1
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Stores that created and sold these things made a lot of money.",
+      "zh": "制作和销售这些东西的商店赚了很多钱。",
+      "start": 779.96,
+      "end": 786.64
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson was not only a gifted singer, but a talented dancer.",
+      "zh": "Jackson 不仅是天才歌手，还是有才华的舞者。",
+      "start": 787.54,
+      "end": 794.58
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "His dance moves were skilled and exciting.",
+      "zh": "他的舞步熟练而令人兴奋。",
+      "start": 795.16,
+      "end": 799.72
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "One dance move he performed was called a moonwalk.",
+      "zh": "他表演的一个舞步叫做太空步。",
+      "start": 800.7,
+      "end": 806.24
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson appeared to be moving forward while sliding backwards.",
+      "zh": "Jackson 看起来在向前移动，同时向后滑动。",
+      "start": 807.02,
+      "end": 813.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The moonwalk became popular all over the world.",
+      "zh": "太空步在世界各地变得受欢迎。",
+      "start": 813.08,
+      "end": 819.18
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson did not invent the moonwalk, but he made it famous.",
+      "zh": "Jackson 没有发明太空步，但他使它出名。",
+      "start": 820.28,
+      "end": 826.68
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Fred Astaire, a dancer and actor who was popular in the 1930s and 40s, called Jackson after he watched him perform the moonwalk during a concert.",
+      "zh": "Fred Astaire，一位在20世纪30和40年代受欢迎的舞者和演员，在观看 Jackson 在音乐会上表演太空步后给 Jackson 打了电话。",
+      "start": 827.84,
+      "end": 845.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Astaire was amazed by Jackson’s dancing.",
+      "zh": "Astaire 对 Jackson 的舞蹈感到惊讶。",
+      "start": 846.28,
+      "end": 850.64
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Astaire had been one of Jackson’s heroes growing up.",
+      "zh": "Astaire 一直是 Jackson 成长过程中的英雄之一。",
+      "start": 851.62,
+      "end": 857.02
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson later said:",
+      "zh": "Jackson 后来说：",
+      "start": 857.94,
+      "end": 860.04
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“It was the greatest encouragement I had ever received in my life.”",
+      "zh": "“这是我一生中收到过的最大鼓励。”",
+      "start": 860.87,
+      "end": 869.33
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "After his success with the album Thriller, Jackson rejoined The Jackson 5 for a series of shows for several months.",
+      "zh": "在专辑 Thriller 成功后，Jackson 重新加入 The Jackson 5，进行了一系列持续几个月的演出。",
+      "start": 875.18,
+      "end": 887.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Then he wrote and recorded another album called Bad.",
+      "zh": "然后他创作并录制了另一张叫做 Bad 的专辑。",
+      "start": 887.72,
+      "end": 894.92
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It was a big success.",
+      "zh": "它取得了巨大成功。",
+      "start": 895.62,
+      "end": 897.92
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It was the first album in United States history to have five songs become the most popular song in the country.",
+      "zh": "它是美国历史上第一张有五首歌成为全国最受欢迎歌曲的专辑。",
+      "start": 898.64,
+      "end": 910.52
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Fans bought 40,000,000 copies of the album.",
+      "zh": "粉丝购买了40,000,000份这张专辑。",
+      "start": 910.52,
+      "end": 916.78
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson sold 181,000,000 albums in the 1980s.",
+      "zh": "Jackson 在20世纪80年代售出了181,000,000张专辑。",
+      "start": 918.2,
+      "end": 926.52
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "He was the most popular musician in the world.",
+      "zh": "他是世界上最受欢迎的音乐家。",
+      "start": 927.34,
+      "end": 932.56
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They even called him “The King of Pop.”",
+      "zh": "他们甚至称他为“流行音乐之王”。",
+      "start": 933.12,
+      "end": 937.72
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Writer Edmond W. Davis said:",
+      "zh": "作家 Edmond W. Davis 说：",
+      "start": 937.72,
+      "end": 943.62
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“Jackson’s music was not just listened to.",
+      "zh": "“Jackson 的音乐不仅仅是被聆听。",
+      "start": 944.3,
+      "end": 947.1
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "It was studied, felt and lived.”",
+      "zh": "它被研究、感受和活过。”",
+      "start": 947.4,
+      "end": 950.34
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "But over the last twenty years of his life, Jackson’s popularity decreased.",
+      "zh": "但在他生命的最后二十年里，Jackson 的受欢迎程度下降了。",
+      "start": 954.34,
+      "end": 962.08
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A new style of music called alternative music became popular.",
+      "zh": "一种叫做另类音乐的新音乐风格变得受欢迎。",
+      "start": 962.08,
+      "end": 970.3
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson got older.",
+      "zh": "Jackson 变老了。",
+      "start": 971.56,
+      "end": 973.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It was harder for young fans to connect with Jackson and his music.",
+      "zh": "年轻粉丝更难与 Jackson 和他的音乐联系起来。",
+      "start": 974.3,
+      "end": 979.9
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson also had problems outside the music world.",
+      "zh": "Jackson 在音乐世界之外也有问题。",
+      "start": 980.94,
+      "end": 986.62
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Over the years, five different young men accused Jackson of hurting them sexually.",
+      "zh": "多年来，五名不同的年轻人指控 Jackson 性伤害他们。",
+      "start": 986.62,
+      "end": 996.6
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson denied all the accusations and was never found guilty in court.",
+      "zh": "Jackson 否认所有指控，在法庭上从未被判有罪。",
+      "start": 998.14,
+      "end": 1005.28
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But he did privately settle with one of his accusers, paying him $23,000,000.",
+      "zh": "但他确实私下与一名指控者达成和解，付给他23,000,000美元。",
+      "start": 1005.82,
+      "end": 1013.7
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson’s skin also lightened over the last twenty years of his life.",
+      "zh": "Jackson 的皮肤在他生命的最后二十年里也变白了。",
+      "start": 1018.8,
+      "end": 1025.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Some people accused him of lightening his skin on purpose to look more like a white person.",
+      "zh": "一些人指控他故意让皮肤变白，看起来更像白人。",
+      "start": 1026.3,
+      "end": 1035.58
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson said he had a skin condition called vitiligo.",
+      "zh": "Jackson 说他有一种叫做白癜风的皮肤病。",
+      "start": 1036.58,
+      "end": 1043.5
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Vitiligo causes white patches on the skin.",
+      "zh": "白癜风导致皮肤上出现白斑。",
+      "start": 1044.58,
+      "end": 1049.46
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson said he used whitening makeup to lighten the rest of his skin to even out the white patches.",
+      "zh": "Jackson 说他使用美白化妆品让皮肤其余部分变白，以使白斑均匀。",
+      "start": 1050.92,
+      "end": 1061.56
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson also appeared to have had medical work on his face to further change his looks.",
+      "zh": "Jackson 似乎还对脸部进行了医疗处理，以进一步改变外貌。",
+      "start": 1062.54,
+      "end": 1072.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Again, people accused Jackson of trying to look more like a white person.",
+      "zh": "同样，人们指控 Jackson 试图看起来更像白人。",
+      "start": 1073.24,
+      "end": 1081.18
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They said he was not proud to be African American.",
+      "zh": "他们说他不为自己是非洲裔美国人而自豪。",
+      "start": 1082.1,
+      "end": 1086.94
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson denied this, too.",
+      "zh": "Jackson 也否认了这一点。",
+      "start": 1086.94,
+      "end": 1091.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He often talked about the African American musicians he looked up to.",
+      "zh": "他经常谈论他敬仰的非洲裔美国音乐家。",
+      "start": 1091.8,
+      "end": 1098.0
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson died at the age of fifty.",
+      "zh": "Jackson 在五十岁时去世。",
+      "start": 1099.06,
+      "end": 1102.8
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson’s personal doctor gave him medication to help him sleep because Jackson struggled with insomnia, which makes it hard to fall asleep.",
+      "zh": "Jackson 的私人医生给他药物帮助他睡觉，因为 Jackson 与失眠作斗争，失眠使人难以入睡。",
+      "start": 1105.34,
+      "end": 1119.66
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "His doctor gave him too much medication.",
+      "zh": "他的医生给了他太多药物。",
+      "start": 1120.88,
+      "end": 1124.8
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson died in his sleep.",
+      "zh": "Jackson 在睡梦中去世。",
+      "start": 1126.0,
+      "end": 1128.6
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "His doctor tried to save him but could not.",
+      "zh": "他的医生试图救他，但没能。",
+      "start": 1129.3,
+      "end": 1133.92
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson’s doctor was sent to prison for accidentally killing him.",
+      "zh": "Jackson 的医生因意外杀死他被送进监狱。",
+      "start": 1135.66,
+      "end": 1141.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson was married and divorced twice.",
+      "zh": "Jackson 结过两次婚，离过两次婚。",
+      "start": 1145.54,
+      "end": 1149.54
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "He had three children.",
+      "zh": "他有三个孩子。",
+      "start": 1150.7,
+      "end": 1152.18
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "His children all said he was a wonderful father.",
+      "zh": "他的孩子都说他是 了不起的父亲。",
+      "start": 1153.2,
+      "end": 1158.52
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Both his ex-wives said he was supportive and kind.",
+      "zh": "他的两位前妻都说他支持人、善良。",
+      "start": 1159.5,
+      "end": 1165.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Jackson’s millions of fans never stopped loving his music.",
+      "zh": "Jackson 的数百万粉丝从未停止热爱他的音乐。",
+      "start": 1167.68,
+      "end": 1173.34
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "But there are some who do not believe Jackson deserves to be remembered well.",
+      "zh": "但有些人不认为 Jackson 值得被好好记住。",
+      "start": 1174.34,
+      "end": 1181.04
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They do not believe Jackson’s denials about hurting children.",
+      "zh": "他们不相信 Jackson 关于伤害孩子的否认。",
+      "start": 1182.04,
+      "end": 1188.04
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They think he was guilty and should have been punished.",
+      "zh": "他们认为他有罪，应该受到惩罚。",
+      "start": 1188.94,
+      "end": 1193.2
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "People remember the end of something more than any other part.",
+      "zh": "人们记住一件事的结尾比任何其他部分都多。",
+      "start": 1193.2,
+      "end": 1201.62
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It is the part that stands out most.",
+      "zh": "它是最突出的部分。",
+      "start": 1202.26,
+      "end": 1206.28
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It is the last feeling people walk away with.",
+      "zh": "它是人们离开时最后的感受。",
+      "start": 1207.02,
+      "end": 1212.26
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Jackson’s life did not end well.",
+      "zh": "Jackson 的生活结局不好。",
+      "start": 1213.86,
+      "end": 1216.68
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Perhaps he deserved this kind of ending.",
+      "zh": "也许他值得这样的结局。",
+      "start": 1217.3,
+      "end": 1221.36
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But there was a time before the accusations and strange behavior when a young man slid backwards while appearing to walk forward.",
+      "zh": "但在指控和奇怪行为之前，有一段时间，一个年轻人向后滑动，同时看起来向前走。",
+      "start": 1221.36,
+      "end": 1238.1
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The world sat on the edge of their seats, unable to take their eyes off him moonwalking across their television screens.",
+      "zh": "世界坐在座位边缘，无法把眼睛从他在电视屏幕上跳太空步移开。",
+      "start": 1238.1,
+      "end": 1251.44
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "From Fred Astaire to Paul McCartney to the next generation of musicians, they knew they were witnessing history.",
+      "zh": "从 Fred Astaire 到 Paul McCartney，再到下一代音乐家，他们知道自己正在见证历史。",
+      "start": 1252.34,
+      "end": 1264.88
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The kind of history that does not come along often.",
+      "zh": "那种不经常出现的历史。",
+      "start": 1264.88,
+      "end": 1271.0
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The kind of history that is, in every sense of the word, a thriller.",
+      "zh": "那种在每个意义上都是惊悚的历史。",
+      "start": 1271.66,
+      "end": 1277.8
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Which songs by Michael Jackson do you like?",
+      "zh": "你喜欢 Michael Jackson 的哪些歌曲？",
+      "start": 1283.39,
+      "end": 1287.13
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Why do you think he was so influential?",
+      "zh": "你认为他为什么如此有影响力？",
+      "start": 1287.97,
+      "end": 1291.61
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站上留言，网址是 www.",
+      "start": 1291.61,
+      "end": 1297.95
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 1297.95,
+      "end": 1300.47
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "com.",
+      "zh": "com。",
+      "start": 1300.47,
+      "end": 1301.61
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你也可以通过我们免费的官方 Spotlight English 应用，把 Spotlight 节目直接送到你的 Android 或 Apple 设备上。",
+      "start": 1302.15,
+      "end": 1323.89
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The writer of this episode was Peter Anderson.",
+      "zh": "这一集的作者是 Peter Anderson。",
+      "start": 1325.11,
+      "end": 1329.37
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 1330.21,
+      "end": 1333.13
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The voices you heard were from the United Kingdom and the United States.",
+      "zh": "你听到的声音来自英国和美国。",
+      "start": 1333.95,
+      "end": 1341.15
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为这一集进行了改编，并由 Spotlight 配音。",
+      "start": 1341.15,
+      "end": 1349.31
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "No A.I., or artificial intelligence, was used in this episode.",
+      "zh": "这一集没有使用 A.I. 或人工智能。",
+      "start": 1350.23,
+      "end": 1357.15
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真实的人为真实的人编写、配音和制作，不管他们住在世界哪个地方。",
+      "start": 1358.07,
+      "end": 1371.51
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "This episode is called, “Moonwalker: The Life of Michael Jackson.”",
+      "zh": "这一集叫做《太空步者：Michael Jackson 的一生》。",
+      "start": 1372.89,
+      "end": 1379.79
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次加入我们的下一集 Spotlight。",
+      "start": 1380.89,
+      "end": 1387.43
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 1388.09,
+      "end": 1388.41
+    }
+  ],
+  "duration": 1400.29
+}

@@ -1,0 +1,1069 @@
+{
+  "id": "sp-69485433",
+  "pid": "69485433",
+  "title": "The Beatles",
+  "date": "2026-01-19",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/69485433/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/music/the-beatles/",
+  "vocab": [
+    {
+      "term": "band",
+      "definition": "a group of people who play music together",
+      "zh": "乐队"
+    },
+    {
+      "term": "famous",
+      "definition": "known by many people",
+      "zh": "出名的；著名的"
+    },
+    {
+      "term": "fan",
+      "definition": "a person who likes a singer, band, or team very much",
+      "zh": "歌迷；粉丝"
+    },
+    {
+      "term": "instrument",
+      "definition": "a thing used to make music, like a guitar or drum",
+      "zh": "乐器"
+    },
+    {
+      "term": "album",
+      "definition": "a collection of songs recorded together",
+      "zh": "专辑"
+    },
+    {
+      "term": "influence",
+      "definition": "the power to change how people think or act",
+      "zh": "影响"
+    },
+    {
+      "term": "record",
+      "definition": "to save music or sound so people can listen later",
+      "zh": "录制"
+    },
+    {
+      "term": "break up",
+      "definition": "for a band to stop playing together",
+      "zh": "解散；分开"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Colin Lowther",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.06,
+      "end": 5.3
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "I’m Colin Lowther.",
+      "zh": "我是 Colin Lowther。",
+      "start": 6.7,
+      "end": 7.18
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "And I’m Alice Irizarry.",
+      "zh": "我是 Alice Irizarry。",
+      "start": 8.64,
+      "end": 10.36
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 12.48,
+      "end": 16.92
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It is easier for people to understand, no matter where int the world they live.",
+      "zh": "无论人们住在世界哪个地方，都更容易听懂。",
+      "start": 18.18,
+      "end": 25.32
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "In many ways, it all started with them.",
+      "zh": "在许多方面，一切都是从他们开始的。",
+      "start": 32.48,
+      "end": 38.54
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Generations of children grew up dreaming of being just like them.",
+      "zh": "一代又一代的孩子梦想着长大后成为像他们一样的人。",
+      "start": 39.46,
+      "end": 46.68
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They wanted to play music just like they did.",
+      "zh": "他们想像他们那样演奏音乐。",
+      "start": 47.04,
+      "end": 52.66
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They wanted to be rich and famous.",
+      "zh": "他们想变得富有和出名。",
+      "start": 53.3,
+      "end": 56.9
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They wanted to travel the world singing to excited fans.",
+      "zh": "他们想周游世界，为兴奋的歌迷唱歌。",
+      "start": 57.48,
+      "end": 64.84
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "And they wanted to do it with their friends just like they did.",
+      "zh": "他们想和朋友们一起做这件事，就像他们一样。",
+      "start": 65.68,
+      "end": 73.26
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They wanted to be like four teenage boys from Liverpool, England who grew up to change the world.",
+      "zh": "他们想成为像英格兰利物浦的四个十几岁男孩一样的人，他们长大后改变了世界。",
+      "start": 74.04,
+      "end": 85.88
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "On today’s Spotlight, we look at the music group the Beatles.",
+      "zh": "在今天的 Spotlight 中，我们来看音乐组合披头士乐队（The Beatles）。",
+      "start": 86.88,
+      "end": 93.06
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "We examine their great success.",
+      "zh": "我们来探究他们的巨大成功。",
+      "start": 94.26,
+      "end": 97.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "We discuss their cultural impact around the world.",
+      "zh": "我们讨论他们对全世界的文化影响。",
+      "start": 98.18,
+      "end": 102.82
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "We will talk about their influence on other musicians.",
+      "zh": "我们会谈谈他们对其他音乐家的影响。",
+      "start": 103.72,
+      "end": 108.52
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "We explore a sound that will be remembered for generations to come.",
+      "zh": "我们来探索一种将被几代人铭记的声音。",
+      "start": 108.52,
+      "end": 116.28
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Rock and Roll is a popular form of music that formed in the United States.",
+      "zh": "摇滚乐是一种在美国形成的流行音乐形式。",
+      "start": 123.58,
+      "end": 133.3
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Many songs are fast and repeat key phrases.",
+      "zh": "许多歌曲速度很快，并重复关键短语。",
+      "start": 133.3,
+      "end": 139.9
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Some of the first Rock and Roll musicians to gain success were Bill Haley and the Comets, Buddy Holly and the Crickets, and Elvis Presley.",
+      "zh": "最早获得成功的摇滚音乐家包括 Bill Haley and the Comets、Buddy Holly and the Crickets 和 Elvis Presley。",
+      "start": 141.08,
+      "end": 158.98
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "John Lennon, one of the founding members of the Beatles, said:",
+      "zh": "John Lennon 是披头士乐队的创始成员之一，他说：",
+      "start": 160.04,
+      "end": 166.98
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“Nothing really affected me until I heard Elvis.",
+      "zh": "“在我听到 Elvis 之前，没有什么真正影响过我。",
+      "start": 166.98,
+      "end": 173.24
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "If there had not been Elvis, there would not have been the Beatles.”",
+      "zh": "如果没有 Elvis，就不会有披头士乐队。”",
+      "start": 175.0,
+      "end": 181.24
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "John Lennon’s first band was called the Quarrymen.",
+      "zh": "John Lennon 的第一支乐队叫做 Quarrymen。",
+      "start": 182.74,
+      "end": 188.14
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "He invited his friends Paul McCartney and George Harrison to join.",
+      "zh": "他邀请他的朋友 Paul McCartney 和 George Harrison 加入。",
+      "start": 188.14,
+      "end": 196.98
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Over the next few years, the band played their music around Liverpool and Hamburg.",
+      "zh": "在接下来的几年里，乐队在利物浦和汉堡周边演奏他们的音乐。",
+      "start": 198.02,
+      "end": 207.34
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "A few other musicians joined and then left the band.",
+      "zh": "其他几位音乐家加入了乐队，后来又离开了。",
+      "start": 208.58,
+      "end": 214.46
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Ringo Starr became their fourth and final member.",
+      "zh": "Ringo Starr 成为他们的第四位也是最后一位成员。",
+      "start": 215.72,
+      "end": 220.96
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He played an instrument called drums.",
+      "zh": "他演奏一种叫做鼓的乐器。",
+      "start": 221.74,
+      "end": 225.26
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "These were round instruments with thin plastic stretched over them.",
+      "zh": "这些是圆形的乐器，上面绷着薄薄的塑料。",
+      "start": 226.3,
+      "end": 232.75
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Ringo hit the drums with sticks.",
+      "zh": "Ringo 用鼓棒敲鼓。",
+      "start": 233.9,
+      "end": 237.12
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "John and Paul did most of the singing for the band.",
+      "zh": "John 和 Paul 负责乐队大部分的演唱。",
+      "start": 238.32,
+      "end": 242.86
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "John also played an instrument called a guitar that had six strings.",
+      "zh": "John 还演奏一种叫做吉他的乐器，它有六根弦。",
+      "start": 243.86,
+      "end": 250.98
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He played it with his fingers or with a pick.",
+      "zh": "他用手指或拨片弹奏它。",
+      "start": 252.14,
+      "end": 256.72
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "A pick is a small plastic tool shaped like a triangle.",
+      "zh": "拨片是一种小小的塑料工具，形状像三角形。",
+      "start": 257.68,
+      "end": 263.12
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "George also played guitar and sang sometimes.",
+      "zh": "George 也弹吉他，有时也唱歌。",
+      "start": 264.68,
+      "end": 269.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Besides singing, Paul played an instrument called the bass guitar.",
+      "zh": "除了唱歌，Paul 还演奏一种叫做低音吉他的乐器。",
+      "start": 270.2,
+      "end": 276.44
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It only had four strings and made low notes.",
+      "zh": "它只有四根弦，发出低音。",
+      "start": 277.86,
+      "end": 282.64
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He played it with a pick.",
+      "zh": "他用拨片弹奏它。",
+      "start": 283.56,
+      "end": 286.12
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They decided on a new name, the Beatles.",
+      "zh": "他们决定了一个新名字：the Beatles。",
+      "start": 289.68,
+      "end": 295.46
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It was spelled:",
+      "zh": "它的拼写是：",
+      "start": 296.74,
+      "end": 298.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "B – E – A – T – L – E – S. It was connected to the word “beat.”",
+      "zh": "B – E – A – T – L – E – S。它与“beat”这个词有关。",
+      "start": 298.08,
+      "end": 308.7
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Beat was another word for what Ringo played on the drums.",
+      "zh": "Beat 是 Ringo 在鼓上打出的节拍的另一个说法。",
+      "start": 309.96,
+      "end": 316.2
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The musicians had to play consistently with the drummer’s beat.",
+      "zh": "音乐家们必须始终跟着鼓手的节拍演奏。",
+      "start": 316.2,
+      "end": 324.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The insect “beetle” is spelled B – E – E – T – L – E. During the band’s early years, other people sometimes misspelled their name like the insect.",
+      "zh": "昆虫“beetle”的拼写是 B – E – E – T – L – E。在乐队早期，其他人有时会把他们的名字误拼成昆虫的样子。",
+      "start": 325.12,
+      "end": 345.32
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Brian Epstein saw the group play and offered to manage them.",
+      "zh": "Brian Epstein 看到这个组合演奏，并提出要做他们的经纪人。",
+      "start": 346.66,
+      "end": 352.18
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He thought they could become successful.",
+      "zh": "他认为他们可以成功。",
+      "start": 352.86,
+      "end": 356.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He thought that many people would like their music.",
+      "zh": "他认为许多人会喜欢他们的音乐。",
+      "start": 357.42,
+      "end": 361.76
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He was able to get them a contract with a recording company.",
+      "zh": "他成功为他们拿到了一家唱片公司的合同。",
+      "start": 362.76,
+      "end": 369.52
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "A recording company is a business that makes and sells music.",
+      "zh": "唱片公司是一家制作和销售音乐的企业。",
+      "start": 370.08,
+      "end": 376.04
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The band started recording songs in professional studios.",
+      "zh": "乐队开始在专业录音棚录制歌曲。",
+      "start": 377.44,
+      "end": 382.48
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "One of their songs called “Love Me Do” became successful in the United Kingdom.",
+      "zh": "他们的一首歌《Love Me Do》在英国取得了成功。",
+      "start": 383.48,
+      "end": 392.32
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Epstein traveled to the United States.",
+      "zh": "Epstein 前往美国。",
+      "start": 393.32,
+      "end": 396.72
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "He got them a spot on the popular TV program The Ed Sullivan Show.",
+      "zh": "他为他们争取到了热门电视节目《The Ed Sullivan Show》的一个位置。",
+      "start": 397.58,
+      "end": 405.04
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "By the time the Beatles performed on The Ed Sullivan Show, many people in the United States had heard their music.",
+      "zh": "到披头士乐队在《The Ed Sullivan Show》上表演时，美国许多人已经听过他们的音乐了。",
+      "start": 406.04,
+      "end": 416.8
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They wanted to see them in person.",
+      "zh": "他们想亲眼见到他们。",
+      "start": 417.74,
+      "end": 420.88
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Everyone was excited.",
+      "zh": "每个人都很兴奋。",
+      "start": 421.84,
+      "end": 424.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "When the Beatles played on the show, over seventy million people watched it.",
+      "zh": "当披头士乐队在节目中演奏时，有七千多万人观看。",
+      "start": 425.4,
+      "end": 433.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Ed Sullivan said:",
+      "zh": "Ed Sullivan 说：",
+      "start": 433.14,
+      "end": 436.28
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“I have never seen anything compared to the wild behavior and uncontrolled excitement they caused.",
+      "zh": "“我从未见过任何东西能与他们引起的疯狂行为和无法控制的兴奋相比。",
+      "start": 436.28,
+      "end": 444.28
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "The streets outside our studio were filled with people.",
+      "zh": "我们演播室外面的街道上挤满了人。",
+      "start": 444.28,
+      "end": 452.28
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "They screamed, yelled, and stopped traffic.",
+      "zh": "他们尖叫、大喊，并阻挡了交通。",
+      "start": 452.28,
+      "end": 460.28
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "It was impossible to describe.",
+      "zh": "这无法形容。",
+      "start": 460.28,
+      "end": 463.14
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "There has never been anything like it in show business.”",
+      "zh": "演艺界从来没有出现过这样的事情。”",
+      "start": 463.14,
+      "end": 465.06
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The Beatles began playing shows all over the world.",
+      "zh": "披头士乐队开始在世界各地演出。",
+      "start": 468.6,
+      "end": 474.22
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They recorded more of their music.",
+      "zh": "他们录制了更多音乐。",
+      "start": 474.92,
+      "end": 478.54
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Many of their songs became very popular, including “Can’t Buy Me Love,” “A Hard Day’s Night,” and “We Can Work It Out.”",
+      "zh": "他们的许多歌曲变得非常受欢迎，包括《Can’t Buy Me Love》、《A Hard Day’s Night》和《We Can Work It Out》。",
+      "start": 479.82,
+      "end": 494.46
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They were always in demand for interviews and shows.",
+      "zh": "他们总是被邀请参加采访和节目。",
+      "start": 494.46,
+      "end": 501.44
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Their pictures appeared on the covers of many magazines.",
+      "zh": "他们的照片出现在许多杂志的封面上。",
+      "start": 502.6,
+      "end": 508.52
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They traveled all the time.",
+      "zh": "他们一直在旅行。",
+      "start": 509.78,
+      "end": 512.79
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Fans chased them whenever they spotted a band member.",
+      "zh": "每当歌迷发现乐队成员时，就会追赶他们。",
+      "start": 513.84,
+      "end": 519.76
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "At their shows, it was difficult to hear their music over the audience shouting so loudly.",
+      "zh": "在他们的演出中，很难在观众大声喊叫声中听清他们的音乐。",
+      "start": 520.12,
+      "end": 531.42
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Slowly, the Beatles were tired of being away from home.",
+      "zh": "慢慢地，披头士乐队厌倦了离家在外。",
+      "start": 532.72,
+      "end": 539.58
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Traveling endlessly and dealing with very intense fans became too exhausting.",
+      "zh": "无休止地旅行和应对非常狂热的歌迷变得太累了。",
+      "start": 539.58,
+      "end": 549.52
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They decided to focus on making recordings in the studio.",
+      "zh": "他们决定专注于在录音棚录音。",
+      "start": 550.52,
+      "end": 557.78
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They stopped playing in front of people.",
+      "zh": "他们停止在人们面前演出。",
+      "start": 558.56,
+      "end": 562.7
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This extra time allowed the Beatles to experiment on studio albums.",
+      "zh": "这段额外的时间让披头士乐队可以在录音室专辑上做实验。",
+      "start": 566.22,
+      "end": 572.64
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "An album is a collection of songs that are recorded and released together in a single group.",
+      "zh": "专辑是一组一起录制并作为一个整体发行的歌曲。",
+      "start": 573.74,
+      "end": 582.66
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The Beatles’ next two albums, Revolver and Sergeant Pepper’s Lonely Hearts Club Band, are considered two of the most influential albums ever recorded.",
+      "zh": "披头士乐队接下来的两张专辑《Revolver》和《Sergeant Pepper’s Lonely Hearts Club Band》，被认为是有史以来录制的最有影响力的专辑之二。",
+      "start": 583.72,
+      "end": 597.74
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The Beatles began using the studio to invent recording styles never tried in popular music.",
+      "zh": "披头士乐队开始利用录音棚发明流行音乐中从未尝试过的录制风格。",
+      "start": 599.12,
+      "end": 607.46
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Many of their new songs were impossible to play at a live concert.",
+      "zh": "他们的许多新歌不可能在现场音乐会上演奏。",
+      "start": 608.78,
+      "end": 614.82
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "These songs had too many parts to recreate outside of the studio.",
+      "zh": "这些歌曲有太多部分，无法在录音棚外重现。",
+      "start": 615.82,
+      "end": 622.8
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The words in their songs also became more thought-provoking.",
+      "zh": "他们歌曲中的歌词也变得更发人深省。",
+      "start": 623.88,
+      "end": 628.04
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They spoke about important issues in society.",
+      "zh": "他们谈论社会中的重要问题。",
+      "start": 630.5,
+      "end": 634.4
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "These albums were very successful.",
+      "zh": "这些专辑非常成功。",
+      "start": 635.86,
+      "end": 639.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "It was the first time that music writers considered Rock and Roll great art.",
+      "zh": "这是音乐作家第一次认为摇滚乐是伟大的艺术。",
+      "start": 639.02,
+      "end": 647.0
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Other popular musicians of the time like the Beach Boys, Jimi Hendrix, and the Byrds copied the Beatles’ new recording methods.",
+      "zh": "当时其他受欢迎的音乐家，如 Beach Boys、Jimi Hendrix 和 Byrds，模仿了披头士乐队的新录制方法。",
+      "start": 647.82,
+      "end": 659.22
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The Beatles even influenced fashion.",
+      "zh": "披头士乐队甚至影响了时尚。",
+      "start": 660.06,
+      "end": 664.02
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "If they wore one kind of clothes, everyone wanted them.",
+      "zh": "如果他们穿某种衣服，每个人都想要那种衣服。",
+      "start": 664.02,
+      "end": 671.42
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "When they grew their hair long, fans and other musicians grew theirs, too.",
+      "zh": "当他们留长发时，歌迷和其他音乐家也留起了长发。",
+      "start": 671.92,
+      "end": 680.8
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "When John Lennon spoke in interviews about his political beliefs, many listeners changed their minds.",
+      "zh": "当 John Lennon 在采访中谈论他的政治信仰时，许多听众改变了想法。",
+      "start": 681.6,
+      "end": 693.4
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They were the first band to make videos for their songs.",
+      "zh": "他们是第一支为自己的歌曲制作视频的乐队。",
+      "start": 693.4,
+      "end": 700.38
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They even made two films to advertise their music.",
+      "zh": "他们甚至拍了两部电影来宣传他们的音乐。",
+      "start": 701.16,
+      "end": 707.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The Beatles recorded twelve albums in the studio.",
+      "zh": "披头士乐队在录音棚录制了十二张专辑。",
+      "start": 708.34,
+      "end": 712.78
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "But they decided to end their band after only seven years together.",
+      "zh": "但他们决定在仅仅一起七年后结束乐队。",
+      "start": 713.18,
+      "end": 720.22
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "All four members wanted to release albums with their own songs.",
+      "zh": "四位成员都想发行自己歌曲的专辑。",
+      "start": 721.22,
+      "end": 727.4
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "There was not enough room on a Beatles album for all four members’ songs.",
+      "zh": "一张披头士专辑里没有足够的空间容纳四位成员全部的歌曲。",
+      "start": 728.82,
+      "end": 735.16
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They had tried to release a double album with twice as many songs, but there still was not enough room.",
+      "zh": "他们曾尝试发行一张歌曲数量翻倍的双专辑，但仍然没有足够的空间。",
+      "start": 736.24,
+      "end": 746.54
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Also, the world’s passion for the Beatles was too much for its members.",
+      "zh": "此外，世界对披头士乐队的热情对成员们来说太沉重了。",
+      "start": 747.54,
+      "end": 754.2
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Each was known more for being a Beatle than for being a musician.",
+      "zh": "每个人都更多地因为是披头士成员而为人所知，而不是因为是音乐家。",
+      "start": 755.24,
+      "end": 761.36
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "It was time for the Beatles to go their separate ways.",
+      "zh": "是时候让披头士乐队各奔东西了。",
+      "start": 763.89,
+      "end": 770.01
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Despite their enormous, unmatched success, the Beatles broke up.",
+      "zh": "尽管取得了无与伦比的巨大成功，披头士乐队还是解散了。",
+      "start": 770.01,
+      "end": 778.29
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Their fans begged them to stay together, but it was over.",
+      "zh": "他们的歌迷恳求他们不要分开，但一切都结束了。",
+      "start": 778.75,
+      "end": 785.63
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "However, they were not done.",
+      "zh": "然而，他们还没有结束。",
+      "start": 788.24,
+      "end": 790.98
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Each member began writing and recording albums on their own.",
+      "zh": "每位成员都开始独自写歌和录制专辑。",
+      "start": 791.7,
+      "end": 797.42
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Some of them were very successful.",
+      "zh": "其中一些非常成功。",
+      "start": 798.16,
+      "end": 801.28
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They each continued playing shows around the world.",
+      "zh": "他们每个人都继续在世界各地演出。",
+      "start": 802.44,
+      "end": 807.22
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They inspired future generations of musicians.",
+      "zh": "他们启发了未来几代音乐家。",
+      "start": 808.16,
+      "end": 812.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Every band was influenced by the Beatles.",
+      "zh": "每一支乐队都受到了披头士乐队的影响。",
+      "start": 813.22,
+      "end": 816.98
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "The Beatles were the first rock band to become globally successful.",
+      "zh": "披头士乐队是第一支在全球取得成功的摇滚乐队。",
+      "start": 818.0,
+      "end": 825.78
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Solo artists like Elvis Presley and Chuck Berry had achieved success before the Beatles.",
+      "zh": "像 Elvis Presley 和 Chuck Berry 这样的独唱艺人在披头士乐队之前已经取得了成功。",
+      "start": 825.78,
+      "end": 836.52
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "But there had never been a band as famous as the Beatles.",
+      "zh": "但从来没有一支乐队像披头士乐队那样出名。",
+      "start": 837.22,
+      "end": 844.22
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "For the first time, people grew up wanting to play in a band.",
+      "zh": "人们第一次长大后想在乐队里演奏。",
+      "start": 844.92,
+      "end": 852.8
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They wanted to write their own songs like the Beatles.",
+      "zh": "他们想像披头士乐队一样写自己的歌。",
+      "start": 853.5,
+      "end": 859.18
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Followers liked the fact that the Beatles were friends from the same hard-working town.",
+      "zh": "追随者喜欢披头士乐队成员是来自同一个勤劳城镇的朋友这一事实。",
+      "start": 860.28,
+      "end": 869.44
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They did not seem mean or prideful.",
+      "zh": "他们看起来并不刻薄或骄傲。",
+      "start": 869.44,
+      "end": 874.88
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They played fun, exciting music.",
+      "zh": "他们演奏有趣、令人兴奋的音乐。",
+      "start": 875.56,
+      "end": 879.04
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They had the courage to take chances with their music.",
+      "zh": "他们有勇气在音乐上冒险尝试。",
+      "start": 879.96,
+      "end": 885.52
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They did not repeat the same style that had already worked for them.",
+      "zh": "他们没有重复已经为他们带来成功的同一种风格。",
+      "start": 886.54,
+      "end": 894.48
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "They changed Rock and Roll from simple dance music to more creative music.",
+      "zh": "他们把摇滚乐从简单的舞曲变成了更有创意的音乐。",
+      "start": 894.48,
+      "end": 904.62
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Famous singer David Bowie said:",
+      "zh": "著名歌手 David Bowie 说：",
+      "start": 905.46,
+      "end": 909.9
+    },
+    {
+      "speaker": "Voice 5",
+      "en": "“The Beatles opened the door for everybody else.”",
+      "zh": "“披头士乐队为其他所有人打开了大门。”",
+      "start": 909.9,
+      "end": 914.02
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Only two of the Beatles are still alive as of this writing.",
+      "zh": "截至本文撰写时，披头士乐队只有两位成员还活着。",
+      "start": 918.38,
+      "end": 923.3
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They are Paul McCartney and Ringo Starr.",
+      "zh": "他们是 Paul McCartney 和 Ringo Starr。",
+      "start": 924.1,
+      "end": 928.1
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "They each continue to make music.",
+      "zh": "他们每个人都继续创作音乐。",
+      "start": 929.18,
+      "end": 932.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "When they play a show, many fans come to hear them.",
+      "zh": "当他们演出时，许多歌迷来听他们演奏。",
+      "start": 933.3,
+      "end": 938.66
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Some are new followers.",
+      "zh": "有些是新追随者。",
+      "start": 939.38,
+      "end": 941.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Others have cheered for them since those seven short years when four boys from Liverpool changed the world.",
+      "zh": "另一些人自从那短短七年以来就一直为他们欢呼，那时来自利物浦的四个男孩改变了世界。",
+      "start": 941.14,
+      "end": 952.1
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Have you ever heard any Beatles songs?",
+      "zh": "你听过披头士乐队的任何歌曲吗？",
+      "start": 954.92,
+      "end": 959.08
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "If so, which are your favorites?",
+      "zh": "如果听过，你最喜欢的是哪些？",
+      "start": 960.14,
+      "end": 962.86
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Have you ever dreamed of being in a successful band?",
+      "zh": "你曾经梦想过加入一支成功的乐队吗？",
+      "start": 964.42,
+      "end": 970.12
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Have you ever played an instrument?",
+      "zh": "你曾经演奏过乐器吗？",
+      "start": 970.12,
+      "end": 973.7
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站 www. 上留言。",
+      "start": 974.66,
+      "end": 980.28
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 980.28,
+      "end": 983.5
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "com.",
+      "zh": "com。",
+      "start": 983.5,
+      "end": 985.2
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get our programs delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，把节目直接发送到你的安卓或苹果设备上。",
+      "start": 985.7,
+      "end": 1009.14
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The writer of this program was Peter Anderson.",
+      "zh": "本节目的作者是 Peter Anderson。",
+      "start": 1009.6,
+      "end": 1013.32
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制作人是 Michio Ozaki。",
+      "start": 1014.36,
+      "end": 1016.36
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "The voices you heard were from the United Kingdom and the United States.",
+      "zh": "你听到的声音来自英国和美国。",
+      "start": 1016.98,
+      "end": 1024.66
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "All quotes were adapted for this program and voiced by Spotlight.",
+      "zh": "所有引言都为本节目做了改编，并由 Spotlight 配音。",
+      "start": 1025.66,
+      "end": 1031.34
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "No AI or artificial intelligence was used in this program.",
+      "zh": "本节目没有使用人工智能。",
+      "start": 1032.4,
+      "end": 1037.58
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "Spotlight programs are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真人为真人编写、配音和制作，无论他们住在世界哪个地方。",
+      "start": 1039.24,
+      "end": 1050.64
+    },
+    {
+      "speaker": "Alice Irizarry",
+      "en": "This program is called, “The Beatles.”",
+      "zh": "本节目名为《披头士乐队》。",
+      "start": 1051.82,
+      "end": 1054.62
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "We hope you can join us again for the next Spotlight program.",
+      "zh": "我们希望你能再次加入我们的下一期 Spotlight 节目。",
+      "start": 1056.06,
+      "end": 1060.96
+    },
+    {
+      "speaker": "Colin Lowther",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 1062.38,
+      "end": 1062.76
+    }
+  ],
+  "duration": 1073.84
+}

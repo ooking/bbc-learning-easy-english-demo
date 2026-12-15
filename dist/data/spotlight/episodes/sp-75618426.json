@@ -1,0 +1,1062 @@
+{
+  "id": "sp-75618426",
+  "pid": "75618426",
+  "title": "Stealing Rembrandt",
+  "date": "2026-10-12",
+  "status": "ready",
+  "audioUrl": "https://api.spreaker.com/v2/episodes/75618426/download.mp3",
+  "pageUrl": "https://spotlightenglish.com/art/stealing-rembrandt/",
+  "vocab": [
+    {
+      "term": "robbery",
+      "definition": "taking something that does not belong to you by force",
+      "zh": "抢劫"
+    },
+    {
+      "term": "thief",
+      "definition": "a person who steals things",
+      "zh": "小偷；窃贼"
+    },
+    {
+      "term": "security guard",
+      "definition": "a person who protects a building",
+      "zh": "保安"
+    },
+    {
+      "term": "painting",
+      "definition": "a picture made with paint",
+      "zh": "绘画；画作"
+    },
+    {
+      "term": "museum",
+      "definition": "a building where art or old objects are shown",
+      "zh": "博物馆"
+    },
+    {
+      "term": "frame",
+      "definition": "the border around a painting",
+      "zh": "画框"
+    },
+    {
+      "term": "valuable",
+      "definition": "worth a lot of money",
+      "zh": "有价值的；贵重的"
+    },
+    {
+      "term": "evidence",
+      "definition": "facts that help prove what happened",
+      "zh": "证据"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Andrew Devis",
+      "en": "Welcome to Spotlight.",
+      "zh": "欢迎收听 Spotlight。",
+      "start": 3.25,
+      "end": 5.41
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "I’m Andrew Devis.",
+      "zh": "我是 Andrew Devis。",
+      "start": 6.83,
+      "end": 7.35
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "And I’m Megan Nollet.",
+      "zh": "我是 Megan Nollet。",
+      "start": 8.99,
+      "end": 9.81
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Spotlight uses a special English method of broadcasting.",
+      "zh": "Spotlight 使用一种特殊的英语广播方式。",
+      "start": 11.77,
+      "end": 15.79
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It is easier for people to understand, no matter where in the world they live.",
+      "zh": "无论人们住在世界哪个地方，都更容易听懂。",
+      "start": 17.03,
+      "end": 24.95
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Saint Patrick’s Day is one of the biggest celebrations of the year in Boston, Massachusetts.",
+      "zh": "圣帕特里克节是马萨诸塞州波士顿一年中最大的庆祝活动之一。",
+      "start": 33.56,
+      "end": 38.9
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The day honors Saint Patrick.",
+      "zh": "这一天纪念 Saint Patrick。",
+      "start": 39.86,
+      "end": 42.22
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He helped bring Christianity to Ireland.",
+      "zh": "他帮助将基督教带到爱尔兰。",
+      "start": 43.04,
+      "end": 45.74
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Many people who are not Irish still have parties.",
+      "zh": "许多不是爱尔兰人的人仍然举办派对。",
+      "start": 46.7,
+      "end": 50.3
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They play loud music and drink alcohol.",
+      "zh": "他们播放大声的音乐并喝酒。",
+      "start": 51.34,
+      "end": 54.3
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "For a few hours, they forget the worries of their everyday lives.",
+      "zh": "几个小时里，他们忘记了日常生活的烦恼。",
+      "start": 55.16,
+      "end": 60.4
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "People are not paying attention to much else happening around them.",
+      "zh": "人们没有注意周围发生的其他事情。",
+      "start": 61.6,
+      "end": 66.6
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They assume everything is fine and can wait until morning.",
+      "zh": "他们认为一切都很好，可以等到早上。",
+      "start": 66.6,
+      "end": 71.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But one night following Saint Patrick’s Day, everything was not fine.",
+      "zh": "但圣帕特里克节之后的一个夜晚，一切都不好。",
+      "start": 73.02,
+      "end": 78.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "People did not know that some things would be gone in the morning.",
+      "zh": "人们不知道有些东西早上会消失。",
+      "start": 79.74,
+      "end": 84.44
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They had no idea that thirteen famous works of art worth hundreds of millions of dollars would be missing.",
+      "zh": "他们不知道十三件价值数亿美元的著名艺术品会失踪。",
+      "start": 85.16,
+      "end": 94.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Today’s Spotlight looks at a robbery.",
+      "zh": "今天的 Spotlight 介绍一起抢劫案。",
+      "start": 99.88,
+      "end": 102.74
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A robbery is when someone takes something that does not belong to them.",
+      "zh": "抢劫是有人拿走不属于他们的东西。",
+      "start": 103.34,
+      "end": 111.72
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This robbery took place on March 18 th, 1990 in Boston, Massachusetts.",
+      "zh": "这起抢劫发生在 1990 年 3 月 18 日，马萨诸塞州波士顿。",
+      "start": 113.04,
+      "end": 122.2
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Saint Patrick’s Day has just ended.",
+      "zh": "圣帕特里克节刚刚结束。",
+      "start": 124.8,
+      "end": 127.18
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It was 12:30 in the morning.",
+      "zh": "当时是凌晨 12:30。",
+      "start": 127.18,
+      "end": 131.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A few people leaving a party walked home near the Isabella Stewart Gardner Museum in downtown Boston.",
+      "zh": "几个离开派对的人走回家，经过波士顿市中心的 Isabella Stewart Gardner Museum 附近。",
+      "start": 132.58,
+      "end": 143.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They passed a car that was sitting one hundred feet from the side door to the museum.",
+      "zh": "他们经过一辆停在博物馆侧门一百英尺外的汽车。",
+      "start": 144.8,
+      "end": 152.8
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Two men wearing police uniforms sat in the car.",
+      "zh": "两名穿着警察制服的男子坐在车里。",
+      "start": 153.71,
+      "end": 159.6
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The people kept walking without saying anything to the men.",
+      "zh": "人们继续走，没有对这些男子说什么。",
+      "start": 160.84,
+      "end": 166.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The two men in police clothing did not get out of their car for another fifty minutes.",
+      "zh": "两名穿着警察服装的男子又过了五十分钟才下车。",
+      "start": 167.84,
+      "end": 176.68
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "At 1:20 in the morning the two men in police clothing walked to the museum’s side door.",
+      "zh": "凌晨 1:20，两名穿着警察服装的男子走到博物馆侧门。",
+      "start": 178.6,
+      "end": 187.82
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They flipped a switch to speak to the security guards sitting inside the museum.",
+      "zh": "他们拨动开关，与坐在博物馆内的保安交谈。",
+      "start": 188.5,
+      "end": 194.18
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Two security guards were on duty that night.",
+      "zh": "那天晚上有两名保安值班。",
+      "start": 195.4,
+      "end": 199.1
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The two men told the guards that someone had reported a problem at the museum.",
+      "zh": "两名男子告诉保安，有人报告博物馆有问题。",
+      "start": 199.94,
+      "end": 205.96
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They needed to come in to investigate.",
+      "zh": "他们需要进来调查。",
+      "start": 205.96,
+      "end": 210.08
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "One of the guards, Richard Abath, saw on his security television screen that the men outside were wearing police uniforms.",
+      "zh": "其中一名保安 Richard Abath 在他的安保电视屏幕上看到，外面的男子穿着警察制服。",
+      "start": 211.28,
+      "end": 221.58
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Abath had not heard there was a problem at the museum, but he let the men in.",
+      "zh": "Abath 没有听说博物馆有问题，但他让男子们进来了。",
+      "start": 222.84,
+      "end": 229.88
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The policemen entered a waiting area.",
+      "zh": "警察进入了一个等候区。",
+      "start": 229.88,
+      "end": 235.04
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Abath still had to let them into the main museum.",
+      "zh": "Abath 仍然必须让他们进入博物馆主馆。",
+      "start": 235.62,
+      "end": 240.46
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The men said Abath looked like a criminal for whom they had been looking.",
+      "zh": "男子们说 Abath 看起来像他们一直在寻找的罪犯。",
+      "start": 241.62,
+      "end": 248.64
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They demanded Abath let them in.",
+      "zh": "他们要求 Abath 让他们进去。",
+      "start": 249.66,
+      "end": 253.4
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "When Abath did, the men caught Abath and the other security guard and handcuffed them.",
+      "zh": "当 Abath 这样做时，男子们抓住了 Abath 和另一名保安，并给他们戴上手铐。",
+      "start": 253.4,
+      "end": 262.6
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Handcuffs are metal restraint devices designed to hold a person’s wrists together.",
+      "zh": "手铐是金属约束装置，旨在将人的手腕固定在一起。",
+      "start": 263.26,
+      "end": 270.94
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "One of the men wearing police clothing said:",
+      "zh": "其中一名穿着警察服装的男子说：",
+      "start": 272.3,
+      "end": 276.84
+    },
+    {
+      "speaker": "Voice 3",
+      "en": "“This is a robbery.”",
+      "zh": "“这是一起抢劫。”",
+      "start": 276.84,
+      "end": 279.56
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The two robbers, or thieves, were just acting like policemen.",
+      "zh": "两名强盗，或者说小偷，只是在假装警察。",
+      "start": 281.0,
+      "end": 286.16
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They put the security guards in the museum’s basement – the floor below ground level.",
+      "zh": "他们把保安放在博物馆的地下室——地面以下的楼层。",
+      "start": 287.08,
+      "end": 293.82
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They tied fabric around the guards’ heads and eyes.",
+      "zh": "他们用布绑住保安的头和眼睛。",
+      "start": 294.68,
+      "end": 298.78
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The thieves handcuffed the guards to a pipe.",
+      "zh": "小偷把保安铐在一根管子上。",
+      "start": 299.48,
+      "end": 302.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The thieves told the guards that if they did not tell the police about them later, they would send them money in a year.",
+      "zh": "小偷告诉保安，如果他们以后不向警察告发他们，他们将在一年后给他们寄钱。",
+      "start": 302.86,
+      "end": 313.06
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It was now 1:35 in the morning.",
+      "zh": "现在是凌晨 1:35。",
+      "start": 317.1,
+      "end": 320.96
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The Boston Police Department did not know that two thieves were inside the Isabella Stewart Gardner Museum.",
+      "zh": "波士顿警察局不知道有两名小偷在 Isabella Stewart Gardner Museum 内。",
+      "start": 322.06,
+      "end": 333.3
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The thieves walked to the Dutch Room on the second floor.",
+      "zh": "小偷走到二楼的荷兰厅。",
+      "start": 333.3,
+      "end": 340.18
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This room held many great works of art by Dutch artists.",
+      "zh": "这个房间收藏了荷兰艺术家的许多伟大艺术作品。",
+      "start": 341.56,
+      "end": 348.14
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The thieves destroyed the alarm that sounded when someone got too close to a painting.",
+      "zh": "小偷破坏了当有人靠绘画太近时会响起的警报。",
+      "start": 349.5,
+      "end": 358.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The thieves took two paintings off the wall.",
+      "zh": "小偷从墙上取下两幅画。",
+      "start": 359.28,
+      "end": 364.32
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They cut the glass around the paintings.",
+      "zh": "他们切开了画作周围的玻璃。",
+      "start": 365.6,
+      "end": 368.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The paintings were Christ in the Storm on the Sea of Galilee and A Lady and Gentleman in Black, both by the painter, Rembrandt.",
+      "zh": "这些画是《Christ in the Storm on the Sea of Galilee》和《A Lady and Gentleman in Black》，都是画家 Rembrandt 的作品。",
+      "start": 370.04,
+      "end": 384.28
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Christ in the Storm on the Sea of Galilee is Rembrandt’s only seascape painting.",
+      "zh": "《Christ in the Storm on the Sea of Galilee》是 Rembrandt 唯一的海景画。",
+      "start": 384.28,
+      "end": 393.0
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The thieves used knives to cut the paintings out of their frames.",
+      "zh": "小偷用刀把画从画框中切出来。",
+      "start": 394.38,
+      "end": 401.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They took other famous works of art from the Dutch Room, including The Concert by Vermeer.",
+      "zh": "他们从荷兰厅拿走了其他著名艺术品，包括 Vermeer 的《The Concert》。",
+      "start": 402.82,
+      "end": 410.9
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The Concert is one of only thirty-four paintings Vermeer completed.",
+      "zh": "《The Concert》是 Vermeer 完成的仅三十四幅画之一。",
+      "start": 410.9,
+      "end": 417.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "He is considered a master.",
+      "zh": "他被认为是一位大师。",
+      "start": 418.0,
+      "end": 420.3
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The Concert is worth $250,000,000.",
+      "zh": "《The Concert》价值 250,000,000 美元。",
+      "start": 421.34,
+      "end": 423.34
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It is the world’s most valuable, stolen object.",
+      "zh": "它是世界上最有价值的被盗物品。",
+      "start": 427.4,
+      "end": 431.66
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The thieves moved to a room called the Short Gallery.",
+      "zh": "小偷搬到一个名为 Short Gallery 的房间。",
+      "start": 432.64,
+      "end": 437.74
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They stole six things, including five pieces by the French artist Degas.",
+      "zh": "他们偷了六件东西，包括法国艺术家 Degas 的五件作品。",
+      "start": 438.7,
+      "end": 446.14
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The final painting stolen was Chez Tortoni by the French artist, Manet.",
+      "zh": "最后一幅被盗的画是法国艺术家 Manet 的《Chez Tortoni》。",
+      "start": 447.42,
+      "end": 452.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It hung in the Blue Room.",
+      "zh": "它挂在蓝厅里。",
+      "start": 454.68,
+      "end": 456.9
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The thieves then visited the guards in the basement and asked if they were okay.",
+      "zh": "然后小偷去地下室看望保安，问他们是否安好。",
+      "start": 457.81,
+      "end": 465.32
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The thieves left the outer wooden frame for Chez Tortoni at the security director’s workstation.",
+      "zh": "小偷把《Chez Tortoni》的外木框留在了安保主任的工作站上。",
+      "start": 466.32,
+      "end": 475.9
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They carried the stolen artwork through the museum’s side door to their car.",
+      "zh": "他们把被盗艺术品通过博物馆侧门搬到车上。",
+      "start": 477.0,
+      "end": 484.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The thieves left at 2:45 in the morning.",
+      "zh": "小偷在凌晨 2:45 离开。",
+      "start": 484.84,
+      "end": 489.9
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They stole thirteen works of art valued at over $500,000,000.",
+      "zh": "他们偷了十三件价值超过 500,000,000 美元的艺术品。",
+      "start": 490.58,
+      "end": 495.82
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The thieves spent 81 minutes in the museum.",
+      "zh": "小偷在博物馆里待了 81 分钟。",
+      "start": 499.0,
+      "end": 503.02
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It is considered the biggest museum robbery in history.",
+      "zh": "它被认为是历史上最大的博物馆抢劫案。",
+      "start": 503.8,
+      "end": 509.16
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "A few hours later, other museum security guards arrived for their shift.",
+      "zh": "几个小时后，其他博物馆保安来上班。",
+      "start": 510.5,
+      "end": 518.8
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They could not find anyone to let them in.",
+      "zh": "他们找不到人让他们进去。",
+      "start": 520.14,
+      "end": 524.76
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They called the security director who came to the museum with his keys.",
+      "zh": "他们打电话给安保主任，他带着钥匙来到博物馆。",
+      "start": 525.8,
+      "end": 532.66
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "When they went inside and did not find Abath and the other guard, the director called the police.",
+      "zh": "当他们进去没有找到 Abath 和另一名保安时，主任打电话报警。",
+      "start": 533.46,
+      "end": 543.36
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Boston Police Department officers came and searched inside the building.",
+      "zh": "波士顿警察局的警官来到并搜查了建筑物内部。",
+      "start": 543.9,
+      "end": 550.86
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They found Abath and his coworker blindfolded and handcuffed in the basement.",
+      "zh": "他们发现 Abath 和他的同事被蒙住眼睛并铐在地下室。",
+      "start": 551.88,
+      "end": 559.4
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The Federal Bureau of Investigation, or FBI, took control of the case.",
+      "zh": "联邦调查局 FBI 接管了此案。",
+      "start": 561.04,
+      "end": 568.48
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "They questioned Abath and his coworkers many times.",
+      "zh": "他们多次审问 Abath 和他的同事。",
+      "start": 569.24,
+      "end": 573.32
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The FBI talked to the people who walked by the two thieves sitting in their car before the robbery.",
+      "zh": "FBI 与抢劫前走过坐在车里的两名小偷的人交谈。",
+      "start": 574.32,
+      "end": 581.44
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The FBI made images of the thieves’ faces based on what the witnesses remembered.",
+      "zh": "FBI 根据目击者记得的样子制作了小偷面部的图像。",
+      "start": 581.44,
+      "end": 589.32
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Investigators searched the museum for fingerprints and other evidence that could identify the thieves.",
+      "zh": "调查人员搜查博物馆，寻找指纹和其他可以识别小偷的证据。",
+      "start": 590.46,
+      "end": 598.64
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They found none.",
+      "zh": "他们没有找到。",
+      "start": 599.88,
+      "end": 601.4
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They questioned members of local gangs connected to a criminal organization called the Boston Mafia.",
+      "zh": "他们审问了与一个名为 Boston Mafia 的犯罪组织有关联的当地帮派成员。",
+      "start": 601.4,
+      "end": 611.24
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "But no one told the FBI anything about the Gardner Museum robbery.",
+      "zh": "但没有人告诉 FBI 关于 Gardner Museum 抢劫案的任何事情。",
+      "start": 612.3,
+      "end": 619.1
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "For many years, the FBI suspected Abath had been involved in the robbery.",
+      "zh": "多年来，FBI 怀疑 Abath 参与了抢劫案。",
+      "start": 620.24,
+      "end": 627.78
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Several strange things happened involving Abath.",
+      "zh": "发生了几件涉及 Abath 的奇怪事情。",
+      "start": 627.78,
+      "end": 631.82
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The Gardner Museum’s rules for workers clearly stated that security guards were not to let anyone in without official permission, including police.",
+      "zh": "Gardner Museum 对员工的规定明确指出，保安未经官方许可不得让任何人进入，包括警察。",
+      "start": 633.5,
+      "end": 646.06
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Abath said he did not know about that rule.",
+      "zh": "Abath 说他不知道那条规定。",
+      "start": 647.64,
+      "end": 650.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "That was why he let the two thieves in who were wearing police clothing.",
+      "zh": "这就是他让两名穿着警察服装的小偷进来的原因。",
+      "start": 650.94,
+      "end": 657.32
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "On the night of the robbery, before the thieves arrived, Abath walked through the museum making sure everything was okay.",
+      "zh": "抢劫当晚，在小偷到达之前，Abath 走遍博物馆，确保一切正常。",
+      "start": 658.7,
+      "end": 671.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This was part of his job.",
+      "zh": "这是他工作的一部分。",
+      "start": 671.62,
+      "end": 675.73
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Twice, Abath walked through a room called the Blue Room.",
+      "zh": "Abath 两次走过一个名为蓝厅的房间。",
+      "start": 677.62,
+      "end": 683.2
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The museum used motion sensors in each room.",
+      "zh": "博物馆在每个房间都使用运动传感器。",
+      "start": 684.24,
+      "end": 689.32
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The FBI later reviewed the records for the motion sensors that showed no one entered the Blue Room during the 81 minutes of the robbery.",
+      "zh": "FBI 后来审查了运动传感器的记录，显示在抢劫的 81 分钟内没有人进入蓝厅。",
+      "start": 689.32,
+      "end": 705.4
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The final painting that was stolen was named Chez Tortoni from the Blue Room.",
+      "zh": "最后一幅被盗的画名为《Chez Tortoni》，来自蓝厅。",
+      "start": 706.72,
+      "end": 715.36
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "If the thieves did not enter the Blue Room, who took Chez Tortoni?",
+      "zh": "如果小偷没有进入蓝厅，谁拿走了《Chez Tortoni》？",
+      "start": 715.36,
+      "end": 723.94
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Only one person had been in the Blue Room that night – Abath.",
+      "zh": "那天晚上只有一个人进入过蓝厅——Abath。",
+      "start": 725.36,
+      "end": 730.36
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Also, while walking through the museum, Abath opened and closed the side door to the museum.",
+      "zh": "此外，在走遍博物馆时，Abath 打开又关上了博物馆的侧门。",
+      "start": 732.96,
+      "end": 740.78
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Abath said he had done this to make sure the door was working correctly.",
+      "zh": "Abath 说他这样做是为了确保门正常工作。",
+      "start": 742.34,
+      "end": 748.04
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But investigators considered two other possibilities.",
+      "zh": "但调查人员考虑了另外两种可能性。",
+      "start": 749.26,
+      "end": 753.48
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "One was that Abath opened the side door to signal to the thieves sitting in their car that it was time to enter the museum.",
+      "zh": "一种是 Abath 打开侧门，向坐在车里的小偷发出信号，是时候进入博物馆了。",
+      "start": 754.86,
+      "end": 765.52
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "The other was that Abath opened the door to take the painting Chez Tortoni out to the two thieves in their car.",
+      "zh": "另一种是 Abath 打开门，把画《Chez Tortoni》拿出去给车里的两名小偷。",
+      "start": 765.52,
+      "end": 776.34
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Finally, the FBI questioned how nicely the two thieves had treated Abath and his fellow guard.",
+      "zh": "最后，FBI 质疑两名小偷对 Abath 和他的同事保安有多好。",
+      "start": 777.88,
+      "end": 788.02
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "It seemed strange to the FBI that the thieves were so concerned with the guards’ wellbeing unless they were working with Abath.",
+      "zh": "FBI 觉得奇怪的是，小偷如此关心保安的健康，除非他们与 Abath 合作。",
+      "start": 788.57,
+      "end": 801.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Abath denied any involvement in the robbery.",
+      "zh": "Abath 否认参与抢劫。",
+      "start": 806.76,
+      "end": 810.08
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "For years, he remained a suspect and was questioned again many times.",
+      "zh": "多年来，他一直是嫌疑人，并被多次再次审问。",
+      "start": 810.84,
+      "end": 816.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "But Abath promised he was not working with the thieves and did not know them.",
+      "zh": "但 Abath 保证他没有与小偷合作，也不认识他们。",
+      "start": 816.86,
+      "end": 824.42
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Abath said:",
+      "zh": "Abath 说：",
+      "start": 825.58,
+      "end": 826.56
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "“The investigators wanted to know if I had taken the painting, Chez Tortoni, and hid it somewhere.",
+      "zh": "“调查人员想知道我是否拿走了画《Chez Tortoni》，并把它藏在某个地方。",
+      "start": 826.56,
+      "end": 836.64
+    },
+    {
+      "speaker": "Voice 4",
+      "en": "I told them, as I have said a hundred times before and since, I had nothing to do with the robbers or the robbery.”",
+      "zh": "我告诉他们，正如我以前和以后说过一百次那样，我与强盗或抢劫案无关。”",
+      "start": 837.8,
+      "end": 850.74
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Abath spent the rest of his life in Vermont with his wife.",
+      "zh": "Abath 与妻子在佛蒙特州度过了余生。",
+      "start": 853.86,
+      "end": 859.32
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "They lived in a small home.",
+      "zh": "他们住在一所小房子里。",
+      "start": 860.24,
+      "end": 862.74
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Abath worked as a teacher’s assistant.",
+      "zh": "Abath 担任教师助理。",
+      "start": 863.94,
+      "end": 866.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "If he had been involved in the robbery, Abath’s life didn’t show any signs of wealth from selling the stolen artwork.",
+      "zh": "如果他参与了抢劫，Abath 的生活没有显示出出售被盗艺术品致富的迹象。",
+      "start": 867.86,
+      "end": 881.66
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "It has been more than 35 years since the robbery at the Isabella Stewart Gardner Museum, but the FBI still has not arrested anyone.",
+      "zh": "自 Isabella Stewart Gardner Museum 抢劫案以来已经超过 35 年，但 FBI 仍未逮捕任何人。",
+      "start": 883.0,
+      "end": 896.94
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "None of the thirteen stolen works of art have been found or returned.",
+      "zh": "十三件被盗艺术品中没有一件被找到或归还。",
+      "start": 896.94,
+      "end": 904.02
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Many questions remain unanswered.",
+      "zh": "许多问题仍未得到解答。",
+      "start": 905.2,
+      "end": 907.84
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Who were the thieves?",
+      "zh": "小偷是谁？",
+      "start": 908.82,
+      "end": 910.26
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Why did they take the paintings?",
+      "zh": "他们为什么拿走这些画？",
+      "start": 911.14,
+      "end": 913.2
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Where is the artwork now?",
+      "zh": "艺术品现在在哪里？",
+      "start": 914.22,
+      "end": 916.76
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Why did the thieves leave the frame for Chez Tortoni on the security director’s workstation?",
+      "zh": "为什么小偷把《Chez Tortoni》的画框留在安保主任的工作站上？",
+      "start": 917.74,
+      "end": 924.98
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Why did they steal some pieces but not take other valuable paintings?",
+      "zh": "为什么他们偷了一些作品，却没有拿走其他有价值的画？",
+      "start": 924.98,
+      "end": 931.56
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The Gardner Museum has offered a $10,000,000 prize for information leading to the recovery of the stolen artwork.",
+      "zh": "Gardner Museum 提供 10,000,000 美元奖金，奖励提供导致被盗艺术品找回的信息。",
+      "start": 933.08,
+      "end": 945.08
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Until then, the museum still believes in the power of art to change people’s lives and better the world.",
+      "zh": "在此之前，博物馆仍然相信艺术改变人们生活、让世界更美好的力量。",
+      "start": 946.08,
+      "end": 958.08
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The Gardner Museum proudly displays its remaining artwork alongside empty frames where the stolen paintings were once hung.",
+      "zh": "Gardner Museum 自豪地展示其剩余的艺术品，旁边是被盗画作曾经悬挂的空画框。",
+      "start": 958.96,
+      "end": 972.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The empty frames will not be taken down until the paintings are returned.",
+      "zh": "空画框在画作归还之前不会被取下。",
+      "start": 973.32,
+      "end": 980.74
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Who are some of your favorite painters?",
+      "zh": "你最喜欢的一些画家是谁？",
+      "start": 984.1,
+      "end": 987.46
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Why do you think the robbers who stole the paintings from the Gardner Museum have never been caught?",
+      "zh": "你认为为什么从 Gardner Museum 偷画的强盗从未被抓到？",
+      "start": 988.5,
+      "end": 995.96
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Do you think anyone will ever find the missing paintings?",
+      "zh": "你认为有人会找到失踪的画吗？",
+      "start": 997.08,
+      "end": 1001.36
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "You can leave a comment on our website at www.",
+      "zh": "你可以在我们的网站留言，网址是 www.",
+      "start": 1001.36,
+      "end": 1007.28
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "spotlightenglish.",
+      "zh": "spotlightenglish.",
+      "start": 1007.28,
+      "end": 1009.46
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "com.",
+      "zh": "com。",
+      "start": 1009.46,
+      "end": 1010.98
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "You can also find us on YouTube, Facebook, TikTok, Instagram and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
+      "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，将 Spotlight 节目直接发送到你的 Android 或 Apple 设备。",
+      "start": 1010.98,
+      "end": 1030.88
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The writer of this episode was Peter Anderson.",
+      "zh": "本集作者是 Peter Anderson。",
+      "start": 1031.36,
+      "end": 1035.82
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The producer was Michio Ozaki.",
+      "zh": "制片人是 Michio Ozaki。",
+      "start": 1036.9,
+      "end": 1039.62
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "The voices you heard were from the United Kingdom and the United States.",
+      "zh": "你听到的声音来自英国和美国。",
+      "start": 1040.74,
+      "end": 1047.3
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "All quotes were adapted for this episode and voiced by Spotlight.",
+      "zh": "所有引言都为本集做了改编，并由 Spotlight 配音。",
+      "start": 1048.1,
+      "end": 1054.1
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "No AI or artificial intelligence was used in this episode.",
+      "zh": "本集没有使用 AI 或人工智能。",
+      "start": 1055.1,
+      "end": 1062.26
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "Spotlight episodes are written, voiced, and produced by real people for real people, no matter where in the world they live.",
+      "zh": "Spotlight 节目由真实的人为真实的人编写、配音和制作，无论他们住在世界哪里。",
+      "start": 1062.78,
+      "end": 1074.42
+    },
+    {
+      "speaker": "Megan Nollet",
+      "en": "This episode is called, “Stealing Rembrandt.”",
+      "zh": "本集名为《Stealing Rembrandt》。",
+      "start": 1075.64,
+      "end": 1079.86
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "We hope you can join us again for the next Spotlight episode.",
+      "zh": "我们希望你能再次加入我们，收听下一集 Spotlight。",
+      "start": 1079.86,
+      "end": 1085.42
+    },
+    {
+      "speaker": "Andrew Devis",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 1086.14,
+      "end": 1086.42
+    }
+  ],
+  "duration": 1097.8
+}
