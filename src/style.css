@@ -752,18 +752,22 @@ kbd {
   transition: box-shadow 0.35s var(--ease), border-color 0.3s, transform 0.35s var(--spring);
 }
 .course-card:hover { border-color: var(--line-strong); box-shadow: 0 22px 40px -24px rgba(30, 38, 64, 0.45); transform: translateY(-3px); }
-.course-card.planned { opacity: 0.78; }
+.course-card.planned { opacity: 0.88; }
 .course-cover {
   --hue: var(--terra);
   position: relative; overflow: hidden; isolation: isolate;
   display: flex; align-items: flex-end; padding: 14px;
-  border-radius: 16px; aspect-ratio: 16 / 8; color: #fff8ee;
+  border-radius: 16px; aspect-ratio: 1 / 1; color: #fff8ee;
   background:
     radial-gradient(120% 110% at 85% 0%, rgba(255, 255, 255, 0.28), transparent 55%),
     linear-gradient(135deg, var(--hue), color-mix(in oklab, var(--hue) 55%, #1a2035));
 }
+.course-cover-img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center;
+}
 .course-cover::before {
-  content: ""; position: absolute; inset: 7px;
+  content: ""; position: absolute; inset: 7px; z-index: 1; pointer-events: none;
   border: 1px solid rgba(255, 248, 238, 0.35); border-radius: 10px;
 }
 .course-cover-title {

@@ -4,7 +4,7 @@ import '@fontsource-variable/fraunces';
 interface Course {
   id: string; title: string; provider: string; level: string; topic: string;
   description: string; status: 'live' | 'planned'; hue: string;
-  catalogUrl?: string; episodesDir?: string;
+  catalogUrl?: string; episodesDir?: string; cover?: string;
 }
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
@@ -158,8 +158,9 @@ function renderCourses() {
     return `
     <button type="button" class="course-card ${live ? '' : 'planned'}" data-course="${c.id}">
       <span class="course-cover" style="--hue:${c.hue}">
+        ${c.cover ? `<img class="course-cover-img" src="${c.cover}" alt="${escapeHtml(c.title)} 封面" loading="lazy" onerror="this.remove()">` : ''}
         <span class="level-badge">${c.level}</span>
-        <span class="course-cover-title">${escapeHtml(c.title)}</span>
+        ${c.cover ? '' : `<span class="course-cover-title">${escapeHtml(c.title)}</span>`}
       </span>
       <span class="course-text">
         <b>${escapeHtml(c.title)}</b>
