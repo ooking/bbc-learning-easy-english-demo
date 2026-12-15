@@ -399,7 +399,7 @@ kbd {
   background: color-mix(in oklab, var(--card) 94%, transparent);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
 }
-.player-wrap.drawer-open #transcript { max-height: calc(100dvh - 500px); min-height: 220px; }
+.player-wrap.drawer-open #transcript { max-height: calc(100dvh - 340px); min-height: 220px; }
 .seek-wrap { padding: 0 2px; }
 #seek {
   --fill: 0%;

@@ -96,8 +96,10 @@ let loopsLeft = Infinity;
 let pauseTimer = 0;
 let loopIndex = -1;
 let lastT = 0;
-type Drawer = 'none' | 'transcript' | 'vocab';
-let drawer: Drawer = 'none';
+// Player stage has two modes: single-sentence stage XOR transcript list.
+// Vocab is an independent drawer shown below whichever mode is active.
+let stageMode: 'single' | 'transcript' = 'single';
+let vocabOpen = false;
 type View = 'home' | 'course' | 'player' | 'wordbook';
 let currentView: View = 'home';
 
@@ -503,7 +505,7 @@ function setActive(i: number, scroll = true) {
   document.querySelectorAll('.line').forEach((el, j) => {
     el.classList.toggle('active', j === i);
   });
-  if (scroll && drawer === 'transcript') centerActiveLine();
+  if (scroll && stageMode === 'transcript') centerActiveLine();
 }
 
 function seekToSentence(i: number) {
@@ -710,21 +712,26 @@ function toggleLoop() {
 $('#btn-loop').addEventListener('click', toggleLoop);
 $<HTMLSelectElement>('#loop-count').addEventListener('change', () => { loopsLeft = loopBudget(); });
 
-// ---------- drawers: transcript XOR vocab, both closed by default ----------
-function setDrawer(next: Drawer) {
-  drawer = drawer === next ? 'none' : next;
-  $('#transcript-card').hidden = drawer !== 'transcript';
-  $('#vocab-drawer').hidden = drawer !== 'vocab';
-  for (const [id, name] of [['#toggle-transcript', 'transcript'], ['#toggle-vocab', 'vocab']] as const) {
-    const btn = $(id);
-    btn.classList.toggle('active', drawer === name);
-    btn.setAttribute('aria-expanded', String(drawer === name));
-  }
-  document.querySelector('.player-wrap')?.classList.toggle('drawer-open', drawer !== 'none');
-  if (drawer === 'transcript') requestAnimationFrame(centerActiveLine);
+// ---------- stage modes: single-sentence XOR transcript; vocab independent ----------
+function syncStageMode() {
+  const transcript = stageMode === 'transcript';
+  $('#stage').hidden = transcript;
+  $('#transcript-card').hidden = !transcript;
+  $('#vocab-drawer').hidden = !vocabOpen;
+  const tBtn = $('#toggle-transcript');
+  tBtn.classList.toggle('active', transcript);
+  tBtn.setAttribute('aria-pressed', String(transcript));
+  const vBtn = $('#toggle-vocab');
+  vBtn.classList.toggle('active', vocabOpen);
+  vBtn.setAttribute('aria-expanded', String(vocabOpen));
+  document.querySelector('.player-wrap')?.classList.toggle('drawer-open', transcript || vocabOpen);
+  if (transcript) requestAnimationFrame(centerActiveLine);
 }
-$('#toggle-transcript').addEventListener('click', () => setDrawer('transcript'));
-$('#toggle-vocab').addEventListener('click', () => setDrawer('vocab'));
+$('#toggle-transcript').addEventListener('click', () => {
+  stageMode = stageMode === 'transcript' ? 'single' : 'transcript';
+  syncStageMode();
+});
+$('#toggle-vocab').addEventListener('click', () => { vocabOpen = !vocabOpen; syncStageMode(); });
 
 // ---------- views ----------
 const VIEWS: View[] = ['home', 'course', 'player', 'wordbook'];
@@ -796,7 +803,10 @@ window.addEventListener('keydown', (e) => {
   else if (e.key === 'ArrowLeft' && sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
   else if (e.key.toLowerCase() === 'l') toggleLoop();
   else if (e.key.toLowerCase() === 'r' && sentences.length) { seekToSentence(activeIndex); play(); }
-  else if (e.key.toLowerCase() === 't' && currentView === 'player') setDrawer('transcript');
+  else if (e.key.toLowerCase() === 't' && currentView === 'player') {
+    stageMode = stageMode === 'transcript' ? 'single' : 'transcript';
+    syncStageMode();
+  }
 });
 
 // ---------- global search (header icon -> sheet) ----------
