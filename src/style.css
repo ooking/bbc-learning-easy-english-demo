@@ -366,14 +366,19 @@ kbd {
 #stage { text-align: center; padding: 28px 32px 34px; border-radius: var(--r-xl); }
 .sentence-head {
   display: flex; justify-content: center; align-items: center; gap: 12px;
-  min-height: 24px; flex-wrap: wrap;
+  height: 26px; flex-wrap: nowrap; overflow: hidden; white-space: nowrap;
 }
 #loop-state { color: var(--terra-ink); font-weight: 600; font-size: 13px; }
+/* Fixed height: short/long sentences swap without the page jumping.
+   Extremely long sentences scroll inside the zone instead of growing it. */
 .subtitle-zone {
-  min-height: 220px;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  padding: 18px 0 6px;
+  height: 300px;
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: safe center;
+  padding: 18px 0 6px; overflow-y: auto; overscroll-behavior: contain;
+  scrollbar-width: none;
 }
+.subtitle-zone::-webkit-scrollbar { display: none; }
 #sentence-en {
   max-width: 30ch;
   font: 600 clamp(28px, 4vw, 40px)/1.4 var(--serif);
@@ -381,7 +386,7 @@ kbd {
 }
 #sentence-en .word { cursor: pointer; border-radius: 5px; padding: 0 1px; transition: background 0.12s; }
 #sentence-en .word:hover { background: var(--mark); }
-#sentence-zh { margin-top: 14px; max-width: 42ch; color: var(--ink-2); font-size: 16.5px; line-height: 1.75; }
+#sentence-zh { min-height: 1.75em; margin-top: 14px; max-width: 42ch; color: var(--ink-2); font-size: 16.5px; line-height: 1.75; }
 
 #controls { padding: 14px 22px 12px; }
 /* Drawer open: shared controls stick above the drawer so playback stays reachable. */
@@ -481,7 +486,7 @@ kbd {
 
 @media (max-width: 900px) {
   #stage { padding: 20px 20px 22px; }
-  .subtitle-zone { min-height: 160px; }
+  .subtitle-zone { height: 280px; }
   #transcript { max-height: calc(100dvh - 380px); }
   #transcript-card { padding: 14px 8px 8px 14px; }
   .line { grid-template-columns: 60px minmax(0, 1fr); gap: 10px; }
@@ -606,6 +611,31 @@ kbd {
   .sheet-grip { display: none; }
 }
 @keyframes sheet-pop { from { transform: translateY(16px) scale(0.98); opacity: 0; } }
+
+/* ---------- global search sheet ---------- */
+.search-sheet { display: flex; flex-direction: column; }
+.search-global { height: 52px; flex: none; margin-top: 4px; }
+.search-results {
+  margin-top: 14px; overflow-y: auto; overscroll-behavior: contain;
+  display: flex; flex-direction: column; gap: 2px; min-height: 120px;
+}
+.search-hit {
+  display: flex; align-items: baseline; gap: 10px; width: 100%;
+  padding: 11px 12px; border-radius: var(--r); text-align: left;
+  border: 1px solid transparent; transition: background 0.15s, border-color 0.15s;
+}
+.search-hit:hover { background: var(--card-2); border-color: var(--line); }
+.search-hit b { font: 600 16px var(--serif); color: var(--ink); min-width: 0; }
+.search-hit small { color: var(--ink-3); font-size: 12.5px; white-space: nowrap; margin-left: auto; }
+.search-hit .search-scene { color: var(--terra-ink); font-weight: 600; }
+.search-empty { color: var(--ink-3); font-size: 14px; padding: 18px 12px; line-height: 1.8; }
+@media (min-width: 760px) {
+  .search-sheet { max-width: 640px; height: min(640px, calc(100dvh - 64px)); }
+}
+@media (max-width: 759px) {
+  .search-sheet { height: 82dvh; }
+  .search-hit b { font-size: 15px; }
+}
 
 /* ---------- toast ---------- */
 #toast {

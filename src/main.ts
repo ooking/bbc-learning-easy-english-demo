@@ -87,6 +87,8 @@ let activeIndex = -1;
 let loopOn = false;
 let loopsLeft = Infinity;
 let pauseTimer = 0;
+let loopIndex = -1;
+let lastT = 0;
 type Drawer = 'none' | 'transcript' | 'vocab';
 let drawer: Drawer = 'none';
 type View = 'home' | 'course' | 'player' | 'wordbook';
@@ -337,6 +339,11 @@ async function loadEpisode(ep: EpisodeMeta) {
   data = null;
   sentences = [];
   activeIndex = -1;
+  loopOn = false;
+  loopIndex = -1;
+  lastT = 0;
+  window.clearTimeout(pauseTimer);
+  syncLoopButton();
   progress.lastEpisode = ep.id;
   if (currentCourse) progress.lastCourse = currentCourse.id;
   saveProgress();
@@ -490,9 +497,27 @@ function setActive(i: number, scroll = true) {
 function seekToSentence(i: number) {
   const s = sentences[i];
   if (!s || s.start == null) return;
+  window.clearTimeout(pauseTimer);
   loopsLeft = loopBudget();
+  if (loopOn) loopIndex = i;
   audio.currentTime = Math.max(0, s.start - 0.05);
+  lastT = audio.currentTime;
   setActive(i);
+}
+
+/**
+ * The displayed sentence is derived from the playhead, never incremented:
+ * the last sentence whose start (minus the 0.05s seek lead-in) is <= t.
+ * Gaps between sentences keep showing the sentence just finished, the
+ * intro shows sentence 1, and the outro keeps the last sentence.
+ */
+function indexAtTime(t: number): number {
+  let idx = 0;
+  for (let i = 0; i < sentences.length; i++) {
+    const start = sentences[i].start;
+    if (start != null && t >= start - 0.06) idx = i;
+  }
+  return idx;
 }
 
 const loopBudget = () => {
@@ -530,7 +555,7 @@ function play() {
   void audio.play().catch(() => toast('音频加载失败，检查网络后重试'));
 }
 function togglePlay() {
-  if (audio.paused) play();
+  if (audio.paused) { window.clearTimeout(pauseTimer); play(); }
   else audio.pause();
 }
 audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; updateNowPlaying(); });
@@ -545,8 +570,14 @@ audio.addEventListener('error', () => {
 });
 
 // Playback engine: sentence tracking, looping, pause-between, XP.
-function tick() {
-  requestAnimationFrame(tick);
+// Runs on rAF (smooth seek bar) and on timeupdate (keeps working when the
+// tab is backgrounded and rAF stops). The current sentence is always
+// derived from audio.currentTime via indexAtTime(), so seeking — playing
+// or paused, forwards or backwards, into a gap or the outro — can never
+// leave a stale sentence number on stage. Completion / loop /
+// pause-between only trigger on a natural crossing of a sentence end
+// (small forward step), never on a seek jump.
+function syncPlayback() {
   if (Number.isFinite(audio.duration) && audio.duration > 0) {
     const seek = $<HTMLInputElement>('#seek');
     seek.value = String((audio.currentTime / audio.duration) * 1000);
@@ -554,36 +585,57 @@ function tick() {
     $('#time-label').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
     updateNowPlayingState();
   }
-  if (audio.paused || !sentences.length) return;
-
+  if (!sentences.length) { lastT = audio.currentTime; return; }
   const t = audio.currentTime;
-  const s = sentences[activeIndex];
-  if (s && s.end != null && t >= s.end - 0.03) {
-    markCompleted(activeIndex);
-    if (loopOn && loopsLeft > 1) {
-      loopsLeft -= 1;
-      $('#loop-state').textContent = loopsLeft === Infinity ? '🔁 循环中' : `🔁 还剩 ${loopsLeft} 次`;
-      audio.currentTime = Math.max(0, (s.start ?? 0) - 0.05);
-      return;
+
+  if (!audio.paused && t > lastT && t - lastT < 0.75) {
+    const crossed = sentences.findIndex(
+      (x) => x.end != null && lastT < x.end - 0.03 && t >= x.end - 0.03,
+    );
+    if (crossed >= 0) {
+      markCompleted(crossed);
+      if (loopOn && crossed === loopIndex && loopsLeft > 1) {
+        loopsLeft -= 1;
+        $('#loop-state').textContent = loopsLeft === Infinity ? '🔁 循环中' : `🔁 还剩 ${loopsLeft} 次`;
+        audio.currentTime = Math.max(0, (sentences[crossed].start ?? 0) - 0.05);
+        lastT = audio.currentTime;
+        setActive(crossed);
+        return;
+      }
+      if (loopOn && crossed === loopIndex) { loopOn = false; syncLoopButton(); }
+      const next = crossed + 1;
+      if ($<HTMLInputElement>('#pause-between').checked && next < sentences.length) {
+        audio.pause();
+        window.clearTimeout(pauseTimer);
+        pauseTimer = window.setTimeout(() => { seekToSentence(next); play(); }, 1600);
+        lastT = t;
+        setActive(crossed);
+        return;
+      }
     }
-    if (loopOn) { loopOn = false; syncLoopButton(); }
-    const next = activeIndex + 1;
-    if ($<HTMLInputElement>('#pause-between').checked && next < sentences.length) {
-      audio.pause();
-      window.clearTimeout(pauseTimer);
-      pauseTimer = window.setTimeout(() => { seekToSentence(next); play(); }, 1600);
-      setActive(next);
-      return;
-    }
-    if (next < sentences.length) setActive(next);
-    return;
   }
-  const idx = sentences.findIndex(
-    (x) => x.start != null && x.end != null && t >= x.start && t < x.end,
-  );
-  if (idx >= 0 && idx !== activeIndex) setActive(idx);
+
+  const idx = indexAtTime(t);
+  if (idx !== activeIndex) setActive(idx);
+  lastT = t;
+}
+function tick() {
+  requestAnimationFrame(tick);
+  syncPlayback();
 }
 requestAnimationFrame(tick);
+audio.addEventListener('timeupdate', syncPlayback);
+audio.addEventListener('seeked', () => {
+  lastT = audio.currentTime;
+  if (sentences.length) setActive(indexAtTime(audio.currentTime));
+});
+audio.addEventListener('ended', () => {
+  if (sentences.length) {
+    markCompleted(sentences.length - 1);
+    setActive(sentences.length - 1);
+  }
+  updateNowPlaying();
+});
 
 // ---------- header now-playing (hidden on the player view) ----------
 let npStateText = '';
@@ -638,6 +690,7 @@ function syncLoopButton() {
 }
 function toggleLoop() {
   loopOn = !loopOn;
+  loopIndex = loopOn ? activeIndex : -1;
   loopsLeft = loopBudget();
   syncLoopButton();
   if (loopOn && sentences.length) { seekToSentence(activeIndex); play(); }
@@ -718,15 +771,63 @@ document.querySelectorAll<HTMLButtonElement>('.sort-btn').forEach((btn) => {
 
 // Keyboard
 window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { $('#word-pop').hidden = true; closeSearch(); return; }
   if ((e.target as HTMLElement).tagName === 'INPUT') return;
+  if (e.key === '/') { e.preventDefault(); openSearch(); }
   if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
   else if (e.key === 'ArrowRight' && sentences.length) { seekToSentence(Math.min(sentences.length - 1, activeIndex + 1)); play(); }
   else if (e.key === 'ArrowLeft' && sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
   else if (e.key.toLowerCase() === 'l') toggleLoop();
   else if (e.key.toLowerCase() === 'r' && sentences.length) { seekToSentence(activeIndex); play(); }
   else if (e.key.toLowerCase() === 't' && currentView === 'player') setDrawer('transcript');
-  else if (e.key === 'Escape') { $('#word-pop').hidden = true; }
 });
+
+// ---------- global search (header icon -> sheet) ----------
+function renderSearchResults() {
+  const query = $<HTMLInputElement>('#global-search').value.trim().toLowerCase();
+  const box = $('#search-results');
+  const hits = catalog.filter((ep) =>
+    !query ||
+    ep.title.toLowerCase().includes(query) ||
+    ep.description.toLowerCase().includes(query) ||
+    sceneOf(ep).includes(query),
+  ).sort((a, b) =>
+    Number(b.title.toLowerCase().includes(query)) -
+    Number(a.title.toLowerCase().includes(query)),
+  ).slice(0, 30);
+  if (!hits.length) {
+    box.innerHTML = '<p class="search-empty">没找到相关剧集，换个关键词试试。</p>';
+    return;
+  }
+  box.innerHTML =
+    (query ? '' : '<p class="search-empty" style="padding-bottom:4px">最近更新</p>') +
+    hits.map((ep) => `
+    <button type="button" class="search-hit" data-id="${ep.id}">
+      <b>${escapeHtml(shortTitle(ep.title))}</b>
+      <small><span class="search-scene">${sceneOf(ep)}</span> · ${ep.date}${ep.duration ? ` · ${fmt(ep.duration)}` : ''}</small>
+    </button>`).join('');
+  box.querySelectorAll<HTMLButtonElement>('.search-hit').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const ep = catalog.find((e) => e.id === btn.dataset.id);
+      if (!ep) return;
+      closeSearch();
+      void loadEpisode(ep);
+      showView('player');
+    });
+  });
+}
+function openSearch() {
+  $('#search-pop').hidden = false;
+  renderSearchResults();
+  $<HTMLInputElement>('#global-search').focus();
+}
+function closeSearch() { $('#search-pop').hidden = true; }
+$('#btn-search').addEventListener('click', openSearch);
+$('#search-close').addEventListener('click', closeSearch);
+$('#search-pop').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) closeSearch();
+});
+$<HTMLInputElement>('#global-search').addEventListener('input', renderSearchResults);
 
 // ---------- word lookup ----------
 const wordCache = new Map<string, { zh: string; phonetic: string; def: string }>(
