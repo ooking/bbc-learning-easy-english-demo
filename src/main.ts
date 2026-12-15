@@ -87,6 +87,43 @@ function wordSpans(text: string): string {
 
 // ---------- episode list ----------
 let episodeFilter: 'all' | 'ready' | 'lit' = 'all';
+let sceneFilter = 'all';
+let dateFilter = 'all';
+let sortMode: 'new' | 'old' | 'short' | 'long' = 'new';
+
+const SCENES: Record<string, string[]> = {
+  '饮食': ['tea', 'desserts', 'coffee', 'spicy food', 'fruit', 'chocolate', 'drinks', 'dinner', 'breakfast', 'snacks', 'lunch', 'tastes', 'food shopping', 'restaurants', 'cooking', 'Food'],
+  '出行地方': ['the countryside', 'British landmarks', 'airports', 'cities', 'the beach', 'driving', 'public transport', 'days out', 'visiting places', 'home towns', 'Travel', 'Holidays'],
+  '工作学习': ['job interviews', 'hard jobs', 'DIY', 'work', 'dream jobs', 'meetings', 'the office', 'teachers', 'speaking languages', 'technology', 'family jobs', 'school', 'Jobs'],
+  '家与日常': ['organising', 'housework', 'moving house', 'mess', 'housemates', 'your house', 'waste', 'Routines', 'mornings', 'evenings', 'weekends', 'weekend plans', 'naps', 'sleep', 'phone habits', 'Social media', 'The news', 'commmunication', 'Introducing Easy English'],
+  '家庭朋友': ['weddings', 'your family tree', 'old friends', 'names', 'having kids', 'birthdays', 'siblings', 'socialising', 'childhood', 'gifts', 'relationships', 'Friends', 'Family'],
+  '情绪性格': ['embarrassing moments', 'complaining', 'being grumpy', 'hates', 'laughing', 'secrets', 'confidence', 'worries', 'happiness', 'fears', 'yourself', 'greed', 'bad habits', 'mistakes', 'wishes'],
+  '运动健康': ['your hair.', 'the dentist', 'memory', 'your brain', 'health', 'Exercise', 'playing sports', 'extreme sports', 'watching sports', 'relaxing'],
+  '自然天气': ['the ocean', 'autumn', 'climate change', 'hot weather', 'sunshine', 'water', 'rain', 'animals', 'colours', 'winter', 'the seasons', 'nature', 'the environment', 'the weather', 'pets'],
+  '娱乐文化': ['the cinema', 'books', 'Halloween', 'summer plans', 'games', 'traditions', 'TV shows', 'hobbies', 'music', 'films', "New Year's resolutions", 'your year', 'future plans', 'creativity'],
+  '金钱购物': ['online shopping', 'shopping', 'saving money', 'money', 'fashion'],
+};
+const sceneOf = (ep: EpisodeMeta): string => {
+  const t = shortTitle(ep.title);
+  for (const [name, titles] of Object.entries(SCENES)) if (titles.includes(t)) return name;
+  return '其他';
+};
+
+function renderSceneChips() {
+  const counts = new Map<string, number>();
+  catalog.forEach((ep) => counts.set(sceneOf(ep), (counts.get(sceneOf(ep)) ?? 0) + 1));
+  const names = ['all', ...Object.keys(SCENES).filter((n) => counts.has(n))];
+  $('#scene-chips').innerHTML = names.map((n) =>
+    `<button class="chip-btn scene-chip ${sceneFilter === n ? 'active' : ''}" data-scene="${n}" type="button">${n === 'all' ? '全部场景' : `${n} ${counts.get(n)}`}</button>`,
+  ).join('');
+  $('#scene-chips').querySelectorAll<HTMLButtonElement>('.scene-chip').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      sceneFilter = btn.dataset.scene ?? 'all';
+      renderSceneChips();
+      renderEpisodeList();
+    });
+  });
+}
 const HUES = ['#c4573a', '#a87a1c', '#5c7a54', '#4f7596'];
 const hueOf = (id: string) =>
   HUES[[...id].reduce((n, c) => n + c.charCodeAt(0), 0) % HUES.length];
@@ -97,11 +134,20 @@ const litCount = (id: string) => progress.completed[id]?.length ?? 0;
 function renderEpisodeList() {
   const query = $<HTMLInputElement>('#episode-search').value.trim().toLowerCase();
   const list = $('#episode-list');
+  const recentCutoff = new Date(Date.now() - 92 * 864e5).toISOString().slice(0, 10);
   const shown = catalog.filter((ep) =>
     (episodeFilter === 'all' ||
       (episodeFilter === 'ready' && ep.status === 'ready') ||
       (episodeFilter === 'lit' && litCount(ep.id) > 0)) &&
-    (!query || ep.title.toLowerCase().includes(query)));
+    (sceneFilter === 'all' || sceneOf(ep) === sceneFilter) &&
+    (dateFilter === 'all' ||
+      (dateFilter === 'recent' ? ep.date >= recentCutoff : ep.date.startsWith(dateFilter))) &&
+    (!query || ep.title.toLowerCase().includes(query) || sceneOf(ep).includes(query)));
+  shown.sort((a, b) =>
+    sortMode === 'new' ? b.date.localeCompare(a.date) :
+    sortMode === 'old' ? a.date.localeCompare(b.date) :
+    sortMode === 'short' ? (a.duration ?? 9e9) - (b.duration ?? 9e9) :
+    (b.duration ?? 0) - (a.duration ?? 0));
   $('#episode-count').textContent = `${shown.length} / ${catalog.length} 集`;
   list.innerHTML = shown.map((ep, i) => {
     const lit = litCount(ep.id);
@@ -118,7 +164,8 @@ function renderEpisodeList() {
         <span class="tile-meta">
           <span>${ep.date}</span>
           <span>${ep.duration ? fmt(ep.duration) : ''}</span>
-          ${lit ? `<span>✦ ${lit} 句</span>` : ep.status === 'ready' ? '<span>双语精听</span>' : '<span>待生成</span>'}
+          <span>${sceneOf(ep)}</span>
+          ${lit ? `<span>✦ ${lit} 句</span>` : ''}
         </span>
       </span>
     </button>`;
@@ -183,6 +230,7 @@ async function loadEpisode(ep: EpisodeMeta) {
   audio.pause();
   audio.src = ep.audioUrl;
   $('#btn-play').textContent = '▶';
+  $('#mini-play').textContent = '▶';
 
   if (ep.status !== 'catalog') {
     try {
@@ -265,6 +313,7 @@ function renderSentenceCard() {
   }
   $('#sentence-speaker').textContent = s.speaker;
   $('#sentence-index').textContent = `第 ${activeIndex + 1} / ${sentences.length} 句`;
+  $('#mini-sentence').textContent = s.en;
   $('#sentence-en').innerHTML =
     subs === 'en' || subs === 'both' ? wordSpans(s.en) : '···';
   $('#sentence-zh').textContent =
@@ -354,8 +403,8 @@ function togglePlay() {
   else audio.pause();
 }
 
-audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; });
-audio.addEventListener('pause', () => { $('#btn-play').textContent = '▶'; });
+audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; $('#mini-play').textContent = '⏸'; });
+audio.addEventListener('pause', () => { $('#btn-play').textContent = '▶'; $('#mini-play').textContent = '▶'; });
 audio.addEventListener('error', () => {
   // If CORS ever blocks the analyser route, retry plain (no crossorigin).
   if (audio.crossOrigin) {
@@ -371,6 +420,7 @@ function tick() {
   if (Number.isFinite(audio.duration) && audio.duration > 0) {
     $<HTMLInputElement>('#seek').value = String((audio.currentTime / audio.duration) * 1000);
     $('#time-label').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
+    $('#mini-time').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
   }
   if (audio.paused || !sentences.length) return;
 
@@ -409,6 +459,9 @@ requestAnimationFrame(tick);
 
 // ---------- controls ----------
 $('#btn-play').addEventListener('click', togglePlay);
+$('#mini-play').addEventListener('click', togglePlay);
+$('#mini-prev').addEventListener('click', () => { if (sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); } });
+$('#mini-next').addEventListener('click', () => { if (sentences.length) { seekToSentence(Math.min(sentences.length - 1, activeIndex + 1)); play(); } });
 $('#btn-prev').addEventListener('click', () => {
   if (sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
   else audio.currentTime = Math.max(0, audio.currentTime - 10);
@@ -488,6 +541,21 @@ $<HTMLInputElement>('#dictation-input').addEventListener('keydown', (e) => {
   e.stopPropagation();
 });
 
+// ---------- player scenes: stage XOR transcript ----------
+type Scene = 'stage' | 'transcript';
+let scene: Scene = (localStorage.getItem('listening-atlas:scene') as Scene) || 'stage';
+function setScene(next: Scene) {
+  scene = next;
+  localStorage.setItem('listening-atlas:scene', next);
+  $('#player-grid').className = `player-grid scene-${next}`;
+  $('#scene-stage-btn').classList.toggle('active', next === 'stage');
+  $('#scene-transcript-btn').classList.toggle('active', next === 'transcript');
+  if (next === 'transcript') requestAnimationFrame(centerActiveLine);
+}
+$('#scene-stage-btn').addEventListener('click', () => setScene('stage'));
+$('#scene-transcript-btn').addEventListener('click', () => setScene('transcript'));
+setScene(scene);
+
 // ---------- views ----------
 type View = 'home' | 'player' | 'episodes' | 'wordbook';
 let currentView: View = 'home';
@@ -499,7 +567,7 @@ function showView(view: View) {
     el.classList.toggle('active', el.dataset.view === view));
   history.replaceState(null, '', `#/${view}`);
   window.scrollTo({ top: 0 });
-  if (view === 'player') requestAnimationFrame(centerActiveLine);
+  if (view === 'player' && scene === 'transcript') requestAnimationFrame(centerActiveLine);
 }
 document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) => {
   el.addEventListener('click', (e) => {
@@ -508,6 +576,16 @@ document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) => {
   });
 });
 $('#btn-episodes').addEventListener('click', () => showView('episodes'));
+$('#btn-random').addEventListener('click', async () => {
+  const pool = catalog.filter((e) => e.status === 'ready' && e.id !== current?.id);
+  if (!pool.length) return;
+  const ep = pool[Math.floor(Math.random() * pool.length)];
+  await loadEpisode(ep);
+  showView('player');
+  seekToSentence(0);
+  play();
+  toast(`🎲 随便听听 · ${ep.title}`);
+});
 $('#btn-start').addEventListener('click', () => {
   showView('player');
   if (sentences.length && audio.paused && audio.currentTime === 0) {
@@ -532,6 +610,20 @@ document.querySelectorAll<HTMLButtonElement>('.filter-chip').forEach((btn) => {
     renderEpisodeList();
   });
 });
+document.querySelectorAll<HTMLButtonElement>('.date-chip').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    dateFilter = btn.dataset.date ?? 'all';
+    document.querySelectorAll('.date-chip').forEach((b) => b.classList.toggle('active', b === btn));
+    renderEpisodeList();
+  });
+});
+document.querySelectorAll<HTMLButtonElement>('.sort-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    sortMode = (btn.dataset.sort ?? 'new') as typeof sortMode;
+    document.querySelectorAll('.sort-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderEpisodeList();
+  });
+});
 const openSearch = () => {
   showView('episodes');
   requestAnimationFrame(() => $<HTMLInputElement>('#episode-search').focus());
@@ -550,6 +642,7 @@ window.addEventListener('keydown', (e) => {
   else if (e.key.toLowerCase() === 'l') toggleLoop();
   else if (e.key.toLowerCase() === 'r' && sentences.length) { seekToSentence(activeIndex); play(); }
   else if (e.key === '/') { e.preventDefault(); openSearch(); }
+  else if (e.key.toLowerCase() === 't' && currentView === 'player') setScene(scene === 'stage' ? 'transcript' : 'stage');
   else if (e.key === 'Escape') { $('#word-pop').hidden = true; }
 });
 
@@ -692,6 +785,10 @@ function renderWordOfEpisode() {
 // ---------- boot ----------
 const initialView = location.hash.replace('#/', '') as View;
 if (['home', 'player', 'episodes', 'wordbook'].includes(initialView)) showView(initialView);
+window.addEventListener('hashchange', () => {
+  const v = location.hash.replace('#/', '') as View;
+  if (['home', 'player', 'episodes', 'wordbook'].includes(v) && v !== currentView) showView(v);
+});
 renderGreeting();
 renderWeek();
 renderHud();
@@ -706,6 +803,7 @@ fetch('data/episodes.json')
       catalog.find((e) => e.id === progress.lastEpisode) ??
       catalog.find((e) => e.status === 'ready') ??
       catalog[0];
+    renderSceneChips();
     renderEpisodeList();
     if (start) void loadEpisode(start);
   })
