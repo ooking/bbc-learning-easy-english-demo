@@ -6,7 +6,7 @@
 逐句双语对照、单句循环、听写、盲听、点词翻译、XP/等级进度，
 移动端有底部导航栏。
 
-**在线地址**：https://ooking.github.io/bbc-learning-easy-english/
+**在线地址**：https://ooking.github.io/bbc-learning-easy-english-demo/
 
 ## 数据来源与版权
 
