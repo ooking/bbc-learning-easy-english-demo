@@ -1,5 +1,5 @@
 import './style.css';
-import { QuestScene } from './scene';
+import '@fontsource-variable/fraunces';
 
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
@@ -22,8 +22,6 @@ const $ = <T extends HTMLElement = HTMLElement>(sel: string) =>
   document.querySelector(sel) as T;
 
 const audio = $<HTMLAudioElement>('#audio');
-const scene = new QuestScene($<HTMLCanvasElement>('#scene'));
-scene.init().then((backend) => { $('#hud-backend').textContent = backend; });
 
 // ---------- persistent progress ----------
 interface Progress {
@@ -109,7 +107,7 @@ function renderEpisodeList() {
   list.querySelectorAll<HTMLButtonElement>('.episode-item').forEach((btn) => {
     btn.addEventListener('click', () => {
       const ep = catalog.find((e) => e.id === btn.dataset.id);
-      if (ep) { loadEpisode(ep); $('#episode-panel').classList.remove('open'); }
+      if (ep) { void loadEpisode(ep); document.querySelector('#journey')?.scrollIntoView({ behavior: 'smooth' }); }
     });
   });
 }
@@ -151,8 +149,6 @@ async function loadEpisode(ep: EpisodeMeta) {
     } catch { /* fall through to catalog view */ }
   }
   renderTranscript();
-  const done = new Set(progress.completed[ep.id] ?? []);
-  scene.setNodes(sentences.length, done);
   if (sentences.length) setActive(0, false);
   else renderSentenceCard();
   updateProgressLabel();
@@ -199,14 +195,16 @@ function renderTranscript() {
 }
 
 function updateProgressLabel() {
+  const totalLit = Object.values(progress.completed).reduce((n, a) => n + a.length, 0);
+  $('#stat-lit').textContent = String(totalLit);
   if (!current || !sentences.length) { $('#progress-label').textContent = ''; return; }
   const done = (progress.completed[current.id] ?? []).length;
-  $('#progress-label').textContent = `已完成 ${done} / ${sentences.length} 句`;
+  $('#progress-label').textContent = `已点亮 ${done} / ${sentences.length} 句`;
 }
 
 // ---------- sentence card ----------
 function renderSentenceCard() {
-  const card = $('#sentence-card');
+  const card = $('#player-card');
   card.classList.toggle('blind', mode === 'blind');
   const s = sentences[activeIndex];
   if (!s) {
@@ -231,7 +229,6 @@ function renderSentenceCard() {
 function setActive(i: number, scroll = true) {
   if (i === activeIndex) { renderSentenceCard(); return; }
   activeIndex = i;
-  scene.setActive(i);
   renderSentenceCard();
   document.querySelectorAll('.line').forEach((el, j) => {
     el.classList.toggle('active', j === i);
@@ -266,7 +263,6 @@ function markCompleted(i: number) {
     saveProgress();
     renderHud();
     renderStreak();
-    scene.markCompleted(i);
     document.querySelectorAll('.line')[i]?.classList.add('done');
     updateProgressLabel();
     if (done.size === sentences.length && sentences.length) {
@@ -278,35 +274,8 @@ function markCompleted(i: number) {
   }
 }
 
-// ---------- audio + analyser ----------
-let analyser: AnalyserNode | null = null;
-let freqData: Uint8Array | null = null;
-function ensureAnalyser() {
-  if (analyser) return;
-  try {
-    const ctx = new AudioContext();
-    const source = ctx.createMediaElementSource(audio);
-    analyser = ctx.createAnalyser();
-    analyser.fftSize = 512;
-    freqData = new Uint8Array(analyser.frequencyBinCount);
-    source.connect(analyser);
-    analyser.connect(ctx.destination);
-    void ctx.resume();
-  } catch {
-    analyser = null; // visualiser is optional; playback must never break
-  }
-}
-function audioLevel(): number {
-  if (!analyser || !freqData) return audio.paused ? 0 : 0.35;
-  analyser.getByteFrequencyData(freqData as Uint8Array<ArrayBuffer>);
-  let sum = 0;
-  const n = Math.floor(freqData.length * 0.55);
-  for (let i = 2; i < n; i++) sum += freqData[i];
-  return Math.min(1, sum / n / 130);
-}
-
+// ---------- audio ----------
 function play() {
-  ensureAnalyser();
   void audio.play().catch(() => toast('音频加载失败，检查网络后重试'));
 }
 function togglePlay() {
@@ -328,7 +297,6 @@ audio.addEventListener('error', () => {
 // Playback engine: sentence tracking, looping, pause-between, XP.
 function tick() {
   requestAnimationFrame(tick);
-  scene.setAudio(audioLevel(), !audio.paused);
   if (Number.isFinite(audio.duration) && audio.duration > 0) {
     $<HTMLInputElement>('#seek').value = String((audio.currentTime / audio.duration) * 1000);
     $('#time-label').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
@@ -449,9 +417,28 @@ $<HTMLInputElement>('#dictation-input').addEventListener('keydown', (e) => {
   e.stopPropagation();
 });
 
-// Panel
-$('#btn-episodes').addEventListener('click', () => $('#episode-panel').classList.toggle('open'));
-$('#btn-close-panel').addEventListener('click', () => $('#episode-panel').classList.remove('open'));
+// Navigation (topnav + mobile tabbar)
+document.querySelectorAll<HTMLElement>('[data-goto]').forEach((el) => {
+  el.addEventListener('click', () => {
+    document.getElementById(el.dataset.goto ?? '')?.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+$('#logo-home').addEventListener('click', (e) => {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+$('#btn-episodes').addEventListener('click', () =>
+  document.querySelector('#episodes')?.scrollIntoView({ behavior: 'smooth' }));
+$('#btn-start').addEventListener('click', () => {
+  document.querySelector('#player-card')?.scrollIntoView({ behavior: 'smooth' });
+  if (sentences.length && audio.paused && audio.currentTime === 0) seekToSentence(activeIndex < 0 ? 0 : activeIndex);
+  play();
+});
+$('#btn-theme').addEventListener('click', () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  localStorage.setItem('listening-atlas:theme', next);
+});
 $<HTMLInputElement>('#episode-search').addEventListener('input', renderEpisodeList);
 $<HTMLInputElement>('#filter-ready').addEventListener('change', renderEpisodeList);
 
@@ -523,13 +510,26 @@ $('#word-save').addEventListener('click', () => {
     progress.wordbook.push(currentWord);
     saveProgress();
     toast(`⭐ ${currentWord} 已加入生词本（共 ${progress.wordbook.length} 个）`);
+    renderWordbook();
   }
   $('#word-save').textContent = '⭐ 已在生词本';
 });
 
+function renderWordbook() {
+  $('#wordbook-count').textContent = progress.wordbook.length ? `共 ${progress.wordbook.length} 个` : '';
+  $('#wordbook-list').innerHTML = progress.wordbook
+    .map((w) => `<button type="button" class="wordbook-chip" data-word="${escapeHtml(w)}">${escapeHtml(w)}</button>`)
+    .join('');
+  $('#wordbook-list').querySelectorAll<HTMLElement>('[data-word]').forEach((el) => {
+    el.addEventListener('click', () => lookupWord(el.dataset.word ?? ''));
+  });
+}
+
 // ---------- boot ----------
 renderHud();
 renderStreak();
+renderWordbook();
+updateProgressLabel();
 fetch('data/episodes.json')
   .then((r) => r.json())
   .then((catalogJson: { episodes: EpisodeMeta[] }) => {

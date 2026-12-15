@@ -1,8 +1,10 @@
-# BBC Learning Easy English · 听力冒险
+# 听光 Listening Atlas · BBC Learning Easy English 双语精听
 
-把 BBC Learning Easy English 的全部播客做成一个游戏化双语精听网站：
-Three.js + WebGPU 的 3D 任务星图（不支持 WebGPU 时自动回退 WebGL2），
-逐句双语对照、单句循环、听写、盲听、点词翻译、XP/等级进度。
+把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
+视觉风格参考 [Word Atlas 词光](https://word-atlas.org/) 的设计语言
+（暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题），
+逐句双语对照、单句循环、听写、盲听、点词翻译、XP/等级进度，
+移动端有底部导航栏。
 
 **在线地址**：https://ooking.github.io/bbc-learning-easy-english/
 
@@ -27,9 +29,7 @@ Three.js + WebGPU 的 3D 任务星图（不支持 WebGPU 时自动回退 WebGL2�
 
 ## 功能
 
-- 🎮 3D 场景：每句一个发光节点组成的螺旋星图，相机跟随当前句；
-  中央核心随音频电平脉动；完成句子节点变金色。
-  光影：半球光 + 带阴影的主光 + 青/品红轮廓点光 + ACES 色调映射 + 指数雾。
+- 🌙 深浅双主题（默认深色暖纸夜空），Fraunces 衬线标题，移动端底部导航 + 底部弹出查词面板。
 - 🔁 单句循环（∞/3/5/10 次）、句间停顿、0.75×/1×/1.25× 变速。
 - 📝 精听 / 听写（自动判分）/ 盲听三种模式；双语/英文/中文/无字幕切换。
 - 🔤 点任意单词查中文翻译 + 音标 + 英文释义（MyMemory + dictionaryapi.dev），
@@ -71,5 +71,5 @@ npm run build    # 构建到 dist/（构建产物也提交进仓库）
 npm run fetch    # 更新剧集目录
 ```
 
-技术栈：Vite + TypeScript + Three.js（WebGPURenderer，WebGL2 自动回退）。
+技术栈：Vite + TypeScript，零运行时框架依赖（JS 约 13KB）。
 无后端，纯静态，部署在 GitHub Pages。
