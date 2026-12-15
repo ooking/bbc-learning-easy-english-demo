@@ -1,5 +1,5 @@
 import './style.css';
-import '@fontsource-variable/inter';
+import '@fontsource-variable/fraunces';
 
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
@@ -41,7 +41,7 @@ function renderHud() {
   const floor = (level - 1) ** 2 * 60;
   const ceil = level ** 2 * 60;
   $('#hud-level').textContent = `Lv.${level}`;
-  $('#hud-xp').textContent = `${progress.xp} XP`;
+  $('#hud-xp').innerHTML = `${progress.xp}<small>XP</small>`;
   $('#xp-fill').style.width = `${Math.min(100, ((progress.xp - floor) / (ceil - floor)) * 100)}%`;
 }
 let streak = 0;
@@ -86,26 +86,70 @@ function wordSpans(text: string): string {
 }
 
 // ---------- episode list ----------
+let episodeFilter: 'all' | 'ready' | 'lit' = 'all';
+const HUES = ['#c4573a', '#a87a1c', '#5c7a54', '#4f7596'];
+const hueOf = (id: string) =>
+  HUES[[...id].reduce((n, c) => n + c.charCodeAt(0), 0) % HUES.length];
+const shortTitle = (t: string) =>
+  t.replace(/^Real Easy English:\s*/, '').replace(/^Talking about\s*/i, '');
+const litCount = (id: string) => progress.completed[id]?.length ?? 0;
+
 function renderEpisodeList() {
   const query = $<HTMLInputElement>('#episode-search').value.trim().toLowerCase();
-  const readyOnly = $<HTMLInputElement>('#filter-ready').checked;
   const list = $('#episode-list');
   const shown = catalog.filter((ep) =>
-    (!readyOnly || ep.status === 'ready') &&
+    (episodeFilter === 'all' ||
+      (episodeFilter === 'ready' && ep.status === 'ready') ||
+      (episodeFilter === 'lit' && litCount(ep.id) > 0)) &&
     (!query || ep.title.toLowerCase().includes(query)));
   $('#episode-count').textContent = `${shown.length} / ${catalog.length} 集`;
-  list.innerHTML = shown.map((ep) => `
-    <button type="button" class="episode-item ${current?.id === ep.id ? 'current' : ''}" data-id="${ep.id}">
-      <div class="t">${escapeHtml(ep.title)}</div>
-      <div class="m">
-        <span>${ep.date}</span>
-        <span>${ep.duration ? fmt(ep.duration) : ''}</span>
-        ${ep.status === 'ready'
-          ? '<span class="badge">双语精听 ✓</span>'
-          : '<span class="badge catalog">可播放 · 待生成</span>'}
-      </div>
-    </button>`).join('');
-  list.querySelectorAll<HTMLButtonElement>('.episode-item').forEach((btn) => {
+  list.innerHTML = shown.map((ep, i) => {
+    const lit = litCount(ep.id);
+    return `
+    <button type="button" class="tile ${current?.id === ep.id ? 'current' : ''}" data-id="${ep.id}">
+      <span class="plate" style="--hue:${hueOf(ep.id)}">
+        <span class="tile-no">${ep.date.slice(2)}</span>
+        ${lit ? `<span class="tile-dot ${lit >= 60 ? 'done' : ''}"></span>` : ''}
+        <span class="plate-word">${escapeHtml(shortTitle(ep.title))}</span>
+        <span class="plate-rule"></span>
+      </span>
+      <span class="tile-text">
+        <span class="tile-word">${escapeHtml(shortTitle(ep.title))}</span>
+        <span class="tile-meta">
+          <span>${ep.date}</span>
+          <span>${ep.duration ? fmt(ep.duration) : ''}</span>
+          ${lit ? `<span>✦ ${lit} 句</span>` : ep.status === 'ready' ? '<span>双语精听</span>' : '<span>待生成</span>'}
+        </span>
+      </span>
+    </button>`;
+  }).join('');
+  list.querySelectorAll<HTMLButtonElement>('.tile').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const ep = catalog.find((e) => e.id === btn.dataset.id);
+      if (ep) { void loadEpisode(ep); showView('player'); }
+    });
+  });
+}
+
+function renderRoute() {
+  const recent = catalog.slice(0, 6);
+  $('#route').innerHTML = recent.map((ep) => {
+    const lit = litCount(ep.id);
+    const seen = Math.min(1, lit / 90);
+    const done = lit >= 60 ? seen : 0;
+    return `
+    <li class="${current?.id === ep.id ? 'is-current' : ''}">
+      <button type="button" data-id="${ep.id}">
+        <span class="station" style="--seen:${seen};--done:${done}">
+          ${current?.id === ep.id ? '<span class="station-flag">在听</span>' : ''}
+          <b>${ep.date.slice(5).replace('-', '/')}</b>
+        </span>
+        <span class="station-name">${escapeHtml(shortTitle(ep.title))}</span>
+        <span class="station-count">${lit}<small> / 约90 句</small></span>
+      </button>
+    </li>`;
+  }).join('');
+  $('#route').querySelectorAll<HTMLButtonElement>('button').forEach((btn) => {
     btn.addEventListener('click', () => {
       const ep = catalog.find((e) => e.id === btn.dataset.id);
       if (ep) { void loadEpisode(ep); showView('player'); }
@@ -121,6 +165,7 @@ async function loadEpisode(ep: EpisodeMeta) {
   progress.lastEpisode = ep.id;
   saveProgress();
   renderEpisodeList();
+  renderRoute();
 
   $('#ep-title').textContent = ep.title;
   $('#player-title').textContent = ep.title;
@@ -128,7 +173,7 @@ async function loadEpisode(ep: EpisodeMeta) {
   $('#ep-desc').textContent = ep.description;
   const badge = $('#ep-status');
   badge.textContent = ep.status === 'ready' ? '双语精听 ✓' : '目录集 · 待生成双语';
-  badge.className = ep.status === 'ready' ? 'badge' : 'badge catalog';
+  badge.className = ep.status === 'ready' ? 'chip chip-status' : 'chip chip-status catalog';
   $<HTMLAnchorElement>('#ep-bbc-link').href = ep.bbcUrl;
   const learn = $<HTMLAnchorElement>('#ep-learn-link');
   learn.style.display = ep.learnUrl ? '' : 'none';
@@ -202,7 +247,8 @@ function updateProgressLabel() {
   $('#stat-lit').textContent = String(totalLit);
   if (!current || !sentences.length) { $('#progress-label').textContent = ''; return; }
   const done = (progress.completed[current.id] ?? []).length;
-  $('#progress-label').textContent = `已点亮 ${done} / ${sentences.length} 句`;
+  $('#progress-label').innerHTML = `${done} <small>/ ${sentences.length}</small>`;
+  $('#episode-progress').style.width = `${(done / sentences.length) * 100}%`;
 }
 
 // ---------- sentence card ----------
@@ -469,15 +515,28 @@ $('#btn-start').addEventListener('click', () => {
   }
   play();
 });
-const toggleTheme = () => {
-  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+const effectiveTheme = () =>
+  document.documentElement.getAttribute('data-theme') ??
+  (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+$('#btn-theme').addEventListener('click', () => {
+  const next = effectiveTheme() === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
   localStorage.setItem('listening-atlas:theme', next);
-};
-$('#btn-theme').addEventListener('click', toggleTheme);
-$('#btn-theme-m').addEventListener('click', toggleTheme);
+});
 $<HTMLInputElement>('#episode-search').addEventListener('input', renderEpisodeList);
-$<HTMLInputElement>('#filter-ready').addEventListener('change', renderEpisodeList);
+document.querySelectorAll<HTMLButtonElement>('.filter-chip').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    episodeFilter = (btn.dataset.filter ?? 'all') as typeof episodeFilter;
+    document.querySelectorAll('.filter-chip').forEach((b) =>
+      b.classList.toggle('active', b === btn));
+    renderEpisodeList();
+  });
+});
+const openSearch = () => {
+  showView('episodes');
+  requestAnimationFrame(() => $<HTMLInputElement>('#episode-search').focus());
+};
+$('#btn-search').addEventListener('click', openSearch);
 // Manual transcript scrolling pauses auto-centering for a few seconds.
 ['wheel', 'touchmove'].forEach((evt) =>
   $('#transcript').addEventListener(evt, () => { transcriptHoldUntil = Date.now() + 6000; }, { passive: true }));
@@ -490,6 +549,8 @@ window.addEventListener('keydown', (e) => {
   else if (e.key === 'ArrowLeft' && sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
   else if (e.key.toLowerCase() === 'l') toggleLoop();
   else if (e.key.toLowerCase() === 'r' && sentences.length) { seekToSentence(activeIndex); play(); }
+  else if (e.key === '/') { e.preventDefault(); openSearch(); }
+  else if (e.key === 'Escape') { $('#word-pop').hidden = true; }
 });
 
 // ---------- word lookup ----------
@@ -539,6 +600,9 @@ function showWord(r: { zh: string; phonetic: string; def: string }) {
   $('#word-def').textContent = r.def;
 }
 $('#word-close').addEventListener('click', () => { $('#word-pop').hidden = true; });
+$('#word-pop').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) $('#word-pop').hidden = true;
+});
 $('#word-speak').addEventListener('click', () => {
   const u = new SpeechSynthesisUtterance(currentWord);
   u.lang = 'en-GB';
@@ -556,7 +620,7 @@ $('#word-save').addEventListener('click', () => {
 });
 
 function renderWordbook() {
-  $('#wordbook-count').textContent = progress.wordbook.length ? `共 ${progress.wordbook.length} 个` : '';
+  $('#wordbook-count').textContent = progress.wordbook.length ? `共收藏 ${progress.wordbook.length} 个词，点任意一个查看释义。` : '精听时点任意单词，就能收藏到这里。';
   $('#wordbook-list').innerHTML = progress.wordbook
     .map((w) => `<button type="button" class="wordbook-chip" data-word="${escapeHtml(w)}">${escapeHtml(w)}</button>`)
     .join('');
@@ -584,9 +648,21 @@ function renderWeek() {
   const max = Math.max(10, ...items.map((x) => x.v));
   $('#week-bars').innerHTML = items.map((x) => `
     <li class="${x.v ? 'has' : ''} ${x.today ? 'today' : ''}" title="${x.v} 句">
-      <span class="bar" style="height:${Math.max(6, (x.v / max) * 78)}px"></span>
+      <span class="bar" style="--h:${x.v / max}"></span>
       <span class="dow">${x.label}</span>
     </li>`).join('');
+  const todayCount = items[6].v;
+  const goal = 20;
+  const frac = Math.min(1, todayCount / goal);
+  const circ = 2 * Math.PI * 34;
+  $('#today-ring').innerHTML = `
+    <svg width="84" height="84" viewBox="0 0 84 84">
+      <circle cx="42" cy="42" r="34" fill="none" stroke="var(--paper-3)" stroke-width="7"/>
+      <circle class="ring-arc" cx="42" cy="42" r="34" fill="none" stroke="var(--terra)"
+        stroke-width="7" stroke-linecap="round" transform="rotate(-90 42 42)"
+        stroke-dasharray="${circ}" stroke-dashoffset="${circ * (1 - frac)}"/>
+    </svg>
+    <span class="ring-body"><b>${todayCount}</b><small>今日句数</small></span>`;
   const total = items.reduce((n, x) => n + x.v, 0);
   $('#week-summary').textContent = total ? `本周点亮 ${total} 句` : '从今天开始点亮';
 }
@@ -595,12 +671,15 @@ function renderWordOfEpisode() {
   const vocab = data?.vocab ?? [];
   if (!vocab.length) {
     $('#woe-term').textContent = '—';
+    $('#woe-plate').textContent = 'word';
     $('#woe-zh').textContent = '这一集还没有生词数据';
     $('#woe-example').textContent = '';
     return;
   }
   const pick = vocab[new Date().getDate() % vocab.length];
   $('#woe-term').textContent = pick.term;
+  $('#woe-plate').textContent = pick.term;
+  ($('.wotd-art') as HTMLElement).style.setProperty('--hue', hueOf(pick.term));
   $('#woe-zh').textContent = pick.zh ? `${pick.zh} · ${pick.definition}` : pick.definition;
   const bare = pick.term.replace(/^a /, '');
   const example = sentences.find((x) => x.en.toLowerCase().includes(bare.split(' ')[0]));

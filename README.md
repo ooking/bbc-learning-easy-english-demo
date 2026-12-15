@@ -1,7 +1,7 @@
 # 听语 Listening Atlas · BBC Learning Easy English 双语精听
 
 把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
-多视图极简界面（中性灰 + 单一强调色、Inter、发丝边框）；首页旅程布局源自开源项目 [Word Atlas 词光](https://github.com/designfuchen/word-atlas)（MIT，见 NOTICE.md）
+界面设计系统源自开源项目 [Word Atlas 词光](https://github.com/designfuchen/word-atlas)（MIT，见 NOTICE.md）
 （暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题），
 逐句双语对照、单句循环、听写、盲听、点词翻译、XP/等级进度，
 移动端有底部导航栏。
