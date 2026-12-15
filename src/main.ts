@@ -67,10 +67,17 @@ function renderHud() {
   $('#stat-lit-eps').textContent = String(litEpisodes());
 }
 
+const icon = (name: string, cls = 'icon icon-sm') =>
+  `<svg class="${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+const setPlayIcon = (playing: boolean) => {
+  $('#btn-play').innerHTML = icon(playing ? 'pause' : 'play', 'icon icon-xl');
+  $('#np-play').innerHTML = icon(playing ? 'pause' : 'play', 'icon icon-sm');
+};
+
 let toastTimer = 0;
-function toast(msg: string) {
+function toast(msg: string, iconName?: string) {
   const el = $('#toast');
-  el.textContent = msg;
+  el.innerHTML = `${iconName ? icon(iconName) : ''}<span>${escapeHtml(msg)}</span>`;
   el.hidden = false;
   window.clearTimeout(toastTimer);
   toastTimer = window.setTimeout(() => { el.hidden = true; }, 2600);
@@ -288,7 +295,7 @@ function renderEpisodeList() {
           <span>${ep.date}</span>
           <span>${ep.duration ? fmt(ep.duration) : ''}</span>
           <span>${sceneOf(ep)}</span>
-          ${lit ? `<span>✦ ${lit} 句</span>` : ''}
+          ${lit ? `<span class="tile-lit">${icon('check', 'icon icon-xs')}${lit} 句</span>` : ''}
         </span>
       </span>
     </button>`;
@@ -313,7 +320,7 @@ $('#btn-random').addEventListener('click', async () => {
   showView('player');
   seekToSentence(0);
   play();
-  toast(`🎲 随便听听 · ${ep.title}`);
+  toast(`随便听听 · ${ep.title}`, 'shuffle');
 });
 
 // ---------- audio source: Xiaoyuzhou mirror first, BBC fallback ----------
@@ -362,7 +369,7 @@ async function loadEpisode(ep: EpisodeMeta) {
   audio.pause();
   fellBack = false;
   audio.src = primaryUrl(ep);
-  $('#btn-play').textContent = '▶';
+  setPlayIcon(false);
   updateNowPlaying();
 
   if (ep.status !== 'catalog') {
@@ -396,7 +403,7 @@ const nextEpisode = (): EpisodeMeta | null => {
 function renderNextEpisode() {
   const next = nextEpisode();
   const btn = $<HTMLButtonElement>('#btn-next-episode');
-  btn.textContent = next ? `下一集：${shortTitle(next.title)} →` : '已是最新一集';
+  btn.innerHTML = next ? `下一集：${escapeHtml(shortTitle(next.title))}${icon('arrow-right')}` : '已是最新一集';
   btn.disabled = !next;
 }
 $('#btn-next-episode').addEventListener('click', async () => {
@@ -409,7 +416,7 @@ $('#btn-next-episode').addEventListener('click', async () => {
 
 function renderVocab() {
   const vocab = data?.vocab ?? [];
-  $('#toggle-vocab').textContent = vocab.length ? `本集生词 · ${vocab.length}` : '本集生词';
+  $('#toggle-vocab').innerHTML = `${icon('bookmark')}${vocab.length ? `本集生词 · ${vocab.length}` : '本集生词'}`;
   $('#vocab-row').innerHTML = vocab.map((v) =>
     `<button type="button" class="vocab-chip" data-word="${escapeHtml(v.term.replace(/^a /, ''))}" title="${escapeHtml(v.definition)}"><b>${escapeHtml(v.term)}</b>${v.zh ? ` · ${escapeHtml(v.zh)}` : ''}</button>`,
   ).join('');
@@ -424,7 +431,7 @@ function renderTranscript() {
     box.innerHTML = `<p class="empty-note">
       这一集已收录进目录，可以直接播放直链音频。
       双语逐句对照（翻译 + 时间轴对齐）尚未生成。
-      ${current?.learnUrl ? `<br />现在也可以先看 <a href="${current.learnUrl}" target="_blank" rel="noopener">官方 transcript ↗</a>` : ''}
+      ${current?.learnUrl ? `<br />现在也可以先看 <a href="${current.learnUrl}" target="_blank" rel="noopener">官方 transcript${icon('arrow-up-right', 'icon icon-xs')}</a>` : ''}
     </p>`;
     return;
   }
@@ -433,7 +440,7 @@ function renderTranscript() {
     <button type="button" class="line ${done.has(i) ? 'done' : ''}" data-i="${i}">
       <span class="who">${escapeHtml(s.speaker)}<br /><span class="ts">${s.start != null ? fmt(s.start) : ''}</span></span>
       <span>
-        <span class="line-en">${escapeHtml(s.en)}</span>
+        <span class="line-en">${escapeHtml(s.en)}${done.has(i) ? icon('check', 'icon icon-xs line-done-icon') : ''}</span>
         ${s.zh ? `<span class="line-zh"><br />${escapeHtml(s.zh)}</span>` : ''}
       </span>
     </button>`).join('');
@@ -458,7 +465,8 @@ function renderSentenceCard() {
   if (!s) {
     $('#sentence-speaker').textContent = '';
     $('#sentence-index').textContent = '';
-    $('#sentence-en').textContent = sentences.length ? '' : '🎧 这一集还没有双语字幕';
+    if (sentences.length) $('#sentence-en').textContent = '';
+    else $('#sentence-en').innerHTML = `<span class="empty-state">${icon('headphones', 'icon icon-lg')}这一集还没有双语字幕</span>`;
     $('#sentence-zh').textContent = sentences.length ? '' : '先直接播放听大意，或换一集带双语的';
     return;
   }
@@ -542,7 +550,7 @@ function markCompleted(i: number) {
     document.querySelectorAll('.line')[i]?.classList.add('done');
     updateProgressLabel();
     if (done.size === sentences.length && sentences.length) {
-      toast('🏆 本集全部完成！+100 XP');
+      toast('本集全部完成！+100 XP', 'trophy');
       progress.xp += 100;
       saveProgress();
       renderHud();
@@ -558,8 +566,8 @@ function togglePlay() {
   if (audio.paused) { window.clearTimeout(pauseTimer); play(); }
   else audio.pause();
 }
-audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; updateNowPlaying(); });
-audio.addEventListener('pause', () => { $('#btn-play').textContent = '▶'; updateNowPlaying(); });
+audio.addEventListener('play', () => { setPlayIcon(true); updateNowPlaying(); });
+audio.addEventListener('pause', () => { setPlayIcon(false); updateNowPlaying(); });
 audio.addEventListener('loadedmetadata', updateNowPlaying);
 audio.addEventListener('error', () => {
   if (audio.crossOrigin) {
@@ -596,7 +604,7 @@ function syncPlayback() {
       markCompleted(crossed);
       if (loopOn && crossed === loopIndex && loopsLeft > 1) {
         loopsLeft -= 1;
-        $('#loop-state').textContent = loopsLeft === Infinity ? '🔁 循环中' : `🔁 还剩 ${loopsLeft} 次`;
+        $('#loop-state').innerHTML = `${icon('repeat', 'icon icon-xs')}${loopsLeft === Infinity ? '循环中' : `还剩 ${loopsLeft} 次`}`;
         audio.currentTime = Math.max(0, (sentences[crossed].start ?? 0) - 0.05);
         lastT = audio.currentTime;
         setActive(crossed);
@@ -651,7 +659,7 @@ function updateNowPlaying() {
   bar.hidden = !current || currentView === 'player';
   if (!current) return;
   $('#np-name').textContent = current.title;
-  $('#np-play').textContent = audio.paused ? '▶' : '⏸';
+  setPlayIcon(!audio.paused);
   npStateText = '';
   updateNowPlayingState();
 }
@@ -686,7 +694,7 @@ document.querySelectorAll<HTMLButtonElement>('.speed-btn').forEach((btn) => {
 });
 function syncLoopButton() {
   $('#btn-loop').setAttribute('aria-pressed', String(loopOn));
-  $('#loop-state').textContent = loopOn ? '🔁 循环中' : '';
+  $('#loop-state').innerHTML = loopOn ? `${icon('repeat', 'icon icon-xs')}循环中` : '';
 }
 function toggleLoop() {
   loopOn = !loopOn;
@@ -738,10 +746,15 @@ document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) => {
 const effectiveTheme = () =>
   document.documentElement.getAttribute('data-theme') ??
   (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+const renderThemeIcon = () => {
+  $('#btn-theme').innerHTML = icon(effectiveTheme() === 'dark' ? 'sun' : 'moon', 'icon icon-lg');
+};
+renderThemeIcon();
 $('#btn-theme').addEventListener('click', () => {
   const next = effectiveTheme() === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
   localStorage.setItem('listening-atlas:theme', next);
+  renderThemeIcon();
 });
 $<HTMLInputElement>('#episode-search').addEventListener('input', renderEpisodeList);
 document.querySelectorAll<HTMLButtonElement>('.filter-chip').forEach((btn) => {
@@ -845,7 +858,7 @@ async function lookupWord(raw: string) {
   $('#word-zh').textContent = '查询中…';
   $('#word-phonetic').textContent = '';
   $('#word-def').textContent = '';
-  $('#word-save').textContent = progress.wordbook.includes(word) ? '⭐ 已在生词本' : '⭐ 加入生词本';
+  renderWordSave();
 
   const cached = wordCache.get(word);
   if (cached) { showWord(cached); return; }
@@ -884,15 +897,21 @@ $('#word-speak').addEventListener('click', () => {
   u.lang = 'en-GB';
   speechSynthesis.speak(u);
 });
+function renderWordSave() {
+  const saved = progress.wordbook.includes(currentWord);
+  const btn = $('#word-save');
+  btn.innerHTML = `${icon(saved ? 'check' : 'bookmark')}${saved ? '已在生词本' : '加入生词本'}`;
+  btn.classList.toggle('saved', saved);
+}
 $('#word-save').addEventListener('click', () => {
   if (!currentWord) return;
   if (!progress.wordbook.includes(currentWord)) {
     progress.wordbook.push(currentWord);
     saveProgress();
-    toast(`⭐ ${currentWord} 已加入生词本（共 ${progress.wordbook.length} 个）`);
+    toast(`${currentWord} 已加入生词本（共 ${progress.wordbook.length} 个）`, 'bookmark');
     renderWordbook();
   }
-  $('#word-save').textContent = '⭐ 已在生词本';
+  renderWordSave();
 });
 
 function renderWordbook() {
