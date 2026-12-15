@@ -89,6 +89,8 @@ let loopsLeft = Infinity;
 let pauseTimer = 0;
 type Drawer = 'none' | 'transcript' | 'vocab';
 let drawer: Drawer = 'none';
+type View = 'home' | 'course' | 'player' | 'wordbook';
+let currentView: View = 'home';
 
 const fmt = (s: number) => {
   if (!Number.isFinite(s)) return '0:00';
@@ -354,7 +356,7 @@ async function loadEpisode(ep: EpisodeMeta) {
   fellBack = false;
   audio.src = primaryUrl(ep);
   $('#btn-play').textContent = '▶';
-  $('#mini-play').textContent = '▶';
+  updateNowPlaying();
 
   if (ep.status !== 'catalog') {
     try {
@@ -455,7 +457,6 @@ function renderSentenceCard() {
   }
   $('#sentence-speaker').textContent = s.speaker;
   $('#sentence-index').textContent = `第 ${activeIndex + 1} / ${sentences.length} 句`;
-  $('#mini-sentence').textContent = s.en;
   $('#sentence-en').innerHTML = wordSpans(s.en);
   $('#sentence-zh').textContent = s.zh;
   $('#sentence-en').querySelectorAll<HTMLElement>('.word').forEach((el) => {
@@ -532,8 +533,9 @@ function togglePlay() {
   if (audio.paused) play();
   else audio.pause();
 }
-audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; $('#mini-play').textContent = '⏸'; });
-audio.addEventListener('pause', () => { $('#btn-play').textContent = '▶'; $('#mini-play').textContent = '▶'; });
+audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; updateNowPlaying(); });
+audio.addEventListener('pause', () => { $('#btn-play').textContent = '▶'; updateNowPlaying(); });
+audio.addEventListener('loadedmetadata', updateNowPlaying);
 audio.addEventListener('error', () => {
   if (audio.crossOrigin) {
     audio.removeAttribute('crossorigin');
@@ -546,9 +548,11 @@ audio.addEventListener('error', () => {
 function tick() {
   requestAnimationFrame(tick);
   if (Number.isFinite(audio.duration) && audio.duration > 0) {
-    $<HTMLInputElement>('#seek').value = String((audio.currentTime / audio.duration) * 1000);
+    const seek = $<HTMLInputElement>('#seek');
+    seek.value = String((audio.currentTime / audio.duration) * 1000);
+    seek.style.setProperty('--fill', `${(audio.currentTime / audio.duration) * 100}%`);
     $('#time-label').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
-    $('#mini-time').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
+    updateNowPlayingState();
   }
   if (audio.paused || !sentences.length) return;
 
@@ -581,21 +585,45 @@ function tick() {
 }
 requestAnimationFrame(tick);
 
+// ---------- header now-playing (hidden on the player view) ----------
+let npStateText = '';
+function updateNowPlayingState() {
+  if (!current) return;
+  const time = Number.isFinite(audio.duration) && audio.duration > 0
+    ? ` · ${fmt(audio.currentTime)} / ${fmt(audio.duration)}` : '';
+  const text = `${audio.paused ? '已暂停' : '播放中'}${time}`;
+  if (text !== npStateText) { npStateText = text; $('#np-state').textContent = text; }
+}
+function updateNowPlaying() {
+  const bar = $('#now-playing');
+  bar.hidden = !current || currentView === 'player';
+  if (!current) return;
+  $('#np-name').textContent = current.title;
+  $('#np-play').textContent = audio.paused ? '▶' : '⏸';
+  npStateText = '';
+  updateNowPlayingState();
+}
+
 // ---------- controls ----------
-$('#btn-play').addEventListener('click', togglePlay);
-$('#mini-play').addEventListener('click', togglePlay);
-$('#mini-prev').addEventListener('click', () => { if (sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); } });
-$('#mini-next').addEventListener('click', () => { if (sentences.length) { seekToSentence(Math.min(sentences.length - 1, activeIndex + 1)); play(); } });
-$('#btn-prev').addEventListener('click', () => {
+function prevSentence() {
   if (sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
   else audio.currentTime = Math.max(0, audio.currentTime - 10);
-});
-$('#btn-next').addEventListener('click', () => {
+}
+function nextSentence() {
   if (sentences.length) { seekToSentence(Math.min(sentences.length - 1, activeIndex + 1)); play(); }
   else audio.currentTime += 10;
-});
+}
+$('#btn-play').addEventListener('click', togglePlay);
+$('#btn-prev').addEventListener('click', prevSentence);
+$('#btn-next').addEventListener('click', nextSentence);
+$('#np-play').addEventListener('click', togglePlay);
+$('#np-prev').addEventListener('click', prevSentence);
+$('#np-next').addEventListener('click', nextSentence);
+$('#np-title').addEventListener('click', () => showView('player'));
 $<HTMLInputElement>('#seek').addEventListener('input', (e) => {
-  const v = Number((e.target as HTMLInputElement).value) / 1000;
+  const el = e.target as HTMLInputElement;
+  const v = Number(el.value) / 1000;
+  el.style.setProperty('--fill', `${v * 100}%`);
   if (Number.isFinite(audio.duration)) audio.currentTime = v * audio.duration;
 });
 document.querySelectorAll<HTMLButtonElement>('.speed-btn').forEach((btn) => {
@@ -627,14 +655,13 @@ function setDrawer(next: Drawer) {
     btn.classList.toggle('active', drawer === name);
     btn.setAttribute('aria-expanded', String(drawer === name));
   }
+  document.querySelector('.player-wrap')?.classList.toggle('drawer-open', drawer !== 'none');
   if (drawer === 'transcript') requestAnimationFrame(centerActiveLine);
 }
 $('#toggle-transcript').addEventListener('click', () => setDrawer('transcript'));
 $('#toggle-vocab').addEventListener('click', () => setDrawer('vocab'));
 
 // ---------- views ----------
-type View = 'home' | 'course' | 'player' | 'wordbook';
-let currentView: View = 'home';
 const VIEWS: View[] = ['home', 'course', 'player', 'wordbook'];
 function showView(view: View) {
   currentView = view;
@@ -647,6 +674,7 @@ function showView(view: View) {
   window.scrollTo({ top: 0 });
   if (view === 'home') { renderCourses(); renderContinue(); renderHud(); renderWeek(); }
   if (view === 'course') renderCourseProgress();
+  updateNowPlaying();
 }
 document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) => {
   el.addEventListener('click', (e) => {
@@ -685,12 +713,6 @@ document.querySelectorAll<HTMLButtonElement>('.sort-btn').forEach((btn) => {
     renderEpisodeList();
   });
 });
-const openSearch = () => {
-  const c = currentCourse ?? liveCourse();
-  if (c) openCourse(c);
-  requestAnimationFrame(() => $<HTMLInputElement>('#episode-search').focus());
-};
-$('#btn-search').addEventListener('click', openSearch);
 ['wheel', 'touchmove'].forEach((evt) =>
   $('#transcript').addEventListener(evt, () => { transcriptHoldUntil = Date.now() + 6000; }, { passive: true }));
 
@@ -702,7 +724,6 @@ window.addEventListener('keydown', (e) => {
   else if (e.key === 'ArrowLeft' && sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
   else if (e.key.toLowerCase() === 'l') toggleLoop();
   else if (e.key.toLowerCase() === 'r' && sentences.length) { seekToSentence(activeIndex); play(); }
-  else if (e.key === '/') { e.preventDefault(); openSearch(); }
   else if (e.key.toLowerCase() === 't' && currentView === 'player') setDrawer('transcript');
   else if (e.key === 'Escape') { $('#word-pop').hidden = true; }
 });
