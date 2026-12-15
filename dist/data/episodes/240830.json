@@ -1,0 +1,578 @@
+{
+  "id": "240830",
+  "pid": "p0jmkqw3",
+  "title": "Real Easy English: Talking about yourself",
+  "date": "2024-08-30",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e7_yourself.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jmkqw3",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240830",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "personality",
+      "definition": "the type of person you are",
+      "zh": "性格"
+    },
+    {
+      "term": "sense of humour",
+      "definition": "the kinds of things that make you laugh",
+      "zh": "幽默感"
+    },
+    {
+      "term": "Grammar tip:",
+      "definition": "Use -ed adjectives to talk about your feelings",
+      "zh": "语法小贴士"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English from BBC Learning English.",
+      "zh": "大家好，欢迎收听 BBC Learning English 的《Real Easy English》。",
+      "start": 0.0,
+      "end": 6.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 6.6,
+      "end": 7.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 7.26,
+      "end": 8.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have a real conversation in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 9.08,
+      "end": 15.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find the vocabulary from this episode and more to help you with your English at bbclearningenglish.com.",
+      "zh": "你可以在 bbclearningenglish.com 找到这一集的词汇，以及更多帮助你学英语的内容。",
+      "start": 15.38,
+      "end": 21.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hi, Neil.",
+      "zh": "嗨，Neil。",
+      "start": 29.52,
+      "end": 30.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "How’re things?",
+      "zh": "最近怎么样？",
+      "start": 30.92,
+      "end": 31.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you, Beth.",
+      "zh": "我很好，谢谢你，Beth。",
+      "start": 31.66,
+      "end": 33.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 33.34,
+      "end": 34.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 34.48,
+      "end": 36.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "Now, in today's episode, we are going to talk all about us!",
+      "zh": "今天这一集，我们要聊聊我们自己！",
+      "start": 36.96,
+      "end": 42.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, that's right.",
+      "zh": "对，没错。",
+      "start": 42.66,
+      "end": 43.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll help you learn to talk about yourself, your feelings, and your personality.",
+      "zh": "我们会帮助你学会谈论自己、自己的感受和性格。",
+      "start": 44.26,
+      "end": 50.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 50.46,
+      "end": 52.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, what do we mean by personality?",
+      "zh": "Neil，personality 是什么意思？",
+      "start": 52.18,
+      "end": 55.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, we use the word personality to talk about the type of person we are.",
+      "zh": "我们用 personality 这个词来谈论我们是什么样的人。",
+      "start": 56.34,
+      "end": 62.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "So how we behave, how we feel, how we think.",
+      "zh": "也就是我们的行为方式、感受和想法。",
+      "start": 62.92,
+      "end": 66.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, we can have a warm personality or a friendly personality.",
+      "zh": "比如，一个人可以性格温暖，也可以性格友善。",
+      "start": 67.46,
+      "end": 72.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 72.98,
+      "end": 74.86
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, how would you describe yourself?",
+      "zh": "Neil，你会怎么形容自己？",
+      "start": 74.86,
+      "end": 78.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "What kind of personality do you have?",
+      "zh": "你是什么样的性格？",
+      "start": 78.42,
+      "end": 80.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ah that's difficult Beth!",
+      "zh": "啊，这很难说，Beth！",
+      "start": 81.2,
+      "end": 83.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think I'm quite calm, laid back, maybe.",
+      "zh": "我觉得我挺平静的，也许比较随和。",
+      "start": 83.84,
+      "end": 90.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't get too upset or angry very easily.",
+      "zh": "我不太容易难过或生气。",
+      "start": 90.3,
+      "end": 94.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you, Beth?",
+      "zh": "你呢，Beth？",
+      "start": 95.42,
+      "end": 96.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "What's your personality?",
+      "zh": "你的性格怎么样？",
+      "start": 96.54,
+      "end": 98.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think that when I first meet people, I'm quite shy.",
+      "zh": "我觉得刚认识别人时，我挺害羞的。",
+      "start": 99.08,
+      "end": 103.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "I’m a bit quiet, and I don't say much, and maybe feel a bit nervous.",
+      "zh": "我有点安静，不太说话，可能还有点紧张。",
+      "start": 103.64,
+      "end": 108.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "But as soon as I get to know somebody, I am much more confident and then I’m very chatty and talkative.",
+      "zh": "但一旦和某个人熟起来，我就会自信得多，也变得很爱聊天、很健谈。",
+      "start": 108.48,
+      "end": 116.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "So then I do talk a lot.",
+      "zh": "那时候我话就很多了。",
+      "start": 116.56,
+      "end": 118.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Beth.",
+      "zh": "好的，Beth。",
+      "start": 119.34,
+      "end": 119.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, can you tell me what your interests are?",
+      "zh": "你能告诉我你的兴趣是什么吗？",
+      "start": 119.82,
+      "end": 123.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "What you like doing?",
+      "zh": "你喜欢做什么？",
+      "start": 123.58,
+      "end": 124.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I really like reading.",
+      "zh": "我很喜欢阅读。",
+      "start": 125.92,
+      "end": 128.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "I read quite a lot and I listen to audio books as well.",
+      "zh": "我读很多书，也听有声书。",
+      "start": 128.84,
+      "end": 133.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "I find lots of different topics interesting, and I also love going to the theatre.",
+      "zh": "我觉得很多不同的话题都很有趣，我还喜欢去剧院看戏。",
+      "start": 133.88,
+      "end": 140.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "I find that really exciting.",
+      "zh": "我觉得那特别令人兴奋。",
+      "start": 140.8,
+      "end": 142.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 142.82,
+      "end": 143.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "I really like spending time with friends, chatting, having a laugh.",
+      "zh": "我很喜欢和朋友待在一起，聊天、说说笑笑。",
+      "start": 143.66,
+      "end": 150.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I really like live music, too.",
+      "zh": "我也很喜欢现场音乐。",
+      "start": 150.94,
+      "end": 153.24
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, you said you like going to watch live music.",
+      "zh": "Neil，你说你喜欢去看现场音乐。",
+      "start": 153.46,
+      "end": 157.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Why do you enjoy that?",
+      "zh": "你为什么喜欢呢？",
+      "start": 158.44,
+      "end": 159.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I get really excited to see a new band that I like, that I've heard and I haven't seen before, and I think it's also really exciting to hear live music because it exists just then, that moment, and it’s never repeated.",
+      "zh": "我看到自己喜欢的新乐队时会特别兴奋——以前听过他们的歌，但还没见过真人；而且现场音乐只存在于当下那一刻，永远不会重演，这也让我觉得特别兴奋。",
+      "start": 159.98,
+      "end": 179.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, that's kind of why I love going to the theatre.",
+      "zh": "是啊，这也是我喜欢去剧院的原因。",
+      "start": 180.28,
+      "end": 184.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's special because it's just one performance.",
+      "zh": "它很特别，因为每场演出都只有一次。",
+      "start": 184.92,
+      "end": 188.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "Anything could happen, and it's really exciting to just be there in the moment.",
+      "zh": "什么都可能发生，能身临其境就特别令人兴奋。",
+      "start": 188.76,
+      "end": 194.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "Now, when you're with your friends, I know that you laugh quite a lot.",
+      "zh": "你和朋友在一起时，我知道你笑得挺多的。",
+      "start": 194.18,
+      "end": 198.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "Would you say that you have a good sense of humour?",
+      "zh": "你觉得自己幽默感好吗？",
+      "start": 198.78,
+      "end": 202.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "Maybe, yes.",
+      "zh": "也许吧。",
+      "start": 203.54,
+      "end": 204.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do, I like laughing, and I think I like to see the funny side of things in the world.",
+      "zh": "确实，我喜欢笑，我觉得我喜欢看到世界上好笑的一面。",
+      "start": 204.94,
+      "end": 213.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, usually, everybody has a sense of humour.",
+      "zh": "通常每个人都有幽默感。",
+      "start": 214.58,
+      "end": 218.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "It just means the kind of things that you find funny.",
+      "zh": "它指的就是你觉得哪些东西好笑。",
+      "start": 219.14,
+      "end": 222.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, and Beth, I remember once you told me you and your friend have a secret language.",
+      "zh": "是啊，Beth，我记得你以前跟我说过，你和朋友有一套秘密语言。",
+      "start": 222.72,
+      "end": 229.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "We do.",
+      "zh": "对，我们有。",
+      "start": 230.36,
+      "end": 231.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's very silly.",
+      "zh": "特别傻。",
+      "start": 231.68,
+      "end": 232.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "She made it up when she was a child, and she taught me it.",
+      "zh": "她小时候编出来的，然后教给了我。",
+      "start": 233.38,
+      "end": 237.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, sometimes we have secret conversations, and it's very silly, and we find it very funny.",
+      "zh": "所以有时候我们会用它秘密聊天，特别傻，我们觉得非常好笑。",
+      "start": 237.2,
+      "end": 242.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would say I have a silly sense of humour.",
+      "zh": "我觉得我的幽默感是那种傻乎乎的类型。",
+      "start": 242.42,
+      "end": 245.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, Beth, I've learned a lot about you today.",
+      "zh": "Beth，今天我对你了解了很多。",
+      "start": 252.23,
+      "end": 255.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "Shall we have a look at the vocabulary we used during our conversation?",
+      "zh": "我们来看看对话里用到的词汇吧？",
+      "start": 255.45,
+      "end": 260.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "好。",
+      "start": 260.07,
+      "end": 261.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, we had personality.",
+      "zh": "我们学了 personality。",
+      "start": 261.37,
+      "end": 262.99
+    },
+    {
+      "speaker": "Beth",
+      "en": "That is the type of person you are.",
+      "zh": "它指你是什么样的人。",
+      "start": 263.91,
+      "end": 265.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "We've had sense of humour, the types of things that make you laugh.",
+      "zh": "我们还学了 sense of humour，也就是让你发笑的那些东西。",
+      "start": 266.19,
+      "end": 271.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "And throughout the conversation, we have used adjectives that end in -ed and -ing.",
+      "zh": "在整段对话里，我们用到了以 -ed 和 -ing 结尾的形容词。",
+      "start": 271.47,
+      "end": 278.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, Neil, you are excited to watch live music because you find the live music exciting.",
+      "zh": "比如 Neil，你看现场音乐时感到 excited（兴奋），因为你觉得现场音乐 exciting（令人兴奋）。",
+      "start": 278.55,
+      "end": 287.09
+    },
+    {
+      "speaker": "Beth",
+      "en": "We use adjectives that end with -ed like excited and interested when we mean our feelings.",
+      "zh": "我们用 excited、interested 这类以 -ed 结尾的形容词来表达自己的感受。",
+      "start": 287.73,
+      "end": 295.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "You are interested in something.",
+      "zh": "你对某件事 interested（感兴趣）。",
+      "start": 296.53,
+      "end": 298.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we use adjectives that end in -ing to talk about the thing that gives you that feeling.",
+      "zh": "我们用以 -ing 结尾的形容词来谈论带给你那种感受的事物。",
+      "start": 299.71,
+      "end": 307.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, you find live music exciting.",
+      "zh": "比如，你觉得现场音乐 exciting（令人兴奋）。",
+      "start": 307.73,
+      "end": 311.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I find reading books interesting.",
+      "zh": "我觉得读书 interesting（有意思）。",
+      "start": 311.45,
+      "end": 314.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集《Real Easy English》就到这里。",
+      "start": 317.41,
+      "end": 320.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you want to learn more about how to talk about yourself, try one of our free easy English courses.",
+      "zh": "如果你想进一步学习如何谈论自己，可以试试我们的免费简单英语课程。",
+      "start": 320.51,
+      "end": 328.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find them on our website bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 找到它们。",
+      "start": 328.65,
+      "end": 330.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next time on Real Easy English, we’ll talk about a very British topic, the weather.",
+      "zh": "下一集《Real Easy English》，我们要聊一个非常英式的话题：天气。",
+      "start": 333.41,
+      "end": 340.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you next time.",
+      "zh": "下次见。",
+      "start": 340.51,
+      "end": 341.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 341.43,
+      "end": 341.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 341.85,
+      "end": 342.23
+    }
+  ],
+  "duration": 344.99
+}

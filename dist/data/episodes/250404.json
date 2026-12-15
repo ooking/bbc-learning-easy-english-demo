@@ -1,0 +1,592 @@
+{
+  "id": "250404",
+  "pid": "p0l2d8m5",
+  "title": "Real Easy English: Talking about the office",
+  "date": "2025-04-04",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_office_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0l2d8m5",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250404",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "office",
+      "definition": "a place with desks and computers where people go to work",
+      "zh": "办公室"
+    },
+    {
+      "term": "working remotely/working from home",
+      "definition": "doing your job away from your workplace, usually at home",
+      "zh": "远程工作／在家办公"
+    },
+    {
+      "term": "colleagues",
+      "definition": "people you work with",
+      "zh": "同事"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 2.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we have real conversations in easy English to help you understand.",
+      "zh": "在这档播客里，我们用简单英语进行真实对话，帮助你理解。",
+      "start": 2.42,
+      "end": 7.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.4,
+      "end": 8.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 8.84,
+      "end": 9.86
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can watch a video of this podcast and find a worksheet to help you learn on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上观看这期播客的视频，并找到帮助学习的练习单。",
+      "start": 10.42,
+      "end": 16.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Beth, how are you today?",
+      "zh": "你好，Beth，你今天怎么样？",
+      "start": 26.23,
+      "end": 27.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very good, Neil.",
+      "zh": "我很好，Neil。",
+      "start": 27.67,
+      "end": 28.71
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 28.73,
+      "end": 29.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well.",
+      "zh": "我很好。",
+      "start": 29.33,
+      "end": 30.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are we talking about?",
+      "zh": "我们今天聊什么？",
+      "start": 30.43,
+      "end": 31.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "Today we are talking about work and the office.",
+      "zh": "今天我们聊聊工作和办公室。",
+      "start": 31.53,
+      "end": 35.83
+    },
+    {
+      "speaker": "Beth",
+      "en": "An office is a place with desks and computers where people do their jobs.",
+      "zh": "办公室是人们工作的地方，里面有桌子和电脑。",
+      "start": 36.19,
+      "end": 40.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 41.71,
+      "end": 42.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "We are in a studio in the office, but we'll go back to the office after this.",
+      "zh": "我们现在在办公室里的演播室，录完之后会回到办公室。",
+      "start": 41.97,
+      "end": 46.77
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes we will.",
+      "zh": "是的，我们会的。",
+      "start": 46.89,
+      "end": 47.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, where do you work?",
+      "zh": "Neil，你在哪里工作？",
+      "start": 48.65,
+      "end": 50.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you work at home or do you work in the office?",
+      "zh": "你在家工作，还是在办公室工作？",
+      "start": 50.79,
+      "end": 53.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I do both of those things.",
+      "zh": "两种都有。",
+      "start": 53.71,
+      "end": 56.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "I work in the office usually three days a week, and I work from home two days a week.",
+      "zh": "我通常每周在办公室工作三天，在家工作两天。",
+      "start": 56.59,
+      "end": 63.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, I'm the same.",
+      "zh": "好，我也一样。",
+      "start": 63.83,
+      "end": 65.77
+    },
+    {
+      "speaker": "Beth",
+      "en": "We have the same schedule.",
+      "zh": "我们的日程一样。",
+      "start": 66.01,
+      "end": 67.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, yeah, at home twice, where I have, a sort of place that could be considered a home office.",
+      "zh": "是啊，我每周在家两次，那里有个可以算作家庭办公室的地方。",
+      "start": 68.61,
+      "end": 76.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you like working in the office?",
+      "zh": "你喜欢在办公室工作吗？",
+      "start": 77.09,
+      "end": 78.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do like working in the office.",
+      "zh": "我喜欢在办公室工作。",
+      "start": 79.47,
+      "end": 81.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think it's easy to get work done in the office because it's an office environment.",
+      "zh": "我觉得在办公室更容易把工作做完，因为那是办公环境。",
+      "start": 82.43,
+      "end": 89.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a workplace.",
+      "zh": "那是工作场所。",
+      "start": 89.95,
+      "end": 90.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I also quite like working from home sometimes because, commuting.",
+      "zh": "但我有时也挺喜欢在家工作，因为通勤太累了。",
+      "start": 92.65,
+      "end": 98.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "London is a big city, you know, coming to work and going back is really tiring if you do it every day.",
+      "zh": "伦敦是个大城市，你知道的，每天上下班真的很累。",
+      "start": 98.23,
+      "end": 104.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I know what you mean.",
+      "zh": "是啊，我懂你的意思。",
+      "start": 105.23,
+      "end": 106.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "I, I like working from home occasionally, but I definitely prefer being in the office.",
+      "zh": "我偶尔喜欢在家工作，但我肯定更喜欢在办公室。",
+      "start": 107.73,
+      "end": 115.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think being with colleagues around you and I need people, and then I can work better.",
+      "zh": "我觉得身边有同事，我需要和人在一起，这样我工作得更好。",
+      "start": 115.87,
+      "end": 121.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 121.69,
+      "end": 121.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "So what's wrong with working from home?",
+      "zh": "在家工作有什么不好？",
+      "start": 122.09,
+      "end": 123.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "A lot!",
+      "zh": "问题多了！",
+      "start": 125.39,
+      "end": 126.09
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think, when you're in the office, yeah, it's louder than at home, but I like having the people around me.",
+      "zh": "我觉得在办公室确实比家里吵，但我喜欢身边有人。",
+      "start": 128.33,
+      "end": 136.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "I like being able to have conversations.",
+      "zh": "我喜欢能和人聊天。",
+      "start": 136.85,
+      "end": 138.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "I find it's easier to work in an office environment because everyone else is working.",
+      "zh": "我发现在办公环境里更容易工作，因为其他人都在工作。",
+      "start": 139.77,
+      "end": 145.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I feel more lonely at home because it's just me.",
+      "zh": "但在家里我会更孤单，因为只有我一个人。",
+      "start": 145.95,
+      "end": 149.99
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, yeah.",
+      "zh": "所以，是啊。",
+      "start": 152.13,
+      "end": 153.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I understand what you mean.",
+      "zh": "是啊，我理解你的意思。",
+      "start": 153.45,
+      "end": 155.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "I also have a bit of a problem with working from home, because the boundary or the line between work and home is not so clear.",
+      "zh": "我在家工作也有点问题，因为工作和家庭之间的界限不那么清晰。",
+      "start": 156.17,
+      "end": 166.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "So when you finish your day, you close your computer and you think, oh, hang on, I'm still at home.",
+      "zh": "一天工作结束，你关上电脑，会想：哦，等等，我还在家里。",
+      "start": 167.17,
+      "end": 174.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "This is where I've been working all day.",
+      "zh": "这就是我工作了一整天的地方。",
+      "start": 174.43,
+      "end": 175.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "And sometimes you feel like you should be doing things for home when you're actually working.",
+      "zh": "有时你工作时，会觉得自己应该做点家里的事。",
+      "start": 176.27,
+      "end": 181.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, it's a bit weirder.",
+      "zh": "是啊，这有点奇怪。",
+      "start": 182.29,
+      "end": 184.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "Like, it's, it's strange being at home because it's harder to know whether you should be working or doing a bit of housework.",
+      "zh": "在家感觉很怪，因为很难分清自己应该工作还是做点家务。",
+      "start": 184.93,
+      "end": 193.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "In the office, it's easier to just sit and be with your laptop, be with your colleagues and just be, be working.",
+      "zh": "在办公室就容易多了，坐着用笔记本电脑，和同事在一起，专心工作就行。",
+      "start": 193.91,
+      "end": 201.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "Have you ever worked somewhere that is not an office?",
+      "zh": "你在不是办公室的地方工作过吗？",
+      "start": 203.17,
+      "end": 205.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "工作过。",
+      "start": 207.03,
+      "end": 207.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I used to work at a farm.",
+      "zh": "我以前在一个农场工作。",
+      "start": 207.77,
+      "end": 210.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "It was a farm park.",
+      "zh": "那是一个农场公园。",
+      "start": 210.95,
+      "end": 212.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "So lots of children playing and there was a cafe.",
+      "zh": "有很多孩子在玩，还有一家咖啡馆。",
+      "start": 212.27,
+      "end": 215.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "There was a play area, go carts, being with animals.",
+      "zh": "有游乐区、卡丁车，还能和动物在一起。",
+      "start": 215.25,
+      "end": 219.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "So lots of different areas.",
+      "zh": "有很多不同的区域。",
+      "start": 220.29,
+      "end": 222.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it was fun.",
+      "zh": "很有趣。",
+      "start": 222.73,
+      "end": 223.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "Lots of variety.",
+      "zh": "花样很多。",
+      "start": 223.91,
+      "end": 224.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "So that wasn't an office.",
+      "zh": "那就不是办公室了。",
+      "start": 224.95,
+      "end": 226.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 226.13,
+      "end": 227.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've worked in all kinds of places, especially when I was a student.",
+      "zh": "我在各种地方工作过，尤其是学生时代。",
+      "start": 227.31,
+      "end": 231.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "I worked in factories, farms.",
+      "zh": "我在工厂、农场工作过。",
+      "start": 232.07,
+      "end": 235.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've worked in restaurants, bars, all kinds of places that are not offices.",
+      "zh": "我在餐馆、酒吧工作过，各种不是办公室的地方都干过。",
+      "start": 236.77,
+      "end": 241.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "You've done it all.",
+      "zh": "你什么都干过。",
+      "start": 241.45,
+      "end": 242.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've done it all.",
+      "zh": "我什么都干过。",
+      "start": 242.49,
+      "end": 243.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap some of the vocabulary we heard in this podcast.",
+      "zh": "我们来回顾一下这期播客里听到的词汇。",
+      "start": 250.4,
+      "end": 254.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had office, a place with desks and computers where people go to work sometimes.",
+      "zh": "我们学了 office，办公室，是人们有时去工作的地方，里面有桌子和电脑。",
+      "start": 255.06,
+      "end": 261.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "At BBC Learning English, we work in the office.",
+      "zh": "在 BBC Learning English，我们在办公室工作。",
+      "start": 261.54,
+      "end": 264.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had working remotely, which we often also call working from home, and that means working somewhere that isn't the office, for example, your home.",
+      "zh": "我们学了 working remotely，也就是远程工作，我们也常说 working from home，意思是在办公室以外的地方工作，比如家里。",
+      "start": 264.9,
+      "end": 275.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "But it could also be a cafe or something.",
+      "zh": "但也可以是咖啡馆之类的地方。",
+      "start": 275.02,
+      "end": 277.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we also had colleagues.",
+      "zh": "我们还学了 colleagues。",
+      "start": 278.0,
+      "end": 279.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "These are the people that you work with.",
+      "zh": "就是和你一起工作的人，也就是同事。",
+      "start": 280.18,
+      "end": 282.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we compared working from home with working from an office.",
+      "zh": "我们比较了在家工作和在办公室工作。",
+      "start": 282.76,
+      "end": 286.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we used lots of comparatives.",
+      "zh": "我们用了很多比较级。",
+      "start": 286.78,
+      "end": 288.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "So it's harder to concentrate at home or it's more difficult to get your work done in the office.",
+      "zh": "比如，在家更难集中注意力，或者在办公室更难把工作做完。",
+      "start": 289.44,
+      "end": 296.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "Beth Yes.",
+      "zh": "Beth：是的。",
+      "start": 296.62,
+      "end": 297.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's louder in the office, but sometimes that's better.",
+      "zh": "办公室更吵，但有时这样更好。",
+      "start": 297.36,
+      "end": 300.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这期 Real Easy English 就到这里。",
+      "start": 301.34,
+      "end": 303.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can test what you've learned with a worksheet, which you can download for free from our website, bbclearningenglish.com.",
+      "zh": "你可以用练习单测试学到的内容，可以在我们的网站 bbclearningenglish.com 免费下载。",
+      "start": 303.82,
+      "end": 308.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "And next time we'll be talking all about games.",
+      "zh": "下期我们会聊聊游戏。",
+      "start": 311.32,
+      "end": 314.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 314.54,
+      "end": 315.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 315.46,
+      "end": 315.6
+    }
+  ],
+  "duration": 321.92
+}

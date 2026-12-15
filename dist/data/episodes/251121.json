@@ -1,0 +1,478 @@
+{
+  "id": "251121",
+  "pid": "p0mhzgkp",
+  "title": "Real Easy English: Talking about bad habits",
+  "date": "2025-11-21",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_bad_habits_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0mhzgkp",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/251121",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_bad_habits_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_bad__habits_transcript.pdf",
+  "vocab": [
+    {
+      "term": "habit",
+      "definition": "something you do regularly and repeatedly",
+      "zh": "习惯"
+    },
+    {
+      "term": "have a habit of (doing something)",
+      "definition": "do something regularly, often without thinking about it",
+      "zh": "有（做某事的）习惯"
+    },
+    {
+      "term": "break a habit",
+      "definition": "stop doing something which you do regularly",
+      "zh": "改掉一个习惯"
+    },
+    {
+      "term": "turn over a new leaf",
+      "definition": "start to behave in a new and better way than before",
+      "zh": "改过自新、重新做人"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to another episode of Real Easy English.",
+      "zh": "大家好，欢迎来到又一期 Real Easy English。",
+      "start": 0.0,
+      "end": 4.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这档播客里，我们用简单英语进行真实对话，帮助你学习。",
+      "start": 4.26,
+      "end": 9.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 9.54,
+      "end": 9.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 10.16,
+      "end": 10.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget to watch the video version of this podcast on our website.",
+      "zh": "别忘了在我们的网站上观看这档播客的视频版。",
+      "start": 11.14,
+      "end": 14.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's got subtitles so you can read along.",
+      "zh": "它有字幕，你可以跟着读。",
+      "start": 15.34,
+      "end": 17.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 17.98,
+      "end": 18.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello, Neil.",
+      "zh": "你好，Neil。",
+      "start": 26.54,
+      "end": 26.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you doing today?",
+      "zh": "你今天怎么样？",
+      "start": 26.94,
+      "end": 28.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 28.44,
+      "end": 28.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well.",
+      "zh": "我非常好。",
+      "start": 28.98,
+      "end": 30.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 30.08,
+      "end": 30.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well too.",
+      "zh": "我也非常好。",
+      "start": 30.66,
+      "end": 32.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today on this podcast we are talking about bad habits, and we've talked about habits on this podcast before.",
+      "zh": "今天在这档播客里，我们要聊坏习惯，我们之前在这档播客里聊过习惯。",
+      "start": 33.1,
+      "end": 40.34
+    },
+    {
+      "speaker": "",
+      "en": "are things you do regularly and repeatedly.",
+      "zh": "习惯是你经常、反复做的事情。",
+      "start": 40.8,
+      "end": 43.52
+    },
+    {
+      "speaker": "",
+      "en": "But today we're going to talk about bad habits – things we do a lot that we shouldn't do.",
+      "zh": "但今天我们要聊坏习惯——我们经常做、却不应该做的事情。",
+      "start": 43.98,
+      "end": 49.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 49.8,
+      "end": 50.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Georgie, do you have any bad habits?",
+      "zh": "Georgie，你有什么坏习惯吗？",
+      "start": 50.42,
+      "end": 53.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I have lots of bad habits.",
+      "zh": "我有很多坏习惯。",
+      "start": 53.38,
+      "end": 56.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "One of them is eating way too much sugar.",
+      "zh": "其中一个是吃太多太多的糖。",
+      "start": 56.9,
+      "end": 61.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "After every meal, I have a terrible habit of needing something sweet.",
+      "zh": "每顿饭后，我都有一个很糟糕的习惯，就是需要吃点甜的。",
+      "start": 62.14,
+      "end": 67.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, for breakfast this morning, for example, I had a pastry.",
+      "zh": "比如，今天早上早餐我吃了一个酥皮点心。",
+      "start": 68.54,
+      "end": 71.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "At lunch, after my meal, I had a chocolate bar.",
+      "zh": "午饭时，吃完饭后，我吃了一块巧克力。",
+      "start": 72.5,
+      "end": 75.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And later, after dinner, I'll probably have something else sweet.",
+      "zh": "晚些时候，晚饭后，我大概还会吃点别的甜食。",
+      "start": 76.56,
+      "end": 80.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's not very good.",
+      "zh": "这不太好。",
+      "start": 81.56,
+      "end": 82.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 83.0,
+      "end": 84.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Any bad habits?",
+      "zh": "有什么坏习惯吗？",
+      "start": 84.14,
+      "end": 84.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I just had my lunch break and I basically wasted it because instead of relaxing and not looking at a screen while I was eating my lunch, I just looked at my phone and was scrolling: news, emails, messages – just rubbish that I don't need to look at.",
+      "zh": "嗯，我刚吃完午休餐，我基本上把午休浪费了，因为我没有在吃午饭时放松、不看屏幕，而是只看手机刷屏：新闻、邮件、消息——全是些我不需要看的垃圾信息。",
+      "start": 84.76,
+      "end": 105.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no!",
+      "zh": "哦，不！",
+      "start": 105.7,
+      "end": 106.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that means you're looking at a screen all day because you do it at work and then you also did it in your lunch break.",
+      "zh": "那意味着你一整天都在看屏幕，因为你工作时看，午休时也看了。",
+      "start": 106.38,
+      "end": 112.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then in the evening when I get home.",
+      "zh": "然后晚上回家后也看。",
+      "start": 112.78,
+      "end": 114.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, you've talked about too much screen time during the day, and I also have that bad habit but I do it before bed unfortunately.",
+      "zh": "你谈到了白天屏幕时间太多，我也有这个坏习惯，但不幸的是我是在睡前这样做。",
+      "start": 115.5,
+      "end": 125.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, instead of reading a book, which would be a better habit, I scroll on social media until late at night and I really need to break that habit.",
+      "zh": "所以，我没有看书——那会是个更好的习惯——而是刷社交媒体刷到深夜，我真的需要改掉这个习惯。",
+      "start": 125.7,
+      "end": 136.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's not good.",
+      "zh": "这不好。",
+      "start": 137.1,
+      "end": 137.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, it sounds like for both of us it's time to turn over a new leaf and stop scrolling on our phones.",
+      "zh": "嗯，听起来我们俩都该改过自新，别再刷手机了。",
+      "start": 138.32,
+      "end": 145.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 145.7,
+      "end": 146.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you got any others?",
+      "zh": "你还有其他坏习惯吗？",
+      "start": 146.02,
+      "end": 147.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I tell the same story over and over again.",
+      "zh": "有，我一遍又一遍地讲同一个故事。",
+      "start": 147.62,
+      "end": 154.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's very true!",
+      "zh": "这太对了！",
+      "start": 156.18,
+      "end": 157.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "And everybody who knows me knows this, and I want to stop.",
+      "zh": "认识我的人都知道这一点，我想改掉。",
+      "start": 158.94,
+      "end": 162.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, do you plan to stop your bad habits?",
+      "zh": "那么，Georgie，你打算改掉你的坏习惯吗？",
+      "start": 163.22,
+      "end": 166.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mmm, yes.",
+      "zh": "嗯，是的。",
+      "start": 167.12,
+      "end": 167.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, I have wanted to reduce my sugar, sugar intake for a long time, and one thing I did in January – a common time to start good habits – I made a vision board, which has lots of pictures on it to represent things I want to change, and one of those things was a chocolate bar with a big red 'X' on it to remind me to reduce my sugar intake but it hasn't worked, so that can be a future thing.",
+      "zh": "嗯，我很久以来一直想减少我的糖分摄入，我在一月份做了一件事——一月是开始养成好习惯的常见时间——我做了一个愿景板，上面有很多图片，代表我想改变的事情，其中一个就是一块巧克力，上面有一个大大的红色“X”，提醒我减少糖分摄入，但它没起作用，所以那可以成为以后的事。",
+      "start": 167.54,
+      "end": 207.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 207.86,
+      "end": 208.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 208.86,
+      "end": 209.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I decided the next time we all go out for a coffee or something at BBC Learning English, I'm going to say nothing so that I don't repeat my stories.",
+      "zh": "我决定，下次我们所有人在 BBC Learning English 一起出去喝咖啡或做点什么时，我什么都不说，这样我就不会重复我的故事了。",
+      "start": 209.0,
+      "end": 219.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, come on!",
+      "zh": "哦，得了吧！",
+      "start": 219.74,
+      "end": 221.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Don't be boring.",
+      "zh": "别那么无聊。",
+      "start": 223.88,
+      "end": 224.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 224.84,
+      "end": 232.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the language we heard during the conversation, starting with a habit.",
+      "zh": "我们来回顾一下对话中听到的语言，先从 habit（习惯）开始。",
+      "start": 232.35,
+      "end": 237.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A habit is something you do regularly and repeatedly.",
+      "zh": "习惯是你经常、反复做的事情。",
+      "start": 238.01,
+      "end": 241.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard have a habit of doing something.",
+      "zh": "我们听到了 have a habit of doing something（有做某事的习惯）。",
+      "start": 242.03,
+      "end": 244.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "And if you have a habit of doing something, you do it often.",
+      "zh": "如果你 have a habit of doing something，你经常做这件事。",
+      "start": 244.85,
+      "end": 248.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I have a habit of scrolling on my phone late at night.",
+      "zh": "比如，我有深夜刷手机的习惯。",
+      "start": 249.11,
+      "end": 253.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard break a habit and that means to stop doing something.",
+      "zh": "我们还听到了 break a habit（改掉一个习惯），意思是停止做某件事。",
+      "start": 253.59,
+      "end": 258.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I need to break the habit of scrolling on my phone late at night.",
+      "zh": "比如，我需要改掉深夜刷手机的习惯。",
+      "start": 258.41,
+      "end": 263.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we heard the expression, turn over a new leaf.",
+      "zh": "我们还听到了短语 turn over a new leaf（改过自新）。",
+      "start": 263.77,
+      "end": 266.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you turn over a new leaf, you start again and try to stop your bad habit.",
+      "zh": "如果你 turn over a new leaf，你重新开始，努力改掉你的坏习惯。",
+      "start": 267.35,
+      "end": 272.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 273.23,
+      "end": 276.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Try the worksheet to test what you learnt on our website, bbclearningenglish.com.",
+      "zh": "在我们的网站 bbclearningenglish.com 上做练习题，检验一下你学到的东西。",
+      "start": 276.91,
+      "end": 279.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "Join us again next week for another easy conversation.",
+      "zh": "下周再来加入我们，听另一期简单对话。",
+      "start": 282.29,
+      "end": 285.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "谢谢你加入我们，再见。",
+      "start": 286.25,
+      "end": 287.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 287.87,
+      "end": 288.21
+    }
+  ],
+  "duration": 293.88
+}

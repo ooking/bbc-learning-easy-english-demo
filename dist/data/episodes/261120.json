@@ -1,0 +1,857 @@
+{
+  "id": "261120",
+  "pid": "p0pplc90",
+  "title": "Real Easy English: Talking about embarrassing moments",
+  "date": "2026-11-24",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261120_REE_embarrassing_moments_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0pplc90",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261120",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261120_REE_embarrassing_moments_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261120_REE_embarrassing_moments_transcript.pdf",
+  "vocab": [
+    {
+      "term": "embarrassed",
+      "definition": "feeling silly, awkward or ashamed, usually when others are watching",
+      "zh": "感到尴尬的；难为情的"
+    },
+    {
+      "term": "embarrassing",
+      "definition": "causing you to feel embarrassed",
+      "zh": "令人尴尬的"
+    },
+    {
+      "term": "embarrass",
+      "definition": "make someone feel embarrassed",
+      "zh": "使尴尬；让……难为情"
+    },
+    {
+      "term": "mortified",
+      "definition": "extrememly embarrassed",
+      "zh": "极其尴尬的；羞愧难当的"
+    },
+    {
+      "term": "go red",
+      "definition": "get a flushed, red face, often from being embarrassed",
+      "zh": "脸红"
+    },
+    {
+      "term": "blush",
+      "definition": "go red",
+      "zh": "脸红"
+    },
+    {
+      "term": "cringe",
+      "definition": "(verb) feel intense embarrassment, (adjective) intensely embarrassing",
+      "zh": "（动词）尴尬得不行；（形容词）极其令人尴尬的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hi Becca.",
+      "zh": "你好，Becca。",
+      "start": 18.66,
+      "end": 19.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "Hi Neil.",
+      "zh": "你好，Neil。",
+      "start": 19.6,
+      "end": 20.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "Neil, when was the last time you felt embarrassed?",
+      "zh": "Neil，你上次感到尴尬是什么时候？",
+      "start": 20.8,
+      "end": 24.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, recently.",
+      "zh": "哦，就最近。",
+      "start": 25.62,
+      "end": 27.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "I frequently feel embarrassed.",
+      "zh": "我经常感到尴尬。",
+      "start": 27.2,
+      "end": 30.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 30.24,
+      "end": 31.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 31.98,
+      "end": 32.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "I have a habit of either waving at people who I don't know or thinking that someone has waved at me when they haven't.",
+      "zh": "我有个习惯，要么向不认识的人挥手，要么以为有人在向我挥手，其实人家并没有。",
+      "start": 32.84,
+      "end": 43.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'll tell you more later.",
+      "zh": "我待会儿再详细跟你说。",
+      "start": 45.74,
+      "end": 46.7
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 46.7,
+      "end": 47.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I can't wait to hear more about that.",
+      "zh": "是啊，我迫不及待想听了。",
+      "start": 47.02,
+      "end": 49.4
+    },
+    {
+      "speaker": "Becca",
+      "en": "Today on Real Easy English, we're talking about feeling embarrassed.",
+      "zh": "今天在 Real Easy English，我们来聊聊感到尴尬这件事。",
+      "start": 49.88,
+      "end": 54.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, if something embarrasses you or you feel embarrassed, you feel shy or awkward.",
+      "zh": "所以，如果某件事让你尴尬，或者你感到尴尬，你就会觉得害羞或不自在。",
+      "start": 54.3,
+      "end": 61.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "And it's usually in social situations or because you've done something embarrassing.",
+      "zh": "这通常发生在社交场合，或者是因为你做了什么令人尴尬的事。",
+      "start": 61.26,
+      "end": 66.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "And our listeners need to know that there is a free worksheet that they can download from our website at bbclearningenglish.com to help them practise what we've talked about.",
+      "zh": "我们的听众还需要知道，可以从我们的网站 bbclearningenglish.com 下载一份免费练习材料，来练习我们聊到的内容。",
+      "start": 66.92,
+      "end": 78.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 78.06,
+      "end": 80.04
+    },
+    {
+      "speaker": "Becca",
+      "en": "Neil, I really need to know about this embarrassing habit of yours – waving at people you don't know.",
+      "zh": "Neil，我真的很想知道你这个令人尴尬的习惯——向不认识的人挥手。",
+      "start": 80.04,
+      "end": 87.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, so this happens quite frequently, but one in particular occasion I remember because it was really embarrassing.",
+      "zh": "是啊，这种事经常发生，但有一次我记得特别清楚，因为真的太尴尬了。",
+      "start": 87.38,
+      "end": 98.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "I was walking home on my street and ahead of me – I don't know, 50 metres ahead of me – there were two little kids waving at me.",
+      "zh": "我正沿着我住的那条街走回家，前方——大概50米远吧——有两个小孩子在向我挥手。",
+      "start": 98.46,
+      "end": 110.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "They were very happy and excited and I thought, \"Oh, isn't that lovely?\"",
+      "zh": "他们特别开心、兴奋，我心想：“哦，这多可爱啊？”",
+      "start": 110.16,
+      "end": 117.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "You know, I've got my own kids.",
+      "zh": "你知道的，我自己也有孩子。",
+      "start": 118.08,
+      "end": 119.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I waved back at them and they waved more, and I waved and waved.",
+      "zh": "于是我向他们挥手回应，他们挥得更起劲了，我就一直挥啊挥。",
+      "start": 119.42,
+      "end": 124.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then I got right up close to them and realised they were waving at their dad behind me.",
+      "zh": "然后我走得离他们很近，才意识到他们是在向我身后的爸爸挥手。",
+      "start": 124.3,
+      "end": 132.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 132.28,
+      "end": 132.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "I felt really, really stupid.",
+      "zh": "我觉得自己真的、真的蠢极了。",
+      "start": 134.04,
+      "end": 136.52
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I bet you looked really stupid.",
+      "zh": "是啊，我敢说你当时看起来肯定蠢极了。",
+      "start": 137.18,
+      "end": 138.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "And there was nowhere to hide.",
+      "zh": "而且还没地方躲。",
+      "start": 140.98,
+      "end": 143.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh no!",
+      "zh": "哦，不！",
+      "start": 143.76,
+      "end": 145.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "I had to just keep walking home.",
+      "zh": "我只能继续往家走。",
+      "start": 145.02,
+      "end": 146.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh dear.",
+      "zh": "哎呀。",
+      "start": 148.08,
+      "end": 148.82
+    },
+    {
+      "speaker": "Becca",
+      "en": "That is really embarrassing, Neil.",
+      "zh": "那真的很尴尬，Neil。",
+      "start": 148.82,
+      "end": 150.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 152.48,
+      "end": 154.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "I... I do embarrass myself often if we're talking about embarrassing habits.",
+      "zh": "我……说到令人尴尬的习惯，我确实经常让自己陷入尴尬。",
+      "start": 155.24,
+      "end": 161.44
+    },
+    {
+      "speaker": "Becca",
+      "en": "I have a habit of forgetting people's names.",
+      "zh": "我有个记不住别人名字的习惯。",
+      "start": 161.44,
+      "end": 164.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you know who I am?",
+      "zh": "你知道我是谁吗？",
+      "start": 164.46,
+      "end": 165.64
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, I do, Neil.",
+      "zh": "知道，Neil，我知道。",
+      "start": 165.74,
+      "end": 166.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, I do.",
+      "zh": "我真的知道。",
+      "start": 166.48,
+      "end": 167.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "But, yeah, it usually happens when I meet someone for the first time.",
+      "zh": "不过，是啊，这通常发生在我第一次见某人的时候。",
+      "start": 168.84,
+      "end": 173.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I think it's very polite to use someone's name when you're talking to them.",
+      "zh": "我觉得跟别人说话时叫出对方的名字很有礼貌。",
+      "start": 173.32,
+      "end": 178.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "And then I end up just being like, \"Hey... you.\"",
+      "zh": "然后最后我就只能说：“嘿……你。”",
+      "start": 178.48,
+      "end": 182.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I forget people's names a lot.",
+      "zh": "所以，我经常忘记别人的名字。",
+      "start": 183.4,
+      "end": 185.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "That is quite embarrassing.",
+      "zh": "那确实挺尴尬的。",
+      "start": 186.42,
+      "end": 187.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you get embarrassed easily?",
+      "zh": "你容易感到尴尬吗？",
+      "start": 188.1,
+      "end": 190.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 190.8,
+      "end": 191.7
+    },
+    {
+      "speaker": "Becca",
+      "en": "Sometimes I can feel myself going red in embarrassing situations.",
+      "zh": "有时候在尴尬的场合，我能感觉到自己的脸在变红。",
+      "start": 191.7,
+      "end": 196.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 196.28,
+      "end": 196.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "You blush.",
+      "zh": "你会脸红。",
+      "start": 196.88,
+      "end": 197.44
+    },
+    {
+      "speaker": "Becca",
+      "en": "I blush.",
+      "zh": "我会脸红。",
+      "start": 197.46,
+      "end": 198.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 199.06,
+      "end": 199.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 199.32,
+      "end": 199.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's when you go red, when you feel embarrassed.",
+      "zh": "就是你感到尴尬时脸变红的那种情况。",
+      "start": 199.62,
+      "end": 202.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I'm sure that happens but embarrassment doesn't affect me that much.",
+      "zh": "所以，我相信这种情况会发生，但尴尬对我的影响没那么大。",
+      "start": 203.02,
+      "end": 209.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 209.56,
+      "end": 210.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you know what?",
+      "zh": "你知道吗？",
+      "start": 211.64,
+      "end": 212.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "I quite like being embarrassed.",
+      "zh": "我还挺喜欢感到尴尬的。",
+      "start": 212.58,
+      "end": 214.44
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm learning so much about you today.",
+      "zh": "我今天对你有了好多新的了解。",
+      "start": 215.68,
+      "end": 218.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 218.14,
+      "end": 219.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because when it's happening, I think this is just so fantastically funny.",
+      "zh": "因为事情发生的时候，我会想，这简直太好笑了。",
+      "start": 219.06,
+      "end": 223.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm going to really enjoy this in the future.",
+      "zh": "以后回想起来，我肯定会觉得特别有意思。",
+      "start": 224.83,
+      "end": 228.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, they do make funny stories.",
+      "zh": "是啊，这些事确实能变成好笑的故事。",
+      "start": 228.64,
+      "end": 231.56
+    },
+    {
+      "speaker": "Becca",
+      "en": "Embarrassing stories are usually quite funny.",
+      "zh": "尴尬的故事通常都挺好笑的。",
+      "start": 231.56,
+      "end": 234.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 234.76,
+      "end": 235.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Becca, do you ever feel embarrassed by somebody else's actions?",
+      "zh": "Becca，你有没有因为别人的行为而感到尴尬过？",
+      "start": 235.9,
+      "end": 240.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "I remember feeling pretty mortified when I was a child – mortified being, like, extreme embarrassment.",
+      "zh": "我记得小时候我感到特别难堪——mortified 就是那种极度的尴尬。",
+      "start": 240.02,
+      "end": 249.5
+    },
+    {
+      "speaker": "Becca",
+      "en": "Any time I would go out shopping with my dad.",
+      "zh": "每次我跟爸爸一起出去购物的时候。",
+      "start": 251.0,
+      "end": 253.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 253.12,
+      "end": 256.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 256.72,
+      "end": 257.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Especially when we used to go clothes shopping, or he would come with us to help pick out our uniforms for school.",
+      "zh": "尤其是我们以前去买衣服，或者他陪我们去挑学校校服的时候。",
+      "start": 256.72,
+      "end": 263.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "And it would be my sister and I, so we'd be in the women's clothing section and he would, you know, dance around with women's clothes, like, over his shoulders and sing songs and stuff.",
+      "zh": "当时是我和我姐妹一起，所以我们在女装区，他就会，你知道的，把女装搭在肩膀上跳来跳去，还唱歌什么的。",
+      "start": 265.52,
+      "end": 280.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Probably now I would laugh at it.",
+      "zh": "现在我大概会觉得好笑了。",
+      "start": 280.12,
+      "end": 283.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's fantastic.",
+      "zh": "太棒了。",
+      "start": 283.04,
+      "end": 284.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "I want to be like your dad.",
+      "zh": "我想成为像你爸爸那样的人。",
+      "start": 284.94,
+      "end": 287.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, I'm sure you do a lot of embarrassing things to your children.",
+      "zh": "嗯，我敢肯定你对你的孩子也做了很多令人尴尬的事。",
+      "start": 288.22,
+      "end": 292.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "You're sure?",
+      "zh": "你确定？",
+      "start": 292.8,
+      "end": 293.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well...",
+      "zh": "嗯……",
+      "start": 294.16,
+      "end": 294.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's a dad thing.",
+      "zh": "这是爸爸们都会做的事。",
+      "start": 294.58,
+      "end": 295.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think it is a dad thing because my son, for example, he asked me recently when we were riding bicycles together.",
+      "zh": "我觉得这确实是爸爸的事，因为比如我儿子，最近我们一起骑自行车时，他就问我。",
+      "start": 296.48,
+      "end": 308.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "He said, \"Can you ride 100 metres in front of me through the park?\"",
+      "zh": "他说：“你能骑在我前面100米穿过公园吗？”",
+      "start": 308.62,
+      "end": 315.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 315.08,
+      "end": 315.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I said, \"But... but why?\"",
+      "zh": "我说：“可是……可是为什么？”",
+      "start": 315.84,
+      "end": 318.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "And he said, \"In case anybody sees me.\"",
+      "zh": "他说：“万一有人看见我呢。”",
+      "start": 318.68,
+      "end": 321.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ah.",
+      "zh": "啊。",
+      "start": 321.86,
+      "end": 326.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, obviously for my son to be seen with his father.",
+      "zh": "所以，显然，我儿子被人看见和他爸爸在一起……",
+      "start": 326.32,
+      "end": 331.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "That is just too cringe.",
+      "zh": "那简直太令人尴尬了。",
+      "start": 331.86,
+      "end": 334.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "What does that mean?",
+      "zh": "那是什么意思？",
+      "start": 335.98,
+      "end": 337.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, cringe is also another way of saying that something is extremely embarrassing.",
+      "zh": "cringe 也是另一种说法，表示某件事极其令人尴尬。",
+      "start": 337.28,
+      "end": 343.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, we can use it as an adjective and say something is cringe, or we can use it as a verb and say that, like, we're cringing at something.",
+      "zh": "我们可以把它用作形容词，说某件事很 cringe；也可以把它用作动词，说我们对某件事感到 cringe（尴尬得不行）。",
+      "start": 343.84,
+      "end": 352.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 352.72,
+      "end": 353.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Becca, we've talked about funny, embarrassing situations, but being embarrassed can be really horrible, actually.",
+      "zh": "Becca，我们聊了好笑的尴尬场面，但其实感到尴尬也可以真的很难受。",
+      "start": 353.76,
+      "end": 363.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "I remember, for example, a language learning example.",
+      "zh": "比如，我记得一个学语言的例子。",
+      "start": 364.03,
+      "end": 368.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "I was abroad and I was ordering some food in a restaurant in the language of the country that I was in.",
+      "zh": "我在国外，在一家餐厅里用我所在国家的语言点餐。",
+      "start": 368.66,
+      "end": 378.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "And on the next table was a man with his young son, and the son started really laughing at my language ability.",
+      "zh": "旁边桌坐着一个男人和他年幼的儿子，那个儿子开始大声嘲笑我的语言能力。",
+      "start": 378.92,
+      "end": 387.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh no!",
+      "zh": "哦，不！",
+      "start": 387.94,
+      "end": 388.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "I thought I was quite good and I felt really small.",
+      "zh": "我原本以为自己说得还不错，当时觉得自己特别渺小。",
+      "start": 387.94,
+      "end": 394.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "I felt like I wanted to disappear.",
+      "zh": "我感觉自己恨不得消失。",
+      "start": 394.82,
+      "end": 397.42
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh Neil.",
+      "zh": "哦，Neil。",
+      "start": 397.42,
+      "end": 398.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "I've had something similar.",
+      "zh": "我也经历过类似的事。",
+      "start": 398.44,
+      "end": 399.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "I was saying something in a different language, and I was pronouncing it wrong, and I said a swear word, but it was OK because the people around me, they laughed at that situation.",
+      "zh": "我用另一种语言说话，发音错了，结果说出了一个脏话，不过还好，因为我周围的人都笑了，笑的是那个场面。",
+      "start": 399.84,
+      "end": 413.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "But I did feel quite embarrassed.",
+      "zh": "但我确实感到挺尴尬的。",
+      "start": 413.86,
+      "end": 416.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 416.3,
+      "end": 424.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "Let's talk about some of the vocabulary that we used in this conversation.",
+      "zh": "我们来聊聊这次对话中用到的一些词汇吧。",
+      "start": 424.19,
+      "end": 428.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "Of course, we'll start with embarrassed.",
+      "zh": "当然，我们先从 embarrassed 开始。",
+      "start": 428.47,
+      "end": 431.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, that describes the feeling of being shy or awkward, maybe because you did something a little bit silly and the situation is embarrassing.",
+      "zh": "这个词描述的是害羞或不自在的感觉，可能是因为你做了有点傻的事，而那个场面很令人尴尬。",
+      "start": 431.07,
+      "end": 441.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 441.99,
+      "end": 442.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's also a verb to embarrass.",
+      "zh": "它也可以作动词，to embarrass。",
+      "start": 442.39,
+      "end": 444.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "I embarrassed my son when I went for a bike ride with him.",
+      "zh": "我和儿子一起骑自行车时，让他感到尴尬了。",
+      "start": 444.77,
+      "end": 449.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "More embarrassing dads – I was mortified when my dad danced in the clothes shops and mortified is when you are extremely embarrassed.",
+      "zh": "又是令人尴尬的爸爸——我爸爸在服装店里跳舞时，我感到特别难堪，mortified 就是极其尴尬的意思。",
+      "start": 449.69,
+      "end": 459.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sometimes when you feel embarrassed, your face goes red and the verb is blush – I blushed.",
+      "zh": "有时候你感到尴尬时，脸会变红，这个动词是 blush——I blushed（我脸红了）。",
+      "start": 460.49,
+      "end": 468.27
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we also had cringe.",
+      "zh": "我们还提到了 cringe。",
+      "start": 468.27,
+      "end": 470.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "Now, if you cringe, you feel intense embarrassment, and we can also use it as an adjective to say that something is very cringe.",
+      "zh": "如果你 cringe，就是感到强烈的尴尬；我们也可以把它用作形容词，说某件事非常 cringe。",
+      "start": 470.75,
+      "end": 479.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English, but if you want to challenge yourself, you can listen to another podcast about embarrassing stories on our website.",
+      "zh": "本期 Real Easy English 就到这里，不过如果你想挑战一下自己，可以在我们的网站上听另一档讲尴尬故事的播客。",
+      "start": 480.43,
+      "end": 490.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find the link in the notes.",
+      "zh": "你可以在节目说明里找到链接。",
+      "start": 490.75,
+      "end": 493.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, and we'll be back next week with another episode of Real Easy English.",
+      "zh": "对，我们下周会带着新一期 Real Easy English 回来。",
+      "start": 493.09,
+      "end": 498.37
+    },
+    {
+      "speaker": "Becca",
+      "en": "See you then.",
+      "zh": "到时候见。",
+      "start": 498.37,
+      "end": 499.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 499.33,
+      "end": 499.65
+    }
+  ],
+  "duration": 504.21
+}

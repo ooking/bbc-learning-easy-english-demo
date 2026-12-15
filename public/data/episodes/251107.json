@@ -1,0 +1,684 @@
+{
+  "id": "251107",
+  "pid": "p0mf88wr",
+  "title": "Real Easy English: Talking about breakfast",
+  "date": "2025-11-07",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_breakfast_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0mf88wr",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/251107",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_breakfast_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_breakfast_transcript.pdf",
+  "vocab": [
+    {
+      "term": "eat on the go/eat on the move",
+      "definition": "eat while you are travelling",
+      "zh": "边走边吃/在路上吃"
+    },
+    {
+      "term": "takeaway",
+      "definition": "designed to be carried away and consumed somewhere else",
+      "zh": "外带（的）"
+    },
+    {
+      "term": "fills you up",
+      "definition": "makes you feel like you have eaten enough and are no longer hungry",
+      "zh": "让你吃饱"
+    },
+    {
+      "term": "sweet",
+      "definition": "describes food that tastes sugary",
+      "zh": "甜的"
+    },
+    {
+      "term": "savoury",
+      "definition": "describes food that is more salty or spicy, not sugary",
+      "zh": "咸味的"
+    },
+    {
+      "term": "full English breakfast",
+      "definition": "traditional breakfast containing eggs, bacon, sausages, toast and many other options",
+      "zh": "全套英式早餐"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to another episode of Real Easy English, the podcast where we have conversations about everyday topics in easy English.",
+      "zh": "大家好，欢迎收听新一期 Real Easy English，在这个播客里，我们会用简单的英语聊日常话题。",
+      "start": 0.0,
+      "end": 11.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 11.52,
+      "end": 12.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 12.38,
+      "end": 13.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "And you can watch a video version of this podcast on our website, where you can also find a worksheet to test what you've learned.",
+      "zh": "你可以在我们的网站上看这个播客的视频版，上面还有练习题，帮你检验学到的内容。",
+      "start": 13.1,
+      "end": 21.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 22.12,
+      "end": 22.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "Good morning, Phil.",
+      "zh": "早上好，Phil。",
+      "start": 30.96,
+      "end": 32.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you today?",
+      "zh": "你今天怎么样？",
+      "start": 32.06,
+      "end": 32.94
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm good.",
+      "zh": "我挺好的。",
+      "start": 33.08,
+      "end": 33.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "How are you, Beth?",
+      "zh": "你呢，Beth？",
+      "start": 33.86,
+      "end": 34.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "I am very good, thank you.",
+      "zh": "我非常好，谢谢。",
+      "start": 34.32,
+      "end": 36.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Have you had your breakfast?",
+      "zh": "你吃早餐了吗？",
+      "start": 37.0,
+      "end": 38.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, I have.",
+      "zh": "吃了。",
+      "start": 38.88,
+      "end": 40.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, I have to have breakfast before I come to work.",
+      "zh": "对，我上班前必须吃早餐。",
+      "start": 40.4,
+      "end": 43.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 43.22,
+      "end": 43.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, today we are talking about breakfast.",
+      "zh": "好，今天我们来聊早餐。",
+      "start": 43.82,
+      "end": 47.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "We'll talk about the kinds of things that we eat in the mornings.",
+      "zh": "我们会聊聊早上吃的东西。",
+      "start": 47.42,
+      "end": 50.52
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, Beth, do you always have breakfast?",
+      "zh": "那么，Beth，你每天都吃早餐吗？",
+      "start": 51.28,
+      "end": 54.68
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 55.2,
+      "end": 55.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "If I don't have breakfast, I am a monster.",
+      "zh": "如果不吃早餐，我就会变成一个怪物。",
+      "start": 56.38,
+      "end": 61.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "I need to eat.",
+      "zh": "我需要吃东西。",
+      "start": 62.3,
+      "end": 63.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "I need to feel full and then I can get on with my day.",
+      "zh": "我得吃饱了，才能好好过这一天。",
+      "start": 64.18,
+      "end": 67.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "And also, I just really like food and breakfast, so why would you want to skip breakfast?",
+      "zh": "而且我就是很喜欢吃东西、喜欢早餐，为什么要跳过早餐呢？",
+      "start": 67.08,
+      "end": 74.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "I don't understand that.",
+      "zh": "我不理解那种做法。",
+      "start": 74.24,
+      "end": 75.82
+    },
+    {
+      "speaker": "Phil",
+      "en": "No.",
+      "zh": "嗯。",
+      "start": 76.06,
+      "end": 76.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "I think I'm the same.",
+      "zh": "我觉得我也一样。",
+      "start": 76.3,
+      "end": 77.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "I have to have breakfast before I leave for work.",
+      "zh": "我出门上班前必须吃早餐。",
+      "start": 78.14,
+      "end": 80.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if I don't have breakfast before I leave for work, I end up having breakfast when I'm at work, and that's not good.",
+      "zh": "如果出门前没吃，我最后就会在上班的地方吃早餐，那可不好。",
+      "start": 80.8,
+      "end": 87.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 87.1,
+      "end": 88.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you ever have breakfast on the go?",
+      "zh": "你会边走边吃早餐吗？",
+      "start": 88.02,
+      "end": 90.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, that means have it while travelling.",
+      "zh": "就是在路上吃的意思。",
+      "start": 90.88,
+      "end": 93.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "Say, you're going from home to work – have it on the move or on the go.",
+      "zh": "比如你从家去上班的路上吃——边走边吃。",
+      "start": 93.94,
+      "end": 97.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "I used to.",
+      "zh": "以前会。",
+      "start": 97.92,
+      "end": 98.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "I used to.",
+      "zh": "以前会。",
+      "start": 98.94,
+      "end": 99.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "When I was coming to work, I'd love to stop and get a takeaway coffee and a pastry.",
+      "zh": "以前去上班的时候，我喜欢停下来买一杯外带咖啡和一个糕点。",
+      "start": 99.76,
+      "end": 106.26
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is after having breakfast.",
+      "zh": "这是在吃过早餐之后。",
+      "start": 107.18,
+      "end": 108.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is a second breakfast!",
+      "zh": "这是第二顿早餐！",
+      "start": 108.64,
+      "end": 110.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "But then, I realised it was quite expensive so I stopped.",
+      "zh": "但后来我意识到这样挺贵的，就停了。",
+      "start": 110.34,
+      "end": 115.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I sometimes get a takeaway coffee, but I don't really have breakfast on the go.",
+      "zh": "对，我有时会买外带咖啡，但我不怎么边走边吃早餐。",
+      "start": 115.56,
+      "end": 121.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "I usually have it at home.",
+      "zh": "我通常在家吃。",
+      "start": 122.1,
+      "end": 123.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "What kind of thing do you eat for breakfast?",
+      "zh": "你早餐都吃些什么？",
+      "start": 124.24,
+      "end": 127.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "For breakfast, usually, if I'm coming to work, I don't like to think too much early in the morning so I almost always have the same thing.",
+      "zh": "早餐的话，如果要去上班，我不想大清早想太多，所以几乎总是吃一样的东西。",
+      "start": 127.8,
+      "end": 138.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "I usually have porridge with apple and cinnamon.",
+      "zh": "我通常吃燕麦粥，加苹果和肉桂。",
+      "start": 138.1,
+      "end": 141.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's quite easy to make and it fills me up.",
+      "zh": "做起来挺容易的，而且很顶饱。",
+      "start": 141.88,
+      "end": 144.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I really like porridge, but to me it's something that I enjoy more in the winter because it's warm.",
+      "zh": "对，我很喜欢燕麦粥，但对我来说它更适合冬天吃，因为它是热的。",
+      "start": 145.22,
+      "end": 153.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, if it's the summer, then I'm more likely to have cereal, maybe with yoghurt and fruit, or just cereal with milk and fruit.",
+      "zh": "所以如果是夏天，我更可能吃麦片，可能配酸奶和水果，或者就麦片配牛奶和水果。",
+      "start": 153.72,
+      "end": 162.26
+    },
+    {
+      "speaker": "Phil",
+      "en": "Oh, that sounds so nice.",
+      "zh": "哦，听起来真不错。",
+      "start": 162.52,
+      "end": 163.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about the weekend?",
+      "zh": "那周末呢？",
+      "start": 164.5,
+      "end": 165.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you have different breakfasts at the weekend?",
+      "zh": "你周末的早餐会不一样吗？",
+      "start": 165.98,
+      "end": 168.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes, usually.",
+      "zh": "会，通常会。",
+      "start": 169.22,
+      "end": 170.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, obviously English people are famous for the full English breakfast with eggs and bacon and sausages and hash browns.",
+      "zh": "大家都知道，英国人以全套英式早餐出名，有鸡蛋、培根、香肠和薯饼。",
+      "start": 170.38,
+      "end": 179.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "And sometimes I have a breakfast like that at the weekend: so, usually with eggs, maybe some spinach, maybe some hash browns.",
+      "zh": "有时我周末会吃那样的早餐：通常有鸡蛋，可能还有菠菜，可能还有薯饼。",
+      "start": 179.8,
+      "end": 189.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "I love hash browns.",
+      "zh": "我超爱薯饼。",
+      "start": 189.14,
+      "end": 190.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 191.1,
+      "end": 191.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "No, I like weekend breakfast because you've got time and you can do different things.",
+      "zh": "我喜欢周末早餐，因为有时间，可以做点不一样的。",
+      "start": 191.2,
+      "end": 196.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, you can cook a nice, cooked English breakfast.",
+      "zh": "你可以做一顿丰盛的英式熟早餐。",
+      "start": 196.88,
+      "end": 199.86
+    },
+    {
+      "speaker": "Beth",
+      "en": "What do you think about sweet breakfasts?",
+      "zh": "你怎么看甜早餐？",
+      "start": 200.4,
+      "end": 202.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, we've talked about savoury breakfasts: so, they're things that are more salty, like eggs and hash browns and toast – that sort of thing.",
+      "zh": "我们聊了咸味早餐：就是更咸一点的东西，比如鸡蛋、薯饼和吐司之类的。",
+      "start": 203.3,
+      "end": 213.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "But what about sweet breakfasts?",
+      "zh": "那甜早餐呢？",
+      "start": 213.12,
+      "end": 214.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 214.3,
+      "end": 215.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "I really like sweet breakfasts.",
+      "zh": "我很喜欢甜早餐。",
+      "start": 215.84,
+      "end": 218.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "I love pastries and croissants and all of those things, but they don't fill me up.",
+      "zh": "我爱糕点、可颂这些东西，但它们不顶饱。",
+      "start": 218.84,
+      "end": 224.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hmm.",
+      "zh": "嗯。",
+      "start": 224.38,
+      "end": 225.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 225.06,
+      "end": 225.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "I find if I have a sweet breakfast, I need to have another breakfast later on.",
+      "zh": "我发现如果我吃甜早餐，之后还得再吃一顿早餐。",
+      "start": 225.06,
+      "end": 230.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "I guess, I'm just thinking, I like cereal with fruit – I guess that is a sweet breakfast and I find that fills me up.",
+      "zh": "我在想，我喜欢麦片配水果——我觉得那算是甜早餐，而且我觉得它挺顶饱的。",
+      "start": 231.76,
+      "end": 240.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "But sometimes at the weekend we have pancakes and I would always have sweet pancakes, so I might put some lemon juice, maybe some fruit, some sugar.",
+      "zh": "但有时周末我们会吃松饼，我总是吃甜的松饼，会加点柠檬汁，可能还有水果和糖。",
+      "start": 240.62,
+      "end": 252.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it's quite filling.",
+      "zh": "而且它挺顶饱的。",
+      "start": 252.8,
+      "end": 254.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "Oh yeah.",
+      "zh": "哦，对。",
+      "start": 255.18,
+      "end": 255.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "No, no, pancakes do fill me up and yeah... yeah, I like them with maple syrup.",
+      "zh": "不不，松饼确实能让我吃饱，而且……对，我喜欢配枫糖浆吃。",
+      "start": 255.46,
+      "end": 260.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "Mmm!",
+      "zh": "嗯！",
+      "start": 260.7,
+      "end": 260.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, that's good.",
+      "zh": "对，那很好吃。",
+      "start": 260.92,
+      "end": 262.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's good.",
+      "zh": "那很好吃。",
+      "start": 262.24,
+      "end": 262.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 262.56,
+      "end": 269.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's recap the language that we used in the conversation.",
+      "zh": "我们来回顾一下对话中用到的语言。",
+      "start": 269.58,
+      "end": 273.68
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had eat on the go, which means eat while you're travelling.",
+      "zh": "我们学了 eat on the go，意思是在路上吃。",
+      "start": 274.44,
+      "end": 278.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "We can also say eat on the move.",
+      "zh": "我们也可以说 eat on the move。",
+      "start": 279.2,
+      "end": 281.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, Phil said that he used to eat breakfast on the go, on his way to work.",
+      "zh": "比如，Phil 说他以前会在去上班的路上边走边吃早餐。",
+      "start": 281.7,
+      "end": 288.26
+    },
+    {
+      "speaker": "Phil",
+      "en": "We also had takeaway and that's where you buy food or drink somewhere and you take it somewhere else to eat it or drink it.",
+      "zh": "我们还学了 takeaway，就是在某个地方买食物或饮料，然后带到别处去吃或喝。",
+      "start": 288.72,
+      "end": 296.86
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, I used to buy a takeaway coffee on my way to work.",
+      "zh": "比如，我以前会在去上班的路上买一杯外带咖啡。",
+      "start": 296.86,
+      "end": 301.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "If a meal, like breakfast, fills you up, it means that you've eaten enough and you're not hungry anymore.",
+      "zh": "如果一顿饭，比如早餐，fills you up，意思是你吃够了，不饿了。",
+      "start": 302.64,
+      "end": 309.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we can eat savoury or sweet breakfasts.",
+      "zh": "我们可以吃咸味或甜味的早餐。",
+      "start": 310.34,
+      "end": 313.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, sweet breakfasts, like cereal or fruit, taste like sugar.",
+      "zh": "甜早餐，比如麦片或水果，吃起来像糖一样甜。",
+      "start": 314.0,
+      "end": 319.28
+    },
+    {
+      "speaker": "Phil",
+      "en": "And savoury breakfasts, like bacon or egg, taste the opposite of sweet and one example of a savoury breakfast is a full English breakfast, with fried bacon, sausages, egg and things like that.",
+      "zh": "咸味早餐，比如培根或鸡蛋，味道和甜相反，咸味早餐的一个例子就是全套英式早餐，有煎培根、香肠、鸡蛋之类的东西。",
+      "start": 319.28,
+      "end": 332.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一期 Real Easy English 就到这里。",
+      "start": 333.24,
+      "end": 336.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "We'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一段简单英语对话回来。",
+      "start": 337.0,
+      "end": 341.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "And make sure that you try the worksheet that's on our website, bbclearningenglish.com.",
+      "zh": "记得做我们网站 bbclearningenglish.com 上的练习题。",
+      "start": 342.12,
+      "end": 345.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "And you'll also find a great new series, The London Letter Challenge.",
+      "zh": "你还会发现一个很棒的新系列，The London Letter Challenge。",
+      "start": 347.5,
+      "end": 352.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "Make sure you watch that.",
+      "zh": "一定要去看。",
+      "start": 353.02,
+      "end": 354.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "Thanks for joining us.",
+      "zh": "谢谢你的收听。",
+      "start": 354.88,
+      "end": 356.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 356.02,
+      "end": 356.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 356.7,
+      "end": 357.4
+    }
+  ],
+  "duration": 363.36
+}

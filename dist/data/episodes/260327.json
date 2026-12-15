@@ -1,0 +1,609 @@
+{
+  "id": "260327",
+  "pid": "p0n953bh",
+  "title": "Real Easy English: Talking about water",
+  "date": "2026-03-27",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260327_REE_water_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0n953bh",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260327",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260327_REE_water_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260327_REE_water_transcript.pdf",
+  "vocab": [
+    {
+      "term": "thirsty",
+      "definition": "feeling like you need to drink something",
+      "zh": "口渴的"
+    },
+    {
+      "term": "enough",
+      "definition": "as much as is needed",
+      "zh": "足够的"
+    },
+    {
+      "term": "drought",
+      "definition": "period of time with little or no rain, when water is scarce",
+      "zh": "干旱"
+    },
+    {
+      "term": "save (water)",
+      "definition": "use less water",
+      "zh": "节约（用水）"
+    },
+    {
+      "term": "waste (water)",
+      "definition": "use water that you don't need",
+      "zh": "浪费（水）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.94
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is the podcast where every week we have a conversation in easy English to help you learn.",
+      "zh": "这档播客每周都会用简单的英语聊一聊，帮助你学英语。",
+      "start": 4.58,
+      "end": 11.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 11.64,
+      "end": 12.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 12.0,
+      "end": 13.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can watch this podcast on our website, where you'll also find a transcript and a worksheet to help you learn.",
+      "zh": "你可以在我们的网站上观看这档播客，那里还有文字稿和练习纸，帮助你学习。",
+      "start": 13.52,
+      "end": 20.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 20.44,
+      "end": 20.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hi Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 28.82,
+      "end": 29.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "How are things?",
+      "zh": "你最近怎么样？",
+      "start": 29.86,
+      "end": 30.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Things are good, thank you, Phil.",
+      "zh": "挺好的，谢谢你，Phil。",
+      "start": 30.92,
+      "end": 32.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 32.22,
+      "end": 32.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm good.",
+      "zh": "我挺好的。",
+      "start": 32.78,
+      "end": 33.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "I am a little bit thirsty though.",
+      "zh": "不过我有点口渴。",
+      "start": 33.88,
+      "end": 35.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are you, Phil?",
+      "zh": "是吗，Phil？",
+      "start": 36.22,
+      "end": 36.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, today we're going to talk about water – drinking it, using it and hopefully not wasting it.",
+      "zh": "好，今天我们来聊聊水——喝水、用水，希望不要浪费水。",
+      "start": 37.2,
+      "end": 44.26
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, Georgie, do you like drinking water?",
+      "zh": "Georgie，你喜欢喝水吗？",
+      "start": 44.64,
+      "end": 47.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I was going to say that I think everyone likes drinking water, but actually, I do know people that don't like drinking water.",
+      "zh": "我本来想说我觉得人人都喜欢喝水，但其实，我确实认识一些不喜欢喝水的人。",
+      "start": 48.22,
+      "end": 55.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I do like drinking water.",
+      "zh": "我是喜欢喝水的。",
+      "start": 55.7,
+      "end": 58.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I always bring a bottle of water to the office.",
+      "zh": "我总是带一瓶水去办公室。",
+      "start": 58.86,
+      "end": 62.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil used to laugh at me because I had a bottle that was about two litres.",
+      "zh": "Neil 以前总笑我，因为我的水瓶大概有两升。",
+      "start": 63.06,
+      "end": 67.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, yeah, I do like water.",
+      "zh": "所以，是的，我确实喜欢水。",
+      "start": 69.3,
+      "end": 70.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 70.56,
+      "end": 71.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, I like to drink water.",
+      "zh": "嗯，我喜欢喝水。",
+      "start": 71.38,
+      "end": 73.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "I think I drink quite a lot in a day, and sometimes I feel bad if I don't.",
+      "zh": "我觉得我一天喝得挺多的，有时候不喝还会感觉不舒服。",
+      "start": 73.3,
+      "end": 77.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "It makes me feel much better.",
+      "zh": "喝水让我感觉好多了。",
+      "start": 77.98,
+      "end": 79.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "But my children find drinking water boring.",
+      "zh": "但我的孩子们觉得喝水很无聊。",
+      "start": 79.76,
+      "end": 83.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "They're always asking for juice or, well, fizzy drinks as well, but we don't let them usually.",
+      "zh": "他们总是要果汁，或者汽水，不过我们通常不让他们喝。",
+      "start": 84.78,
+      "end": 89.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh really?",
+      "zh": "哦，真的吗？",
+      "start": 90.04,
+      "end": 90.28
+    },
+    {
+      "speaker": "Phil",
+      "en": "But yeah, I ask them to drink water and they don't.",
+      "zh": "但我让他们喝水，他们就是不喝。",
+      "start": 90.88,
+      "end": 93.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "They don't want to and I don't understand it.",
+      "zh": "他们不想喝，我也不理解。",
+      "start": 93.8,
+      "end": 96.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can make water a bit more interesting by putting, like, a flavoured cordial in it, like a strawberry or berry flavoured thing.",
+      "zh": "你可以往水里加一点调味浓缩汁，比如草莓味或浆果味的，让水变得更有意思一点。",
+      "start": 96.72,
+      "end": 105.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you do that?",
+      "zh": "你会这样做吗？",
+      "start": 106.06,
+      "end": 106.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have that at home?",
+      "zh": "你家里有那个吗？",
+      "start": 106.72,
+      "end": 107.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "Maybe I should try it.",
+      "zh": "也许我应该试试。",
+      "start": 108.76,
+      "end": 109.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "Maybe that's what we need to do.",
+      "zh": "也许这正是我们需要做的。",
+      "start": 109.96,
+      "end": 111.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 111.34,
+      "end": 112.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How much water do you drink?",
+      "zh": "你喝多少水？",
+      "start": 112.88,
+      "end": 114.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you think you drink enough?",
+      "zh": "你觉得你喝得够吗？",
+      "start": 114.5,
+      "end": 116.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't really measure it, but I usually drink when I'm thirsty.",
+      "zh": "我其实没量过，但我通常口渴的时候就会喝。",
+      "start": 116.42,
+      "end": 120.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if I don't drink water, I notice it because I don't feel good if I haven't drunk enough water.",
+      "zh": "如果我没喝水，我能感觉出来，因为水喝得不够时我会感觉不舒服。",
+      "start": 120.6,
+      "end": 128.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 129.02,
+      "end": 129.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sometimes I get a headache if I don't drink enough water.",
+      "zh": "有时候水喝得不够，我会头疼。",
+      "start": 129.34,
+      "end": 132.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we've been talking about drinking water, but of course we use water for lots of things apart from drinking.",
+      "zh": "我们一直在聊喝水，但当然，除了喝，我们还用水做很多事。",
+      "start": 133.34,
+      "end": 140.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you ever try to save water, Georgie?",
+      "zh": "Georgie，你会试着节约用水吗？",
+      "start": 142.38,
+      "end": 145.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I do.",
+      "zh": "会的。",
+      "start": 145.88,
+      "end": 147.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I try to not have too many showers.",
+      "zh": "我尽量不洗太多次澡。",
+      "start": 148.08,
+      "end": 151.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm not stinky, but I have one shower a day.",
+      "zh": "我身上不臭，但我一天洗一次澡。",
+      "start": 152.74,
+      "end": 156.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I try to... I do love to have a bath, but I think it's better to have a shower.",
+      "zh": "我尽量……我确实很喜欢泡澡，但我觉得淋浴更好。",
+      "start": 156.74,
+      "end": 164.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think you save more water by having a shower.",
+      "zh": "我觉得淋浴更省水。",
+      "start": 164.5,
+      "end": 167.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What else do I do to save…",
+      "zh": "我还做些什么来节约……",
+      "start": 169.0,
+      "end": 171.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What do you do to save water, Phil?",
+      "zh": "Phil，你怎么节约用水？",
+      "start": 171.32,
+      "end": 172.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "One thing we do is we collect rainwater to water the plants in the garden.",
+      "zh": "我们做的一件事是收集雨水，用来浇花园里的植物。",
+      "start": 174.08,
+      "end": 180.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "It depends how much it's rained, but if we have that, then it's good to use that.",
+      "zh": "这取决于下了多少雨，但如果有雨水，用它就很好。",
+      "start": 180.72,
+      "end": 185.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "Also trying to make sure we fix things if a tap is dripping or there's a leak somewhere.",
+      "zh": "还有，尽量确保水龙头滴水或哪里漏水时及时修理。",
+      "start": 187.36,
+      "end": 193.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "Trying to fix a leak – that can help save water.",
+      "zh": "修好漏水处——这能帮助节约用水。",
+      "start": 193.38,
+      "end": 196.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Those are really good.",
+      "zh": "这些都很好。",
+      "start": 197.42,
+      "end": 197.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Good ways to save water.",
+      "zh": "都是节约用水的好方法。",
+      "start": 197.64,
+      "end": 199.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, have you ever experienced a drought?",
+      "zh": "Phil，你经历过干旱吗？",
+      "start": 200.74,
+      "end": 203.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, a drought is a period of time where there's not enough rain.",
+      "zh": "干旱就是一段雨水不足的时期。",
+      "start": 203.1,
+      "end": 207.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "There have been times where you hear about there not being enough rain and people are worried about it.",
+      "zh": "有时候会听说雨水不够，大家都很担心。",
+      "start": 208.7,
+      "end": 217.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "But it's not common here that you can't get water.",
+      "zh": "但在这里，没水用并不常见。",
+      "start": 217.48,
+      "end": 222.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "Often, they ask you not to use water to water your plants or wash your car or something.",
+      "zh": "他们经常要求你不要用水浇植物或洗车之类的。",
+      "start": 224.06,
+      "end": 231.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, yeah, and I think it is getting more common that you hear about droughts more here.",
+      "zh": "所以，是的，我觉得在这里听说干旱的情况越来越常见了。",
+      "start": 231.94,
+      "end": 237.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, it sometimes happens in the summer.",
+      "zh": "嗯，有时候夏天会发生。",
+      "start": 237.12,
+      "end": 239.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I remember when I was younger, they told us to stop using the hosepipe – so, like a long tube that you use to water plants.",
+      "zh": "我记得小时候，他们让我们不要用水管——就是那种用来浇植物的长管子。",
+      "start": 239.64,
+      "end": 247.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But it doesn't usually last that long in this country.",
+      "zh": "但在这个国家，干旱通常持续不了太久。",
+      "start": 247.84,
+      "end": 251.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We are very lucky.",
+      "zh": "我们很幸运。",
+      "start": 251.2,
+      "end": 252.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've been to other countries where they have lots of signs in the bathrooms saying please save water, don't use too much water, to try to avoid wasting... wasting so much water.",
+      "zh": "我去过其他国家，那里的浴室里有很多牌子，写着请节约用水、不要用太多水，尽量避免浪费……浪费那么多水。",
+      "start": 252.76,
+      "end": 265.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's recap the language we heard during this conversation, starting with thirsty.",
+      "zh": "让我们回顾一下这次对话中听到的语言，先从 thirsty 开始。",
+      "start": 273.17,
+      "end": 278.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if you feel thirsty, it means you feel like you need to drink something.",
+      "zh": "如果你感到 thirsty，就是说你觉得需要喝点东西。",
+      "start": 278.87,
+      "end": 284.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard enough, which means as much as you need.",
+      "zh": "我们还听到了 enough，意思是你需要的那么多。",
+      "start": 284.29,
+      "end": 288.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil and I think that we drink enough water.",
+      "zh": "Phil 和我觉得我们水喝得够了。",
+      "start": 288.71,
+      "end": 290.91
+    },
+    {
+      "speaker": "Phil",
+      "en": "And then we heard drought, which is a period with little or no rain.",
+      "zh": "然后我们听到了 drought，就是一段很少下雨或不下雨的时期。",
+      "start": 291.43,
+      "end": 296.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And during a drought you need to save water.",
+      "zh": "干旱期间你需要节约用水。",
+      "start": 296.75,
+      "end": 299.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you save water, you use less.",
+      "zh": "如果你节约用水，你就用得更少。",
+      "start": 299.65,
+      "end": 301.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "But if you waste water, then you use water that you don't need.",
+      "zh": "但如果你浪费水，你用的就是你不需要的水。",
+      "start": 302.63,
+      "end": 307.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 307.73,
+      "end": 311.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Head to our website for more programmes to help you with your English.",
+      "zh": "去我们的网站，看看更多帮助你学英语的节目。",
+      "start": 311.03,
+      "end": 315.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 315.47,
+      "end": 315.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一段简单英语对话回来。",
+      "start": 318.55,
+      "end": 323.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye for now!",
+      "zh": "先说再见啦！",
+      "start": 324.01,
+      "end": 324.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 325.11,
+      "end": 325.35
+    }
+  ],
+  "duration": 331.63
+}

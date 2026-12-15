@@ -1,0 +1,660 @@
+{
+  "id": "250502",
+  "pid": "p0l7vchy",
+  "title": "Real Easy English: Talking about mistakes",
+  "date": "2025-05-02",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_mistakes_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0l7vchy",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250502",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_mistakes__worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "mistake",
+      "definition": "an action that is wrong or that you don't mean to do",
+      "zh": "错误"
+    },
+    {
+      "term": "(do something) by mistake",
+      "definition": "do something accidentally, without meaning to",
+      "zh": "不小心（做某事）；误"
+    },
+    {
+      "term": "regret",
+      "definition": "feel bad or sorry about something you've done",
+      "zh": "后悔；遗憾"
+    },
+    {
+      "term": "learn from your mistakes",
+      "definition": "a common expression which means remember something you did wrong and not do it again",
+      "zh": "从错误中学习"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎收听 Real Easy English。这是一档用简单英语进行真实对话、帮助你学习的播客。",
+      "start": 0.02,
+      "end": 8.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.54,
+      "end": 8.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.34,
+      "end": 10.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can find a video version of this podcast and a worksheet to help you learn on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到这期播客的视频版和帮助学习的练习单。",
+      "start": 10.68,
+      "end": 16.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you today, Beth?",
+      "zh": "Beth，你今天怎么样？",
+      "start": 25.74,
+      "end": 27.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm OK, Neil.",
+      "zh": "我还好，Neil。",
+      "start": 27.56,
+      "end": 28.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm a little bit tired.",
+      "zh": "我有点累。",
+      "start": 28.62,
+      "end": 30.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 30.62,
+      "end": 31.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well.",
+      "zh": "我很好。",
+      "start": 31.38,
+      "end": 32.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm fine.",
+      "zh": "我没事。",
+      "start": 32.68,
+      "end": 33.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Great.",
+      "zh": "太好了。",
+      "start": 33.54,
+      "end": 33.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "Good, good.",
+      "zh": "好，好。",
+      "start": 33.98,
+      "end": 35.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, today we're going to talk about mistakes.",
+      "zh": "今天我们来聊聊错误。",
+      "start": 35.58,
+      "end": 38.24
+    },
+    {
+      "speaker": "Beth",
+      "en": "So hopefully I won't make many mistakes, being tired.",
+      "zh": "希望我因为累不会犯太多错误。",
+      "start": 39.08,
+      "end": 42.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "No.",
+      "zh": "不会的。",
+      "start": 43.58,
+      "end": 43.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mistakes, mistakes can be things that are wrong, like a mistake in a maths problem.",
+      "zh": "错误可以是做错的事情，比如数学题里算错了。",
+      "start": 43.82,
+      "end": 49.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "But we can also use mistake to talk about really big things in life.",
+      "zh": "但 mistake 也可以用来谈人生中的大事。",
+      "start": 49.82,
+      "end": 54.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Decisions that you've made, actions that you've taken.",
+      "zh": "比如你做过的决定、采取过的行动。",
+      "start": 54.56,
+      "end": 57.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 57.62,
+      "end": 58.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "确实如此。",
+      "start": 58.2,
+      "end": 58.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I think let's start the conversation.",
+      "zh": "那我们开始聊吧。",
+      "start": 59.24,
+      "end": 61.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's do it.",
+      "zh": "好，开始吧。",
+      "start": 61.76,
+      "end": 63.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, have you made any mistakes recently?",
+      "zh": "Beth，你最近犯过什么错误吗？",
+      "start": 63.06,
+      "end": 66.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "犯过。",
+      "start": 67.48,
+      "end": 67.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I recently left my suitcase on a train by mistake.",
+      "zh": "我最近不小心把行李箱忘在火车上了。",
+      "start": 68.86,
+      "end": 74.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, no.",
+      "zh": "哦，不。",
+      "start": 74.48,
+      "end": 75.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I was travelling from home to Leeds on the train.",
+      "zh": "我当时坐火车从家去利兹。",
+      "start": 75.66,
+      "end": 80.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I got to the station at Leeds, and there were loads of people, and they were, they were football fans and they were singing really loudly.",
+      "zh": "我到了利兹车站，那里有很多人，都是足球球迷，唱得特别大声。",
+      "start": 81.48,
+      "end": 91.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I just wanted to get off the train.",
+      "zh": "我只想赶紧下车。",
+      "start": 91.0,
+      "end": 93.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that's what I did.",
+      "zh": "我就下车了。",
+      "start": 93.9,
+      "end": 94.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "And then I realised about half an hour later that I didn't have my suitcase.",
+      "zh": "大概半小时后我才意识到行李箱不见了。",
+      "start": 95.34,
+      "end": 100.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh no.",
+      "zh": "哦，不。",
+      "start": 101.08,
+      "end": 102.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 102.78,
+      "end": 102.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's a bad mistake.",
+      "zh": "那可真是个大错误。",
+      "start": 102.96,
+      "end": 104.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Did you get it back?",
+      "zh": "你拿回来了吗？",
+      "start": 104.88,
+      "end": 105.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "I did, I was so lucky.",
+      "zh": "拿回来了，我太幸运了。",
+      "start": 105.54,
+      "end": 107.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "The train stopped at Leeds.",
+      "zh": "那趟火车在利兹停靠。",
+      "start": 107.8,
+      "end": 109.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "So when I realised I ran and said to the people on the platform, \"My suitcase is on the train!\"",
+      "zh": "我一意识到，就跑去跟站台上的人说：“我的行李箱还在火车上！”",
+      "start": 110.12,
+      "end": 117.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "And they held the train for me and I ran up the platform.",
+      "zh": "他们帮我把火车拦住了，我沿着站台跑过去。",
+      "start": 117.4,
+      "end": 121.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "I grabbed my suitcase and then they blew the whistle and the train went.",
+      "zh": "我抓起行李箱，然后他们吹了哨子，火车就开走了。",
+      "start": 122.04,
+      "end": 125.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was so lucky.",
+      "zh": "我太幸运了。",
+      "start": 126.14,
+      "end": 126.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "But yeah, that was a big mistake.",
+      "zh": "不过是的，那确实是个大错误。",
+      "start": 126.96,
+      "end": 128.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I will not make that mistake again.",
+      "zh": "我不会再犯同样的错误了。",
+      "start": 128.5,
+      "end": 130.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "Everybody says that.",
+      "zh": "大家都这么说。",
+      "start": 131.3,
+      "end": 132.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "So earlier we said that mistakes can be small things, like my suitcase.",
+      "zh": "刚才我们说错误可以是小事，比如我的行李箱。",
+      "start": 134.54,
+      "end": 140.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "But there are big mistakes that we can make.",
+      "zh": "但我们也可能犯大错误。",
+      "start": 140.26,
+      "end": 143.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "So have you ever made a big mistake, do you think?",
+      "zh": "你觉得你犯过大错误吗？",
+      "start": 143.82,
+      "end": 146.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "犯过。",
+      "start": 147.04,
+      "end": 147.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, once I had a job that I really, really enjoyed, I was teaching at a school in Prague, in the Czech Republic, teaching English, and I loved the job and I had loads of really good friends.",
+      "zh": "有一次，我有一份非常非常喜欢的工作，在捷克共和国布拉格的一所学校教英语。我很喜欢那份工作，也有很多很好的朋友。",
+      "start": 148.12,
+      "end": 159.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I had this feeling that I needed to go move somewhere else, do something else with my life.",
+      "zh": "但我总觉得自己需要去别的地方，换一种生活。",
+      "start": 159.6,
+      "end": 166.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "And so I resigned.",
+      "zh": "于是我辞职了。",
+      "start": 166.82,
+      "end": 168.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "But then about a week or so later, I realised that I really, really didn't want to leave that school.",
+      "zh": "但大概一周后，我意识到自己真的真的不想离开那所学校。",
+      "start": 169.92,
+      "end": 176.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I went back to the boss and I said, \"I've changed my mind.",
+      "zh": "我就回去跟老板说：“我改变主意了。",
+      "start": 177.44,
+      "end": 181.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "I want to stay\".",
+      "zh": "我想留下来。”",
+      "start": 182.36,
+      "end": 183.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "And he said, \"Well, it's too late because I've given your job to somebody else\".",
+      "zh": "他说：“太晚了，我已经把你的工作给了别人。”",
+      "start": 183.7,
+      "end": 188.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, no, that's so sad.",
+      "zh": "哦，不，太难过了。",
+      "start": 188.88,
+      "end": 190.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "So you left your job?",
+      "zh": "所以你离开了那份工作？",
+      "start": 191.08,
+      "end": 192.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "Left Prague?",
+      "zh": "离开了布拉格？",
+      "start": 192.74,
+      "end": 193.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, actually, a bit like your suitcase, Beth, it ended up, it ended up being OK because the person who took my job then decided that he didn't want the job either.",
+      "zh": "没有。其实有点像你的行李箱，Beth，最后结果还好，因为接替我工作的人后来决定他也不想要那份工作了。",
+      "start": 193.6,
+      "end": 205.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "So in the end, I did stay.",
+      "zh": "所以最后我留了下来。",
+      "start": 206.2,
+      "end": 207.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "So when we make mistakes, Neil, sometimes we then have a regret or we regret the thing that we did.",
+      "zh": "Neil，我们犯错误之后，有时会有遗憾，或者后悔自己做过的事。",
+      "start": 208.28,
+      "end": 217.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "That means that we feel bad about it.",
+      "zh": "意思是我们为此感到难过。",
+      "start": 218.1,
+      "end": 220.68
+    },
+    {
+      "speaker": "Beth",
+      "en": "Or we wish that we'd done something differently.",
+      "zh": "或者希望自己当时换一种做法。",
+      "start": 220.68,
+      "end": 224.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you have any regrets?",
+      "zh": "你有什么遗憾吗？",
+      "start": 224.4,
+      "end": 226.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "有。",
+      "start": 226.82,
+      "end": 227.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "When I was a kid, I guess I was probably 12 or 13, I had some piano lessons, and I quit as soon as I could.",
+      "zh": "我小时候，大概十二三岁，上过钢琴课，一有机会就放弃了。",
+      "start": 227.0,
+      "end": 239.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "My parents gave me that choice.",
+      "zh": "我父母给了我选择的权利。",
+      "start": 240.32,
+      "end": 241.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I regret that because I love music and I play guitar, and I think I would have enjoyed playing piano.",
+      "zh": "我很后悔，因为我喜欢音乐，也弹吉他，我觉得我本来会很享受弹钢琴的。",
+      "start": 241.92,
+      "end": 250.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "I always think, to be honest, you shouldn't have any regrets, because whatever you've done, you've learnt something from it.",
+      "zh": "说实话，我一直觉得人不应该有遗憾，因为无论你做过什么，你都从中学到了东西。",
+      "start": 250.62,
+      "end": 258.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "Even if something bad happened, then you know for next time.",
+      "zh": "即使发生了不好的事，你下次就知道了。",
+      "start": 258.64,
+      "end": 264.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it's a kind of self-improvement thing.",
+      "zh": "这也是一种自我提升。",
+      "start": 264.42,
+      "end": 267.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "That is a very positive attitude to mistakes, Beth.",
+      "zh": "Beth，你对错误的态度非常积极。",
+      "start": 267.76,
+      "end": 271.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I think it's important to learn from your mistakes.",
+      "zh": "是啊，我觉得从错误中学习很重要。",
+      "start": 271.34,
+      "end": 275.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that's a common expression in English, to learn from your mistakes.",
+      "zh": "learn from your mistakes 是英语里一个常见的表达。",
+      "start": 275.34,
+      "end": 280.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary we've learnt in this podcast.",
+      "zh": "我们来回顾一下这期播客学到的词汇。",
+      "start": 286.3,
+      "end": 289.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Starting with mistake.",
+      "zh": "先从 mistake 开始。",
+      "start": 289.66,
+      "end": 290.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "And a mistake is an action that is wrong or that you do when you don't mean to.",
+      "zh": "mistake 是做错的行动，或者你无意中做的事情。",
+      "start": 290.88,
+      "end": 297.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we can make a mistake.",
+      "zh": "我们可以说 make a mistake。",
+      "start": 297.74,
+      "end": 299.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "That means we do something wrong.",
+      "zh": "意思是做错某件事。",
+      "start": 300.02,
+      "end": 301.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "Or we can do something by mistake, which means we do something accidentally without meaning to.",
+      "zh": "也可以说 do something by mistake，意思是无意中、不小心做了某事。",
+      "start": 301.9,
+      "end": 309.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, I left my suitcase on the train by mistake.",
+      "zh": "比如，我不小心把行李箱忘在了火车上。",
+      "start": 309.22,
+      "end": 313.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard regret, which means feel bad or sorry about something you've done or a mistake that you've made.",
+      "zh": "我们还听到了 regret，意思是为自己做过的事或犯过的错误感到难过或后悔。",
+      "start": 314.52,
+      "end": 321.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we heard learn from your mistakes, which means remember the mistake and then not do it again the next time.",
+      "zh": "还听到了 learn from your mistakes，意思是记住这个错误，下次不要再犯。",
+      "start": 322.12,
+      "end": 329.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这期 Real Easy English 就到这里。",
+      "start": 330.98,
+      "end": 333.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can test yourself on what you've learned with a worksheet on our website, bbclearningenglish.com.",
+      "zh": "你可以用我们网站 bbclearningenglish.com 上的练习单测试自己学到的内容。",
+      "start": 333.54,
+      "end": 337.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next week we'll be talking about trains, buses and public transport.",
+      "zh": "下周我们会聊火车、公交车和公共交通。",
+      "start": 339.3,
+      "end": 343.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 344.18,
+      "end": 344.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 344.76,
+      "end": 345.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 345.16,
+      "end": 345.26
+    }
+  ],
+  "duration": 351.28
+}

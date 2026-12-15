@@ -1,0 +1,688 @@
+{
+  "id": "240503",
+  "pid": "p0hvvh6x",
+  "title": "Real Easy English: Family",
+  "date": "2024-05-03",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_ep1_family.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0hvvh6x",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240503",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "compare",
+      "definition": "to look for the difference between two things",
+      "zh": "比较"
+    },
+    {
+      "term": "get on well with",
+      "definition": "have a good relationship with",
+      "zh": "与……相处融洽"
+    },
+    {
+      "term": "smaller/bigger",
+      "definition": "ways to compare the size of something",
+      "zh": "更小 / 更大"
+    },
+    {
+      "term": "youngest/oldest",
+      "definition": "ways to compare the age of someone or something",
+      "zh": "最年轻的 / 最年长的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Welcome to Real easy English from BBC Learning English.",
+      "zh": "欢迎收听 BBC Learning English 的 Real Easy English。",
+      "start": 0.0,
+      "end": 4.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this programme, we have real conversations in easy English to help you practise listening and learn new words and phrases.",
+      "zh": "在这个节目里，我们用简单的英语进行真实对话，帮助你练习听力，学习新的单词和短语。",
+      "start": 4.74,
+      "end": 13.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 14.18,
+      "end": 14.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 15.2,
+      "end": 16.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "In each episode, we talk in English about a different topic that you need for everyday speaking.",
+      "zh": "每一集，我们都会用英语聊一个不同的日常口语话题。",
+      "start": 16.6,
+      "end": 23.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you want to read along, you can visit our website: bbclearningenglish.com.",
+      "zh": "如果你想跟着文字一起看，可以访问我们的网站：bbclearningenglish.com。",
+      "start": 24.66,
+      "end": 27.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hello, Beth.",
+      "zh": "你好，Beth。",
+      "start": 36.49,
+      "end": 37.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hi, Neil.",
+      "zh": "你好，Neil。",
+      "start": 37.83,
+      "end": 38.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 38.81,
+      "end": 39.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 39.47,
+      "end": 40.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are we talking about today?",
+      "zh": "我们今天聊什么？",
+      "start": 41.15,
+      "end": 43.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, today's episode is all about family.",
+      "zh": "嗯，今天这一集全是关于家庭的。",
+      "start": 44.49,
+      "end": 47.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "We’ll be talking about who is in our families and comparing them.",
+      "zh": "我们会聊家里都有哪些人，并把我们的家庭作比较。",
+      "start": 49.19,
+      "end": 53.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, great.",
+      "zh": "好的，太好了。",
+      "start": 54.75,
+      "end": 55.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, what do we mean when we say comparing our families, Beth?",
+      "zh": "那么 Beth，当我们说比较我们的家庭时，是什么意思？",
+      "start": 55.49,
+      "end": 60.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, when we compare two things, we look at them and see if they are the same or different and we can compare things in different ways, but we often do it with adjectives.",
+      "zh": "嗯，当我们比较两样东西时，我们会看它们是相同还是不同；比较的方法有很多，但我们经常用形容词来比较。",
+      "start": 60.29,
+      "end": 74.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, let's start the conversation.",
+      "zh": "好，我们开始对话吧。",
+      "start": 76.19,
+      "end": 77.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, how big is your family?",
+      "zh": "那么 Neil，你家有多大？",
+      "start": 78.49,
+      "end": 81.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "It’s probably average, really.",
+      "zh": "嗯，大概是中等规模吧，真的。",
+      "start": 83.69,
+      "end": 86.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "I have one sister, but she has three kids and I have two kids.",
+      "zh": "我有一个姐妹，她有三个孩子，我有两个孩子。",
+      "start": 86.95,
+      "end": 93.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, when we get together with my parents, there… there are a few of us.",
+      "zh": "所以当我们和我父母聚在一起时，我们……我们人数还不少。",
+      "start": 93.11,
+      "end": 97.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's not... It's not tiny.",
+      "zh": "不算……不算很小。",
+      "start": 98.33,
+      "end": 99.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's not huge.",
+      "zh": "也不算很大。",
+      "start": 100.13,
+      "end": 100.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, yeah.",
+      "zh": "好的，是啊。",
+      "start": 101.73,
+      "end": 102.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think my family is definitely smaller than yours because I don't have any brothers or sisters.",
+      "zh": "我觉得我家肯定比你家小，因为我没有兄弟姐妹。",
+      "start": 102.27,
+      "end": 110.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "I am an only child.",
+      "zh": "我是独生子女。",
+      "start": 110.63,
+      "end": 112.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, when I get together with my family it's very small because I also only have one cousin and she's an only child as well.",
+      "zh": "所以当我和家人聚在一起时，人很少，因为我也只有一个表亲，她也是独生子女。",
+      "start": 112.17,
+      "end": 124.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "So my family's tiny!",
+      "zh": "所以我家非常小！",
+      "start": 124.39,
+      "end": 125.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 125.65,
+      "end": 126.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "And what is your family like?",
+      "zh": "你家是什么样的？",
+      "start": 126.33,
+      "end": 128.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's small, but what's it like?",
+      "zh": "人少，但氛围怎么样？",
+      "start": 128.91,
+      "end": 131.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "It is small, but we're very close.",
+      "zh": "人是少，但我们关系很亲密。",
+      "start": 132.19,
+      "end": 134.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, we see each other quite often.",
+      "zh": "所以我们经常见面。",
+      "start": 134.47,
+      "end": 136.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "We are a bit silly.",
+      "zh": "我们有点爱搞怪。",
+      "start": 136.39,
+      "end": 138.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "We like to go out and have food and play games and we can be quite loud, even though there aren't many of us.",
+      "zh": "我们喜欢出去吃饭、玩游戏，而且即使人不多，我们也可以很吵闹。",
+      "start": 139.27,
+      "end": 147.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, it sounds like you get on well with your family.",
+      "zh": "好的，听起来你和家人相处得很好。",
+      "start": 147.87,
+      "end": 151.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is that right?",
+      "zh": "是这样吗？",
+      "start": 151.43,
+      "end": 151.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, definitely.",
+      "zh": "是的，肯定是。",
+      "start": 152.23,
+      "end": 153.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "I love spending time with my cousin and she has two children.",
+      "zh": "我喜欢和我表亲待在一起，她有两个孩子。",
+      "start": 153.71,
+      "end": 157.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 157.73,
+      "end": 158.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you get on well with your sister?",
+      "zh": "你和你姐妹相处得好吗？",
+      "start": 159.27,
+      "end": 160.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I get on well with my sister.",
+      "zh": "是的，我和我姐妹相处得很好。",
+      "start": 161.77,
+      "end": 164.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "We don't see each other very often because we don't live in the same place.",
+      "zh": "我们不经常见面，因为我们不住在同一个地方。",
+      "start": 164.59,
+      "end": 169.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "But when we see each other, we have a nice time.",
+      "zh": "但见面时，我们过得很开心。",
+      "start": 169.45,
+      "end": 172.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "We catch up and chat.",
+      "zh": "我们会聊聊近况、说说话。",
+      "start": 173.33,
+      "end": 175.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, we have used the expression get on well with someone.",
+      "zh": "那么 Beth，我们用了 get on well with someone 这个表达。",
+      "start": 176.65,
+      "end": 183.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "What does that mean?",
+      "zh": "那是什么意思？",
+      "start": 183.93,
+      "end": 184.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, that means that you have a good relationship with them.",
+      "zh": "嗯，意思就是你和他们关系很好。",
+      "start": 185.47,
+      "end": 188.65
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, if you get on well with your sister, it means when you're together you're happy, you're not fighting.",
+      "zh": "所以，如果你和姐妹相处得好，就意味着你们在一起时很开心，不会吵架。",
+      "start": 188.65,
+      "end": 195.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's easy to have good conversation.",
+      "zh": "聊天很容易。",
+      "start": 196.17,
+      "end": 197.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "You don't really have any arguments.",
+      "zh": "你们不会真的发生争执。",
+      "start": 198.73,
+      "end": 200.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "Maybe when you were a child, you didn't get on well with your sister.",
+      "zh": "也许小时候，你和姐妹相处得并不好。",
+      "start": 200.53,
+      "end": 204.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 205.21,
+      "end": 205.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I think now that we're grown-ups it's easier to get on well with your siblings.",
+      "zh": "是的，我觉得现在我们都长大了，和兄弟姐妹相处就更容易了。",
+      "start": 206.09,
+      "end": 211.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "When…",
+      "zh": "当……",
+      "start": 211.63,
+      "end": 212.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "When…",
+      "zh": "当……",
+      "start": 212.13,
+      "end": 212.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "When I was a kid, maybe I was a bit mean to her.",
+      "zh": "当我还是个孩子时，我可能对她有点刻薄。",
+      "start": 212.13,
+      "end": 216.51
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh dear!",
+      "zh": "哎呀！",
+      "start": 217.11,
+      "end": 217.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, your sister has three children.",
+      "zh": "那么 Neil，你姐妹有三个孩子。",
+      "start": 218.47,
+      "end": 221.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 222.13,
+      "end": 222.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "What are the ages of them?",
+      "zh": "他们多大了？",
+      "start": 222.45,
+      "end": 223.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, for a start, they’re all boys!",
+      "zh": "嗯，首先，他们全是男孩！",
+      "start": 224.29,
+      "end": 226.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 226.25,
+      "end": 227.09
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, my gosh.",
+      "zh": "哦，天哪。",
+      "start": 227.09,
+      "end": 227.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "That sounds very difficult!",
+      "zh": "听起来很难带啊！",
+      "start": 227.91,
+      "end": 229.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "And the oldest one is 17 and he has just done his driving test.",
+      "zh": "最大的那个 17 岁，刚考完驾照。",
+      "start": 230.49,
+      "end": 239.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "It’s difficult to believe because, he's the oldest, he's always been the oldest, but now he’s almost an adult.",
+      "zh": "这很难让人相信，因为他是最大的，他一直都是最大的，但现在他几乎是个成年人了。",
+      "start": 239.65,
+      "end": 246.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "And is he the oldest including your children?",
+      "zh": "把你的孩子也算上，他是最大的吗？",
+      "start": 247.45,
+      "end": 250.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 250.39,
+      "end": 250.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "So out of all the kids he’s the oldest?",
+      "zh": "所以在所有孩子里，他是最大的？",
+      "start": 250.45,
+      "end": 251.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "He is, yeah.",
+      "zh": "是的，没错。",
+      "start": 252.25,
+      "end": 252.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, in my family, my cousin has two children and they are five and two.",
+      "zh": "那么在我家，我表亲有两个孩子，他们一个五岁，一个两岁。",
+      "start": 253.53,
+      "end": 260.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ah!",
+      "zh": "啊！",
+      "start": 261.19,
+      "end": 261.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Little ones.",
+      "zh": "都是小家伙。",
+      "start": 262.13,
+      "end": 262.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 263.39,
+      "end": 263.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "They are the youngest in the family.",
+      "zh": "他们是家里最小的。",
+      "start": 263.47,
+      "end": 264.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I was the youngest in my family until they came along and I am 32!",
+      "zh": "但在他们出生之前，我一直是家里最小的，而我已经 32 岁了！",
+      "start": 264.91,
+      "end": 271.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, I was used to being the youngest, but I'm not the youngest anymore, now we've got little ones.",
+      "zh": "所以我习惯了当家里最小的，但我不再是最小的了，现在我们有小家伙了。",
+      "start": 271.73,
+      "end": 277.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh well!",
+      "zh": "哦，好吧！",
+      "start": 278.21,
+      "end": 278.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Are you sad?",
+      "zh": "你难过吗？",
+      "start": 278.97,
+      "end": 279.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "No, I’m OK.",
+      "zh": "不，我没事。",
+      "start": 280.19,
+      "end": 280.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, let's quickly recap the vocabulary we learned in this conversation.",
+      "zh": "好，我们来快速回顾一下这次对话中学到的词汇。",
+      "start": 288.93,
+      "end": 293.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "We learnt compare which means to look at two things to see if they are the same or different.",
+      "zh": "我们学了 compare，意思是看两样东西是相同还是不同。",
+      "start": 293.85,
+      "end": 299.27
+    },
+    {
+      "speaker": "",
+      "en": "and smaller, which are ways to compare the size of something.",
+      "zh": "bigger 和 smaller，是比较某样东西大小的说法。",
+      "start": 300.27,
+      "end": 304.31
+    },
+    {
+      "speaker": "",
+      "en": "and oldest which are ways to talk about the age of someone or something.",
+      "zh": "youngest 和 oldest，是谈论某人或某物年龄的说法。",
+      "start": 305.51,
+      "end": 309.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we looked at get on well with someone, which means to have a good relationship with them.",
+      "zh": "我们还看了 get on well with someone，意思是和他们关系很好。",
+      "start": 310.27,
+      "end": 316.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "Thanks for listening to Real Easy English.",
+      "zh": "感谢收听 Real Easy English。",
+      "start": 319.65,
+      "end": 322.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Visit our website for more activities and courses to help you with your English: bbclearningenglish.com.",
+      "zh": "访问我们的网站，获取更多活动和课程，帮助你学英语：bbclearningenglish.com。",
+      "start": 322.63,
+      "end": 327.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "Next time, we'll talk about food and some of our favourite meals to eat.",
+      "zh": "下次，我们会聊食物和我们最喜欢的一些餐食。",
+      "start": 330.13,
+      "end": 335.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Mmm, delicious!",
+      "zh": "嗯，美味！",
+      "start": 335.45,
+      "end": 336.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "See you, then.",
+      "zh": "到时见。",
+      "start": 337.75,
+      "end": 338.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 338.61,
+      "end": 338.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 338.85,
+      "end": 346.85
+    }
+  ],
+  "duration": 347.25
+}

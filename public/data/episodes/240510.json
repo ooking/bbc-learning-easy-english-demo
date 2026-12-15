@@ -1,0 +1,709 @@
+{
+  "id": "240510",
+  "pid": "p0hx63bb",
+  "title": "Real Easy English: Food",
+  "date": "2024-05-10",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_ep2_food.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0hx63bb",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240510",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "often",
+      "definition": "used to talk about something we do a lot",
+      "zh": "经常"
+    },
+    {
+      "term": "usually, normally and generally",
+      "definition": "used to talk about a habit or something we do a lot",
+      "zh": "通常、一般"
+    },
+    {
+      "term": "sometimes",
+      "definition": "used to talk about things we do, but not often",
+      "zh": "有时"
+    },
+    {
+      "term": "never",
+      "definition": "used to talk about things we don't do",
+      "zh": "从不"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Welcome to Real Easy English from BBC Learning English.",
+      "zh": "欢迎收听 BBC Learning English 的 Real Easy English。",
+      "start": 0.08,
+      "end": 4.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 4.76,
+      "end": 5.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 5.54,
+      "end": 6.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we have a real conversation in easy English.",
+      "zh": "在这个播客里，我们会用简单的英语进行真实对话。",
+      "start": 6.78,
+      "end": 11.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you want to read along, you can visit our website: bbclearningenglish.com.",
+      "zh": "如果你想跟着文字一起看，可以访问我们的网站：bbclearningenglish.com。",
+      "start": 11.98,
+      "end": 14.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hi, Neil.",
+      "zh": "你好，Neil。",
+      "start": 23.31,
+      "end": 24.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Beth.",
+      "zh": "你好，Beth。",
+      "start": 24.61,
+      "end": 24.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 25.13,
+      "end": 25.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 26.09,
+      "end": 27.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 27.57,
+      "end": 27.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm pretty good, yes.",
+      "zh": "我挺好的，是的。",
+      "start": 28.17,
+      "end": 29.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "Good, good.",
+      "zh": "好，好。",
+      "start": 29.33,
+      "end": 29.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "What are we talking about today?",
+      "zh": "我们今天聊什么？",
+      "start": 29.97,
+      "end": 31.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, today we are talking about food.",
+      "zh": "嗯，我们今天聊食物。",
+      "start": 31.07,
+      "end": 34.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "In particular, we'll talk about our favourite foods and how often we eat them.",
+      "zh": "具体来说，我们会聊自己最喜欢的食物，以及吃它们的频率。",
+      "start": 34.89,
+      "end": 40.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "What an amazing topic.",
+      "zh": "多棒的话题啊。",
+      "start": 40.71,
+      "end": 42.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have so much to say about food.",
+      "zh": "关于食物，我有好多话想说。",
+      "start": 42.75,
+      "end": 44.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "But you said how often.",
+      "zh": "不过你刚才说“多久一次”。",
+      "start": 45.57,
+      "end": 46.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "What do we mean by how often we eat something?",
+      "zh": "“我们吃某种东西的频率”是什么意思？",
+      "start": 46.89,
+      "end": 50.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Good question!",
+      "zh": "好问题！",
+      "start": 51.03,
+      "end": 51.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "How often means how many times we eat our favourite food.",
+      "zh": "“how often”就是我们吃最喜欢的食物的次数。",
+      "start": 52.09,
+      "end": 56.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "So we might eat them every week, every day, or if we really like a food, we might eat it for breakfast, lunch and dinner - every meal!",
+      "zh": "所以我们可能每周吃、每天吃，或者如果特别喜欢某种食物，可能会早餐、午餐、晚餐都吃——每一顿都吃！",
+      "start": 57.25,
+      "end": 68.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, what is your favourite food?",
+      "zh": "那么 Neil，你最喜欢的食物是什么？",
+      "start": 69.53,
+      "end": 72.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, that's a really difficult question.",
+      "zh": "嗯，这个问题真的很难回答。",
+      "start": 73.19,
+      "end": 76.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I really like fish.",
+      "zh": "不过我很喜欢鱼。",
+      "start": 77.73,
+      "end": 80.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "Ah, me too!",
+      "zh": "啊，我也是！",
+      "start": 80.13,
+      "end": 81.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was going to say that!",
+      "zh": "我正想这么说呢！",
+      "start": 82.21,
+      "end": 83.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "But actually, I really love seafood.",
+      "zh": "但其实，我特别爱海鲜。",
+      "start": 83.05,
+      "end": 87.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, I think I’d say any kind of dish with seafood in it I absolutely love.",
+      "zh": "所以我想说，任何带海鲜的菜我都超级喜欢。",
+      "start": 88.21,
+      "end": 93.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, how often do you eat seafood, Beth?",
+      "zh": "那么 Beth，你多久吃一次海鲜？",
+      "start": 94.05,
+      "end": 96.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, not very often, actually.",
+      "zh": "嗯，其实不常吃。",
+      "start": 96.49,
+      "end": 98.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have it when I go on holiday and I have it in restaurants sometimes, but I don't really cook seafood at home.",
+      "zh": "我度假时会吃，偶尔在餐厅也会吃，但我不怎么在家里做海鲜。",
+      "start": 99.61,
+      "end": 105.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 106.81,
+      "end": 107.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "How often do you have fish?",
+      "zh": "你多久吃一次鱼？",
+      "start": 107.81,
+      "end": 108.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, probably a few times a week.",
+      "zh": "哦，大概每周几次吧。",
+      "start": 109.63,
+      "end": 112.71
+    },
+    {
+      "speaker": "Beth",
+      "en": "Really!",
+      "zh": "真的吗！",
+      "start": 113.03,
+      "end": 113.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Maybe, yeah.",
+      "zh": "也许吧，是的。",
+      "start": 113.75,
+      "end": 114.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 114.47,
+      "end": 115.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "We eat a lot of fish.",
+      "zh": "我们吃很多鱼。",
+      "start": 115.43,
+      "end": 116.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "We sometimes have fish at home.",
+      "zh": "我们有时在家吃鱼。",
+      "start": 116.89,
+      "end": 118.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "I normally have it once or twice a week.",
+      "zh": "我通常每周吃一两次。",
+      "start": 119.07,
+      "end": 121.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 121.25,
+      "end": 122.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I never have seafood at home, actually.",
+      "zh": "但其实我从不在家吃海鲜。",
+      "start": 122.35,
+      "end": 124.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, OK.",
+      "zh": "嗯，好吧。",
+      "start": 125.37,
+      "end": 125.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "So what is your least favourite food?",
+      "zh": "那么你最不喜欢的食物是什么？",
+      "start": 126.49,
+      "end": 128.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "Ooh…",
+      "zh": "哦……",
+      "start": 128.97,
+      "end": 130.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "I absolutely hate baked beans!",
+      "zh": "我超级讨厌茄汁焗豆！",
+      "start": 130.27,
+      "end": 133.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "You hate baked beans!",
+      "zh": "你讨厌茄汁焗豆！",
+      "start": 133.77,
+      "end": 135.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think they're disgusting!",
+      "zh": "我觉得它们太恶心了！",
+      "start": 135.23,
+      "end": 136.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "I can't even… the smell of them even makes me feel a bit sick.",
+      "zh": "我甚至……光是闻到它们的味道就有点想吐。",
+      "start": 136.93,
+      "end": 141.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, OK.",
+      "zh": "哦，好吧。",
+      "start": 142.01,
+      "end": 142.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "So we've talked about the foods that we really like and the foods we don't like.",
+      "zh": "我们聊了特别喜欢的食物和不喜欢的食物。",
+      "start": 143.67,
+      "end": 149.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "But in a general week, what do you normally cook?",
+      "zh": "但在平常的一周里，你通常做什么菜？",
+      "start": 149.61,
+      "end": 152.97
+    },
+    {
+      "speaker": "",
+      "en": "we'll eat Indian curries, but also Italian pasta dishes or Spanish dishes and then sometimes more traditional British roast dinner kind of thing.",
+      "zh": "我们经常吃印度咖喱，也吃意大利面食或西班牙菜，有时还会做比较传统的英式烤肉大餐之类的。",
+      "start": 154.95,
+      "end": 168.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 168.79,
+      "end": 169.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think, generally, we have the same at home.",
+      "zh": "我觉得我们家总体上也差不多。",
+      "start": 170.07,
+      "end": 173.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "Like, we eat a lot of food from different countries.",
+      "zh": "比如，我们吃很多来自不同国家的食物。",
+      "start": 173.79,
+      "end": 176.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I have to say I usually cook quite a lot of pasta and quite a lot of rice at home in general.",
+      "zh": "但不得不说，我平时在家通常做很多意面和很多米饭。",
+      "start": 176.61,
+      "end": 183.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "Just because they cook really quickly.",
+      "zh": "就因为它们做起来特别快。",
+      "start": 183.89,
+      "end": 186.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth.",
+      "zh": "那么 Beth。",
+      "start": 187.09,
+      "end": 187.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "You generally eat rice and pasta dishes.",
+      "zh": "你一般吃米饭和意面类的菜。",
+      "start": 188.15,
+      "end": 192.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "What does that mean?",
+      "zh": "这是什么意思？",
+      "start": 192.55,
+      "end": 193.15
+    },
+    {
+      "speaker": "",
+      "en": "?",
+      "zh": "“generally”？",
+      "start": 193.15,
+      "end": 194.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, we use generally and usually and normally for habits or things that we do a lot.",
+      "zh": "嗯，我们用 generally、usually 和 normally 来谈习惯，或者我们经常做的事。",
+      "start": 194.41,
+      "end": 202.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, if I generally cook pasta or rice, that means maybe five times out of the seven in a week, I would say.",
+      "zh": "比如，如果我一般做意面或米饭，我想大概就是一周七天里有五天这样。",
+      "start": 202.87,
+      "end": 212.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, so that’s most of the time.",
+      "zh": "好，也就是大多数时候。",
+      "start": 213.29,
+      "end": 214.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "If we use sometimes we mean that we'd do it less than generally.",
+      "zh": "如果我们用 sometimes，意思就是做这件事的频率比 generally 低。",
+      "start": 215.07,
+      "end": 220.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, sometimes might be two or three times a week.",
+      "zh": "是的，sometimes 可能指每周两三次。",
+      "start": 221.57,
+      "end": 225.31
+    },
+    {
+      "speaker": "Beth",
+      "en": "I guess it depends on what you're talking about.",
+      "zh": "我想这取决于你在说什么。",
+      "start": 225.83,
+      "end": 228.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "But for example, with me I sometimes cook fish.",
+      "zh": "但比如我有时会做鱼。",
+      "start": 228.41,
+      "end": 232.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "Like I said I have it maybe twice a week.",
+      "zh": "就像我说的，我大概每周吃两次。",
+      "start": 232.43,
+      "end": 234.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I would say that’s sometimes.",
+      "zh": "所以我会说那是 sometimes。",
+      "start": 234.97,
+      "end": 236.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Beth, you said you hate baked beans.",
+      "zh": "Beth，你说你讨厌茄汁焗豆。",
+      "start": 237.39,
+      "end": 241.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "So do you ever eat baked beans?",
+      "zh": "那你会吃茄汁焗豆吗？",
+      "start": 241.75,
+      "end": 244.59
+    },
+    {
+      "speaker": "",
+      "en": "No, I can't stand them.",
+      "zh": "不，我受不了它们。",
+      "start": 246.29,
+      "end": 248.59
+    },
+    {
+      "speaker": "",
+      "en": "So I never, ever have baked beans.",
+      "zh": "所以我从来、永远都不吃茄汁焗豆。",
+      "start": 248.73,
+      "end": 250.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, never is something that we don't do.",
+      "zh": "嗯，never 是指我们不做某件事。",
+      "start": 251.45,
+      "end": 254.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "We just don't ever do it.",
+      "zh": "就是完全不做。",
+      "start": 254.93,
+      "end": 257.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "I can’t believe you don't like baked beans.",
+      "zh": "我不敢相信你不喜欢茄汁焗豆。",
+      "start": 257.69,
+      "end": 265.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Beans on toast is a classic!",
+      "zh": "豆子配吐司可是经典啊！",
+      "start": 265.47,
+      "end": 267.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "It is.",
+      "zh": "确实是。",
+      "start": 267.61,
+      "end": 268.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "But, no.",
+      "zh": "但是，不行。",
+      "start": 268.39,
+      "end": 269.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "Not for me.",
+      "zh": "我可不要。",
+      "start": 269.29,
+      "end": 269.71
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's quickly recap the vocabulary we learnt during the conversation.",
+      "zh": "我们来快速回顾一下对话中学到的词汇吧。",
+      "start": 270.39,
+      "end": 274.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "We learnt often which means we do something a lot.",
+      "zh": "我们学了 often，意思是我们经常做某事。",
+      "start": 275.39,
+      "end": 278.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we learnt how often, which we use to ask someone how many times they do something.",
+      "zh": "我们还学了 how often，用来问别人做某事的次数。",
+      "start": 278.85,
+      "end": 284.77
+    },
+    {
+      "speaker": "",
+      "en": ", normally, and generally, which are all ways to talk about things we do a lot.",
+      "zh": "usually、normally 和 generally，都是谈论我们经常做的事的说法。",
+      "start": 286.71,
+      "end": 293.05
+    },
+    {
+      "speaker": "",
+      "en": ", which we can use to talk about things we do, but not always or often.",
+      "zh": "sometimes，我们可以用它来谈我们会做、但不是总是或经常做的事。",
+      "start": 294.31,
+      "end": 299.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "And never to talk about things we don't do like eat beans, Beth.",
+      "zh": "还有 never，用来谈我们不做的事，比如吃豆子，Beth。",
+      "start": 299.99,
+      "end": 305.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes, just like I never eat baked beans.",
+      "zh": "对，就像我从来不吃茄汁焗豆。",
+      "start": 305.39,
+      "end": 308.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "Ugh, horrible!",
+      "zh": "呃，太恶心了！",
+      "start": 308.79,
+      "end": 309.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for listening to Real Easy English.",
+      "zh": "感谢收听 Real Easy English。",
+      "start": 312.05,
+      "end": 315.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Visit our website for more activities and courses to help you with your English: bbclearningenglish.com.",
+      "zh": "访问我们的网站，获取更多活动和课程，帮助你学英语：bbclearningenglish.com。",
+      "start": 315.65,
+      "end": 321.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next week, we'll talk about our friends.",
+      "zh": "下周，我们会聊我们的朋友。",
+      "start": 324.11,
+      "end": 326.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then, goodbye.",
+      "zh": "到时见，再见。",
+      "start": 326.83,
+      "end": 327.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 328.43,
+      "end": 336.43
+    }
+  ],
+  "duration": 339.54
+}

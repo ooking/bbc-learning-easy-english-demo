@@ -1,0 +1,800 @@
+{
+  "id": "260508",
+  "pid": "p0nk2r0x",
+  "title": "Real Easy English: Talking about fruit",
+  "date": "2026-05-08",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260508_REE_fruit__download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0nk2r0x",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260508",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260508_REE_fruit_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260508_REE_fruit__transcript.pdf",
+  "vocab": [
+    {
+      "term": "sour",
+      "definition": "having a sharp or acidic taste",
+      "zh": "酸的"
+    },
+    {
+      "term": "ripe",
+      "definition": "ready to eat, usually juicy",
+      "zh": "成熟的（可以吃的）"
+    },
+    {
+      "term": "juicy",
+      "definition": "full of juice or liquid",
+      "zh": "多汁的"
+    },
+    {
+      "term": "dried fruit",
+      "definition": "fruit that has had most of its water removed, often by the sun, such as raisins or prunes",
+      "zh": "果干"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Becca",
+      "en": "Hello and welcome to Real Easy English, where we have easy conversations to help you with your listening skills and learn new vocabulary.",
+      "zh": "你好，欢迎来到 Real Easy English，在这里我们用简单的对话帮助你提高听力技能、学习新词汇。",
+      "start": 0.18,
+      "end": 9.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 9.82,
+      "end": 10.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 10.66,
+      "end": 11.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you'd like to see a video version of this podcast, you can find it on our website at bbclearningenglish.com.",
+      "zh": "如果你想看这个播客的视频版，你可以在我们的网站 bbclearningenglish.com 上找到它。",
+      "start": 11.62,
+      "end": 16.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "The video has subtitles, which can help you learn.",
+      "zh": "视频有字幕，可以帮助你学习。",
+      "start": 19.3,
+      "end": 22.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "Hi Neil.",
+      "zh": "嗨，Neil。",
+      "start": 29.04,
+      "end": 29.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "How are you doing today?",
+      "zh": "你今天怎么样？",
+      "start": 29.6,
+      "end": 30.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 30.52,
+      "end": 32.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "I feel great because I just ate a banana.",
+      "zh": "我感觉很棒，因为我刚吃了一根香蕉。",
+      "start": 32.52,
+      "end": 35.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yum!",
+      "zh": "好吃！",
+      "start": 36.4,
+      "end": 36.72
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I saw you.",
+      "zh": "是啊，我看到你了。",
+      "start": 36.92,
+      "end": 37.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "You started off your day quite healthily this morning.",
+      "zh": "你今天早上以相当健康的方式开始了你的一天。",
+      "start": 37.58,
+      "end": 41.18
+    },
+    {
+      "speaker": "Becca",
+      "en": "I also had a banana.",
+      "zh": "我也吃了一根香蕉。",
+      "start": 41.2,
+      "end": 42.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I saw you eating your banana, and I thought, I'm going to eat a banana.",
+      "zh": "是的，我看到你在吃你的香蕉，我想，我要吃一根香蕉。",
+      "start": 42.6,
+      "end": 46.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ah really?",
+      "zh": "啊，真的吗？",
+      "start": 46.94,
+      "end": 47.78
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, bananas are delicious.",
+      "zh": "是的，香蕉很好吃。",
+      "start": 48.32,
+      "end": 49.82
+    },
+    {
+      "speaker": "Becca",
+      "en": "And today we are actually talking about fruit.",
+      "zh": "我们今天实际上聊的是水果。",
+      "start": 50.66,
+      "end": 52.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "We are, yes, and I love eating fruit.",
+      "zh": "是的，我们是的，而且我喜欢吃水果。",
+      "start": 53.24,
+      "end": 56.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Me too.",
+      "zh": "我也是。",
+      "start": 56.36,
+      "end": 57.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "What kind of fruit do you like?",
+      "zh": "你喜欢什么种类的水果？",
+      "start": 57.78,
+      "end": 59.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ooh, besides bananas, I really love berries.",
+      "zh": "哦，除了香蕉，我真的很喜欢浆果。",
+      "start": 60.26,
+      "end": 64.5
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I like green apples and red grapes.",
+      "zh": "我喜欢青苹果和红葡萄。",
+      "start": 66.58,
+      "end": 72.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "I like lots of fruit.",
+      "zh": "我喜欢很多水果。",
+      "start": 72.36,
+      "end": 73.76
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 73.84,
+      "end": 74.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I really like fruit.",
+      "zh": "是啊，我真的很喜欢水果。",
+      "start": 74.96,
+      "end": 76.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "I try to eat fruit every day and, like you, I like apples but not just green ones.",
+      "zh": "我试着每天吃水果，而且像你一样，我喜欢苹果，但不只是青的。",
+      "start": 76.64,
+      "end": 84.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "The red ones – I like those too.",
+      "zh": "红的——我也喜欢那些。",
+      "start": 85.16,
+      "end": 86.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "And oranges.",
+      "zh": "还有橙子。",
+      "start": 87.32,
+      "end": 88.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I like frozen berries with my breakfast.",
+      "zh": "我喜欢早餐时吃冷冻浆果。",
+      "start": 88.32,
+      "end": 92.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, you mentioned oranges.",
+      "zh": "所以，你提到了橙子。",
+      "start": 93.42,
+      "end": 95.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oranges can be a little sweet, but they're actually more sour, aren't they?",
+      "zh": "橙子可以有点甜，但实际上它们更酸，对吧？",
+      "start": 95.66,
+      "end": 100.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 100.94,
+      "end": 101.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sour or sharp.",
+      "zh": "酸的，或者说 sharp。",
+      "start": 101.7,
+      "end": 102.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "Sharp, yeah.",
+      "zh": "sharp，是啊。",
+      "start": 103.2,
+      "end": 103.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 103.22,
+      "end": 103.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's the taste that you get from fruit like oranges, and more so with lemons or limes.",
+      "zh": "那就是你从橙子这类水果中尝到的味道，柠檬或青柠更是如此。",
+      "start": 104.04,
+      "end": 113.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "These are called citrus fruit.",
+      "zh": "这些被称为 citrus fruit。",
+      "start": 114.1,
+      "end": 116.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, citrus fruit.",
+      "zh": "是啊，柑橘类水果。",
+      "start": 116.12,
+      "end": 117.76
+    },
+    {
+      "speaker": "Becca",
+      "en": "They have more of a sour taste.",
+      "zh": "它们有更酸的味道。",
+      "start": 118.26,
+      "end": 119.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 120.18,
+      "end": 120.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you bite into a lemon, that's sour.",
+      "zh": "如果你咬一口柠檬，那是酸的。",
+      "start": 120.46,
+      "end": 124.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 124.42,
+      "end": 124.82
+    },
+    {
+      "speaker": "Becca",
+      "en": "The face that you make...",
+      "zh": "你做出的那个表情……",
+      "start": 124.88,
+      "end": 126.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 126.16,
+      "end": 126.56
+    },
+    {
+      "speaker": "Becca",
+      "en": "when you bite into something citrus, yeah.",
+      "zh": "当你咬某种柑橘类水果时，是啊。",
+      "start": 126.16,
+      "end": 128.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "Do you prefer sweet fruit or sour fruit?",
+      "zh": "你更喜欢甜的水果还是酸的水果？",
+      "start": 129.36,
+      "end": 132.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I like sweet fruit.",
+      "zh": "是啊，我喜欢甜的水果。",
+      "start": 132.62,
+      "end": 134.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "And probably I like fruit when it's ripe.",
+      "zh": "大概我喜欢水果 ripe 的时候。",
+      "start": 134.38,
+      "end": 138.78
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 138.78,
+      "end": 140.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "What does that mean – ripe?",
+      "zh": "那是什么意思——ripe？",
+      "start": 140.28,
+      "end": 141.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "It means that it's ready to eat.",
+      "zh": "它的意思是它可以吃了。",
+      "start": 141.04,
+      "end": 143.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's at its sweetest usually, probably quite juicy.",
+      "zh": "它通常是最甜的时候，大概相当多汁。",
+      "start": 144.4,
+      "end": 148.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "If fruit is juicy, it means juice comes from it.",
+      "zh": "如果水果 juicy，就意味着汁液从中流出。",
+      "start": 149.72,
+      "end": 153.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "And juice is a liquid – watery.",
+      "zh": "juice 是一种液体——水状的。",
+      "start": 153.04,
+      "end": 156.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's... If it's ripe, it's just before it goes bad or goes off.",
+      "zh": "而且它……如果它 ripe 了，它就刚好在变坏或变质之前。",
+      "start": 158.02,
+      "end": 163.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "Right, I see.",
+      "zh": "对，我明白了。",
+      "start": 163.94,
+      "end": 165.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, if we're thinking about bananas, for example, a green-coloured banana perhaps isn't ready to eat.",
+      "zh": "所以，如果我们以香蕉为例，一根绿色的香蕉也许还没准备好吃。",
+      "start": 165.12,
+      "end": 171.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's not ripe like a yellow banana.",
+      "zh": "它不像黄香蕉那样 ripe。",
+      "start": 172.12,
+      "end": 173.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, but a yellow one with, sort of, brown bits on it.",
+      "zh": "是啊，但一根带有点棕色斑点的黄香蕉。",
+      "start": 174.2,
+      "end": 177.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's a ripe banana.",
+      "zh": "那是一根 ripe 的香蕉。",
+      "start": 178.3,
+      "end": 179.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, they're a bit too sweet for me.",
+      "zh": "是啊，它们对我来说有点太甜了。",
+      "start": 179.7,
+      "end": 182.18
+    },
+    {
+      "speaker": "Becca",
+      "en": "I kind of like that middle... Yeah, I like yellow bananas.",
+      "zh": "我有点喜欢中间那种……是啊，我喜欢黄香蕉。",
+      "start": 182.38,
+      "end": 186.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about dried fruit?",
+      "zh": "那果干呢？",
+      "start": 187.48,
+      "end": 189.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you like dried fruit?",
+      "zh": "你喜欢果干吗？",
+      "start": 189.52,
+      "end": 190.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh, I'm glad you asked.",
+      "zh": "哦，我很高兴你问了。",
+      "start": 190.74,
+      "end": 192.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, I really like dried fruit.",
+      "zh": "是的，我真的很喜欢果干。",
+      "start": 192.16,
+      "end": 195.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I will often have raisins.",
+      "zh": "所以，我经常吃葡萄干。",
+      "start": 195.52,
+      "end": 199.34
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, raisins are dried grapes.",
+      "zh": "葡萄干是晒干的葡萄。",
+      "start": 199.7,
+      "end": 202.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "And dried means that it doesn't have any of that juice or liquid.",
+      "zh": "dried 意味着它没有任何汁液或液体。",
+      "start": 202.86,
+      "end": 206.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Becca, here is a really important and interesting question.",
+      "zh": "那么 Becca，这里有一个真的很重要、很有趣的问题。",
+      "start": 207.28,
+      "end": 211.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you could only eat one fruit for the rest of your life, which would you choose?",
+      "zh": "如果你余生只能吃一种水果，你会选择哪种？",
+      "start": 212.08,
+      "end": 217.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ooh, that is a very difficult question.",
+      "zh": "哦，那是一个非常难的问题。",
+      "start": 218.12,
+      "end": 220.52
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've talked a lot about the fruit that we love.",
+      "zh": "我们聊了很多我们喜欢的水果。",
+      "start": 220.52,
+      "end": 222.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "But probably bananas because I do eat them every day.",
+      "zh": "但大概是香蕉，因为我确实每天都吃它们。",
+      "start": 224.04,
+      "end": 228.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "It feels quite strange to not eat a banana every day for me.",
+      "zh": "对我来说，每天不吃香蕉感觉相当奇怪。",
+      "start": 228.9,
+      "end": 234.36
+    },
+    {
+      "speaker": "Becca",
+      "en": "And also I really enjoy banana bread and dried bananas.",
+      "zh": "而且我真的很喜欢香蕉面包和香蕉干。",
+      "start": 235.18,
+      "end": 239.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "I completely forgot about those.",
+      "zh": "我完全忘了那些。",
+      "start": 240.44,
+      "end": 241.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "They're really tasty.",
+      "zh": "它们真的很好吃。",
+      "start": 242.24,
+      "end": 243.0
+    },
+    {
+      "speaker": "Becca",
+      "en": "So yeah, there's lots of things you can do with bananas.",
+      "zh": "所以，是啊，你可以用香蕉做很多事情。",
+      "start": 243.96,
+      "end": 246.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "Probably those.",
+      "zh": "大概就是那些。",
+      "start": 246.94,
+      "end": 247.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 248.28,
+      "end": 248.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "What fruit would you choose?",
+      "zh": "你会选择什么水果？",
+      "start": 248.88,
+      "end": 250.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think maybe it sounds boring, but the apple is the perfect snack.",
+      "zh": "我想也许这听起来很无聊，但苹果是完美的零食。",
+      "start": 250.0,
+      "end": 255.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "You always feel good after an apple, and it makes a fantastic noise when you bite into an apple.",
+      "zh": "吃完苹果后你总是感觉很好，而且当你咬苹果时，它会发出极好的声音。",
+      "start": 256.2,
+      "end": 261.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "That noise is called a crunch.",
+      "zh": "那种声音被称为 crunch。",
+      "start": 261.72,
+      "end": 263.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's a very... it's a very nice sound.",
+      "zh": "而且它是一种非常……它是一种非常好听的声音。",
+      "start": 264.48,
+      "end": 266.56
+    },
+    {
+      "speaker": "Becca",
+      "en": "It is a nice sound.",
+      "zh": "它是一种好听的声音。",
+      "start": 266.6,
+      "end": 267.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "And so, we can describe apples as being crunchy.",
+      "zh": "所以，我们可以把苹果描述为 crunchy。",
+      "start": 267.88,
+      "end": 270.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's the adjective.",
+      "zh": "那是形容词。",
+      "start": 270.86,
+      "end": 271.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 271.68,
+      "end": 279.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 279.9,
+      "end": 280.34
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's time to recap the vocabulary that we've learned.",
+      "zh": "是时候回顾我们学到的词汇了。",
+      "start": 280.6,
+      "end": 283.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll start with sour.",
+      "zh": "我们从 sour 开始。",
+      "start": 283.7,
+      "end": 284.88
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that is the taste, for example, in lemon or in vinegar – it's not very sweet.",
+      "zh": "那是比如柠檬或醋中的味道——它不是很甜。",
+      "start": 284.88,
+      "end": 291.56
+    },
+    {
+      "speaker": "Becca",
+      "en": "Citrus fruits, for example, like grapefruit, oranges, limes – they are very sour.",
+      "zh": "柑橘类水果，比如葡萄柚、橙子、青柠——它们非常酸。",
+      "start": 291.86,
+      "end": 297.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "We used the word ripe.",
+      "zh": "我们用了 ripe 这个词。",
+      "start": 298.82,
+      "end": 300.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ripe describes fruit which is ready to eat.",
+      "zh": "ripe 描述的是可以吃的水果。",
+      "start": 300.72,
+      "end": 303.92
+    },
+    {
+      "speaker": "Becca",
+      "en": "We also had juicy, and that's an adjective to describe something that has juice or liquid.",
+      "zh": "我们还学了 juicy，它是一个形容词，描述有汁液或液体的东西。",
+      "start": 304.26,
+      "end": 310.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, for example, a juicy fruit like a strawberry – when you bite into it, juice will come out of it.",
+      "zh": "所以，比如，一种多汁的水果像草莓——当你咬它时，汁液会从中流出。",
+      "start": 310.2,
+      "end": 316.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard about dried fruit.",
+      "zh": "我们还听说了果干。",
+      "start": 318.2,
+      "end": 320.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Dried fruit has had all of the juice taken out of it, sometimes by the sun.",
+      "zh": "果干的所有汁液都被去除了，有时是被太阳晒干的。",
+      "start": 320.62,
+      "end": 326.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, for example, raisins are dried fruit.",
+      "zh": "所以，比如，葡萄干就是果干。",
+      "start": 327.1,
+      "end": 329.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's it for this week's episode of Real Easy English.",
+      "zh": "这周的 Real Easy English 就到这里。",
+      "start": 330.62,
+      "end": 334.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find a free worksheet on our website to test what you've learned from this episode.",
+      "zh": "你可以在我们的网站上找到一份免费的学习资料，检验你从这一集学到了什么。",
+      "start": 334.08,
+      "end": 338.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 338.96,
+      "end": 339.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we'll be back next week with another episode of Real Easy English.",
+      "zh": "我们下周会带着另一集 Real Easy English 回来。",
+      "start": 342.32,
+      "end": 345.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "Join us then.",
+      "zh": "那时加入我们吧。",
+      "start": 346.02,
+      "end": 346.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye for now.",
+      "zh": "先说再见啦。",
+      "start": 347.08,
+      "end": 347.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 347.48,
+      "end": 347.8
+    }
+  ],
+  "duration": 353.81
+}

@@ -1,0 +1,508 @@
+{
+  "id": "250829",
+  "pid": "p0lzqsls",
+  "title": "Real Easy English: Talking about meetings",
+  "date": "2025-08-29",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_meetings_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0lzqsls",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250829",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_meetings_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "brainstorm",
+      "definition": "gather together to discuss ideas speak up express your opinion using your voice",
+      "zh": "集思广益；头脑风暴"
+    },
+    {
+      "term": "in-person or face-fo-face (meeting)",
+      "definition": "a meeting where everyone is in the same physical place",
+      "zh": "线下会议；面对面会议"
+    },
+    {
+      "term": "remote (meeting)",
+      "definition": "a meeting that happens on a call, often a video call",
+      "zh": "远程会议"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们会用简单的英语进行真实对话，帮助你学习。",
+      "start": 3.24,
+      "end": 8.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 8.58,
+      "end": 9.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.46,
+      "end": 10.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can find a video of this podcast and a worksheet to help you learn on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到这个播客的视频和帮助你学习的学习单。",
+      "start": 11.16,
+      "end": 16.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi Beth, how are you today?",
+      "zh": "嗨，Beth，你今天怎么样？",
+      "start": 25.72,
+      "end": 27.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 27.4,
+      "end": 28.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "I am very busy.",
+      "zh": "我非常忙。",
+      "start": 28.74,
+      "end": 29.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have a lot of meetings.",
+      "zh": "我有很多会要开。",
+      "start": 29.9,
+      "end": 31.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 32.14,
+      "end": 32.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm OK, thank you, Beth, I don't have many meetings today.",
+      "zh": "我还不错，谢谢你，Beth，我今天没有很多会。",
+      "start": 32.82,
+      "end": 36.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But today we are talking about meetings, in particular work meetings where you talk to colleagues and discuss ideas or make decisions.",
+      "zh": "不过今天我们要聊的是会议，特别是工作会议，就是你和同事交谈、讨论想法或做决定的那种。",
+      "start": 36.7,
+      "end": 45.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's right.",
+      "zh": "没错。",
+      "start": 46.5,
+      "end": 47.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 47.2,
+      "end": 47.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Shall we get started?",
+      "zh": "我们开始吧？",
+      "start": 47.98,
+      "end": 48.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "好。",
+      "start": 49.66,
+      "end": 50.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Beth, you have a lot of meetings today.",
+      "zh": "那么，Beth，你今天有很多会。",
+      "start": 50.12,
+      "end": 52.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you generally have a lot of meetings at work?",
+      "zh": "你平时工作时开会多吗？",
+      "start": 52.88,
+      "end": 56.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It really depends on what I'm working on.",
+      "zh": "这真的要看我正在做什么。",
+      "start": 57.26,
+      "end": 61.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So if I have a project where I need to meet a lot of people, then I might have quite a few meetings.",
+      "zh": "比如，如果我有一个项目需要见很多人，那我可能就会开不少会。",
+      "start": 62.32,
+      "end": 71.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's why I'm busy now.",
+      "zh": "这就是我现在很忙的原因。",
+      "start": 72.3,
+      "end": 73.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But generally, we have a lot of, a few meetings together as a team.",
+      "zh": "不过一般来说，我们作为一个团队会一起开几次会。",
+      "start": 74.68,
+      "end": 81.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But I don't think we have loads of meetings.",
+      "zh": "但我觉得我们的会不算特别多。",
+      "start": 82.14,
+      "end": 85.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Compared to other jobs, I don't think we have many meetings.",
+      "zh": "和其他工作相比，我觉得我们的会不多。",
+      "start": 85.04,
+      "end": 88.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Most of our work is producing things and editing and writing.",
+      "zh": "我们的大部分工作是制作内容、编辑和写作。",
+      "start": 89.54,
+      "end": 95.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But you're right.",
+      "zh": "不过你说得对。",
+      "start": 96.18,
+      "end": 96.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When there are lots of big projects that we need to talk to other people on the project, we have more meetings.",
+      "zh": "当有很多大项目、需要和项目里的其他人沟通时，我们的会就会更多。",
+      "start": 96.76,
+      "end": 103.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But yeah, like you, it really depends.",
+      "zh": "但对，就像你一样，这真的要看情况。",
+      "start": 104.56,
+      "end": 106.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, when do you think meetings are useful?",
+      "zh": "那么，你觉得会议什么时候有用？",
+      "start": 107.16,
+      "end": 109.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think when you need to brainstorm.",
+      "zh": "我觉得是需要集思广益的时候。",
+      "start": 110.9,
+      "end": 116.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, brainstorm is when you have lots of new ideas and you need to talk about them together.",
+      "zh": "集思广益就是你有很多新想法，需要一起讨论它们。",
+      "start": 117.32,
+      "end": 123.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think then meetings are really useful because you hear lots of new ideas, and when you're in a room with other people, if, for example, I have an idea and you say, that's good, and we can also do this and we can all work together, and I think those kind of meetings are really useful.",
+      "zh": "我觉得那时会议真的很有用，因为你能听到很多新想法，而且当你和其他人在一个房间里时，比如我有一个想法，你说这个不错，我们还可以这样做，我们都可以一起努力，我觉得这类会议真的很有用。",
+      "start": 123.82,
+      "end": 145.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I think that way of doing it is also more efficient.",
+      "zh": "对，我觉得那样做也更有效率。",
+      "start": 146.76,
+      "end": 151.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So sometimes it's better to just have one hour, come up with ideas and decide on the ideas.",
+      "zh": "所以有时候，最好就花一个小时，想出想法，再把想法定下来。",
+      "start": 151.62,
+      "end": 158.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, definitely.",
+      "zh": "对，肯定是这样。",
+      "start": 158.57,
+      "end": 159.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you tend to speak up in meetings?",
+      "zh": "你在会上通常会发言吗？",
+      "start": 160.89,
+      "end": 164.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, that means do you ask questions and feel confident to speak?",
+      "zh": "也就是说，你会提问，并且有信心开口说话吗？",
+      "start": 165.05,
+      "end": 169.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think, if the meeting has lots of people, I find it a bit more stressful to speak up because I get a bit nervous to speak in front of lots of people.",
+      "zh": "我觉得，如果会上人很多，发言会让我有点压力，因为在很多人面前说话我会有点紧张。",
+      "start": 170.75,
+      "end": 183.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But if it's a meeting with just our team, for example, you guys I like and trust.",
+      "zh": "但如果只是我们团队的会，比如你们这些我喜欢又信任的人。",
+      "start": 184.21,
+      "end": 191.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I, I don't mind speaking up that much.",
+      "zh": "我就不太介意发言了。",
+      "start": 193.25,
+      "end": 195.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "And sometimes we have meetings in person.",
+      "zh": "有时候我们线下开会。",
+      "start": 196.51,
+      "end": 200.31
+    },
+    {
+      "speaker": "Beth",
+      "en": "Sometimes you have meetings on a call.",
+      "zh": "有时候你通过通话开会。",
+      "start": 200.95,
+      "end": 203.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "So a video call.",
+      "zh": "也就是视频通话。",
+      "start": 203.43,
+      "end": 204.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you prefer meeting in person or having calls?",
+      "zh": "你更喜欢线下见面，还是通话？",
+      "start": 205.03,
+      "end": 209.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think I prefer meetings in person because you can, you can kind of see the facial expressions and body language more easily, I think.",
+      "zh": "我觉得我更喜欢线下开会，因为我觉得那样更容易看到对方的面部表情和肢体语言。",
+      "start": 210.51,
+      "end": 221.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And it's easier to know when a person wants to speak, these kinds of things.",
+      "zh": "而且也更容易知道一个人什么时候想说话，诸如此类。",
+      "start": 221.67,
+      "end": 228.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 228.93,
+      "end": 229.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "No, I agree with what you're saying.",
+      "zh": "不，我同意你说的。",
+      "start": 229.29,
+      "end": 231.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "A lot of the meetings that I have had recently have been with people in different time zones in different countries.",
+      "zh": "我最近开的很多会，都是和不同国家、不同时区的人开的。",
+      "start": 232.11,
+      "end": 239.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "So definitely then a call is better because it's the, the best way to speak without having to go to different countries.",
+      "zh": "所以那时肯定是通话更好，因为这是不用去不同国家就能交谈的最好方式。",
+      "start": 241.07,
+      "end": 252.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I agree, I think it's nice to be able to see body language better in a face-to-face meeting.",
+      "zh": "但我同意，我觉得在线下面对面开会时，能更好地看到肢体语言，这很好。",
+      "start": 253.25,
+      "end": 262.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "But meetings on calls now are so normal that there's not loads of difference.",
+      "zh": "不过现在通话开会已经很平常了，所以差别也不大。",
+      "start": 263.55,
+      "end": 269.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It is also really nice to be able to take calls in your own house.",
+      "zh": "能在自己家里接通话也真的很不错。",
+      "start": 270.35,
+      "end": 275.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, working from home can be really nice because you can have your snacks and drinks nearby.",
+      "zh": "所以，在家办公可以真的很舒服，因为你可以把零食和饮料放在手边。",
+      "start": 275.85,
+      "end": 282.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So yeah, they both have their pros and cons.",
+      "zh": "所以对，两者各有利弊。",
+      "start": 282.73,
+      "end": 285.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "的确如此。",
+      "start": 285.79,
+      "end": 286.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, let's recap the language we heard during the conversation, starting with brainstorm, which is when you get together with a group of people to come up with ideas.",
+      "zh": "好的，让我们回顾一下对话中听到的语言，先从 brainstorm 开始，它指的是你和一群人聚在一起想出想法。",
+      "start": 294.0,
+      "end": 303.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you speak up in a meeting, you express your opinion using your voice.",
+      "zh": "如果你在会上 speak up，你就是用自己的声音表达观点。",
+      "start": 304.92,
+      "end": 310.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In an in-person meeting, everyone is in the same physical place.",
+      "zh": "在 in-person 会议中，每个人都在同一个实际地点。",
+      "start": 311.32,
+      "end": 316.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We can also call this a face-to-face meeting.",
+      "zh": "我们也可以称之为 face-to-face 会议。",
+      "start": 316.3,
+      "end": 319.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we also talked about having a call.",
+      "zh": "我们还谈到了打电话开会。",
+      "start": 319.78,
+      "end": 322.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "This could be a phone call or a video call.",
+      "zh": "这可以是电话通话，也可以是视频通话。",
+      "start": 323.0,
+      "end": 326.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we can also describe this as a remote meeting.",
+      "zh": "我们也可以把它称为 remote 会议（远程会议）。",
+      "start": 326.28,
+      "end": 329.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 330.48,
+      "end": 333.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why not test what you've learned using the worksheet on our website, bbclearningenglish.com.",
+      "zh": "何不用我们网站 bbclearningenglish.com 上的学习单来测试一下你学到的东西呢？",
+      "start": 333.72,
+      "end": 337.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we'll be back next week with another conversation in easy English.",
+      "zh": "我们下周会带着另一段简单英语对话回来。",
+      "start": 339.42,
+      "end": 343.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 344.26,
+      "end": 344.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 344.96,
+      "end": 345.24
+    }
+  ],
+  "duration": 350.96
+}

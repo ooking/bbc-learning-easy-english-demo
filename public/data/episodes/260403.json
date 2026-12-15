@@ -1,0 +1,635 @@
+{
+  "id": "260403",
+  "pid": "p0nb7vmn",
+  "title": "Real Easy English: Talking about books",
+  "date": "2026-04-03",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260403_REE_books_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0nb7vmn",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260403",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260403_REE_books_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260403_REE_books_transcript.pdf",
+  "vocab": [
+    {
+      "term": "fiction",
+      "definition": "type of writing where the story is imagined",
+      "zh": "虚构作品；小说类"
+    },
+    {
+      "term": "non-fiction",
+      "definition": "type of writing where the story is true",
+      "zh": "非虚构作品"
+    },
+    {
+      "term": "novel",
+      "definition": "fictional story of substantial length",
+      "zh": "长篇小说"
+    },
+    {
+      "term": "biography",
+      "definition": "type of non-fiction book about a person's life",
+      "zh": "传记"
+    },
+    {
+      "term": "autobiography",
+      "definition": "type of non-fiction book where someone writes about their own life",
+      "zh": "自传"
+    },
+    {
+      "term": "poem",
+      "definition": "type of writing where words are arranged carefully, often in lines and verses, and chosen for their rhythm, sound and imagery as well as their meaning",
+      "zh": "诗；诗歌"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome back to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎回到 Real Easy English。在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 0.0,
+      "end": 8.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.42,
+      "end": 8.82
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 8.94,
+      "end": 9.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find a video version with subtitles of this podcast on our website bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到这个播客带字幕的视频版。",
+      "start": 9.92,
+      "end": 14.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Becca.",
+      "zh": "你好，Becca。",
+      "start": 21.81,
+      "end": 22.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 22.85,
+      "end": 23.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I'm well, thank you Neil.",
+      "zh": "嗯，我很好，谢谢你，Neil。",
+      "start": 23.47,
+      "end": 24.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about yourself?",
+      "zh": "你呢？",
+      "start": 25.01,
+      "end": 25.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very good.",
+      "zh": "我非常好。",
+      "start": 26.05,
+      "end": 27.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm excited because we're talking about books and reading today, and I really love reading.",
+      "zh": "我很兴奋，因为我们今天要聊书和阅读，而且我真的很喜欢读书。",
+      "start": 27.53,
+      "end": 35.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 35.83,
+      "end": 36.67
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I like reading as well.",
+      "zh": "嗯，我也喜欢读书。",
+      "start": 37.05,
+      "end": 39.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do like reading.",
+      "zh": "我确实喜欢读书。",
+      "start": 39.51,
+      "end": 40.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "How often do you read, though?",
+      "zh": "不过，你多久读一次书？",
+      "start": 40.53,
+      "end": 42.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I read every day, but different types of things.",
+      "zh": "嗯，我每天都读，不过读的是各种不同类型的东西。",
+      "start": 43.33,
+      "end": 48.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I do... I sit down and read for the longest period of time and the most serious kind of book when I'm travelling to and from work.",
+      "zh": "所以，我会……我在上下班通勤的时候坐下来读书，那是我读书时间最长、读的书也最严肃的时候。",
+      "start": 49.33,
+      "end": 59.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 59.93,
+      "end": 60.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 60.61,
+      "end": 61.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 61.21,
+      "end": 62.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "And when I'm at home, I read stuff that's not so difficult, because usually at home I just fall asleep if I read.",
+      "zh": "而我在家的时候，读的东西就没那么难，因为在家读书我通常会睡着。",
+      "start": 62.87,
+      "end": 73.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 73.37,
+      "end": 73.77
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I see a lot of people reading on the tube and I wish I could be that kind of person, but for me, I only read when I'm in a relaxed environment.",
+      "zh": "我看到很多人在地铁里读书，我真希望我也能成为那样的人，但对我来说，我只在放松的环境里才读书。",
+      "start": 74.21,
+      "end": 87.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, like, sometimes I'll go to the park in summer or take a book to the beach.",
+      "zh": "比如，有时候夏天我会去公园，或者带本书去海滩。",
+      "start": 88.83,
+      "end": 93.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I do like reading, but I don't read as often as I feel like I should.",
+      "zh": "所以，我确实喜欢读书，但我读得没有我觉得自己应该读的那么频繁。",
+      "start": 93.93,
+      "end": 99.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Becca, what kind of books do you like to read?",
+      "zh": "那么，Becca，你喜欢读什么样的书？",
+      "start": 99.51,
+      "end": 103.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "I like short books.",
+      "zh": "我喜欢短一点的书。",
+      "start": 103.13,
+      "end": 106.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "I sometimes feel a bit stressed when I see a long, thick book.",
+      "zh": "有时候看到一本又长又厚的书，我会有点压力。",
+      "start": 106.77,
+      "end": 114.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "A lot of the books that I have on my shelf at home are poems.",
+      "zh": "我家里书架上的很多书都是诗集。",
+      "start": 116.35,
+      "end": 123.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "Poetry is a form of literature that... It's usually quite emotional and a lot shorter than a short story or, like, a novel, for example.",
+      "zh": "诗歌是一种文学形式……它通常情感很丰富，而且比短篇小说或者长篇小说之类的要短得多。",
+      "start": 124.57,
+      "end": 137.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, poems – they also sometimes have a lovely kind of sound quality to them, if you read them loud.",
+      "zh": "对，诗歌——如果你大声读出来，它们有时候还会有一种很好听的声音质感。",
+      "start": 139.55,
+      "end": 150.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, some of the words might rhyme, and they use a lot of metaphor.",
+      "zh": "有些词可能会押韵，而且诗歌里会用很多比喻。",
+      "start": 150.61,
+      "end": 155.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I really enjoy short stories or books that have lots of poems in them.",
+      "zh": "所以，我真的很喜欢短篇小说，或者那种收录了很多诗歌的书。",
+      "start": 155.25,
+      "end": 163.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about yourself, Neil?",
+      "zh": "你呢，Neil？",
+      "start": 163.47,
+      "end": 164.23
+    },
+    {
+      "speaker": "Becca",
+      "en": "What stories or what books do you enjoy?",
+      "zh": "你喜欢什么样的故事或什么样的书？",
+      "start": 164.81,
+      "end": 167.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like fiction.",
+      "zh": "我喜欢小说，也就是虚构作品。",
+      "start": 168.01,
+      "end": 169.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, fiction is when the story is not true.",
+      "zh": "虚构作品就是故事不是真实的。",
+      "start": 169.19,
+      "end": 173.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's made up by the writer.",
+      "zh": "它是作者编出来的。",
+      "start": 173.55,
+      "end": 175.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I like novels.",
+      "zh": "我喜欢长篇小说。",
+      "start": 176.65,
+      "end": 177.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "And novels are fiction books.",
+      "zh": "长篇小说是虚构类的书。",
+      "start": 177.61,
+      "end": 181.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's just one quite long story.",
+      "zh": "它就是一个比较长的故事。",
+      "start": 181.61,
+      "end": 184.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, you know, probably more than 100 or 150 pages.",
+      "zh": "所以，你知道，大概超过 100 页或 150 页。",
+      "start": 184.97,
+      "end": 190.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Otherwise, it's a short story.",
+      "zh": "不然的话，那就是短篇小说了。",
+      "start": 191.49,
+      "end": 193.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "Short stories are...",
+      "zh": "短篇小说是……",
+      "start": 193.79,
+      "end": 195.39
+    },
+    {
+      "speaker": "",
+      "en": "shorter!",
+      "zh": "更短的！",
+      "start": 195.39,
+      "end": 195.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 196.13,
+      "end": 196.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "Have you ever read a non-fiction book?",
+      "zh": "你读过非虚构类的书吗？",
+      "start": 197.99,
+      "end": 201.27
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, maybe, something that's based on, like, a real event or like a biography from someone's perspective that you really enjoyed?",
+      "zh": "比如，基于真实事件的东西，或者从某个人视角写的传记，你特别喜欢的那种？",
+      "start": 201.79,
+      "end": 210.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I like reading biographies as well.",
+      "zh": "嗯，我也喜欢读传记。",
+      "start": 210.85,
+      "end": 215.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, a biography is somebody's life story.",
+      "zh": "传记就是某个人的人生故事。",
+      "start": 215.55,
+      "end": 218.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like biographies of musicians and people like that.",
+      "zh": "我喜欢音乐家之类人物的传记。",
+      "start": 218.35,
+      "end": 223.65
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I know you play guitar, so music seems to be quite a hobby that you enjoy.",
+      "zh": "对，我知道你弹吉他，所以音乐好像是你很喜欢的一个爱好。",
+      "start": 224.03,
+      "end": 228.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 229.45,
+      "end": 229.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 229.75,
+      "end": 231.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, definitely.",
+      "zh": "对，确实是。",
+      "start": 231.61,
+      "end": 232.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I like reading about the lives of people who've worked in music.",
+      "zh": "我喜欢读那些从事音乐工作的人的人生经历。",
+      "start": 231.61,
+      "end": 236.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 236.41,
+      "end": 237.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you like non-fiction?",
+      "zh": "你喜欢非虚构作品吗？",
+      "start": 237.93,
+      "end": 238.95
+    },
+    {
+      "speaker": "Becca",
+      "en": "I prefer to watch non-fiction.",
+      "zh": "我更喜欢看非虚构作品。",
+      "start": 240.41,
+      "end": 244.55
+    },
+    {
+      "speaker": "Becca",
+      "en": "I prefer to watch documentaries.",
+      "zh": "我更喜欢看纪录片。",
+      "start": 244.67,
+      "end": 246.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "I haven't read many non-fiction books.",
+      "zh": "我没读过多少非虚构类的书。",
+      "start": 248.11,
+      "end": 251.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you have a favourite author?",
+      "zh": "你有最喜欢的作者吗？",
+      "start": 251.83,
+      "end": 253.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "Author – an author is a person who writes books.",
+      "zh": "作者——作者就是写书的人。",
+      "start": 254.67,
+      "end": 257.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "Mmm yeah.",
+      "zh": "嗯，有。",
+      "start": 258.69,
+      "end": 259.01
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, actually a lot of my favourite authors – some of them have written novels.",
+      "zh": "其实我最喜欢的很多作者——他们中有一些人写过长篇小说。",
+      "start": 259.93,
+      "end": 266.87
+    },
+    {
+      "speaker": "Becca",
+      "en": "I prefer poets, so authors that have written poems.",
+      "zh": "我更喜欢诗人，也就是写诗的作者。",
+      "start": 266.87,
+      "end": 271.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I prefer them because they're quite moving and usually quite short as well.",
+      "zh": "我更喜欢他们，是因为他们的作品很打动人，而且通常也比较短。",
+      "start": 273.25,
+      "end": 280.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I find that the authors that I enjoy the most write short things, like poems or short stories.",
+      "zh": "所以我发现，我最喜欢的作者写的都是短的东西，比如诗歌或短篇小说。",
+      "start": 281.25,
+      "end": 287.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 287.27,
+      "end": 294.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap some of the vocabulary we've heard in this podcast, starting with fiction.",
+      "zh": "我们来回顾一下这个播客里学到的一些词汇，先从 fiction 开始。",
+      "start": 294.32,
+      "end": 301.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Fiction is a type of writing where the story is not true – it's made up.",
+      "zh": "Fiction 是一种写作类型，故事不是真实的——是编出来的。",
+      "start": 301.0,
+      "end": 306.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "And the opposite is non-fiction.",
+      "zh": "它的反义词是 non-fiction。",
+      "start": 307.18,
+      "end": 309.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Non-fiction is a true story.",
+      "zh": "Non-fiction 是真实的故事。",
+      "start": 309.34,
+      "end": 311.38
+    },
+    {
+      "speaker": "Becca",
+      "en": "And our next word – novel.",
+      "zh": "我们的下一个词——novel。",
+      "start": 311.9,
+      "end": 313.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "A novel is a fiction, and it's usually a longer story.",
+      "zh": "长篇小说是虚构作品，通常是一个比较长的故事。",
+      "start": 314.3,
+      "end": 318.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard the word biography.",
+      "zh": "我们还学到了 biography 这个词。",
+      "start": 318.82,
+      "end": 320.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "A biography is a type of book about a person's life, and if that person wrote the story of their own life, it's called an autobio graphy.",
+      "zh": "传记是一种讲述某个人生平的书，如果那个人写的是自己的人生故事，就叫自传。",
+      "start": 321.6,
+      "end": 331.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "We also mentioned poems.",
+      "zh": "我们还提到了诗歌。",
+      "start": 333.62,
+      "end": 335.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Now, poems are a shorter piece of writing, even shorter than a short story or a novel.",
+      "zh": "诗歌是一种比较短的写作形式，甚至比短篇小说或长篇小说还要短。",
+      "start": 335.8,
+      "end": 341.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "And the sounds of the words and the ideas are very important in poetry.",
+      "zh": "在诗歌里，词语的声音和所表达的想法都非常重要。",
+      "start": 342.42,
+      "end": 347.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English, but don't forget to go to our website.",
+      "zh": "这一集的 Real Easy English 就到这里了，不过别忘了去我们的网站看看。",
+      "start": 348.08,
+      "end": 353.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's bbclearningenglish.com, where you can find a free worksheet.",
+      "zh": "就是 bbclearningenglish.com，在那里你可以找到免费的练习题。",
+      "start": 353.1,
+      "end": 357.88
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一场简单英语对话回来。",
+      "start": 358.48,
+      "end": 362.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "Goodbye for now!",
+      "zh": "暂时再见啦！",
+      "start": 362.62,
+      "end": 363.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 363.46,
+      "end": 363.66
+    }
+  ],
+  "duration": 369.48
+}

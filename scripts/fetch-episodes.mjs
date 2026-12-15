@@ -90,16 +90,23 @@ function parseLearningPage(html) {
   const vocab = [];
   const vocabBlock = html.match(/<h3>Vocabulary<\/h3>([\s\S]*?)(?:<p><a href="https:\/\/www\.bbc\.co\.uk\/send|<h3>)/)?.[1];
   if (vocabBlock) {
-    for (const p of vocabBlock.matchAll(/<p>([\s\S]*?)<\/p>/g)) {
-      const lines = decode(p[1].replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, ''))
+    const paras = [...vocabBlock.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => m[1]);
+    for (let i = 0; i < paras.length; i++) {
+      const lines = decode(paras[i].replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, ''))
         .split('\n').map((x) => x.trim()).filter(Boolean);
-      if (lines.length >= 2) vocab.push({ term: lines[0], definition: lines.slice(1).join(' ') });
+      if (lines.length >= 2) {
+        vocab.push({ term: lines[0], definition: lines.slice(1).join(' ') });
+      } else if (lines.length === 1 && /^<strong>/.test(paras[i].trim()) && paras[i + 1]) {
+        // Older format: <p><strong>term</strong></p><p>definition</p>
+        const def = stripTags(paras[i + 1]);
+        if (def) { vocab.push({ term: lines[0], definition: def }); i++; }
+      }
     }
   }
 
   const sentences = [];
-  const block = html.match(/<h3>Transcript<\/h3>([\s\S]*?)(?:<h3>|<\/div>)/)?.[1] ?? '';
-  const turns = block.split(/<strong>([A-Z][a-z]+)<\/strong>\s*<br\s*\/?>/);
+  const block = html.match(/<h3>(?:<strong>)?Transcript(?:<\/strong>)?<\/h3>([\s\S]*?)(?:<h3>|<\/div>)/)?.[1] ?? '';
+  const turns = block.split(/<strong>([A-Z][a-z]+)(?:<br\s*\/?>)?<\/strong>\s*(?:<br\s*\/?>)?/);
   for (let i = 1; i + 1 < turns.length; i += 2) {
     const speaker = turns[i];
     let text = stripTags(turns[i + 1].replace(/<br\s*\/?>/g, ' '));
@@ -123,9 +130,16 @@ async function main() {
     const link = pick(item, 'link').replace('http://', 'https://');
     const pid = link.match(/programmes\/([a-z0-9]+)/)?.[1] ?? title;
     const descriptionHtml = pick(item, 'description');
-    const learnUrl = descriptionHtml.match(
+    let learnUrl = descriptionHtml.match(
       /https:\/\/www\.bbc\.co\.uk\/learningenglish\/english\/features\/[a-z-]+\/\d+/,
     )?.[0] ?? null;
+    const date = new Date(pick(item, 'pubDate')).toISOString().slice(0, 10);
+    if (!learnUrl && /real easy english/i.test(title)) {
+      // Older episodes: RSS omits the link, but the transcript page lives
+      // at the episode's YYMMDD date code.
+      const code = date.slice(2).replaceAll('-', '');
+      learnUrl = `https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/${code}`;
+    }
     const enclosure = item.match(/<enclosure[^>]*url="([^"]+)"/)?.[1] ?? '';
     const duration = Number(pick(item, 'itunes:duration')) || null;
     const image = null; // RSS only carries the programme cover, see catalog.cover
@@ -133,7 +147,7 @@ async function main() {
       id: learnUrl ? learnUrl.split('/').pop() : pid,
       pid,
       title,
-      date: new Date(pick(item, 'pubDate')).toISOString().slice(0, 10),
+      date,
       duration,
       description: stripTags(descriptionHtml.split(/<p>Get the video|<p>Find the video|<p>VIDEO/)[0]),
       audioUrl: decode(enclosure).replace('http://', 'https://').replace('/proto/http/', '/proto/https/'),
@@ -142,6 +156,18 @@ async function main() {
       image,
       status: 'catalog', // catalog | skeleton | ready
     });
+  }
+
+  // BBC occasionally puts the previous episode's link in the RSS
+  // description; the real transcript page is at the YYMMDD date code.
+  const idCount = {};
+  for (const ep of episodes) idCount[ep.id] = (idCount[ep.id] ?? 0) + 1;
+  for (const ep of episodes) {
+    const code = ep.date.slice(2).replaceAll('-', '');
+    if (idCount[ep.id] > 1 && ep.id !== code) {
+      ep.id = code;
+      ep.learnUrl = `https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/${code}`;
+    }
   }
 
   // Preserve status of episodes already processed locally.
@@ -173,30 +199,34 @@ async function main() {
   if (!withTranscripts && !onlyId) return;
 
   let made = 0;
-  for (const ep of episodes) {
-    if (!ep.learnUrl || ep.status === 'ready') continue;
-    if (onlyId && ep.id !== onlyId) continue;
-    const file = join(ROOT, 'public/data/episodes', `${ep.id}.json`);
-    if (await exists(file)) continue;
-    try {
-      const html = await fetchText(ep.learnUrl);
-      const parsed = parseLearningPage(html);
-      if (!parsed.sentences.length) { console.warn(`no transcript: ${ep.id} ${ep.title}`); continue; }
-      await writeFile(file, JSON.stringify({
-        id: ep.id, pid: ep.pid, title: ep.title, date: ep.date,
-        status: 'skeleton',
-        audioUrl: parsed.mp3 ?? ep.audioUrl,
-        bbcUrl: ep.bbcUrl, learnUrl: ep.learnUrl,
-        worksheet: parsed.worksheet, transcriptPdf: parsed.transcriptPdf,
-        vocab: parsed.vocab, sentences: parsed.sentences,
-      }, null, 2) + '\n');
-      made++;
-      console.log(`skeleton: ${ep.id} ${ep.title} (${parsed.sentences.length} sentences)`);
-    } catch (err) {
-      console.warn(`skip ${ep.id}: ${err.message}`);
+  const queue = episodes.filter(
+    (ep) => ep.learnUrl && ep.status !== 'ready' && (!onlyId || ep.id === onlyId));
+  async function worker() {
+    while (queue.length) {
+      const ep = queue.shift();
+      const file = join(ROOT, 'public/data/episodes', `${ep.id}.json`);
+      if (await exists(file)) continue;
+      try {
+        const html = await fetchText(ep.learnUrl);
+        const parsed = parseLearningPage(html);
+        if (!parsed.sentences.length) { console.warn(`no transcript: ${ep.id} ${ep.title}`); continue; }
+        await writeFile(file, JSON.stringify({
+          id: ep.id, pid: ep.pid, title: ep.title, date: ep.date,
+          status: 'skeleton',
+          audioUrl: parsed.mp3 ?? ep.audioUrl,
+          bbcUrl: ep.bbcUrl, learnUrl: ep.learnUrl,
+          worksheet: parsed.worksheet, transcriptPdf: parsed.transcriptPdf,
+          vocab: parsed.vocab, sentences: parsed.sentences,
+        }, null, 2) + '\n');
+        made++;
+        console.log(`skeleton: ${ep.id} ${ep.title} (${parsed.sentences.length} sentences)`);
+      } catch (err) {
+        console.warn(`skip ${ep.id}: ${err.message}`);
+      }
+      await new Promise((r) => setTimeout(r, 250)); // be polite to BBC
     }
-    await new Promise((r) => setTimeout(r, 800)); // be polite to BBC
   }
+  await Promise.all(Array.from({ length: 6 }, worker));
   console.log(`transcripts: ${made} new skeletons`);
 }
 

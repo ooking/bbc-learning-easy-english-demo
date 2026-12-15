@@ -1,0 +1,660 @@
+{
+  "id": "250620",
+  "pid": "p0lkg0c0",
+  "title": "Real Easy English: Talking about worries",
+  "date": "2025-06-20",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_worries_download_.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0lkg0c0",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250620",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_worries_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "worry",
+      "definition": "a problem that makes you feel upset or scared",
+      "zh": "烦恼；担心的事"
+    },
+    {
+      "term": "worried",
+      "definition": "the feeling of being scared or nervous about something",
+      "zh": "担心的；焦虑的"
+    },
+    {
+      "term": "chilled",
+      "definition": "relaxed and calm",
+      "zh": "淡定的；放松的"
+    },
+    {
+      "term": "take your mind off (something)",
+      "definition": "do something to make you stop thinking about your worries",
+      "zh": "不再想（某事）；分散注意力"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎来到 Real Easy English。",
+      "start": 0.0,
+      "end": 2.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 2.92,
+      "end": 8.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.38,
+      "end": 8.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 8.98,
+      "end": 9.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Remember, you can watch a video version of this podcast on our website, bbclearningenglish.com.",
+      "zh": "记得，你可以在我们的网站 bbclearningenglish.com 上看这个播客的视频版。",
+      "start": 10.04,
+      "end": 13.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you today, Georgie?",
+      "zh": "Georgie，你今天怎么样？",
+      "start": 21.84,
+      "end": 22.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you, today, Neil.",
+      "zh": "Neil，我今天很好，谢谢你。",
+      "start": 23.24,
+      "end": 25.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 25.44,
+      "end": 26.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm OK.",
+      "zh": "我还行。",
+      "start": 26.46,
+      "end": 26.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've got one or two little worries.",
+      "zh": "我有一两件小烦心事。",
+      "start": 27.32,
+      "end": 28.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you?",
+      "zh": "是吗？",
+      "start": 29.5,
+      "end": 30.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, that's interesting because we are talking about worries today in this podcast.",
+      "zh": "嗯，这很有意思，因为我们今天这个播客聊的就是烦恼。",
+      "start": 30.4,
+      "end": 34.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Worries are problems that make you feel upset or scared.",
+      "zh": "烦恼就是那些让你感到难过或害怕的问题。",
+      "start": 34.44,
+      "end": 38.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So shall we start the conversation?",
+      "zh": "那我们开始聊吧？",
+      "start": 39.0,
+      "end": 40.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's do it.",
+      "zh": "好，开始吧。",
+      "start": 40.5,
+      "end": 42.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, you said you've got a couple of little worries.",
+      "zh": "Neil，你说你有几件小烦心事。",
+      "start": 42.48,
+      "end": 45.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you want to share them?",
+      "zh": "想说说吗？",
+      "start": 45.56,
+      "end": 46.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "好啊。",
+      "start": 46.94,
+      "end": 47.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think, I think when you have kids, you're kind of slightly worried all the time.",
+      "zh": "我觉得，有了孩子之后，你好像总是会有点担心。",
+      "start": 48.42,
+      "end": 53.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "And yesterday, my son got hurt playing cricket.",
+      "zh": "昨天我儿子打板球时受伤了。",
+      "start": 54.48,
+      "end": 57.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "And so this morning, I just wanted to make sure he was feeling OK before he went to school.",
+      "zh": "所以今天早上，我想在他上学前确认一下他没事。",
+      "start": 58.68,
+      "end": 64.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And how was he this morning?",
+      "zh": "他今天早上怎么样？",
+      "start": 64.92,
+      "end": 65.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "He seemed OK.",
+      "zh": "看起来没事。",
+      "start": 66.16,
+      "end": 66.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, he seemed a bit bruised.",
+      "zh": "嗯，看起来有点淤青。",
+      "start": 67.44,
+      "end": 68.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, no.",
+      "zh": "哦，不。",
+      "start": 68.88,
+      "end": 69.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "An injury to the knee or something?",
+      "zh": "膝盖之类的地方受伤了吗？",
+      "start": 69.62,
+      "end": 71.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Shoulder.",
+      "zh": "肩膀。",
+      "start": 71.52,
+      "end": 72.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ouch.",
+      "zh": "哎哟。",
+      "start": 72.08,
+      "end": 72.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "And arm.",
+      "zh": "还有手臂。",
+      "start": 72.52,
+      "end": 73.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Gosh.",
+      "zh": "天哪。",
+      "start": 73.34,
+      "end": 73.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 74.22,
+      "end": 74.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And do you... Are you someone that worries a lot?",
+      "zh": "你……你是个经常担心的人吗？",
+      "start": 74.8,
+      "end": 77.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, not really.",
+      "zh": "不，不太是。",
+      "start": 78.18,
+      "end": 79.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sometimes, but I think there's lots of stuff that you can worry about.",
+      "zh": "有时候会，但我觉得可以担心的事太多了。",
+      "start": 81.2,
+      "end": 85.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "And if you, if you worry about all of it, it can really affect you badly.",
+      "zh": "如果你什么都担心，真的会对你造成很不好的影响。",
+      "start": 85.96,
+      "end": 92.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I try, I know it's difficult sometimes, not to worry too much about things that aren't so important.",
+      "zh": "所以我会尽量——我知道有时候很难——不要为那些不太重要的事太操心。",
+      "start": 92.38,
+      "end": 97.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "My thing is that worrying about a problem or a thing doesn't actually help.",
+      "zh": "我的看法是，担心某个问题或某件事其实没什么用。",
+      "start": 98.38,
+      "end": 104.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I'm, I'm in general, I'm a person that doesn't worry too much.",
+      "zh": "所以总的来说，我是个不太操心的人。",
+      "start": 105.1,
+      "end": 109.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I kind of just think whatever happens, happens.",
+      "zh": "我基本就是想，顺其自然吧，发生什么就发生什么。",
+      "start": 109.68,
+      "end": 112.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I'm generally quite chilled and relaxed.",
+      "zh": "所以我通常挺淡定、挺放松的。",
+      "start": 113.46,
+      "end": 116.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And yeah my friend always says that to me because she's someone that worries a lot about everything.",
+      "zh": "是啊，我朋友总是这么说我，因为她是个什么事都特别担心的人。",
+      "start": 116.28,
+      "end": 123.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Travel, you know, all of those things.",
+      "zh": "旅行啊，你知道的，各种事。",
+      "start": 123.7,
+      "end": 125.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And she always says, \"how are you always so relaxed about things that go wrong?\"",
+      "zh": "她总是说：“出问题的时候，你怎么总是这么淡定？”",
+      "start": 125.54,
+      "end": 129.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But you can't change, you can't change them, so...",
+      "zh": "但你也改变不了，改变不了那些事，所以……",
+      "start": 130.42,
+      "end": 133.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's true.",
+      "zh": "这倒是真的。",
+      "start": 133.66,
+      "end": 134.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's a very healthy attitude probably.",
+      "zh": "这大概是一种非常健康的心态。",
+      "start": 134.38,
+      "end": 136.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I don't tend to worry a lot.",
+      "zh": "所以我一般不太操心。",
+      "start": 136.86,
+      "end": 138.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But you, you worry a little bit because you have kids.",
+      "zh": "但你因为有孩子，会有点担心。",
+      "start": 138.94,
+      "end": 141.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What kinds of things do you do to make yourself feel more relaxed?",
+      "zh": "你会做些什么让自己更放松？",
+      "start": 142.74,
+      "end": 146.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I think, like you said, one useful thing to do could be to try to be rational.",
+      "zh": "嗯，我觉得就像你说的，一个有用的办法是尽量理性一点。",
+      "start": 147.64,
+      "end": 156.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "So to think that what you're worried about probably isn't that important or, or likely to happen.",
+      "zh": "就是想想，你担心的事可能没那么重要，或者不太可能发生。",
+      "start": 157.28,
+      "end": 166.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "But, yeah.",
+      "zh": "不过，是啊。",
+      "start": 166.62,
+      "end": 166.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "So you're quite chilled, as you said.",
+      "zh": "所以就像你说的，你挺淡定的。",
+      "start": 166.68,
+      "end": 168.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "That must be nice for your friends.",
+      "zh": "对你的朋友来说肯定很好。",
+      "start": 169.08,
+      "end": 170.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 170.4,
+      "end": 171.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "And if you have, like you said, a friend who's, who worries about everything, how do you help them?",
+      "zh": "如果你像你说的那样，有个什么都担心的朋友，你怎么帮她？",
+      "start": 171.44,
+      "end": 176.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Finding maybe a distraction.",
+      "zh": "也许找点能分散注意力的事。",
+      "start": 177.34,
+      "end": 178.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like something that makes you feel good.",
+      "zh": "比如让你感觉很好的事。",
+      "start": 178.58,
+      "end": 181.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like a TV programme that you love.",
+      "zh": "比如你喜欢的电视节目。",
+      "start": 181.24,
+      "end": 183.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or seeing friends, that love you, that can make you feel more relaxed.",
+      "zh": "或者见见爱你的朋友，那能让你更放松。",
+      "start": 183.58,
+      "end": 189.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mindfulness techniques as well.",
+      "zh": "正念练习也可以。",
+      "start": 190.74,
+      "end": 192.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Maybe jigsaws.",
+      "zh": "也许拼图也可以。",
+      "start": 192.52,
+      "end": 192.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've talked about puzzles in the past.",
+      "zh": "我以前聊过拼图。",
+      "start": 193.66,
+      "end": 195.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have any other tips?",
+      "zh": "你还有其他建议吗？",
+      "start": 196.68,
+      "end": 198.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 198.08,
+      "end": 198.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "These are all very good ideas.",
+      "zh": "这些都是很好的主意。",
+      "start": 198.94,
+      "end": 200.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Thank you.",
+      "zh": "谢谢。",
+      "start": 201.18,
+      "end": 201.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 202.74,
+      "end": 203.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think it can be useful to have something that distracts you.",
+      "zh": "我觉得找点能分散注意力的事会很有用。",
+      "start": 203.0,
+      "end": 206.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "Like maybe drawing, listening to music, playing an instrument can help.",
+      "zh": "比如画画、听音乐、弹奏乐器，都会有帮助。",
+      "start": 206.92,
+      "end": 211.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Something that just kind of takes that time away.",
+      "zh": "就是那种能让你暂时忘掉时间的事。",
+      "start": 211.86,
+      "end": 215.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It takes your mind off the the stress.",
+      "zh": "它能让你不再想着压力。",
+      "start": 215.54,
+      "end": 218.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 218.98,
+      "end": 226.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 226.98,
+      "end": 227.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary we heard during the conversation, starting with worry.",
+      "zh": "我们来回顾一下对话中听到的词汇，从 worry 开始。",
+      "start": 226.99,
+      "end": 232.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "A worry is a problem that makes you feel upset or scared, and worry is also a verb.",
+      "zh": "worry 指让你感到难过或害怕的问题，worry 也是个动词。",
+      "start": 232.05,
+      "end": 238.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "So for example, I worry about my kids.",
+      "zh": "比如，我担心我的孩子。",
+      "start": 238.39,
+      "end": 241.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, and we also use the adjective worried to describe that feeling of being scared or upset about something.",
+      "zh": "对，我们也用形容词 worried 来形容对某件事感到害怕或难过的感觉。",
+      "start": 242.19,
+      "end": 248.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I'm worried about climate change.",
+      "zh": "比如，我担心气候变化。",
+      "start": 248.81,
+      "end": 251.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we heard the expression take your mind off something, which means to do something to stop you worrying.",
+      "zh": "我们还听到了短语 take your mind off something，意思是做点事让自己不再担心。",
+      "start": 251.87,
+      "end": 257.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, I play my guitar to take my mind off my worries.",
+      "zh": "比如，我弹吉他来让自己不再想烦心事。",
+      "start": 257.93,
+      "end": 261.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard chilled, which is another word for relaxed or calm.",
+      "zh": "我们还听到了 chilled，它是 relaxed 或 calm 的另一种说法。",
+      "start": 262.55,
+      "end": 266.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And it's quite an informal word.",
+      "zh": "这是个挺口语化的词。",
+      "start": 266.57,
+      "end": 268.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集 Real Easy English 就到这里。",
+      "start": 268.95,
+      "end": 271.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Try the worksheet on our website to test what you’ve learned.",
+      "zh": "试试我们网站上的练习题，检验一下你学到了什么。",
+      "start": 271.91,
+      "end": 274.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 274.71,
+      "end": 275.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Next time we'll be talking about our brains.",
+      "zh": "下次我们会聊聊我们的大脑。",
+      "start": 277.63,
+      "end": 280.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 280.87,
+      "end": 281.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 281.33,
+      "end": 281.55
+    }
+  ],
+  "duration": 287.48
+}

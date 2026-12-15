@@ -1,0 +1,548 @@
+{
+  "id": "250117",
+  "pid": "p0kk9pf5",
+  "title": "Real Easy English: Talking about your house",
+  "date": "2025-01-17",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_your_house_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0kk9pf5",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250117",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_your_house_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "terraced house",
+      "definition": "a house attached to other houses on both sides",
+      "zh": "排屋（两侧都与邻居相连的房子）"
+    },
+    {
+      "term": "flat",
+      "definition": "a home that is part of a larger building or block, usually on one floor",
+      "zh": "公寓；套房"
+    },
+    {
+      "term": "downstairs",
+      "definition": "the lower, ground floor of your house",
+      "zh": "楼下；一楼"
+    },
+    {
+      "term": "upstairs",
+      "definition": "the higher floor of your house",
+      "zh": "楼上；二楼"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎来到 Real Easy English，在这个播客里，我们用简单的英语进行真实的对话，帮助你学习。",
+      "start": 0.0,
+      "end": 9.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 9.76,
+      "end": 10.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.62,
+      "end": 11.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can read along with this podcast and there's a free worksheet to help you learn on our website bbclearningenglish.com.",
+      "zh": "你可以跟着这个播客一起读，我们的网站 bbclearningenglish.com 上还有一份免费的工作表帮助你学习。",
+      "start": 11.98,
+      "end": 18.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Beth, how are you?",
+      "zh": "嗨，Beth，你怎么样？",
+      "start": 26.64,
+      "end": 27.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very well, thank you, Neil.",
+      "zh": "我很好，谢谢你，Neil。",
+      "start": 28.06,
+      "end": 29.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 29.88,
+      "end": 30.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm pretty good.",
+      "zh": "我挺好的。",
+      "start": 30.42,
+      "end": 31.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are we talking about today?",
+      "zh": "我们今天要聊什么？",
+      "start": 31.36,
+      "end": 33.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "Today we are talking about home.",
+      "zh": "今天我们要聊家。",
+      "start": 33.98,
+      "end": 36.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "We will talk about where we live and learn some vocabulary about houses and rooms.",
+      "zh": "我们会聊聊我们住在哪里，学习一些关于房子和房间的词汇。",
+      "start": 36.62,
+      "end": 42.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "Great.",
+      "zh": "太好了。",
+      "start": 42.56,
+      "end": 42.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's get started.",
+      "zh": "我们开始吧。",
+      "start": 43.28,
+      "end": 44.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "Okay, Neil, tell me about where you live.",
+      "zh": "好的，Neil，跟我说说你住在哪里。",
+      "start": 44.96,
+      "end": 47.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you live in a flat or a house?",
+      "zh": "你住公寓还是房子？",
+      "start": 47.76,
+      "end": 50.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "I live in a house, in a terraced house.",
+      "zh": "我住在房子里，一栋排屋里。",
+      "start": 50.72,
+      "end": 54.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "That means there are houses attached on either side.",
+      "zh": "那就是说两边都有房子相连。",
+      "start": 55.16,
+      "end": 59.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "I also live in a terraced house.",
+      "zh": "我也住在一栋排屋里。",
+      "start": 59.1,
+      "end": 62.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you like living in a terraced house?",
+      "zh": "你喜欢住在排屋里吗？",
+      "start": 62.46,
+      "end": 64.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, I, I would rather have a detached house, a house not connected to other houses.",
+      "zh": "不，我……我更想住独栋房子，就是不和其他房子相连的房子。",
+      "start": 64.66,
+      "end": 74.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I agree.",
+      "zh": "是啊，我同意。",
+      "start": 74.96,
+      "end": 75.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think, of course it would be nice to have a bigger house, but also sometimes in a terraced house you can hear people through the walls, and I sing a lot, and I don't like that my neighbours can probably hear me singing.",
+      "zh": "我觉得，当然有更大的房子会很好，但有时候在排屋里你能隔着墙听到别人的声音，而我经常唱歌，我不喜欢邻居可能听到我唱歌。",
+      "start": 76.2,
+      "end": 91.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, it's a bit close, isn't it?",
+      "zh": "是的，离得有点近，对吧？",
+      "start": 92.7,
+      "end": 95.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, but what do you like about your house?",
+      "zh": "是啊，但你喜欢你房子的什么地方？",
+      "start": 95.26,
+      "end": 97.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like the garden.",
+      "zh": "我喜欢花园。",
+      "start": 98.56,
+      "end": 100.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "We have quite a narrow but long garden, and it faces the right direction to get lots of sun in the summertime.",
+      "zh": "我们有一个相当窄但很长的花园，它朝向正确的方向，夏天能晒到很多太阳。",
+      "start": 101.08,
+      "end": 111.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's really good.",
+      "zh": "那真的很好。",
+      "start": 111.84,
+      "end": 113.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 113.94,
+      "end": 114.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "I also like our garden because we get a small area of sun where we can grow vegetables in the summer.",
+      "zh": "我也喜欢我们的花园，因为我们有一小片能晒到太阳的地方，夏天可以在那里种蔬菜。",
+      "start": 114.28,
+      "end": 120.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "So that's really nice.",
+      "zh": "那真的很好。",
+      "start": 120.96,
+      "end": 122.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "And generally, I quite like our house because it's, it's quite modern.",
+      "zh": "总的来说，我挺喜欢我们的房子，因为它……它挺现代的。",
+      "start": 122.88,
+      "end": 129.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Okay, but is your house your dream house?",
+      "zh": "好的，但你的房子是你的梦想之家吗？",
+      "start": 129.94,
+      "end": 133.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "No.",
+      "zh": "不是。",
+      "start": 134.26,
+      "end": 134.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "So tell me about your dream house.",
+      "zh": "那跟我说说你的梦想之家吧。",
+      "start": 135.44,
+      "end": 137.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would have the house I have now, but I would like it bigger.",
+      "zh": "我会保留我现在的房子，但我希望它更大一些。",
+      "start": 138.34,
+      "end": 143.68
+    },
+    {
+      "speaker": "Beth",
+      "en": "Obviously, I would like a swimming pool, but that's not very realistic.",
+      "zh": "显然我想要一个游泳池，但那不太现实。",
+      "start": 144.12,
+      "end": 148.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "But it's my dream house, so I can have a swimming pool.",
+      "zh": "但这是我的梦想之家，所以我可以有游泳池。",
+      "start": 148.04,
+      "end": 152.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "But my main thing is that I would like to live in a more beautiful area, because at the moment, there's quite a lot of other houses around us, and I would love to live in the countryside.",
+      "zh": "但我最主要的是想住在一个更美的地区，因为目前我们周围有很多其他房子，我很想住在乡下。",
+      "start": 152.88,
+      "end": 164.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I think living in a prettier place would be very nice.",
+      "zh": "是的，我觉得住在更漂亮的地方会非常好。",
+      "start": 164.18,
+      "end": 168.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about your dream house?",
+      "zh": "那你的梦想之家呢？",
+      "start": 169.46,
+      "end": 171.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "What would it be like?",
+      "zh": "它会是什么样子？",
+      "start": 171.48,
+      "end": 172.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think just having space, more space so everybody can do their own thing, but also spaces where people can be together.",
+      "zh": "我觉得就是有空间，更多的空间，这样每个人都能做自己的事，但也有大家能聚在一起的空间。",
+      "start": 172.98,
+      "end": 183.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'd like a, kind of, games room.",
+      "zh": "我想要一个……类似游戏室的房间。",
+      "start": 184.54,
+      "end": 185.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 186.64,
+      "end": 188.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would quite like a bigger lounge, because our lounge, a lounge is a room in the house where you relax and can watch TV, where you have a sofa or sofas.",
+      "zh": "我挺想要一个更大的客厅，因为我们的客厅——客厅是房子里你放松、可以看电视的房间，那里有沙发——",
+      "start": 188.84,
+      "end": 199.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I would quite like to have a bigger lounge, although we have a nice fire in our lounge, which is really nice and cosy in the winter.",
+      "zh": "我挺想要一个更大的客厅，尽管我们的客厅里有一个很好的壁炉，冬天真的很温馨。",
+      "start": 199.46,
+      "end": 207.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "So what else is downstairs in your house?",
+      "zh": "那你家楼下还有什么？",
+      "start": 208.36,
+      "end": 211.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "We have a kitchen and a dining room, and we also have a utility room and a little toilet.",
+      "zh": "我们有一个厨房和一个餐厅，还有一个杂物间和一个小卫生间。",
+      "start": 211.76,
+      "end": 219.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "And what's upstairs in your house?",
+      "zh": "那你家楼上有什么？",
+      "start": 220.18,
+      "end": 223.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "We have three bedrooms, they are all a decent size, and a bathroom.",
+      "zh": "我们有三间卧室，大小都不错，还有一间浴室。",
+      "start": 223.5,
+      "end": 230.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "So Neil, you live in a house as well.",
+      "zh": "那么 Neil，你也住在房子里。",
+      "start": 231.54,
+      "end": 233.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I imagine you have an upstairs and a downstairs.",
+      "zh": "所以我想你有楼上和楼下。",
+      "start": 233.48,
+      "end": 236.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "But have you ever lived in a flat?",
+      "zh": "但你住过公寓吗？",
+      "start": 236.66,
+      "end": 238.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "住过。",
+      "start": 239.4,
+      "end": 239.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've lived in plenty of flats in my life.",
+      "zh": "我这辈子住过很多公寓。",
+      "start": 240.12,
+      "end": 243.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "So that's where everything is on one level, you might live in a block of flats, and that means that your home is part of a larger building.",
+      "zh": "所以那是所有东西都在一层楼的地方，你可能住在一栋公寓楼里，那就是说你的家是更大建筑的一部分。",
+      "start": 244.62,
+      "end": 253.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "In the US, we normally call a flat an apartment.",
+      "zh": "在美国，我们通常把 flat 叫作 apartment。",
+      "start": 253.8,
+      "end": 256.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "The last flat I lived in, I liked because it was the first place that I owned and my children were babies there.",
+      "zh": "我住过的最后一套公寓，我很喜欢，因为那是我拥有的第一个住所，我的孩子们还是婴儿时就住在那里。",
+      "start": 257.8,
+      "end": 272.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "So it has special memories.",
+      "zh": "所以它有特殊的回忆。",
+      "start": 273.06,
+      "end": 274.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "But it was not very convenient because it was too small and too noisy because the neighbours upstairs were very noisy.",
+      "zh": "但它不太方便，因为它太小了，而且太吵了，因为楼上的邻居非常吵。",
+      "start": 274.78,
+      "end": 285.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary we heard in the conversation.",
+      "zh": "让我们回顾一下对话中听到的词汇。",
+      "start": 291.94,
+      "end": 295.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had terraced house, a house that is attached on both sides to another house.",
+      "zh": "我们学了 terraced house，一栋两侧都与另一栋房子相连的房子。",
+      "start": 295.92,
+      "end": 302.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "We also had downstairs, which is the ground floor of a house, and upstairs, which is the higher floor of a house.",
+      "zh": "我们还学了 downstairs，就是房子的底层（一楼），和 upstairs，就是房子的上层（楼上）。",
+      "start": 302.64,
+      "end": 309.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also had some adjectives and comparatives.",
+      "zh": "我们还学了一些形容词和比较级。",
+      "start": 310.5,
+      "end": 313.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "So we heard bigger than and also more beautiful than and prettier than.",
+      "zh": "我们听到了 bigger than，还有 more beautiful than 和 prettier than。",
+      "start": 313.66,
+      "end": 320.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, Beth, you said you would like to have a house that has a bigger garden than you have at the moment.",
+      "zh": "比如，Beth，你说你想有一栋花园比你现在更大的房子。",
+      "start": 320.92,
+      "end": 327.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we had flat, a home that is part of a larger building, usually on one floor.",
+      "zh": "我们还学了 flat，一种属于更大建筑的住所，通常在一层楼里。",
+      "start": 328.68,
+      "end": 334.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 337.36,
+      "end": 340.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "To test what you've learned, try the worksheet on our website.",
+      "zh": "想测试你学到了什么，试试我们网站上的工作表吧。",
+      "start": 340.74,
+      "end": 343.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find a link in the notes for this episode.",
+      "zh": "你可以在本期节目的说明里找到链接。",
+      "start": 344.46,
+      "end": 347.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next week we'll talk about the ways we talk to other people.",
+      "zh": "下周我们会聊聊我们与他人交谈的方式。",
+      "start": 347.98,
+      "end": 351.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then.",
+      "zh": "到时候见。",
+      "start": 351.66,
+      "end": 352.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 352.24,
+      "end": 352.66
+    }
+  ],
+  "duration": 364.2
+}

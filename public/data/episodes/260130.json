@@ -1,0 +1,557 @@
+{
+  "id": "260130",
+  "pid": "p0my39tk",
+  "title": "Real Easy English: Talking about speaking languages",
+  "date": "2026-01-30",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260130_REE_speaking_languages_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0my39tk",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260130",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260130_REE_speaking_languages_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "highlight",
+      "definition": "the best, most important or most interesting part of something",
+      "zh": "亮点；最精彩的部分"
+    },
+    {
+      "term": "proud of",
+      "definition": "feel good about something you've done or that someone else has done",
+      "zh": "为……感到自豪"
+    },
+    {
+      "term": "regret",
+      "definition": "feel sad about, and wish you had done something differently",
+      "zh": "后悔；遗憾"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English, in this podcast, we have real conversations in easy English to help you understand.",
+      "zh": "大家好，欢迎收听 Real Easy English。在这个播客里，我们用简单的英语进行真实的对话，帮助你理解。",
+      "start": 0.0,
+      "end": 9.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 10.04,
+      "end": 10.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.6,
+      "end": 11.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can watch a video of this podcast and there is a free worksheet on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上观看这个播客的视频，那里还有免费练习册。",
+      "start": 12.36,
+      "end": 18.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Beth, how are you?",
+      "zh": "你好，Beth，你怎么样？",
+      "start": 27.71,
+      "end": 29.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very well, thank you, Neil.",
+      "zh": "我很好，谢谢你，Neil。",
+      "start": 29.11,
+      "end": 30.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 30.59,
+      "end": 31.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm good.",
+      "zh": "我挺好的。",
+      "start": 31.07,
+      "end": 31.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "I tried to watch a film in a foreign language last night.",
+      "zh": "昨晚我试着看了一部外语电影。",
+      "start": 32.11,
+      "end": 36.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, interestingly, today we are talking about learning languages.",
+      "zh": "哦，有趣的是，我们今天聊的正是学习语言。",
+      "start": 37.39,
+      "end": 41.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "We know that everyone listening is learning English, and we've both tried to learn some languages, haven't we?",
+      "zh": "我们知道所有听众都在学英语，而且我们俩都尝试学过一些语言，对吧？",
+      "start": 42.83,
+      "end": 49.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "So we're going to be talking about what it's like to learn a language.",
+      "zh": "所以我们要聊聊学习一门语言是什么感觉。",
+      "start": 50.21,
+      "end": 53.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's start.",
+      "zh": "我们开始吧。",
+      "start": 54.45,
+      "end": 55.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 55.15,
+      "end": 56.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "So um, Neil, what languages have you tried to learn?",
+      "zh": "那么，Neil，你尝试学过什么语言？",
+      "start": 56.07,
+      "end": 60.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Or what languages can you speak?",
+      "zh": "或者你会说什么语言？",
+      "start": 60.05,
+      "end": 61.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, at school we learned French and also some German, but I don't speak those.",
+      "zh": "在学校我们学了法语，还有一些德语，但我不会说那些。",
+      "start": 62.49,
+      "end": 70.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "When I started teaching abroad, I tried to learn the languages in those countries.",
+      "zh": "当我开始在国外教书时，我尝试学习那些国家的语言。",
+      "start": 71.31,
+      "end": 77.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "So Czech from the Czech Republic, Spanish and also Japanese.",
+      "zh": "比如捷克共和国的捷克语、西班牙语，还有日语。",
+      "start": 77.93,
+      "end": 83.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "Ah, very nice.",
+      "zh": "啊，很不错。",
+      "start": 84.23,
+      "end": 84.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 84.79,
+      "end": 85.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 85.15,
+      "end": 86.09
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well similar situation.",
+      "zh": "情况类似。",
+      "start": 86.55,
+      "end": 88.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "I learnt French in school.",
+      "zh": "我在学校学了法语。",
+      "start": 89.21,
+      "end": 90.77
+    },
+    {
+      "speaker": "Beth",
+      "en": "I didn't really try.",
+      "zh": "我没有真的努力。",
+      "start": 91.13,
+      "end": 92.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "I didn't really enjoy it.",
+      "zh": "我没有真的喜欢它。",
+      "start": 92.43,
+      "end": 93.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "But when I started teaching, I started learning Spanish and I was really motivated.",
+      "zh": "但当我开始教书时，我开始学西班牙语，而且我真的很有动力。",
+      "start": 94.21,
+      "end": 101.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I'm definitely better at Spanish than I am at French.",
+      "zh": "所以我的西班牙语肯定比法语好。",
+      "start": 101.77,
+      "end": 106.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 106.03,
+      "end": 106.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you find learning languages difficult?",
+      "zh": "你觉得学语言难吗？",
+      "start": 106.15,
+      "end": 109.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think that when you start learning a language, it's quite easy because you can learn a lot in a short amount of time, but once you reach that sort of intermediate level, I think it can be very difficult to improve.",
+      "zh": "我觉得当你开始学一门语言时，它相当容易，因为你可以在短时间内学很多，但一旦你达到那种中级水平，我觉得就很难再提高了。",
+      "start": 110.39,
+      "end": 127.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, it's definitely difficult when you start learning a language and then when you go to that country and try to speak, you realise, even if you think you're quite good, that actually you're not so good.",
+      "zh": "是的，当你开始学一门语言时确实很难，然后当你去那个国家尝试开口说时，你会意识到，即使你觉得自己相当不错，其实你并没有那么好。",
+      "start": 127.43,
+      "end": 143.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, yeah.",
+      "zh": "是啊，是啊。",
+      "start": 143.73,
+      "end": 144.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "What do you think is the hardest thing about learning a new language?",
+      "zh": "你觉得学习一门新语言最难的是什么？",
+      "start": 144.97,
+      "end": 148.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think listening is very hard, but also speaking because you have to think and concentrate before you say something, and then you also then have to think and concentrate to understand the answer.",
+      "zh": "我觉得听力很难，但口语也很难，因为你在说话之前必须思考和集中注意力，然后你还必须思考和集中注意力去理解对方的回答。",
+      "start": 149.31,
+      "end": 166.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "And if you get lost, you can feel really bad.",
+      "zh": "如果你跟不上了，你会感觉很糟糕。",
+      "start": 167.29,
+      "end": 170.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can feel, um, embarrassed or awkward or anxious.",
+      "zh": "你可能会感到尴尬、不自在或焦虑。",
+      "start": 171.41,
+      "end": 176.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 177.77,
+      "end": 177.83
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think sometimes you memorise or you try to remember words and phrases, and then you use them and you feel really good because you said a fluent sentence, and then the person replies and you're so focussed on 'yes, I said something good' that you then don't understand what they've said back to you.",
+      "zh": "我觉得有时候你背诵或努力记住单词和短语，然后你使用它们，你感觉非常好，因为你说出了一句流利的话，然后对方回复了，而你太专注于“是的，我说了一句好话”，以至于你没有理解他们回复你的内容。",
+      "start": 177.97,
+      "end": 201.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "Absolutely, yes.",
+      "zh": "绝对是这样，是的。",
+      "start": 201.71,
+      "end": 202.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think everyone studying a language has experienced that.",
+      "zh": "我觉得每个学语言的人都经历过这种情况。",
+      "start": 202.59,
+      "end": 206.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, definitely.",
+      "zh": "是啊，肯定。",
+      "start": 206.39,
+      "end": 207.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Um, have you ever done any exams?",
+      "zh": "你参加过任何考试吗？",
+      "start": 208.53,
+      "end": 210.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "Any tests in a different language?",
+      "zh": "用另一种语言参加的任何测试？",
+      "start": 211.17,
+      "end": 213.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes I have.",
+      "zh": "是的，我参加过。",
+      "start": 213.61,
+      "end": 215.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've, I've done A-level, Spanish, A-level is the school exam you take when you're 18 in the UK.",
+      "zh": "我参加过西班牙语的 A-level 考试，A-level 是你在英国 18 岁时参加的学校考试。",
+      "start": 216.15,
+      "end": 222.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "I did, um, a GCSE in French.",
+      "zh": "我参加过法语的 GCSE 考试。",
+      "start": 223.63,
+      "end": 226.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's an exam that we take in school when we're 15, 16 and I failed it.",
+      "zh": "那是我们在学校 15、16 岁时参加的考试，我没通过。",
+      "start": 226.75,
+      "end": 233.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh no!",
+      "zh": "哦不！",
+      "start": 233.33,
+      "end": 234.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm surprised you've told everybody this.",
+      "zh": "我很惊讶你把这件事告诉了所有人。",
+      "start": 234.43,
+      "end": 235.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "I know.",
+      "zh": "我知道。",
+      "start": 235.75,
+      "end": 236.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "I don't know why.",
+      "zh": "我不知道为什么。",
+      "start": 236.35,
+      "end": 237.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you have any tips for memorising things?",
+      "zh": "你有什么记忆的技巧吗？",
+      "start": 238.25,
+      "end": 243.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because when you learn a language you really have to memorise things.",
+      "zh": "因为当你学一门语言时，你真的必须记住很多东西。",
+      "start": 243.39,
+      "end": 247.71
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, I find writing things down and putting them in my house really helps.",
+      "zh": "我发现把东西写下来并贴在家里真的很有帮助。",
+      "start": 248.59,
+      "end": 256.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it's about seeing and practising those words again and again.",
+      "zh": "关键是反复看到和练习那些单词。",
+      "start": 256.45,
+      "end": 262.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "Because the more you say them, the more they get into your head.",
+      "zh": "因为你说得越多，它们就越进入你的脑海。",
+      "start": 262.35,
+      "end": 266.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, we get lots of comments from our audience asking how to be more fluent.",
+      "zh": "是啊，我们收到很多听众的评论，问如何变得更流利。",
+      "start": 266.67,
+      "end": 273.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "What does that mean?",
+      "zh": "那是什么意思？",
+      "start": 274.25,
+      "end": 274.77
+    },
+    {
+      "speaker": "Beth",
+      "en": "So fluent is when you're able to speak a language without too many pauses.",
+      "zh": "Fluent（流利）是指你能够说一门语言而没有太多停顿。",
+      "start": 275.41,
+      "end": 281.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "We are both English, so we can speak English fluently.",
+      "zh": "我们都是英国人，所以我们可以流利地说英语。",
+      "start": 282.77,
+      "end": 287.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "Um, but I can't speak Spanish fluently.",
+      "zh": "但我不能流利地说西班牙语。",
+      "start": 289.35,
+      "end": 293.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "I can speak it OK, but I still have to pause and think quite a lot when I speak it.",
+      "zh": "我能说得还可以，但当我说西班牙语时，我仍然必须停顿并思考很多。",
+      "start": 293.51,
+      "end": 300.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary we heard in this conversation, starting with memorise.",
+      "zh": "我们来回顾一下这次对话中听到的词汇，从 memorise（记忆）开始。",
+      "start": 307.21,
+      "end": 312.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "Memorise is a verb which means to learn something until you can remember it.",
+      "zh": "Memorise 是一个动词，意思是学习某样东西直到你能记住它。",
+      "start": 312.97,
+      "end": 318.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "We also had exam which is a test of a student's knowledge.",
+      "zh": "我们还有 exam（考试），它是对学生知识的测试。",
+      "start": 319.43,
+      "end": 324.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you are fluent in a language, it means you can speak it easily without having to think too much.",
+      "zh": "如果你在一门语言上很 fluent（流利），意思是你可以轻松地说它，不用思考太多。",
+      "start": 325.35,
+      "end": 332.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we heard anxious, which means nervous or worried.",
+      "zh": "我们还听到了 anxious（焦虑的），意思是紧张或担心。",
+      "start": 333.27,
+      "end": 337.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "People are often anxious when they speak a foreign language.",
+      "zh": "人们说外语时常常感到焦虑。",
+      "start": 338.47,
+      "end": 342.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we've made a brand new series all about how to feel better when you're speaking English.",
+      "zh": "我们制作了一个全新的系列，专门讲如何在说英语时感觉更好。",
+      "start": 343.11,
+      "end": 349.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "There are short videos with tips to help you, and longer podcasts about why learning a new language is so difficult.",
+      "zh": "有带技巧的短视频帮助你，还有关于为什么学习一门新语言如此困难的较长播客。",
+      "start": 349.19,
+      "end": 357.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "Head to our website to find the latest episodes, bbclearningenglish.com.",
+      "zh": "去我们的网站查找最新剧集，bbclearningenglish.com。",
+      "start": 357.97,
+      "end": 360.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 362.91,
+      "end": 366.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "See you soon.",
+      "zh": "很快再见。",
+      "start": 367.01,
+      "end": 367.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 367.93,
+      "end": 368.21
+    }
+  ],
+  "duration": 374.7
+}

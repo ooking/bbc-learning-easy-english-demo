@@ -1,0 +1,546 @@
+{
+  "id": "240823",
+  "pid": "p0jl60wk",
+  "title": "Real Easy English: Talking about the environment",
+  "date": "2024-08-23",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e6_environment.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jl60wk",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240823",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "climate change",
+      "definition": "change to weather patterns, for example temperature and rain, caused by human activity",
+      "zh": "气候变化"
+    },
+    {
+      "term": "pollution",
+      "definition": "damage caused by harmful chemicals, for example in the air",
+      "zh": "污染"
+    },
+    {
+      "term": "eco-friendly",
+      "definition": "an adjective to describe something that is good for the environment",
+      "zh": "环保的"
+    },
+    {
+      "term": "recycling",
+      "definition": "collecting rubbish to use again",
+      "zh": "回收利用"
+    },
+    {
+      "term": "public transport",
+      "definition": "travel by, for example, bus or train to be more eco-friendly",
+      "zh": "公共交通"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hi, I'm Beth.",
+      "zh": "嗨，我是 Beth。",
+      "start": 0.0,
+      "end": 1.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I’m Neil.",
+      "zh": "我是 Neil。",
+      "start": 2.02,
+      "end": 2.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "And this is Real Easy English from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Real Easy English》。",
+      "start": 2.94,
+      "end": 8.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we talk about big topics in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语聊大话题，帮助你学习。",
+      "start": 8.52,
+      "end": 14.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find all the vocabulary from this episode and read along on our website: bbclearningenglish.com",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 找到这一集的全部词汇，并跟着一起读。",
+      "start": 14.8,
+      "end": 20.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hello, Neil.",
+      "zh": "你好，Neil。",
+      "start": 28.34,
+      "end": 29.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you today?",
+      "zh": "你今天怎么样？",
+      "start": 29.42,
+      "end": 30.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Beth.",
+      "zh": "嗨，Beth。",
+      "start": 30.86,
+      "end": 31.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm fine, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 31.46,
+      "end": 33.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 33.14,
+      "end": 33.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 33.96,
+      "end": 35.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have just got back from holiday and it was very hot!",
+      "zh": "我刚度假回来，那里非常热！",
+      "start": 36.4,
+      "end": 39.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "And today, we're talking about the environment.",
+      "zh": "今天我们要聊环境。",
+      "start": 40.36,
+      "end": 43.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "We'll talk about climate change and what we are trying to do to help.",
+      "zh": "我们会聊气候变化，以及我们正在努力做些什么来帮忙。",
+      "start": 44.32,
+      "end": 48.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Beth, can you explain the phrase climate change, please?",
+      "zh": "好的，Beth，你能解释一下 climate change 这个短语吗？",
+      "start": 49.6,
+      "end": 54.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes, so climate change is what we call changes to the world's weather patterns.",
+      "zh": "可以，climate change 指的是世界天气模式的变化。",
+      "start": 55.3,
+      "end": 62.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, the general temperature, rainfall that kind of thing.",
+      "zh": "比如总体气温、降雨量之类的。",
+      "start": 62.16,
+      "end": 68.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "And in particular with climate change, we mean changes to the weather that are caused by human activity.",
+      "zh": "而说到气候变化，我们特指由人类活动造成的天气变化。",
+      "start": 68.72,
+      "end": 76.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, are you worried about climate change?",
+      "zh": "Beth，你担心气候变化吗？",
+      "start": 77.46,
+      "end": 81.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes, definitely.",
+      "zh": "是的，当然担心。",
+      "start": 81.92,
+      "end": 83.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "I do think that it's a big problem.",
+      "zh": "我确实觉得这是个大问题。",
+      "start": 83.6,
+      "end": 86.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "The world is getting hotter or the weather is changing quite a lot.",
+      "zh": "世界正在变热，天气变化也很大。",
+      "start": 86.26,
+      "end": 92.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "I know that in a lot of countries at the moment in the winter it's much hotter than it used to be and this affects people.",
+      "zh": "我知道现在很多国家冬天气温比以前高得多，这会影响人们。",
+      "start": 92.86,
+      "end": 101.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "It affects animals and plants, all sorts of things.",
+      "zh": "它会影响动物和植物，影响各种各样的事物。",
+      "start": 101.86,
+      "end": 106.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's worrying for the future generations, isn't it?",
+      "zh": "而且这对子孙后代来说很令人担忧，不是吗？",
+      "start": 106.48,
+      "end": 110.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "So children and future grandchildren have to live in this world.",
+      "zh": "孩子们和未来的孙辈必须生活在这个世界里。",
+      "start": 110.5,
+      "end": 116.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "And what kind of world might it be?",
+      "zh": "而那会是一个什么样的世界呢？",
+      "start": 116.92,
+      "end": 120.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, what do you try to do to help climate change?",
+      "zh": "Neil，你试着做些什么来应对气候变化？",
+      "start": 120.4,
+      "end": 124.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I ride my bike, whenever I can.",
+      "zh": "只要能骑自行车，我就骑自行车。",
+      "start": 125.22,
+      "end": 128.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "I try not to make journeys in the car that I don't really need to.",
+      "zh": "我尽量不做那些没必要的开车出行。",
+      "start": 129.38,
+      "end": 134.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "I use public transport when I can.",
+      "zh": "能坐公共交通时，我就坐公共交通。",
+      "start": 134.66,
+      "end": 137.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "I also try not to fly, but that's mainly, to be honest, because I don't like flying.",
+      "zh": "我也尽量不坐飞机，不过说实话，那主要是因为我不喜欢坐飞机。",
+      "start": 138.16,
+      "end": 145.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you, Beth?",
+      "zh": "你呢，Beth？",
+      "start": 145.98,
+      "end": 147.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "What do you do?",
+      "zh": "你会做些什么？",
+      "start": 147.12,
+      "end": 148.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I try to not eat too much meat.",
+      "zh": "我尽量少吃肉。",
+      "start": 148.5,
+      "end": 151.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "I might have something like chicken or fish maybe once or twice a week because I know that animal consumption, so eating meat, does contribute to climate change.",
+      "zh": "我可能每周吃一两次鸡肉或鱼，因为我知道食用动物，也就是吃肉，确实会加剧气候变化。",
+      "start": 152.28,
+      "end": 164.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, Beth, you told me you are getting solar panels.",
+      "zh": "Beth，你跟我说过你要装太阳能板。",
+      "start": 165.6,
+      "end": 169.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is that right?",
+      "zh": "是真的吗？",
+      "start": 169.78,
+      "end": 170.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "I did, yeah.",
+      "zh": "对，是的。",
+      "start": 170.42,
+      "end": 171.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I think we're going to have twelve put on the top of a house and that will bring our electricity bill down and it helps the environment because it's using energy from the sun.",
+      "zh": "我想我们要在房顶上装十二块，那样电费会降下来，而且它利用太阳能，对环境也有帮助。",
+      "start": 171.76,
+      "end": 185.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 185.0,
+      "end": 185.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "So yeah!",
+      "zh": "对，就是这样！",
+      "start": 185.0,
+      "end": 186.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's a nice eco-friendly plan you have.",
+      "zh": "这是个很好的环保计划。",
+      "start": 186.54,
+      "end": 189.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "It is, yeah.",
+      "zh": "确实是。",
+      "start": 189.14,
+      "end": 190.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "Neil is there anything else that worries you about the environment?",
+      "zh": "Neil，还有什么环境问题让你担心吗？",
+      "start": 191.0,
+      "end": 194.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I'm worried about pollution.",
+      "zh": "有，我担心污染。",
+      "start": 194.96,
+      "end": 198.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "The air in cities is very dirty and we live in London and sadly some schools are right next to busy roads and the children have to breathe polluted, dirty air and it can be really bad for their health.",
+      "zh": "城市里的空气非常脏，我们住在伦敦，很遗憾有些学校就在繁忙的道路旁，孩子们不得不呼吸被污染的脏空气，这对他们的健康可能非常有害。",
+      "start": 198.72,
+      "end": 215.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "It can cause problems with breathing.",
+      "zh": "它会引起呼吸方面的问题。",
+      "start": 215.92,
+      "end": 218.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, is there anything else about the environment that worries you?",
+      "zh": "Beth，还有什么环境问题让你担心吗？",
+      "start": 219.06,
+      "end": 225.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "有。",
+      "start": 225.54,
+      "end": 226.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, obviously, we all know that there's a lot of plastic in the ocean and rubbish around us, generally.",
+      "zh": "显然，我们都知道海洋里有很多塑料，周围也有很多垃圾。",
+      "start": 226.8,
+      "end": 234.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "But with plastic, it's so hard to get rid of it.",
+      "zh": "但塑料很难清除。",
+      "start": 234.84,
+      "end": 238.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "It doesn't go away on its own unless you recycle it.",
+      "zh": "除非回收，否则它不会自己消失。",
+      "start": 238.26,
+      "end": 242.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "And a lot of animals are getting caught up in plastic fishing nets, they're swallowing plastic.",
+      "zh": "很多动物被塑料渔网缠住，还会吞下塑料。",
+      "start": 243.44,
+      "end": 250.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "So this is a really big problem.",
+      "zh": "所以这是一个非常大的问题。",
+      "start": 251.14,
+      "end": 253.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "And do you recycle?",
+      "zh": "你回收东西吗？",
+      "start": 253.9,
+      "end": 255.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you use things more than once?",
+      "zh": "你会重复使用东西吗？",
+      "start": 255.84,
+      "end": 258.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "会。",
+      "start": 258.78,
+      "end": 259.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I try and reuse things if I can.",
+      "zh": "能再利用的东西，我都会尽量再利用。",
+      "start": 259.26,
+      "end": 262.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "And yeah, we recycle plastic, metal, card.",
+      "zh": "我们会回收塑料、金属和纸板。",
+      "start": 262.94,
+      "end": 265.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have a reusable water bottle as well and a reusable coffee cup.",
+      "zh": "我还有一个可重复使用的水瓶和一个可重复使用的咖啡杯。",
+      "start": 266.44,
+      "end": 271.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's recap the vocabulary we learnt during the conversation.",
+      "zh": "我们来回顾一下对话里学到的词汇吧。",
+      "start": 278.52,
+      "end": 282.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "We learnt climate change which is what we call the changes in the world's weather patterns caused by human activity.",
+      "zh": "我们学了 climate change，它指由人类活动造成的世界天气模式变化。",
+      "start": 282.98,
+      "end": 290.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard eco-friendly, an adjective we use to describe something that helps the environment.",
+      "zh": "我们听到了 eco-friendly，这是一个用来形容对环境有帮助的事物的形容词。",
+      "start": 291.24,
+      "end": 299.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "Recycling, collecting rubbish to use again.",
+      "zh": "recycling，把垃圾收集起来再利用。",
+      "start": 299.3,
+      "end": 303.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Pollution, damage caused by harmful chemicals, for example, in the air.",
+      "zh": "pollution，由有害化学物质造成的损害，比如空气中的污染。",
+      "start": 303.94,
+      "end": 308.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "And public transport, travel by bus or train, for example, to be more eco-friendly",
+      "zh": "还有 public transport，比如坐公交车或火车出行，这样更环保。",
+      "start": 309.52,
+      "end": 315.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这一集《Real Easy English》就到这里。",
+      "start": 319.14,
+      "end": 323.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget to listen to our other programmes to help you improve your English.",
+      "zh": "别忘了收听我们的其他节目，帮助你提高英语。",
+      "start": 323.78,
+      "end": 328.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Visit bbclearningenglish.com",
+      "zh": "访问 bbclearningenglish.com。",
+      "start": 328.58,
+      "end": 329.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye for now.",
+      "zh": "先说再见啦。",
+      "start": 331.82,
+      "end": 332.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 333.22,
+      "end": 333.46
+    }
+  ],
+  "duration": 347.23
+}

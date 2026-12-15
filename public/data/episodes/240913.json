@@ -1,0 +1,508 @@
+{
+  "id": "240913",
+  "pid": "p0jqbydw",
+  "title": "Real Easy English: Talking about cooking",
+  "date": "2024-09-13",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e9_cooking.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jqbydw",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240913",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "recipe",
+      "definition": "a list of instructions for how to make a certain type of food",
+      "zh": "食谱；菜谱"
+    },
+    {
+      "term": "taste",
+      "definition": "used to describe the food we eat",
+      "zh": "味道；尝起来"
+    },
+    {
+      "term": "Grammar tip:",
+      "definition": "Use imperative to give instructions. To make the imperative use the base verb without pronouns.",
+      "zh": "语法小贴士"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello, I'm Beth.",
+      "zh": "你好，我是 Beth。",
+      "start": 0.0,
+      "end": 1.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I’m Neil.",
+      "zh": "我是 Neil。",
+      "start": 2.04,
+      "end": 2.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "And this is Real Easy English, the podcast with real conversations in easy English to help you learn.",
+      "zh": "这里是 Real Easy English，一档用简单英语进行真实对话、帮助你学习的播客。",
+      "start": 3.22,
+      "end": 11.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you want to read along with this podcast, you can find a text version on our website.",
+      "zh": "如果你想跟着这个播客一起读，可以在我们的网站上找到文字版。",
+      "start": 12.12,
+      "end": 17.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "Visit bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 18.72,
+      "end": 26.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Beth, how are things this week?",
+      "zh": "嗨，Beth，这周怎么样？",
+      "start": 28.23,
+      "end": 31.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "Things are good, Neil.",
+      "zh": "挺好的，Neil。",
+      "start": 31.37,
+      "end": 32.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 32.71,
+      "end": 33.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you very much.",
+      "zh": "我很好，非常感谢。",
+      "start": 33.31,
+      "end": 35.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "Today we're talking all about cooking.",
+      "zh": "今天我们来聊聊做饭这件事。",
+      "start": 35.77,
+      "end": 38.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll talk about what we like to cook as well as our favourite recipes.",
+      "zh": "我们会聊聊我们喜欢做什么菜，还有我们最喜欢的食谱。",
+      "start": 39.57,
+      "end": 45.39
+    },
+    {
+      "speaker": "",
+      "en": "Can you explain the word recipes, Neil?",
+      "zh": "Neil，你能解释一下 recipes 这个词吗？",
+      "start": 46.95,
+      "end": 49.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, a recipe is a list of instructions for how to make certain types of food.",
+      "zh": "可以，recipe 就是一份说明，告诉你怎么做某种食物。",
+      "start": 49.73,
+      "end": 58.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, great.",
+      "zh": "好的，太棒了。",
+      "start": 59.33,
+      "end": 59.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's get started then.",
+      "zh": "那我们开始吧。",
+      "start": 59.93,
+      "end": 61.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, do you enjoy cooking?",
+      "zh": "那么，Neil，你喜欢做饭吗？",
+      "start": 62.15,
+      "end": 64.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I do enjoy cooking.",
+      "zh": "是的，我喜欢做饭。",
+      "start": 64.65,
+      "end": 68.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "When I cook, I find it relaxing.",
+      "zh": "我做饭的时候觉得很放松。",
+      "start": 68.67,
+      "end": 71.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 72.39,
+      "end": 73.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I'm the same.",
+      "zh": "嗯，我也一样。",
+      "start": 73.53,
+      "end": 74.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "I cook quite a lot, but I really enjoy it when I can be in the kitchen with music or a podcast on and really relax and spend time making food.",
+      "zh": "我做饭挺多的，但我特别喜欢在厨房里放着音乐或播客，真正放松下来，花时间做食物。",
+      "start": 75.37,
+      "end": 88.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "What's your favourite thing to make?",
+      "zh": "你最喜欢做什么？",
+      "start": 89.37,
+      "end": 91.31
+    },
+    {
+      "speaker": "Beth",
+      "en": "I quite like making stir fries because they're quick and easy.",
+      "zh": "我挺喜欢做炒菜的，因为又快又简单。",
+      "start": 92.31,
+      "end": 98.83
+    },
+    {
+      "speaker": "Beth",
+      "en": "There's lots of different ingredients and flavours you can use.",
+      "zh": "可以用的食材和口味有很多种。",
+      "start": 99.17,
+      "end": 103.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I also quite like cooking fish.",
+      "zh": "不过我也挺喜欢做鱼。",
+      "start": 104.35,
+      "end": 106.65
+    },
+    {
+      "speaker": "Beth",
+      "en": "I’ve got some good fish recipes.",
+      "zh": "我有一些不错的鱼的食谱。",
+      "start": 106.95,
+      "end": 108.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 108.31,
+      "end": 110.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 110.27,
+      "end": 111.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like to cook a roast dinner.",
+      "zh": "我喜欢做烤肉大餐。",
+      "start": 111.87,
+      "end": 114.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "Mmm, very British.",
+      "zh": "嗯，很英式。",
+      "start": 115.15,
+      "end": 116.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, on a Sunday.",
+      "zh": "是的，在星期天做。",
+      "start": 116.63,
+      "end": 118.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let me tell you how to do roast chicken.",
+      "zh": "我来告诉你怎么做烤鸡。",
+      "start": 118.81,
+      "end": 122.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, give me the recipe.",
+      "zh": "好啊，把食谱告诉我吧。",
+      "start": 124.21,
+      "end": 124.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 124.97,
+      "end": 127.25
+    },
+    {
+      "speaker": "",
+      "en": "a chicken and put garlic and rosemary and lemons inside.",
+      "zh": "拿一只鸡，把大蒜、迷迭香和柠檬塞进去。",
+      "start": 127.25,
+      "end": 133.69
+    },
+    {
+      "speaker": "",
+      "en": "Then boil some potatoes, not too long.",
+      "zh": "然后煮一些土豆，不要煮太久。",
+      "start": 134.51,
+      "end": 139.13
+    },
+    {
+      "speaker": "",
+      "en": "And put everything in the oven and roast it with some vegetables for about an hour and fifteen minutes.",
+      "zh": "再把所有东西放进烤箱，和一些蔬菜一起烤大约一小时十五分钟。",
+      "start": 140.13,
+      "end": 150.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "Mmm, sounds really good!",
+      "zh": "嗯，听起来真不错！",
+      "start": 151.55,
+      "end": 153.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Beth, I want to hear about your fish recipe.",
+      "zh": "好的，Beth，我想听听你的鱼的食谱。",
+      "start": 154.13,
+      "end": 158.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, there's one I like which is with cod.",
+      "zh": "嗯，我喜欢的一个是用鳕鱼做的。",
+      "start": 158.57,
+      "end": 162.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, you put the cod in a pan with stock, creme fraiche and tarragon.",
+      "zh": "你把鳕鱼放进锅里，加上高汤、法式酸奶油和龙蒿。",
+      "start": 162.47,
+      "end": 170.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it.",
+      "zh": "就这样。",
+      "start": 170.99,
+      "end": 171.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's really simple.",
+      "zh": "真的很简单。",
+      "start": 171.63,
+      "end": 172.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "There's only four ingredients, but it tastes really delicious.",
+      "zh": "只有四种食材，但味道真的很美味。",
+      "start": 173.09,
+      "end": 177.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sounds amazing!",
+      "zh": "听起来太棒了！",
+      "start": 178.67,
+      "end": 179.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "How does your chicken recipe taste?",
+      "zh": "你那道鸡肉食谱味道怎么样？",
+      "start": 179.95,
+      "end": 181.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "It tastes fantastic, I have to say.",
+      "zh": "我得说，味道好极了。",
+      "start": 182.27,
+      "end": 186.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think, especially because of the gravy, and the gravy is a sauce made from all of the juices from the chicken and the vegetables.",
+      "zh": "我觉得尤其是因为肉汁，肉汁就是用鸡肉和蔬菜里所有的汁水做成的酱汁。",
+      "start": 186.77,
+      "end": 199.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "I love gravy.",
+      "zh": "我爱肉汁。",
+      "start": 200.27,
+      "end": 201.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "I use gravy on my bangers and mash.",
+      "zh": "我吃香肠土豆泥的时候会配肉汁。",
+      "start": 201.81,
+      "end": 205.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bangers and mash!",
+      "zh": "香肠土豆泥！",
+      "start": 205.59,
+      "end": 206.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "What's that?",
+      "zh": "那是什么？",
+      "start": 207.05,
+      "end": 207.83
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bangers and mash is another British recipe, which is sausages and mashed potato.",
+      "zh": "香肠土豆泥是另一道英式食谱，就是香肠配土豆泥。",
+      "start": 208.31,
+      "end": 214.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "The sausages are the bangers, and the mash is the mashed potato.",
+      "zh": "香肠就是 bangers，土豆泥就是 mash。",
+      "start": 214.73,
+      "end": 218.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm, I can almost smell it!",
+      "zh": "嗯，我几乎都能闻到香味了！",
+      "start": 218.83,
+      "end": 221.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "I know, I'm getting hungry.",
+      "zh": "我知道，我都饿了。",
+      "start": 221.29,
+      "end": 222.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's look at the language we learnt during the conversation.",
+      "zh": "我们来看看对话里学到的语言吧。",
+      "start": 229.33,
+      "end": 232.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had recipe, the instructions for cooking a particular food or meal.",
+      "zh": "我们学了 recipe，食谱，就是做某种食物或一顿饭的说明。",
+      "start": 233.33,
+      "end": 238.89
+    },
+    {
+      "speaker": "",
+      "en": ", which we use to describe the food we eat.",
+      "zh": "taste，味道，我们用它来形容我们吃的食物。",
+      "start": 240.05,
+      "end": 243.23
+    },
+    {
+      "speaker": "",
+      "en": "For example, my chicken tastes amazing.",
+      "zh": "比如，我的鸡肉尝起来太棒了。",
+      "start": 243.79,
+      "end": 246.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "And Neil, you gave me instructions on how to make that delicious roast chicken and you used the imperative.",
+      "zh": "还有 Neil，你教我怎么做那道美味的烤鸡时，用了祈使句。",
+      "start": 247.57,
+      "end": 255.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "You said put lemon, garlic and herbs in the chicken, boil the potatoes, but not for too long, and add them to the dish.",
+      "zh": "你说把柠檬、大蒜和香草放进鸡里，把土豆煮一下，但不要煮太久，然后把它们加进菜里。",
+      "start": 256.27,
+      "end": 267.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集 Real Easy English 就到这里了。",
+      "start": 269.06,
+      "end": 272.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "For more on the imperative, and other grammar tips, try our podcast Learning English Grammar.",
+      "zh": "想了解更多关于祈使句和其他语法小贴士，可以试试我们的播客 Learning English Grammar。",
+      "start": 272.72,
+      "end": 279.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find it on your podcast app or by visiting our website: bbclearningenglish.com.",
+      "zh": "你可以在播客应用里找到它，或者访问我们的网站：bbclearningenglish.com。",
+      "start": 280.72,
+      "end": 285.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next time, we'll talk more about our families and the jobs they do.",
+      "zh": "下次，我们会多聊聊我们的家人和他们做的工作。",
+      "start": 288.14,
+      "end": 292.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then, goodbye.",
+      "zh": "到时候见，再见。",
+      "start": 292.64,
+      "end": 293.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 293.72,
+      "end": 294.28
+    }
+  ],
+  "duration": 296.91
+}

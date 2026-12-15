@@ -1,0 +1,690 @@
+{
+  "id": "241122",
+  "pid": "p0k685ql",
+  "title": "Real Easy English: Talking about hobbies",
+  "date": "2024-11-22",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s3e7_hobbies.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0k685ql",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/241122",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "weekly",
+      "definition": "every week",
+      "zh": "每周地；每周的"
+    },
+    {
+      "term": "monthly",
+      "definition": "every month",
+      "zh": "每月地；每月的"
+    },
+    {
+      "term": "regularly",
+      "definition": "often, or, as part of a routine",
+      "zh": "定期地；经常地"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have everyday conversations in easy English.",
+      "zh": "大家好，欢迎来到 Real Easy English，在这个播客里，我们用简单的英语进行日常对话。",
+      "start": 0.0,
+      "end": 6.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 7.42,
+      "end": 7.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I’m Neil.",
+      "zh": "我是 Neil。",
+      "start": 7.98,
+      "end": 8.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget to visit our website to find a text version of this podcast so you can read along.",
+      "zh": "别忘了访问我们的网站，找到这个播客的文字版，这样你就能跟着一起读了。",
+      "start": 8.98,
+      "end": 14.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi, Neil.",
+      "zh": "嗨，Neil。",
+      "start": 21.45,
+      "end": 22.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are things?",
+      "zh": "情况怎么样？",
+      "start": 22.15,
+      "end": 22.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you, Georgie.",
+      "zh": "我非常好，谢谢你，Georgie。",
+      "start": 23.01,
+      "end": 25.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "And how about you?",
+      "zh": "你呢？",
+      "start": 25.03,
+      "end": 26.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "How’s your week going?",
+      "zh": "你这周过得怎么样？",
+      "start": 27.11,
+      "end": 28.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "My week's going really well, thank you.",
+      "zh": "我这周过得非常好，谢谢。",
+      "start": 28.73,
+      "end": 31.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm excited because later I have choir practice.",
+      "zh": "我很兴奋，因为晚些时候我有合唱团练习。",
+      "start": 31.07,
+      "end": 34.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "Choir practice.",
+      "zh": "合唱团练习。",
+      "start": 36.27,
+      "end": 37.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "That means you sing with other people.",
+      "zh": "那就是说你和其他人一起唱歌。",
+      "start": 37.49,
+      "end": 39.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It does.",
+      "zh": "是的。",
+      "start": 39.33,
+      "end": 39.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, that's good because we're talking all about hobbies and those are the activities that we do after work or college, or at the weekends.",
+      "zh": "嗯，那很好，因为我们要聊的都是爱好，那些是我们下班或放学后、或者周末做的活动。",
+      "start": 40.53,
+      "end": 49.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, I go to choir.",
+      "zh": "那么 Neil，我去合唱团。",
+      "start": 50.47,
+      "end": 52.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have any hobbies?",
+      "zh": "你有什么爱好吗？",
+      "start": 53.27,
+      "end": 53.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I also have a musical hobby.",
+      "zh": "有的，我也有一个音乐爱好。",
+      "start": 54.59,
+      "end": 58.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like to play guitar.",
+      "zh": "我喜欢弹吉他。",
+      "start": 58.33,
+      "end": 60.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Nice.",
+      "zh": "不错。",
+      "start": 61.07,
+      "end": 61.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How often do you play the guitar?",
+      "zh": "你多久弹一次吉他？",
+      "start": 61.43,
+      "end": 62.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "It depends.",
+      "zh": "要看情况。",
+      "start": 62.77,
+      "end": 64.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sometimes I play for a long time and often.",
+      "zh": "有时候我弹很长时间，而且经常弹。",
+      "start": 64.83,
+      "end": 68.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "Usually, if I've heard a song I like I want to learn how to play it.",
+      "zh": "通常，如果我听到一首我喜欢的歌，我就想学着弹它。",
+      "start": 69.87,
+      "end": 73.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then sometimes I don't play at all for a while, for weeks.",
+      "zh": "然后有时候我有一段时间完全不弹，好几周都不弹。",
+      "start": 73.29,
+      "end": 76.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, so you go through phases, I suppose.",
+      "zh": "好的，所以你会经历不同的阶段，我想。",
+      "start": 77.61,
+      "end": 79.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 80.79,
+      "end": 81.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "And how about your choir?",
+      "zh": "那你的合唱团呢？",
+      "start": 80.79,
+      "end": 81.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "Tell me more about that.",
+      "zh": "多跟我说说吧。",
+      "start": 81.99,
+      "end": 83.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, so I go to choir practice weekly, every Monday.",
+      "zh": "嗯，我每周去合唱团练习，每周一。",
+      "start": 83.77,
+      "end": 88.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And at the moment we're practising for a Christmas concert.",
+      "zh": "目前我们在为一场圣诞音乐会练习。",
+      "start": 88.05,
+      "end": 92.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We did just do a concert, which was really fun and we've got another one… another one coming.",
+      "zh": "我们刚做了一场音乐会，真的很有趣，我们还有另一场……另一场即将到来。",
+      "start": 92.77,
+      "end": 99.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "Right, OK.",
+      "zh": "对，好的。",
+      "start": 99.51,
+      "end": 99.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "And do you really enjoy the singing?",
+      "zh": "那你真的喜欢唱歌吗？",
+      "start": 100.69,
+      "end": 102.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "How does it make you feel?",
+      "zh": "它让你感觉如何？",
+      "start": 103.07,
+      "end": 104.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I love the singing because I put my phone in my bag and I just sing with my friends and we have a really nice group of people that do choir.",
+      "zh": "我爱唱歌，因为我把手机放进包里，就和我的朋友们一起唱歌，我们有一群非常好的人组成合唱团。",
+      "start": 104.43,
+      "end": 112.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, I really enjoy it.",
+      "zh": "所以，我真的很享受它。",
+      "start": 113.87,
+      "end": 115.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, you like playing the guitar but maybe there's a new hobby you'd like to try?",
+      "zh": "那么 Neil，你喜欢弹吉他，但也许有一个你想尝试的新爱好？",
+      "start": 115.75,
+      "end": 120.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 121.27,
+      "end": 121.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I've been playing guitar for many years, but I don't have any training and I can't read music.",
+      "zh": "嗯，我弹吉他很多年了，但我没有受过任何训练，我也看不懂乐谱。",
+      "start": 123.03,
+      "end": 129.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I thought that maybe I should learn piano and learn properly.",
+      "zh": "所以我想也许我应该学钢琴，好好地学。",
+      "start": 129.75,
+      "end": 133.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 134.33,
+      "end": 134.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That would be good.",
+      "zh": "那会很好。",
+      "start": 134.69,
+      "end": 135.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Then you can play the piano with my choir.",
+      "zh": "那你就可以为我的合唱团弹钢琴了。",
+      "start": 135.61,
+      "end": 137.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 137.63,
+      "end": 139.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "When do I start?",
+      "zh": "我什么时候开始？",
+      "start": 139.19,
+      "end": 140.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Next Monday?",
+      "zh": "下周一？",
+      "start": 140.79,
+      "end": 141.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, do you have any hobbies that aren't musical?",
+      "zh": "那么，你有什么非音乐的爱好吗？",
+      "start": 142.67,
+      "end": 145.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I like doing some exercise.",
+      "zh": "有的，我喜欢做一些运动。",
+      "start": 146.57,
+      "end": 149.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, I like running and I like doing yoga.",
+      "zh": "是的，我喜欢跑步，我喜欢做瑜伽。",
+      "start": 149.27,
+      "end": 152.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "At the moment, I'm not running regularly.",
+      "zh": "目前，我没有定期跑步。",
+      "start": 152.97,
+      "end": 155.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm running probably monthly, so once a month, which is not very good.",
+      "zh": "我大概每月跑一次，就是一个月一次，这不太好。",
+      "start": 157.45,
+      "end": 161.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'd like to run more.",
+      "zh": "我想多跑一点。",
+      "start": 162.07,
+      "end": 163.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I also run, but I struggle to do it regularly.",
+      "zh": "是啊，我也跑步，但我很难定期跑。",
+      "start": 164.15,
+      "end": 168.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think if you do it twice or three times a week, it's easy to keep going.",
+      "zh": "我觉得如果你一周跑两三次，就很容易坚持下去。",
+      "start": 168.57,
+      "end": 175.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "But once you stop, you stop for a long time.",
+      "zh": "但一旦你停下来，你就会停很长时间。",
+      "start": 176.45,
+      "end": 179.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I completely agree.",
+      "zh": "我完全同意。",
+      "start": 179.13,
+      "end": 180.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's difficult to stick to a routine with running, I find.",
+      "zh": "我发现跑步很难坚持一个常规。",
+      "start": 180.81,
+      "end": 184.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's very easy to lose your routine.",
+      "zh": "很容易失去你的常规。",
+      "start": 185.07,
+      "end": 187.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, you go to choir regularly, but you don't run regularly.",
+      "zh": "那么 Georgie，你定期去合唱团，但你不定期跑步。",
+      "start": 188.57,
+      "end": 194.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "What's this word regularly?",
+      "zh": "regularly 这个词是什么？",
+      "start": 195.47,
+      "end": 197.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, regularly means that you do something often as part of a regular routine.",
+      "zh": "嗯，regularly 的意思是你经常做某事，作为常规的一部分。",
+      "start": 197.09,
+      "end": 203.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, for example, I r egularly get a coffee when I come to work.",
+      "zh": "比如，我来上班时经常（regularly）买一杯咖啡。",
+      "start": 204.47,
+      "end": 208.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, I get a coffee most times I come to work.",
+      "zh": "所以，我大多数来上班的时候都会买咖啡。",
+      "start": 208.29,
+      "end": 211.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But I don't regularly buy lunch.",
+      "zh": "但我不定期买午餐。",
+      "start": 212.05,
+      "end": 213.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I usually bring my own lunch from home.",
+      "zh": "我通常从家里带自己的午餐。",
+      "start": 213.99,
+      "end": 216.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Saves money.",
+      "zh": "省钱。",
+      "start": 217.43,
+      "end": 218.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, what about unusual hobbies?",
+      "zh": "Neil，那不寻常的爱好呢？",
+      "start": 219.91,
+      "end": 222.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have any unusual hobbies?",
+      "zh": "你有什么不寻常的爱好吗？",
+      "start": 222.25,
+      "end": 223.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "I suppose I do.",
+      "zh": "我想我有。",
+      "start": 224.79,
+      "end": 227.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "I quite like making sauerkraut.",
+      "zh": "我挺喜欢做德国酸菜的。",
+      "start": 228.55,
+      "end": 230.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK sauerkraut.",
+      "zh": "好的，德国酸菜。",
+      "start": 231.85,
+      "end": 232.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What is sauerkraut?",
+      "zh": "德国酸菜是什么？",
+      "start": 232.45,
+      "end": 233.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a kind of food.",
+      "zh": "它是一种食物。",
+      "start": 234.11,
+      "end": 236.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "You get some cabbage and you slice it thinly and you add some salt, you crush it and you leave it.",
+      "zh": "你拿一些卷心菜，把它切成薄片，加一些盐，把它压碎，然后放着。",
+      "start": 236.53,
+      "end": 242.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "And after a while it changes into something new, which is very good for your stomach.",
+      "zh": "过一段时间后，它会变成一种新的东西，对你的胃非常好。",
+      "start": 242.95,
+      "end": 247.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, so why do you like making sauerkraut, Neil?",
+      "zh": "好的，那你为什么喜欢做德国酸菜，Neil？",
+      "start": 249.25,
+      "end": 251.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's very relaxing and it takes a while for it to be right.",
+      "zh": "它非常放松，而且需要一段时间才能做好。",
+      "start": 252.19,
+      "end": 257.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I think in today's world, we do lots of things that happen very quickly.",
+      "zh": "我觉得在当今世界，我们做很多事情都发生得非常快。",
+      "start": 257.37,
+      "end": 261.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "So it's kind of old-fashioned, but satisfying.",
+      "zh": "所以它有点老式，但令人满足。",
+      "start": 261.83,
+      "end": 264.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, makes sense.",
+      "zh": "好的，有道理。",
+      "start": 266.13,
+      "end": 266.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I wouldn't do it, but I'm glad you have found something you love.",
+      "zh": "我不会做它，但我很高兴你找到了自己喜欢的东西。",
+      "start": 267.07,
+      "end": 270.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, let's recap the language we learned during the conversation.",
+      "zh": "嗯，让我们回顾一下对话中学到的语言。",
+      "start": 276.78,
+      "end": 280.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had weekly, which means every week.",
+      "zh": "我们学了 weekly，意思是每周。",
+      "start": 280.78,
+      "end": 283.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, and monthly, every month.",
+      "zh": "是的，还有 monthly，每月。",
+      "start": 284.12,
+      "end": 286.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had regularly, often.",
+      "zh": "我们学了 regularly，经常。",
+      "start": 287.12,
+      "end": 289.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard the word choir, a group of people who sing together.",
+      "zh": "我们还听到了 choir 这个词，一群一起唱歌的人。",
+      "start": 290.04,
+      "end": 294.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 295.38,
+      "end": 297.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Thanks for listening to Real Easy English.",
+      "zh": "感谢收听 Real Easy English。",
+      "start": 297.61,
+      "end": 299.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Continue you learning on our website where you'll find worksheets and courses for all levels.",
+      "zh": "在我们的网站上继续你的学习，那里有适合所有水平的工作表和课程。",
+      "start": 300.39,
+      "end": 305.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Visit bbclearningenglish.com.",
+      "zh": "访问 bbclearningenglish.com。",
+      "start": 306.03,
+      "end": 308.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "Next time, we'll talk about the things we do to stay healthy.",
+      "zh": "下次我们会聊我们为保持健康所做的事情。",
+      "start": 308.83,
+      "end": 312.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Bye for now.",
+      "zh": "暂时拜拜。",
+      "start": 312.71,
+      "end": 313.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 313.47,
+      "end": 313.99
+    }
+  ],
+  "duration": 324.82
+}

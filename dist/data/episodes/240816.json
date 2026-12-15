@@ -1,0 +1,601 @@
+{
+  "id": "240816",
+  "pid": "p0jk8qpx",
+  "title": "Real Easy English: Talking about weekend plans",
+  "date": "2024-08-19",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e5_weekend_plans.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jk8qpx",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240816",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "looking forward to",
+      "definition": "be pleased or excited that something is going to happen",
+      "zh": "期待"
+    },
+    {
+      "term": "Grammar tip:",
+      "definition": "Use present continuous with going to to talk about plans that are certain",
+      "zh": "语法小贴士"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello, I'm Georgie.",
+      "zh": "大家好，我是 Georgie。",
+      "start": 0.0,
+      "end": 1.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 1.64,
+      "end": 2.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Welcome to Real Easy English from BBC Learning English.",
+      "zh": "欢迎收听 BBC Learning English 的《Real Easy English》。",
+      "start": 2.6,
+      "end": 5.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Every week, we have a real conversation in easy English to help you learn.",
+      "zh": "每周我们都会用简单的英语进行真实对话，帮助你学习。",
+      "start": 6.34,
+      "end": 10.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find the vocabulary from this episode and a text version to read along on our website: bbclearningenglish.com",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 找到这一集的词汇和文字版，跟着一起读。",
+      "start": 11.38,
+      "end": 17.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you, Neil?",
+      "zh": "Neil，你怎么样？",
+      "start": 26.0,
+      "end": 27.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm well, thank you, Georgie.",
+      "zh": "我很好，谢谢你，Georgie。",
+      "start": 27.62,
+      "end": 29.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 29.24,
+      "end": 29.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I am pretty good, too, thank you.",
+      "zh": "我也挺好的，谢谢。",
+      "start": 30.46,
+      "end": 31.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very excited for the weekend.",
+      "zh": "我对周末非常期待。",
+      "start": 31.6,
+      "end": 33.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, really?",
+      "zh": "哦，真的吗？",
+      "start": 33.64,
+      "end": 34.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, today we're talking all about the weekend.",
+      "zh": "今天我们要聊的都是周末。",
+      "start": 35.38,
+      "end": 38.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "We’re going to talk about what we plan to do at the weekend.",
+      "zh": "我们会聊聊周末计划做什么。",
+      "start": 38.86,
+      "end": 42.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Great!",
+      "zh": "太好了！",
+      "start": 43.18,
+      "end": 43.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's start.",
+      "zh": "我们开始吧。",
+      "start": 43.76,
+      "end": 45.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, do you have any weekend plans?",
+      "zh": "Georgie，你周末有什么计划吗？",
+      "start": 46.18,
+      "end": 49.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I do have plans.",
+      "zh": "有，我有计划。",
+      "start": 49.74,
+      "end": 51.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm going to visit my parents at the weekend.",
+      "zh": "我周末要去看望父母。",
+      "start": 51.48,
+      "end": 53.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I'm gonna get the train to my home town.",
+      "zh": "我要坐火车回我的家乡。",
+      "start": 53.92,
+      "end": 56.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 56.64,
+      "end": 57.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't really have any special plans, but I might spend lots of time doing sport with my kids.",
+      "zh": "我没什么特别的计划，不过可能会花很多时间和孩子们一起运动。",
+      "start": 57.52,
+      "end": 66.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Nice, which sports?",
+      "zh": "不错，什么运动？",
+      "start": 67.78,
+      "end": 68.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "Cricket in the summer and football as well.",
+      "zh": "夏天打板球，也踢足球。",
+      "start": 71.28,
+      "end": 73.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Nice.",
+      "zh": "不错。",
+      "start": 73.78,
+      "end": 74.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So that's what you usually do?",
+      "zh": "所以你通常就做这些？",
+      "start": 74.36,
+      "end": 75.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's what I usually do.",
+      "zh": "我通常就做这些。",
+      "start": 75.78,
+      "end": 76.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "I usually spend most of the weekend taking my kids to sport.",
+      "zh": "我周末大部分时间都在带孩子们去运动。",
+      "start": 77.12,
+      "end": 81.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you like it?",
+      "zh": "你喜欢吗？",
+      "start": 81.76,
+      "end": 82.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Actually, I really do.",
+      "zh": "其实我真的很喜欢。",
+      "start": 83.38,
+      "end": 84.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "I really do like it.",
+      "zh": "我真的很喜欢。",
+      "start": 85.14,
+      "end": 86.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's fun to watch them trying their hardest.",
+      "zh": "看着他们全力以赴，很有意思。",
+      "start": 87.26,
+      "end": 90.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ah nice!",
+      "zh": "啊，不错！",
+      "start": 91.4,
+      "end": 91.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is there anything else you'd like to do this weekend?",
+      "zh": "这个周末你还想做点别的吗？",
+      "start": 92.24,
+      "end": 94.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I might meet up with a friend and we might go for some food or maybe just a drink or we might go for a walk or something.",
+      "zh": "我可能会和朋友见面，我们可能会去吃点东西，或者就喝一杯，也可能去散步之类的。",
+      "start": 94.8,
+      "end": 105.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ooh, nice!",
+      "zh": "哦，不错！",
+      "start": 105.6,
+      "end": 106.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "And how about you, Georgie?",
+      "zh": "你呢，Georgie？",
+      "start": 106.98,
+      "end": 108.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "What do you plan to do when you get home?",
+      "zh": "你到家后计划做什么？",
+      "start": 108.56,
+      "end": 111.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, we have a lunch on Saturday.",
+      "zh": "我们周六有一顿午餐聚会。",
+      "start": 111.64,
+      "end": 114.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we live in the countryside, so we'll probably go for a walk with the dogs and we’re likely to go to the pub as well.",
+      "zh": "我们住在乡下，所以我们大概会带狗去散步，也很可能会去酒馆。",
+      "start": 114.74,
+      "end": 123.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is this a typical weekend for you?",
+      "zh": "这是你典型的周末吗？",
+      "start": 124.72,
+      "end": 127.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's not because I don't usually go home to see my parents.",
+      "zh": "不是，因为我通常不会回家看父母。",
+      "start": 127.44,
+      "end": 131.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Most weekends I stay in London.",
+      "zh": "大多数周末我都待在伦敦。",
+      "start": 132.28,
+      "end": 133.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I meet some friends.",
+      "zh": "我会和朋友见面。",
+      "start": 134.28,
+      "end": 135.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 135.92,
+      "end": 136.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So this is not a typical weekend, but it's nice to visit my parents.",
+      "zh": "所以这不是一个典型的周末，不过能去看父母很好。",
+      "start": 136.22,
+      "end": 139.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are you looking forward to?",
+      "zh": "你期待什么？",
+      "start": 140.62,
+      "end": 142.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This weekend?",
+      "zh": "这个周末吗？",
+      "start": 142.44,
+      "end": 143.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 143.44,
+      "end": 143.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm really looking forward to spending time in the countryside.",
+      "zh": "我非常期待在乡下待着。",
+      "start": 144.6,
+      "end": 148.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When I'm in London, I really miss the peace and quiet.",
+      "zh": "在伦敦的时候，我真的很想念那份宁静。",
+      "start": 148.78,
+      "end": 152.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I miss my dog.",
+      "zh": "我也想我的狗。",
+      "start": 152.2,
+      "end": 153.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I'm looking forward to seeing my dog.",
+      "zh": "所以我很期待见到我的狗。",
+      "start": 154.1,
+      "end": 155.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's good to get some fresh air.",
+      "zh": "呼吸新鲜空气也很好。",
+      "start": 156.16,
+      "end": 158.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, exactly, exactly.",
+      "zh": "是的，没错，没错。",
+      "start": 158.5,
+      "end": 160.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, you said you are l ooking forward to being in the countryside.",
+      "zh": "Georgie，你说你期待待在乡下。",
+      "start": 160.98,
+      "end": 166.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I did.",
+      "zh": "对，我说了。",
+      "start": 166.16,
+      "end": 166.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "And looking forward to means that you're excited about something you're going to do in the future.",
+      "zh": "looking forward to 的意思是，你对将来要做的某件事感到兴奋。",
+      "start": 167.4,
+      "end": 174.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Exactly, yes.",
+      "zh": "没错，是的。",
+      "start": 174.68,
+      "end": 175.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like I'm l ooking forward to seeing my dog.",
+      "zh": "比如我期待见到我的狗。",
+      "start": 176.0,
+      "end": 178.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is your dog looking forward to seeing you?",
+      "zh": "你的狗期待见到你吗？",
+      "start": 178.26,
+      "end": 180.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I'm sure he is.",
+      "zh": "期待，我肯定它期待。",
+      "start": 181.12,
+      "end": 182.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, I have quite clear plans.",
+      "zh": "Neil，我的计划很明确。",
+      "start": 183.4,
+      "end": 185.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I know what I'm going to do this weekend.",
+      "zh": "我知道我这个周末要做什么。",
+      "start": 185.76,
+      "end": 188.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And to talk about plans like that we usually use be going to or the present continuous so I said, I'm going to visit my parents at the weekend.",
+      "zh": "谈论这样的计划时，我们通常用 be going to 或现在进行时，所以我说：我要去看望父母（I'm going to visit my parents at the weekend）。",
+      "start": 188.5,
+      "end": 198.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And sometimes we shorten going to to gonna when we're speaking quickly.",
+      "zh": "有时候说话快的时候，我们会把 going to 缩略成 gonna。",
+      "start": 199.16,
+      "end": 204.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, now your plans are certain.",
+      "zh": "对，你的计划是确定的。",
+      "start": 205.02,
+      "end": 207.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mine are not so certain.",
+      "zh": "我的就不那么确定了。",
+      "start": 207.7,
+      "end": 209.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I used might and may.",
+      "zh": "所以我用了 might 和 may。",
+      "start": 209.92,
+      "end": 212.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "I said I might meet my friend.",
+      "zh": "我说我可能会见朋友（I might meet my friend）。",
+      "start": 212.94,
+      "end": 215.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "I may go for a meal or I may go for a drink.",
+      "zh": "我可能去吃饭，也可能去喝一杯。",
+      "start": 215.88,
+      "end": 218.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "It means I'm not completely sure.",
+      "zh": "意思是，我不是完全确定。",
+      "start": 219.16,
+      "end": 221.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, Neil, I'm sure whatever you do this weekend, you'll have a nice time.",
+      "zh": "Neil，我相信不管你这个周末做什么，你都会过得很开心。",
+      "start": 228.32,
+      "end": 232.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, let's look at the vocabulary we learned during the conversation.",
+      "zh": "好，我们来看看对话里学到的词汇吧。",
+      "start": 232.8,
+      "end": 235.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "We learned might, which we use to talk about possible plans.",
+      "zh": "我们学了 might，用来谈论可能的计划。",
+      "start": 236.52,
+      "end": 240.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "I might meet my friend.",
+      "zh": "我可能会见我的朋友。",
+      "start": 240.94,
+      "end": 242.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Going to which we used to talk about future plans that are a little bit more certain.",
+      "zh": "going to，我们用它来谈论稍微确定一些的未来计划。",
+      "start": 243.46,
+      "end": 248.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I'm going to visit my parents this weekend.",
+      "zh": "我这个周末要去看望父母。",
+      "start": 248.54,
+      "end": 250.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "And looking forward to which means to be pleased or excited that something is going to happen.",
+      "zh": "还有 looking forward to，意思是很高兴或很兴奋某件事将要发生。",
+      "start": 250.96,
+      "end": 257.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's it for this episode off Real Easy English, but I'm looking forward to the next episode when we'll talk about saving the planet.",
+      "zh": "这一集《Real Easy English》就到这里，不过我很期待下一集，到时候我们会聊拯救地球。",
+      "start": 260.9,
+      "end": 268.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you can't wait, you can find lots of courses, programmes and activities on our website: bbclearningenglish.com",
+      "zh": "如果你等不及，可以在我们的网站 bbclearningenglish.com 找到很多课程、节目和活动。",
+      "start": 268.94,
+      "end": 274.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Bye for now.",
+      "zh": "先说再见啦。",
+      "start": 277.2,
+      "end": 277.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 278.1,
+      "end": 278.4
+    }
+  ],
+  "duration": 288.12
+}

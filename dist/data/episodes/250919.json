@@ -1,0 +1,632 @@
+{
+  "id": "250919",
+  "pid": "p0m3sqsb",
+  "title": "Real Easy English: Talking about saving money",
+  "date": "2025-09-19",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_saving_money_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0m3sqsb",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250919",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_saving_money_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "budget",
+      "definition": "a set amount of money you plan to spend",
+      "zh": "预算"
+    },
+    {
+      "term": "shop around",
+      "definition": "look in several places for the best price before buying something",
+      "zh": "货比三家"
+    },
+    {
+      "term": "offer/deal",
+      "definition": "special low price for something",
+      "zh": "优惠/特价"
+    },
+    {
+      "term": "on offer",
+      "definition": "has a special, cheaper price",
+      "zh": "特价中/打折"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 4.36,
+      "end": 10.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.7,
+      "end": 11.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 11.38,
+      "end": 12.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "Remember, you can watch this podcast with subtitles to help you on our website, bbclearningenglish.com.",
+      "zh": "记得，你可以在我们的网站 bbclearningenglish.com 上带字幕看这个播客来帮助你。",
+      "start": 12.8,
+      "end": 17.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hello, Phil, how are you doing?",
+      "zh": "你好 Phil，你怎么样？",
+      "start": 26.24,
+      "end": 27.72
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hi, Beth.",
+      "zh": "嗨，Beth。",
+      "start": 28.04,
+      "end": 28.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm great.",
+      "zh": "我很好。",
+      "start": 28.62,
+      "end": 29.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 29.94,
+      "end": 30.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm good.",
+      "zh": "我挺好的。",
+      "start": 30.62,
+      "end": 31.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Although I spent a lot of money this weekend.",
+      "zh": "虽然我这个周末花了很多钱。",
+      "start": 31.9,
+      "end": 35.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "And interestingly, today we are talking about saving money.",
+      "zh": "有趣的是，今天我们来聊存钱。",
+      "start": 35.9,
+      "end": 41.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "Now, on the podcast we have talked about money before, but today we are going to be talking about how to save money, not spend it as much.",
+      "zh": "在播客里我们以前聊过钱，但今天我们要聊如何存钱，不花那么多。",
+      "start": 42.14,
+      "end": 52.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "That could be very useful, I'm sure.",
+      "zh": "那肯定会很有用，我相信。",
+      "start": 52.84,
+      "end": 54.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 54.84,
+      "end": 55.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's start.",
+      "zh": "我们开始吧。",
+      "start": 55.96,
+      "end": 56.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 56.66,
+      "end": 58.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "Beth, are you good at saving money?",
+      "zh": "Beth，你擅长存钱吗？",
+      "start": 58.54,
+      "end": 61.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "擅长。",
+      "start": 64.24,
+      "end": 64.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think I'm quite good at saving money.",
+      "zh": "我觉得我挺擅长存钱的。",
+      "start": 65.02,
+      "end": 67.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "Although I do really enjoy going out and enjoying myself, so I'm quite happy to go out with friends and spend some money.",
+      "zh": "虽然我确实很喜欢出去玩、享受生活，所以我很乐意和朋友出去花点钱。",
+      "start": 67.38,
+      "end": 77.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I don't think I waste money.",
+      "zh": "但我觉得我不浪费钱。",
+      "start": 77.66,
+      "end": 79.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "I don't spend it on, on things that I don't need.",
+      "zh": "我不会把钱花在我不需要的东西上。",
+      "start": 80.12,
+      "end": 83.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 84.6,
+      "end": 85.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "Are you good at saving?",
+      "zh": "你擅长存钱吗？",
+      "start": 85.48,
+      "end": 86.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "I think I'm similar.",
+      "zh": "我觉得我差不多。",
+      "start": 86.4,
+      "end": 88.16
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm quite careful with money, so I don't spend lots of money on new clothes and things like that.",
+      "zh": "我对钱挺谨慎的，所以我不会在新衣服之类的东西上花很多钱。",
+      "start": 88.74,
+      "end": 98.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "There are some things I'll spend money on, but it's always within what I can afford.",
+      "zh": "有些东西我会花钱，但总是在我负担得起的范围内。",
+      "start": 98.8,
+      "end": 103.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if I have to spend a lot of money, I tend to think about it a lot beforehand.",
+      "zh": "如果我不得不花很多钱，我往往会事先想很多。",
+      "start": 104.92,
+      "end": 110.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "I find it quite hard.",
+      "zh": "我觉得这挺难的。",
+      "start": 111.66,
+      "end": 112.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, yeah, I'm quite careful with money, and that makes it easy to save money.",
+      "zh": "所以，对，我对钱挺谨慎的，这让存钱变得容易。",
+      "start": 112.62,
+      "end": 116.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 116.04,
+      "end": 116.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "Is there anything that you're saving for at the moment?",
+      "zh": "你现在在为什么存钱吗？",
+      "start": 116.72,
+      "end": 119.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes.",
+      "zh": "有。",
+      "start": 120.8,
+      "end": 121.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "We've got a big holiday coming up.",
+      "zh": "我们有一个大假期要来了。",
+      "start": 121.08,
+      "end": 123.26
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm going to Argentina for Christmas with the family.",
+      "zh": "圣诞节我要和家人去阿根廷。",
+      "start": 123.42,
+      "end": 125.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "But that's very expensive.",
+      "zh": "但那很贵。",
+      "start": 126.78,
+      "end": 127.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, yeah, we're putting money towards that.",
+      "zh": "所以，对，我们在为那个存钱。",
+      "start": 129.2,
+      "end": 131.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 131.84,
+      "end": 132.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 132.54,
+      "end": 132.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm also saving for a holiday at the moment, So we've decided we have a budget.",
+      "zh": "我现在也在为假期存钱，所以我们决定我们有一个预算。",
+      "start": 132.98,
+      "end": 139.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "So that means a specific amount of money that we're going to spend, and we're saving up that amount, and we're hopefully not going to spend any more than that.",
+      "zh": "那意味着一个我们打算花的具体金额，我们在存那个金额，希望不会花超过那个数。",
+      "start": 139.1,
+      "end": 150.83
+    },
+    {
+      "speaker": "Phil",
+      "en": "Are you good at sticking to a budget?",
+      "zh": "你擅长遵守预算吗？",
+      "start": 151.74,
+      "end": 153.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I think I am good at sticking to a budget.",
+      "zh": "对，我觉得我擅长遵守预算。",
+      "start": 154.62,
+      "end": 157.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "I make sure that I try to spend less and save more.",
+      "zh": "我确保我尽量少花多存。",
+      "start": 158.32,
+      "end": 163.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "So one thing I do with holidays, but also with any big thing that I'm buying, is I shop around.",
+      "zh": "我在假期上、也在买任何大件东西时做的一件事，就是货比三家。",
+      "start": 164.94,
+      "end": 172.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I go to different websites or different shops and make sure that I'm getting the best thing for the best price.",
+      "zh": "我去不同的网站或不同的商店，确保我以最好的价格买到最好的东西。",
+      "start": 172.12,
+      "end": 180.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "Because as you know, you might find the same thing on one website for £100 more than something else.",
+      "zh": "因为你知道，你可能在某个网站上看到同样的东西比别处贵 100 英镑。",
+      "start": 180.7,
+      "end": 189.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I think shopping around is a good way to save money.",
+      "zh": "所以我觉得货比三家是存钱的好方法。",
+      "start": 189.46,
+      "end": 192.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "Have you got any tips on saving money?",
+      "zh": "你有存钱的技巧吗？",
+      "start": 192.78,
+      "end": 194.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, I definitely do that.",
+      "zh": "嗯，我肯定那样做。",
+      "start": 195.38,
+      "end": 196.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "I definitely shop around.",
+      "zh": "我肯定货比三家。",
+      "start": 196.96,
+      "end": 199.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "Especially if it's something big.",
+      "zh": "尤其是大件东西。",
+      "start": 199.02,
+      "end": 201.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'll look at where I can get it cheaper.",
+      "zh": "我会看看哪里能买得更便宜。",
+      "start": 201.76,
+      "end": 204.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "The other thing I do, I do my food shopping every week online, and I go to the website and the first thing I look at is I look at the offers.",
+      "zh": "我做的另一件事是，我每周在网上买食物，我去网站，第一件事就是看优惠。",
+      "start": 205.56,
+      "end": 216.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "I look to see if there's anything that we always buy that I can get cheaper.",
+      "zh": "我看看有没有我们总是买的东西可以买得更便宜。",
+      "start": 217.72,
+      "end": 222.86
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I try to again, more or less stick to a budget.",
+      "zh": "我也尽量，或多或少遵守预算。",
+      "start": 223.92,
+      "end": 227.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "So maybe buy different things in different weeks.",
+      "zh": "所以也许在不同的星期买不同的东西。",
+      "start": 227.76,
+      "end": 230.7
+    },
+    {
+      "speaker": "Phil",
+      "en": "If something's a bit expensive, I don't buy it very often, maybe once a month rather than every week.",
+      "zh": "如果某样东西有点贵，我不常买，也许一个月一次而不是每周。",
+      "start": 230.74,
+      "end": 237.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I think those offers are really good.",
+      "zh": "对，我觉得那些优惠真的很好。",
+      "start": 237.68,
+      "end": 240.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "When you see something that's buy one, get one free or 50p off.",
+      "zh": "当你看到买一送一或便宜 50 便士的东西时。",
+      "start": 240.26,
+      "end": 245.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think that's always a good way to save money.",
+      "zh": "我觉得那总是存钱的好方法。",
+      "start": 246.58,
+      "end": 249.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "But sometimes you see an offer and you think, 'I really need this thing'.",
+      "zh": "但有时你看到一个优惠，你想：「我真的需要这个东西」。",
+      "start": 249.68,
+      "end": 255.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "And actually, maybe you don't need it.",
+      "zh": "其实，也许你并不需要它。",
+      "start": 256.52,
+      "end": 258.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "You just see the offer and think, ‘I can save money’.",
+      "zh": "你只是看到优惠，想「我可以省钱」。",
+      "start": 258.58,
+      "end": 261.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "And actually you end up spending more money.",
+      "zh": "其实你最后花了更多钱。",
+      "start": 261.7,
+      "end": 264.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 265.04,
+      "end": 265.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "It can be hard to resist a good deal, can't it?",
+      "zh": "很难抗拒一个好优惠，对吧？",
+      "start": 265.1,
+      "end": 267.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "没错。",
+      "start": 268.0,
+      "end": 268.18
+    },
+    {
+      "speaker": "Phil",
+      "en": "When you see one of them, maybe the offer doesn't save you money.",
+      "zh": "当你看到其中一个时，也许那个优惠并不能帮你省钱。",
+      "start": 268.86,
+      "end": 272.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "没错。",
+      "start": 272.46,
+      "end": 273.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 273.06,
+      "end": 281.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, let's recap the vocabulary we heard during the conversation.",
+      "zh": "好，我们来回顾一下对话中听到的词汇。",
+      "start": 281.09,
+      "end": 285.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had budget.",
+      "zh": "我们学了 budget。",
+      "start": 285.87,
+      "end": 286.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "A budget is a plan for how much you want to spend.",
+      "zh": "预算是你打算花多少钱的计划。",
+      "start": 287.73,
+      "end": 291.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you shop around for something, you look in several places to try and find the cheapest price.",
+      "zh": "如果你为某样东西 shop around，你会在几个地方看，试图找到最便宜的价格。",
+      "start": 291.83,
+      "end": 297.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "We also heard offer, which is a special lower price for something, and we can also describe something as being on offer.",
+      "zh": "我们还听到了 offer，它是某样东西的特殊低价，我们也可以形容某样东西 on offer（在特价中）。",
+      "start": 298.23,
+      "end": 307.49
+    },
+    {
+      "speaker": "Phil",
+      "en": "We also had deal which is similar to offer.",
+      "zh": "我们还学了 deal，它和 offer 类似。",
+      "start": 308.41,
+      "end": 310.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "If a shop has a deal on, then they lower the price to encourage you to buy something.",
+      "zh": "如果一家商店有 deal，他们会降价来鼓励你购买。",
+      "start": 311.33,
+      "end": 316.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一期 Real Easy English 就到这里。",
+      "start": 317.23,
+      "end": 320.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "Why not test what you've learnt on our website where we have a worksheet: bbclearningenglish.com.",
+      "zh": "为什么不在我们的网站上用练习题检验一下你学到的内容呢：bbclearningenglish.com。",
+      "start": 321.27,
+      "end": 326.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "We'll be back next week with another real easy English conversation.",
+      "zh": "下周我们会带着另一段真实的简单英语对话回来。",
+      "start": 329.01,
+      "end": 333.19
+    },
+    {
+      "speaker": "Phil",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 333.89,
+      "end": 334.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 334.39,
+      "end": 334.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 335.07,
+      "end": 335.47
+    }
+  ],
+  "duration": 341.44
+}

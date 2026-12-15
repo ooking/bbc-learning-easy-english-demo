@@ -1,0 +1,543 @@
+{
+  "id": "250822",
+  "pid": "p0lyfcr2",
+  "title": "Real Easy English: Talking about mess",
+  "date": "2025-08-22",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_mess_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0lyfcr2",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250822",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_mess__worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_mess__transcript.pdf",
+  "vocab": [
+    {
+      "term": "mess",
+      "definition": "something that is dirty or untidy messy describes a place that is untidy or dirty, or a person that doesn't clean things and makes a mess",
+      "zh": "凌乱；脏乱"
+    },
+    {
+      "term": "tidy",
+      "definition": "describes a place that is clean, or a person that cleans things and doesn't make a mess",
+      "zh": "整洁的"
+    },
+    {
+      "term": "to-do list",
+      "definition": "a list of tasks or jobs you need to do",
+      "zh": "待办清单"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎收听 Real Easy English。",
+      "start": 0.21,
+      "end": 4.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们会用简单的英语进行真实对话，帮助你学习。",
+      "start": 4.95,
+      "end": 10.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.89,
+      "end": 11.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 11.51,
+      "end": 13.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find a video version of this podcast and a worksheet to help you learn on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到这个播客的视频版和帮助你学习的学习单。",
+      "start": 13.55,
+      "end": 19.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hello, Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 28.01,
+      "end": 29.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you today?",
+      "zh": "你今天怎么样？",
+      "start": 29.57,
+      "end": 30.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you, Beth.",
+      "zh": "我很好，谢谢你，Beth。",
+      "start": 30.87,
+      "end": 32.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 32.43,
+      "end": 33.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very good, very good.",
+      "zh": "我很好，很好。",
+      "start": 33.31,
+      "end": 34.09
+    },
+    {
+      "speaker": "Beth",
+      "en": "Today we are talking about mess.",
+      "zh": "今天我们要聊的是 mess（凌乱）。",
+      "start": 34.09,
+      "end": 38.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "Now, mess is when something is untidy.",
+      "zh": "mess 指的是某样东西不整洁的状态。",
+      "start": 39.35,
+      "end": 42.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "I left my house in a bit of a mess this morning.",
+      "zh": "我今天早上出门时，家里有点乱。",
+      "start": 43.39,
+      "end": 47.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh dear, Beth.",
+      "zh": "哎呀，Beth。",
+      "start": 48.19,
+      "end": 48.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's not very good.",
+      "zh": "这可不太好。",
+      "start": 48.81,
+      "end": 50.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "I slept in a bit too long.",
+      "zh": "我睡过头了一点。",
+      "start": 50.89,
+      "end": 53.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "My kitchen is a mess.",
+      "zh": "我的厨房乱糟糟的。",
+      "start": 53.79,
+      "end": 55.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "There are pans on the side.",
+      "zh": "台面上有锅。",
+      "start": 55.95,
+      "end": 58.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "I don't want to think about it really.",
+      "zh": "我真的不想去想它。",
+      "start": 59.17,
+      "end": 61.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Beth, that sounds disgusting.",
+      "zh": "Beth，那听起来真恶心。",
+      "start": 62.11,
+      "end": 63.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are you a messy person in general?",
+      "zh": "你平时是个邋遢的人吗？",
+      "start": 63.25,
+      "end": 66.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "I like things to be clean, but if there is a bit of mess, I'm OK with it.",
+      "zh": "我喜欢东西干净，但如果有点乱，我也能接受。",
+      "start": 66.69,
+      "end": 72.77
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I try to sort out the mess as soon as I can.",
+      "zh": "但我会尽量尽快把乱糟糟的地方收拾好。",
+      "start": 72.77,
+      "end": 77.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "But you know how sometimes you cook dinner, for example, and then I don't do the washing up immediately because I want to eat my food hot.",
+      "zh": "但你知道的，有时候比如你做了晚饭，然后我不会马上洗碗，因为我想趁热吃。",
+      "start": 79.09,
+      "end": 90.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I will eat, relax for a bit, and then I will clean the kitchen.",
+      "zh": "所以我会先吃饭，放松一会儿，然后再清理厨房。",
+      "start": 90.05,
+      "end": 95.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have like a rule in your house for the length of time you can leave the washing up?",
+      "zh": "你们家有没有规定，碗最多可以放多久不洗？",
+      "start": 96.33,
+      "end": 102.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like, does it have to be that evening or can it be the next day?",
+      "zh": "比如，必须当天晚上洗，还是可以等到第二天？",
+      "start": 103.49,
+      "end": 107.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "I like it to be that evening, but it's not always that evening, which I don't like.",
+      "zh": "我喜欢当天晚上洗，但并不总是当天晚上洗，这一点我不喜欢。",
+      "start": 108.17,
+      "end": 114.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you in your house?",
+      "zh": "你们家呢？",
+      "start": 114.83,
+      "end": 117.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "Is it tidy?",
+      "zh": "整洁吗？",
+      "start": 117.95,
+      "end": 118.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "Is it messy?",
+      "zh": "还是乱糟糟的？",
+      "start": 119.29,
+      "end": 119.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's usually quite tidy because I live with two other people.",
+      "zh": "通常挺整洁的，因为我和另外两个人一起住。",
+      "start": 120.65,
+      "end": 124.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So we all try to be considerate with the shared spaces.",
+      "zh": "所以我们都会尽量体谅彼此，照顾好共用空间。",
+      "start": 125.21,
+      "end": 130.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, yeah.",
+      "zh": "所以，对。",
+      "start": 132.13,
+      "end": 132.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And my room, I try to tidy every few days.",
+      "zh": "我的房间，我会尽量每隔几天整理一次。",
+      "start": 132.59,
+      "end": 136.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, yeah.",
+      "zh": "所以，对。",
+      "start": 137.13,
+      "end": 137.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "That sounds quite tidy.",
+      "zh": "听起来挺整洁的。",
+      "start": 138.15,
+      "end": 139.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Beth, do you have a favourite job to do around the house?",
+      "zh": "Beth，你在家里最喜欢做哪项家务？",
+      "start": 139.21,
+      "end": 142.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or a least favourite job?",
+      "zh": "或者最不喜欢哪项？",
+      "start": 142.97,
+      "end": 144.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have a least favourite job and that is washing up.",
+      "zh": "我有一项最不喜欢的家务，那就是洗碗。",
+      "start": 145.85,
+      "end": 149.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "I hate washing the dishes, but we have a dishwasher so I use the dishwasher.",
+      "zh": "我讨厌洗盘子，但我们有洗碗机，所以我用洗碗机。",
+      "start": 150.23,
+      "end": 155.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "But there are some things, like some pans that I should wash up.",
+      "zh": "但有些东西，比如一些锅，我应该自己洗。",
+      "start": 156.39,
+      "end": 161.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I sometimes do them, but my husband does them quite a lot.",
+      "zh": "所以我有时会洗，但我丈夫经常洗。",
+      "start": 162.89,
+      "end": 167.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is there any way that you make washing up a more enjoyable activity?",
+      "zh": "有什么办法能让洗碗变得更有趣一点吗？",
+      "start": 167.83,
+      "end": 173.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "There is.",
+      "zh": "有。",
+      "start": 173.43,
+      "end": 173.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "I put music on, I put a song on, and I make sure I've finished by the end of the song, and it just makes me happy because I can just sing along and not focus on hating washing up.",
+      "zh": "我会放音乐，放一首歌，并确保在歌曲结束前洗完，这让我很开心，因为我可以跟着唱，不用一直想着讨厌洗碗。",
+      "start": 174.87,
+      "end": 187.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it's not even that bad.",
+      "zh": "而且其实也没那么糟。",
+      "start": 187.33,
+      "end": 188.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I quite like tidying my room because I find it quite satisfying, because you, you end up with a good result at the end.",
+      "zh": "我挺喜欢整理我的房间，因为我觉得这很有满足感，因为最后你会得到一个很好的结果。",
+      "start": 189.61,
+      "end": 198.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You have a tidy space to relax in and spend time in.",
+      "zh": "你会有一个整洁的空间可以放松、在里面待着。",
+      "start": 198.87,
+      "end": 203.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's actually on my to-do list at the moment.",
+      "zh": "这其实正是我目前待办清单上的一项。",
+      "start": 204.27,
+      "end": 206.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Later I'm going to go home and tidy my room.",
+      "zh": "待会儿我要回家整理我的房间。",
+      "start": 207.19,
+      "end": 210.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Beth, do you have anything on your to-do list?",
+      "zh": "Beth，你的待办清单上有要做的事吗？",
+      "start": 211.05,
+      "end": 213.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "I do need to hoover, so hoovering is on my to-do list.",
+      "zh": "我确实需要吸尘，所以吸尘在我的待办清单上。",
+      "start": 214.29,
+      "end": 219.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "A to-do list is a list of jobs that you need to do.",
+      "zh": "待办清单就是一份你需要完成的任务清单。",
+      "start": 219.71,
+      "end": 224.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I do need to hoover.",
+      "zh": "所以我确实需要吸尘。",
+      "start": 224.73,
+      "end": 226.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I'm not sure if I'll do it today.",
+      "zh": "但我不确定今天会不会做。",
+      "start": 227.35,
+      "end": 229.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "I might do it tomorrow.",
+      "zh": "我可能会明天做。",
+      "start": 229.81,
+      "end": 231.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, let's recap the vocabulary we heard during the conversation, starting with mess.",
+      "zh": "好的，让我们回顾一下对话中听到的词汇，先从 mess 开始。",
+      "start": 238.09,
+      "end": 245.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "A mess is when something is untidy or dirty.",
+      "zh": "mess 指的是某样东西不整洁或脏兮兮的状态。",
+      "start": 245.77,
+      "end": 249.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, this morning I left my kitchen in a bit of a mess.",
+      "zh": "比如，今天早上我出门时，我的厨房有点乱。",
+      "start": 250.03,
+      "end": 254.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also used the adjective messy to describe a dirty or untidy place.",
+      "zh": "我们还用了形容词 messy 来描述一个脏兮兮或不整洁的地方。",
+      "start": 254.63,
+      "end": 260.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We can also describe a person as messy, which means that they don't clean things and they often make a mess.",
+      "zh": "我们也可以用 messy 来描述一个人，意思是他们不打扫东西，而且经常把地方弄乱。",
+      "start": 260.69,
+      "end": 267.51
+    },
+    {
+      "speaker": "Beth",
+      "en": "The opposite of messy is tidy.",
+      "zh": "messy 的反义词是 tidy。",
+      "start": 268.19,
+      "end": 271.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "So a place, like your bedroom, or Georgie's bedroom, can be tidy, and you can also be described as a tidy person.",
+      "zh": "所以一个地方，比如你的卧室，或者 Georgie 的卧室，可以是 tidy 的，你也可以被形容为一个 tidy 的人。",
+      "start": 271.53,
+      "end": 281.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's if you usually clean things and don't make a mess.",
+      "zh": "这指的是你通常会打扫东西，不会把地方弄乱。",
+      "start": 281.23,
+      "end": 285.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And a to-do list is a list of jobs you need to do – sometimes jobs around the house, like cleaning.",
+      "zh": "to-do list 是一份你需要完成的任务清单——有时是家里的事，比如打扫。",
+      "start": 285.91,
+      "end": 291.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 292.35,
+      "end": 296.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you've enjoyed this episode about mess and want to learn more vocabulary for cleaning, Georgie has made a video – Phrasal verbs for housework.",
+      "zh": "如果你喜欢这期关于 mess 的节目，想学习更多打扫方面的词汇，Georgie 做了一个视频——《做家务的短语动词》。",
+      "start": 296.69,
+      "end": 307.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "Find it on our website, bbclearningenglish.com.",
+      "zh": "在我们的网站 bbclearningenglish.com 上可以找到它。",
+      "start": 307.67,
+      "end": 309.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And don't forget to try the worksheet on our website to test what you've learned.",
+      "zh": "别忘了试试我们网站上的学习单，测试一下你学到的东西。",
+      "start": 312.35,
+      "end": 316.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We'll be back next week with another conversation in easy English.",
+      "zh": "我们下周会带着另一段简单英语对话回来。",
+      "start": 316.73,
+      "end": 320.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 320.71,
+      "end": 321.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 321.21,
+      "end": 321.49
+    }
+  ],
+  "duration": 327.92
+}

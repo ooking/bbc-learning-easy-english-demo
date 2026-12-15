@@ -1,0 +1,672 @@
+{
+  "id": "261204",
+  "pid": "p0prg0ld",
+  "title": "Talking about online shopping",
+  "date": "2026-12-04",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261204_REE_online_shopping_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0prg0ld",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261204",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261204_REE_online_shopping_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261204_REE_online_shopping_transcript.pdf",
+  "vocab": [
+    {
+      "term": "return",
+      "definition": "send back for a refund",
+      "zh": "退货；寄回退款"
+    },
+    {
+      "term": "shipping",
+      "definition": "delivery costs",
+      "zh": "运费；配送费"
+    },
+    {
+      "term": "reviews",
+      "definition": "short pieces of writing or videos showing what other customers think about the product or service being sold",
+      "zh": "评价；评论"
+    },
+    {
+      "term": "track",
+      "definition": "follow the estimated time of delivery for what you have ordered",
+      "zh": "追踪（包裹配送）"
+    },
+    {
+      "term": "bulk-buy",
+      "definition": "buy something in large quantities in one order, usually to save money in the long term",
+      "zh": "大批量采购"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Becca",
+      "en": "Hi Georgie.",
+      "zh": "嗨，Georgie。",
+      "start": 0.0,
+      "end": 1.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi Becca.",
+      "zh": "嗨，Becca。",
+      "start": 1.14,
+      "end": 1.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "Georgie, you're looking very smiley today.",
+      "zh": "Georgie，你今天看起来笑容满面的。",
+      "start": 2.76,
+      "end": 5.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Am I?",
+      "zh": "是吗？",
+      "start": 5.5,
+      "end": 6.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think it might be because I got a very exciting package in the post yesterday.",
+      "zh": "我想可能是因为我昨天收到一个特别让人兴奋的包裹。",
+      "start": 6.48,
+      "end": 11.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ooh OK!",
+      "zh": "哦，好吧！",
+      "start": 12.38,
+      "end": 12.64
+    },
+    {
+      "speaker": "Becca",
+      "en": "Was this something that you bought online?",
+      "zh": "这是你网购的东西吗？",
+      "start": 13.5,
+      "end": 15.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was actually.",
+      "zh": "还真是。",
+      "start": 16.1,
+      "end": 17.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I had some vouchers that I could only use online... so I did.",
+      "zh": "我有一些只能在线上用的优惠券……所以我就用了。",
+      "start": 17.68,
+      "end": 22.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I bought it online.",
+      "zh": "我在网上买的。",
+      "start": 22.42,
+      "end": 23.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 23.06,
+      "end": 23.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, today on Real Easy English, we're talking about online shopping.",
+      "zh": "那么，今天在 Real Easy English，我们来聊聊网购。",
+      "start": 23.96,
+      "end": 27.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ooh.",
+      "zh": "哦。",
+      "start": 28.3,
+      "end": 28.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But our listeners need to know that they can find a free worksheet and transcript on our website, bbclearningenglish.com.",
+      "zh": "不过听众们要知道，你们可以在我们的网站 bbclearningenglish.com 上找到免费的练习题和文字稿。",
+      "start": 28.74,
+      "end": 34.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, Georgie, I'm really excited to hear about your exciting package.",
+      "zh": "那么，Georgie，我真的很想听听你那个让人兴奋的包裹。",
+      "start": 42.07,
+      "end": 46.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "好啊。",
+      "start": 46.53,
+      "end": 46.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, I have a wedding coming up and it's a winter wedding, so I needed to buy some warmer wedding-guest dresses.",
+      "zh": "是这样，我马上要参加一场婚礼，而且是冬季婚礼，所以我需要买几条更保暖的婚礼宾客裙。",
+      "start": 47.11,
+      "end": 55.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, I only need one, but I bought a few options so that I could try them on at home and then decide, but unfortunately, I really like them all, so I need to make a decision.",
+      "zh": "其实我只需要一条，但我买了几个款式，想在家试穿后再决定，可惜我每条都很喜欢，所以得做个决定了。",
+      "start": 55.35,
+      "end": 68.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 68.93,
+      "end": 70.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, your plan was to return two of the dresses?",
+      "zh": "所以，你原本打算退掉其中两条裙子？",
+      "start": 70.43,
+      "end": 73.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was, yeah.",
+      "zh": "对，是的。",
+      "start": 74.27,
+      "end": 75.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I still think I should because I can't... I can't keep all three.",
+      "zh": "我还是觉得应该退，因为我不能……我不能三条都留着。",
+      "start": 75.33,
+      "end": 79.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 79.59,
+      "end": 79.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, to return something is to send it back to where it came from, which... it could be a good thing, but sometimes you have to pay to send something back.",
+      "zh": "所以，退货就是把东西寄回它来的地方，这……可能是件好事，但有时寄回去还得自己付钱。",
+      "start": 79.73,
+      "end": 91.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Luckily, the shipping, the return shipping, is included, so it's fine.",
+      "zh": "幸运的是，运费，也就是退货运费，已经包含在内了，所以没问题。",
+      "start": 91.99,
+      "end": 96.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I just need to make... I just need to make the decision.",
+      "zh": "我只需要做……我只需要做决定就行。",
+      "start": 96.83,
+      "end": 99.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Becca, what was the last thing you bought online?",
+      "zh": "Becca，你最近一次网购买了什么？",
+      "start": 99.63,
+      "end": 101.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "The last thing I bought online was some tech.",
+      "zh": "我最近网购的是一些电子产品。",
+      "start": 102.63,
+      "end": 106.55
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I bought a phone and a camera and a tablet from a tech store that I buy from often.",
+      "zh": "我在一家我常买的电子产品店买了一部手机、一台相机和一台平板电脑。",
+      "start": 107.13,
+      "end": 115.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "They sell refurbished tech.",
+      "zh": "他们卖的是翻新电子产品。",
+      "start": 115.85,
+      "end": 117.87
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, refurbished is when it's something old that's been fixed to be like new again.",
+      "zh": "所谓翻新，就是把旧东西修好，让它变得像新的一样。",
+      "start": 118.03,
+      "end": 124.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And why did you buy it online and not in the shop?",
+      "zh": "那你为什么在网上买，不去店里买呢？",
+      "start": 125.07,
+      "end": 127.59
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, I'm not great with technology, and sometimes when I go into a tech shop, or a tech store, I feel a little bit shy and nervous to ask questions.",
+      "zh": "嗯，我不太懂科技，有时走进电子产品店，我会有点害羞、紧张，不好意思问问题。",
+      "start": 128.33,
+      "end": 139.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "I feel really silly to ask questions about, like, the quality of the camera or how fast... I don't even know what the terms are, what the words are!",
+      "zh": "问比如相机画质怎么样、速度有多快之类的问题，我觉得特别傻……我甚至都不知道那些术语叫什么、该用什么词！",
+      "start": 139.07,
+      "end": 150.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But then maybe if you have someone to explain it to you then it's easier.",
+      "zh": "可是如果有人给你讲解，不是会更容易吗？",
+      "start": 151.17,
+      "end": 155.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But why is it better online?",
+      "zh": "为什么在网上买更好呢？",
+      "start": 155.49,
+      "end": 156.81
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, I can open up lots of different tabs on my computer and I can search for myself.",
+      "zh": "嗯，我可以在电脑上打开很多不同的标签页，自己搜索。",
+      "start": 157.81,
+      "end": 163.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "I can learn some of these things in my own time, and I can also compare lots of different types of tech and also the prices too.",
+      "zh": "我可以按自己的节奏了解这些东西，还能比较很多不同类型的电子产品和价格。",
+      "start": 164.67,
+      "end": 174.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is there anything else you like to buy online?",
+      "zh": "你还有其他喜欢在网上买的东西吗？",
+      "start": 174.97,
+      "end": 176.77
+    },
+    {
+      "speaker": "Becca",
+      "en": "I like to do my grocery shop online.",
+      "zh": "我喜欢在网上买日常食品杂货。",
+      "start": 177.17,
+      "end": 180.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 180.39,
+      "end": 181.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Interesting.",
+      "zh": "有意思。",
+      "start": 181.35,
+      "end": 181.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I think that it's very convenient and you can compare prices between shops sometimes, but the main reason I like it is because I don't have to go out and get the shopping in.",
+      "zh": "对，我觉得这样很方便，有时还能比较不同商店的价格，但我喜欢的主要原因是不用出门去把买的东西拎回来。",
+      "start": 182.59,
+      "end": 200.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't have a car, so if I go to the supermarket, I have to carry loads of heavy bags, so I don't buy food online, but I buy cleaning products and things like that because they're in bottles.",
+      "zh": "我没有车，所以去超市的话就得拎很多沉重的袋子，所以我不在网上买食物，但我会买清洁用品之类的东西，因为它们都是瓶装的。",
+      "start": 200.93,
+      "end": 213.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Things that are liquid are often quite heavy, so every now and again I do a bulk-buy.",
+      "zh": "液体类的东西往往很重，所以我每隔一段时间就会大批量采购一次。",
+      "start": 213.93,
+      "end": 220.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, that means I buy lots of things at the same time online – olive oil, cleaning products and things like that, all at once.",
+      "zh": "也就是说，我会在网上一次买很多东西——橄榄油、清洁用品之类的，全都一次买齐。",
+      "start": 221.65,
+      "end": 229.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And then I don't have to think about it.",
+      "zh": "这样我就不用再操心了。",
+      "start": 229.61,
+      "end": 231.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, Georgie, are there any things that you would never buy online?",
+      "zh": "那么，Georgie，有没有什么东西你绝对不会在网上买？",
+      "start": 231.23,
+      "end": 234.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I know I just said that I've bought some dresses, but things I wouldn't buy online are things that you need to try on, like shoes.",
+      "zh": "我知道我刚说我买了几条裙子，但我不会在网上买的是需要试穿的东西，比如鞋子。",
+      "start": 234.83,
+      "end": 243.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think with shoes it's riskier because it's more likely that they won't fit.",
+      "zh": "我觉得买鞋子风险更大，因为更有可能不合脚。",
+      "start": 243.71,
+      "end": 249.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't know if that makes sense.",
+      "zh": "不知道我这样说有没有道理。",
+      "start": 249.61,
+      "end": 250.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "No, that does make sense.",
+      "zh": "不，很有道理。",
+      "start": 251.05,
+      "end": 252.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Also perfume.",
+      "zh": "还有香水。",
+      "start": 253.55,
+      "end": 254.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, scent things that you can't... You have no idea how it smells until it arrives.",
+      "zh": "就是那种带香味的东西，你没法……在它到货之前，你根本不知道它是什么味道。",
+      "start": 255.57,
+      "end": 261.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's much better to buy in the shop.",
+      "zh": "这种还是在店里买好得多。",
+      "start": 261.53,
+      "end": 263.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you ever had any problems with buying things online?",
+      "zh": "你网购时遇到过什么问题吗？",
+      "start": 264.25,
+      "end": 268.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "I've had some problems buying things online.",
+      "zh": "我网购时遇到过一些问题。",
+      "start": 269.01,
+      "end": 271.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's more that I maybe haven't checked the reviews.",
+      "zh": "更多是因为我可能没看评价。",
+      "start": 271.95,
+      "end": 275.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, the reviews are what other people are saying about it.",
+      "zh": "评价就是其他人对它的看法。",
+      "start": 275.39,
+      "end": 279.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "Or the image used to advertise what it's selling is not what arrives.",
+      "zh": "或者宣传图片和实际收到的东西根本不是一回事。",
+      "start": 279.19,
+      "end": 288.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That is really, really annoying.",
+      "zh": "那真的、真的很恼人。",
+      "start": 289.25,
+      "end": 291.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've had that before when I wanted to... It was another dress – it sounds like I'm always buying dresses!",
+      "zh": "我以前也遇到过，当时我想……又是一条裙子——听起来我好像总是在买裙子！",
+      "start": 291.27,
+      "end": 296.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I wanted to spend a bit more money on a dress that was good quality, that would last for a long time, and the photos looked incredible.",
+      "zh": "我想多花点钱买一条质量好、能穿很久的裙子，而且照片看起来特别棒。",
+      "start": 298.69,
+      "end": 309.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And then when the dress arrived, it was really thin, the quality was not good, and I was really disappointed because it was quite expensive.",
+      "zh": "结果裙子到了之后特别薄，质量不好，我非常失望，因为它还挺贵的。",
+      "start": 309.57,
+      "end": 319.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I just think, yeah, maybe in that case, it would be better to be in the shop and you can actually feel the material.",
+      "zh": "我就觉得，对，在那种情况下，最好还是在店里买，这样能真正摸到面料。",
+      "start": 319.63,
+      "end": 326.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, have you had any other problems buying things online?",
+      "zh": "那么，你网购还遇到过其他问题吗？",
+      "start": 327.03,
+      "end": 330.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I have had delivery problems.",
+      "zh": "有，我遇到过配送问题。",
+      "start": 330.59,
+      "end": 333.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, I had a package that was supposed to arrive on Saturday, and on Saturday I was tracking it.",
+      "zh": "有一个包裹本该周六到，周六那天我一直在追踪它。",
+      "start": 333.57,
+      "end": 340.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That is one good thing about online shopping is that there are sometimes apps where you can track the delivery and sometimes see where the van is, and it's almost there.",
+      "zh": "网购的一个好处就是，有时会有应用程序可以追踪配送，有时还能看到货车到哪儿了，快到了。",
+      "start": 340.41,
+      "end": 350.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But this day it didn't arrive, and then I had to spend a long time firstly on the phone, but then on the phone I was talking to robots or AI.",
+      "zh": "但那天它没到，然后我不得不花很长时间，先是打电话，可电话那头我是在跟机器人或者 AI 说话。",
+      "start": 350.87,
+      "end": 361.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It takes a long time to speak to a human being and in the end I cancelled the... I cancelled the order.",
+      "zh": "要等很久才能跟真人说话，最后我取消了……我取消了订单。",
+      "start": 362.15,
+      "end": 368.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 368.89,
+      "end": 374.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "Georgie, it's time to recap some of the vocabulary that we used in this conversation.",
+      "zh": "Georgie，该回顾一下我们这次对话中用到的一些词汇了。",
+      "start": 374.93,
+      "end": 379.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we started talking about returning things.",
+      "zh": "我们一开始聊的是退货。",
+      "start": 379.89,
+      "end": 383.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, to return something is to send it back.",
+      "zh": "退货就是把东西寄回去。",
+      "start": 383.85,
+      "end": 387.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can often do this with things that you buy online if you don't like them.",
+      "zh": "网购的东西如果不喜欢，通常都可以这样退。",
+      "start": 387.37,
+      "end": 391.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard shipping and that is the extra money you have to pay to have your shopping delivered to you.",
+      "zh": "我们还听到了 shipping，它指的是把你买的东西送到你手上需要额外付的钱。",
+      "start": 391.83,
+      "end": 397.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's the delivery costs.",
+      "zh": "就是配送费。",
+      "start": 398.03,
+      "end": 399.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we also talked about reviews.",
+      "zh": "我们还聊到了 reviews（评价）。",
+      "start": 399.33,
+      "end": 401.11
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, reviews are what other customers are saying about the products that are on sale.",
+      "zh": "reviews 就是其他顾客对在售商品的评价。",
+      "start": 401.11,
+      "end": 406.37
+    },
+    {
+      "speaker": "Becca",
+      "en": "And you can usually check these reviews and comments online.",
+      "zh": "你通常可以在网上查看这些评价和评论。",
+      "start": 406.37,
+      "end": 410.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Tracking your package is how you find out when it will be delivered.",
+      "zh": "追踪包裹就是了解它什么时候会送达的方式。",
+      "start": 411.09,
+      "end": 414.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "And lastly, we talked a little bit about bulk-buying things, and that's when you buy the same thing – lots of the same thing – at the same time.",
+      "zh": "最后，我们稍微聊了聊大批量采购，就是一次买同一种东西——很多同一种东西。",
+      "start": 414.67,
+      "end": 423.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 423.99,
+      "end": 424.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I often bulk-buy coffee pods and cleaning products.",
+      "zh": "比如，我经常大批量买咖啡胶囊和清洁用品。",
+      "start": 424.45,
+      "end": 428.67
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这期 Real Easy English 就到这里。",
+      "start": 429.21,
+      "end": 431.95
+    },
+    {
+      "speaker": "Becca",
+      "en": "Don't forget that there's a free worksheet and the transcript for this episode over on our website, bbclearningenglish.com.",
+      "zh": "别忘了，我们网站 bbclearningenglish.com 上有这期节目的免费练习题和文字稿。",
+      "start": 432.13,
+      "end": 437.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We'll be back next week with another conversation in easy English.",
+      "zh": "我们下周会带着另一段简单英语对话回来。",
+      "start": 440.61,
+      "end": 444.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "先说再见啦。",
+      "start": 444.15,
+      "end": 444.81
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye!",
+      "zh": "再见！",
+      "start": 444.93,
+      "end": 445.27
+    }
+  ],
+  "duration": 451.03
+}

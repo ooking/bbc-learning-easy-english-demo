@@ -1,0 +1,651 @@
+{
+  "id": "260925",
+  "pid": "p0pcgh94",
+  "title": "Real Easy English: Talking about autumn",
+  "date": "2026-09-25",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260925_REE_autumn_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0pcgh94",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260925",
+  "worksheet": null,
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260925_REE_autumn_transcript.pdf",
+  "vocab": [
+    {
+      "term": "cosy",
+      "definition": "feeling comfortable and warm, especially when it's not comfortable and warm outside",
+      "zh": "舒适温暖的；惬意的"
+    },
+    {
+      "term": "bonfire",
+      "definition": "large fire built outside for celebrations",
+      "zh": "篝火"
+    },
+    {
+      "term": "fireworks",
+      "definition": "devices that cause colourful explosions and loud noises, used for celebrations",
+      "zh": "烟花"
+    },
+    {
+      "term": "crunchy",
+      "definition": "sounding brittle and crackly when crushed or bitten, such as dry leaves or apples",
+      "zh": "脆的；嘎吱作响的"
+    },
+    {
+      "term": "autumnal",
+      "definition": "related to autumn",
+      "zh": "秋天的；秋日特有的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Becca",
+      "en": "Hi Neil.",
+      "zh": "嗨，Neil。",
+      "start": 0.08,
+      "end": 0.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 1.3,
+      "end": 2.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Becca.",
+      "zh": "嗨，Becca。",
+      "start": 2.38,
+      "end": 2.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you very much.",
+      "zh": "我很好，非常感谢。",
+      "start": 2.88,
+      "end": 4.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Have you noticed that it's not summer anymore?",
+      "zh": "你有没有注意到，现在已经不是夏天了？",
+      "start": 5.16,
+      "end": 7.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's autumn.",
+      "zh": "现在是秋天了。",
+      "start": 8.46,
+      "end": 9.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "How do you feel about that?",
+      "zh": "你对此有什么感觉？",
+      "start": 9.18,
+      "end": 10.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "What do you notice?",
+      "zh": "你注意到了什么？",
+      "start": 10.74,
+      "end": 11.66
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, it is autumn in the UK and the weather's getting a little bit cooler, and the leaves are starting to fall from the trees.",
+      "zh": "对，英国现在是秋天，天气正在慢慢变凉，树叶也开始从树上飘落。",
+      "start": 11.84,
+      "end": 20.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "You like autumn, don't you?",
+      "zh": "你喜欢秋天，对吧？",
+      "start": 21.24,
+      "end": 22.4
+    },
+    {
+      "speaker": "Becca",
+      "en": "I love autumn!",
+      "zh": "我爱秋天！",
+      "start": 22.44,
+      "end": 23.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm excited for this episode because we're talking all about autumn today.",
+      "zh": "我对这一期很兴奋，因为我们今天要聊的全是秋天。",
+      "start": 23.38,
+      "end": 27.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "We are.",
+      "zh": "没错。",
+      "start": 27.56,
+      "end": 28.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "And people need to know that they can go to our website, bbclearningenglish.com, to get a transcript and a worksheet to help them improve their English.",
+      "zh": "大家需要知道，他们可以去我们的网站 bbclearningenglish.com，获取文字稿和练习题，帮助他们提高英语。",
+      "start": 28.4,
+      "end": 38.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, right now it is autumn in the UK.",
+      "zh": "所以，现在英国是秋天。",
+      "start": 45.95,
+      "end": 49.29
+    },
+    {
+      "speaker": "Becca",
+      "en": "You might hear it as fall in other English-speaking countries.",
+      "zh": "在其他英语国家，你可能会听到它被叫做 fall。",
+      "start": 49.65,
+      "end": 54.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "What changes happen in the UK during autumn?",
+      "zh": "英国在秋天会发生哪些变化？",
+      "start": 55.21,
+      "end": 58.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "The leaves fall.",
+      "zh": "树叶会落下来。",
+      "start": 58.25,
+      "end": 58.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "The leaves fall off the trees and they are crunchy on the ground.",
+      "zh": "树叶从树上掉下来，落在地上踩起来脆脆的。",
+      "start": 58.25,
+      "end": 65.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can make big piles of leaves and jump into them.",
+      "zh": "你可以堆起一大堆树叶，然后跳进去。",
+      "start": 66.33,
+      "end": 69.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's so much fun.",
+      "zh": "那太好玩了。",
+      "start": 69.29,
+      "end": 70.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I love also the crunching sound when you walk over those autumn leaves.",
+      "zh": "我也喜欢走在秋天的落叶上时那种嘎吱嘎吱的声音。",
+      "start": 70.93,
+      "end": 77.01
+    },
+    {
+      "speaker": "Becca",
+      "en": "Before the leaves fall off the trees, they turn into this beautiful orange-reddish colour.",
+      "zh": "在树叶从树上掉下来之前，它们会变成这种美丽的橙红色。",
+      "start": 77.67,
+      "end": 84.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I love all of these autumnal colours – so, autumnal being the adjective to describe something that relates to autumn.",
+      "zh": "我喜欢所有这些秋天的颜色——autumnal 就是形容与秋天有关的事物的形容词。",
+      "start": 84.47,
+      "end": 94.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 94.31,
+      "end": 94.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "You really like autumnal things, don't you?",
+      "zh": "你真的很喜欢秋天的东西，对吧？",
+      "start": 94.89,
+      "end": 97.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do.",
+      "zh": "是的。",
+      "start": 97.57,
+      "end": 98.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "You like to wear different clothes?",
+      "zh": "你喜欢穿不同的衣服吗？",
+      "start": 98.81,
+      "end": 100.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do, yeah.",
+      "zh": "喜欢，对。",
+      "start": 100.79,
+      "end": 101.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm very excited to start wearing jumpers and big boots.",
+      "zh": "我非常兴奋，又可以开始穿毛衣和大靴子了。",
+      "start": 101.85,
+      "end": 107.35
+    },
+    {
+      "speaker": "Becca",
+      "en": "And, as you mentioned, it's getting colder now so I want to be warm and cosy.",
+      "zh": "而且，正如你提到的，现在天变冷了，所以我想暖暖和和、舒舒服服的。",
+      "start": 108.07,
+      "end": 113.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Cosy.",
+      "zh": "Cosy（舒适温暖）。",
+      "start": 113.01,
+      "end": 114.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's a fantastic word.",
+      "zh": "这是个特别棒的词。",
+      "start": 114.35,
+      "end": 116.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "Cosy is that feeling you have of being warm when things around you are probably a bit cold.",
+      "zh": "Cosy 就是当你周围大概有点冷的时候，你感受到的那种温暖的感觉。",
+      "start": 117.11,
+      "end": 124.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, it feels cosy if you go into a house on a cold day and there's a big fire, for example.",
+      "zh": "比如，在寒冷的一天走进一间屋子，里面有一堆旺旺的炉火，你就会觉得很 cosy。",
+      "start": 125.37,
+      "end": 132.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 133.41,
+      "end": 133.81
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I obviously love autumn.",
+      "zh": "所以，我显然很爱秋天。",
+      "start": 133.65,
+      "end": 136.65
+    },
+    {
+      "speaker": "Becca",
+      "en": "How does the changing of the seasons feel to you?",
+      "zh": "季节的变换对你来说感觉如何？",
+      "start": 137.67,
+      "end": 140.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, usually... usually I'm not a big fan.",
+      "zh": "嗯，通常……通常我不太喜欢。",
+      "start": 140.67,
+      "end": 145.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't really like autumn because it means that the summer is over and I love summer and the long, late evenings.",
+      "zh": "我不太喜欢秋天，因为这意味着夏天结束了，而我爱夏天，爱那些漫长而明亮的傍晚。",
+      "start": 145.63,
+      "end": 152.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "But this year it was so hot, I've had enough of summer, so I'm very happy that it's autumn.",
+      "zh": "但今年实在太热了，我已经受够夏天了，所以我非常高兴秋天来了。",
+      "start": 153.55,
+      "end": 162.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 162.11,
+      "end": 162.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 162.69,
+      "end": 163.29
+    },
+    {
+      "speaker": "Becca",
+      "en": "I feel the same.",
+      "zh": "我也有同感。",
+      "start": 163.49,
+      "end": 164.23
+    },
+    {
+      "speaker": "Becca",
+      "en": "I've always loved autumn, but I am a really big lover of summer.",
+      "zh": "我一直很爱秋天，但我也真的是个非常爱夏天的人。",
+      "start": 164.87,
+      "end": 169.79
+    },
+    {
+      "speaker": "Becca",
+      "en": "But yeah, it has been far too hot this summer, so I welcome the autumn this year.",
+      "zh": "不过确实，今年夏天太热了，所以我欢迎今年的秋天。",
+      "start": 170.59,
+      "end": 177.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK Becca.",
+      "zh": "好，Becca。",
+      "start": 177.75,
+      "end": 177.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, what kind of things do we do in the UK in autumn?",
+      "zh": "那么，我们在英国秋天会做些什么呢？",
+      "start": 178.33,
+      "end": 182.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, I am excited for Halloween.",
+      "zh": "嗯，我很期待万圣节。",
+      "start": 183.55,
+      "end": 186.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's not as popular in the UK as it is in the USA, for example, but I do love Halloween because I love things that are a little bit scary, and that's at the end of October.",
+      "zh": "它在英国不如在美国那么受欢迎，不过我确实喜欢万圣节，因为我喜欢有点吓人的东西，万圣节在十月底。",
+      "start": 187.25,
+      "end": 200.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "But on the 5th of November is when we have Bonfire Night.",
+      "zh": "但在 11 月 5 日，我们有篝火之夜（Bonfire Night）。",
+      "start": 201.21,
+      "end": 205.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, Bonfire Night is when we make a big fire, an outside fire, to celebrate and we stand around the fire.",
+      "zh": "对，篝火之夜就是我们生起一大堆火、户外的火，来庆祝，然后围站在火堆旁。",
+      "start": 206.41,
+      "end": 216.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "And actually it's more about fireworks these days.",
+      "zh": "其实如今它更多是关于烟花的了。",
+      "start": 216.73,
+      "end": 221.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, fireworks are those very pretty explosions in the sky that we look at on special occasions like New Year and that kind of thing.",
+      "zh": "烟花就是天空中那些非常漂亮的爆炸，我们在新年之类的特殊场合会看。",
+      "start": 221.43,
+      "end": 232.37
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 232.87,
+      "end": 233.27
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, it's usually quite noisy on the 5th of November, but the sky is lit up with beautiful fireworks.",
+      "zh": "所以，11 月 5 日通常挺吵的，但天空会被美丽的烟花照亮。",
+      "start": 232.87,
+      "end": 238.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "I can't remember the last time I did a bonfire.",
+      "zh": "我记不清上次生篝火是什么时候了。",
+      "start": 239.55,
+      "end": 243.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "Do you celebrate Bonfire Night every year?",
+      "zh": "你每年都庆祝篝火之夜吗？",
+      "start": 243.63,
+      "end": 247.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I don't have a bonfire because I live in a city and it's not very nice for my neighbours, but when I was younger and lived more in the countryside, we would go to a Bonfire Night and we would stand around the bonfire and maybe even cook food in the bonfire.",
+      "zh": "嗯，我不生篝火，因为我住在城市里，那样对邻居不太好；但当我还小、住在更乡下的地方时，我们会去参加篝火之夜，围站在篝火旁，甚至还会在篝火里做吃的。",
+      "start": 247.65,
+      "end": 270.27
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh, OK.",
+      "zh": "哦，好吧。",
+      "start": 270.81,
+      "end": 271.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, like toasting marshmallows or melting chocolate?",
+      "zh": "比如烤棉花糖，或者融化巧克力？",
+      "start": 271.67,
+      "end": 276.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Baked potatoes.",
+      "zh": "烤土豆。",
+      "start": 277.15,
+      "end": 277.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "Baked potatoes...",
+      "zh": "烤土豆……",
+      "start": 278.69,
+      "end": 279.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 279.89,
+      "end": 280.21
+    },
+    {
+      "speaker": "Becca",
+      "en": "I've never... I've never cooked a baked potato on a bonfire before.",
+      "zh": "我从来没有……我从来没在篝火上烤过土豆。",
+      "start": 280.21,
+      "end": 285.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, you wrap the potato in foil and then you put it in the fire, and then you wait.",
+      "zh": "对，你用锡纸把土豆包起来，然后放进火里，然后等着。",
+      "start": 285.49,
+      "end": 292.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then you open it and it's completely black.",
+      "zh": "然后你打开它，它完全变黑了。",
+      "start": 292.45,
+      "end": 296.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "That doesn't sound very tasty to me!",
+      "zh": "听起来不太好吃！",
+      "start": 296.93,
+      "end": 300.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's difficult to get it right.",
+      "zh": "很难烤得恰到好处。",
+      "start": 301.11,
+      "end": 303.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "Right... OK.",
+      "zh": "对……好吧。",
+      "start": 304.07,
+      "end": 304.65
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's a whole new thing.",
+      "zh": "这完全是个新玩意儿。",
+      "start": 306.71,
+      "end": 308.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "Alright, Neil, it's time to recap some of the vocabulary that we used during this conversation.",
+      "zh": "好啦 Neil，该回顾一下我们在这次对话中用到的一些词汇了。",
+      "start": 316.75,
+      "end": 321.79
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll start with one of my favourite adjectives, which is cosy.",
+      "zh": "我们先从我最喜欢的形容词之一开始，那就是 cosy。",
+      "start": 321.79,
+      "end": 326.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that's the feeling of being comfortable and warm, especially when perhaps outside it's not so comfortable and warm.",
+      "zh": "它指的是感到舒适温暖的感觉，尤其是当外面可能不那么舒适温暖的时候。",
+      "start": 327.17,
+      "end": 336.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 336.49,
+      "end": 336.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we also heard bonfire.",
+      "zh": "我们还听到了 bonfire（篝火）。",
+      "start": 336.93,
+      "end": 338.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "A bonfire might make you feel cosy.",
+      "zh": "篝火可能会让你感到 cosy。",
+      "start": 339.13,
+      "end": 341.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "A bonfire is a large fire we build outside for festivals and celebrations.",
+      "zh": "篝火是我们在户外为节日和庆祝活动生起的大火。",
+      "start": 341.63,
+      "end": 348.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, I remember celebrating Bonfire Night as a child and we also saw fireworks.",
+      "zh": "对，我记得小时候庆祝篝火之夜，我们还看了 fireworks（烟花）。",
+      "start": 349.27,
+      "end": 355.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "Fireworks are explosions in the sky, which make bright, colourful lights for everyone to watch.",
+      "zh": "烟花是天空中的爆炸，会产生明亮多彩的光，供大家观赏。",
+      "start": 356.03,
+      "end": 362.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "We were also talking about the leaves that fall on the ground, and when you walk on those leaves when they're dry, it's crunchy.",
+      "zh": "我们还聊到了落在地上的树叶，当你踩在那些干树叶上时，是 crunchy（脆脆的、嘎吱作响的）。",
+      "start": 363.11,
+      "end": 371.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "And crunchy describes the sound that those leaves make and also the sound when you bite into an apple.",
+      "zh": "Crunchy 形容的是那些树叶发出的声音，也形容你咬一口苹果时的声音。",
+      "start": 372.31,
+      "end": 379.11
+    },
+    {
+      "speaker": "Becca",
+      "en": "And before the leaves fall, they are orange, and orange and red can be described as autumnal colours, autumnal being the adjective that describes things that are from autumn.",
+      "zh": "在树叶落下之前，它们是橙色的，橙色和红色可以被形容为 autumnal colours（秋天的颜色），autumnal 是形容来自秋天的事物的形容词。",
+      "start": 379.53,
+      "end": 391.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English but join us again next week for another episode.",
+      "zh": "这就是这一期 Real Easy English 的全部内容了，不过下周请再来收听新的一期。",
+      "start": 391.99,
+      "end": 398.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, and you can find more episodes, plus this one and a free worksheet on our website, bbclearningenglish.com.",
+      "zh": "对，你可以在我们的网站 bbclearningenglish.com 上找到更多期节目，包括这一期，还有一份免费练习题。",
+      "start": 398.45,
+      "end": 404.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bye for now.",
+      "zh": "这次先说再见啦。",
+      "start": 406.99,
+      "end": 407.59
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 407.63,
+      "end": 407.97
+    }
+  ],
+  "duration": 412.34
+}

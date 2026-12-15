@@ -1,0 +1,698 @@
+{
+  "id": "250509",
+  "pid": "p0l91c0y",
+  "title": "Real Easy English: Talking about public transport",
+  "date": "2025-05-09",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_public_transport_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0l91c0y",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250509",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_public_transport__worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_public_transport__transcript.pdf",
+  "vocab": [
+    {
+      "term": "crowded",
+      "definition": "describes somewhere busy, with lots of people",
+      "zh": "拥挤的"
+    },
+    {
+      "term": "packed",
+      "definition": "describes somewhere busy, with lots of people",
+      "zh": "挤满人的"
+    },
+    {
+      "term": "reliable",
+      "definition": "describes something you can trust",
+      "zh": "可靠的"
+    },
+    {
+      "term": "unreliable",
+      "definition": "describes something you can't trust",
+      "zh": "不可靠的"
+    },
+    {
+      "term": "frequent",
+      "definition": "describes something that happens often",
+      "zh": "频繁的"
+    },
+    {
+      "term": "delayed",
+      "definition": "describes something that arrives later than expected",
+      "zh": "延误的；晚点的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎收听 Real Easy English。这是一档用简单英语进行真实对话、帮助你学习的播客。",
+      "start": 0.0,
+      "end": 8.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil, and with me is Georgie.",
+      "zh": "我是 Neil，和我一起的是 Georgie。",
+      "start": 8.94,
+      "end": 11.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello.",
+      "zh": "大家好。",
+      "start": 11.36,
+      "end": 11.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Did you know that you can now watch a video of this podcast?",
+      "zh": "你知道吗，现在你还可以观看这档播客的视频。",
+      "start": 12.1,
+      "end": 15.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And you can read along with a transcript on our website.",
+      "zh": "你也可以在我们的网站上对照文字稿一起看。",
+      "start": 15.88,
+      "end": 19.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Visit bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 19.82,
+      "end": 19.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 27.57,
+      "end": 28.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 28.61,
+      "end": 29.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you, Neil.",
+      "zh": "我很好，谢谢，Neil。",
+      "start": 29.31,
+      "end": 30.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 30.79,
+      "end": 31.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How was your journey into work?",
+      "zh": "你今天上班路上怎么样？",
+      "start": 31.33,
+      "end": 32.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "My journey into work was very good today, actually.",
+      "zh": "我今天上班其实很顺利。",
+      "start": 32.69,
+      "end": 36.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we're actually talking about transport today.",
+      "zh": "我们今天聊的正是交通。",
+      "start": 36.13,
+      "end": 39.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "How was your journey to work?",
+      "zh": "你上班路上怎么样？",
+      "start": 39.99,
+      "end": 41.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "My journey was quite easy this morning, actually.",
+      "zh": "我今天早上上班其实挺顺利的。",
+      "start": 42.19,
+      "end": 44.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It isn't always.",
+      "zh": "但并不总是这样。",
+      "start": 44.99,
+      "end": 45.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And, Neil, we actually have a very similar commute, don't we?",
+      "zh": "Neil，我们俩的通勤路线其实很像，对吧？",
+      "start": 45.97,
+      "end": 49.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I get the Tube to work, which in the UK is the underground train.",
+      "zh": "我坐地铁上班，在英国我们叫 the Tube，就是地下铁。",
+      "start": 50.53,
+      "end": 56.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I walk to the station around 15 to 20 minutes, and then I get the underground train, one train, and then I change and then get another one, and then I walk to work.",
+      "zh": "我先走 15 到 20 分钟到车站，然后坐一趟地铁，换乘，再坐另一趟，然后走路到公司。",
+      "start": 56.45,
+      "end": 67.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 68.25,
+      "end": 69.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do that, but before, before your bit, I have to get a bus as well.",
+      "zh": "我也这样，不过在你那段之前，我还得先坐公交车。",
+      "start": 69.21,
+      "end": 75.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are you that far away from the station?",
+      "zh": "你离车站有那么远吗？",
+      "start": 75.69,
+      "end": 77.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "A couple of miles.",
+      "zh": "几英里吧。",
+      "start": 79.39,
+      "end": 80.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "哦。",
+      "start": 80.85,
+      "end": 82.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Three kilometres.",
+      "zh": "三公里。",
+      "start": 82.09,
+      "end": 82.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A bit too far to walk, then.",
+      "zh": "那走路有点太远了。",
+      "start": 83.35,
+      "end": 84.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "A bit too far to walk.",
+      "zh": "是啊，走路有点远。",
+      "start": 84.37,
+      "end": 85.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "I have walked when the public transport has been unreliable.",
+      "zh": "公共交通不靠谱的时候，我也走过。",
+      "start": 85.71,
+      "end": 89.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "But normally I, I get the bus to the Tube stop, and then I get on the Tube into work.",
+      "zh": "但通常我坐公交到地铁站，再坐地铁去上班。",
+      "start": 90.51,
+      "end": 98.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Lovely.",
+      "zh": "挺好。",
+      "start": 99.27,
+      "end": 99.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And do you like the Tube?",
+      "zh": "你喜欢地铁吗？",
+      "start": 99.27,
+      "end": 100.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What do you think about it?",
+      "zh": "你觉得地铁怎么样？",
+      "start": 100.99,
+      "end": 102.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think the Tube is very convenient, actually, because the trains go very frequently.",
+      "zh": "我觉得地铁其实很方便，因为班次很频繁。",
+      "start": 103.03,
+      "end": 109.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "So if you miss one, you can wait just a couple of minutes and get the next one.",
+      "zh": "错过一趟，等几分钟就能坐下一趟。",
+      "start": 109.99,
+      "end": 115.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's probably the quickest way to get into central London because there's so much traffic.",
+      "zh": "这大概是去伦敦市中心最快的方式，因为路上交通太堵了。",
+      "start": 116.51,
+      "end": 124.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "Driving is a really bad idea.",
+      "zh": "开车真是个很糟糕的主意。",
+      "start": 124.19,
+      "end": 126.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I agree with you.",
+      "zh": "是的，我同意。",
+      "start": 127.53,
+      "end": 129.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It is very reliable.",
+      "zh": "地铁很可靠。",
+      "start": 129.61,
+      "end": 131.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's usually very easy.",
+      "zh": "通常都很方便。",
+      "start": 131.05,
+      "end": 132.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The thing I don't like about it, especially in the morning at rush hour, is the number of people on the Tube.",
+      "zh": "我不喜欢的一点是，尤其早上高峰时段，地铁上人太多了。",
+      "start": 133.31,
+      "end": 141.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The, the underground trains in London are very old.",
+      "zh": "伦敦的地铁列车很旧。",
+      "start": 142.15,
+      "end": 145.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They're very small.",
+      "zh": "车厢很小。",
+      "start": 146.33,
+      "end": 147.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And they are very crowded in the mornings.",
+      "zh": "早上特别拥挤。",
+      "start": 147.61,
+      "end": 151.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So crowded means there's lots of people.",
+      "zh": "crowded 就是人很多的意思。",
+      "start": 151.81,
+      "end": 154.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We can also say packed.",
+      "zh": "我们也可以说 packed。",
+      "start": 154.33,
+      "end": 156.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 157.81,
+      "end": 157.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I really don't like being in a tight space with lots of people in the mornings, so early in the morning.",
+      "zh": "我真的不喜欢一大早和那么多人挤在一个狭小的空间里。",
+      "start": 157.99,
+      "end": 164.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I agree, but I'm lucky because I get on the Tube at the first stop, so I always get a seat, but then by the time you get on, it is usually really packed.",
+      "zh": "是的，我同意。不过我比较幸运，我在始发站上车，总能有座位。但等你上车的时候，通常已经挤得满满的了。",
+      "start": 165.59,
+      "end": 176.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "And the closer you get into central London, the more packed it is.",
+      "zh": "越靠近伦敦市中心，就越挤。",
+      "start": 176.63,
+      "end": 181.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "You're squashed up against strangers.",
+      "zh": "你会被挤得紧贴着陌生人。",
+      "start": 181.97,
+      "end": 183.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's not always fun.",
+      "zh": "这可不总是件愉快的事。",
+      "start": 184.39,
+      "end": 185.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I hate it.",
+      "zh": "我讨厌这样。",
+      "start": 185.75,
+      "end": 186.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about buses?",
+      "zh": "公交车呢？",
+      "start": 186.47,
+      "end": 187.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you like buses?",
+      "zh": "你喜欢公交车吗？",
+      "start": 187.37,
+      "end": 187.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Buses are OK.",
+      "zh": "公交车还行。",
+      "start": 190.01,
+      "end": 190.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "They, in London again, they are quite frequent.",
+      "zh": "在伦敦，公交车的班次也挺频繁的。",
+      "start": 192.79,
+      "end": 195.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "And that's convenient.",
+      "zh": "这很方便。",
+      "start": 195.93,
+      "end": 197.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Not always.",
+      "zh": "但不总是这样。",
+      "start": 198.11,
+      "end": 199.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I mean, they are, they're frequent, but they're more unreliable than trains, aren't they?",
+      "zh": "我的意思是，班次是频繁，但比火车更不可靠，对吧？",
+      "start": 199.19,
+      "end": 204.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "There always seems to be roadworks near where I live, and when there are roadworks, there are traffic lights and then there are delays on the buses.",
+      "zh": "我家附近好像总是在修路，一修路就有临时红绿灯，公交车就会晚点。",
+      "start": 205.01,
+      "end": 213.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So in the city, public transport can be great.",
+      "zh": "在城市里，公共交通可以很方便。",
+      "start": 214.75,
+      "end": 219.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But what about when we go outside of the city?",
+      "zh": "但离开城市呢？",
+      "start": 219.01,
+      "end": 222.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What do you use to go to other parts of the UK?",
+      "zh": "你去英国其他地方用什么交通工具？",
+      "start": 222.83,
+      "end": 227.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "If it's quite far, so if I'm going really far north, maybe to Scotland or to, I don't know, Manchester or a northern city, it's probably better to get the train because it's faster and I really like trains.",
+      "zh": "如果距离很远，比如去很北边的地方，苏格兰，或者曼彻斯特之类的北方城市，坐火车可能更好，因为更快，而且我很喜欢火车。",
+      "start": 227.55,
+      "end": 243.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can relax.",
+      "zh": "你可以放松。",
+      "start": 243.21,
+      "end": 244.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a relaxing experience.",
+      "zh": "那是一种很放松的体验。",
+      "start": 244.11,
+      "end": 246.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "Some of my best travel experiences have been on long distance trains.",
+      "zh": "我最棒的一些旅行经历都是在长途火车上。",
+      "start": 246.73,
+      "end": 252.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah?",
+      "zh": "是吗？",
+      "start": 253.15,
+      "end": 253.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 253.15,
+      "end": 253.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Can you... Where have you been that's been so fantastic on a train?",
+      "zh": "你坐火车去过哪里，感觉那么棒？",
+      "start": 253.51,
+      "end": 257.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I once went from Prague to Moscow on a train.",
+      "zh": "我有一次坐火车从布拉格去了莫斯科。",
+      "start": 257.79,
+      "end": 262.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 262.19,
+      "end": 262.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 263.15,
+      "end": 263.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What was that like?",
+      "zh": "那是什么感觉？",
+      "start": 263.71,
+      "end": 264.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "Really exciting.",
+      "zh": "特别兴奋。",
+      "start": 265.31,
+      "end": 266.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 266.33,
+      "end": 267.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "It took about three days, and I was with some friends, and we could eat and drink and look out the window.",
+      "zh": "大概花了三天，我和几个朋友一起，我们可以吃东西、喝东西、看窗外的风景。",
+      "start": 267.47,
+      "end": 275.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "The landscape changed frequently.",
+      "zh": "沿途风景不断变化。",
+      "start": 275.45,
+      "end": 277.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was just exciting.",
+      "zh": "就是特别令人兴奋。",
+      "start": 278.63,
+      "end": 279.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary we heard in this podcast, starting with some useful adjectives to describe public transport.",
+      "zh": "我们来回顾一下这期播客里的词汇，先从几个描述公共交通的实用形容词开始。",
+      "start": 284.76,
+      "end": 293.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, we had crowded, which means very busy.",
+      "zh": "比如 crowded，意思是人很多、很拥挤。",
+      "start": 293.46,
+      "end": 296.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also hear packed.",
+      "zh": "我们还听到了 packed。",
+      "start": 296.78,
+      "end": 298.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had reliable, which describes something you can trust, and unreliable which describes something you can't trust.",
+      "zh": "reliable 描述值得信赖的东西，unreliable 则描述不可靠的东西。",
+      "start": 299.28,
+      "end": 306.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard frequent, which describes something that happens often.",
+      "zh": "frequent 描述经常发生的事情。",
+      "start": 307.08,
+      "end": 311.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we also heard delayed, which means something, like public transport, comes later than expected.",
+      "zh": "我们还听到了 delayed，意思是像公共交通这样的东西比预定时间晚到。",
+      "start": 312.34,
+      "end": 318.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这期 Real Easy English 就到这里。",
+      "start": 319.46,
+      "end": 321.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget to go to our website where you can get a free worksheet to download to test what you've learnt.",
+      "zh": "别忘了去我们的网站下载免费练习单，测试一下你学到的内容。",
+      "start": 322.02,
+      "end": 327.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 328.48,
+      "end": 328.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Next time, we're talking about different times of year.",
+      "zh": "下期我们聊聊一年中的不同时节。",
+      "start": 330.62,
+      "end": 333.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Spring, summer, autumn and winter.",
+      "zh": "春、夏、秋、冬。",
+      "start": 333.54,
+      "end": 336.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 336.4,
+      "end": 336.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 336.86,
+      "end": 337.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 336.9,
+      "end": 337.32
+    }
+  ],
+  "duration": 343.46
+}

@@ -1,0 +1,641 @@
+{
+  "id": "240719",
+  "pid": "p0jcf99g",
+  "title": "Real Easy English: Talking about sleep",
+  "date": "2024-07-19",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e1_sleep.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jcf99g",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240719",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "nightmare",
+      "definition": "a bad or scary dream",
+      "zh": "噩梦"
+    },
+    {
+      "term": "exhausted",
+      "definition": "very tired",
+      "zh": "筋疲力尽的"
+    },
+    {
+      "term": "Grammar Tip:",
+      "definition": "Use past simple + past continuous to describe dreams",
+      "zh": "语法小贴士"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello, I'm Neil.",
+      "zh": "大家好，我是 Neil。",
+      "start": 0.0,
+      "end": 1.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 2.06,
+      "end": 3.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you're listening to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "你正在收听《Real Easy English》，在这个播客里，我们用简单的英语对话，帮助你学习。",
+      "start": 3.5,
+      "end": 13.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "To read along with this podcast, you can find a text version on our website.",
+      "zh": "想跟着这一集一起读，你可以在我们的网站上找到文字版。",
+      "start": 14.24,
+      "end": 19.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "Visit bbclearningenglish.com.",
+      "zh": "访问 bbclearningenglish.com。",
+      "start": 20.4,
+      "end": 20.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are things, Beth?",
+      "zh": "Beth，最近怎么样？",
+      "start": 29.27,
+      "end": 30.99
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very well, thank you, Neil.",
+      "zh": "我很好，谢谢你，Neil。",
+      "start": 31.25,
+      "end": 33.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 33.05,
+      "end": 33.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, I'm a little tired.",
+      "zh": "哦，我有点累。",
+      "start": 33.65,
+      "end": 35.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "I didn't sleep very well last night.",
+      "zh": "我昨晚没睡好。",
+      "start": 36.37,
+      "end": 39.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "And today's episode is all about sleep.",
+      "zh": "今天这一集全是关于睡眠的。",
+      "start": 40.11,
+      "end": 43.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll be talking about our sleep habits, and also our dreams.",
+      "zh": "我们会聊我们的睡眠习惯，也会聊我们的梦。",
+      "start": 44.25,
+      "end": 49.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "Lovely.",
+      "zh": "太好了。",
+      "start": 50.49,
+      "end": 51.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, you said that you didn't sleep well last night.",
+      "zh": "Neil，你说你昨晚没睡好。",
+      "start": 51.43,
+      "end": 55.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "So that's not so lovely.",
+      "zh": "那可不太好。",
+      "start": 55.81,
+      "end": 57.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Does that happen very often?",
+      "zh": "这种情况经常发生吗？",
+      "start": 57.89,
+      "end": 59.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "It happens all the time, Beth!",
+      "zh": "Beth，这种情况一直发生！",
+      "start": 59.25,
+      "end": 62.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't sleep very well.",
+      "zh": "我睡得不太好。",
+      "start": 62.23,
+      "end": 64.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, dear.",
+      "zh": "哦，天哪。",
+      "start": 64.29,
+      "end": 64.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "How many hours do you sleep at night, Neil?",
+      "zh": "Neil，你晚上睡几个小时？",
+      "start": 65.17,
+      "end": 67.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think probably six and a half hours.",
+      "zh": "我想大概六个半小时吧。",
+      "start": 67.81,
+      "end": 71.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "Really?",
+      "zh": "真的吗？",
+      "start": 71.45,
+      "end": 72.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 72.03,
+      "end": 72.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 72.69,
+      "end": 73.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, if I sleep less than eight hours, then I'm exhausted.",
+      "zh": "如果我睡不到八小时，我就会筋疲力尽。",
+      "start": 74.05,
+      "end": 78.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "I really like to sleep quite a lot.",
+      "zh": "我真的很喜欢睡挺久的。",
+      "start": 79.35,
+      "end": 81.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ah, you are exhausted.",
+      "zh": "啊，你会 exhausted（筋疲力尽）。",
+      "start": 82.77,
+      "end": 83.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "What does exhausted mean, Beth?",
+      "zh": "Beth，exhausted 是什么意思？",
+      "start": 83.83,
+      "end": 85.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "It means that you are really tired.",
+      "zh": "意思是你真的很累。",
+      "start": 85.91,
+      "end": 89.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 89.07,
+      "end": 90.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "Like you after last night because you didn't sleep very well.",
+      "zh": "就像昨晚没睡好之后的你。",
+      "start": 90.23,
+      "end": 93.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Are you exhausted?",
+      "zh": "你筋疲力尽了吗？",
+      "start": 93.69,
+      "end": 94.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "I am Beth.",
+      "zh": "是的，Beth。",
+      "start": 94.51,
+      "end": 95.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "I am absolutely exhausted.",
+      "zh": "我完全筋疲力尽了。",
+      "start": 95.65,
+      "end": 98.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "What time do you usually go to bed, Neil?",
+      "zh": "Neil，你通常几点睡觉？",
+      "start": 99.65,
+      "end": 102.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "About 11.",
+      "zh": "大概十一点。",
+      "start": 103.53,
+      "end": 104.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "I go to bed about 11.",
+      "zh": "我大概十一点睡觉。",
+      "start": 105.01,
+      "end": 106.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "I usually go earlier, but about ten o'clock.",
+      "zh": "我通常睡得早一点，大概十点。",
+      "start": 106.73,
+      "end": 108.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "And do you have dreams?",
+      "zh": "你会做梦吗？",
+      "start": 109.93,
+      "end": 111.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you dream often?",
+      "zh": "你经常做梦吗？",
+      "start": 111.45,
+      "end": 112.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I do, but I find it quite hard to remember my dreams.",
+      "zh": "会，但我觉得很难记住自己的梦。",
+      "start": 112.89,
+      "end": 118.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "But sometimes I have nightmares, and then they are easier to remember.",
+      "zh": "但有时候我会做噩梦，那种梦就比较容易记住。",
+      "start": 118.97,
+      "end": 124.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I might wake up in the middle of the night and feel a bit scared or worried.",
+      "zh": "我可能会半夜醒来，感到有点害怕或担心。",
+      "start": 124.57,
+      "end": 130.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Can you tell us about a strange dream that you've had?",
+      "zh": "你能跟我们讲讲你做过的一个奇怪的梦吗？",
+      "start": 131.11,
+      "end": 134.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I had a weird dream a couple of nights ago.",
+      "zh": "可以，我前几天晚上做了一个奇怪的梦。",
+      "start": 135.09,
+      "end": 139.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was at my auntie's house in the kitchen and then suddenly the floor was very wet and there were three robbers that were going to come and open the front door.",
+      "zh": "我在姑姑家的厨房里，突然地板变得很湿，有三个强盗要来打开前门。",
+      "start": 139.15,
+      "end": 151.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I had to run across the wet kitchen and lock the front door.",
+      "zh": "所以我不得不跑过湿漉漉的厨房，把前门锁上。",
+      "start": 152.35,
+      "end": 156.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "It was a bit scary and weird.",
+      "zh": "那有点吓人，也很奇怪。",
+      "start": 156.69,
+      "end": 159.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 159.67,
+      "end": 160.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "That sounds like a really scary dream.",
+      "zh": "听起来真是一个可怕的梦。",
+      "start": 160.49,
+      "end": 162.65
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 162.97,
+      "end": 163.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, a scary dream we can call a nightmare.",
+      "zh": "可怕的梦我们可以叫 nightmare，也就是噩梦。",
+      "start": 163.53,
+      "end": 166.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I had a nightmare, a bad dream, the other night.",
+      "zh": "我前几天晚上也做了一个噩梦，一个坏梦。",
+      "start": 166.43,
+      "end": 172.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I was in a foreign country, I think somewhere like Italy, a European place, and I couldn't find my family.",
+      "zh": "我在一个外国，我想是意大利之类的地方，欧洲的一个地方，我找不到我的家人。",
+      "start": 172.87,
+      "end": 183.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I was running around the streets, trying to find them and I couldn't find them.",
+      "zh": "我在街上到处跑，想找到他们，却找不到。",
+      "start": 184.11,
+      "end": 190.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "But then after a while of looking around the streets, I saw people in my family, and I felt much better.",
+      "zh": "但过了一会儿，我在街上看到了家人，就感觉好多了。",
+      "start": 190.87,
+      "end": 201.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "So it sounds like it started as a nightmare but then it kind of went into a dream.",
+      "zh": "听起来它一开始是噩梦，后来变成了一个普通的梦。",
+      "start": 201.79,
+      "end": 207.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 207.81,
+      "end": 208.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was just a normal, happy dream by the end.",
+      "zh": "到最后它就是一个正常、快乐的梦了。",
+      "start": 208.35,
+      "end": 210.65
+    },
+    {
+      "speaker": "Beth",
+      "en": "Good!",
+      "zh": "很好！",
+      "start": 210.65,
+      "end": 211.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I noticed there that you used the past simple and the past continuous to describe your dream.",
+      "zh": "我注意到你用一般过去时和过去进行时来描述你的梦。",
+      "start": 211.79,
+      "end": 218.65
+    },
+    {
+      "speaker": "Beth",
+      "en": "You said I was running around which is the past continuous and then you said I found them, which was the past simple.",
+      "zh": "你说“I was running around”（我当时正在到处跑），这是过去进行时；然后你说“I found them”（我找到他们了），这是一般过去时。",
+      "start": 218.65,
+      "end": 226.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "And this is really common language that we use when we're describing things in the past like dreams.",
+      "zh": "当我们描述过去的事情，比如梦时，这是非常常见的语言用法。",
+      "start": 226.91,
+      "end": 233.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, we've talked about how long we sleep for and we've talked about dreams and nightmares.",
+      "zh": "我们聊了我们睡多久，也聊了梦和噩梦。",
+      "start": 233.43,
+      "end": 238.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I have a big question for you, Neil.",
+      "zh": "但我有个大问题要问你，Neil。",
+      "start": 239.03,
+      "end": 242.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you snore?",
+      "zh": "你打呼噜吗？",
+      "start": 242.81,
+      "end": 244.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "[makes a snoring noise]",
+      "zh": "[发出打呼噜的声音]",
+      "start": 244.77,
+      "end": 246.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "You do!",
+      "zh": "你打！",
+      "start": 246.75,
+      "end": 247.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "That is snoring.",
+      "zh": "那就是打呼噜。",
+      "start": 249.31,
+      "end": 250.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do I snore?",
+      "zh": "我打呼噜吗？",
+      "start": 250.87,
+      "end": 252.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't think I do.",
+      "zh": "我觉得我不打。",
+      "start": 252.51,
+      "end": 254.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "But my wife says that I do.",
+      "zh": "但我妻子说我打。",
+      "start": 255.65,
+      "end": 258.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, so you do snore!",
+      "zh": "哦，所以你确实打呼噜！",
+      "start": 258.79,
+      "end": 259.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, I've never heard myself snore!",
+      "zh": "没有，我从来没听见过自己打呼噜！",
+      "start": 259.81,
+      "end": 262.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's have a look at the language we learned in this conversation.",
+      "zh": "我们来看看对话里学到的语言吧。",
+      "start": 268.68,
+      "end": 273.24
+    },
+    {
+      "speaker": "Beth",
+      "en": "We learnt nightmare, which is a bad or scary dream.",
+      "zh": "我们学了 nightmare，就是一个坏的或可怕的梦。",
+      "start": 274.04,
+      "end": 278.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard exhausted - very tired.",
+      "zh": "我们听到了 exhausted——非常累、筋疲力尽。",
+      "start": 278.22,
+      "end": 282.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we learnt a way to talk about dreams using the past simple and the past continuous.",
+      "zh": "我们还学了一种用一般过去时和过去进行时谈论梦的方法。",
+      "start": 283.86,
+      "end": 289.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, you dreamt that you were running around trying to find your family and then you found them.",
+      "zh": "比如，你梦见自己当时正在到处跑，想找到家人，然后你找到他们了。",
+      "start": 290.5,
+      "end": 297.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "I did.",
+      "zh": "对，我是这样说的。",
+      "start": 297.98,
+      "end": 298.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for listening to Real Easy English.",
+      "zh": "谢谢大家收听《Real Easy English》。",
+      "start": 300.84,
+      "end": 303.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you liked this, there are lots more programmes to help you with your English on our website.",
+      "zh": "如果你喜欢这一集，我们网站上还有很多其他节目可以帮助你学英语。",
+      "start": 303.42,
+      "end": 310.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "Like English in a Minute, where we explain one language tip in 60 seconds.",
+      "zh": "比如《English in a Minute》，我们在里面用六十秒讲解一个语言小知识。",
+      "start": 310.04,
+      "end": 316.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Visit bbclearningenglish.com",
+      "zh": "访问 bbclearningenglish.com。",
+      "start": 317.0,
+      "end": 317.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next time, we'll talk about our favourite films.",
+      "zh": "下一次我们要聊我们最喜欢的电影。",
+      "start": 320.22,
+      "end": 323.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then, goodbye!",
+      "zh": "到时候见，再见！",
+      "start": 323.6,
+      "end": 324.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 324.64,
+      "end": 324.94
+    }
+  ],
+  "duration": 328.78
+}

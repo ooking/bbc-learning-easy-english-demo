@@ -1,0 +1,604 @@
+{
+  "id": "250926",
+  "pid": "p0m53n6k",
+  "title": "Real Easy English: Talking about fears",
+  "date": "2025-09-26",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/250924_REE_fears_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0m53n6k",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250926",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "afraid/frightened/scared (of something)",
+      "definition": "a feeling of fear",
+      "zh": "害怕（某样东西）"
+    },
+    {
+      "term": "terrified (of something)",
+      "definition": "a feeling of a lot of fear",
+      "zh": "极度害怕（某样东西）"
+    },
+    {
+      "term": "phobia",
+      "definition": "a very big fear of something",
+      "zh": "恐惧症"
+    },
+    {
+      "term": "freak out",
+      "definition": "lose emotional control",
+      "zh": "失控/崩溃"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 3.36,
+      "end": 8.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 9.4,
+      "end": 9.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.98,
+      "end": 11.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can find a video of this podcast and a free worksheet on our website.",
+      "zh": "你可以在我们的网站上找到这个播客的视频和免费练习题。",
+      "start": 11.62,
+      "end": 16.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "Go to bbclearningenglish.com",
+      "zh": "去 bbclearningenglish.com",
+      "start": 17.64,
+      "end": 17.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hi, Beth.",
+      "zh": "嗨，Beth。",
+      "start": 25.83,
+      "end": 26.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hello, Phil.",
+      "zh": "你好，Phil。",
+      "start": 26.93,
+      "end": 27.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 27.61,
+      "end": 28.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm good, I'm good.",
+      "zh": "我挺好的，挺好的。",
+      "start": 28.21,
+      "end": 29.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "You?",
+      "zh": "你呢？",
+      "start": 29.77,
+      "end": 29.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes, I'm very well, thank you.",
+      "zh": "对，我很好，谢谢。",
+      "start": 29.91,
+      "end": 31.43
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK, well, today we're going to talk about fears and we're going to talk about the things that make you scared.",
+      "zh": "好，今天我们来聊恐惧，聊那些让你害怕的东西。",
+      "start": 32.35,
+      "end": 39.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, let's get started.",
+      "zh": "好，我们开始吧。",
+      "start": 40.63,
+      "end": 41.57
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 41.57,
+      "end": 42.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "Beth, what are you afraid of?",
+      "zh": "Beth，你害怕什么？",
+      "start": 42.63,
+      "end": 45.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "What am I afraid of?",
+      "zh": "我害怕什么？",
+      "start": 46.45,
+      "end": 47.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm afraid of spiders.",
+      "zh": "我害怕蜘蛛。",
+      "start": 49.25,
+      "end": 50.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "I really hate spiders.",
+      "zh": "我真的很讨厌蜘蛛。",
+      "start": 52.33,
+      "end": 54.99
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm really scared of spiders.",
+      "zh": "我真的很怕蜘蛛。",
+      "start": 55.21,
+      "end": 56.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's OK if they're small.",
+      "zh": "如果它们很小就没事。",
+      "start": 56.59,
+      "end": 58.51
+    },
+    {
+      "speaker": "Beth",
+      "en": "Maybe, no, yeah, I was going to say medium-sized is OK - they're not.",
+      "zh": "也许，不，对，我本来想说中等大小的没事——其实有事。",
+      "start": 59.15,
+      "end": 64.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "Anything like medium, large, long legs.",
+      "zh": "任何中等、大的、长腿的。",
+      "start": 65.01,
+      "end": 68.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "Uh, no, I don't like spiders.",
+      "zh": "呃，不，我不喜欢蜘蛛。",
+      "start": 69.07,
+      "end": 70.69
+    },
+    {
+      "speaker": "Phil",
+      "en": "What do you do if you see a spider?",
+      "zh": "如果你看到一只蜘蛛，你会做什么？",
+      "start": 71.27,
+      "end": 72.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "Make weird noises, go \"Ah!",
+      "zh": "发出奇怪的声音，说「啊！",
+      "start": 73.71,
+      "end": 75.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Help!",
+      "zh": "救命！",
+      "start": 76.55,
+      "end": 77.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "There's a spider.\"",
+      "zh": "有一只蜘蛛。」",
+      "start": 78.19,
+      "end": 78.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "What are you afraid of?",
+      "zh": "你害怕什么？",
+      "start": 80.05,
+      "end": 81.09
+    },
+    {
+      "speaker": "Phil",
+      "en": "Um, this is a strange one, because it doesn't really happen to me very much.",
+      "zh": "嗯，这个有点奇怪，因为它其实不常发生在我身上。",
+      "start": 82.25,
+      "end": 87.41
+    },
+    {
+      "speaker": "Phil",
+      "en": "But I'm scared of being in really small spaces.",
+      "zh": "但我害怕待在非常小的空间里。",
+      "start": 87.41,
+      "end": 91.45
+    },
+    {
+      "speaker": "Phil",
+      "en": "You know, people who work under floors and do things like that.",
+      "zh": "你知道的，那些在地板下工作、做那种事的人。",
+      "start": 91.81,
+      "end": 95.09
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'd, I'd be too worried about getting stuck.",
+      "zh": "我会太担心被困住。",
+      "start": 95.87,
+      "end": 98.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I completely understand that fear.",
+      "zh": "对，我完全理解那种恐惧。",
+      "start": 99.19,
+      "end": 102.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "Phil, do you have any phobias?",
+      "zh": "Phil，你有恐惧症吗？",
+      "start": 103.49,
+      "end": 105.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "A phobia is a really bad, extreme fear of something.",
+      "zh": "恐惧症是对某样东西非常严重、极端的恐惧。",
+      "start": 105.93,
+      "end": 110.19
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't think I do, really.",
+      "zh": "我觉得我没有，真的。",
+      "start": 110.95,
+      "end": 113.03
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't think there's, like, one thing that I am absolutely terrified of and can't see.",
+      "zh": "我觉得没有某样东西是我极度害怕、不能看的。",
+      "start": 113.03,
+      "end": 119.61
+    },
+    {
+      "speaker": "Phil",
+      "en": "I think just sometimes there are situations that are scary because, you know, maybe they could be dangerous or worrying, but I don't think there's one thing that I see and go \"Ah!\"",
+      "zh": "我觉得只是有时有些情况很吓人，因为你知道，它们可能危险或令人担忧，但我不觉得有某样东西我一看到就会说「啊！」",
+      "start": 120.61,
+      "end": 129.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 130.55,
+      "end": 130.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have a friend and she has a phobia of bananas.",
+      "zh": "我有一个朋友，她有香蕉恐惧症。",
+      "start": 131.63,
+      "end": 137.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "I know it sounds silly.",
+      "zh": "我知道这听起来很傻。",
+      "start": 138.25,
+      "end": 139.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "She is terrified of bananas.",
+      "zh": "她极度害怕香蕉。",
+      "start": 139.93,
+      "end": 142.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "If she sees a banana, she will cry and scream, and it's very dramatic.",
+      "zh": "如果她看到一根香蕉，她会哭、会尖叫，非常夸张。",
+      "start": 142.25,
+      "end": 148.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that is a proper phobia.",
+      "zh": "那是真正的恐惧症。",
+      "start": 148.83,
+      "end": 150.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "When you see something and you break down, you completely freak out.",
+      "zh": "当你看到某样东西，你崩溃了，完全失控。",
+      "start": 150.63,
+      "end": 157.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's a phobia.",
+      "zh": "那就是恐惧症。",
+      "start": 157.59,
+      "end": 158.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, I don't think I have any phobias either.",
+      "zh": "所以，我觉得我也没有任何恐惧症。",
+      "start": 158.83,
+      "end": 161.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Like, I don't like spiders and I am scared of them, but they don't make me freak out and panic.",
+      "zh": "我不喜欢蜘蛛，我怕它们，但它们不会让我失控和恐慌。",
+      "start": 161.77,
+      "end": 168.29
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, Beth, is there anything that you were afraid of when you were younger, but you're not afraid of now?",
+      "zh": "那么 Beth，有什么东西是你小时候害怕、但现在不怕的吗？",
+      "start": 168.29,
+      "end": 175.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "Actually, yes.",
+      "zh": "其实有。",
+      "start": 176.31,
+      "end": 177.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "So when I was young and even a teenager, I was scared of looking out at the sea.",
+      "zh": "我小时候甚至青少年时期，我害怕望向大海。",
+      "start": 178.29,
+      "end": 186.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "So if I was, I was always good at swimming, so swimming wasn't the problem.",
+      "zh": "我一直很擅长游泳，所以游泳不是问题。",
+      "start": 187.09,
+      "end": 191.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "But looking out to the ocean and seeing the horizon – that's the end of the ocean – really scared me and I just couldn't look at it.",
+      "zh": "但望向海洋、看到地平线——那是海洋的尽头——真的吓到我，我就是看不了。",
+      "start": 191.93,
+      "end": 200.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I had that for quite a long time.",
+      "zh": "我有那种感觉很长时间。",
+      "start": 200.25,
+      "end": 201.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I don't really know why, because I don't know what I was scared of.",
+      "zh": "我真的不知道为什么，因为我不知道我在怕什么。",
+      "start": 202.69,
+      "end": 206.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "It was almost so big that it scared me.",
+      "zh": "它几乎大到让我害怕。",
+      "start": 206.51,
+      "end": 209.81
+    },
+    {
+      "speaker": "Phil",
+      "en": "Mmm, I've got a watery one.",
+      "zh": "嗯，我有一个和水有关的。",
+      "start": 211.05,
+      "end": 212.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "Um, I remember when I was learning to swim and the teacher taking me to the deep end of the swimming pool, so it was about two metres deep nearly, and I wasn't very tall then.",
+      "zh": "我记得我学游泳的时候，老师带我去游泳池的深水区，大概有两米深，那时我个子不高。",
+      "start": 213.99,
+      "end": 226.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "Um, and I had to jump in and I was absolutely terrified.",
+      "zh": "我不得不跳进去，我极度害怕。",
+      "start": 228.31,
+      "end": 232.49
+    },
+    {
+      "speaker": "Phil",
+      "en": "But now I can swim, so I'm not scared of water in that way.",
+      "zh": "但现在我会游泳了，所以我不再那样怕水了。",
+      "start": 233.39,
+      "end": 237.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you often jump in pools these days?",
+      "zh": "你现在经常跳进泳池吗？",
+      "start": 237.41,
+      "end": 239.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "Um, now and then when I get the chance.",
+      "zh": "嗯，有机会的时候偶尔会。",
+      "start": 240.25,
+      "end": 241.25
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't go swimming very often, but when I do, I can jump in and it's fine.",
+      "zh": "我不常去游泳，但当我去的时候，我可以跳进去，没问题。",
+      "start": 241.55,
+      "end": 246.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's recap the vocabulary that we used in this conversation.",
+      "zh": "我们来回顾一下对话中用到的词汇。",
+      "start": 252.29,
+      "end": 255.71
+    },
+    {
+      "speaker": "Phil",
+      "en": "We used a lot of words to describe the feeling of fear so we can be afraid, frightened, or scared of something which all mean something makes us feel fear.",
+      "zh": "我们用了很多词来形容恐惧的感觉，我们可以 afraid、frightened 或 scared of 某样东西，这些都意味着某样东西让我们感到恐惧。",
+      "start": 256.63,
+      "end": 269.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we also had terrified of.",
+      "zh": "我们还学了 terrified of。",
+      "start": 270.51,
+      "end": 273.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you are terrified of something, you are really, really scared of it.",
+      "zh": "如果你 terrified of 某样东西，你真的、真的很怕它。",
+      "start": 273.69,
+      "end": 279.75
+    },
+    {
+      "speaker": "Phil",
+      "en": "We heard the word phobia, which describes a very bad fear of something.",
+      "zh": "我们听到了 phobia 这个词，它形容对某样东西非常严重的恐惧。",
+      "start": 279.75,
+      "end": 285.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 285.81,
+      "end": 286.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, my friend has a phobia of bananas.",
+      "zh": "比如，我的朋友有香蕉恐惧症。",
+      "start": 286.13,
+      "end": 289.31
+    },
+    {
+      "speaker": "Beth",
+      "en": "She cries when she sees them because she's so scared.",
+      "zh": "她看到香蕉时会哭，因为她太害怕了。",
+      "start": 290.15,
+      "end": 292.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we also had freak out.",
+      "zh": "我们还学了 freak out。",
+      "start": 293.25,
+      "end": 294.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you freak out, then you panic because you're so, so scared of something.",
+      "zh": "如果你 freak out，你会恐慌，因为你太太害怕某样东西了。",
+      "start": 295.45,
+      "end": 300.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一期 Real Easy English 就到这里。",
+      "start": 301.39,
+      "end": 304.45
+    },
+    {
+      "speaker": "Phil",
+      "en": "Test yourself with the worksheet on our website, bbclearningenglish.com.",
+      "zh": "用我们网站 bbclearningenglish.com 上的练习题测试一下自己吧。",
+      "start": 304.45,
+      "end": 307.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一段简单英语对话回来。",
+      "start": 310.63,
+      "end": 314.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "Goodbye for now.",
+      "zh": "暂时再见。",
+      "start": 315.11,
+      "end": 315.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 316.25,
+      "end": 316.57
+    },
+    {
+      "speaker": "Phil",
+      "en": "Next Learn more phrasal verbs like 'freak out' in Phrasal verbs with Georgie.",
+      "zh": "接下来，在 Phrasal verbs with Georgie 中学习更多像 freak out 这样的短语动词。",
+      "start": 316.57,
+      "end": 322.52
+    },
+    {
+      "speaker": "Phil",
+      "en": "Download a free worksheet.",
+      "zh": "下载免费练习题。",
+      "start": 322.52,
+      "end": 322.92
+    }
+  ],
+  "duration": 322.52
+}

@@ -1,0 +1,576 @@
+{
+  "id": "251212",
+  "pid": "p0mn4t0l",
+  "title": "Real Easy English: Talking about dinner",
+  "date": "2025-12-12",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/251212_REE_dinner_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0mn4t0l",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/251212",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/251212_REE_dinner_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "may, might, could",
+      "definition": "modal verbs used to show something is possible but not yet certain",
+      "zh": "可能、也许（表示可能性）"
+    },
+    {
+      "term": "normally, usually",
+      "definition": "in our ordinary, regular routine",
+      "zh": "通常、一般"
+    },
+    {
+      "term": "mostly",
+      "definition": "most frequently",
+      "zh": "大多、大部分时候"
+    },
+    {
+      "term": "occasionally",
+      "definition": "infrequently; out of the ordinary",
+      "zh": "偶尔"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎来到 Real Easy English。",
+      "start": 0.0,
+      "end": 2.82
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this podcast, we have a real conversation in easy English to help you learn.",
+      "zh": "在这档播客里，我们用简单英语进行一次真实对话，帮助你学习。",
+      "start": 3.06,
+      "end": 9.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 9.52,
+      "end": 9.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 10.12,
+      "end": 11.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can watch a video version of this podcast and find a free worksheet to test what you've learned all on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上观看这档播客的视频版，还能找到一份免费练习题来检验你学到的东西。",
+      "start": 11.86,
+      "end": 18.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hi, Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 28.82,
+      "end": 29.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 29.46,
+      "end": 30.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well thank you, Phil.",
+      "zh": "我很好，谢谢你，Phil。",
+      "start": 30.06,
+      "end": 31.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 31.68,
+      "end": 32.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How was your lunch?",
+      "zh": "你的午饭怎么样？",
+      "start": 32.26,
+      "end": 33.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "My lunch?",
+      "zh": "我的午饭？",
+      "start": 33.12,
+      "end": 33.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "It was great because I had leftovers from yesterday's dinner.",
+      "zh": "很棒，因为我吃了昨天晚饭剩下的东西。",
+      "start": 33.92,
+      "end": 38.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "I had potato and leek soup yesterday for dinner.",
+      "zh": "昨天晚饭我吃了土豆韭葱汤。",
+      "start": 38.92,
+      "end": 41.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yum!",
+      "zh": "好吃！",
+      "start": 41.68,
+      "end": 42.86
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that is actually what we're talking about today.",
+      "zh": "这其实正是我们今天要聊的。",
+      "start": 42.86,
+      "end": 45.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "We're talking about the evening meal, which we often call dinner, but you might hear people in the UK also say tea or supper.",
+      "zh": "我们要聊晚上吃的那顿饭，我们通常叫它 dinner（晚餐），但在英国你也可能听到人们说 tea 或 supper。",
+      "start": 45.66,
+      "end": 54.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's all the same thing.",
+      "zh": "它们都是同一个意思。",
+      "start": 54.5,
+      "end": 55.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, exactly.",
+      "zh": "对，没错。",
+      "start": 55.94,
+      "end": 56.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Phil, what are you having for dinner tonight?",
+      "zh": "Phil，你今晚晚饭吃什么？",
+      "start": 57.3,
+      "end": 59.94
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 59.94,
+      "end": 60.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, I think we're having lamb chops and something with, kind of, egg in cabbage.",
+      "zh": "嗯，我想我们会吃羊排，还有一些……有点像鸡蛋配卷心菜的东西。",
+      "start": 59.94,
+      "end": 67.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ooh, that sounds good!",
+      "zh": "哦，听起来不错！",
+      "start": 68.28,
+      "end": 69.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When you say we, who's that?",
+      "zh": "你说“我们”，指的是谁？",
+      "start": 69.4,
+      "end": 70.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's me and my wife, and my kids.",
+      "zh": "是我和我妻子，还有我的孩子们。",
+      "start": 70.68,
+      "end": 72.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Lovely.",
+      "zh": "真好。",
+      "start": 72.52,
+      "end": 74.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "The four of us.",
+      "zh": "我们四个人。",
+      "start": 74.06,
+      "end": 74.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For me, today is not a normal day because I have choir practice.",
+      "zh": "对我来说，今天不是普通的一天，因为我有合唱团练习。",
+      "start": 74.06,
+      "end": 79.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So normally, or usually, I would have something like a proper meal.",
+      "zh": "所以通常，或者说一般情况下，我会吃一顿正经的饭。",
+      "start": 79.86,
+      "end": 84.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A proper meal is a big dinner – something that will make you full.",
+      "zh": "正经的饭就是一顿丰盛的晚餐——能让你吃饱的那种。",
+      "start": 84.26,
+      "end": 88.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But today I have choir practice and choir practice is at the same time as dinner, so I'm not sure what I'm going to have for dinner, but I might have something from the bakery that I can walk and eat with, or I could have some snacks at the choir practice.",
+      "zh": "但今天我有合唱团练习，练习时间和晚饭时间撞上了，所以我不确定晚饭吃什么，不过我可能会吃点面包房的东西，可以边走边吃，或者在合唱团练习时吃点零食。",
+      "start": 88.98,
+      "end": 112.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sometimes they have some snacks there, so we'll see.",
+      "zh": "有时候那里会有一些零食，所以到时候再看吧。",
+      "start": 113.34,
+      "end": 116.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "What time do you usually have dinner?",
+      "zh": "你通常几点吃晚饭？",
+      "start": 116.22,
+      "end": 118.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hmm... it depends, but usually around seven or eight o'clock.",
+      "zh": "嗯……看情况，但通常是七点或八点左右。",
+      "start": 119.46,
+      "end": 124.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 125.04,
+      "end": 126.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, probably about the same.",
+      "zh": "对，大概差不多。",
+      "start": 126.3,
+      "end": 127.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "Probably 6:30, 7:00, 7:30 – depends how long I spend cooking.",
+      "zh": "大概六点半、七点、七点半——取决于我做饭花多长时间。",
+      "start": 127.84,
+      "end": 133.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It surprises me because you have children and they often want to eat sooner – earlier.",
+      "zh": "这让我有点惊讶，因为你有孩子，他们通常想早点吃——更早一点。",
+      "start": 134.38,
+      "end": 139.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "We often give them something like a snack when they come home from school and then, yeah, by the time we finish work and we've cooked something, it's late.",
+      "zh": "他们放学回家时，我们经常给他们吃点零食，然后，对，等我们下班、做好饭，就已经很晚了。",
+      "start": 140.44,
+      "end": 148.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And what do you usually have for dinner with your family.",
+      "zh": "你通常和家人晚饭吃什么。",
+      "start": 150.04,
+      "end": 153.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "Erm... different things.",
+      "zh": "嗯……各种各样的东西。",
+      "start": 154.28,
+      "end": 155.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "We usually cook something so, I don't know, it might be pasta, or it might be fish, or it might be something with meat, something with chicken – depends.",
+      "zh": "我们通常会做点什么，所以，我不知道，可能是意面，可能是鱼，也可能是带肉的东西，带鸡肉的东西——看情况。",
+      "start": 156.1,
+      "end": 167.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "Different things.",
+      "zh": "各种各样的东西。",
+      "start": 167.84,
+      "end": 168.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I have a subscription to a company that do recipes, and they deliver the food and the ingredients to your door once a week, so I eat a variety of things for dinner, actually.",
+      "zh": "我订阅了一家做食谱的公司，他们每周把食物和食材送到你家门口，所以其实我晚饭吃的东西很丰富。",
+      "start": 170.1,
+      "end": 187.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I try to choose recipes that are, yeah, very different from each other.",
+      "zh": "我尽量选择彼此很不一样的食谱。",
+      "start": 188.28,
+      "end": 193.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Phil, who normally cooks in your house?",
+      "zh": "Phil，在你家通常谁做饭？",
+      "start": 193.88,
+      "end": 198.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "To be honest, it's mostly me but it depends what we're doing.",
+      "zh": "说实话，大多是我，但也要看我们在做什么。",
+      "start": 198.68,
+      "end": 203.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, maybe when I'm in the office – so, today I'm in the office and also my son is doing something later so he needs to have dinner fairly early, so my wife will probably cook today.",
+      "zh": "比如我去办公室的时候——像今天我在办公室，我儿子晚些时候还有活动，所以他需要比较早吃晚饭，所以今天大概是我妻子做饭。",
+      "start": 204.34,
+      "end": 216.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "But then tomorrow, my wife's doing something after work and I'm working from home, so I'll cook tomorrow, and it just depends.",
+      "zh": "但明天我妻子下班后有事，而我在家工作，所以明天我来做饭，就是看情况。",
+      "start": 217.32,
+      "end": 226.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "It depends what we're doing, but it's mostly me... but it depends.",
+      "zh": "取决于我们在做什么，但大多是我……但也要看情况。",
+      "start": 226.92,
+      "end": 229.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 229.92,
+      "end": 230.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mostly you.",
+      "zh": "大多是你。",
+      "start": 230.58,
+      "end": 231.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, that means almost always.",
+      "zh": "也就是说几乎总是你。",
+      "start": 231.3,
+      "end": 233.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In my house, I live with housemates and we... we normally cook for ourselves, but occasionally we will cook something together, or I will cook for them.",
+      "zh": "在我家，我和室友们住在一起，我们……我们通常各做各的，但偶尔我们会一起做点什么，或者我给他们做。",
+      "start": 234.48,
+      "end": 249.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They will cook for me.",
+      "zh": "他们也会给我做。",
+      "start": 249.98,
+      "end": 251.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, yeah, we change it – change it up.",
+      "zh": "所以，对，我们换着来——变着花样来。",
+      "start": 252.3,
+      "end": 254.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "Very occasionally my daughter cooks.",
+      "zh": "非常偶尔，我女儿会做饭。",
+      "start": 254.76,
+      "end": 256.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 256.76,
+      "end": 257.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "She's started cooking.",
+      "zh": "她开始做饭了。",
+      "start": 257.24,
+      "end": 258.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "Sometimes just for herself because she doesn't... because she doesn't like what I've cooked.",
+      "zh": "有时候只给她自己做，因为她不……因为她不喜欢我做的饭。",
+      "start": 259.02,
+      "end": 262.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 262.62,
+      "end": 270.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 270.62,
+      "end": 273.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's recap the language we used during the conversation.",
+      "zh": "我们来回顾一下对话中用到的语言。",
+      "start": 273.12,
+      "end": 277.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "We talked about what we'll have for dinner tonight using may, might and could.",
+      "zh": "我们用 may、might 和 could 谈到了今晚晚饭可能吃什么。",
+      "start": 277.04,
+      "end": 284.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "And may, might and could are modal verbs that we use to talk about possibilities.",
+      "zh": "may、might 和 could 是情态动词，我们用它们来谈论可能性。",
+      "start": 284.72,
+      "end": 290.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, tonight I might eat something from the bakery.",
+      "zh": "比如，今晚我可能会吃点面包房的东西。",
+      "start": 291.38,
+      "end": 294.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also talked about things we normally eat for dinner.",
+      "zh": "我们还聊到了我们通常晚饭吃什么。",
+      "start": 295.42,
+      "end": 298.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Normally and usually mean the same thing, and we use them to talk about things that happen most often in our routines.",
+      "zh": "normally 和 usually 意思相同，我们用它们来谈论在日常生活中最常发生的事情。",
+      "start": 299.62,
+      "end": 306.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we can also use mostly to describe what we eat for dinner, or who cooks dinner.",
+      "zh": "我们也可以用 mostly 来描述我们晚饭吃什么，或者谁做晚饭。",
+      "start": 306.86,
+      "end": 311.82
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if we mostly do something, it means we do it most of the time.",
+      "zh": "如果我们 mostly 做某件事，意思是我们大多数时候都做这件事。",
+      "start": 312.54,
+      "end": 317.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard occasionally, which means something similar to sometimes – something that doesn't happen very often.",
+      "zh": "我们还听到了 occasionally，意思和 sometimes 有点像——不经常发生的事情。",
+      "start": 317.76,
+      "end": 324.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I occasionally cook with my housemates.",
+      "zh": "比如，我偶尔和室友一起做饭。",
+      "start": 324.6,
+      "end": 327.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 328.54,
+      "end": 331.94
+    },
+    {
+      "speaker": "Phil",
+      "en": "We'll be back next week with another easy English conversation.",
+      "zh": "下周我们会回来，带来另一期简单英语对话。",
+      "start": 331.94,
+      "end": 336.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Don't forget to try our worksheet over on our website.",
+      "zh": "别忘了去我们的网站做练习题。",
+      "start": 336.94,
+      "end": 340.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "去 bbclearningenglish.com。",
+      "start": 340.48,
+      "end": 340.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "暂时再见了。",
+      "start": 343.0,
+      "end": 343.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye!",
+      "zh": "再见！",
+      "start": 343.96,
+      "end": 344.34
+    }
+  ],
+  "duration": 350.75
+}

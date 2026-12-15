@@ -1,0 +1,695 @@
+{
+  "id": "260424",
+  "pid": "p0ngbyrq",
+  "title": "Real Easy English: Talking about memory",
+  "date": "2026-04-24",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260424_REE_memory_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0ngbyrq",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260424",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260424_REE_memory_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260424_REE_memory_transcript.pdf",
+  "vocab": [
+    {
+      "term": "memory",
+      "definition": "general ability to remember things; specific experience you remember from the past",
+      "zh": "记忆力；回忆"
+    },
+    {
+      "term": "forgetful",
+      "definition": "not good at remembering things",
+      "zh": "健忘的"
+    },
+    {
+      "term": "reminisce",
+      "definition": "talk about happy memories from the past",
+      "zh": "追忆往事；回忆过去的美好时光"
+    },
+    {
+      "term": "memento",
+      "definition": "an object that helps you think of a particular memory",
+      "zh": "纪念品"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Becca",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听《Real Easy English》。",
+      "start": 0.0,
+      "end": 2.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这档播客里，我们会用简单的英语进行真实对话，帮助你学英语。",
+      "start": 2.68,
+      "end": 8.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 8.84,
+      "end": 9.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 9.9,
+      "end": 10.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find a video version of this podcast with subtitles to help you learn on our website.",
+      "zh": "你可以在我们的网站上找到这档播客带字幕的视频版，帮助你学习。",
+      "start": 11.26,
+      "end": 16.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 16.72,
+      "end": 17.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Hi Georgie.",
+      "zh": "嗨，Georgie。",
+      "start": 26.28,
+      "end": 26.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello there.",
+      "zh": "你好呀。",
+      "start": 27.02,
+      "end": 27.66
+    },
+    {
+      "speaker": "Becca",
+      "en": "How are you doing today?",
+      "zh": "你今天过得怎么样？",
+      "start": 27.74,
+      "end": 28.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm pretty good, thank you.",
+      "zh": "我挺好的，谢谢。",
+      "start": 28.92,
+      "end": 30.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 30.36,
+      "end": 30.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "Good.",
+      "zh": "挺好的。",
+      "start": 31.02,
+      "end": 31.18
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I'm also pretty good.",
+      "zh": "对，我也挺好的。",
+      "start": 31.2,
+      "end": 33.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "But I forgot my lunch today...",
+      "zh": "不过我今天忘了带午饭……",
+      "start": 33.1,
+      "end": 34.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No!",
+      "zh": "不会吧！",
+      "start": 34.8,
+      "end": 35.34
+    },
+    {
+      "speaker": "Becca",
+      "en": "which is a bit annoying.",
+      "zh": "这有点让人郁闷。",
+      "start": 35.36,
+      "end": 36.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "But today we are actually talking about forgetting things and memory, so it's a good topic...",
+      "zh": "不过我们今天聊的正好是忘事和记忆，所以这是个很好的话题……",
+      "start": 37.98,
+      "end": 44.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It is!",
+      "zh": "确实是！",
+      "start": 44.32,
+      "end": 44.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "for today's podcast!",
+      "zh": "很适合今天这期播客！",
+      "start": 45.5,
+      "end": 46.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 47.68,
+      "end": 47.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And memory is your ability to remember things.",
+      "zh": "memory 就是你记住事情的能力，也就是记忆力。",
+      "start": 48.08,
+      "end": 50.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Becca, do you have a good memory?",
+      "zh": "那么 Becca，你的记性好吗？",
+      "start": 52.22,
+      "end": 54.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "I usually do.",
+      "zh": "我通常记性不错。",
+      "start": 54.98,
+      "end": 56.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "This morning – not so much.",
+      "zh": "今天早上嘛——就不怎么样了。",
+      "start": 56.48,
+      "end": 59.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, I usually do have an alright memory but it depends on what I'm trying to remember.",
+      "zh": "对，我平时的记性还算可以，不过这要看我想记的是什么。",
+      "start": 59.56,
+      "end": 66.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I will remember experiences and people very well, but when it comes to tasks or things that I have to do for myself, I must write them down or I will forget them.",
+      "zh": "比如，经历过的事和见过的人，我都能记得很清楚；但如果是任务，或者我自己要做的事情，就必须写下来，不然就会忘掉。",
+      "start": 66.96,
+      "end": 83.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "I won't remember them.",
+      "zh": "我就记不住了。",
+      "start": 83.08,
+      "end": 84.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm a very forgetful person.",
+      "zh": "我是个特别健忘的人。",
+      "start": 84.36,
+      "end": 86.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I... Yes, everyone knows me to leave things in the house that I needed to bring or when I... For example, an umbrella – if I take that out, it will get lost 100%.",
+      "zh": "我……对，大家都知道，我经常把要带的东西落在家里，或者当我……比如雨伞——只要我带出门，百分之百会弄丢。",
+      "start": 87.44,
+      "end": 99.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, I have a terrible memory.",
+      "zh": "所以我的记性特别差。",
+      "start": 99.92,
+      "end": 101.92
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, you don't have a great memory, Georgie?",
+      "zh": "所以 Georgie，你的记性不太好，是吗？",
+      "start": 102.72,
+      "end": 106.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "Memory we use to talk about the ability to remember something, but we can also refer to things from the past – our memories from the past.",
+      "zh": "memory 可以用来指记住某件事的能力，但也可以指过去的事情——我们过去的记忆。",
+      "start": 106.6,
+      "end": 117.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, do you have any great memories?",
+      "zh": "那你有什么美好的回忆吗？",
+      "start": 117.8,
+      "end": 120.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've got lots of good memories.",
+      "zh": "我有很多美好的回忆。",
+      "start": 121.56,
+      "end": 123.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think the best memory I have was when I was about eight years old.",
+      "zh": "我觉得我最美好的回忆，是我八岁左右的时候。",
+      "start": 123.94,
+      "end": 129.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I went to a concert.",
+      "zh": "我去看了一场演唱会。",
+      "start": 129.44,
+      "end": 131.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I went to this concert with my dad, my best friend and her dad, and it was outside – a summer's day.",
+      "zh": "我是和我爸爸、我最好的朋友，还有她爸爸一起去的；那是场户外演唱会，在一个夏日里。",
+      "start": 131.36,
+      "end": 140.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was, kind of, sunset time.",
+      "zh": "大概是日落时分。",
+      "start": 141.7,
+      "end": 144.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We were both on our dads' shoulders, singing, dancing.",
+      "zh": "我们俩都骑在各自爸爸的肩膀上，又唱又跳。",
+      "start": 144.94,
+      "end": 148.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And she has the exact same memory, so I know that it's... I know that it's real.",
+      "zh": "而且她也有着一模一样的记忆，所以我知道这是……我知道这是真的。",
+      "start": 148.86,
+      "end": 153.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's not fake.",
+      "zh": "不是我想象出来的。",
+      "start": 153.5,
+      "end": 154.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "You didn't dream it.",
+      "zh": "不是你做梦梦到的。",
+      "start": 155.02,
+      "end": 155.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, I didn't dream it.",
+      "zh": "对，不是我做梦梦到的。",
+      "start": 156.04,
+      "end": 157.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But that's one of my favourite memories.",
+      "zh": "但那是我最喜欢的回忆之一。",
+      "start": 157.98,
+      "end": 160.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 161.66,
+      "end": 162.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 161.68,
+      "end": 162.4
+    },
+    {
+      "speaker": "Becca",
+      "en": "I remember my first ever, kind of, live music, concert experience as well was around the time of November 5th.",
+      "zh": "我也记得我第一次看现场音乐、去演唱会的经历，那大概是在 11 月 5 日前后。",
+      "start": 162.8,
+      "end": 174.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "And here in the UK, we often go to see fireworks.",
+      "zh": "在英国，我们那时候经常会去看烟花。",
+      "start": 174.26,
+      "end": 178.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "And it was the first time seeing fireworks.",
+      "zh": "那是我第一次看烟花。",
+      "start": 178.6,
+      "end": 181.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 181.46,
+      "end": 182.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, yeah.",
+      "zh": "对，就是这样。",
+      "start": 182.9,
+      "end": 183.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "And also my first time, like, seeing a band play on a stage and, yeah, it was a great experience.",
+      "zh": "那也是我第一次看乐队在舞台上演出，嗯，那是一次很棒的经历。",
+      "start": 183.6,
+      "end": 192.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's probably why we remember these things, because they do bring us so much happiness and joy when we talk about them.",
+      "zh": "这大概就是我们为什么会记住这些事情，因为当我们聊起它们时，它们确实会给我们带来很多快乐和喜悦。",
+      "start": 192.56,
+      "end": 200.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, exactly.",
+      "zh": "对，没错。",
+      "start": 200.4,
+      "end": 201.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you like to think about the past and memories?",
+      "zh": "你喜欢回想过去和那些回忆吗？",
+      "start": 202.16,
+      "end": 204.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I know some people don't like to.",
+      "zh": "我知道有些人不喜欢。",
+      "start": 204.98,
+      "end": 206.4
+    },
+    {
+      "speaker": "Becca",
+      "en": "Mmm.",
+      "zh": "嗯……",
+      "start": 206.4,
+      "end": 207.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I do.",
+      "zh": "对，我喜欢。",
+      "start": 207.16,
+      "end": 209.82
+    },
+    {
+      "speaker": "Becca",
+      "en": "I think it's really lovely to be able to remember – especially the good things from the past.",
+      "zh": "我觉得能记住过去的事情真的很美好——尤其是那些美好的事。",
+      "start": 210.5,
+      "end": 218.7
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 218.7,
+      "end": 219.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I like to... I like to reminisce and reminisce means that we talk about things from the past, about memories with happiness.",
+      "zh": "嗯，我喜欢……我喜欢 reminisce，reminisce 的意思是带着快乐聊起过去的事情、聊起那些回忆。",
+      "start": 219.82,
+      "end": 228.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's really fun to do, especially with childhood friends.",
+      "zh": "这样做真的很有趣，尤其是和儿时的朋友一起。",
+      "start": 229.62,
+      "end": 233.72
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 233.72,
+      "end": 235.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When I meet up with friends from school, it's a lot of fun to, kind of, think about the good times from school and talk about people that we used to know.",
+      "zh": "当我和上学时的朋友见面时，回想起学校里的美好时光，聊聊我们以前认识的人，真的特别有意思。",
+      "start": 235.08,
+      "end": 247.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, reminiscing is a fun activity.",
+      "zh": "对，追忆往事是一件很有趣的事。",
+      "start": 247.74,
+      "end": 249.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I enjoy it too.",
+      "zh": "对，我也喜欢这样。",
+      "start": 250.16,
+      "end": 251.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, we can talk about things from the past.",
+      "zh": "所以，我们可以聊起过去的事情。",
+      "start": 253.38,
+      "end": 255.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But some people also like to keep things, collect things from the past – mementos.",
+      "zh": "但有些人也喜欢保留东西，收集过去的物件——也就是 mementos，纪念品。",
+      "start": 255.74,
+      "end": 262.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's what those are called.",
+      "zh": "它们就叫这个名字。",
+      "start": 262.14,
+      "end": 263.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you like to keep mementos?",
+      "zh": "你喜欢保留纪念品吗？",
+      "start": 263.88,
+      "end": 265.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "I love to keep mementos.",
+      "zh": "我特别喜欢保留纪念品。",
+      "start": 265.6,
+      "end": 268.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What kinds of things?",
+      "zh": "都有哪些东西呢？",
+      "start": 270.08,
+      "end": 271.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "I... So, I started a collection of fridge magnets from my first solo adventure.",
+      "zh": "我……我从第一次独自旅行开始，就开始收集冰箱贴了。",
+      "start": 272.08,
+      "end": 279.36
+    },
+    {
+      "speaker": "Becca",
+      "en": "And so, you know, I get to see those little mementos every day and I'm reminded all of the places that I've been.",
+      "zh": "这样一来，你看，我每天都能看到这些小小的纪念品，就会想起我去过的所有地方。",
+      "start": 279.98,
+      "end": 286.38
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's nice to look at these mementos, and then we reminisce.",
+      "zh": "看着这些纪念品，然后追忆往事，感觉特别好。",
+      "start": 286.74,
+      "end": 290.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 290.44,
+      "end": 298.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "Let's recap the language that we learn in that conversation, starting with memory.",
+      "zh": "让我们来回顾一下这段对话里学到的语言，先从 memory 说起。",
+      "start": 298.43,
+      "end": 303.27
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, memory is the ability to remember something.",
+      "zh": "memory 是记住某件事的能力，也就是记忆力。",
+      "start": 304.37,
+      "end": 307.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "But we can also have memories.",
+      "zh": "但我们也可以有 memories，也就是回忆。",
+      "start": 308.03,
+      "end": 310.21
+    },
+    {
+      "speaker": "Becca",
+      "en": "And memories are things that we remember from the past.",
+      "zh": "memories 就是我们记得的过去的事情。",
+      "start": 310.21,
+      "end": 313.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, I have a lot of good memories from when I was a child.",
+      "zh": "比如，我小时候有很多美好的回忆。",
+      "start": 314.01,
+      "end": 318.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard forgetful, which describes a person who does not have a very good memory.",
+      "zh": "我们还听到了 forgetful，它形容的是记性不太好的人，也就是健忘的。",
+      "start": 318.43,
+      "end": 324.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I am a forgetful person.",
+      "zh": "我就是一个健忘的人。",
+      "start": 324.55,
+      "end": 326.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "If we reminisce about something, we talk about our memories from the past – memories that make us happy.",
+      "zh": "如果我们 reminisce 某件事，就是在聊过去的回忆——那些让我们开心的回忆。",
+      "start": 326.97,
+      "end": 332.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we heard memento, which is an object which makes you think of a particular memory, place or event.",
+      "zh": "我们还听到了 memento，它是能让你想起某个特定的记忆、地点或事件的物件，也就是纪念品。",
+      "start": 333.21,
+      "end": 339.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, I collect fridge magnets, which are a memento of all of the places that I've travelled to.",
+      "zh": "比如，我收集冰箱贴，它们是我去过所有地方的纪念。",
+      "start": 339.71,
+      "end": 346.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这就是本期《Real Easy English》的全部内容了。",
+      "start": 346.33,
+      "end": 349.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一场简单英语对话回来。",
+      "start": 349.93,
+      "end": 353.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And don't forget to test what you've learned with the worksheet on our website.",
+      "zh": "别忘了用我们网站上的练习题来检验一下你学到的内容。",
+      "start": 353.95,
+      "end": 357.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 357.99,
+      "end": 358.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "And what would you like us to talk about on this podcast?",
+      "zh": "你希望我们在这个播客里聊些什么呢？",
+      "start": 360.73,
+      "end": 363.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can send us a question at learningenglish@bbc.co.uk.",
+      "zh": "你可以发邮件到 learningenglish@bbc.co.uk 向我们提问。",
+      "start": 363.67,
+      "end": 365.29
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye for now!",
+      "zh": "先说再见啦！",
+      "start": 369.59,
+      "end": 370.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 370.53,
+      "end": 370.75
+    }
+  ],
+  "duration": 377.02
+}

@@ -1,0 +1,672 @@
+{
+  "id": "250704",
+  "pid": "p0ln58tg",
+  "title": "Real Easy English: Talking about waste",
+  "date": "2025-07-04",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_waste_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0ln58tg",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250704",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_worries_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "waste",
+      "definition": "something that you no longer need, or use without needing to",
+      "zh": "废弃物；浪费"
+    },
+    {
+      "term": "recycle",
+      "definition": "collect rubbish in order to make materials that can be used again",
+      "zh": "回收利用"
+    },
+    {
+      "term": "single-use plastic",
+      "definition": "plastic materials that are used once and then thrown away, such as food wrappers",
+      "zh": "一次性塑料"
+    },
+    {
+      "term": "rely on",
+      "definition": "need in order to function",
+      "zh": "依赖"
+    },
+    {
+      "term": "cut back on or cut down on",
+      "definition": "reduce",
+      "zh": "减少"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 2.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 2.96,
+      "end": 8.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.76,
+      "end": 9.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.22,
+      "end": 10.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "Did you know you can watch a video of this podcast on our website?",
+      "zh": "你知道吗，你可以在我们的网站上观看这个播客的视频版？",
+      "start": 10.58,
+      "end": 14.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 15.02,
+      "end": 15.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Beth, how are you today?",
+      "zh": "你好，Beth，你今天怎么样？",
+      "start": 23.89,
+      "end": 25.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 25.29,
+      "end": 26.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "Neil, how are you?",
+      "zh": "Neil，你怎么样？",
+      "start": 26.91,
+      "end": 27.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very good.",
+      "zh": "我很好。",
+      "start": 27.47,
+      "end": 28.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are we talking about?",
+      "zh": "我们今天聊什么？",
+      "start": 28.59,
+      "end": 29.83
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, today we are talking about waste.",
+      "zh": "嗯，今天我们聊废弃物（waste）。",
+      "start": 30.21,
+      "end": 32.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "So that's what we call things that we don't want any more, like rubbish or things that we've used, and we now don't need them.",
+      "zh": "也就是我们不再想要的东西，比如垃圾，或者我们用过、现在不再需要的东西。",
+      "start": 32.93,
+      "end": 42.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, after I've eaten some crisps as a snack, the, the packet is rubbish, it's waste.",
+      "zh": "比如，我吃完一包薯片当零食后，那个包装袋就是垃圾，就是废弃物。",
+      "start": 43.27,
+      "end": 50.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "Are you good at dealing with waste?",
+      "zh": "你处理废弃物处理得好吗？",
+      "start": 51.65,
+      "end": 53.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Beth I think so.",
+      "zh": "Beth，我觉得是的。",
+      "start": 54.89,
+      "end": 55.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "I mean, at home we recycle.",
+      "zh": "我是说，在家里我们会回收利用。",
+      "start": 56.05,
+      "end": 58.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "We can recycle glass, plastic, metal, card.",
+      "zh": "我们可以回收玻璃、塑料、金属、硬纸板。",
+      "start": 60.05,
+      "end": 65.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "All the usual things that we recycle here in the UK.",
+      "zh": "就是我们在英国通常回收的那些东西。",
+      "start": 65.65,
+      "end": 69.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 69.19,
+      "end": 70.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I do what I'm supposed to do.",
+      "zh": "嗯，我会做我该做的。",
+      "start": 70.75,
+      "end": 73.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "So we have a separate bin for different things.",
+      "zh": "我们有不同的垃圾桶，分别装不同的东西。",
+      "start": 73.13,
+      "end": 76.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "For plastic and for glass and for paper and for food.",
+      "zh": "装塑料的、装玻璃的、装纸的，还有装食物的。",
+      "start": 76.71,
+      "end": 80.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 80.43,
+      "end": 81.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "When I was a kid, everything went in the same bin.",
+      "zh": "我小时候，所有东西都扔进同一个垃圾桶。",
+      "start": 81.31,
+      "end": 83.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "Really?",
+      "zh": "真的吗？",
+      "start": 84.05,
+      "end": 84.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 84.79,
+      "end": 85.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "And now that seems really crazy and really bad.",
+      "zh": "现在想想，那真是太疯狂、太糟糕了。",
+      "start": 85.35,
+      "end": 90.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 90.07,
+      "end": 92.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I think we are better now at dealing with waste, but probably there's more things we could do.",
+      "zh": "所以我觉得我们现在处理废弃物做得更好了，但可能还有更多能做的。",
+      "start": 92.03,
+      "end": 99.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I would think so.",
+      "zh": "对，我也这么觉得。",
+      "start": 99.73,
+      "end": 100.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 101.51,
+      "end": 101.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "Something that I do as well in, is when I'm in a supermarket, I try to not buy fruit and veg that's wrapped in plastic.",
+      "zh": "我还会做的一件事是，在超市里，我尽量不买用塑料包装的水果和蔬菜。",
+      "start": 102.23,
+      "end": 110.65
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'll always try and buy the individual products like apples on their own.",
+      "zh": "我总是尽量买单个的，比如散装的苹果。",
+      "start": 111.17,
+      "end": 116.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "Or, you know, a courgette.",
+      "zh": "或者，你知道的，一根西葫芦。",
+      "start": 116.33,
+      "end": 117.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "You don't need a courgette that's wrapped in plastic.",
+      "zh": "你不需要一根用塑料包着的西葫芦。",
+      "start": 117.99,
+      "end": 120.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, that's a good idea, but sometimes it's actually quite difficult to find things that aren't covered in plastic because we rely on plastic so much.",
+      "zh": "嗯，这是个好主意，但有时候真的很难找到没被塑料包着的东西，因为我们太依赖塑料了。",
+      "start": 120.67,
+      "end": 130.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I know that is true.",
+      "zh": "对，我知道，确实是这样。",
+      "start": 130.57,
+      "end": 131.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "You know what people do these days, which is great that they didn't used to do.",
+      "zh": "你知道现在人们会做什么吗？这很好，以前他们可不会这样做。",
+      "start": 132.53,
+      "end": 138.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "Carry reusable water bottles.",
+      "zh": "随身带可重复使用的水瓶。",
+      "start": 138.19,
+      "end": 141.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "确实。",
+      "start": 141.23,
+      "end": 142.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "Almost everybody carries a bottle.",
+      "zh": "几乎每个人都带水瓶。",
+      "start": 142.31,
+      "end": 144.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "And just a few years ago, people bought plastic bottles of, of water all the time.",
+      "zh": "而就在几年前，人们还总是买瓶装水。",
+      "start": 144.03,
+      "end": 150.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I remember when I was teaching in a classroom and I'd sometimes have students.",
+      "zh": "对，我记得我以前在教室里教书时，有时会有一些学生。",
+      "start": 150.45,
+      "end": 156.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "They would come to London from all over the world, and every day they would go to a supermarket and buy a plastic bottle.",
+      "zh": "他们从世界各地来到伦敦，每天都去超市买一瓶塑料瓶装水。",
+      "start": 156.29,
+      "end": 163.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I used to, I used to say sometimes, you know 'why, buy a reusable one' and then you're not using this plastic all the time.",
+      "zh": "我以前有时会说，你知道的，“为什么不买一个可重复使用的呢”，这样你就不用一直用这种塑料了。",
+      "start": 163.73,
+      "end": 171.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 172.15,
+      "end": 172.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "We have a word for that, don't we?",
+      "zh": "我们有个词来形容这个，对吧？",
+      "start": 172.19,
+      "end": 174.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "Single-use plastic.",
+      "zh": "一次性塑料。",
+      "start": 175.25,
+      "end": 175.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 176.51,
+      "end": 176.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "So we have to try and avoid single-use plastics.",
+      "zh": "所以我们要尽量避免使用一次性塑料。",
+      "start": 177.11,
+      "end": 180.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about water?",
+      "zh": "那水呢？",
+      "start": 180.45,
+      "end": 181.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "So water waste.",
+      "zh": "也就是浪费水。",
+      "start": 181.83,
+      "end": 182.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "I really like having a bath just to relax, but sometimes I feel really guilty about it because it's using up quite a lot of water.",
+      "zh": "我很喜欢泡澡放松，但有时我会因此感到很内疚，因为这会用掉很多水。",
+      "start": 183.57,
+      "end": 191.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I prefer showers, which is good because they use less water.",
+      "zh": "对，我更喜欢淋浴，这很好，因为淋浴用水更少。",
+      "start": 191.51,
+      "end": 196.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, is there anything that you are planning to do to cut down further on the waste that you create?",
+      "zh": "那么，Beth，你有没有计划再做些什么，进一步减少你产生的废弃物？",
+      "start": 196.73,
+      "end": 204.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "I should probably have fewer baths.",
+      "zh": "我大概应该少泡几次澡。",
+      "start": 204.63,
+      "end": 206.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "I mean, I maybe have one a week, so... I mean, I shower too, of course.",
+      "zh": "我是说，我可能一周泡一次，所以……当然，我也会淋浴。",
+      "start": 207.45,
+      "end": 213.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "But maybe I could have a bath less often.",
+      "zh": "但也许我可以不那么经常泡澡。",
+      "start": 215.77,
+      "end": 220.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "Find other ways of relaxing which are less wasteful.",
+      "zh": "找其他不那么浪费的放松方式。",
+      "start": 220.59,
+      "end": 223.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 223.53,
+      "end": 224.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "Anything you want to cut back on?",
+      "zh": "有什么你想减少的吗？",
+      "start": 225.13,
+      "end": 226.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I think, we talked about single-use plastic.",
+      "zh": "对，我觉得，我们刚才聊到了一次性塑料。",
+      "start": 227.37,
+      "end": 232.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "You know, clingfilm, the very thin, like, sheet, sheets of plastic that you wrap food in.",
+      "zh": "你知道的，保鲜膜，就是那种非常薄的塑料膜，用来包食物的。",
+      "start": 233.49,
+      "end": 241.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 241.21,
+      "end": 242.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "I always feel bad when I use that stuff, but it's also really convenient and does its job well keeping a sandwich together or whatever.",
+      "zh": "我每次用那种东西都觉得不太好，但它也真的很方便，效果很好，能把三明治包在一起之类的。",
+      "start": 242.31,
+      "end": 250.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I don't like it, so I want to cut down on my use of clingfilm.",
+      "zh": "但我不喜欢它，所以我想减少使用保鲜膜。",
+      "start": 252.45,
+      "end": 256.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary we heard in this conversation.",
+      "zh": "我们来回顾一下这次对话中听到的词汇。",
+      "start": 264.37,
+      "end": 267.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had waste.",
+      "zh": "我们学了 waste（废弃物；浪费）。",
+      "start": 267.63,
+      "end": 269.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "Waste is things that are unwanted like rubbish, and we can also describe something as a waste when someone uses something they don't need to, or they throw something away after not using it.",
+      "zh": "Waste 是没人想要的东西，比如垃圾；当有人用了不需要用的东西，或者没用就把东西扔掉时，我们也可以说那是一种浪费。",
+      "start": 269.39,
+      "end": 281.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "So for example, when my kids don't finish their dinner, that's a waste.",
+      "zh": "比如，我的孩子们没吃完晚饭，那就是浪费。",
+      "start": 281.99,
+      "end": 286.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had single-use plastics.",
+      "zh": "我们学了 single-use plastics（一次性塑料）。",
+      "start": 287.17,
+      "end": 289.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "These are plastic materials that we use once and then throw away.",
+      "zh": "这些是我们用一次就扔掉的塑料材料。",
+      "start": 289.49,
+      "end": 294.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "So for example, food wrappers and shopping bags.",
+      "zh": "比如食品包装和购物袋。",
+      "start": 294.11,
+      "end": 297.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard recycle which means to collect rubbish in order to make materials that can be used again.",
+      "zh": "我们听到了 recycle（回收利用），意思是收集垃圾，以便制成可以再次使用的材料。",
+      "start": 298.21,
+      "end": 304.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "We can also describe something as recyclable.",
+      "zh": "我们也可以把某样东西形容为 recyclable（可回收的）。",
+      "start": 304.89,
+      "end": 307.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "It means it can be recycled.",
+      "zh": "意思是它可以被回收。",
+      "start": 308.35,
+      "end": 310.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "It can be used again.",
+      "zh": "它可以被再次使用。",
+      "start": 310.29,
+      "end": 311.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we heard some common phrasal verbs that we use when talking about the environment.",
+      "zh": "我们还听到了一些谈论环境时常用的短语动词。",
+      "start": 311.83,
+      "end": 316.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "So we had to rely on which means need something in order to function.",
+      "zh": "我们学了 rely on（依赖），意思是需要某样东西才能运转。",
+      "start": 317.15,
+      "end": 321.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, we rely on plastic a lot in our daily lives.",
+      "zh": "比如，我们在日常生活中非常依赖塑料。",
+      "start": 321.81,
+      "end": 326.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "We can also say cut down on which means to reduce something.",
+      "zh": "我们还可以说 cut down on（减少），意思是减少某样东西。",
+      "start": 326.43,
+      "end": 330.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we also hear cut back on.",
+      "zh": "我们也会听到 cut back on（减少）。",
+      "start": 330.97,
+      "end": 333.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "So for example I want to cut back on s ingle-use plastic.",
+      "zh": "比如，我想减少使用一次性塑料。",
+      "start": 333.11,
+      "end": 336.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集 Real Easy English 就到这里。",
+      "start": 337.35,
+      "end": 340.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you want to learn more phrasal verbs about the environment, then Georgie has made a whole video on this.",
+      "zh": "如果你想学习更多关于环境的短语动词，Georgie 做了一整期关于这个的视频。",
+      "start": 340.77,
+      "end": 347.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "You'll find the link in the notes below.",
+      "zh": "你可以在下面的说明里找到链接。",
+      "start": 347.49,
+      "end": 349.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "And next time on Real Easy English, we'll be talking about confidence.",
+      "zh": "下一集 Real Easy English，我们将聊聊自信。",
+      "start": 349.59,
+      "end": 354.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then.",
+      "zh": "到时候见。",
+      "start": 355.39,
+      "end": 356.09
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 356.41,
+      "end": 356.65
+    }
+  ],
+  "duration": 362.33
+}

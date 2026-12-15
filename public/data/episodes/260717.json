@@ -1,0 +1,665 @@
+{
+  "id": "260717",
+  "pid": "p0ny350m",
+  "title": "Real Easy English: Talking about your hair.",
+  "date": "2026-07-17",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260717_REE_hair__download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0ny350m",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260717",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260717_REE_hair_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260717_REE_hair_transcript.pdf",
+  "vocab": [
+    {
+      "term": "dye",
+      "definition": "change the colour of something, using chemicals or pigments",
+      "zh": "染发；染（色）"
+    },
+    {
+      "term": "blonde/blond",
+      "definition": "lighter, yellow or golden colour of hair",
+      "zh": "金发（的）；浅黄色头发（的）"
+    },
+    {
+      "term": "ginger",
+      "definition": "warm orange or red hair",
+      "zh": "姜红色（头发）"
+    },
+    {
+      "term": "curly",
+      "definition": "describes hair which has tight curves and spirals wavy describes hair which has wide curves",
+      "zh": "卷曲的（头发）"
+    },
+    {
+      "term": "bald",
+      "definition": "having no hair on top of your head",
+      "zh": "秃头的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello, I'm Georgie.",
+      "zh": "你好，我是 Georgie。",
+      "start": 0.0,
+      "end": 1.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 2.44,
+      "end": 3.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "Welcome to Real Easy English.",
+      "zh": "欢迎收听 Real Easy English。",
+      "start": 3.46,
+      "end": 5.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Find all the vocabulary and a worksheet to test what you've learned over on our website.",
+      "zh": "在我们的网站上可以找到所有词汇，还有一份练习题来检验你学到了什么。",
+      "start": 5.9,
+      "end": 10.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 11.08,
+      "end": 11.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi Phil.",
+      "zh": "嗨，Phil。",
+      "start": 20.06,
+      "end": 20.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you doing?",
+      "zh": "你最近怎么样？",
+      "start": 20.98,
+      "end": 21.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm doing really well, Georgie.",
+      "zh": "我过得特别好，Georgie。",
+      "start": 22.22,
+      "end": 24.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "I must say, your hair is looking fantastic today.",
+      "zh": "我得说，你今天的头发看起来太棒了。",
+      "start": 24.56,
+      "end": 27.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Thank you very much, Phil.",
+      "zh": "非常感谢你，Phil。",
+      "start": 27.54,
+      "end": 28.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today we are talking about hair.",
+      "zh": "今天我们来聊聊头发。",
+      "start": 29.16,
+      "end": 31.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Now, I can see your hair, but for our listeners maybe you can start by describing your hair.",
+      "zh": "现在，我能看到你的头发，但为了我们的听众，你也许可以先描述一下你的头发。",
+      "start": 31.6,
+      "end": 38.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 38.88,
+      "end": 39.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, my hair – it's short, but it's not very short.",
+      "zh": "嗯，我的头发——不长，但也不是特别短。",
+      "start": 39.88,
+      "end": 45.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "I think it's fairly straight.",
+      "zh": "我觉得它还挺直的。",
+      "start": 46.42,
+      "end": 48.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "And then the colour – it's kind of a light brown colour.",
+      "zh": "然后颜色方面——是那种浅棕色。",
+      "start": 49.86,
+      "end": 53.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "The bits that aren't grey, that is!",
+      "zh": "当然，是指还没变灰的那些部分！",
+      "start": 54.24,
+      "end": 56.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You said your hair used to be ginger.",
+      "zh": "你说过你的头发以前是姜红色的。",
+      "start": 57.12,
+      "end": 58.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, it used to be ginger – bright orange.",
+      "zh": "对，以前是姜红色的——亮橙色。",
+      "start": 58.96,
+      "end": 62.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow!",
+      "zh": "哇！",
+      "start": 62.54,
+      "end": 63.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, my hair is naturally dark brown.",
+      "zh": "嗯，我的头发天生是深棕色的。",
+      "start": 63.66,
+      "end": 66.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's quite short and it's wavy, so sometimes it can be curly, but mostly it's wavy.",
+      "zh": "它挺短的，而且是波浪形的，所以有时候会显得卷卷的，但大多时候是波浪形。",
+      "start": 67.3,
+      "end": 76.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 76.24,
+      "end": 77.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, you've told us about your hair, Georgie.",
+      "zh": "那么，Georgie，你已经跟我们介绍了你的头发。",
+      "start": 77.38,
+      "end": 79.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you like it?",
+      "zh": "你喜欢它吗？",
+      "start": 79.64,
+      "end": 80.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I do now.",
+      "zh": "喜欢，现在喜欢。",
+      "start": 81.26,
+      "end": 82.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I actually... When I was younger, I didn't really like my hair because I wanted it to be straight, so I used to straighten it – take the curls and the waves out.",
+      "zh": "其实……我小时候不太喜欢我的头发，因为我想让它变直，所以我经常拉直它——把卷和波浪都去掉。",
+      "start": 83.3,
+      "end": 95.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But as I've got older, I've started to really like my hair.",
+      "zh": "但随着年龄增长，我开始真正喜欢我的头发了。",
+      "start": 95.44,
+      "end": 99.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It looks a bit wild and I enjoy it.",
+      "zh": "它看起来有点狂野，我很喜欢。",
+      "start": 99.64,
+      "end": 102.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 103.16,
+      "end": 103.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How do you... Do you like your hair?",
+      "zh": "你怎么……你喜欢你的头发吗？",
+      "start": 103.92,
+      "end": 105.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, usually I do.",
+      "zh": "嗯，通常喜欢。",
+      "start": 105.6,
+      "end": 107.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "I think similar to you.",
+      "zh": "我觉得跟你差不多。",
+      "start": 107.32,
+      "end": 108.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "When I was a teenager, I just wanted my hair to look different, so I used to try and stick hair gel in it and try and make it do things that it didn't want to do and it wasn't going to do.",
+      "zh": "我十几岁的时候，就想让头发看起来不一样，所以我经常往头发上抹发胶，想让它做一些它不想做、也根本做不到的事。",
+      "start": 108.94,
+      "end": 121.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I used to get very frustrated about that.",
+      "zh": "那时候我常常因此很沮丧。",
+      "start": 122.1,
+      "end": 124.28
+    },
+    {
+      "speaker": "Phil",
+      "en": "And then as you get older and wiser, you realise actually it looks fine.",
+      "zh": "然后等你年纪大了、更明智了，你就会意识到其实它看起来挺好的。",
+      "start": 124.38,
+      "end": 130.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I quite... I quite like it.",
+      "zh": "而且我挺……我挺喜欢它的。",
+      "start": 130.7,
+      "end": 132.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't get my hair cut that often, so it often gets a bit too long and messy for me.",
+      "zh": "我不常剪头发，所以它经常会变得有点太长、太乱，对我来说有点受不了。",
+      "start": 133.4,
+      "end": 140.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "And then when I can't put up with it any longer, I go and get it cut.",
+      "zh": "然后当我再也忍受不了的时候，我就去把它剪掉。",
+      "start": 140.64,
+      "end": 144.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And how do you feel about the hairdresser?",
+      "zh": "你对理发师有什么感觉？",
+      "start": 145.26,
+      "end": 147.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you like the experience?",
+      "zh": "你喜欢这个过程吗？",
+      "start": 147.94,
+      "end": 149.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't mind it.",
+      "zh": "我不介意。",
+      "start": 151.22,
+      "end": 153.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's not... it's not something I really like doing but I don't really mind it.",
+      "zh": "这不是……这不是我特别喜欢做的事，但我也不太介意。",
+      "start": 155.28,
+      "end": 158.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't have a problem with it and it does feel good to come out and it's a lot neater than it was when you went in.",
+      "zh": "我对此没什么问题，而且理完发出来感觉确实很好，比进去的时候整齐多了。",
+      "start": 158.5,
+      "end": 164.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对啊。",
+      "start": 164.72,
+      "end": 165.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How long does a usual appointment take when you go to the hairdresser?",
+      "zh": "你去理发师那里，通常一次预约要花多长时间？",
+      "start": 166.0,
+      "end": 169.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "It depends how busy it is, but if it's quiet, I can probably go in 20–30 minutes and it's done.",
+      "zh": "这要看店里忙不忙，但如果不忙的话，我大概 20 到 30 分钟就能搞定。",
+      "start": 171.02,
+      "end": 179.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 179.96,
+      "end": 180.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 180.58,
+      "end": 181.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, I think my experience of the hairdresser is a little bit different.",
+      "zh": "嗯，我觉得我去理发师那里的体验有点不一样。",
+      "start": 181.36,
+      "end": 186.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If I get a haircut and a hair dye – so, a hair dye is when you change the colour – it can take about three hours.",
+      "zh": "如果我剪头发又染头发——染头发就是改变头发的颜色——可能要花大约三个小时。",
+      "start": 186.96,
+      "end": 197.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But I actually enjoy it.",
+      "zh": "但我其实很享受。",
+      "start": 197.92,
+      "end": 199.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I probably go to the hairdresser once every six months, and when I go, it's like a treat.",
+      "zh": "我大概每六个月去一次理发师那里，每次去都像是一种享受。",
+      "start": 200.18,
+      "end": 207.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 207.22,
+      "end": 207.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "You told us about the hairdresser's, Georgie.",
+      "zh": "Georgie，你跟我们说了去理发师那里的情况。",
+      "start": 207.84,
+      "end": 209.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you often change your hairstyle?",
+      "zh": "你经常换发型吗？",
+      "start": 209.92,
+      "end": 212.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, when I was at university, I once dyed my hair – not all of it, but half of it pink and green.",
+      "zh": "嗯，我上大学的时候，有一次染了头发——不是全部，而是把一半染成了粉色和绿色。",
+      "start": 213.22,
+      "end": 223.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But the dye, the hair dye, wasn't permanent.",
+      "zh": "但那种染发剂不是永久性的。",
+      "start": 223.5,
+      "end": 225.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was temporary, so the colour didn't stay, which was probably good for me.",
+      "zh": "它是临时的，所以颜色没留住，这对我来说可能挺好的。",
+      "start": 226.04,
+      "end": 231.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't think I suited it.",
+      "zh": "我觉得那个颜色不适合我。",
+      "start": 231.46,
+      "end": 233.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But recently I actually have thought about growing my hair, so I want to grow it, make it a bit longer and I want to stop dyeing it as well.",
+      "zh": "但最近我其实在考虑留长头发，我想让它长一点，也想不再染发了。",
+      "start": 233.24,
+      "end": 245.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, in the last few years I have been dyeing my hair a bit blonder, but I was looking at some old photos of me when I had brown, natural hair, and I think I'd like to go back to it.",
+      "zh": "过去几年我一直把头发染得更金黄一点，但我看了一些以前棕色天然发色的老照片，我觉得我想恢复成那样。",
+      "start": 245.66,
+      "end": 258.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 259.34,
+      "end": 259.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 259.52,
+      "end": 260.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't think I'm going to change my hair.",
+      "zh": "我觉得我不会改变我的头发。",
+      "start": 261.32,
+      "end": 264.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you think green would suit?",
+      "zh": "你觉得绿色会适合我吗？",
+      "start": 265.32,
+      "end": 266.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, I think you would look great with green hair.",
+      "zh": "Phil，我觉得你留绿色头发会很棒。",
+      "start": 267.74,
+      "end": 270.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "Maybe.",
+      "zh": "也许吧。",
+      "start": 270.86,
+      "end": 271.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "Maybe we should try that, because my hair is changing its colour itself.",
+      "zh": "也许我们应该试试，因为我的头发自己就在变颜色。",
+      "start": 271.42,
+      "end": 275.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's going greyer and greyer and greyer.",
+      "zh": "它变得越来越灰、越来越灰、越来越灰。",
+      "start": 275.6,
+      "end": 277.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "And every time I get my hair cut, more grey comes off.",
+      "zh": "而且每次我剪头发，都会剪掉更多的灰发。",
+      "start": 277.6,
+      "end": 281.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ah, well, maybe green would be...",
+      "zh": "啊，嗯，也许绿色会是……",
+      "start": 281.72,
+      "end": 283.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "the way forward!",
+      "zh": "未来的方向！",
+      "start": 283.9,
+      "end": 284.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 284.54,
+      "end": 287.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "The other thing is there's less of it.",
+      "zh": "另一件事是头发变少了。",
+      "start": 287.78,
+      "end": 288.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "When I get my hair cut, I can see it's higher up, and there's a bit going a little bit bald there, but hopefully no one notices.",
+      "zh": "我剪头发的时候，能看到发际线更高了，有个地方有点秃了，不过希望没人注意到。",
+      "start": 289.48,
+      "end": 297.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the language we heard during the conversation.",
+      "zh": "让我们回顾一下对话中听到的语言。",
+      "start": 303.82,
+      "end": 306.82
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you dye your hair, and that's spelt 'D-Y-E', then you use chemicals to change the colour.",
+      "zh": "如果你染头发，拼写是 D-Y-E，那就是用化学物质来改变颜色。",
+      "start": 307.56,
+      "end": 314.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Blonde hair is a light colour, a bit like yellow.",
+      "zh": "金发是浅色，有点像黄色。",
+      "start": 315.82,
+      "end": 318.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ginger hair is a bit like orange.",
+      "zh": "姜红色头发有点像橙色。",
+      "start": 318.56,
+      "end": 321.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "If your hair is curly or wavy, it's not straight.",
+      "zh": "如果你的头发是卷发或波浪形，那就不是直发。",
+      "start": 321.78,
+      "end": 326.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "It has curves.",
+      "zh": "它有弯曲的弧度。",
+      "start": 326.24,
+      "end": 327.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And if you're bald, you don't have any hair on your head.",
+      "zh": "如果你秃头了，你头上就没有头发了。",
+      "start": 327.86,
+      "end": 331.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 331.78,
+      "end": 335.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "We'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一段简单英语对话回来。",
+      "start": 335.46,
+      "end": 340.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And don't forget to test what you've learned with the free worksheet on our website.",
+      "zh": "别忘了用我们网站上的免费练习题检验一下你学到的东西。",
+      "start": 340.46,
+      "end": 344.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 345.14,
+      "end": 345.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 347.74,
+      "end": 349.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 349.38,
+      "end": 349.54
+    }
+  ],
+  "duration": 353.33
+}

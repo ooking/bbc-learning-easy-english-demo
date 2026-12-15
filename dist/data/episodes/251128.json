@@ -1,0 +1,583 @@
+{
+  "id": "251128",
+  "pid": "p0mkbn64",
+  "title": "Real Easy English: Talking about watching sports",
+  "date": "2025-11-28",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/251128_REE_watching_sports_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0mkbn64",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/251128",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/251128_REE_watching_sports_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/251128_REE_watching_sports_transcript.pdf",
+  "vocab": [
+    {
+      "term": "crowd",
+      "definition": "large group of people",
+      "zh": "人群"
+    },
+    {
+      "term": "atmosphere",
+      "definition": "general feeling or mood at an event or gathering",
+      "zh": "氛围"
+    },
+    {
+      "term": "drama",
+      "definition": "exciting or emotionally engaging experience",
+      "zh": "戏剧性、激动人心的场面"
+    },
+    {
+      "term": "nail-biting",
+      "definition": "tense; causing temporary anxiety and excitement",
+      "zh": "令人紧张的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎来到 Real Easy English。",
+      "start": 0.11,
+      "end": 3.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have real conversations in easy English on everyday topics.",
+      "zh": "在这档播客里，我们用简单英语聊日常话题，进行真实对话。",
+      "start": 4.07,
+      "end": 9.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.45,
+      "end": 10.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 11.35,
+      "end": 12.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Did you know that there's a video version of this podcast on our website?",
+      "zh": "你知道我们的网站上有这档播客的视频版吗？",
+      "start": 12.33,
+      "end": 16.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 16.63,
+      "end": 17.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can read along with the subtitles and there's also a free worksheet for you to download.",
+      "zh": "你可以看着字幕跟着读，还有一份免费练习题可以下载。",
+      "start": 19.61,
+      "end": 24.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hi Neil, how are you?",
+      "zh": "你好，Neil，你怎么样？",
+      "start": 30.35,
+      "end": 32.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "How was your weekend?",
+      "zh": "你的周末怎么样？",
+      "start": 32.13,
+      "end": 33.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Beth.",
+      "zh": "你好，Beth。",
+      "start": 33.09,
+      "end": 34.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well.",
+      "zh": "我非常好。",
+      "start": 34.79,
+      "end": 35.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "My weekend was packed full of sport.",
+      "zh": "我的周末被体育塞得满满的。",
+      "start": 35.53,
+      "end": 37.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "I watched a football match.",
+      "zh": "我看了一场足球比赛。",
+      "start": 38.13,
+      "end": 39.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I watched my local team playing at their stadium.",
+      "zh": "对，我去他们的主场看了我当地球队的比赛。",
+      "start": 40.23,
+      "end": 43.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "Did you win?",
+      "zh": "你们赢了吗？",
+      "start": 43.93,
+      "end": 44.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah!",
+      "zh": "赢了！",
+      "start": 44.89,
+      "end": 45.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well done.",
+      "zh": "太棒了。",
+      "start": 45.55,
+      "end": 45.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, today we're talking all about sports.",
+      "zh": "好，今天我们要聊的都是体育。",
+      "start": 47.33,
+      "end": 49.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "We're talking about watching sports, whether that's on TV or live, and when you watch sports live, you go there in person to actually see it happen in real time.",
+      "zh": "我们要聊观看体育，无论是在电视上还是现场观看；当你现场观看体育时，你是亲自去那里，实时看它发生。",
+      "start": 50.51,
+      "end": 62.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, do you enjoy watching sports?",
+      "zh": "那么，Beth，你喜欢看体育吗？",
+      "start": 62.69,
+      "end": 66.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "I do.",
+      "zh": "喜欢。",
+      "start": 66.83,
+      "end": 67.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "It depends on the sport.",
+      "zh": "这取决于是什么运动。",
+      "start": 67.51,
+      "end": 69.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, I really love watching gymnastics.",
+      "zh": "我真的很喜欢看体操。",
+      "start": 70.07,
+      "end": 73.31
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, if there are national championships or world championships or the Olympics, then I really enjoy watching the gymnastics and I normally watch it on TV, but I have been to watch it live as well.",
+      "zh": "如果有全国锦标赛、世界锦标赛或者奥运会，我就特别喜欢看体操，我通常在电视上看，但我也去现场看过。",
+      "start": 73.95,
+      "end": 88.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "And yeah, I really like that.",
+      "zh": "对，我真的很喜欢。",
+      "start": 89.33,
+      "end": 91.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 91.25,
+      "end": 91.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is it better to watch sport live, as in at the stadium, or on TV?",
+      "zh": "看体育是现场看更好，也就是在体育场，还是在电视上看更好？",
+      "start": 91.25,
+      "end": 98.51
+    },
+    {
+      "speaker": "Beth",
+      "en": "Actually, with gymnastics, I think it's better on TV.",
+      "zh": "其实，就体操而言，我觉得在电视上看更好。",
+      "start": 99.27,
+      "end": 103.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that's because when you're in a stadium – true, the atmosphere is amazing with the crowd – but you can't really see the events properly because there are... Gymnastics is a sport where there's lots of individual events happening and you can't watch them all at once.",
+      "zh": "因为当你在体育场里时——确实，有观众在场，氛围特别棒——但你没法真正看清比赛，因为有……体操是一项有很多单项同时进行的运动，你没法同时看完所有项目。",
+      "start": 103.83,
+      "end": 121.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think you're going to say that you prefer watching live sport, in person, at the stadium.",
+      "zh": "我猜你会说你更喜欢现场看体育，亲自去体育场看。",
+      "start": 122.53,
+      "end": 129.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 129.49,
+      "end": 131.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, for example, something happened in the game that I saw and I didn't have any idea what it was.",
+      "zh": "比如，我看的那场比赛里发生了一件事，我完全不知道是怎么回事。",
+      "start": 131.13,
+      "end": 138.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "Is this at the weekend?",
+      "zh": "这是周末的事吗？",
+      "start": 138.73,
+      "end": 139.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 139.63,
+      "end": 140.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I only found out why a particular goal was not allowed when I read it on the website later.",
+      "zh": "后来我在网站上读到，才知道为什么一个特定的进球不算。",
+      "start": 140.89,
+      "end": 146.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I think that's great because when you're there at the ground, you're in the atmosphere and just totally concentrating on this thing.",
+      "zh": "但我觉得这很棒，因为当你在球场时，你身处那种氛围中，完全专注于这件事。",
+      "start": 146.63,
+      "end": 155.71
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think... I think having the crowd there, and they're all making noise, you feel like you're in a big group.",
+      "zh": "我觉得……我觉得有观众在场，他们都在制造声响，你感觉自己身处一个大群体中。",
+      "start": 156.01,
+      "end": 163.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "The atmosphere – you can't beat.",
+      "zh": "那氛围——无可比拟。",
+      "start": 163.49,
+      "end": 165.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it's definitely not the same at home.",
+      "zh": "在家里绝对不一样。",
+      "start": 165.57,
+      "end": 176.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 176.59,
+      "end": 176.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's like a social event because you meet friends, family, go with the kids, and you have a good time all together.",
+      "zh": "它就像一个社交活动，因为你会见朋友、家人，带孩子一起去，大家一起玩得很开心。",
+      "start": 176.59,
+      "end": 176.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 177.85,
+      "end": 178.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "Is there any game that you have seen that really... you remember very well because of a particular reason?",
+      "zh": "有没有哪场比赛你因为某个特别的原因记得特别清楚？",
+      "start": 178.27,
+      "end": 186.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I've been lucky.",
+      "zh": "有，我很幸运。",
+      "start": 186.71,
+      "end": 188.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've seen quite a lot of really exciting international matches.",
+      "zh": "我看过很多非常激动人心的国际比赛。",
+      "start": 188.75,
+      "end": 193.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I saw a really exciting cricket match a couple of years ago, with England against Australia, which is a big rivalry, and the drama is incredible because you didn't know who was going to win until the last minute.",
+      "zh": "几年前我看了一场非常激动人心的板球比赛，英格兰对澳大利亚，这是一对很大的对手，戏剧性令人难以置信，因为直到最后一分钟你都不知道谁会赢。",
+      "start": 195.03,
+      "end": 209.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "And all of the supporters were going crazy, when eventually England won that game.",
+      "zh": "当英格兰最终赢下那场比赛时，所有支持者都疯狂了。",
+      "start": 210.45,
+      "end": 215.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, that's good.",
+      "zh": "对，那很好。",
+      "start": 215.61,
+      "end": 217.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think in those events where it's so close, it's like... it's nail-biting.",
+      "zh": "我觉得在那些比分非常接近的赛事里，就像……让人紧张得咬指甲。",
+      "start": 217.65,
+      "end": 222.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "You're literally there like: \"Argh, who is going to win?",
+      "zh": "你真的就那样坐在那里想：“啊，谁会赢？",
+      "start": 223.91,
+      "end": 227.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "It could go to that team.",
+      "zh": "可能是那支队。",
+      "start": 227.25,
+      "end": 229.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "It could go to the other team.\"",
+      "zh": "也可能是另一支队。”",
+      "start": 229.35,
+      "end": 230.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "And yeah, definitely a lot of drama.",
+      "zh": "对，真的有很多戏剧性。",
+      "start": 230.97,
+      "end": 233.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 234.19,
+      "end": 234.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, that cricket match I was watching was so nail-biting.",
+      "zh": "所以，我看的那场板球比赛特别让人紧张。",
+      "start": 234.57,
+      "end": 238.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was very exciting and it made me feel very nervous.",
+      "zh": "它非常激动人心，让我感到非常紧张。",
+      "start": 240.63,
+      "end": 244.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can imagine, when you're nervous, you bite your nails, and that's why we say something is nail-biting.",
+      "zh": "你可以想象，当你紧张时，你会咬指甲，这就是为什么我们说某件事 nail-biting（令人紧张的）。",
+      "start": 244.53,
+      "end": 249.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then when it's over, there's a really great feeling of relief... if your team won.",
+      "zh": "然后当它结束时，会有一种非常棒的如释重负的感觉……如果你的球队赢了的话。",
+      "start": 251.61,
+      "end": 256.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "Exactly!",
+      "zh": "没错！",
+      "start": 256.93,
+      "end": 257.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was going to say – if you win, yes!",
+      "zh": "我正想说——如果你赢了，是的！",
+      "start": 257.73,
+      "end": 260.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I was actually in the same situation this summer and England lost the game.",
+      "zh": "对，其实今年夏天我也遇到了同样的情况，英格兰输了比赛。",
+      "start": 260.97,
+      "end": 264.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 265.81,
+      "end": 266.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, not so good.",
+      "zh": "对，不太好。",
+      "start": 265.81,
+      "end": 266.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "No.",
+      "zh": "对。",
+      "start": 266.75,
+      "end": 274.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 274.14,
+      "end": 274.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's recap the language we heard during the conversation.",
+      "zh": "我们来回顾一下对话中听到的语言。",
+      "start": 274.14,
+      "end": 277.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard crowd, which is a large group of people, and we can use it to describe the people at a sports match.",
+      "zh": "我们听到了 crowd，意思是一大群人，我们可以用它来描述体育比赛现场的人们。",
+      "start": 278.36,
+      "end": 284.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, there was a huge crowd at the football match.",
+      "zh": "比如，足球比赛现场有很多人群。",
+      "start": 285.06,
+      "end": 288.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had atmosphere, which is the general feeling or mood of everyone at an event.",
+      "zh": "我们提到了 atmosphere，它是活动中所有人普遍的感受或情绪。",
+      "start": 288.44,
+      "end": 295.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, at the gymnastics there was a really exciting atmosphere.",
+      "zh": "比如，在体操比赛现场，氛围非常激动人心。",
+      "start": 295.8,
+      "end": 300.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard drama and there's often drama at sports matches because unexpected things can happen.",
+      "zh": "我们听到了 drama，体育比赛中经常有戏剧性，因为意想不到的事情可能发生。",
+      "start": 301.38,
+      "end": 307.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we can describe a sports event as nail-biting if it's stressful and exciting.",
+      "zh": "如果一场体育赛事让人紧张又激动，我们可以形容它是 nail-biting。",
+      "start": 307.9,
+      "end": 314.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 314.52,
+      "end": 318.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Why not test what you've learnt with the free worksheet on our website?",
+      "zh": "为什么不用我们网站上的免费练习题检验一下你学到的东西呢？",
+      "start": 319.16,
+      "end": 322.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "去 bbclearningenglish.com。",
+      "start": 323.52,
+      "end": 323.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll be back next week with another episode of Real Easy English but until then, why not try our video series, The London Letter Challenge?",
+      "zh": "下周我们会回来，带来另一期 Real Easy English，不过在此之前，为什么不试试我们的视频系列 The London Letter Challenge 呢？",
+      "start": 326.4,
+      "end": 334.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can follow the link in the notes for this programme.",
+      "zh": "你可以点击本节目说明中的链接。",
+      "start": 335.2,
+      "end": 337.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "谢谢你加入我们，再见。",
+      "start": 338.02,
+      "end": 339.62
+    }
+  ],
+  "duration": 345.29
+}

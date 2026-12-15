@@ -1,0 +1,611 @@
+{
+  "id": "250613",
+  "pid": "p0lj38sc",
+  "title": "Real Easy English: Talking about siblings",
+  "date": "2025-06-13",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_siblings_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0lj38sc",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250613",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_siblings_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "siblings",
+      "definition": "brothers or sisters",
+      "zh": "兄弟姐妹"
+    },
+    {
+      "term": "similar",
+      "definition": "almost, but not exactly the same",
+      "zh": "相似的"
+    },
+    {
+      "term": "get on (well) with",
+      "definition": "have a good relationship",
+      "zh": "与……相处融洽"
+    },
+    {
+      "term": "close (with a person)",
+      "definition": "like someone and see or speak to them often",
+      "zh": "（与某人）亲近的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "你好，欢迎来到 Real Easy English，在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 0.0,
+      "end": 7.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 8.04,
+      "end": 8.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.84,
+      "end": 9.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you can watch a video version of this podcast and get a free worksheet at bbclearningenglish.com.",
+      "zh": "你可以在 bbclearningenglish.com 上看这个播客的视频版，还能拿到免费练习题。",
+      "start": 9.92,
+      "end": 14.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi, Neil.",
+      "zh": "你好，Neil。",
+      "start": 23.04,
+      "end": 24.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 24.28,
+      "end": 25.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 25.34,
+      "end": 25.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I'm very good.",
+      "zh": "嗯，我很好。",
+      "start": 25.96,
+      "end": 26.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm excited.",
+      "zh": "我很兴奋。",
+      "start": 26.82,
+      "end": 27.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 27.9,
+      "end": 28.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm going to a birthday party.",
+      "zh": "我要去参加一个生日派对。",
+      "start": 28.34,
+      "end": 29.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Whose birthday party?",
+      "zh": "谁的生日派对？",
+      "start": 30.58,
+      "end": 31.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "My sister's.",
+      "zh": "我妹妹的。",
+      "start": 31.16,
+      "end": 31.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Your sister.",
+      "zh": "你妹妹啊。",
+      "start": 32.42,
+      "end": 33.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, that's funny, because today we are talking about brothers and sisters.",
+      "zh": "嗯，这很有意思，因为我们今天聊的就是兄弟姐妹。",
+      "start": 33.6,
+      "end": 37.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or siblings.",
+      "zh": "也就是 siblings（兄弟姐妹）。",
+      "start": 37.46,
+      "end": 38.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 39.06,
+      "end": 39.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you have any siblings, Georgie?",
+      "zh": "Georgie，你有兄弟姐妹吗？",
+      "start": 40.16,
+      "end": 41.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I do, I have one sister.",
+      "zh": "有，我有一个妹妹。",
+      "start": 42.3,
+      "end": 44.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "She is younger, but she is taller and more mature and more sensible than I am.",
+      "zh": "她比我小，但比我高，也比我更成熟、更懂事。",
+      "start": 44.74,
+      "end": 52.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 52.36,
+      "end": 53.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Exactly the same.",
+      "zh": "一模一样。",
+      "start": 53.2,
+      "end": 54.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I have a younger sister, but she's a bit more grown up than me.",
+      "zh": "对，我也有一个妹妹，但她比我更成熟一点。",
+      "start": 54.28,
+      "end": 58.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A better version of you?",
+      "zh": "一个更好的你？",
+      "start": 58.14,
+      "end": 59.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, definitely.",
+      "zh": "是啊，绝对是。",
+      "start": 60.48,
+      "end": 61.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are you similar?",
+      "zh": "你们相像吗？",
+      "start": 62.92,
+      "end": 64.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, are there any similarities between you and your sister?",
+      "zh": "嗯，你和你妹妹有什么相似之处吗？",
+      "start": 64.98,
+      "end": 67.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I mean, physically we don't look similar, but some people say we do.",
+      "zh": "嗯，我是说，外表上我们长得不像，但有些人说我们像。",
+      "start": 68.66,
+      "end": 73.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "I can't really see it.",
+      "zh": "我真看不出来。",
+      "start": 73.84,
+      "end": 75.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I think some aspects of our personality are similar.",
+      "zh": "但我觉得我们的性格在某些方面挺像的。",
+      "start": 76.2,
+      "end": 80.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "We like some of the same things.",
+      "zh": "我们喜欢一些相同的东西。",
+      "start": 81.18,
+      "end": 83.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's, you know, it's good when we meet, but we don't meet very often.",
+      "zh": "你知道的，见面时挺好的，但我们不经常见面。",
+      "start": 85.08,
+      "end": 88.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How often?",
+      "zh": "多久见一次？",
+      "start": 88.32,
+      "end": 89.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Every few months.",
+      "zh": "每隔几个月。",
+      "start": 90.0,
+      "end": 91.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 92.82,
+      "end": 93.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 93.22,
+      "end": 93.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because, you know, she lives in a different city and has her family and life's busy.",
+      "zh": "因为你知道的，她住在另一个城市，有自己的家庭，生活也很忙。",
+      "start": 93.22,
+      "end": 97.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 98.5,
+      "end": 98.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm lucky because my sister lives in London.",
+      "zh": "我很幸运，因为我妹妹住在伦敦。",
+      "start": 98.6,
+      "end": 101.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So we are able to see each other quite regularly.",
+      "zh": "所以我们能比较经常地见面。",
+      "start": 101.66,
+      "end": 104.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, are you close to your sister?",
+      "zh": "Georgie，你和你妹妹亲近吗？",
+      "start": 104.86,
+      "end": 107.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "亲近。",
+      "start": 107.84,
+      "end": 108.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I would say that we are close.",
+      "zh": "我会说我们很亲近。",
+      "start": 108.18,
+      "end": 110.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Growing up, we weren't so close.",
+      "zh": "成长过程中，我们没那么亲近。",
+      "start": 111.82,
+      "end": 113.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I would say.",
+      "zh": "我觉得是这样。",
+      "start": 113.4,
+      "end": 114.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Although I think she disagrees.",
+      "zh": "虽然我觉得她不这么认为。",
+      "start": 114.18,
+      "end": 116.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But since we went travelling together, we became closer because we had this kind of special experience together.",
+      "zh": "但自从我们一起去旅行后，我们变得更亲近了，因为我们一起经历了那种特别的体验。",
+      "start": 116.94,
+      "end": 126.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We were very far away from home.",
+      "zh": "我们离家很远。",
+      "start": 126.48,
+      "end": 128.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had to do lots of difficult things, you know, organising.",
+      "zh": "我们得做很多难事，你知道的，比如各种安排。",
+      "start": 129.84,
+      "end": 134.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We were, yeah, together against the world.",
+      "zh": "我们，嗯，一起对抗全世界。",
+      "start": 135.58,
+      "end": 138.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So we became close.",
+      "zh": "所以我们变得亲近了。",
+      "start": 138.46,
+      "end": 139.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 139.88,
+      "end": 140.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are you close with your sister?",
+      "zh": "你和你妹妹亲近吗？",
+      "start": 140.64,
+      "end": 141.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think when we're together, we get on well.",
+      "zh": "我觉得我们在一起的时候相处得很好。",
+      "start": 142.52,
+      "end": 145.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "But then we can go a long period of time where we don't really talk, and that's OK.",
+      "zh": "但之后我们可能很长一段时间都不怎么联系，那也没关系。",
+      "start": 145.64,
+      "end": 150.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's OK.",
+      "zh": "没关系。",
+      "start": 150.04,
+      "end": 151.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's life.",
+      "zh": "这就是生活。",
+      "start": 151.46,
+      "end": 152.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, you have a sister and you get on well.",
+      "zh": "所以，你有一个妹妹，你们相处得很好。",
+      "start": 152.6,
+      "end": 154.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "But do you wish that you had more siblings?",
+      "zh": "但你希望自己有更多兄弟姐妹吗？",
+      "start": 154.94,
+      "end": 157.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "希望。",
+      "start": 158.92,
+      "end": 159.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I wish I had a brother.",
+      "zh": "我希望我有个哥哥或弟弟。",
+      "start": 159.4,
+      "end": 161.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It might sound strange, but I've always wanted to know what a boy in my family would look like.",
+      "zh": "这听起来可能有点奇怪，但我一直想知道我们家如果有个男孩会长什么样。",
+      "start": 162.8,
+      "end": 169.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, it might change the dynamic a little bit, though.",
+      "zh": "是啊，不过那可能会让家里的氛围有点不一样。",
+      "start": 169.9,
+      "end": 172.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 172.7,
+      "end": 173.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, when I was younger, I thought it would be nice to have a brother, an older brother to kind of show you the way.",
+      "zh": "是啊，我小时候觉得有个哥哥会很好，有个哥哥给你指引方向。",
+      "start": 173.54,
+      "end": 181.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 181.06,
+      "end": 182.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because probably, you know, as the older sibling, you're kind of, you get to do everything first, and that's sometimes good and sometimes bad.",
+      "zh": "因为大概你知道的，作为老大，你好像什么事都得先做，有时候好，有时候不好。",
+      "start": 182.52,
+      "end": 191.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But it's funny because the stereotype of older siblings is usually that they are more responsible and sensible because they had, you know, the more rules growing up.",
+      "zh": "但有趣的是，人们通常对老大的刻板印象是他们更有责任心、更懂事，因为他们成长过程中规矩更多。",
+      "start": 192.16,
+      "end": 204.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And then when the younger sibling comes, they have less rules or fewer rules.",
+      "zh": "然后等弟弟妹妹出生，他们的规矩就少一些了。",
+      "start": 204.84,
+      "end": 208.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But I think that my sister is the more serious and better behaved one.",
+      "zh": "但我觉得我妹妹才是更严肃、更守规矩的那个。",
+      "start": 210.14,
+      "end": 215.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the vocabulary we heard in the conversation.",
+      "zh": "我们来回顾一下对话中听到的词汇。",
+      "start": 222.97,
+      "end": 225.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had siblings, which means brothers and sisters.",
+      "zh": "我们学了 siblings，意思是兄弟姐妹。",
+      "start": 226.45,
+      "end": 229.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard similar, which means almost, but not exactly the same.",
+      "zh": "我们听到了 similar，意思是差不多，但不完全一样。",
+      "start": 229.89,
+      "end": 233.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had get on with, which means to have a good relationship with someone, for example.",
+      "zh": "我们学了 get on with，意思是和某人关系好，比如。",
+      "start": 234.31,
+      "end": 239.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I get on well with my sister.",
+      "zh": "我和我妹妹相处得很好。",
+      "start": 239.29,
+      "end": 240.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard the adjective close.",
+      "zh": "我们听到了形容词 close。",
+      "start": 241.89,
+      "end": 243.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "If two people are close, they like each other and they talk to each other often.",
+      "zh": "如果两个人很 close，他们彼此喜欢，也经常聊天。",
+      "start": 243.99,
+      "end": 248.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这一集 Real Easy English 就到这里。",
+      "start": 248.51,
+      "end": 251.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find a worksheet on our website and lots more episodes to help you practice. bbclearningenglish.com.",
+      "zh": "你可以在我们的网站上找到练习题，还有很多集可以帮助你练习。bbclearningenglish.com。",
+      "start": 251.55,
+      "end": 256.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "Join us again next time when we'll talk about what worries us.",
+      "zh": "下次再来听，我们会聊聊让我们担心的事情。",
+      "start": 258.71,
+      "end": 262.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 262.95,
+      "end": 263.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 263.35,
+      "end": 269.8
+    }
+  ],
+  "duration": 269.8
+}

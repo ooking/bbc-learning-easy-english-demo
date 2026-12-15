@@ -1,0 +1,810 @@
+{
+  "id": "250314",
+  "pid": "p0ky4vg0",
+  "title": "Real Easy English: Talking about tastes",
+  "date": "2025-03-14",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_tastes_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0ky4vg0",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250314",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_tastes_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_tastes_transcript.pdf",
+  "vocab": [
+    {
+      "term": "taste",
+      "definition": "the flavour of a food",
+      "zh": "味道；品尝"
+    },
+    {
+      "term": "sweet",
+      "definition": "a sugary taste, like chocolate",
+      "zh": "甜的"
+    },
+    {
+      "term": "savoury",
+      "definition": "salty, the opposite of sweet, like bacon",
+      "zh": "咸鲜味的（非甜的）"
+    },
+    {
+      "term": "sour",
+      "definition": "a sharp, sometimes unpleasant taste, like lemons",
+      "zh": "酸的"
+    },
+    {
+      "term": "spicy",
+      "definition": "a hot taste, like chillies",
+      "zh": "辣的"
+    },
+    {
+      "term": "bitter",
+      "definition": "a strong, sometime unpleasant flavour, like black coffee",
+      "zh": "苦的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "你好，欢迎收听 Real Easy English，在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 0.02,
+      "end": 8.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I’m Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 9.0,
+      "end": 9.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 9.58,
+      "end": 10.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can read along with this podcast because we have a transcript on our website and a worksheet too.",
+      "zh": "你可以跟着这个播客一起看，因为我们的网站上有文字稿，还有练习题。",
+      "start": 10.56,
+      "end": 16.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's all free.",
+      "zh": "全部免费。",
+      "start": 16.26,
+      "end": 17.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 17.16,
+      "end": 17.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, how is your week going?",
+      "zh": "那么 Neil，你这周过得怎么样？",
+      "start": 25.57,
+      "end": 27.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you eaten anything tasty recently?",
+      "zh": "你最近吃过什么好吃的吗？",
+      "start": 27.29,
+      "end": 29.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes I have.",
+      "zh": "吃过。",
+      "start": 30.07,
+      "end": 30.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "I had a very delicious lunch, actually.",
+      "zh": "其实我吃了一顿非常美味的午餐。",
+      "start": 30.93,
+      "end": 32.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Good.",
+      "zh": "很好。",
+      "start": 33.03,
+      "end": 33.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, today we are talking about food and specifically the taste of a food.",
+      "zh": "嗯，今天我们聊食物，具体来说是食物的味道。",
+      "start": 33.59,
+      "end": 38.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This is the flavour of something.",
+      "zh": "这就是某种东西的风味。",
+      "start": 39.43,
+      "end": 41.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So what it is like in your mouth.",
+      "zh": "也就是它在你嘴里的感觉。",
+      "start": 41.57,
+      "end": 43.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "So for example, lemons are sour.",
+      "zh": "比如，柠檬是酸的。",
+      "start": 43.79,
+      "end": 46.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "And sugary things like chocolate are sweet.",
+      "zh": "而巧克力这类含糖的东西是甜的。",
+      "start": 46.21,
+      "end": 49.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, what types of food do you like the taste of?",
+      "zh": "那么，Neil，你喜欢什么类型食物的味道？",
+      "start": 49.73,
+      "end": 53.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I really like savoury food, actually.",
+      "zh": "嗯，其实我很喜欢咸鲜味的食物。",
+      "start": 53.47,
+      "end": 56.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "So the opposite of sweet.",
+      "zh": "也就是甜的反面。",
+      "start": 56.69,
+      "end": 59.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Things that have strong flavours, salty flavours and often spicy food.",
+      "zh": "那些味道浓郁、带咸味的食物，常常还有辣味食物。",
+      "start": 59.37,
+      "end": 66.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I have a sweet tooth.",
+      "zh": "我很爱吃甜食。",
+      "start": 67.31,
+      "end": 69.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That means that I really like sweet foods like chocolate, biscuits, things like that.",
+      "zh": "这就是说，我真的很喜欢甜食，比如巧克力、饼干之类的东西。",
+      "start": 69.41,
+      "end": 75.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ice cream?",
+      "zh": "冰淇淋呢？",
+      "start": 75.73,
+      "end": 76.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 76.63,
+      "end": 76.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Love ice cream.",
+      "zh": "超爱冰淇淋。",
+      "start": 77.07,
+      "end": 77.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, do you not like the taste of sweet things?",
+      "zh": "那么，你不喜欢甜食的味道吗？",
+      "start": 78.43,
+      "end": 81.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "I also really like the taste of sweet things.",
+      "zh": "我也很喜欢甜食的味道。",
+      "start": 81.13,
+      "end": 84.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I think if I had to choose, I'd choose a savoury snack rather than a sweet snack.",
+      "zh": "但我想，如果必须选，我会选咸鲜味零食，而不是甜零食。",
+      "start": 84.63,
+      "end": 90.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, so we're opposites.",
+      "zh": "哦，那我们正好相反。",
+      "start": 91.17,
+      "end": 92.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are there any types of foods that you hate the taste of?",
+      "zh": "有没有哪类食物的味道是你讨厌的？",
+      "start": 92.07,
+      "end": 95.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "Not really.",
+      "zh": "不太有。",
+      "start": 96.59,
+      "end": 97.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like most food, but there is one food that I don't like very much because it's just too strong, too bitter, is rocket.",
+      "zh": "我喜欢大多数食物，但有一种食物我不太喜欢，因为它味道太浓、太苦，那就是芝麻菜。",
+      "start": 97.55,
+      "end": 107.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "I really don't like rocket.",
+      "zh": "我真的不喜欢芝麻菜。",
+      "start": 107.15,
+      "end": 108.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Interesting.",
+      "zh": "有意思。",
+      "start": 109.21,
+      "end": 109.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Rocket is a type of salad, isn't it?",
+      "zh": "芝麻菜是一种沙拉菜，对吧？",
+      "start": 109.41,
+      "end": 112.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, it's a leaf.",
+      "zh": "对，它是一种叶子。",
+      "start": 112.31,
+      "end": 112.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 113.15,
+      "end": 113.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 113.59,
+      "end": 114.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't like sour things.",
+      "zh": "我不喜欢酸的东西。",
+      "start": 115.51,
+      "end": 117.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I told you I like sweet things, but desserts that are sour, for example, like a lemon tart or a lemon ice cream, I really don't like.",
+      "zh": "我跟你说过我喜欢甜食，但酸的甜点，比如柠檬挞或柠檬冰淇淋，我真的不喜欢。",
+      "start": 118.21,
+      "end": 128.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I much prefer something with lots of sugar in it.",
+      "zh": "我更喜欢里面有很多糖的东西。",
+      "start": 128.93,
+      "end": 131.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "Are there any foods that you have never tried but you would like to try?",
+      "zh": "有没有你从没尝过、但想尝尝的食物？",
+      "start": 132.81,
+      "end": 136.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've never had insects.",
+      "zh": "我从没吃过昆虫。",
+      "start": 137.55,
+      "end": 139.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I know that in other countries they can be a common food and I've never tried insects and I would be interested in seeing what those taste like.",
+      "zh": "我知道在其他国家，昆虫可以是一种常见食物，我从没尝过昆虫，我很想知道它们是什么味道。",
+      "start": 139.71,
+      "end": 148.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What do you think they taste like?",
+      "zh": "你觉得它们是什么味道？",
+      "start": 148.37,
+      "end": 149.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I have actually tried some ants before, from Colombia.",
+      "zh": "嗯，其实我以前尝过一些来自哥伦比亚的蚂蚁。",
+      "start": 149.97,
+      "end": 153.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 153.77,
+      "end": 154.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I thought they were OK.",
+      "zh": "我觉得还不错。",
+      "start": 154.27,
+      "end": 154.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "They were fine.",
+      "zh": "还可以。",
+      "start": 154.61,
+      "end": 156.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "They were not my favourite kind of food, but they were OK.",
+      "zh": "它们不是我最喜欢的食物，但还可以。",
+      "start": 156.47,
+      "end": 159.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Were they salty?",
+      "zh": "它们是咸的吗？",
+      "start": 160.33,
+      "end": 161.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "They were a bit like nuts, actually, because they were kind of dried out, quite big and dried out.",
+      "zh": "其实有点像坚果，因为它们有点干干的，个头挺大，而且很干。",
+      "start": 162.43,
+      "end": 168.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, interesting.",
+      "zh": "哦，有意思。",
+      "start": 168.75,
+      "end": 169.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So salty, not sweet?",
+      "zh": "所以是咸的，不是甜的？",
+      "start": 169.47,
+      "end": 170.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, but I think they had salt on them.",
+      "zh": "不是，但我想它们上面撒了盐。",
+      "start": 171.05,
+      "end": 173.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you, Neil?",
+      "zh": "你呢，Neil？",
+      "start": 173.53,
+      "end": 174.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is there anything you would like to try that you have never tried?",
+      "zh": "有没有什么你想尝、但从没尝过的东西？",
+      "start": 174.61,
+      "end": 178.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "有。",
+      "start": 178.81,
+      "end": 179.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I really like fermented food.",
+      "zh": "我真的很喜欢发酵食品。",
+      "start": 179.33,
+      "end": 181.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "Things like sauerkraut and kimchi from Korea.",
+      "zh": "比如德国酸菜和来自韩国的泡菜。",
+      "start": 181.95,
+      "end": 185.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "I would like to try more fermented foods.",
+      "zh": "我想尝更多发酵食品。",
+      "start": 186.13,
+      "end": 189.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "I know that there are fermented foods from lots of different places in the world that I've never tried, so fermented food.",
+      "zh": "我知道世界很多地方都有我从没尝过的发酵食品，所以就是发酵食品。",
+      "start": 189.23,
+      "end": 196.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sounds good.",
+      "zh": "听起来不错。",
+      "start": 196.73,
+      "end": 197.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Those fermented foods have quite a strong taste, don't they?",
+      "zh": "那些发酵食品味道挺浓的，对吧？",
+      "start": 198.09,
+      "end": 201.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 201.57,
+      "end": 201.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "Strong and sour.",
+      "zh": "浓烈又酸。",
+      "start": 202.11,
+      "end": 204.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "What we call tangy.",
+      "zh": "我们称之为 tangy（酸爽刺激的味道）。",
+      "start": 205.05,
+      "end": 206.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'd like to try some of those.",
+      "zh": "我想尝尝其中一些。",
+      "start": 207.59,
+      "end": 209.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And what about this question: is there a food you used to hate that you now like the taste of?",
+      "zh": "还有这个问题：有没有一种食物你以前讨厌，但现在喜欢它的味道了？",
+      "start": 210.69,
+      "end": 217.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "Not hate, but I think there are some foods that I wasn't sure about and then I got to like them.",
+      "zh": "不是讨厌，但我想有些食物我以前不太确定，后来慢慢喜欢上了。",
+      "start": 219.85,
+      "end": 226.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think, when I went to Japan, there were lots of flavours that were very unfamiliar to me, and then once I understood these flavours, I really liked them.",
+      "zh": "我想，当我去日本时，有很多味道对我来说非常陌生，后来一旦我理解了这些味道，我就真的很喜欢它们了。",
+      "start": 226.49,
+      "end": 238.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You got used to them.",
+      "zh": "你习惯它们了。",
+      "start": 238.57,
+      "end": 239.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "I got used to them, yeah.",
+      "zh": "我习惯它们了，对。",
+      "start": 240.01,
+      "end": 241.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 241.39,
+      "end": 242.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I used to really hate nuts.",
+      "zh": "我以前真的很讨厌坚果。",
+      "start": 243.17,
+      "end": 245.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But now I don't mind them so much.",
+      "zh": "但现在我不那么介意了。",
+      "start": 245.87,
+      "end": 248.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It wasn't the taste that I didn't like, it was the texture, how it feels when you crunch the food.",
+      "zh": "我不喜欢的不是味道，而是口感，也就是你嚼食物时的感觉。",
+      "start": 248.29,
+      "end": 254.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I didn't like that, but it's fine now.",
+      "zh": "我以前不喜欢那样，但现在没问题了。",
+      "start": 255.05,
+      "end": 257.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Texture is really important, isn't it, in food?",
+      "zh": "口感在食物中真的很重要，对吧？",
+      "start": 257.77,
+      "end": 260.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sometimes it is the texture rather than the flavour that you don't like or like.",
+      "zh": "有时候你喜欢或不喜欢的，是口感而不是风味。",
+      "start": 260.11,
+      "end": 265.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 265.25,
+      "end": 265.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Often people don't like mushrooms because of the texture, because they're a bit slimy.",
+      "zh": "人们常常不喜欢蘑菇，是因为口感，因为它们有点黏滑。",
+      "start": 266.29,
+      "end": 270.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "Slimy is like a, like a snake.",
+      "zh": "黏滑就像蛇一样。",
+      "start": 270.79,
+      "end": 273.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 273.95,
+      "end": 274.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "Except snakes, snakes are not actually slimy.",
+      "zh": "不过蛇其实并不黏滑。",
+      "start": 274.61,
+      "end": 277.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "They look slimy.",
+      "zh": "它们看起来黏滑。",
+      "start": 277.47,
+      "end": 278.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 278.61,
+      "end": 279.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Like it's wet.",
+      "zh": "就像湿湿的。",
+      "start": 278.61,
+      "end": 279.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "Basically, you don't like wet food.",
+      "zh": "基本上，你不喜欢湿的食物。",
+      "start": 279.85,
+      "end": 283.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary that we've talked about today.",
+      "zh": "我们来回顾一下今天聊到的词汇。",
+      "start": 290.74,
+      "end": 294.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had taste.",
+      "zh": "我们学了 taste。",
+      "start": 294.56,
+      "end": 295.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Taste is the flavour of food in your mouth.",
+      "zh": "taste 是食物在你嘴里的味道。",
+      "start": 296.48,
+      "end": 299.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it's also a verb to taste.",
+      "zh": "它也可以作动词，to taste。",
+      "start": 299.26,
+      "end": 301.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "You taste something.",
+      "zh": "你品尝某种东西。",
+      "start": 301.26,
+      "end": 302.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had sour, a sharp, sometimes unpleasant taste.",
+      "zh": "我们学了 sour，一种尖锐的、有时令人不愉快的味道。",
+      "start": 303.14,
+      "end": 307.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, lemons taste sour.",
+      "zh": "比如，柠檬尝起来是酸的。",
+      "start": 307.68,
+      "end": 310.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bitter is a strong, sometimes not very nice flavour.",
+      "zh": "bitter 是一种浓烈的、有时不太令人愉快的风味。",
+      "start": 310.7,
+      "end": 315.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, very strong black coffee can be bitter.",
+      "zh": "比如，非常浓的黑咖啡可能会很苦。",
+      "start": 315.76,
+      "end": 319.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We talked about foods that are savoury or salty.",
+      "zh": "我们聊了 savoury 或咸味的食物。",
+      "start": 320.12,
+      "end": 323.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This means they have a taste of salt.",
+      "zh": "这意味着它们有盐的味道。",
+      "start": 323.92,
+      "end": 325.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They are the opposite of swee t things, for example bacon.",
+      "zh": "它们与甜食相反，比如培根。",
+      "start": 326.08,
+      "end": 329.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we also heard spicy.",
+      "zh": "我们还听到了 spicy。",
+      "start": 330.02,
+      "end": 332.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "Spicy is sometimes also called hot, but it's not a hot temperature.",
+      "zh": "spicy 有时也叫 hot，但它不是温度上的热。",
+      "start": 332.58,
+      "end": 336.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "It feels hot in your mouth, like when you eat a chilli.",
+      "zh": "它让你的嘴里感觉很辣，就像吃辣椒时一样。",
+      "start": 337.18,
+      "end": 339.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这一期 Real Easy English 就到这里。",
+      "start": 341.26,
+      "end": 344.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Remember, you can test what you've learned using a worksheet on our website, bbclearningenglish.com.",
+      "zh": "记住，你可以用我们网站 bbclearningenglish.com 上的练习题来测试你学到的内容。",
+      "start": 344.38,
+      "end": 348.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll be back with more easy English conversations to help you learn.",
+      "zh": "我们会带来更多简单的英语对话来帮助你学习。",
+      "start": 351.48,
+      "end": 355.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "谢谢你加入我们，再见。",
+      "start": 355.92,
+      "end": 357.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 357.52,
+      "end": 357.88
+    }
+  ],
+  "duration": 363.47
+}

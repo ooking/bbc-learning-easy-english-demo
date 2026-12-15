@@ -1,0 +1,576 @@
+{
+  "id": "261030",
+  "pid": "p0pkbqt5",
+  "title": "Real Easy English: Talking about the ocean",
+  "date": "2026-10-30",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261030_REE_oceans_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0pkbqt5",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261030",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "octopus",
+      "definition": "sea animal with a soft body and eight tentacles",
+      "zh": "章鱼"
+    },
+    {
+      "term": "threat",
+      "definition": "danger to someting",
+      "zh": "威胁"
+    },
+    {
+      "term": "pollution",
+      "definition": "harmful substances or energy released into the environment",
+      "zh": "污染"
+    },
+    {
+      "term": "single-use plastic",
+      "definition": "plastic that you use just once and then you throw it away",
+      "zh": "一次性塑料"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hi Becca.",
+      "zh": "你好，Becca。",
+      "start": 0.0,
+      "end": 0.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 0.78,
+      "end": 1.36
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm well, thank you, Neil.",
+      "zh": "我很好，谢谢你，Neil。",
+      "start": 1.5,
+      "end": 2.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 2.48,
+      "end": 3.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thanks.",
+      "zh": "我非常好，谢谢。",
+      "start": 3.26,
+      "end": 4.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "We're talking about oceans today, and I know you live near the sea.",
+      "zh": "我们今天要聊海洋，我知道你住在海边。",
+      "start": 4.66,
+      "end": 9.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is that because you like oceans?",
+      "zh": "是因为你喜欢海洋吗？",
+      "start": 10.12,
+      "end": 11.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, I do live near the seaside and I love oceans.",
+      "zh": "是的，我确实住在海边，而且我很爱海洋。",
+      "start": 11.4,
+      "end": 15.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, we're going to be talking about the ocean in this episode, but people need to know that they can find a worksheet and a transcript to help them understand everything on our website, at bbclearningenglish.com.",
+      "zh": "这一集我们要聊海洋，不过大家需要知道，他们可以在我们的网站 bbclearningenglish.com 上找到练习题和文字稿，帮助理解全部内容。",
+      "start": 15.78,
+      "end": 26.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Becca.",
+      "zh": "好，Becca。",
+      "start": 26.82,
+      "end": 34.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, why do you love the ocean?",
+      "zh": "那么，你为什么爱海洋呢？",
+      "start": 35.22,
+      "end": 37.5
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ooh, I love the ocean because it's very big and in there lives lots of really cool sea creatures.",
+      "zh": "哦，我爱海洋是因为它非常辽阔，里面生活着很多特别酷的海洋生物。",
+      "start": 38.62,
+      "end": 46.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 46.98,
+      "end": 47.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "Have you got a favourite sea creature?",
+      "zh": "你有最喜欢的海洋生物吗？",
+      "start": 47.54,
+      "end": 49.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "Difficult question for me to answer, Neil.",
+      "zh": "Neil，这个问题对我来说很难回答。",
+      "start": 49.56,
+      "end": 51.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "I love them all, but I really like octopuses.",
+      "zh": "我都喜欢，但我特别喜欢章鱼。",
+      "start": 51.74,
+      "end": 55.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Octopuses?",
+      "zh": "章鱼？",
+      "start": 56.18,
+      "end": 56.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Why do you like octopuses?",
+      "zh": "你为什么喜欢章鱼？",
+      "start": 57.5,
+      "end": 58.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "They're very intelligent, very smart creatures.",
+      "zh": "它们是非常聪明、非常机灵的生物。",
+      "start": 58.9,
+      "end": 63.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I also really like the way that they move through the water.",
+      "zh": "我也很喜欢它们在水中移动的样子。",
+      "start": 63.38,
+      "end": 66.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "They swim with their tentacles.",
+      "zh": "它们用触手游泳。",
+      "start": 66.88,
+      "end": 68.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Tentacles?",
+      "zh": "触手？",
+      "start": 68.22,
+      "end": 69.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's the name for their legs.",
+      "zh": "那是它们“腿”的叫法。",
+      "start": 69.22,
+      "end": 71.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 71.44,
+      "end": 71.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 72.42,
+      "end": 72.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "And they can use their tentacles to also pick things up, which I think is really cool.",
+      "zh": "它们还能用触手把东西拿起来，我觉得这特别酷。",
+      "start": 72.58,
+      "end": 76.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "There aren't many sea creatures that can do that.",
+      "zh": "能做到这一点的海洋生物并不多。",
+      "start": 77.0,
+      "end": 79.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you know what my favourite sea creature is, Becca?",
+      "zh": "Becca，你知道我最喜欢的海洋生物是什么吗？",
+      "start": 80.66,
+      "end": 82.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "I don't know, Neil.",
+      "zh": "我不知道，Neil。",
+      "start": 83.1,
+      "end": 84.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "What is it?",
+      "zh": "是什么？",
+      "start": 84.02,
+      "end": 84.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "I really like dolphins.",
+      "zh": "我特别喜欢海豚。",
+      "start": 84.56,
+      "end": 86.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I like dolphins for the same reason that you like your octopuses – because they're very intelligent, they're very clever, and they're very beautiful, I think – very... they're very pretty to look at.",
+      "zh": "我喜欢海豚的理由和你喜欢章鱼一样——因为它们非常聪明、非常机灵，而且我觉得它们非常美丽——非常……看起来非常漂亮。",
+      "start": 87.02,
+      "end": 98.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think they're much more beautiful than octopuses.",
+      "zh": "我觉得它们比章鱼漂亮多了。",
+      "start": 98.66,
+      "end": 101.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ooh, hold on now, Neil.",
+      "zh": "哦，等一下，Neil。",
+      "start": 101.9,
+      "end": 102.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "I don't think I agree with you.",
+      "zh": "我觉得我不同意你的看法。",
+      "start": 102.82,
+      "end": 104.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, it doesn't matter if you prefer octopuses or dolphins.",
+      "zh": "嗯，不管你更喜欢章鱼还是海豚，都没关系。",
+      "start": 105.14,
+      "end": 109.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "There's lots of amazing creatures living in the sea, but there is actually a danger with the oceans.",
+      "zh": "海里生活着很多神奇的生物，但海洋其实正面临危险。",
+      "start": 109.38,
+      "end": 116.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "They're not really in a good condition.",
+      "zh": "它们的状况不太好。",
+      "start": 116.44,
+      "end": 118.7
+    },
+    {
+      "speaker": "Becca",
+      "en": "No.",
+      "zh": "是的，不太好。",
+      "start": 119.48,
+      "end": 119.88
+    },
+    {
+      "speaker": "Becca",
+      "en": "There are lots of threats to the oceans right now.",
+      "zh": "现在海洋面临着很多威胁。",
+      "start": 119.48,
+      "end": 122.18
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, a threat is a danger, and one of those threats is pollution.",
+      "zh": "威胁就是危险，其中一个威胁就是污染。",
+      "start": 122.24,
+      "end": 127.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 128.86,
+      "end": 129.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "Plastic is a real problem, isn't it?",
+      "zh": "塑料真的是个大问题，对吧？",
+      "start": 129.72,
+      "end": 131.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, the material that lots of bottles are made from that isn't glass.",
+      "zh": "就是很多瓶子用的那种不是玻璃的材料。",
+      "start": 131.86,
+      "end": 136.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "That plastic ends up in the ocean, and then it's really bad for the sea creatures.",
+      "zh": "那些塑料最终进入海洋，对海洋生物非常有害。",
+      "start": 137.02,
+      "end": 142.64
+    },
+    {
+      "speaker": "Becca",
+      "en": "It is, yeah.",
+      "zh": "是的，确实如此。",
+      "start": 142.64,
+      "end": 143.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "I've seen lots of videos of sea creatures maybe getting stuck in plastic bottles, and it's really sad.",
+      "zh": "我看过很多海洋生物被困在塑料瓶里的视频，真的很令人难过。",
+      "start": 144.0,
+      "end": 151.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "Pollution and single-use plastic are major, major threats to the ocean.",
+      "zh": "污染和一次性塑料是海洋面临的重大威胁。",
+      "start": 152.8,
+      "end": 157.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, there are lots of threats to the ocean.",
+      "zh": "是的，海洋面临着很多威胁。",
+      "start": 158.08,
+      "end": 161.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, the plastic pollution that you are talking about.",
+      "zh": "比如你提到的塑料污染。",
+      "start": 161.66,
+      "end": 165.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Also, the oceans are getting warmer and that's a real threat because it can cause all kinds of environmental problems.",
+      "zh": "而且，海洋正在变暖，这也是一个真正的威胁，因为它会引发各种环境问题。",
+      "start": 166.12,
+      "end": 174.92
+    },
+    {
+      "speaker": "Becca",
+      "en": "You're right, Neil.",
+      "zh": "你说得对，Neil。",
+      "start": 175.44,
+      "end": 176.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "There are lots of threats to the oceans.",
+      "zh": "海洋面临着很多威胁。",
+      "start": 176.26,
+      "end": 177.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "Do you do anything to protect the oceans?",
+      "zh": "你有做什么来保护海洋吗？",
+      "start": 178.44,
+      "end": 181.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I don't go near the ocean very often, so I don't do anything directly.",
+      "zh": "嗯，我不常去海边，所以我没有直接做些什么。",
+      "start": 182.06,
+      "end": 189.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I try not to use single-use plastic.",
+      "zh": "但我尽量不用一次性塑料。",
+      "start": 189.8,
+      "end": 193.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, single-use plastic is plastic that you use just once and then you throw it away.",
+      "zh": "一次性塑料就是只用一次然后就扔掉的塑料。",
+      "start": 194.14,
+      "end": 199.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, for example, single-use plastic straws for drinks – in the UK there are lots of places that don't use those anymore and I think that's a good way to help protect the oceans.",
+      "zh": "比如喝饮料用的一次性塑料吸管——在英国，很多地方已经不用这种吸管了，我觉得这是帮助保护海洋的好方法。",
+      "start": 200.44,
+      "end": 212.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 212.98,
+      "end": 219.7
+    },
+    {
+      "speaker": "Becca",
+      "en": "Neil, let's recap some of the vocabulary that we used in this conversation.",
+      "zh": "Neil，我们来回顾一下这次对话中用到的一些词汇。",
+      "start": 219.7,
+      "end": 223.44
+    },
+    {
+      "speaker": "Becca",
+      "en": "We'll start with my favourite sea creature – that's an octopus.",
+      "zh": "我们从我最喜欢的海洋生物开始——那就是章鱼。",
+      "start": 223.98,
+      "end": 227.4
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, 'octo-' means eight and octopuses have eight tentacles, and those are the arms of the octopus.",
+      "zh": "“octo-”的意思是八，章鱼有八条触手，那些就是章鱼的“手臂”。",
+      "start": 228.0,
+      "end": 236.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Or legs.",
+      "zh": "或者说是“腿”。",
+      "start": 236.02,
+      "end": 237.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "Or legs, yeah!",
+      "zh": "对，或者说是“腿”！",
+      "start": 237.3,
+      "end": 237.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard threat.",
+      "zh": "我们还听到了 threat（威胁）这个词。",
+      "start": 238.94,
+      "end": 241.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, a threat is something that is a danger to something.",
+      "zh": "威胁就是对某物构成危险的东西。",
+      "start": 241.32,
+      "end": 245.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, the oceans getting warmer is a threat to the environment.",
+      "zh": "比如，海洋变暖对环境就是一个威胁。",
+      "start": 245.5,
+      "end": 250.18
+    },
+    {
+      "speaker": "Becca",
+      "en": "And another example of a threat that we mentioned was pollution.",
+      "zh": "我们提到的另一个威胁的例子是污染。",
+      "start": 251.06,
+      "end": 255.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that is the things there that shouldn't be there.",
+      "zh": "就是那些不应该出现在那里的东西。",
+      "start": 255.64,
+      "end": 259.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "They could be chemicals or rubbish, and pollution is very harmful to whatever lives in that environment.",
+      "zh": "它们可能是化学物质或垃圾，而污染对生活在那个环境中的一切都非常有害。",
+      "start": 259.46,
+      "end": 266.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 267.44,
+      "end": 267.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "And a big problem – a big part of that pollution is single-use plastic.",
+      "zh": "而一个大问题——污染的很大一部分来自一次性塑料。",
+      "start": 267.56,
+      "end": 272.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "'Single-use' means it's something that you use just once and then throw it away.",
+      "zh": "“一次性”指的是只用一次然后就扔掉的东西。",
+      "start": 274.26,
+      "end": 278.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English, but if you want to test yourself with a worksheet, you can find it on our website at bbclearningenglish.com.",
+      "zh": "这一集 Real Easy English 就到这里，不过如果你想用练习题测试一下自己，可以在我们的网站 bbclearningenglish.com 上找到。",
+      "start": 278.78,
+      "end": 286.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll be back next week with another episode of Real Easy English.",
+      "zh": "我们下周会带着新一集 Real Easy English 回来。",
+      "start": 288.5,
+      "end": 292.0
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye for now.",
+      "zh": "先再见啦。",
+      "start": 292.34,
+      "end": 292.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 292.88,
+      "end": 293.08
+    }
+  ],
+  "duration": 298.79
+}

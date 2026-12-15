@@ -1,0 +1,513 @@
+{
+  "id": "251205",
+  "pid": "p0mlpyj7",
+  "title": "Real Easy English: Talking about winter",
+  "date": "2025-12-05",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/251205_REE_winter_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0mlpyj7",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/251205",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/251205_REE_winter_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "looking forward to",
+      "definition": "excited about something in the future",
+      "zh": "期待"
+    },
+    {
+      "term": "crisp",
+      "definition": "cold, bright and fresh",
+      "zh": "清爽的（寒冷、明亮、清新）"
+    },
+    {
+      "term": "cosy",
+      "definition": "comfortable and warm",
+      "zh": "舒适温暖的"
+    },
+    {
+      "term": "stay in",
+      "definition": "remain at home or somewhere else indoors",
+      "zh": "待在家里、不出门"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎来到 Real Easy English。",
+      "start": 0.0,
+      "end": 3.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we have everyday conversations in easy English to help you learn.",
+      "zh": "在这档播客里，我们用简单英语聊日常对话，帮助你学习。",
+      "start": 3.18,
+      "end": 9.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 9.4,
+      "end": 9.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.84,
+      "end": 10.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "Why not try the video of this podcast and the free worksheet that's on our website, bbclearningenglish.com?",
+      "zh": "要不要试试我们网站 bbclearningenglish.com 上这档播客的视频和免费练习题？",
+      "start": 11.4,
+      "end": 16.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Beth, how are you?",
+      "zh": "你好，Beth，你怎么样？",
+      "start": 25.18,
+      "end": 26.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "I am good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 27.26,
+      "end": 28.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "Although it's very dark, isn't it?",
+      "zh": "不过天很黑，是不是？",
+      "start": 28.68,
+      "end": 30.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "It is, yes, because it's winter, and we're going to talk about winter today.",
+      "zh": "是的，没错，因为现在是冬天，我们今天要聊冬天。",
+      "start": 30.4,
+      "end": 35.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you like winter?",
+      "zh": "你喜欢冬天吗？",
+      "start": 35.6,
+      "end": 36.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, winter's OK, but I don't like how dark it is.",
+      "zh": "嗯，冬天还行，但我不喜欢天这么黑。",
+      "start": 37.48,
+      "end": 41.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it's just cold.",
+      "zh": "而且就是冷。",
+      "start": 41.9,
+      "end": 43.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "I know that winter is supposed to be cold, but it's a bit too cold for my liking.",
+      "zh": "我知道冬天本来就应该冷，但对我来说有点太冷了。",
+      "start": 43.84,
+      "end": 49.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hmm.",
+      "zh": "嗯。",
+      "start": 50.52,
+      "end": 50.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think I've decided this year to like winter.",
+      "zh": "我想我今年决定要喜欢冬天了。",
+      "start": 50.78,
+      "end": 54.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 54.6,
+      "end": 56.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "You don't normally like it?",
+      "zh": "你平时不喜欢冬天？",
+      "start": 56.96,
+      "end": 58.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, I really don't.",
+      "zh": "不喜欢，我真的不喜欢。",
+      "start": 58.32,
+      "end": 60.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I think there are some really nice things about winter.",
+      "zh": "但我觉得冬天也有一些非常美好的地方。",
+      "start": 60.78,
+      "end": 64.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, yeah?",
+      "zh": "哦，是吗？",
+      "start": 64.32,
+      "end": 64.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "What like?",
+      "zh": "比如什么？",
+      "start": 64.74,
+      "end": 65.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think it can be very cosy.",
+      "zh": "我觉得冬天可以非常舒适惬意。",
+      "start": 65.9,
+      "end": 67.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "这倒是真的。",
+      "start": 69.32,
+      "end": 70.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "I really like being inside, when you can see how cold it is outside and you're just tucked up, maybe with the fire on.",
+      "zh": "我真的很喜欢待在室内，看着外面很冷，而你蜷在屋里，也许还生着火。",
+      "start": 70.56,
+      "end": 79.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hot chocolate is very good in the winter.",
+      "zh": "热巧克力在冬天非常棒。",
+      "start": 79.88,
+      "end": 82.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, yeah, there are some good things, but going outside isn't always the best, especially if it's also raining.",
+      "zh": "所以，对，冬天有一些好事，但出门并不总是最好，尤其是还下雨的时候。",
+      "start": 82.86,
+      "end": 89.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm, yeah.",
+      "zh": "嗯，对。",
+      "start": 90.96,
+      "end": 91.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "But on a sunny winter's day it can be really beautiful.",
+      "zh": "但在阳光明媚的冬日，冬天可以非常美丽。",
+      "start": 91.3,
+      "end": 96.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "这倒是真的。",
+      "start": 97.08,
+      "end": 97.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "I quite like going for a long walk in the winter because… well, if it's sunny – because you're cold, but if you're wearing a coat and a hat, then it's just really nice and the air feels really fresh.",
+      "zh": "我挺喜欢在冬天去散长步，因为……嗯，如果有阳光的话——因为你会冷，但如果你穿着外套、戴着帽子，那就真的很舒服，空气感觉特别清新。",
+      "start": 97.56,
+      "end": 110.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, it's crisp.",
+      "zh": "对，很清爽。",
+      "start": 110.76,
+      "end": 111.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "It is!",
+      "zh": "是的！",
+      "start": 112.14,
+      "end": 113.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "Crisp, winter air.",
+      "zh": "清爽的冬日空气。",
+      "start": 113.26,
+      "end": 114.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 115.68,
+      "end": 116.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "What do you enjoy doing in the winter?",
+      "zh": "你冬天喜欢做什么？",
+      "start": 115.84,
+      "end": 118.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I think in the winter it's really important to get outside.",
+      "zh": "嗯，我觉得冬天出门非常重要。",
+      "start": 118.4,
+      "end": 122.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because it's dark most of the time, you need to get out when it's light and so, if it's sunny, I like to go for a nice walk in the countryside – even a run.",
+      "zh": "因为大多数时候天都是黑的，你需要在有光的时候出去，所以如果有阳光，我喜欢去乡间好好散步——甚至跑步。",
+      "start": 122.78,
+      "end": 134.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think it's really nice to do exercise outside when it's cold.",
+      "zh": "我觉得天冷的时候在户外运动真的很好。",
+      "start": 134.48,
+      "end": 139.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "I definitely am not sure about running, but going out for a walk is definitely really nice in the winter.",
+      "zh": "我肯定不确定跑步行不行，但冬天出去散步绝对非常好。",
+      "start": 139.14,
+      "end": 146.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "Is there anything that you're looking forward to doing this winter?",
+      "zh": "今年冬天有什么你期待做的事情吗？",
+      "start": 146.88,
+      "end": 149.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I think the best thing about winter is Christmas, so I'm looking forward to Christmas because the kids get really excited.",
+      "zh": "嗯，我觉得冬天最棒的是圣诞节，所以我很期待圣诞节，因为孩子们会特别兴奋。",
+      "start": 150.26,
+      "end": 157.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "You meet up with your friends and family and it's really cosy.",
+      "zh": "你会和朋友、家人见面，感觉非常舒适惬意。",
+      "start": 158.0,
+      "end": 160.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "And the food is really good at Christmas.",
+      "zh": "而且圣诞节的食物真的很好。",
+      "start": 161.64,
+      "end": 163.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "You need to eat more when it's cold outside.",
+      "zh": "外面冷的时候，你需要多吃点。",
+      "start": 164.36,
+      "end": 166.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 167.1,
+      "end": 167.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is there anything else you're looking forward to?",
+      "zh": "还有什么其他你期待的事情吗？",
+      "start": 167.4,
+      "end": 170.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 170.56,
+      "end": 172.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I had a really busy year.",
+      "zh": "嗯，我这一年非常忙。",
+      "start": 172.32,
+      "end": 174.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "There was just lots happening, a lot of social events, so I am looking forward to staying in and not going out that much because, like we said, it's nice to be all cosy in winter, and I want to stay inside and drink hot chocolate and watch some nice films.",
+      "zh": "发生了很多事，很多社交活动，所以我很期待待在家里，不怎么出门，因为就像我们说的，冬天舒舒服服地待着很好，我想待在室内，喝热巧克力，看一些好看的电影。",
+      "start": 175.2,
+      "end": 196.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, so staying in – I'm looking forward to staying in.",
+      "zh": "对，待在家里——我很期待待在家里。",
+      "start": 197.68,
+      "end": 200.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 200.96,
+      "end": 201.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "Anything else you're looking forward to, apart from Christmas?",
+      "zh": "除了圣诞节，还有什么你期待的事情吗？",
+      "start": 201.94,
+      "end": 204.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I like New Year as well because it's a chance to start again.",
+      "zh": "嗯，我也喜欢新年，因为那是一个重新开始的机会。",
+      "start": 205.88,
+      "end": 212.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I'm looking forward to starting something new in the new year.",
+      "zh": "所以，我很期待在新的一年开始做一些新事情。",
+      "start": 212.76,
+      "end": 217.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the language that we heard in this episode, starting with looking forward to.",
+      "zh": "我们来回顾一下本期听到的语言，先从 looking forward to 开始。",
+      "start": 223.93,
+      "end": 229.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you're looking forward to something, you're excited about doing it in the future.",
+      "zh": "如果你 looking forward to（期待）某件事，意思是你对未来做这件事感到兴奋。",
+      "start": 229.55,
+      "end": 234.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes, and we use looking forward to with the -ing verb.",
+      "zh": "对，而且我们用 looking forward to 时，后面接动词的 -ing 形式。",
+      "start": 235.35,
+      "end": 239.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, I'm looking forward to staying in.",
+      "zh": "比如，I'm looking forward to staying in（我很期待待在家里）。",
+      "start": 239.67,
+      "end": 242.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we can also follow it with a noun, like an event – Neil is looking forward to New Year.",
+      "zh": "它后面也可以接名词，比如一个活动——Neil is looking forward to New Year（Neil 很期待新年）。",
+      "start": 242.93,
+      "end": 248.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard two useful adjectives for winter: crisp and cosy.",
+      "zh": "我们还听到了两个对冬天很有用的形容词：crisp 和 cosy。",
+      "start": 249.39,
+      "end": 253.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "If the weather is crisp, it means it's cold but also bright.",
+      "zh": "如果天气 crisp（清爽），意思是天气冷但也很明亮。",
+      "start": 255.09,
+      "end": 259.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "And cosy means that you feel comfortable and warm even if it's cold outside.",
+      "zh": "cosy（舒适惬意的）意思是即使外面很冷，你也感到舒服和温暖。",
+      "start": 260.35,
+      "end": 264.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we heard stay in, which means you stay inside.",
+      "zh": "我们还听到了 stay in，意思是你待在室内。",
+      "start": 265.45,
+      "end": 269.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "You don't go out.",
+      "zh": "你不出门。",
+      "start": 270.09,
+      "end": 271.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English, but don't forget to go to our website, bbclearningenglish.com, where you can find a free worksheet to download.",
+      "zh": "这就是本期 Real Easy English 的全部内容，但别忘了去我们的网站 bbclearningenglish.com，那里有一份免费练习题可以下载。",
+      "start": 271.71,
+      "end": 282.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "We'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会回来，带来另一期简单英语对话。",
+      "start": 282.17,
+      "end": 286.77
+    },
+    {
+      "speaker": "Beth",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "谢谢你加入我们，再见。",
+      "start": 287.27,
+      "end": 288.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 289.07,
+      "end": 289.55
+    }
+  ],
+  "duration": 295.44
+}

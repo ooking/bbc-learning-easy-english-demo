@@ -1,0 +1,672 @@
+{
+  "id": "250214",
+  "pid": "p0kr7cvx",
+  "title": "Real Easy English: Talking about relationships",
+  "date": "2025-02-14",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_relationships_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0kr7cvx",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250214",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_relationships_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_relationships_transcript.pdf",
+  "vocab": [
+    {
+      "term": "date",
+      "definition": "a romantic activity you do with someone",
+      "zh": "约会"
+    },
+    {
+      "term": "boyfriend or girlfriend",
+      "definition": "your romantic partner",
+      "zh": "男朋友或女朋友；恋爱伴侣"
+    },
+    {
+      "term": "seeing someone",
+      "definition": "in the early stages of a romantic relationship with someone",
+      "zh": "正在和某人交往（恋爱早期阶段）"
+    },
+    {
+      "term": "propose",
+      "definition": "ask someone to marry you",
+      "zh": "求婚"
+    },
+    {
+      "term": "single",
+      "definition": "not in a romantic relationship",
+      "zh": "单身的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎收听 Real Easy English，在这个播客里，我们用简单的英语进行真实的对话，帮助你学习。",
+      "start": 0.0,
+      "end": 8.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 8.84,
+      "end": 9.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.34,
+      "end": 10.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can read along with this podcast and find a worksheet to help you learn on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上跟着这期播客一起看，还能找到一份帮助你学习的学习材料。",
+      "start": 11.1,
+      "end": 16.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi Beth, how are you?",
+      "zh": "嗨，Beth，你好吗？",
+      "start": 24.67,
+      "end": 26.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 26.47,
+      "end": 27.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 27.51,
+      "end": 28.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I'm very well, thank you.",
+      "zh": "嗯，我非常好，谢谢。",
+      "start": 28.03,
+      "end": 29.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today we're talking about relationships and particularly romantic relationships.",
+      "zh": "今天我们聊聊人际关系，特别是恋爱关系。",
+      "start": 29.99,
+      "end": 37.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Beth, personal question: are you in a relationship at the moment?",
+      "zh": "那么，Beth，问个私人问题：你现在有对象吗？",
+      "start": 38.29,
+      "end": 42.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "I am, yes, I'm married.",
+      "zh": "有的，我结婚了。",
+      "start": 43.21,
+      "end": 45.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I'm definitely in a relationship.",
+      "zh": "所以我肯定是有对象的。",
+      "start": 45.77,
+      "end": 47.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 48.31,
+      "end": 49.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I am not in a relationship.",
+      "zh": "我没有对象。",
+      "start": 49.73,
+      "end": 50.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I am single.",
+      "zh": "我是单身。",
+      "start": 51.19,
+      "end": 52.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Married.",
+      "zh": "结婚了啊。",
+      "start": 53.41,
+      "end": 53.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So how did you meet your partner?",
+      "zh": "那你是怎么认识你的伴侣的？",
+      "start": 54.01,
+      "end": 55.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I met my husband at work in a previous job.",
+      "zh": "嗯，我是在上一份工作时在工作中认识我丈夫的。",
+      "start": 57.05,
+      "end": 61.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "We both worked there, and we were friends.",
+      "zh": "我们都在那里工作，当时是朋友。",
+      "start": 61.85,
+      "end": 64.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "And then, yeah, it kind of went from there.",
+      "zh": "然后，嗯，关系就从那里发展起来了。",
+      "start": 64.29,
+      "end": 66.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "And then he was my boyfriend.",
+      "zh": "后来他成了我的男朋友。",
+      "start": 66.41,
+      "end": 68.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "And now he's my husband.",
+      "zh": "现在他是我的丈夫了。",
+      "start": 68.01,
+      "end": 70.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Nice.",
+      "zh": "真好。",
+      "start": 70.71,
+      "end": 71.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's quite common to meet your partner at work, isn't it?",
+      "zh": "在工作中认识伴侣挺常见的，对吧？",
+      "start": 71.11,
+      "end": 74.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I think so.",
+      "zh": "是啊，我觉得是。",
+      "start": 74.41,
+      "end": 75.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "And quite a few of my friends have met their partners at work as well.",
+      "zh": "我好几个朋友也是在工作中认识伴侣的。",
+      "start": 75.81,
+      "end": 78.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "So you're single, Georgie?",
+      "zh": "所以你单身，Georgie？",
+      "start": 78.89,
+      "end": 81.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you like to go on dates?",
+      "zh": "你喜欢去约会吗？",
+      "start": 81.39,
+      "end": 83.17
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Good question.",
+      "zh": "问得好。",
+      "start": 84.13,
+      "end": 85.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sometimes I like going on dates, sometimes I don't.",
+      "zh": "有时候喜欢，有时候不喜欢。",
+      "start": 86.25,
+      "end": 89.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In general, I just really like meeting people.",
+      "zh": "总的来说，我就是很喜欢认识人。",
+      "start": 89.45,
+      "end": 92.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So for me it's quite a nice way to meet people when you live in a city, but sometimes if you don't get on with the person, it can be really awkward and uncomfortable.",
+      "zh": "所以对我来说，住在城市里时，这是认识人的一种不错方式，但有时候如果你和对方合不来，就会非常尴尬、不自在。",
+      "start": 92.99,
+      "end": 104.99
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 105.85,
+      "end": 106.17
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I can imagine that you end up just asking the same questions to people.",
+      "zh": "而且我能想象，你最后总是问别人同样的问题。",
+      "start": 106.17,
+      "end": 111.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, you're right.",
+      "zh": "是的，你说得对。",
+      "start": 112.37,
+      "end": 112.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sometimes it can feel a bit like an interview.",
+      "zh": "有时候感觉有点像面试。",
+      "start": 112.85,
+      "end": 115.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You're just asking 'So what do you do?'",
+      "zh": "你就一直在问“你做什么工作？”",
+      "start": 115.99,
+      "end": 118.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And 'do you have any siblings?' and things like that.",
+      "zh": "还有“你有兄弟姐妹吗？”之类的问题。",
+      "start": 118.71,
+      "end": 122.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It can be quite boring, but if you think of some more interesting questions, it can be more exciting.",
+      "zh": "这可能会挺无聊的，但如果你想一些更有趣的问题，就会更有意思。",
+      "start": 122.29,
+      "end": 129.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 130.41,
+      "end": 130.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "So what do you like to do on dates?",
+      "zh": "那你约会时喜欢做什么？",
+      "start": 130.63,
+      "end": 132.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you go out for, for a meal or something like that?",
+      "zh": "你会出去吃顿饭之类的吗？",
+      "start": 133.19,
+      "end": 136.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Usually, I go for a drink with the person.",
+      "zh": "通常我会和对方去喝一杯。",
+      "start": 136.81,
+      "end": 140.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But this year, it's actually my New Year's resolution to do more activity dates.",
+      "zh": "但今年，我的新年决心其实是多做一些活动类的约会。",
+      "start": 140.69,
+      "end": 146.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So more fun things like playing pool or playing mini golf or something like that.",
+      "zh": "就是更多好玩的事，比如打台球、玩迷你高尔夫之类的。",
+      "start": 146.63,
+      "end": 153.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Going for a walk, going for a coffee.",
+      "zh": "去散步，去喝咖啡。",
+      "start": 153.87,
+      "end": 155.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Just something different.",
+      "zh": "就是做点不一样的。",
+      "start": 156.19,
+      "end": 157.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think it will be more interesting for me.",
+      "zh": "我觉得这样对我来说会更有意思。",
+      "start": 157.33,
+      "end": 160.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 160.77,
+      "end": 160.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "When I dated, I went to a museum on a first date, to the Science Museum in London, and that was really fun, because it also gives you something to talk about because you've got funny things to look at and stuff.",
+      "zh": "我约会的时候，有一次第一次约会去了博物馆，伦敦的科学博物馆，那真的很有趣，因为这样你们也有话题可聊，有很多好玩的东西可以看之类的。",
+      "start": 161.13,
+      "end": 173.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's very true.",
+      "zh": "的确是这样。",
+      "start": 174.17,
+      "end": 175.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And also, I feel like you're not always face to face with the person.",
+      "zh": "而且我觉得，你们不总是面对面。",
+      "start": 175.13,
+      "end": 180.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It doesn't feel as intense, maybe.",
+      "zh": "可能感觉没那么紧张。",
+      "start": 180.65,
+      "end": 182.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can have, you can have more silences.",
+      "zh": "你们可以有更多的沉默时刻。",
+      "start": 182.83,
+      "end": 185.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 186.21,
+      "end": 186.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "是的。",
+      "start": 186.55,
+      "end": 187.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "Otherwise it can be a bit awkward.",
+      "zh": "不然的话可能会有点尴尬。",
+      "start": 187.55,
+      "end": 189.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 189.97,
+      "end": 191.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Georgie, have any of your dates gone really well?",
+      "zh": "那么，Georgie，你有没有哪次约会进展得特别顺利？",
+      "start": 191.25,
+      "end": 194.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "有。",
+      "start": 195.13,
+      "end": 195.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Actually, last year I had a date that went well and we started seeing each other, and we went on multiple dates.",
+      "zh": "其实去年我有一次约会进展顺利，我们开始交往，约会了好几次。",
+      "start": 195.95,
+      "end": 202.99
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "哦。",
+      "start": 202.99,
+      "end": 204.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "So if you are seeing someone, then it's less serious than being in a relationship.",
+      "zh": "所以如果你在和某人交往（seeing someone），那就不如正式谈恋爱那么认真。",
+      "start": 204.05,
+      "end": 210.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "They're not quite your boyfriend or girlfriend, but you see this person quite a few times and you're in the early stages, maybe, of a relationship.",
+      "zh": "对方还不完全是你的男朋友或女朋友，但你们见过好几次面，可能正处在一段关系的早期阶段。",
+      "start": 210.31,
+      "end": 219.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 219.91,
+      "end": 220.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So how long have you been married?",
+      "zh": "那你结婚多久了？",
+      "start": 221.45,
+      "end": 223.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "I've been married almost two years.",
+      "zh": "我结婚快两年了。",
+      "start": 224.59,
+      "end": 227.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "So we got engaged probably about three years ago.",
+      "zh": "我们大概是三年前订婚的。",
+      "start": 228.31,
+      "end": 232.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And how did he propose?",
+      "zh": "他是怎么求婚的？",
+      "start": 232.39,
+      "end": 234.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, actually, he pretended that he had got me some earrings.",
+      "zh": "嗯，其实他假装给我买了一副耳环。",
+      "start": 235.61,
+      "end": 240.33
+    },
+    {
+      "speaker": "Beth",
+      "en": "And when I opened the box, they weren't earrings at all.",
+      "zh": "当我打开盒子时，里面根本不是耳环。",
+      "start": 240.33,
+      "end": 244.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "It was a ring.",
+      "zh": "是一枚戒指。",
+      "start": 244.23,
+      "end": 245.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Were you surprised?",
+      "zh": "你惊讶吗？",
+      "start": 246.11,
+      "end": 246.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was very surprised, yeah.",
+      "zh": "我非常惊讶，是的。",
+      "start": 246.99,
+      "end": 253.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I never got my earrings.",
+      "zh": "而且我一直没收到我的耳环。",
+      "start": 253.03,
+      "end": 253.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, no.",
+      "zh": "哦，不。",
+      "start": 253.65,
+      "end": 254.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Maybe I'll get you some earrings!",
+      "zh": "也许我来给你买副耳环吧！",
+      "start": 254.05,
+      "end": 254.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, thanks.",
+      "zh": "哦，谢谢。",
+      "start": 254.05,
+      "end": 254.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, Beth, let's recap the vocabulary we heard during the conversation.",
+      "zh": "好了，Beth，我们来回顾一下对话中听到的词汇。",
+      "start": 260.82,
+      "end": 264.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had date, a romantic activity you do with someone.",
+      "zh": "我们学了 date，你和某人一起做的浪漫活动。",
+      "start": 265.5,
+      "end": 269.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had boyfriend and girlfriend, your romantic partner.",
+      "zh": "我们学了 boyfriend 和 girlfriend，你的恋爱伴侣。",
+      "start": 269.78,
+      "end": 273.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you are seeing someone, then you are in the early stages of a romantic relationship with someone.",
+      "zh": "如果你在和某人交往（seeing someone），那你正处在和某人恋爱关系的早期阶段。",
+      "start": 273.78,
+      "end": 280.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you propose, you ask someone to marry you.",
+      "zh": "如果你 propose（求婚），你就是请某人和你结婚。",
+      "start": 280.54,
+      "end": 283.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "And if you're single, then you're not married or in a romantic relationship.",
+      "zh": "如果你是 single（单身），那你没有结婚，也不在恋爱关系中。",
+      "start": 283.84,
+      "end": 288.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这期 Real Easy English 就到这里。",
+      "start": 290.81,
+      "end": 293.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "To test what you've learned, try the worksheet on our website.",
+      "zh": "想测试一下你学到了什么，可以试试我们网站上的学习材料。",
+      "start": 294.43,
+      "end": 297.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find a link in the notes for this episode.",
+      "zh": "你可以在本期节目的说明里找到链接。",
+      "start": 297.91,
+      "end": 300.15
+    },
+    {
+      "speaker": "Beth",
+      "en": "And next week we'll talk about money.",
+      "zh": "下周我们会聊聊钱的话题。",
+      "start": 300.15,
+      "end": 302.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "See you then.",
+      "zh": "到时见。",
+      "start": 303.23,
+      "end": 303.97
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 303.99,
+      "end": 304.23
+    }
+  ],
+  "duration": 318.16
+}

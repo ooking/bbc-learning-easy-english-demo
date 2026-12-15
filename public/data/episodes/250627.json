@@ -1,0 +1,635 @@
+{
+  "id": "250627",
+  "pid": "p0llp0fj",
+  "title": "Real Easy English: Talking about your brain",
+  "date": "2025-06-27",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_your_brain_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0llp0fj",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250627",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_your_brain_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_your_brain_transcript.pdf",
+  "vocab": [
+    {
+      "term": "memory",
+      "definition": "your ability to remember things",
+      "zh": "记忆力；记忆"
+    },
+    {
+      "term": "long term memory",
+      "definition": "your ability to remember things from a long time ago",
+      "zh": "长期记忆"
+    },
+    {
+      "term": "short term memory",
+      "definition": "your ability to remember recent things",
+      "zh": "短期记忆"
+    },
+    {
+      "term": "sharp",
+      "definition": "an adjective used to describe someone who thinks quickly",
+      "zh": "头脑敏锐的，思维敏捷的"
+    },
+    {
+      "term": "on the tip of your tongue",
+      "definition": "an expression that means you have something you want to say, but you can't say the words fast enough",
+      "zh": "就在嘴边（想说却一时说不出来）"
+    },
+    {
+      "term": "screen time",
+      "definition": "the amount of time someone spends looking at their phone, computer, or other screens",
+      "zh": "屏幕时间"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 2.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 3.06,
+      "end": 7.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 8.08,
+      "end": 8.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.68,
+      "end": 9.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "And don't forget, you can now watch a version of this podcast on our website at bbclearningenglish.com.",
+      "zh": "别忘了，你现在可以在我们的网站 bbclearningenglish.com 上观看这个播客的视频版。",
+      "start": 9.38,
+      "end": 14.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you today?",
+      "zh": "你今天怎么样？",
+      "start": 22.06,
+      "end": 23.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm pretty good.",
+      "zh": "我挺好的。",
+      "start": 23.18,
+      "end": 23.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 24.42,
+      "end": 25.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "嗯。",
+      "start": 25.12,
+      "end": 25.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm good.",
+      "zh": "我很好。",
+      "start": 25.74,
+      "end": 26.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's the morning, so my brain is fresh and ready for the day.",
+      "zh": "现在是早上，所以我的大脑很清醒，已经准备好迎接这一天了。",
+      "start": 26.52,
+      "end": 29.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "Excellent, because we're talking today about our brains.",
+      "zh": "太好了，因为我们今天要聊聊我们的大脑。",
+      "start": 30.4,
+      "end": 33.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We are.",
+      "zh": "对。",
+      "start": 33.68,
+      "end": 34.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We're going to talk about how we keep our minds active.",
+      "zh": "我们要聊聊如何让我们的头脑保持活跃。",
+      "start": 34.56,
+      "end": 37.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So kind of like exercise for our brains.",
+      "zh": "就有点像给大脑做运动。",
+      "start": 37.54,
+      "end": 40.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Shall we get started?",
+      "zh": "我们开始吧？",
+      "start": 40.84,
+      "end": 41.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's do it.",
+      "zh": "来吧。",
+      "start": 41.8,
+      "end": 43.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, do you think you have a good memory?",
+      "zh": "那么，Neil，你觉得你的记忆力好吗？",
+      "start": 43.74,
+      "end": 46.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, it depends.",
+      "zh": "嗯，这要看情况。",
+      "start": 47.18,
+      "end": 48.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "I can remember things that happened years ago that don't seem very significant at all.",
+      "zh": "我能记得多年前发生的、看起来一点都不重要的事。",
+      "start": 50.0,
+      "end": 54.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then I can struggle to remember what I did at the weekend.",
+      "zh": "然后我却很难记得我周末做了什么。",
+      "start": 55.04,
+      "end": 58.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I have the same problem.",
+      "zh": "我也有同样的问题。",
+      "start": 59.24,
+      "end": 60.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I guess that's the difference between our long term memory.",
+      "zh": "我想，这就是长期记忆……",
+      "start": 60.94,
+      "end": 64.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So that's things that happened a long time ago and the short term memory.",
+      "zh": "也就是很久以前发生的事，和短期记忆之间的区别。",
+      "start": 64.42,
+      "end": 68.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So things that we did this morning, I also struggle to remember what I had for breakfast and things like that.",
+      "zh": "也就是我们今天早上做的事；我也很难记得我早餐吃了什么之类的。",
+      "start": 69.16,
+      "end": 74.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, is there a time recently where you couldn't remember something and it was annoying?",
+      "zh": "那么，Neil，最近有没有什么事你想不起来，让你很烦？",
+      "start": 75.48,
+      "end": 81.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I did a quiz with my daughter, and she's 15 and quite sharp.",
+      "zh": "嗯，我和我女儿玩了一个问答游戏，她15岁，脑子转得很快。",
+      "start": 82.18,
+      "end": 87.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I knew all of the answers.",
+      "zh": "我知道所有答案。",
+      "start": 88.14,
+      "end": 89.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "I mean, I have better general knowledge than her, I think.",
+      "zh": "我是说，我觉得我的常识比她丰富。",
+      "start": 90.02,
+      "end": 92.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "But she said all the answers quicker than me.",
+      "zh": "但她说出所有答案都比我快。",
+      "start": 93.66,
+      "end": 96.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think just the distance between her brain and her mouth is shorter than mine.",
+      "zh": "我觉得只是她的大脑和嘴巴之间的距离比我的短。",
+      "start": 97.32,
+      "end": 101.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Were the answers on the tip of your tongue?",
+      "zh": "答案是不是就在你嘴边？",
+      "start": 102.28,
+      "end": 104.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "The answers were on the tip of my tongue, but they just didn't get a chance to get out there.",
+      "zh": "答案就在我嘴边，但就是没机会说出来。",
+      "start": 104.38,
+      "end": 109.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I have a story as well.",
+      "zh": "我也有一个故事。",
+      "start": 110.48,
+      "end": 113.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A time when I couldn't remember something.",
+      "zh": "一次我想不起某件事的经历。",
+      "start": 113.2,
+      "end": 116.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "My friend was talking about something that, about an event where I was and I didn't remember it at all, and she had to ask another friend to get evidence, to prove to me that it had happened because I didn't believe her.",
+      "zh": "我的朋友在讲一件事，讲一个我也在场的活动，但我一点都不记得了，她不得不去问另一个朋友要证据，向我证明那件事确实发生过，因为我不相信她。",
+      "start": 116.86,
+      "end": 132.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And it was so strange because it was true that it happened, but I didn't remember it.",
+      "zh": "这太奇怪了，因为那件事确实发生过，但我不记得了。",
+      "start": 132.94,
+      "end": 138.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you think you have a quick brain?",
+      "zh": "你觉得你的大脑反应快吗？",
+      "start": 138.14,
+      "end": 140.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't actually.",
+      "zh": "其实不快。",
+      "start": 141.28,
+      "end": 142.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm the kind of person that needs some time to process things.",
+      "zh": "我是那种需要一些时间来消化事情的人。",
+      "start": 143.06,
+      "end": 147.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What people have said or, yeah, I don't like it when people ask me my opinions of things on the spot.",
+      "zh": "别人说的话，或者，嗯，我不喜欢别人当场问我对某件事的看法。",
+      "start": 148.02,
+      "end": 154.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I prefer to think about things and form my opinions in my own time.",
+      "zh": "我更喜欢自己慢慢思考，形成自己的看法。",
+      "start": 155.98,
+      "end": 161.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, no, I have a slow brain.",
+      "zh": "所以，不，我的大脑反应比较慢。",
+      "start": 162.58,
+      "end": 164.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 164.48,
+      "end": 166.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What do you do to keep your mind active?",
+      "zh": "你做什么来让头脑保持活跃？",
+      "start": 166.8,
+      "end": 169.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I, I like to study languages and that's very good for the brain because you've got to remember all kinds of things and what order they're said in and what happens to the words and that kind of thing.",
+      "zh": "嗯，我喜欢学语言，这对大脑非常好，因为你得记住各种各样的东西、它们说的顺序、单词会发生什么变化之类的。",
+      "start": 172.6,
+      "end": 186.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I like reading.",
+      "zh": "我也喜欢阅读。",
+      "start": 187.24,
+      "end": 188.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "You have to use your brain to read, to follow a story.",
+      "zh": "阅读、跟上一个故事，都需要用到大脑。",
+      "start": 189.0,
+      "end": 191.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I don't do puzzles and crosswords and sudoku and all of those things that other people do.",
+      "zh": "但我不做益智题、填字游戏和数独，也不做别人做的那些事。",
+      "start": 193.36,
+      "end": 199.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Maybe I should.",
+      "zh": "也许我应该做。",
+      "start": 199.72,
+      "end": 200.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I, I do jigsaw puzzles, although I haven't done that much recently.",
+      "zh": "对，我会拼拼图，虽然最近没怎么拼。",
+      "start": 200.76,
+      "end": 207.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I also, I think exercise is quite good for your brain.",
+      "zh": "我还觉得运动对大脑挺好的。",
+      "start": 209.46,
+      "end": 212.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is that true?",
+      "zh": "是真的吗？",
+      "start": 212.52,
+      "end": 213.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It gets you out of the house, you get some fresh air.",
+      "zh": "它让你走出家门，呼吸新鲜空气。",
+      "start": 214.26,
+      "end": 216.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I feel like that's quite good for your brain.",
+      "zh": "我觉得这对大脑挺好的。",
+      "start": 216.94,
+      "end": 219.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "What kind of things, Georgie, make your brain less effective?",
+      "zh": "Georgie，什么样的事情会让你的大脑效率变低？",
+      "start": 219.76,
+      "end": 223.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, my brain, as I said at the beginning, works better in the morning.",
+      "zh": "嗯，就像我一开始说的，我的大脑在早上运转得更好。",
+      "start": 224.16,
+      "end": 228.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In the afternoon, my brain starts not working very well.",
+      "zh": "到了下午，我的大脑就开始运转得不太好了。",
+      "start": 228.76,
+      "end": 233.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I tend to do less important tasks in the afternoon.",
+      "zh": "所以我倾向于在下午做不太重要的任务。",
+      "start": 234.08,
+      "end": 238.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I also think that, before I go to sleep, if I use my phone too much, too much screen time, I sleep worse.",
+      "zh": "我还觉得，睡觉前如果我手机用得太多，屏幕时间太长，我就会睡得更差。",
+      "start": 239.26,
+      "end": 249.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And then I wake up feeling a lot less functional in my brain.",
+      "zh": "然后我醒来时会觉得大脑功能差很多。",
+      "start": 249.62,
+      "end": 255.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 256.18,
+      "end": 257.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I agree, I think sleep is massively important.",
+      "zh": "对，我同意，我觉得睡眠极其重要。",
+      "start": 257.58,
+      "end": 260.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "If I haven't slept well, then it's very hard to use my brain effectively the next day.",
+      "zh": "如果我没睡好，第二天就很难有效地使用大脑。",
+      "start": 261.68,
+      "end": 267.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, and that's quite common for you, unfortunately, isn't it?",
+      "zh": "对，不幸的是，这对你来说挺常见的，对吧？",
+      "start": 267.92,
+      "end": 270.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hey.",
+      "zh": "嘿。",
+      "start": 271.1,
+      "end": 271.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's life!",
+      "zh": "生活就是这样！",
+      "start": 272.1,
+      "end": 272.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, let's recap the language we heard during the conversation.",
+      "zh": "好的，我们来回顾一下对话中听到的语言知识。",
+      "start": 280.94,
+      "end": 283.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We talked about our memories.",
+      "zh": "我们聊了我们的记忆。",
+      "start": 283.72,
+      "end": 285.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Your memory is your ability to remember things.",
+      "zh": "你的记忆就是你记住事情的能力。",
+      "start": 286.04,
+      "end": 288.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 289.16,
+      "end": 289.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "And Georgie mentioned short and long term memory.",
+      "zh": "Georgie 提到了短期记忆和长期记忆。",
+      "start": 289.52,
+      "end": 292.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Short term memory is for things that happened recently.",
+      "zh": "短期记忆是关于最近发生的事情。",
+      "start": 292.7,
+      "end": 295.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "And long term memory is for things that happened a long time ago, even when you were a child.",
+      "zh": "长期记忆是关于很久以前发生的事情，甚至是你小时候的事。",
+      "start": 295.82,
+      "end": 301.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard sharp, which is an adjective used to describe someone who thinks quickly.",
+      "zh": "我们还听到了 sharp（头脑敏锐的），这是一个形容词，用来形容思维敏捷的人。",
+      "start": 301.92,
+      "end": 307.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard on the tip of your tongue, which is an expression which means that something is there that you want to say, but you can't say it quickly enough.",
+      "zh": "我们听到了 on the tip of your tongue（就在嘴边），这是一个表达，意思是你有想说的话就在那里，但你没法足够快地说出来。",
+      "start": 307.98,
+      "end": 316.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard screen time, so this is the amount of time someone spends looking at their screen.",
+      "zh": "我们还听到了 screen time（屏幕时间），这是指一个人盯着屏幕看的时间长度。",
+      "start": 317.62,
+      "end": 322.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So your phone, a tablet, a computer.",
+      "zh": "就是你的手机、平板电脑、电脑。",
+      "start": 322.94,
+      "end": 325.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集 Real Easy English 就到这里。",
+      "start": 325.76,
+      "end": 328.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "Why not try the worksheet on our website to test what you've learned?",
+      "zh": "何不试试我们网站上的练习题，检验一下你学到了什么？",
+      "start": 328.3,
+      "end": 331.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's bbclearningenglish.com.",
+      "zh": "网站是 bbclearningenglish.com。",
+      "start": 332.12,
+      "end": 332.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And next time we'll talk about plastic waste and recycling.",
+      "zh": "下次我们将聊聊塑料废弃物和回收利用。",
+      "start": 334.62,
+      "end": 337.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "See you then.",
+      "zh": "到时候见。",
+      "start": 338.3,
+      "end": 338.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 338.92,
+      "end": 339.34
+    }
+  ],
+  "duration": 345.56
+}

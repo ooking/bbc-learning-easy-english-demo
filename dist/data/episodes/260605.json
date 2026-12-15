@@ -1,0 +1,572 @@
+{
+  "id": "260605",
+  "pid": "p0nq8qx8",
+  "title": "Real Easy English: Talking about old friends",
+  "date": "2026-06-05",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260605_REE_old_friends_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0nq8qx8",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260605",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260605_REE_old_friends_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260605_REE_old_friends_transcript.pdf",
+  "vocab": [
+    {
+      "term": "old friend",
+      "definition": "friend you have known for a very long time",
+      "zh": "老朋友"
+    },
+    {
+      "term": "in touch",
+      "definition": "seeing, speaking or writing to each other often",
+      "zh": "保持联系（状态）"
+    },
+    {
+      "term": "keep in touch / stay in touch",
+      "definition": "continue to see, speak or write to each other over a long period of time",
+      "zh": "保持联系"
+    },
+    {
+      "term": "lose touch",
+      "definition": "no longer see, speak or write to someone",
+      "zh": "失去联系"
+    },
+    {
+      "term": "get back in touch",
+      "definition": "begin to see, speak or write to someone again, after some time without contact",
+      "zh": "重新联系"
+    },
+    {
+      "term": "stay friends",
+      "definition": "continue to be friends over a long period of time",
+      "zh": "保持朋友关系"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Becca",
+      "en": "Hello and welcome to Real Easy English from BBC Learning English.",
+      "zh": "你好，欢迎来到 BBC Learning English 的 Real Easy English。",
+      "start": 0.3,
+      "end": 6.04
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is the podcast where we have real conversations in easy English to help you with your learning.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 6.62,
+      "end": 12.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 12.46,
+      "end": 12.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 13.44,
+      "end": 14.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "And you can watch a video version of this podcast on our website.",
+      "zh": "你可以在我们的网站上观看这个播客的视频版。",
+      "start": 14.84,
+      "end": 19.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's got subtitles to help you learn.",
+      "zh": "它有字幕来帮助你学习。",
+      "start": 19.76,
+      "end": 21.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 22.34,
+      "end": 22.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "How are you today, Phil?",
+      "zh": "Phil，你今天好吗？",
+      "start": 30.81,
+      "end": 32.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm good.",
+      "zh": "我很好。",
+      "start": 32.89,
+      "end": 33.59
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm really good.",
+      "zh": "我真的很好。",
+      "start": 33.69,
+      "end": 34.49
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 34.49,
+      "end": 35.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "Have you got any plans for this week coming up?",
+      "zh": "你下周有什么计划吗？",
+      "start": 35.61,
+      "end": 37.83
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes.",
+      "zh": "有。",
+      "start": 37.99,
+      "end": 38.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm really excited for the weekend because I'm going to meet up with some of my old school friends.",
+      "zh": "我非常期待周末，因为我要和我的一些老同学见面。",
+      "start": 38.49,
+      "end": 44.69
+    },
+    {
+      "speaker": "Becca",
+      "en": "I've known them since I was in year eight.",
+      "zh": "我从八年级起就认识他们了。",
+      "start": 44.95,
+      "end": 48.75
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, Becca, today we're talking about old friends.",
+      "zh": "嗯，Becca，我们今天聊的是老朋友。",
+      "start": 49.27,
+      "end": 52.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "And when we say old friends, we mean friends that we've had a long time, particularly since we were children.",
+      "zh": "当我们说 old friends 时，指的是我们认识了很久的朋友，特别是从小就认识的朋友。",
+      "start": 53.33,
+      "end": 59.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, Phil, do you have many old friends?",
+      "zh": "那么 Phil，你有很多老朋友吗？",
+      "start": 59.75,
+      "end": 62.11
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, I do have some, but I probably don't see them as much as I should.",
+      "zh": "是啊，我有一些，但我可能没有像应该的那样经常见他们。",
+      "start": 62.77,
+      "end": 67.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "Hmm.",
+      "zh": "嗯。",
+      "start": 67.93,
+      "end": 68.69
+    },
+    {
+      "speaker": "Becca",
+      "en": "Why is that?",
+      "zh": "为什么呢？",
+      "start": 68.69,
+      "end": 69.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "As you get older, you move away.",
+      "zh": "随着年龄增长，你会搬走。",
+      "start": 69.67,
+      "end": 72.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "You have families.",
+      "zh": "你有了家庭。",
+      "start": 73.19,
+      "end": 74.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "You... And I'm just not very good at staying in touch with people, so I don't often see people that are very old friends.",
+      "zh": "你……而且我不太擅长和人们保持联系，所以我不常和非常要好的老朋友见面。",
+      "start": 75.29,
+      "end": 84.55
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 85.07,
+      "end": 85.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you have many old friends that you see often?",
+      "zh": "你有很多经常见面的老朋友吗？",
+      "start": 85.87,
+      "end": 87.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I do, I do.",
+      "zh": "是啊，我有，我有。",
+      "start": 88.11,
+      "end": 89.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "I mean, luckily for myself, we don't live very far away, so it is easier to stay in touch.",
+      "zh": "我是说，幸运的是，我们住得不太远，所以更容易保持联系。",
+      "start": 89.85,
+      "end": 98.65
+    },
+    {
+      "speaker": "Becca",
+      "en": "And by staying in touch, we mean, kind of, keeping that contact.",
+      "zh": "stay in touch 的意思就是保持那种联系。",
+      "start": 98.79,
+      "end": 103.37
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I do have a couple of friendship groups.",
+      "zh": "所以，我有几个朋友圈子。",
+      "start": 104.37,
+      "end": 107.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "We have group chats where we, kind of, you know, keep in touch with each other there and we plan meetings.",
+      "zh": "我们有群聊，在那里保持联系，并计划见面。",
+      "start": 107.57,
+      "end": 115.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "Although we find that when we plan to meet each other, we will then plan to meet each other the next time, months in advance – months before we meet – because, yeah, it is difficult when you are older and you get busy.",
+      "zh": "不过我们发现，当我们计划见面时，我们会提前几个月——在见面前几个月——就计划下一次见面，因为当你年纪大了、忙起来时，确实很难。",
+      "start": 115.73,
+      "end": 133.37
+    },
+    {
+      "speaker": "Phil",
+      "en": "How often do you see your old friends?",
+      "zh": "你多久见一次你的老朋友？",
+      "start": 134.29,
+      "end": 136.07
+    },
+    {
+      "speaker": "Phil",
+      "en": "It sounds like you stay in touch quite a lot.",
+      "zh": "听起来你和他们保持了很密切的联系。",
+      "start": 136.23,
+      "end": 137.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, we do.",
+      "zh": "是啊，我们是的。",
+      "start": 138.25,
+      "end": 138.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "We stay in touch a lot over, like I said, group chats, social media, and we try to meet at least once every month, once every couple of months, you know, if we really try.",
+      "zh": "就像我说的，我们通过群聊、社交媒体保持很多联系，我们尽量至少每个月见一次，每隔一两个月见一次，你知道的，如果我们真的努力的话。",
+      "start": 138.91,
+      "end": 152.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "So yeah, it is easier for us to meet up.",
+      "zh": "所以，是啊，我们更容易见面。",
+      "start": 153.77,
+      "end": 156.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, when was the last time that you saw one of your old friends?",
+      "zh": "那么，你上次见你的一个老朋友是什么时候？",
+      "start": 156.65,
+      "end": 159.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "It was probably sometime last year, I think.",
+      "zh": "大概是去年某个时候吧，我想。",
+      "start": 159.91,
+      "end": 162.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "But yeah, I probably only... Only a couple of times a year, I think, I'd see old friends.",
+      "zh": "但对，我可能只……我想我一年只见老朋友几次。",
+      "start": 162.51,
+      "end": 167.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "And have you lost touch with any of your old friends?",
+      "zh": "你和你的任何老朋友失去联系了吗？",
+      "start": 167.03,
+      "end": 171.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, to lose touch is to lose that contact that you have with them.",
+      "zh": "lose touch 就是失去你和他们之间的那种联系。",
+      "start": 172.03,
+      "end": 176.29
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, I think I have.",
+      "zh": "是的，我想我有。",
+      "start": 176.55,
+      "end": 178.43
+    },
+    {
+      "speaker": "Phil",
+      "en": "You don't notice it when it happens, do you, really?",
+      "zh": "发生的时候你不会注意到，对吧，真的。",
+      "start": 179.31,
+      "end": 183.09
+    },
+    {
+      "speaker": "Phil",
+      "en": "Because it's not like you have an argument or you decide, I'm not talking to that person anymore.",
+      "zh": "因为这不像你们吵了一架，或者你决定，我再也不和那个人说话了。",
+      "start": 183.21,
+      "end": 189.05
+    },
+    {
+      "speaker": "Phil",
+      "en": "You just... I don't know.",
+      "zh": "你只是……我不知道。",
+      "start": 189.47,
+      "end": 190.59
+    },
+    {
+      "speaker": "Phil",
+      "en": "You just don't see them for a long time.",
+      "zh": "你只是很久没见他们了。",
+      "start": 190.67,
+      "end": 192.49
+    },
+    {
+      "speaker": "Phil",
+      "en": "If I saw those people again, then I might get back in touch with them.",
+      "zh": "如果我再见到那些人，我可能会重新和他们联系。",
+      "start": 192.49,
+      "end": 199.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "But yeah, there's people that... There're definitely people that I used to know that I haven't seen for a long time.",
+      "zh": "但对，有些人……肯定有些我以前认识的人，我已经很久没见了。",
+      "start": 199.69,
+      "end": 207.09
+    },
+    {
+      "speaker": "Phil",
+      "en": "So yeah, I've definitely lost touch with some people.",
+      "zh": "所以对，我肯定和一些人失去联系了。",
+      "start": 207.31,
+      "end": 209.35
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, do you think your friendship groups have, kind of, changed as you've grown older then?",
+      "zh": "那么，你觉得你的朋友圈子随着年龄增长发生了变化吗？",
+      "start": 210.29,
+      "end": 217.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you've lost touch with some old friends, you have newer friends now.",
+      "zh": "如果你和一些老朋友失去联系了，你现在有了更新的朋友。",
+      "start": 217.39,
+      "end": 221.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "What has changed a lot is I have a lot more friends who are families, who have children the same age that we have.",
+      "zh": "变化很大的一点是，我有了很多有家庭的朋友，他们的孩子和我们的孩子年龄相同。",
+      "start": 221.13,
+      "end": 230.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "Because suddenly when you have children, you have so much in common with people in the same situation, and your children do.",
+      "zh": "因为突然之间，当你有了孩子，你和处境相同的人有很多共同点，你们的孩子也是。",
+      "start": 230.89,
+      "end": 239.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if your children get on very well together, you're going to spend a lot of time together.",
+      "zh": "如果你们的孩子相处得很好，你们就会花很多时间在一起。",
+      "start": 239.61,
+      "end": 244.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "I see.",
+      "zh": "我明白了。",
+      "start": 244.43,
+      "end": 245.63
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, that's where we're quite different, because a lot of my friends don't have families.",
+      "zh": "所以，这就是我们很不一样的地方，因为我的很多朋友都没有家庭。",
+      "start": 245.77,
+      "end": 251.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "And, you know, I don't either.",
+      "zh": "你知道的，我也没有。",
+      "start": 251.19,
+      "end": 253.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, it's quite easy for us to stay friends and to stay in touch with each other.",
+      "zh": "所以，我们很容易保持朋友关系并保持联系。",
+      "start": 253.81,
+      "end": 258.21
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 258.21,
+      "end": 264.83
+    },
+    {
+      "speaker": "Becca",
+      "en": "Let's recap some of the vocabulary we learned in this episode, starting with old friend.",
+      "zh": "我们来回顾一下这一集学到的一些词汇，先从 old friend 开始。",
+      "start": 264.83,
+      "end": 270.79
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that's a friend that you've known for a very long time.",
+      "zh": "那就是你认识了很久的朋友。",
+      "start": 270.79,
+      "end": 274.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, we had this idea of being in touch with someone – with a friend.",
+      "zh": "所以，我们谈到了 be in touch with someone——和一个朋友保持联系这个概念。",
+      "start": 274.33,
+      "end": 279.51
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if you are in touch with someone, it means that you see them often.",
+      "zh": "如果你和某人 in touch，就意味着你经常见他们。",
+      "start": 279.51,
+      "end": 284.37
+    },
+    {
+      "speaker": "Phil",
+      "en": "You speak to them often.",
+      "zh": "你经常和他们说话。",
+      "start": 284.69,
+      "end": 286.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, if you keep in touch with someone, it means you continue to do those things even after a long time.",
+      "zh": "所以，如果你 keep in touch with someone，就意味着即使过了很长时间，你仍然继续做这些事情。",
+      "start": 286.57,
+      "end": 293.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you lose touch with someone, that means that you don't see or speak to them anymore.",
+      "zh": "如果你 lose touch with someone，就意味着你不再见他们或和他们说话了。",
+      "start": 294.21,
+      "end": 299.65
+    },
+    {
+      "speaker": "Becca",
+      "en": "However, you can get back in touch with someone – that is to start seeing them or speaking to them again.",
+      "zh": "不过，你可以 get back in touch with someone——那就是重新开始见他们或和他们说话。",
+      "start": 299.65,
+      "end": 307.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if you stay friends with someone, it means that you continue to be friends with someone for a long period of time.",
+      "zh": "如果你 stay friends with someone，就意味着你在很长一段时间里继续和某人做朋友。",
+      "start": 308.63,
+      "end": 315.79
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, it's easy for me to stay friends with some of my old friends because we live very close to each other.",
+      "zh": "比如，我很容易和我的一些老朋友保持朋友关系，因为我们住得很近。",
+      "start": 316.23,
+      "end": 323.03
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集的 Real Easy English 就到这里。",
+      "start": 323.65,
+      "end": 327.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "Try the worksheet on our website, bbclearningenglish.com, to practise and to help you have your own easy English conversations.",
+      "zh": "试试我们网站 bbclearningenglish.com 上的学习资料，练习一下，帮助你进行自己的简单英语对话。",
+      "start": 327.77,
+      "end": 338.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll be back next week with another real conversation in easy English.",
+      "zh": "我们下周会带着另一场简单英语的真实对话回来。",
+      "start": 339.11,
+      "end": 343.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "But for now, it's goodbye.",
+      "zh": "但现在，要说再见了。",
+      "start": 343.65,
+      "end": 344.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 345.35,
+      "end": 345.81
+    }
+  ],
+  "duration": 351.87
+}

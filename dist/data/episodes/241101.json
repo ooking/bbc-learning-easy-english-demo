@@ -1,0 +1,464 @@
+{
+  "id": "241101",
+  "pid": "p0k1n480",
+  "title": "Real Easy English: Talking about music",
+  "date": "2024-11-01",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s3e4_music.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0k1n480",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/241101",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "stream",
+      "definition": "listen to music using the internet",
+      "zh": "在线播放；流媒体播放"
+    },
+    {
+      "term": "pop music",
+      "definition": "the music that most people listen to",
+      "zh": "流行音乐"
+    },
+    {
+      "term": "gig",
+      "definition": "a concert, where musicians perform live to an audience",
+      "zh": "现场演出；演唱会"
+    },
+    {
+      "term": "fan",
+      "definition": "someone who supports something, such as a person, band, genre or sport",
+      "zh": "粉丝；爱好者"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 10.8,
+      "end": 11.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Visit our website to read along with this episode, bbclearningenglish.com.",
+      "zh": "访问我们的网站，跟着这一集一起读：bbclearningenglish.com。",
+      "start": 12.0,
+      "end": 15.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are things with you today, Neil?",
+      "zh": "Neil，你今天怎么样？",
+      "start": 23.5,
+      "end": 25.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you, Beth.",
+      "zh": "我很好，谢谢你，Beth。",
+      "start": 25.82,
+      "end": 27.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 27.56,
+      "end": 28.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I'm good, thank you.",
+      "zh": "嗯，我挺好的，谢谢。",
+      "start": 28.7,
+      "end": 30.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "What topic are we talking about today, Neil?",
+      "zh": "Neil，我们今天聊什么话题？",
+      "start": 30.42,
+      "end": 33.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, today we're talking about music.",
+      "zh": "嗯，我们今天聊音乐。",
+      "start": 33.32,
+      "end": 36.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "We’ll talk about some of our favourite music and how we listen to it.",
+      "zh": "我们会聊聊我们喜欢的一些音乐，还有我们是怎么听音乐的。",
+      "start": 37.28,
+      "end": 41.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, very good.",
+      "zh": "好，很好。",
+      "start": 42.64,
+      "end": 43.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's start the conversation.",
+      "zh": "我们开始对话吧。",
+      "start": 43.42,
+      "end": 44.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil.",
+      "zh": "那么，Neil。",
+      "start": 46.56,
+      "end": 47.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "What kind of music do you like?",
+      "zh": "你喜欢什么样的音乐？",
+      "start": 47.24,
+      "end": 49.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I like listening to all kinds of different music, depending on how I'm feeling.",
+      "zh": "嗯，我喜欢听各种不同的音乐，要看我当时的心情。",
+      "start": 49.98,
+      "end": 56.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, that's similar to me.",
+      "zh": "好，我跟你差不多。",
+      "start": 59.22,
+      "end": 60.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I listen to a really wide variety of music, I think.",
+      "zh": "我觉得我听的音乐种类真的很广。",
+      "start": 61.12,
+      "end": 67.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "I actually really like musicals, but I also listen to music from many years ago from my dad's and even my grandparents' generation.",
+      "zh": "其实我特别喜欢音乐剧，但我也听很多年前的音乐，就是我爸爸那一代、甚至我祖父母那一代的音乐。",
+      "start": 68.16,
+      "end": 79.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm not such a big fan of new music.",
+      "zh": "我不太喜欢新音乐。",
+      "start": 81.09,
+      "end": 83.93
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you listen to new music?",
+      "zh": "你听新音乐吗？",
+      "start": 85.25,
+      "end": 87.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "I listen to some new music, yes.",
+      "zh": "是的，我听一些新音乐。",
+      "start": 87.57,
+      "end": 90.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "I listen to lots of old music as well.",
+      "zh": "我也听很多老音乐。",
+      "start": 90.99,
+      "end": 93.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I listen to music that's recommended to me by people who I like and also music suggested to me on streaming platforms.",
+      "zh": "我还会听我喜欢的人推荐给我的音乐，还有流媒体平台推荐给我的音乐。",
+      "start": 94.67,
+      "end": 106.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK I do the same, actually.",
+      "zh": "好，其实我也是这样。",
+      "start": 108.11,
+      "end": 109.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "Sometimes there's something I really like and then a new song comes on and I think I really like this because it already knows what I like.",
+      "zh": "有时候我特别喜欢某首歌，然后一首新歌响起来，我会想，我真的很喜欢这首，因为它已经知道我喜欢什么了。",
+      "start": 109.41,
+      "end": 117.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "How do you listen to music, then?",
+      "zh": "那你是怎么听音乐的呢？",
+      "start": 119.17,
+      "end": 121.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I like streaming apps to listen to music.",
+      "zh": "嗯，我喜欢用流媒体应用听音乐。",
+      "start": 121.59,
+      "end": 124.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "I also like records, but to be honest, they are a bit of a pain to listen to.",
+      "zh": "我也喜欢唱片，但说实话，听唱片有点麻烦。",
+      "start": 125.97,
+      "end": 135.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "When you can listen to any music in any order, that's more convenient.",
+      "zh": "当你可以按任意顺序听任何音乐时，那就方便多了。",
+      "start": 135.77,
+      "end": 141.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I guess with streaming music, it's so easy because whatever you want to listen to it can be right there at your fingertips.",
+      "zh": "对，我觉得流媒体音乐太方便了，因为你想听什么，它都能马上出现在你指尖。",
+      "start": 141.87,
+      "end": 150.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you ever listen to music on the radio?",
+      "zh": "你会用收音机听音乐吗？",
+      "start": 152.33,
+      "end": 154.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, so I have some radio stations and some presenters that I like and I trust their taste in music.",
+      "zh": "会，我有几个喜欢的电台和主持人，我信任他们的音乐品味。",
+      "start": 155.37,
+      "end": 162.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like what they play and what they recommend.",
+      "zh": "我喜欢他们播放的音乐，也喜欢他们推荐的音乐。",
+      "start": 163.19,
+      "end": 165.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 166.15,
+      "end": 166.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "I don't really listen to music on the radio.",
+      "zh": "我不太用收音机听音乐。",
+      "start": 167.93,
+      "end": 170.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "I listen to the radio to get news and that sort of thing instead.",
+      "zh": "我听收音机主要是为了获取新闻之类的信息。",
+      "start": 172.05,
+      "end": 176.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "But actually, quite a lot of the music I hear is because of going to gigs or going to the theatre.",
+      "zh": "但其实，我听到的很多音乐是因为我去看现场演出，或者去剧院。",
+      "start": 177.71,
+      "end": 184.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "Like I said I like musicals.",
+      "zh": "就像我说的，我喜欢音乐剧。",
+      "start": 184.69,
+      "end": 186.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I quite like listening to live music.",
+      "zh": "所以我挺喜欢听现场音乐的。",
+      "start": 186.73,
+      "end": 189.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you do that?",
+      "zh": "你也这样吗？",
+      "start": 189.91,
+      "end": 190.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I like going to gigs, that’s concerts.",
+      "zh": "嗯，我喜欢去看 gig，也就是演唱会。",
+      "start": 190.85,
+      "end": 194.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like seeing live music and I used to go to lots and lots of gigs.",
+      "zh": "我喜欢看现场音乐，以前我经常去看很多很多场演出。",
+      "start": 195.27,
+      "end": 201.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now I don't go so often, but I really enjoy it when I do.",
+      "zh": "现在我去得没那么频繁了，但每次去我都特别享受。",
+      "start": 201.61,
+      "end": 206.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, and is there any particular group or any kind of music that you're a really big fan of?",
+      "zh": "好，那有没有哪个乐队，或者哪种音乐，是你特别喜欢的？",
+      "start": 207.13,
+      "end": 213.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I'm a big fan of some of the great legendary musicians from the 60s and if they are still alive or on tour, I might go to see them, but I also really like new modern groups.",
+      "zh": "嗯，我特别喜欢 60 年代的一些伟大的传奇音乐人，如果他们还活着或者在巡演，我可能会去看他们，但我也特别喜欢新的现代乐队。",
+      "start": 214.03,
+      "end": 230.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Rock, pop, indie bands that are playing now in a small venue.",
+      "zh": "就是现在在小场馆里演出的摇滚、流行、独立乐队。",
+      "start": 230.39,
+      "end": 236.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "And Beth, you like live music too.",
+      "zh": "Beth，你也喜欢现场音乐。",
+      "start": 237.61,
+      "end": 240.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "What kind of things do you like to see?",
+      "zh": "你喜欢看什么样的演出？",
+      "start": 240.21,
+      "end": 242.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I think what I usually go and watch in terms of live music is musical theatre because of working in London, we’re by the West End.",
+      "zh": "嗯，我觉得我通常去看的现场音乐是音乐剧，因为我在伦敦工作，我们就在西区附近。",
+      "start": 243.07,
+      "end": 255.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I like to go to theatres and then there I hear lots of people singing and I'm definitely a big fan of that.",
+      "zh": "所以我喜欢去剧院，在那里我能听到很多人唱歌，我绝对是这方面的忠实粉丝。",
+      "start": 256.39,
+      "end": 263.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's recap the vocabulary we heard during the conversation.",
+      "zh": "我们来回顾一下对话中听到的词汇吧。",
+      "start": 269.05,
+      "end": 272.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had stream, listen to music using the internet.",
+      "zh": "我们学了 stream，用互联网听音乐。",
+      "start": 273.37,
+      "end": 277.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "And you can also stream videos.",
+      "zh": "你也可以在线看视频。",
+      "start": 277.57,
+      "end": 280.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had pop music, the music that most people listen to.",
+      "zh": "我们学了 pop music，就是大多数人听的音乐。",
+      "start": 280.71,
+      "end": 285.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "Gig, a concert where musicians perform live to an audience.",
+      "zh": "Gig，音乐人在观众面前现场表演的演唱会。",
+      "start": 285.31,
+      "end": 289.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "Fan, someone who supports a band, person, genre, sport.",
+      "zh": "Fan，支持某个乐队、某个人、某种类型或某项运动的人。",
+      "start": 290.73,
+      "end": 296.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, for example, I'm a fan of 60s music.",
+      "zh": "比如，我是 60 年代音乐的粉丝。",
+      "start": 296.83,
+      "end": 300.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of real easy English.",
+      "zh": "这一集 Real Easy English 就到这里。",
+      "start": 303.73,
+      "end": 307.47
+    },
+    {
+      "speaker": "Beth",
+      "en": "Find more programmes to help you with your English on our website: bbclearningenglish.com.",
+      "zh": "在我们的网站上找更多帮助你学英语的节目：bbclearningenglish.com。",
+      "start": 308.09,
+      "end": 311.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Next time, we'll talk about our home towns.",
+      "zh": "下次，我们会聊聊我们的家乡。",
+      "start": 314.15,
+      "end": 316.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye for now.",
+      "zh": "先说再见啦。",
+      "start": 317.35,
+      "end": 318.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 318.25,
+      "end": 318.43
+    }
+  ],
+  "duration": 330.96
+}

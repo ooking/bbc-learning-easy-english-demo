@@ -1,0 +1,543 @@
+{
+  "id": "241115",
+  "pid": "p0k4rjy7",
+  "title": "Real Easy English: Talking about technology",
+  "date": "2024-11-15",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s3e6_technology.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0k4rjy7",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/241115",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "technology",
+      "definition": "new scientific things that make life easier, such as smartphones and computers",
+      "zh": "科技"
+    },
+    {
+      "term": "tech-savvy",
+      "definition": "good at using new technology",
+      "zh": "精通科技的、很会用新科技的"
+    },
+    {
+      "term": "Grammar tip:",
+      "definition": "Use present simple to talk about habits and things you always do.",
+      "zh": "语法提示"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们会用简单的英语进行真实对话，帮助你学英语。",
+      "start": 3.7,
+      "end": 9.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.84,
+      "end": 10.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I’m Neil.",
+      "zh": "我是 Neil。",
+      "start": 10.48,
+      "end": 11.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Remember, you can read along with this podcast on our website: bbclearningenglish.com.",
+      "zh": "别忘了，你可以在我们的网站上边听边看文字稿：bbclearningenglish.com。",
+      "start": 11.52,
+      "end": 15.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hi, Neil.",
+      "zh": "嗨，Neil。",
+      "start": 23.3,
+      "end": 24.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 24.42,
+      "end": 25.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "Neil are you checking your phone?",
+      "zh": "Neil，你在看手机吗？",
+      "start": 26.54,
+      "end": 28.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "We're recording!",
+      "zh": "我们在录节目呢！",
+      "start": 29.26,
+      "end": 29.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sorry, Beth.",
+      "zh": "抱歉，Beth。",
+      "start": 30.88,
+      "end": 31.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I'm just looking at my phone.",
+      "zh": "是的，我就是在看一下手机。",
+      "start": 31.86,
+      "end": 33.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "I’m just checking the football scores.",
+      "zh": "我在看足球比分。",
+      "start": 34.2,
+      "end": 36.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Finished now.",
+      "zh": "现在看完了。",
+      "start": 36.08,
+      "end": 37.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, good.",
+      "zh": "好，那就好。",
+      "start": 37.56,
+      "end": 37.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, today we're talking all about technology.",
+      "zh": "嗯，今天我们要聊聊科技。",
+      "start": 38.02,
+      "end": 40.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, and technology is what we call new things that we use to make life easier like phones, computers and the internet.",
+      "zh": "是的，我们说的科技，就是那些让生活更方便的新东西，比如手机、电脑和互联网。",
+      "start": 41.88,
+      "end": 49.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "We’ll talk about new technology and how much we use it.",
+      "zh": "我们会聊聊新科技，以及我们用得有多频繁。",
+      "start": 50.24,
+      "end": 53.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 53.18,
+      "end": 53.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "Great.",
+      "zh": "太好了。",
+      "start": 53.88,
+      "end": 54.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, let's get started.",
+      "zh": "那我们开始吧。",
+      "start": 54.4,
+      "end": 55.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "Now, Neil, you just said, \"I'm checking my phone\".",
+      "zh": "Neil，你刚才说了一句 “I'm checking my phone”（我正在看手机）。",
+      "start": 56.26,
+      "end": 60.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "That is the present continuous and you said it because you were checking the scores or checking your phone right then.",
+      "zh": "这是现在进行时，你这么说，是因为你当时正在看比分，或者说正在看手机。",
+      "start": 60.16,
+      "end": 67.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "Right at that moment.",
+      "zh": "就是在那个当下。",
+      "start": 68.16,
+      "end": 69.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I have a question for you in the present simple, which is how often do you use technology?",
+      "zh": "不过我有个问题要用一般现在时来问你：你多久用一次科技产品？",
+      "start": 69.84,
+      "end": 75.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I use technology every day, many times every day.",
+      "zh": "我每天都用科技产品，一天要用很多次。",
+      "start": 76.6,
+      "end": 81.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "I check my phone a lot.",
+      "zh": "我经常看手机。",
+      "start": 81.52,
+      "end": 83.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "I use a Bluetooth speaker.",
+      "zh": "我会用蓝牙音箱。",
+      "start": 84.4,
+      "end": 88.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "I sometimes play games with my son on his video console.",
+      "zh": "我有时会和儿子在他的游戏机上一起玩游戏。",
+      "start": 89.96,
+      "end": 95.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 95.34,
+      "end": 96.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "So you use some technology.",
+      "zh": "这么说，你还是会用一些科技产品的。",
+      "start": 96.42,
+      "end": 98.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do, yes.",
+      "zh": "是的，没错。",
+      "start": 98.76,
+      "end": 99.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you, Beth?",
+      "zh": "你呢，Beth？",
+      "start": 100.06,
+      "end": 101.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "I read quite a lot on a tablet, so I do read some books, but I tend to use technology to read.",
+      "zh": "我经常在平板电脑上看书，我确实会读一些纸质书，但我更倾向于用科技产品来阅读。",
+      "start": 101.92,
+      "end": 109.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I have been learning Spanish, or I’m learning Spanish at the moment using an app on my phone.",
+      "zh": "而且我一直在学西班牙语，或者说，我现在正用手机上的一个应用学西班牙语。",
+      "start": 110.56,
+      "end": 117.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I'm using technology for that a little bit.",
+      "zh": "所以在这方面，我也会用一点科技产品。",
+      "start": 117.62,
+      "end": 120.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "And what's your favourite piece of technology that makes your life easy?",
+      "zh": "那你最喜欢的、能让生活更方便的科技产品是什么？",
+      "start": 121.78,
+      "end": 126.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I use a smoothie maker all the time.",
+      "zh": "嗯，我一直都在用榨汁机（思慕雪机）。",
+      "start": 127.42,
+      "end": 131.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, especially when I'm working from home, I chuck any old fruit and vegetables in there and make a smoothie.",
+      "zh": "尤其是居家办公的时候，我会随便把一些水果和蔬菜扔进去，做一杯思慕雪。",
+      "start": 131.42,
+      "end": 137.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 137.86,
+      "end": 138.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I've got a bread maker.",
+      "zh": "我有一台面包机。",
+      "start": 139.9,
+      "end": 141.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "Ooh, that's cool.",
+      "zh": "哇，那很酷啊。",
+      "start": 142.24,
+      "end": 142.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah and so I put all the ingredients together and in the morning we have lovely fresh bread.",
+      "zh": "是啊，我把所有配料放进去，到了早上，我们就能吃到香喷喷的新鲜面包了。",
+      "start": 142.84,
+      "end": 148.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "Nice.",
+      "zh": "真不错。",
+      "start": 148.62,
+      "end": 149.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "Would you say that you are tech-savvy?",
+      "zh": "你觉得自己算是个精通科技的人吗？",
+      "start": 149.6,
+      "end": 151.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "Are you good at using new technology?",
+      "zh": "你很会用新科技产品吗？",
+      "start": 152.72,
+      "end": 154.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, not at all!",
+      "zh": "不，一点儿也不！",
+      "start": 155.1,
+      "end": 156.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "Eventually I learn the technology, but I never really get excited about new technology until lots of other people are already using it.",
+      "zh": "我最后总能学会用那些科技产品，但在很多人都已经开始用之前，我从来不会对新科技特别兴奋。",
+      "start": 157.52,
+      "end": 166.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I feel the same.",
+      "zh": "是啊，我也有同感。",
+      "start": 167.04,
+      "end": 169.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "I only really feel comfortable using technology when I have practised and got used to it.",
+      "zh": "只有练习过、习惯了之后，我用起科技产品来才会真正觉得自在。",
+      "start": 169.5,
+      "end": 176.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 176.3,
+      "end": 176.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, is there any new piece of technology that you would like to get that you don't have at the moment?",
+      "zh": "那，Beth，有没有什么你现在还没有、但很想入手的新科技产品？",
+      "start": 177.32,
+      "end": 183.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I used to have a really good camera, but it's now about 10 years old.",
+      "zh": "嗯，我以前有一台很好的相机，但它现在已经有10年左右的历史了。",
+      "start": 183.88,
+      "end": 190.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, I think that technology has moved on quite a bit since then.",
+      "zh": "所以我觉得，从那以后科技已经进步了很多。",
+      "start": 191.28,
+      "end": 195.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, I'd quite like to get a really good new camera.",
+      "zh": "所以，我挺想买一台很好的新相机。",
+      "start": 196.18,
+      "end": 199.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "But the camera's on phones are quite good these days, but it's always nice to have something really good for when you go on holiday and that sort of thing.",
+      "zh": "虽然现在手机上的相机已经很不错了，但度假之类的时候，能有一台真正很好的相机，总是很棒的。",
+      "start": 199.38,
+      "end": 206.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap some of the language we heard during the conversation.",
+      "zh": "我们来回顾一下对话中听到的一些语言表达吧。",
+      "start": 213.76,
+      "end": 217.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had technology, new scientific things that make our life easier, such as smartphones and computers.",
+      "zh": "我们讲了 technology，也就是让生活更方便的新科技产品，比如智能手机和电脑。",
+      "start": 218.3,
+      "end": 225.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Tech-savvy, good at using technology.",
+      "zh": "tech-savvy，就是很会用科技产品。",
+      "start": 227.28,
+      "end": 228.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "We learned to use the present simple to talk about our technology habits, things we always do.",
+      "zh": "我们学会了用一般现在时来谈使用科技产品的习惯，也就是我们总是做的事。",
+      "start": 229.29,
+      "end": 236.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, I use my phone way too much.",
+      "zh": "比如：我用手机用得实在太多了。",
+      "start": 236.5,
+      "end": 240.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we learnt to use the present continuous to talk about things we are doing at this moment in time.",
+      "zh": "我们还学会了用现在进行时来谈此时此刻正在做的事。",
+      "start": 241.22,
+      "end": 246.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, Neil, you are still checking the football scores!",
+      "zh": "比如：Neil，你还在看足球比分呢！",
+      "start": 247.22,
+      "end": 250.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "I am.",
+      "zh": "是的。",
+      "start": 250.76,
+      "end": 251.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sorry, Beth.",
+      "zh": "抱歉，Beth。",
+      "start": 251.52,
+      "end": 252.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "But only because my home team is beating yours at football.",
+      "zh": "但那只是因为我支持的主队正在足球比赛中赢你的球队。",
+      "start": 252.16,
+      "end": 255.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, yeah, yeah.",
+      "zh": "好吧，好吧，好吧。",
+      "start": 255.84,
+      "end": 256.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "Whatever!",
+      "zh": "随便啦！",
+      "start": 256.88,
+      "end": 259.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode.",
+      "zh": "这一集就到这里。",
+      "start": 259.48,
+      "end": 261.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you want more easy English, try our video series, The London to Edinburgh Challenge.",
+      "zh": "如果你想学更多简单英语，可以看看我们的视频系列《The London to Edinburgh Challenge》。",
+      "start": 261.66,
+      "end": 266.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "All episodes are available now on our website: bbclearningenglish.com",
+      "zh": "所有剧集现在都可以在我们的网站上观看：bbclearningenglish.com",
+      "start": 267.26,
+      "end": 270.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next time on Real Easy English, we'll talk about our hobbies.",
+      "zh": "下一期 Real Easy English，我们会聊聊我们的爱好。",
+      "start": 272.84,
+      "end": 277.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye for now.",
+      "zh": "先说再见啦。",
+      "start": 277.48,
+      "end": 278.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bye!",
+      "zh": "再见！",
+      "start": 278.52,
+      "end": 278.92
+    }
+  ],
+  "duration": 287.46
+}

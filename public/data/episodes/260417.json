@@ -1,0 +1,618 @@
+{
+  "id": "260417",
+  "pid": "p0ndyxz5",
+  "title": "Real Easy English: Talking about work",
+  "date": "2026-04-17",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260417_REE_work_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0ndyxz5",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260417",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260417_REE_work_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260417_REE_work_transcript.pdf",
+  "vocab": [
+    {
+      "term": "stress",
+      "definition": "feeling of worry or tension, usually caused by a particular situation",
+      "zh": "压力"
+    },
+    {
+      "term": "calm",
+      "definition": "feeling of peace and relaxation, without strong emotions",
+      "zh": "冷静的；平静的"
+    },
+    {
+      "term": "nervous",
+      "definition": "worried, anxious",
+      "zh": "紧张不安的；担心的"
+    },
+    {
+      "term": "organised",
+      "definition": "well prepared or planned disorganised badly prepared or planned supportive helpful and encouraging to others",
+      "zh": "有条理的；安排得井井有条的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English, where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎收听《Real Easy English》。在这里，我们会用简单的英语进行真实对话，帮助你学英语。",
+      "start": 0.05,
+      "end": 7.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 8.09,
+      "end": 8.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 8.57,
+      "end": 9.35
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find a video version of this podcast on our website and test yourself with a worksheet on bbclearningenglish.com.",
+      "zh": "你可以在我们的网站上找到这档播客的视频版，还可以在 bbclearningenglish.com 上用练习题检验一下自己。",
+      "start": 10.15,
+      "end": 16.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello Becca.",
+      "zh": "你好，Becca。",
+      "start": 24.95,
+      "end": 25.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 25.89,
+      "end": 26.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm really well, thank you, Georgie.",
+      "zh": "我很好，谢谢你，Georgie。",
+      "start": 26.77,
+      "end": 28.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about yourself?",
+      "zh": "你呢？",
+      "start": 28.53,
+      "end": 29.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I'm good, thank you.",
+      "zh": "嗯，我挺好的，谢谢。",
+      "start": 29.81,
+      "end": 31.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are you having a busy week?",
+      "zh": "你这周忙吗？",
+      "start": 31.69,
+      "end": 32.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "It has been a little bit busy, but also quite fun.",
+      "zh": "有点忙，不过也挺有意思的。",
+      "start": 32.91,
+      "end": 36.95
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about yours?",
+      "zh": "你这周怎么样？",
+      "start": 37.17,
+      "end": 37.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Me too.",
+      "zh": "我也是。",
+      "start": 37.95,
+      "end": 38.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've had a busy week, but it's going well.",
+      "zh": "我这周很忙，不过一切都挺顺利的。",
+      "start": 38.67,
+      "end": 41.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And Becca, today we're talking about work.",
+      "zh": "Becca，我们今天聊的是工作。",
+      "start": 42.17,
+      "end": 44.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We're going to talk about what we're good at, at work, and also what we do when things go wrong.",
+      "zh": "我们会聊聊我们在工作中擅长什么，还有当事情出问题时我们会怎么做。",
+      "start": 44.47,
+      "end": 51.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ooh.",
+      "zh": "哦。",
+      "start": 51.79,
+      "end": 52.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 52.43,
+      "end": 53.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, what do you like about work?",
+      "zh": "那么，你喜欢工作的哪些方面呢？",
+      "start": 53.85,
+      "end": 56.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "I like that we have different tasks to do in the day, and some of them are creative, and then other tasks you really need to, kind of, put more thought and focus into.",
+      "zh": "我喜欢我们一天里有不同的任务要做，有些很有创意，而另一些任务则真的需要投入更多的思考和专注。",
+      "start": 56.19,
+      "end": 73.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Becca, do you ever find work stressful?",
+      "zh": "Becca，你有没有觉得工作有压力？",
+      "start": 73.67,
+      "end": 75.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "Of course.",
+      "zh": "当然有。",
+      "start": 76.53,
+      "end": 77.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "I think that you will find work stressful at some point during your job or your career.",
+      "zh": "我觉得在你的工作或职业生涯中的某个阶段，你总会觉得工作有压力。",
+      "start": 77.49,
+      "end": 87.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I think if I haven't planned things well – if I haven't done the preparation well – then I find things a bit stressful.",
+      "zh": "嗯，我觉得如果我没有把事情计划好——如果准备工作没做好——就会觉得有点压力。",
+      "start": 88.63,
+      "end": 100.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 100.87,
+      "end": 101.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about yourself?",
+      "zh": "你呢？",
+      "start": 101.33,
+      "end": 101.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, me too.",
+      "zh": "嗯，我也是。",
+      "start": 102.33,
+      "end": 102.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When we have lots of projects as well, I feel like when we have a lot of things going on, it can be stressful to, kind of, juggle different tasks.",
+      "zh": "当我们有很多项目的时候，我觉得手头事情一多，同时应付好几项任务就会很有压力。",
+      "start": 103.03,
+      "end": 113.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And when we need to publish a new podcast or a new video series, it can be... there can be a lot of pressure to get things done.",
+      "zh": "而且当我们需要发布一期新播客或一个新视频系列时，就会……把事情做完的压力会很大。",
+      "start": 113.75,
+      "end": 122.63
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, would you say that you're someone who gets stressed easily at work?",
+      "zh": "那你觉得自己是那种在工作中容易感到有压力的人吗？",
+      "start": 123.31,
+      "end": 128.59
+    },
+    {
+      "speaker": "Becca",
+      "en": "Because you seem to be quite calm all the time.",
+      "zh": "因为你看起来一直都挺冷静的。",
+      "start": 128.59,
+      "end": 131.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 133.07,
+      "end": 133.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, I don't actually get too stressed very often.",
+      "zh": "不，其实我并不经常感到压力很大。",
+      "start": 133.33,
+      "end": 136.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Even when there's a bit of pressure at work, I tend to stay quite calm.",
+      "zh": "即使工作中有点压力，我也往往能保持相当冷静。",
+      "start": 136.87,
+      "end": 142.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I always just think, there's no point in worrying.",
+      "zh": "我总是想，担心也没用。",
+      "start": 142.59,
+      "end": 145.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Worrying doesn't actually fix the issues.",
+      "zh": "担心并不能真正解决问题。",
+      "start": 146.13,
+      "end": 148.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And you can only do what you can do.",
+      "zh": "而且你只能做你力所能及的事。",
+      "start": 149.57,
+      "end": 152.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, yeah, I tend to stay quite relaxed.",
+      "zh": "所以，嗯，我往往能保持比较放松的状态。",
+      "start": 153.81,
+      "end": 155.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 155.71,
+      "end": 156.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you get quite stressed or...",
+      "zh": "你会觉得压力很大吗，还是……",
+      "start": 156.79,
+      "end": 159.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, as I previously mentioned, I think if... I'm usually quite an organised person but, you know, there are some times where I feel a bit disorganised.",
+      "zh": "嗯，就像我刚才说的，我觉得如果……我通常是个很有条理的人，但你知道，有时候我也会觉得有点乱糟糟的、没条理。",
+      "start": 159.41,
+      "end": 169.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "And if I don't prepare, I find myself in stressful situations and I might start feeling a bit nervous, especially as time gets closer to completing something.",
+      "zh": "如果我没有提前准备，就会陷入有压力的局面，可能会开始感到有点紧张，尤其是在离完成某件事的时间越来越近的时候。",
+      "start": 170.73,
+      "end": 184.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "I really don't like having things late.",
+      "zh": "我真的很不喜欢事情拖延、迟交。",
+      "start": 184.71,
+      "end": 188.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 189.31,
+      "end": 189.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "Not just in work, but in my general life.",
+      "zh": "不只是在工作中，在我的日常生活中也是这样。",
+      "start": 189.57,
+      "end": 192.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, you get nervous if you're not feeling organised.",
+      "zh": "所以，如果你觉得自己没有条理，就会感到紧张。",
+      "start": 192.59,
+      "end": 195.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But are you good at being organised?",
+      "zh": "但你擅长把事情安排得井井有条吗？",
+      "start": 196.01,
+      "end": 197.97
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes.",
+      "zh": "擅长。",
+      "start": 199.23,
+      "end": 199.79
+    },
+    {
+      "speaker": "Becca",
+      "en": "If I write things down, then I tend to stay organised.",
+      "zh": "如果我把事情写下来，往往就能保持有条理。",
+      "start": 199.97,
+      "end": 204.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's likely that I won't feel very stressed.",
+      "zh": "这样我就不太会感到压力很大。",
+      "start": 205.57,
+      "end": 208.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "I can start to relax a bit when I know that, you know, I've ticked things off my list.",
+      "zh": "当我知道自己已经把清单上的事情一项项划掉时，我就能稍微放松一点了。",
+      "start": 208.95,
+      "end": 213.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "Do you write to-do lists?",
+      "zh": "你会写待办清单吗？",
+      "start": 213.45,
+      "end": 215.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I do.",
+      "zh": "会。",
+      "start": 215.99,
+      "end": 216.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I do write to-do lists.",
+      "zh": "我会写待办清单。",
+      "start": 216.49,
+      "end": 217.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that can be really helpful to, kind of, keep calm because you have your whole plan on a page that you can see.",
+      "zh": "这对保持冷静真的很有帮助，因为你能在一页纸上看到自己的全部计划。",
+      "start": 217.69,
+      "end": 225.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And you can, kind of, know where you are in your week, which is really helpful.",
+      "zh": "而且你能知道自己这一周进行到哪一步了，这真的很有帮助。",
+      "start": 225.75,
+      "end": 229.77
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 229.77,
+      "end": 231.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What happens when things go wrong at work?",
+      "zh": "工作中出问题时会发生什么呢？",
+      "start": 231.31,
+      "end": 234.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What... how do you, kind of... how do you deal with these situations?",
+      "zh": "你……你会怎么……你会怎么处理这些情况？",
+      "start": 234.87,
+      "end": 238.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, I've only been here for a little while in comparison to yourself and the rest of the team.",
+      "zh": "嗯，和你还有团队其他人相比，我来这里的时间还不长。",
+      "start": 238.25,
+      "end": 246.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I feel really thankful that you're all very supportive.",
+      "zh": "我真的很感激，你们都很乐于支持我。",
+      "start": 247.27,
+      "end": 252.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, if I do have something that I haven't quite finished, or I'm not really sure what I'm doing with it, or it just goes completely wrong, then I feel that I can come to yourself or any of the team to ask for a little bit of help or guidance.",
+      "zh": "所以，如果我有件事没完全做完，或者不太确定该怎么做，又或者事情完全搞砸了，我觉得我可以来找你，或者找团队里的任何人，请他们帮帮忙、给点指导。",
+      "start": 252.65,
+      "end": 270.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, that's good!",
+      "zh": "哦，那太好了！",
+      "start": 270.55,
+      "end": 271.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't think anything's gone completely wrong since you've been here.",
+      "zh": "我觉得自从你来之后，还没有什么事情完全搞砸过。",
+      "start": 271.71,
+      "end": 275.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "Not yet... Audio listeners – fingers crossed!",
+      "zh": "还没有……听音频的朋友们——祈祷好运吧！",
+      "start": 275.43,
+      "end": 279.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Fingers crossed!",
+      "zh": "祈祷好运！",
+      "start": 279.09,
+      "end": 287.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 287.09,
+      "end": 288.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the language we heard during the conversation, starting with stress.",
+      "zh": "让我们来回顾一下对话中听到的语言，先从 stress 说起。",
+      "start": 288.81,
+      "end": 293.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Now, stress is a feeling of worry, usually caused by a particular situation.",
+      "zh": "stress 是一种担忧的感觉，通常是由某种特定的情况引起的，也就是压力。",
+      "start": 294.13,
+      "end": 299.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And you can describe a person as being stressed, and that is the feeling of having stress.",
+      "zh": "你可以用 stressed 来形容一个人，那就是感受到压力的状态。",
+      "start": 299.33,
+      "end": 305.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we can also say stressful, which describes the situation.",
+      "zh": "我们还可以说 stressful，它形容的是那种情况，也就是有压力的、令人紧张的。",
+      "start": 305.97,
+      "end": 310.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "We also had calm, and that's when you don't feel stressed or worried about something.",
+      "zh": "我们还学了 calm，就是你对某件事不感到有压力或担忧的状态，也就是冷静、平静。",
+      "start": 311.53,
+      "end": 316.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, Georgie is always very calm at work.",
+      "zh": "比如，Georgie 在工作中总是非常冷静。",
+      "start": 316.91,
+      "end": 320.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard nervous, which describes someone who worries a lot.",
+      "zh": "我们还听到了 nervous，它形容的是很爱担心的人，也就是紧张不安的。",
+      "start": 321.49,
+      "end": 325.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "We had organised – someone who is organised plans very well and prepares very well.",
+      "zh": "我们学了 organised——有条理的人计划得很好，准备得也很充分。",
+      "start": 325.33,
+      "end": 332.01
+    },
+    {
+      "speaker": "Becca",
+      "en": "The opposite of organised is disorganised.",
+      "zh": "organised 的反义词是 disorganised，也就是没条理的。",
+      "start": 332.45,
+      "end": 334.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we heard supportive, and if someone is supportive, they help other people.",
+      "zh": "我们还听到了 supportive，如果一个人很 supportive，意思就是他们会帮助别人，也就是乐于支持他人的。",
+      "start": 336.41,
+      "end": 341.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期《Real Easy English》的全部内容了。",
+      "start": 342.77,
+      "end": 345.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "We'll be back next week with another easy English conversation.",
+      "zh": "下周我们会带着另一场简单英语对话回来。",
+      "start": 345.65,
+      "end": 348.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And if you want more easy English, head to our website to try some of our other easy series – for example, the London Letter Challenge.",
+      "zh": "如果你想学更多简单英语，可以去我们的网站试试其他简单英语系列——比如《London Letter Challenge》。",
+      "start": 349.39,
+      "end": 356.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to our website, bbclearningenglish.com.",
+      "zh": "请访问我们的网站 bbclearningenglish.com。",
+      "start": 357.21,
+      "end": 357.97
+    },
+    {
+      "speaker": "Becca",
+      "en": "Goodbye for now!",
+      "zh": "先说再见啦！",
+      "start": 360.43,
+      "end": 361.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 361.19,
+      "end": 361.51
+    }
+  ],
+  "duration": 367.56
+}

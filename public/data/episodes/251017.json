@@ -1,0 +1,455 @@
+{
+  "id": "251017",
+  "pid": "p0m932y0",
+  "title": "Real Easy English: Talking about relaxing",
+  "date": "2025-10-17",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_relaxing_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0m932y0",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/251017",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_relaxing_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_relaxing_transcript.pdf",
+  "vocab": [
+    {
+      "term": "relax",
+      "definition": "do less activity so that you are calm and happy",
+      "zh": "放松"
+    },
+    {
+      "term": "relaxing",
+      "definition": "giving a feeling of calmness and happiness",
+      "zh": "令人放松的"
+    },
+    {
+      "term": "switch off",
+      "definition": "stop thinking about stressful things",
+      "zh": "放空/不再想烦心事"
+    },
+    {
+      "term": "rest",
+      "definition": "stop doing activities",
+      "zh": "休息"
+    },
+    {
+      "term": "take your mind off",
+      "definition": "stop thinking about one thing and start thinking about another",
+      "zh": "让你忘掉某事/转移注意力"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 4.18,
+      "end": 9.86
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.3,
+      "end": 10.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 11.08,
+      "end": 11.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget – you can watch a video version of this podcast and read the subtitles to help you understand on our website at bbclearningenglish.com.",
+      "zh": "别忘了——你可以在我们的网站 bbclearningenglish.com 上看这个播客的视频版，读字幕帮助理解。",
+      "start": 11.96,
+      "end": 19.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hi, Neil.",
+      "zh": "嗨，Neil。",
+      "start": 27.02,
+      "end": 27.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 27.98,
+      "end": 28.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, Beth.",
+      "zh": "我很好，Beth。",
+      "start": 28.76,
+      "end": 29.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 29.88,
+      "end": 30.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm good.",
+      "zh": "我挺好的。",
+      "start": 30.5,
+      "end": 31.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm feeling relaxed.",
+      "zh": "我感觉很放松。",
+      "start": 31.26,
+      "end": 32.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "Are you?",
+      "zh": "你呢？",
+      "start": 32.8,
+      "end": 33.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "I am feeling relaxed.",
+      "zh": "我也感觉很放松。",
+      "start": 33.42,
+      "end": 34.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, that's good, because today we are talking about relaxing.",
+      "zh": "太好了，因为今天我们来聊放松。",
+      "start": 34.6,
+      "end": 38.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you relax, then you do less activity and you are calm and happy.",
+      "zh": "如果你放松，你的活动就会减少，你会感到平静和快乐。",
+      "start": 39.48,
+      "end": 44.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sounds great!",
+      "zh": "听起来很棒！",
+      "start": 44.86,
+      "end": 45.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Shall we start?",
+      "zh": "我们开始吧？",
+      "start": 45.62,
+      "end": 46.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think we should.",
+      "zh": "我觉得应该开始。",
+      "start": 46.54,
+      "end": 47.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, what sort of things do you find relaxing?",
+      "zh": "那么 Neil，你觉得什么事能让你放松？",
+      "start": 48.96,
+      "end": 51.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I find doing something really different to the thing I was doing before, like work, relaxing.",
+      "zh": "我觉得做一些和之前做的事情（比如工作）完全不同的事，能让我放松。",
+      "start": 53.08,
+      "end": 61.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, if I have been working, sometimes I like to cook to relax, or maybe play my guitar, or even go for a run – do some exercise.",
+      "zh": "所以，如果我一直在工作，有时我喜欢做饭来放松，或者弹弹吉他，甚至去跑步——做点运动。",
+      "start": 61.2,
+      "end": 74.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "I find that relaxing.",
+      "zh": "我觉得那很放松。",
+      "start": 75.12,
+      "end": 76.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hmm.",
+      "zh": "嗯。",
+      "start": 77.32,
+      "end": 77.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I also think that cooking can be relaxing but, to be honest, I only really relax in the kitchen if I also have some music on, or a podcast.",
+      "zh": "对，我也觉得做饭可以很放松，但老实说，只有同时放着音乐或播客时，我在厨房里才真正放松。",
+      "start": 77.32,
+      "end": 90.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "And if I'm in the kitchen on my own, then I can just do whatever I want to.",
+      "zh": "如果我一个人在厨房，我就可以想做什么就做什么。",
+      "start": 90.22,
+      "end": 95.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, it sounds like listening to music in the kitchen helps you switch off.",
+      "zh": "那么 Beth，听起来在厨房听音乐能帮你 switch off（放空）。",
+      "start": 96.48,
+      "end": 102.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, switch off means stop thinking about the thing you were doing before that maybe causes you stress.",
+      "zh": "Switch off 的意思是停止想之前在做的、可能让你有压力的事情。",
+      "start": 103.28,
+      "end": 110.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, if you switch off, you definitely relax.",
+      "zh": "对，如果你放空了，你肯定会放松。",
+      "start": 111.16,
+      "end": 113.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I do find music, listening to music, relaxing.",
+      "zh": "我确实觉得音乐、听音乐很放松。",
+      "start": 114.58,
+      "end": 120.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "It definitely helps me switch off because whatever I'm doing, whether it's cooking or even something boring, like doing the washing up or folding laundry, if I have music on, then I just focus on the music, maybe sing along or just listening, and that really takes my mind off everything else.",
+      "zh": "它确实能帮我放空，因为不管我在做什么，是做饭，还是无聊的事，比如洗碗或叠衣服，如果放着音乐，我就会专注于音乐，可能跟着唱，或者只是听着，那真的能让我忘掉其他一切。",
+      "start": 120.54,
+      "end": 143.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "What do you do to rest?",
+      "zh": "你做什么来休息？",
+      "start": 144.42,
+      "end": 146.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Rest means, kind of, do nothing in order to recover from being busy.",
+      "zh": "Rest 的意思是，什么都不做，以便从忙碌中恢复过来。",
+      "start": 147.14,
+      "end": 154.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "To rest, I really enjoy having a bath and reading a book in the bath.",
+      "zh": "休息的时候，我很喜欢泡澡，在浴缸里看书。",
+      "start": 155.24,
+      "end": 161.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "That really helps me to relax and rest.",
+      "zh": "那真的能帮我放松和休息。",
+      "start": 161.2,
+      "end": 164.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 164.8,
+      "end": 165.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm not very good at resting.",
+      "zh": "我不太擅长休息。",
+      "start": 166.8,
+      "end": 168.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 168.66,
+      "end": 169.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because I think I get bored and sad.",
+      "zh": "因为我觉得我会无聊、难过。",
+      "start": 169.66,
+      "end": 173.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, for me to relax, it's better to do something active.",
+      "zh": "所以对我来说，放松的话，做点活跃的事更好。",
+      "start": 174.56,
+      "end": 178.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 178.38,
+      "end": 178.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then I feel more relaxed and like I've had a rest.",
+      "zh": "然后我会感觉更放松，就像休息过了一样。",
+      "start": 178.38,
+      "end": 183.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, sometimes I feel guilty when I rest because I think: Oh, I shouldn't be doing this – I need to do this, this and this.",
+      "zh": "对，有时我休息时会感到内疚，因为我想：哦，我不应该做这个——我需要做这个、这个和这个。",
+      "start": 183.68,
+      "end": 192.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I find it a bit hard, but I think relaxing and taking a break is very important because we need it to make ourselves feel better generally, don't we?",
+      "zh": "我觉得这有点难，但我觉得放松和休息一下非常重要，因为我们需要它来让自己整体感觉更好，对吧？",
+      "start": 192.98,
+      "end": 205.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Absolutely.",
+      "zh": "绝对是。",
+      "start": 205.8,
+      "end": 205.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 205.98,
+      "end": 213.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's recap the language we used during the conversation, starting with relax.",
+      "zh": "我们来回顾一下对话中用到的语言，先从 relax 开始。",
+      "start": 213.64,
+      "end": 219.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you relax, you do less activity, and you are calm and happy.",
+      "zh": "如果你 relax，你的活动就会减少，你会感到平静和快乐。",
+      "start": 220.1,
+      "end": 225.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we can also describe an activity as relaxing, and that means it makes you feel calm and happy.",
+      "zh": "我们也可以用 relaxing 来形容一项活动，意思是它让你感到平静和快乐。",
+      "start": 225.26,
+      "end": 232.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard switch off, which means to stop thinking about stressful things.",
+      "zh": "我们还听到了 switch off，意思是停止想有压力的事情。",
+      "start": 233.36,
+      "end": 240.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "We also heard rest, which means stop doing things so that you can relax.",
+      "zh": "我们还听到了 rest，意思是停下手头的事，这样你就能放松。",
+      "start": 240.66,
+      "end": 245.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, when I want to rest, I have a bath and read a book.",
+      "zh": "比如，当我想休息时，我会泡澡看书。",
+      "start": 246.14,
+      "end": 250.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we heard take your mind off something, which means stop thinking about one thing and start thinking about another.",
+      "zh": "我们还听到了 take your mind off something，意思是停止想一件事，开始想另一件事。",
+      "start": 250.44,
+      "end": 257.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, I like to watch football.",
+      "zh": "比如，我喜欢看足球。",
+      "start": 257.6,
+      "end": 260.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "It takes my mind off the stressful day at work.",
+      "zh": "它能让我忘掉工作中有压力的一天。",
+      "start": 260.4,
+      "end": 263.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一期 Real Easy English 就到这里。",
+      "start": 264.44,
+      "end": 267.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "Why not test what you've learnt with the worksheet over on our website, bbclearningenglish.com?",
+      "zh": "为什么不用我们网站 bbclearningenglish.com 上的练习题检验一下你学到的内容呢？",
+      "start": 268.3,
+      "end": 272.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll be back next week with another real conversation in easy English.",
+      "zh": "下周我们会带着另一段简单英语的真实对话回来。",
+      "start": 275.14,
+      "end": 279.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye for now.",
+      "zh": "暂时再见。",
+      "start": 279.24,
+      "end": 279.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 279.9,
+      "end": 280.12
+    }
+  ],
+  "duration": 286.38
+}

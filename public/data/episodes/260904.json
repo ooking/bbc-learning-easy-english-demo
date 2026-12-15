@@ -1,0 +1,707 @@
+{
+  "id": "260904",
+  "pid": "p0p7yhvn",
+  "title": "Real Easy English: Talking about complaining",
+  "date": "2026-09-04",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260904_REE_complaining_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0p7yhvn",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260904",
+  "worksheet": null,
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260904_REE_complaining_transcript.pdf",
+  "vocab": [
+    {
+      "term": "complain",
+      "definition": "say or write that something is wrong or not good enough",
+      "zh": "抱怨；投诉"
+    },
+    {
+      "term": "complaint",
+      "definition": "written or spoken words about something being wrong or unsatisfactory",
+      "zh": "投诉；抱怨"
+    },
+    {
+      "term": "discount",
+      "definition": "money taken off the full price of something",
+      "zh": "折扣"
+    },
+    {
+      "term": "entitled",
+      "definition": "feeling allowed or permitted to do something",
+      "zh": "有权得到的；有资格的"
+    },
+    {
+      "term": "reviews",
+      "definition": "written posts or articles about what someone thinks about a place, event or item",
+      "zh": "评价；评论"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hi Neil.",
+      "zh": "嗨，Neil。",
+      "start": 20.0,
+      "end": 20.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you doing?",
+      "zh": "你怎么样？",
+      "start": 20.66,
+      "end": 21.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you Georgie.",
+      "zh": "我很好，谢谢你，Georgie。",
+      "start": 21.42,
+      "end": 22.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 23.02,
+      "end": 23.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well too.",
+      "zh": "我也很好。",
+      "start": 23.82,
+      "end": 25.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, in this episode of Real Easy English we're talking about complaining – that is when you say something is wrong, or you have a problem and you want to tell someone about it.",
+      "zh": "Neil，在这一期 Real Easy English 里，我们要聊 complaining（抱怨/投诉）——就是当你说某件事不对，或者你遇到了问题、想告诉别人时。",
+      "start": 25.78,
+      "end": 38.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 38.22,
+      "end": 38.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "And people should remember that they can get a free worksheet for this podcast at bbclearningenglish.com.",
+      "zh": "大家应该记得，他们可以在 bbclearningenglish.com 拿到这期播客的免费练习题。",
+      "start": 38.22,
+      "end": 38.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I know that you have a recent experience with this, don't you?",
+      "zh": "我知道你最近有过这样的经历，对吧？",
+      "start": 38.56,
+      "end": 42.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ah yes.",
+      "zh": "啊，对。",
+      "start": 43.06,
+      "end": 43.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I booked somewhere to stay on a trip and the reviews were all really good.",
+      "zh": "对，我订了一次旅行要住的地方，当时评价都特别好。",
+      "start": 43.82,
+      "end": 50.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then when I checked again, the reviews were all really bad.",
+      "zh": "然后等我再查看时，评价全都变得特别差。",
+      "start": 50.16,
+      "end": 53.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no!",
+      "zh": "哦不！",
+      "start": 53.82,
+      "end": 54.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What were they about?",
+      "zh": "评价都说了些什么？",
+      "start": 54.78,
+      "end": 55.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "They said the place was dirty and things were broken.",
+      "zh": "他们说那个地方很脏，还有东西坏了。",
+      "start": 56.0,
+      "end": 58.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no.",
+      "zh": "哦不。",
+      "start": 58.94,
+      "end": 59.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What did you do?",
+      "zh": "你做了什么？",
+      "start": 61.08,
+      "end": 62.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you been yet?",
+      "zh": "你已经去了吗？",
+      "start": 62.34,
+      "end": 63.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Not yet.",
+      "zh": "还没去。",
+      "start": 63.36,
+      "end": 63.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 64.82,
+      "end": 65.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, what did you do?",
+      "zh": "那么，你做了什么？",
+      "start": 65.54,
+      "end": 66.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "I wrote to them.",
+      "zh": "我给他们写了信。",
+      "start": 67.12,
+      "end": 68.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "I sent them an email to say I was worried.",
+      "zh": "我给他们发了一封邮件，说我很担心。",
+      "start": 68.52,
+      "end": 71.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I asked them to assure me that the place would be clean and working properly.",
+      "zh": "我请他们向我保证，那个地方会干净、设施能正常使用。",
+      "start": 72.46,
+      "end": 79.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 79.84,
+      "end": 80.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And did you get a response?",
+      "zh": "你收到回复了吗？",
+      "start": 80.78,
+      "end": 82.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "I did, but I really hated the whole process.",
+      "zh": "收到了，但我真的很讨厌整个过程。",
+      "start": 82.7,
+      "end": 86.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no!",
+      "zh": "哦不！",
+      "start": 86.78,
+      "end": 87.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 87.68,
+      "end": 88.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because I don't like complaining.",
+      "zh": "因为我不喜欢投诉。",
+      "start": 88.58,
+      "end": 90.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, neither do I.",
+      "zh": "我也不喜欢。",
+      "start": 90.48,
+      "end": 92.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm not very good at it.",
+      "zh": "我不太擅长这个。",
+      "start": 92.12,
+      "end": 93.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't like to make people feel bad.",
+      "zh": "我不喜欢让别人难受。",
+      "start": 93.46,
+      "end": 95.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Even if there is a problem, and I've paid for something and it should be a certain way, but it's not and I'm entitled to complain, I still don't like it.",
+      "zh": "即使有问题，而且我已经为某样东西付了钱，它本应该是某种样子，但它不是，我也有权投诉，我还是不喜欢。",
+      "start": 95.52,
+      "end": 108.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I just feel... yeah, I feel embarrassed about it.",
+      "zh": "我只是觉得……对，我对此感到尴尬。",
+      "start": 108.04,
+      "end": 111.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, it's not an easy thing to do, I think.",
+      "zh": "对，我想这不是一件容易的事。",
+      "start": 111.68,
+      "end": 115.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think I'm getting better with age.",
+      "zh": "我想随着年龄增长，我在变好。",
+      "start": 115.04,
+      "end": 117.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think I'm getting braver.",
+      "zh": "我想我变得更勇敢了。",
+      "start": 118.1,
+      "end": 119.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I had an experience a couple of weeks ago.",
+      "zh": "几周前我有过一次经历。",
+      "start": 119.76,
+      "end": 123.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Because I am subscribed to a food delivery service, I get a box of food every week, and the last two weeks the delivery has been very late and I'm not happy about it.",
+      "zh": "因为我订阅了一项食品配送服务，我每周会收到一箱食物，而最近两周配送都非常晚，我对此很不高兴。",
+      "start": 123.22,
+      "end": 138.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And so, I found the courage – found the bravery to call up the customer service and complain.",
+      "zh": "于是，我鼓起勇气——找到了勇气，打电话给客服投诉。",
+      "start": 138.76,
+      "end": 147.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I was very strong.",
+      "zh": "我当时非常强硬。",
+      "start": 147.46,
+      "end": 149.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I asked for money – a discount on the next order.",
+      "zh": "我要求退钱——给下一单打个折。",
+      "start": 149.76,
+      "end": 153.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Wow, that sounds very well done.",
+      "zh": "哇，听起来做得非常好。",
+      "start": 154.9,
+      "end": 157.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think when you do complain, sometimes you feel bad about it.",
+      "zh": "我想，当你投诉时，有时你会对此感到难受。",
+      "start": 157.52,
+      "end": 164.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "But if it works out well, like with you and hopefully with my accommodation...",
+      "zh": "但如果结果很好，就像你这样，希望我的住宿也是这样……",
+      "start": 164.38,
+      "end": 170.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 171.58,
+      "end": 171.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "afterwards you feel really good.",
+      "zh": "事后你会感觉非常好。",
+      "start": 171.6,
+      "end": 173.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 173.98,
+      "end": 174.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because you did what was right.",
+      "zh": "因为你做了正确的事。",
+      "start": 173.98,
+      "end": 177.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 177.46,
+      "end": 178.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you've paid for something, I think you can expect it to be what you paid for.",
+      "zh": "如果你为某样东西付了钱，我想你可以期待它就是你付钱买的样子。",
+      "start": 178.08,
+      "end": 183.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, if it isn't, I think you're allowed to... you're allowed to complain.",
+      "zh": "所以，如果它不是，我想你是被允许的……你被允许投诉。",
+      "start": 183.38,
+      "end": 187.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But there is a nice way to do it, isn't there?",
+      "zh": "但有一种友善的方式来做这件事，对吧？",
+      "start": 187.48,
+      "end": 189.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "There is, yeah.",
+      "zh": "有，对。",
+      "start": 190.26,
+      "end": 191.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "Be polite.",
+      "zh": "要礼貌。",
+      "start": 191.12,
+      "end": 191.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't be personal.",
+      "zh": "不要针对个人。",
+      "start": 191.88,
+      "end": 193.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's not often... The person you are complaining to is often not the person responsible for the mistake or whatever.",
+      "zh": "通常不是……你投诉的那个人，往往不是对错误或其他事情负责的人。",
+      "start": 194.14,
+      "end": 202.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 203.16,
+      "end": 203.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I think if you are respectful and polite but you know what you want.",
+      "zh": "所以我想，如果你既尊重人又礼貌，同时清楚自己想要什么，那就好。",
+      "start": 203.16,
+      "end": 208.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, you and I find complaining quite stressful so we don't do it very often.",
+      "zh": "所以 Neil，你和我都觉得投诉压力挺大的，所以我们不常投诉。",
+      "start": 208.82,
+      "end": 215.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But do you know anyone that complains all the time?",
+      "zh": "但你认识那种总是抱怨的人吗？",
+      "start": 215.46,
+      "end": 218.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh yeah.",
+      "zh": "哦，认识。",
+      "start": 219.14,
+      "end": 219.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Some people seem to love complaining and they complain about things that I would not complain about.",
+      "zh": "有些人似乎热爱抱怨，他们会抱怨那些我不会抱怨的事情。",
+      "start": 220.6,
+      "end": 227.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I've been in restaurants with groups of people where there's been someone that has complained about something that is really embarrassing, and you just think this is not a real, big issue.",
+      "zh": "对，我和一群人一起去餐厅时，其中有人抱怨了一件真的很尴尬的事情，你就会想，这根本不是什么真正的大问题。",
+      "start": 228.08,
+      "end": 239.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Has that ever happened to you?",
+      "zh": "你遇到过这种事吗？",
+      "start": 239.92,
+      "end": 241.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, the same thing.",
+      "zh": "对，一样的事。",
+      "start": 242.4,
+      "end": 243.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've been having a meal with some friends and one of the people I was with – he used to be a waiter, and he had a very clear idea about how waiters should behave.",
+      "zh": "我和几个朋友一起吃饭，其中一个人——他以前当过服务员，他对服务员应该如何表现有非常明确的看法。",
+      "start": 243.78,
+      "end": 256.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "And he didn't like something and he complained about it, and nobody else really understood what he was talking about or why he was complaining.",
+      "zh": "他不喜欢某样东西，就投诉了，而其他人都不太明白他在说什么，或者他为什么要投诉。",
+      "start": 256.34,
+      "end": 265.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it was embarrassing.",
+      "zh": "那真的很尴尬。",
+      "start": 265.78,
+      "end": 267.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Did he complain to the waiter?",
+      "zh": "他是向服务员投诉的吗？",
+      "start": 267.34,
+      "end": 269.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, but so everyone could hear.",
+      "zh": "对，但声音大到所有人都能听到。",
+      "start": 269.3,
+      "end": 271.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no.",
+      "zh": "哦不。",
+      "start": 271.48,
+      "end": 272.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And how did the waiter respond?",
+      "zh": "服务员是怎么回应的？",
+      "start": 272.34,
+      "end": 274.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't think he liked it very much.",
+      "zh": "我想他不太喜欢那样。",
+      "start": 275.7,
+      "end": 277.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, I used to work in restaurants.",
+      "zh": "嗯，我以前在餐厅工作过。",
+      "start": 277.78,
+      "end": 280.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've also worked in customer service, but in restaurants, if people have a reason to complain, of course I'm going to try to fix it.",
+      "zh": "我也在客服部门工作过，但在餐厅里，如果人们有理由投诉，我当然会试着解决。",
+      "start": 281.0,
+      "end": 290.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But it also depends how they say it.",
+      "zh": "但这也取决于他们怎么说。",
+      "start": 291.18,
+      "end": 294.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If they're very rude, as a waitress you don't really want to help them.",
+      "zh": "如果他们非常粗鲁，作为服务员，你就不太想帮他们。",
+      "start": 295.28,
+      "end": 301.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But if they're polite and they have a reason to complain, of course I'll try to fix their problems.",
+      "zh": "但如果他们很礼貌，而且有理由投诉，我当然会试着解决他们的问题。",
+      "start": 301.84,
+      "end": 307.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 307.6,
+      "end": 315.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, it's time to recap the vocabulary we used in this conversation.",
+      "zh": "Neil，该回顾一下我们在这次对话中用到的词汇了。",
+      "start": 315.4,
+      "end": 319.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We used the verb complain, which is when you say something is wrong or not good enough.",
+      "zh": "我们用了动词 complain（投诉/抱怨），就是当你说某件事不对或不够好时。",
+      "start": 319.08,
+      "end": 324.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we also heard the noun complaint.",
+      "zh": "我们还听到了名词 complaint（投诉）。",
+      "start": 324.94,
+      "end": 327.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "We did.",
+      "zh": "对。",
+      "start": 327.3,
+      "end": 328.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you make a complaint, don't you?",
+      "zh": "你 make a complaint（提出投诉），对吧？",
+      "start": 328.16,
+      "end": 330.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 330.5,
+      "end": 330.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard discount, which is when you don't pay the full price of something.",
+      "zh": "我们还听到了 discount（折扣），就是你不用付某样东西的全价时。",
+      "start": 330.74,
+      "end": 335.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "You also said that people are entitled to something, and it means that that is something they should get if they paid for it.",
+      "zh": "你还说人们 are entitled to（有权得到）某样东西，意思是如果他们付了钱，那是他们应该得到的东西。",
+      "start": 335.5,
+      "end": 344.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And Neil, you said you were worried about the reviews of the accommodation for your trip, which is when people write what they think about the place.",
+      "zh": "还有 Neil，你说你对你旅行住宿的 reviews（评价）感到担心，评价就是人们写下他们对那个地方的看法。",
+      "start": 344.2,
+      "end": 354.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it then, Georgie, isn't it?",
+      "zh": "这就是全部了，Georgie，对吧？",
+      "start": 354.28,
+      "end": 356.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "But join us again, another time for more Real Easy English.",
+      "zh": "不过下次再来收听更多 Real Easy English。",
+      "start": 356.7,
+      "end": 359.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Don't forget, there's a free worksheet on the website.",
+      "zh": "别忘了，网站上有一份免费练习题。",
+      "start": 360.18,
+      "end": 362.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "这次先说再见啦。",
+      "start": 362.6,
+      "end": 363.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 363.7,
+      "end": 363.86
+    }
+  ],
+  "duration": 398.36
+}

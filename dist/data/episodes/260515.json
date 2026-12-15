@@ -1,0 +1,609 @@
+{
+  "id": "260515",
+  "pid": "p0nldg6b",
+  "title": "Real Easy English: Talking about DIY",
+  "date": "2026-05-15",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260515_REE_DIY_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0nldg6b",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260515",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260515_REE_DIY_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260515_REE_DIY_transcript.pdf",
+  "vocab": [
+    {
+      "term": "DIY",
+      "definition": "jobs completed without hiring a professional, such as fixing or painting things around the house; stands for Do It Yourself",
+      "zh": "自己动手做（家居维修等）"
+    },
+    {
+      "term": "decorate",
+      "definition": "paint something or change the way it looks",
+      "zh": "装饰 / 粉刷"
+    },
+    {
+      "term": "flat-pack furniture",
+      "definition": "furniture which is sold as a collection of parts, with instructions to build it",
+      "zh": "平板包装家具"
+    },
+    {
+      "term": "put (something) up",
+      "definition": "fix something to the wall",
+      "zh": "把（某物）挂上墙"
+    },
+    {
+      "term": "put (something) together",
+      "definition": "build something",
+      "zh": "把（某物）组装起来"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎来到 Real Easy English。",
+      "start": 0.0,
+      "end": 3.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We're back with another conversation in easy English to help you learn.",
+      "zh": "我们又回来啦，带来另一场简单英语对话，帮助你学习。",
+      "start": 3.28,
+      "end": 7.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 7.9,
+      "end": 8.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 8.62,
+      "end": 9.52
+    },
+    {
+      "speaker": "Phil",
+      "en": "And you can find a video version of this podcast with subtitles to help you on our website.",
+      "zh": "你可以在我们的网站上找到这个播客带字幕的视频版来帮助你。",
+      "start": 9.9,
+      "end": 16.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 16.3,
+      "end": 17.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello Phil.",
+      "zh": "你好，Phil。",
+      "start": 26.72,
+      "end": 27.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 27.28,
+      "end": 28.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm good, but I'm also a little bit tired because I've been doing DIY all weekend.",
+      "zh": "我很好，但我也有点累，因为我整个周末都在做 DIY。",
+      "start": 28.7,
+      "end": 36.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, that's lucky because today we're talking about DIY.",
+      "zh": "嗯，那很幸运，因为今天我们聊的是 DIY。",
+      "start": 36.78,
+      "end": 40.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "DIY stands for Do It Yourself and it means doing things to your home, such as fixing and painting.",
+      "zh": "DIY 代表 Do It Yourself，意思是做你家里的事情，比如修理和粉刷。",
+      "start": 41.98,
+      "end": 49.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, what kind of DIY have you been doing this weekend?",
+      "zh": "那么，你这个周末在做什么样的 DIY？",
+      "start": 50.36,
+      "end": 53.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, I've been trying to fix my water tank.",
+      "zh": "是的，我一直在试着修理我的水箱。",
+      "start": 54.62,
+      "end": 57.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 57.82,
+      "end": 59.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And do you do a lot of DIY?",
+      "zh": "你做很多 DIY 吗？",
+      "start": 59.3,
+      "end": 61.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "More than I want to.",
+      "zh": "比我想要的多。",
+      "start": 63.2,
+      "end": 66.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm not very good at DIY.",
+      "zh": "我不太擅长 DIY。",
+      "start": 67.1,
+      "end": 69.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "If it's something I can do, I will try and do it.",
+      "zh": "如果是我能做的事情，我会试着去做。",
+      "start": 70.22,
+      "end": 74.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "Some things I would never touch, like electrics.",
+      "zh": "有些事情我永远不会碰，比如电气。",
+      "start": 74.9,
+      "end": 78.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "I wouldn't go anywhere near that or gas because it's not safe.",
+      "zh": "我不会靠近那个或燃气，因为那不安全。",
+      "start": 79.2,
+      "end": 82.82
+    },
+    {
+      "speaker": "Phil",
+      "en": "But if it's something that looks safe and I think I can do it, I will try it.",
+      "zh": "但如果看起来安全，而且我觉得我能做，我就会试试。",
+      "start": 83.6,
+      "end": 90.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 90.5,
+      "end": 91.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, what kinds of things do you do around the house?",
+      "zh": "那么，你在家里做哪些事情？",
+      "start": 91.18,
+      "end": 95.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "It could be things like painting and decorating your house, making it look nice – that I quite like.",
+      "zh": "可能是粉刷和装饰你的房子，让它看起来漂亮——那个我还挺喜欢的。",
+      "start": 96.6,
+      "end": 102.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "I can do that.",
+      "zh": "我能做到。",
+      "start": 103.04,
+      "end": 104.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "Sometimes fixing things with bits of wood that need to go somewhere – I can do that.",
+      "zh": "有时候用木头块修理需要放到某个地方的东西——我能做到。",
+      "start": 106.46,
+      "end": 113.18
+    },
+    {
+      "speaker": "Phil",
+      "en": "Putting up fences – I could do that, but that's probably it.",
+      "zh": "竖起栅栏——我能做到，但大概就这些了。",
+      "start": 114.68,
+      "end": 120.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about you, Georgie?",
+      "zh": "你呢，Georgie？",
+      "start": 121.54,
+      "end": 122.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you do much DIY?",
+      "zh": "你做很多 DIY 吗？",
+      "start": 122.68,
+      "end": 124.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, I don't.",
+      "zh": "不，我不做。",
+      "start": 125.4,
+      "end": 126.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I actually rent my flat, so that means I can't really do much to the place because it's not mine.",
+      "zh": "实际上我租了我的公寓，所以这意味着我不能对这个地方做太多事情，因为它不是我的。",
+      "start": 127.0,
+      "end": 133.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But recently I have put up some lights in my room, because I changed rooms, so I've put up some nice fairy lights on the wall, and I've put up some frames with art and photos, so that's probably my limit.",
+      "zh": "但最近我在我的房间里装了一些灯，因为我换了房间，所以我在墙上装了一些漂亮的串灯，我还挂了一些带艺术作品和照片的画框，所以那大概是我的极限了。",
+      "start": 134.1,
+      "end": 152.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I wouldn't do anything else.",
+      "zh": "我不会做其他事情。",
+      "start": 152.29,
+      "end": 153.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do you enjoy DIY?",
+      "zh": "你喜欢 DIY 吗？",
+      "start": 154.67,
+      "end": 156.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, I don't, because I'm quite a lazy person.",
+      "zh": "不，我不喜欢，因为我是个相当懒的人。",
+      "start": 157.89,
+      "end": 161.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, if I see that something is broken or needs fixing, I will just ignore it – procrastinate, which means to delay something, postpone it – and wait for someone else to do it.",
+      "zh": "所以，如果我看到有什么东西坏了或需要修理，我就会直接忽略它——procrastinate，就是推迟某事、延期——等别人去做。",
+      "start": 162.21,
+      "end": 176.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I kind of get used to things being broken and forget that it's like that.",
+      "zh": "我有点习惯了东西坏掉，忘记它就是那样。",
+      "start": 176.75,
+      "end": 181.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, yeah, I'm just a bit lazy.",
+      "zh": "所以，是啊，我只是有点懒。",
+      "start": 183.41,
+      "end": 185.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, have you ever put together furniture, like flat-pack furniture?",
+      "zh": "Phil，你组装过家具吗，比如平板包装家具？",
+      "start": 185.97,
+      "end": 194.25
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 194.25,
+      "end": 194.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, I've done that.",
+      "zh": "是的，我做过。",
+      "start": 194.65,
+      "end": 195.05
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, quite a lot.",
+      "zh": "是啊，相当多。",
+      "start": 194.65,
+      "end": 195.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "Because, yeah, a lot of furniture you buy that's fairly cheap – you have to do that.",
+      "zh": "因为，是啊，很多你买的相当便宜的家具——你必须那样做。",
+      "start": 196.31,
+      "end": 201.91
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't actually mind that.",
+      "zh": "实际上我不介意那个。",
+      "start": 203.69,
+      "end": 206.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "I quite like that.",
+      "zh": "我还挺喜欢那个的。",
+      "start": 206.71,
+      "end": 208.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's quite good to do it with someone and you work as a team.",
+      "zh": "和某人一起做、作为一个团队工作，是相当不错的。",
+      "start": 208.59,
+      "end": 212.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 212.79,
+      "end": 213.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like an activity?",
+      "zh": "像一项活动？",
+      "start": 212.95,
+      "end": 214.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 214.79,
+      "end": 215.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, it can... Well, sometimes it's fun.",
+      "zh": "是的，它可以……嗯，有时候很有趣。",
+      "start": 215.63,
+      "end": 218.73
+    },
+    {
+      "speaker": "Phil",
+      "en": "Sometimes it's stressful.",
+      "zh": "有时候很有压力。",
+      "start": 218.89,
+      "end": 219.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 219.69,
+      "end": 220.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If it goes well that can be a nice thing to do with someone, but if it goes badly it could lead to an argument.",
+      "zh": "如果进展顺利，那可以是和某人一起做的一件好事，但如果进展糟糕，它可能导致争吵。",
+      "start": 220.71,
+      "end": 227.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have any big plans for your house?",
+      "zh": "你对你的房子有什么大计划吗？",
+      "start": 228.91,
+      "end": 231.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "I would really like to get a very nice bit of wood and make a nice bar for my kitchen.",
+      "zh": "我真的很想弄一块非常漂亮的木头，为我的厨房做一个漂亮的吧台。",
+      "start": 232.09,
+      "end": 238.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'd love to do that, but it's expensive and I haven't done it yet.",
+      "zh": "我很想那样做，但它很贵，我还没有做。",
+      "start": 239.05,
+      "end": 242.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "I keep procrastinating and not doing it.",
+      "zh": "我一直拖延，没有去做。",
+      "start": 243.05,
+      "end": 245.59
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 246.49,
+      "end": 247.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I rent my flat so I can't do anything big.",
+      "zh": "我租了我的公寓，所以我不能做任何大事情。",
+      "start": 248.13,
+      "end": 250.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't have big plans, but we do have an outdoor terrace, which at the moment it's not very... it's not in a very good state.",
+      "zh": "我没有大计划，但我们有一个户外露台，它目前不是很……它状态不太好。",
+      "start": 250.69,
+      "end": 260.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, I would like to clean it, maybe get some plants for it.",
+      "zh": "所以，我想清理它，也许给它弄些植物。",
+      "start": 260.97,
+      "end": 266.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'd like to put some lights out there, actually, so that when people come round it will be really nice in the evenings.",
+      "zh": "实际上我想在那里装些灯，这样当人们过来时，晚上会真的很漂亮。",
+      "start": 266.43,
+      "end": 273.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, yeah, that's my plan.",
+      "zh": "所以，是啊，那就是我的计划。",
+      "start": 274.09,
+      "end": 275.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ready for the summer.",
+      "zh": "为夏天做好准备。",
+      "start": 275.59,
+      "end": 277.19
+    },
+    {
+      "speaker": "Phil",
+      "en": "That sounds lovely.",
+      "zh": "那听起来很棒。",
+      "start": 277.67,
+      "end": 278.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 278.53,
+      "end": 285.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the language we heard during the conversation, starting with DIY, which stands for Do It Yourself.",
+      "zh": "我们来回顾一下对话中听到的语言，先从 DIY 开始，它代表 Do It Yourself。",
+      "start": 285.93,
+      "end": 292.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "These are jobs you do around the house, like fixing or painting.",
+      "zh": "这些是你在家里做的工作，比如修理或粉刷。",
+      "start": 293.53,
+      "end": 297.17
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I don't like DIY – I'm too lazy.",
+      "zh": "比如，我不喜欢 DIY——我太懒了。",
+      "start": 297.59,
+      "end": 300.53
+    },
+    {
+      "speaker": "Phil",
+      "en": "We also heard decorate, which means paint a room or change how it looks.",
+      "zh": "我们还听到了 decorate，意思是粉刷一个房间或改变它的外观。",
+      "start": 301.55,
+      "end": 306.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We heard flat-pack furniture, which is furniture which comes with instructions so that you can build it yourself.",
+      "zh": "我们听到了 flat-pack furniture，它是附带说明书的家具，这样你就可以自己组装了。",
+      "start": 307.15,
+      "end": 313.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we heard a couple of phrasal verbs.",
+      "zh": "我们还听到了几个短语动词。",
+      "start": 314.85,
+      "end": 317.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you put something up, you fix it to the wall.",
+      "zh": "如果你 put something up，你就是把它固定在墙上。",
+      "start": 317.71,
+      "end": 320.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, for example, Georgie put up some picture frames in her bedroom.",
+      "zh": "所以，比如，Georgie 在她的卧室里挂了一些画框。",
+      "start": 321.25,
+      "end": 325.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And if you put something together, you build it.",
+      "zh": "如果你 put something together，你就是把它组装起来。",
+      "start": 325.69,
+      "end": 328.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, Phil likes to put together flat-pack furniture with someone else.",
+      "zh": "比如，Phil 喜欢和别人一起组装平板包装家具。",
+      "start": 328.71,
+      "end": 333.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这一集的 Real Easy English 就到这里。",
+      "start": 334.13,
+      "end": 338.35
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can practise what you've learnt with a worksheet that's on our website, bbclearningenglish.com.",
+      "zh": "你可以用我们网站 bbclearningenglish.com 上的学习资料练习你学到的东西。",
+      "start": 338.99,
+      "end": 343.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we'll be back next week with another conversation in easy English.",
+      "zh": "我们下周会带着另一场简单英语对话回来。",
+      "start": 346.33,
+      "end": 350.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "先说再见啦。",
+      "start": 351.11,
+      "end": 351.79
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 351.97,
+      "end": 352.39
+    }
+  ],
+  "duration": 358.3
+}

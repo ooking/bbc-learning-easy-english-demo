@@ -1,0 +1,686 @@
+{
+  "id": "260814",
+  "pid": "p0p4htzh",
+  "title": "Real Easy English: Talking about being grumpy",
+  "date": "2026-08-14",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260814_REE_grumpy_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0p4htzh",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260814",
+  "worksheet": null,
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260814_REE_grumpy_transcript.pdf",
+  "vocab": [
+    {
+      "term": "grumpy",
+      "definition": "easily annoyed, negative",
+      "zh": "脾气暴躁的；心情不好的"
+    },
+    {
+      "term": "in a bad mood",
+      "definition": "grumpy, slightly angry or irritated",
+      "zh": "心情不好"
+    },
+    {
+      "term": "in a good mood",
+      "definition": "happy, positive",
+      "zh": "心情好"
+    },
+    {
+      "term": "cheerful",
+      "definition": "happy in an obvious, visible way",
+      "zh": "开朗愉快的；兴高采烈的"
+    },
+    {
+      "term": "cheer (yourself) up",
+      "definition": "make yourself feel happier",
+      "zh": "（让自己）振作起来；开心起来"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hi Georgie, how are you today?",
+      "zh": "嗨，Georgie，你今天怎么样？",
+      "start": 17.84,
+      "end": 19.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm pretty good today, thank you, Neil.",
+      "zh": "我今天挺好的，谢谢你，Neil。",
+      "start": 20.46,
+      "end": 23.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 23.38,
+      "end": 24.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "I am much better than I was this morning.",
+      "zh": "我比今天早上好多了。",
+      "start": 24.88,
+      "end": 28.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 28.7,
+      "end": 29.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How were you feeling this morning?",
+      "zh": "你今天早上感觉怎么样？",
+      "start": 29.28,
+      "end": 30.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "I was really grumpy.",
+      "zh": "我当时特别暴躁，心情很不好。",
+      "start": 30.8,
+      "end": 32.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 32.28,
+      "end": 32.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why is that?",
+      "zh": "为什么呀？",
+      "start": 33.28,
+      "end": 33.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I'll tell you in a minute, but that's what we're talking about today – being grumpy, which means being in a bad mood.",
+      "zh": "嗯，我一会儿再告诉你，不过这正是我们今天要聊的话题——grumpy，也就是心情不好。",
+      "start": 35.08,
+      "end": 42.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, but before we begin, our listeners need to know that they can find a worksheet, a free worksheet, on our website at bbclearningenglish.com.",
+      "zh": "对，不过开始之前，听众们要知道，你们可以在我们的网站 bbclearningenglish.com 上找到一份练习题，一份免费的练习题。",
+      "start": 42.06,
+      "end": 42.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, you said you were feeling grumpy this morning.",
+      "zh": "所以，你说你今天早上心情不好、很暴躁。",
+      "start": 42.7,
+      "end": 45.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I didn't notice that.",
+      "zh": "我都没看出来。",
+      "start": 45.4,
+      "end": 47.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why were you feeling grumpy this morning?",
+      "zh": "你今天早上为什么心情不好呢？",
+      "start": 47.68,
+      "end": 49.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "I get really grumpy if I'm hungry or tired, and very, very grumpy if I'm hungry and tired.",
+      "zh": "我饿了或者累了的时候就特别容易暴躁，又饿又累的时候就非常非常暴躁。",
+      "start": 49.88,
+      "end": 57.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no!",
+      "zh": "哦，不！",
+      "start": 57.96,
+      "end": 58.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is that how you were feeling this morning then?",
+      "zh": "那你今天早上就是这样吗？",
+      "start": 58.96,
+      "end": 60.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 60.56,
+      "end": 61.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's very hot at the moment – difficult to sleep.",
+      "zh": "现在天气特别热——很难睡着。",
+      "start": 61.56,
+      "end": 64.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 64.48,
+      "end": 64.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we also didn't have any food in the fridge, so I came to work hungry and tired, and so I was grumpy.",
+      "zh": "而且我们冰箱里也没有吃的，所以我又饿又累地来上班，心情就很不好。",
+      "start": 64.74,
+      "end": 75.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh well, you hid it very well.",
+      "zh": "哦，好吧，你藏得真好。",
+      "start": 76.06,
+      "end": 78.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I didn't notice that.",
+      "zh": "我完全没看出来。",
+      "start": 78.3,
+      "end": 79.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've felt cheerful all day so far.",
+      "zh": "我今天到目前为止一直心情很好，很开朗。",
+      "start": 80.46,
+      "end": 82.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, you're always cheerful, Georgie.",
+      "zh": "嗯，你一直都很开朗，Georgie。",
+      "start": 82.92,
+      "end": 84.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "Or are you?",
+      "zh": "还是说，不是这样？",
+      "start": 84.84,
+      "end": 86.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I... No, I'm not always cheerful.",
+      "zh": "我……不，我也不是一直都开朗。",
+      "start": 87.9,
+      "end": 90.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mostly, I have to say, mostly I am.",
+      "zh": "大多数时候，我得说，大多数时候我是挺开朗的。",
+      "start": 91.28,
+      "end": 93.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But there are certain times of the month that make me feel very grumpy.",
+      "zh": "但每个月总有那么几天，会让我心情特别不好、特别暴躁。",
+      "start": 94.12,
+      "end": 99.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And when I'm in a bad mood, I become a bit irritable.",
+      "zh": "我心情不好的时候，就会变得有点易怒。",
+      "start": 100.12,
+      "end": 105.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Small things that other people do annoy me.",
+      "zh": "别人做的一点小事都会惹我生气。",
+      "start": 105.78,
+      "end": 109.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And sometimes it's not for any reason or it's for a very small reason and I shouldn't be so grumpy.",
+      "zh": "有时候甚至没什么原因，或者只是很小的原因，我本不该那么暴躁的。",
+      "start": 110.08,
+      "end": 116.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 116.82,
+      "end": 117.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Georgie, what kind of things make you grumpy?",
+      "zh": "Georgie，什么样的事情会让你心情不好？",
+      "start": 117.64,
+      "end": 120.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, as I said, there are certain times of the month where I feel grumpy, but other things that make me grumpy... Usually, if it's a really sunny day outside and I'm stuck inside working, that makes me feel a bit grumpy because I would prefer to be outside in the sun, in the park, spending time in the fresh air, but instead I'm working.",
+      "zh": "嗯，就像我说的，每个月有几天我会心情不好，但其他让我暴躁的事情嘛……通常，如果外面阳光特别好，而我却被困在室内工作，我就会有点心情不好，因为我更想待在外面晒太阳，在公园里呼吸新鲜空气，但我却在工作。",
+      "start": 120.6,
+      "end": 144.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, you said that you're grumpy when you're hungry or tired.",
+      "zh": "所以，你说你饿了或累了的时候会心情不好。",
+      "start": 145.66,
+      "end": 149.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What kind of things do you do to cheer yourself up?",
+      "zh": "那你会做些什么来让自己开心起来呢？",
+      "start": 150.14,
+      "end": 153.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ah yeah, to cheer myself up – to feel better.",
+      "zh": "啊，对，让自己开心起来——就是让自己感觉好一点。",
+      "start": 154.42,
+      "end": 156.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, eat something and sleep.",
+      "zh": "嗯，吃点东西，再睡一觉。",
+      "start": 158.66,
+      "end": 162.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I guess also do something relaxing.",
+      "zh": "不过我想，也可以做点放松的事情。",
+      "start": 162.18,
+      "end": 166.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "Maybe do some exercise.",
+      "zh": "也许运动一下。",
+      "start": 166.82,
+      "end": 167.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Exercise is a really good thing to lift your mood.",
+      "zh": "运动对提升心情真的特别有帮助。",
+      "start": 168.12,
+      "end": 172.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 173.12,
+      "end": 173.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I, as I said, like to be outside.",
+      "zh": "我，就像我说的，喜欢待在户外。",
+      "start": 174.98,
+      "end": 177.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That will make me... That will put me in a better mood.",
+      "zh": "那会让我……那会让我的心情变好。",
+      "start": 177.68,
+      "end": 180.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Going for a walk in the park, being in nature with some fresh air.",
+      "zh": "去公园散步，亲近大自然，呼吸新鲜空气。",
+      "start": 181.16,
+      "end": 186.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I also really like to put some upbeat music on and dance around my bedroom.",
+      "zh": "我还特别喜欢放点欢快的音乐，在卧室里跳来跳去。",
+      "start": 186.2,
+      "end": 193.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I like doing that.",
+      "zh": "我喜欢这样。",
+      "start": 193.52,
+      "end": 194.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That cheers me up.",
+      "zh": "那样能让我开心起来。",
+      "start": 195.26,
+      "end": 196.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 196.06,
+      "end": 196.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think that would cheer everybody up.",
+      "zh": "我想那会让所有人都开心起来。",
+      "start": 196.84,
+      "end": 198.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What?",
+      "zh": "什么？",
+      "start": 198.32,
+      "end": 198.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If they got to watch it?",
+      "zh": "如果他们能看到的话？",
+      "start": 198.96,
+      "end": 200.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah!",
+      "zh": "对！",
+      "start": 200.18,
+      "end": 201.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What do you think about people who are always grumpy?",
+      "zh": "你怎么看那些总是心情不好、很暴躁的人？",
+      "start": 201.94,
+      "end": 205.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do know someone who's always grumpy, but he's so grumpy, it's almost funny.",
+      "zh": "我确实认识一个总是很暴躁的人，但他暴躁得几乎有点好笑。",
+      "start": 206.88,
+      "end": 215.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 215.1,
+      "end": 215.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Like, he knows he's grumpy.",
+      "zh": "就是，他自己知道自己很暴躁。",
+      "start": 216.5,
+      "end": 217.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "And people make little jokes about it and he, kind of, knows he's grumpy.",
+      "zh": "人们会拿这事开些小玩笑，他也有点知道自己很暴躁。",
+      "start": 217.82,
+      "end": 224.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 224.86,
+      "end": 225.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, it's entertaining for you.",
+      "zh": "所以，这对你来说还挺有意思的。",
+      "start": 225.08,
+      "end": 227.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 227.64,
+      "end": 228.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "But it's still not really that nice to be close to.",
+      "zh": "但待在他身边还是不太舒服。",
+      "start": 228.12,
+      "end": 231.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 232.04,
+      "end": 232.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A bit of a negative energy.",
+      "zh": "有点负能量。",
+      "start": 232.84,
+      "end": 234.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "Absolutely.",
+      "zh": "完全同意。",
+      "start": 235.34,
+      "end": 235.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "Georgie are you good at hiding it when you are grumpy.",
+      "zh": "Georgie，你心情不好的时候，擅长藏起来吗？",
+      "start": 235.78,
+      "end": 239.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, apparently I am, because I sometimes am grumpy and you said that I never seem grumpy, so maybe I am very good at hiding it.",
+      "zh": "嗯，看来我是擅长的，因为我有时候心情不好，而你却说我看起来从来都不暴躁，所以也许我很擅长藏起来。",
+      "start": 239.22,
+      "end": 249.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think it's good not to let other people feel your negativity coming out of you, but on the other hand I think it's also good to share how you feel sometimes.",
+      "zh": "我觉得不让别人感受到你散发出来的负面情绪是好事，但另一方面，我觉得有时候分享自己的感受也是好事。",
+      "start": 250.06,
+      "end": 262.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 262.8,
+      "end": 264.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, perhaps you are really grumpy right now...",
+      "zh": "所以，也许你现在其实心情很不好……",
+      "start": 264.02,
+      "end": 267.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对啊。",
+      "start": 267.16,
+      "end": 267.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "even though you seem cheerful.",
+      "zh": "尽管你看起来很开朗。",
+      "start": 267.44,
+      "end": 268.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Even though I have a big smile on my face, yeah.",
+      "zh": "尽管我脸上挂着大大的笑容，对啊。",
+      "start": 268.4,
+      "end": 271.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's because I've had a coffee.",
+      "zh": "这是因为我喝了咖啡。",
+      "start": 271.16,
+      "end": 272.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm feeling good.",
+      "zh": "我感觉很好。",
+      "start": 273.08,
+      "end": 274.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 274.42,
+      "end": 280.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Georgie, it's time now to recap the language that we've used in this podcast.",
+      "zh": "Georgie，现在该回顾一下我们在这期播客里用到的语言了。",
+      "start": 280.5,
+      "end": 284.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, we had grumpy, which means easily annoyed, negative or in a bad mood.",
+      "zh": "对，我们讲了 grumpy，意思是容易被惹恼、消极，或者心情不好。",
+      "start": 285.9,
+      "end": 291.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, in a bad mood.",
+      "zh": "对，in a bad mood，心情不好。",
+      "start": 291.8,
+      "end": 293.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "And the opposite of that is in a good mood, when you're feeling happy and cheerful.",
+      "zh": "它的反义词是 in a good mood，心情好，就是你感觉开心、开朗的时候。",
+      "start": 293.62,
+      "end": 299.42
+    },
+    {
+      "speaker": "",
+      "en": "is another word we heard today.",
+      "zh": "cheerful 也是我们今天听到的一个词。",
+      "start": 299.42,
+      "end": 301.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, cheerful is another word for happy, but you show it in an obvious way, maybe by smiling.",
+      "zh": "对，cheerful 是 happy 的另一个说法，但你会很明显地表现出来，比如面带微笑。",
+      "start": 301.02,
+      "end": 307.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yep.",
+      "zh": "没错。",
+      "start": 307.64,
+      "end": 307.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we've got the phrasal verb cheer up, which means to become happy or cheerful.",
+      "zh": "我们还讲了短语动词 cheer up，意思是变得开心或开朗起来。",
+      "start": 307.92,
+      "end": 313.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 314.3,
+      "end": 314.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I cheer myself up by dancing alone in my bedroom.",
+      "zh": "比如，我会一个人待在卧室里跳舞，让自己开心起来。",
+      "start": 314.72,
+      "end": 319.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English but come back next week for another episode.",
+      "zh": "这期 Real Easy English 就到这里，下周再回来听新的一期吧。",
+      "start": 319.74,
+      "end": 324.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 324.9,
+      "end": 325.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And don't forget, you can find a free transcript and worksheet to practise what you've learnt on our website, bbclearningenglish.com.",
+      "zh": "别忘了，你可以在我们的网站 bbclearningenglish.com 上找到免费的文字稿和练习题，练习你学到的内容。",
+      "start": 325.14,
+      "end": 330.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "暂时再见啦。",
+      "start": 333.1,
+      "end": 333.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 333.64,
+      "end": 341.64
+    }
+  ],
+  "duration": 367.97
+}

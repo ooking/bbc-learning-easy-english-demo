@@ -1,0 +1,746 @@
+{
+  "id": "260123",
+  "pid": "p0mwqj0g",
+  "title": "Real Easy English: Talking about animals",
+  "date": "2026-01-23",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260123_REE_animals_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0mwqj0g",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260123",
+  "worksheet": null,
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260123_REE_animals_transcript.pdf",
+  "vocab": [
+    {
+      "term": "wild animal",
+      "definition": "animals which live without the help of humans",
+      "zh": "野生动物"
+    },
+    {
+      "term": "the wild",
+      "definition": "places that are natural, where humans don't help animals or other organisms",
+      "zh": "野外；大自然"
+    },
+    {
+      "term": "would like to (+ infinitive)",
+      "definition": "want to",
+      "zh": "想要（做某事）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello, welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "We're back with another conversation in easy English to help you learn.",
+      "zh": "我们又带来一场简单英语对话，帮助你学习。",
+      "start": 3.46,
+      "end": 7.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.26,
+      "end": 8.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 9.22,
+      "end": 10.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can find a video of this podcast with subtitles over on our website.",
+      "zh": "你可以在我们的网站上找到这个播客的带字幕视频。",
+      "start": 10.56,
+      "end": 15.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "去 bbclearningenglish.com。",
+      "start": 16.66,
+      "end": 17.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Beth.",
+      "zh": "你好，Beth。",
+      "start": 25.93,
+      "end": 26.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 26.67,
+      "end": 27.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm good, thank you, Neil.",
+      "zh": "我很好，谢谢你，Neil。",
+      "start": 27.41,
+      "end": 28.59
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 28.63,
+      "end": 29.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well.",
+      "zh": "我很好。",
+      "start": 29.21,
+      "end": 30.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 30.39,
+      "end": 30.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "Today, we're talking about animals.",
+      "zh": "今天我们聊动物。",
+      "start": 31.09,
+      "end": 33.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Not pets, though – we're talking about wild animals.",
+      "zh": "不过不是宠物——我们聊的是野生动物。",
+      "start": 33.25,
+      "end": 37.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "And wild animals are animals that live without the help of humans.",
+      "zh": "野生动物是在没有人类帮助的情况下生活的动物。",
+      "start": 37.45,
+      "end": 42.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you have a favourite wild animal then?",
+      "zh": "那么，你有最喜欢的野生动物吗？",
+      "start": 43.29,
+      "end": 46.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I think I like the gazelle.",
+      "zh": "我想我喜欢瞪羚。",
+      "start": 46.35,
+      "end": 50.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was not expecting that answer.",
+      "zh": "我没想到这个答案。",
+      "start": 51.85,
+      "end": 54.21
+    },
+    {
+      "speaker": "Beth",
+      "en": "Why a gazelle?",
+      "zh": "为什么是瞪羚？",
+      "start": 55.27,
+      "end": 56.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "Because they are so elegant.",
+      "zh": "因为它们非常优雅。",
+      "start": 56.45,
+      "end": 58.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "You know, they, kind of, float and bounce when they're running, and I think they just look really beautiful.",
+      "zh": "你知道，它们奔跑时像在漂浮和跳跃，我觉得它们看起来真的很美。",
+      "start": 59.13,
+      "end": 66.31
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 66.81,
+      "end": 67.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "Have you seen a gazelle in the wild?",
+      "zh": "你在野外见过瞪羚吗？",
+      "start": 67.85,
+      "end": 69.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "I haven't, no.",
+      "zh": "没有，我没见过。",
+      "start": 69.77,
+      "end": 70.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 70.41,
+      "end": 72.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "We don't... we don't have many interesting wild animals in the UK.",
+      "zh": "我们在英国没有很多有趣的野生动物。",
+      "start": 72.45,
+      "end": 76.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "We do!",
+      "zh": "我们有！",
+      "start": 76.71,
+      "end": 77.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "I mean, they're all small.",
+      "zh": "我是说，它们都很小。",
+      "start": 78.43,
+      "end": 79.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "We have squirrels.",
+      "zh": "我们有松鼠。",
+      "start": 80.41,
+      "end": 82.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 82.09,
+      "end": 82.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "And foxes.",
+      "zh": "还有狐狸。",
+      "start": 82.81,
+      "end": 83.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "And rats!",
+      "zh": "还有老鼠！",
+      "start": 83.97,
+      "end": 84.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, yeah!",
+      "zh": "嗯，是啊！",
+      "start": 85.07,
+      "end": 86.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "Everywhere has rats.",
+      "zh": "到处都有老鼠。",
+      "start": 88.97,
+      "end": 89.87
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hedgehogs!",
+      "zh": "刺猬！",
+      "start": 90.99,
+      "end": 91.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hedgehogs are cute.",
+      "zh": "刺猬很可爱。",
+      "start": 91.83,
+      "end": 92.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 92.85,
+      "end": 93.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I have seen deer.",
+      "zh": "我还见过鹿。",
+      "start": 93.45,
+      "end": 94.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh yeah, same.",
+      "zh": "哦是啊，我也是。",
+      "start": 95.25,
+      "end": 96.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have a squirrel story, actually.",
+      "zh": "其实我有一个关于松鼠的故事。",
+      "start": 96.89,
+      "end": 99.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "Go on.",
+      "zh": "说来听听。",
+      "start": 99.35,
+      "end": 99.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was asleep the other day.",
+      "zh": "前几天我睡着了。",
+      "start": 100.29,
+      "end": 103.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "I heard a noise.",
+      "zh": "我听到一个声音。",
+      "start": 103.89,
+      "end": 104.51
+    },
+    {
+      "speaker": "Beth",
+      "en": "It woke me up and I went into the bathroom... and there was a squirrel on the floor in my bathroom!",
+      "zh": "它把我吵醒了，我走进浴室……我的浴室地板上有一只松鼠！",
+      "start": 104.83,
+      "end": 113.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it saw me and it jumped out the window.",
+      "zh": "它看到我，就跳出了窗户。",
+      "start": 114.05,
+      "end": 116.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I thought, \"Have I gone crazy?",
+      "zh": "我想：我疯了吗？",
+      "start": 116.85,
+      "end": 119.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "Am I dreaming?\"",
+      "zh": "我在做梦吗？",
+      "start": 119.81,
+      "end": 120.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "But there was a squirrel in my bathroom.",
+      "zh": "但我的浴室里确实有一只松鼠。",
+      "start": 121.15,
+      "end": 122.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "Thankfully, it didn't come into the house.",
+      "zh": "幸运的是，它没有进入房子里。",
+      "start": 123.25,
+      "end": 125.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Have you ever seen a really interesting or unusual animal?",
+      "zh": "你见过真正有趣或不寻常的动物吗？",
+      "start": 125.75,
+      "end": 130.29
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have.",
+      "zh": "见过。",
+      "start": 131.43,
+      "end": 132.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "I saw blue whales.",
+      "zh": "我见过蓝鲸。",
+      "start": 133.81,
+      "end": 136.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Many years ago, I was travelling with a friend and we went on a boat to try and see whales, and we did see blue whales.",
+      "zh": "很多年前，我和一个朋友旅行，我们乘船去尝试看鲸鱼，我们确实看到了蓝鲸。",
+      "start": 136.45,
+      "end": 151.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "There were quite a lot of them, and we saw a mother and her baby.",
+      "zh": "有很多蓝鲸，我们看到了一只母亲和它的宝宝。",
+      "start": 151.03,
+      "end": 156.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, even a baby blue whale is absolutely huge, and we were in a very small boat.",
+      "zh": "即使是蓝鲸宝宝也非常巨大，而我们在一艘很小的船上。",
+      "start": 156.81,
+      "end": 162.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "It wasn't a tourist big boat.",
+      "zh": "那不是一艘旅游大船。",
+      "start": 162.89,
+      "end": 165.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "It was just us.",
+      "zh": "只有我们。",
+      "start": 166.03,
+      "end": 167.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "And when you're on a small boat and you can see these huge whales, it's... It was quite amazing.",
+      "zh": "当你在一艘小船上，看到这些巨大的鲸鱼时，那……那真的很棒。",
+      "start": 168.55,
+      "end": 175.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I'm a bit jealous.",
+      "zh": "是啊，我有点嫉妒。",
+      "start": 175.85,
+      "end": 177.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "What wild animals have you seen?",
+      "zh": "你见过什么野生动物？",
+      "start": 177.53,
+      "end": 179.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "I saw an animal called a vicuna.",
+      "zh": "我见过一种叫小羊驼（vicuna）的动物。",
+      "start": 179.71,
+      "end": 181.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "A vicuna?",
+      "zh": "小羊驼？",
+      "start": 181.63,
+      "end": 183.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "I've never heard of that.",
+      "zh": "我从没听说过。",
+      "start": 183.69,
+      "end": 185.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "What animal is that?",
+      "zh": "那是什么动物？",
+      "start": 185.35,
+      "end": 186.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's like a llama or an alpaca, but it's smaller.",
+      "zh": "它像美洲驼或羊驼，但更小。",
+      "start": 186.35,
+      "end": 190.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I was in South America, out in the middle of nowhere...",
+      "zh": "我当时在南美洲，在荒无人烟的地方……",
+      "start": 191.07,
+      "end": 196.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 196.65,
+      "end": 197.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "in the countryside.",
+      "zh": "在乡下。",
+      "start": 197.15,
+      "end": 197.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I went to a cafe and there was a vicuna in the cafe!",
+      "zh": "我去了一家咖啡馆，咖啡馆里有一只小羊驼！",
+      "start": 197.99,
+      "end": 202.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "Inside the cafe?",
+      "zh": "在咖啡馆里面？",
+      "start": 203.59,
+      "end": 204.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 205.23,
+      "end": 205.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "And that was really surprising, but also really cute.",
+      "zh": "那真的很令人惊讶，但也很可爱。",
+      "start": 205.79,
+      "end": 208.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "Was it a wild animal or, like, a pet of the cafe?",
+      "zh": "它是一只野生动物，还是咖啡馆的宠物？",
+      "start": 208.97,
+      "end": 212.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm not really sure.",
+      "zh": "我不太确定。",
+      "start": 212.51,
+      "end": 213.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't know if vicunas make pets.",
+      "zh": "我不知道小羊驼能不能当宠物。",
+      "start": 213.97,
+      "end": 216.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "Are there any animals that you would like to see in the wild?",
+      "zh": "有什么动物是你想在野外看到的吗？",
+      "start": 217.59,
+      "end": 220.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I think... I think I would like to see a lion in the wild, but also I wouldn't like to see a lion in the wild because that could be the end of your life, so it depends on the circumstances.",
+      "zh": "是啊，我想……我想在野外看到狮子，但我也不想在野外看到狮子，因为那可能是你生命的终结，所以这取决于情况。",
+      "start": 221.79,
+      "end": 238.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 239.59,
+      "end": 240.01
+    },
+    {
+      "speaker": "Beth",
+      "en": "I was thinking about tigers – that I would like to see a tiger in the wild.",
+      "zh": "我想到的是老虎——我想在野外看到老虎。",
+      "start": 240.35,
+      "end": 244.63
+    },
+    {
+      "speaker": "Beth",
+      "en": "But again, I don't want to just be walking up a mountain and suddenly... \"Oh, a tiger is right in front of me.\"",
+      "zh": "但同样，我不想正走在山上，突然……“哦，一只老虎就在我面前。”",
+      "start": 245.01,
+      "end": 253.53
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would not like that.",
+      "zh": "我不会喜欢那样的。",
+      "start": 253.59,
+      "end": 254.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "No.",
+      "zh": "不。",
+      "start": 255.15,
+      "end": 255.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, would you like to go on a safari, for example?",
+      "zh": "那么，你想去比如野生动物园探险（safari）吗？",
+      "start": 255.49,
+      "end": 258.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would, yes.",
+      "zh": "我想去，是的。",
+      "start": 259.33,
+      "end": 260.57
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would really like to go on safari because you can see so many animals in the wild there.",
+      "zh": "我真的很想去 safari，因为你在那里可以看到很多野生动物。",
+      "start": 260.59,
+      "end": 267.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "All the lions and elephants, hippos.",
+      "zh": "所有的狮子、大象、河马。",
+      "start": 267.93,
+      "end": 271.23
+    },
+    {
+      "speaker": "Beth",
+      "en": "Sounds amazing.",
+      "zh": "听起来很棒。",
+      "start": 271.61,
+      "end": 272.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 279.46,
+      "end": 279.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's time to recap the vocabulary that we used in this podcast.",
+      "zh": "是时候回顾一下这个播客中用到的词汇了。",
+      "start": 279.92,
+      "end": 284.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "We talked about wild animals.",
+      "zh": "我们谈到了 wild animals（野生动物）。",
+      "start": 285.38,
+      "end": 287.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "If an animal is wild, it means it lives without the help of humans.",
+      "zh": "如果一只动物是 wild（野生的），意思是它在没有人类帮助的情况下生活。",
+      "start": 287.9,
+      "end": 293.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we also use wild as a noun – the wild.",
+      "zh": "我们还把 wild 用作名词——the wild（野外/大自然）。",
+      "start": 293.88,
+      "end": 297.86
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, this means places that are natural, where humans don't help animals or plants.",
+      "zh": "这指的是自然的地方，人类在那里不帮助动物或植物。",
+      "start": 298.36,
+      "end": 303.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we talked about some of the animals we want to see, using the structure would like to, plus the infinitive.",
+      "zh": "我们谈到了一些我们想看到的动物，使用了 would like to 加不定式的结构。",
+      "start": 304.62,
+      "end": 312.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, for example, I would like to see lions.",
+      "zh": "比如，I would like to see lions（我想看狮子）。",
+      "start": 312.98,
+      "end": 316.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I would like to go on safari.",
+      "zh": "而 I would like to go on safari（我想去野生动物探险）。",
+      "start": 316.86,
+      "end": 319.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 319.18,
+      "end": 322.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget to go to our website, where you can find a free worksheet to download.",
+      "zh": "别忘了去我们的网站，在那里你可以找到免费练习册下载。",
+      "start": 322.84,
+      "end": 327.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 328.44,
+      "end": 328.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一场简单英语对话回来。",
+      "start": 331.48,
+      "end": 335.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "Goodbye for now!",
+      "zh": "先说再见啦！",
+      "start": 335.98,
+      "end": 336.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 336.76,
+      "end": 337.0
+    }
+  ],
+  "duration": 343.2
+}

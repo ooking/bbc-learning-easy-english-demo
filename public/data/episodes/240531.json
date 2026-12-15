@@ -1,0 +1,599 @@
+{
+  "id": "240531",
+  "pid": "p0j0204j",
+  "title": "Real Easy English: Jobs",
+  "date": "2024-05-31",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_ep5_jobs.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0j0204j",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240531",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "career",
+      "definition": "the jobs we have over time",
+      "zh": "职业生涯"
+    },
+    {
+      "term": "for",
+      "definition": "used to talk about a length of time",
+      "zh": "持续（一段时间）"
+    },
+    {
+      "term": "since",
+      "definition": "used to talk about the time when something started",
+      "zh": "自从"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎收听《Real Easy English》。",
+      "start": 0.05,
+      "end": 4.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 4.47,
+      "end": 10.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 11.05,
+      "end": 11.41
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 11.89,
+      "end": 12.81
+    },
+    {
+      "speaker": "Beth",
+      "en": "Remember, you can find a script for this episode to read along on our website: bbclearningenglish.com.",
+      "zh": "记住，你可以在我们的网站 bbclearningenglish.com 找到本集的文字稿，跟着一起读。",
+      "start": 13.31,
+      "end": 18.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hello, Beth.",
+      "zh": "你好，Beth。",
+      "start": 26.88,
+      "end": 27.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 27.98,
+      "end": 28.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "I’m very well, Neil.",
+      "zh": "我很好，Neil。",
+      "start": 29.38,
+      "end": 30.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 30.5,
+      "end": 31.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 31.12,
+      "end": 32.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "Good.",
+      "zh": "很好。",
+      "start": 32.42,
+      "end": 33.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "What are we talking about in this episode, Neil?",
+      "zh": "Neil，我们这一集聊什么？",
+      "start": 33.06,
+      "end": 36.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, we are going to be talking about jobs and our careers.",
+      "zh": "嗯，我们要聊工作和我们的职业生涯。",
+      "start": 37.14,
+      "end": 42.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, so can you explain the difference between a job and a career?",
+      "zh": "好，你能解释一下 job 和 career 的区别吗？",
+      "start": 43.9,
+      "end": 50.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "可以。",
+      "start": 50.7,
+      "end": 51.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "So our job is what we do for work.",
+      "zh": "我们的 job 就是我们做的工作。",
+      "start": 51.6,
+      "end": 55.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "So I work at BBC Learning English.",
+      "zh": "比如我在 BBC Learning English 工作。",
+      "start": 56.02,
+      "end": 57.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's my job.",
+      "zh": "这是我的工作。",
+      "start": 59.4,
+      "end": 60.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "But career is a word we use to talk more about our work in the long term.",
+      "zh": "但 career 是我们用来谈论长期工作的词。",
+      "start": 60.5,
+      "end": 68.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "So all of the jobs that we've had and the jobs that we might want to do in the future.",
+      "zh": "也就是我们做过的所有工作，以及将来可能想做的工作。",
+      "start": 69.24,
+      "end": 75.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, and also with career, it's a word we use to talk about the type of work we do.",
+      "zh": "好，而且 career 也是我们用来谈论工作类型的词。",
+      "start": 77.28,
+      "end": 84.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "So you might have a career in teaching or a career in TV, for example.",
+      "zh": "比如，你可以从事教学职业，或者从事电视行业。",
+      "start": 84.26,
+      "end": 92.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil.",
+      "zh": "那么，Neil。",
+      "start": 93.2,
+      "end": 94.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "I know you work here at BBC Learning English, of course.",
+      "zh": "我知道你当然在这里 BBC Learning English 工作。",
+      "start": 94.86,
+      "end": 99.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "But have you had any other jobs?",
+      "zh": "但你做过其他工作吗？",
+      "start": 99.28,
+      "end": 102.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, yes.",
+      "zh": "哦，是的。",
+      "start": 102.5,
+      "end": 103.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've had lots of other jobs.",
+      "zh": "我做过很多其他工作。",
+      "start": 103.24,
+      "end": 105.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Before I worked at the BBC, I was a teacher, an English teacher.",
+      "zh": "在 BBC 工作之前，我是一名老师，一名英语老师。",
+      "start": 106.2,
+      "end": 110.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "And before that I had lots of jobs when I was a student.",
+      "zh": "在此之前，我学生时代做过很多工作。",
+      "start": 110.98,
+      "end": 116.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, so how long have you worked at the BBC for?",
+      "zh": "好，那么你在 BBC 工作多久了？",
+      "start": 118.02,
+      "end": 121.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Twenty years.",
+      "zh": "二十年。",
+      "start": 122.72,
+      "end": 123.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "More than 20 years.",
+      "zh": "二十多年了。",
+      "start": 123.32,
+      "end": 124.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh wow!",
+      "zh": "哦，哇！",
+      "start": 124.56,
+      "end": 124.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, so when you were a student and you had jobs, that was quite a long time ago.",
+      "zh": "好，那么你学生时代做那些工作，那是很久以前的事了。",
+      "start": 125.5,
+      "end": 132.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was ages ago, Beth!",
+      "zh": "那是很久以前了，Beth！",
+      "start": 132.56,
+      "end": 133.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Before the internet was invented.",
+      "zh": "在互联网发明之前。",
+      "start": 134.58,
+      "end": 136.46
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 136.46,
+      "end": 138.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "And what jobs did you do when you were a student?",
+      "zh": "你学生时代做过什么工作？",
+      "start": 138.44,
+      "end": 141.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "So when I was a student I worked in a hotel.",
+      "zh": "我学生时代在一家酒店工作过。",
+      "start": 142.3,
+      "end": 145.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "I worked in restaurants as a waiter.",
+      "zh": "我在餐厅当过服务员。",
+      "start": 146.66,
+      "end": 149.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "I worked in a fish and chip shop.",
+      "zh": "我在一家炸鱼薯条店工作过。",
+      "start": 149.52,
+      "end": 150.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "Did you?",
+      "zh": "是吗？",
+      "start": 150.98,
+      "end": 151.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 151.12,
+      "end": 151.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "How long did you work in a fish and chip shop for?",
+      "zh": "你在炸鱼薯条店工作了多久？",
+      "start": 152.4,
+      "end": 154.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "I worked in a fish and chip shop for a summer.",
+      "zh": "我在炸鱼薯条店工作了一个夏天。",
+      "start": 154.72,
+      "end": 158.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "And how about you, Beth.",
+      "zh": "你呢，Beth？",
+      "start": 159.46,
+      "end": 161.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "When did you start working at the BBC?",
+      "zh": "你什么时候开始在 BBC 工作的？",
+      "start": 161.3,
+      "end": 164.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have worked here for around three years.",
+      "zh": "我在这里工作大约三年了。",
+      "start": 164.74,
+      "end": 171.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I've been here since 2021.",
+      "zh": "所以我从 2021 年起就在这里了。",
+      "start": 172.18,
+      "end": 175.24
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I've been working in London for six years, ‘cause I've been here since 2018.",
+      "zh": "但我在伦敦工作六年了，因为我从 2018 年起就在这里了。",
+      "start": 175.82,
+      "end": 184.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, you said that you have worked at the BBC since 2021.",
+      "zh": "那么，Beth，你说你从 2021 年起就在 BBC 工作了。",
+      "start": 185.0,
+      "end": 191.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Since…",
+      "zh": "since……",
+      "start": 191.26,
+      "end": 192.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "What does it mean when we use since?",
+      "zh": "我们用 since 是什么意思？",
+      "start": 192.42,
+      "end": 194.68
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, we use since followed by a date or a point in time and we use it to talk about when something started.",
+      "zh": "嗯，我们用 since 后面跟一个日期或时间点，用来谈论某事开始的时间。",
+      "start": 195.92,
+      "end": 205.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "But also it's something that is still true.",
+      "zh": "但它也是现在仍然成立的事情。",
+      "start": 205.96,
+      "end": 209.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I have been here since 2021 and I still work here now.",
+      "zh": "比如我从 2021 年起就在这里，现在我仍然在这里工作。",
+      "start": 210.26,
+      "end": 216.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "So it's still true.",
+      "zh": "所以这仍然是真的。",
+      "start": 216.36,
+      "end": 217.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, and that's different to for, isn't it?",
+      "zh": "是的，这和 for 不同，对吧？",
+      "start": 217.58,
+      "end": 220.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "When you say I've worked here for twenty years.",
+      "zh": "当你说我在这里工作二十年了。",
+      "start": 220.04,
+      "end": 224.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "We're talking about the length of time.",
+      "zh": "我们谈论的是时间长度。",
+      "start": 224.48,
+      "end": 227.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 228.1,
+      "end": 228.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that can be something that is still true.",
+      "zh": "这可以是现在仍然成立的事情。",
+      "start": 229.22,
+      "end": 232.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, you've worked here for twenty years and you still work here now, but it also could be something in the past.",
+      "zh": "比如，你在这里工作二十年了，现在仍然在这里工作，但它也可以是过去的事情。",
+      "start": 232.12,
+      "end": 240.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, you said you worked in a fish and chip shop for a summer.",
+      "zh": "比如，你说你在一家炸鱼薯条店工作了一个夏天。",
+      "start": 240.72,
+      "end": 245.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that summer has a length of time, it has a start and an end.",
+      "zh": "那个夏天有一个时间长度，它有开始和结束。",
+      "start": 245.54,
+      "end": 249.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "So what is the funniest thing that's ever happened at work, Beth?",
+      "zh": "那么，Beth，工作中发生过最有趣的事情是什么？",
+      "start": 250.94,
+      "end": 256.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, when I was a teenager, I worked at a farm and sometimes the goats would escape.",
+      "zh": "嗯，我十几岁时在一个农场工作，有时山羊会逃跑。",
+      "start": 257.92,
+      "end": 267.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "So I had to run after baby goats and I would have to pick them up and put them back.",
+      "zh": "我不得不追赶小山羊，把它们抱起来放回去。",
+      "start": 267.82,
+      "end": 274.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I got a little cuddle with a baby goat.",
+      "zh": "但我能抱抱小山羊。",
+      "start": 274.0,
+      "end": 277.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "So it was funny, but it was also very nice.",
+      "zh": "所以这很有趣，但也很美好。",
+      "start": 277.48,
+      "end": 280.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ah, that's a nice thing to do in your job!",
+      "zh": "啊，这是工作中一件很好的事情！",
+      "start": 280.36,
+      "end": 283.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "Right, let's recap the words we've learnt today.",
+      "zh": "好，我们来回顾一下今天学到的单词。",
+      "start": 288.82,
+      "end": 291.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had career which means the jobs we've had over time.",
+      "zh": "我们学了 career，意思是我们长期以来做过的工作。",
+      "start": 292.82,
+      "end": 297.46
+    },
+    {
+      "speaker": "",
+      "en": "- which we use to talk about the time when something started.",
+      "zh": "since——我们用它来谈论某事开始的时间。",
+      "start": 298.76,
+      "end": 303.04
+    },
+    {
+      "speaker": "",
+      "en": "- which we can use to talk about a length of time.",
+      "zh": "for——我们可以用它来谈论一段时间长度。",
+      "start": 304.14,
+      "end": 307.7
+    },
+    {
+      "speaker": "",
+      "en": "For example, I've worked at the BBC for 20 years.",
+      "zh": "比如，我在 BBC 工作二十年了。",
+      "start": 307.72,
+      "end": 311.74
+    },
+    {
+      "speaker": "",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集《Real Easy English》就到这里了。",
+      "start": 314.14,
+      "end": 317.44
+    },
+    {
+      "speaker": "",
+      "en": "If you enjoyed this podcast, you can find more activities and courses to help you with your English on our website: bbclearningenglish.com.",
+      "zh": "如果你喜欢这个播客，可以在我们的网站 bbclearningenglish.com 找到更多帮助你学英语的活动和课程。",
+      "start": 317.64,
+      "end": 325.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "Next time, we'll be talking about our habits and daily routines.",
+      "zh": "下次，我们会谈论我们的习惯和日常规律。",
+      "start": 329.08,
+      "end": 334.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then, goodbye.",
+      "zh": "到时见，再见。",
+      "start": 335.08,
+      "end": 335.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 336.26,
+      "end": 336.74
+    }
+  ],
+  "duration": 341.61
+}

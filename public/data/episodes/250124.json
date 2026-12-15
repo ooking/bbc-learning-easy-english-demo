@@ -1,0 +1,641 @@
+{
+  "id": "250124",
+  "pid": "p0klszm6",
+  "title": "Real Easy English: Talking about commmunication",
+  "date": "2025-01-24",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_communication_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0klszm6",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250124",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "communicate",
+      "definition": "speak or write to someone",
+      "zh": "交流；沟通"
+    },
+    {
+      "term": "in person",
+      "definition": "meeting with someone rather than talking to them on the phone",
+      "zh": "当面；亲自见面"
+    },
+    {
+      "term": "prefer",
+      "definition": "like something more than another thing",
+      "zh": "更喜欢；宁愿"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎来到 Real Easy English，在这个播客里，我们用简单的英语进行真实的对话，帮助你学习。",
+      "start": 0.0,
+      "end": 8.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 8.5,
+      "end": 8.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 9.08,
+      "end": 9.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can read along with this podcast and get a worksheet to help you learn on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上跟着这个播客一起读，还能拿到一份帮助你学习的工作表。",
+      "start": 10.48,
+      "end": 15.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi Neil, how are you?",
+      "zh": "嗨，Neil，你怎么样？",
+      "start": 22.97,
+      "end": 24.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, Georgie.",
+      "zh": "我很好，Georgie。",
+      "start": 24.65,
+      "end": 25.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 25.91,
+      "end": 26.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm also pretty good, thank you.",
+      "zh": "我也挺好的，谢谢。",
+      "start": 26.47,
+      "end": 28.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today, we're talking about the ways we communicate.",
+      "zh": "今天我们要聊聊我们沟通的方式。",
+      "start": 29.05,
+      "end": 31.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Now communicate, this means to speak or write to someone.",
+      "zh": "communicate 这个词，意思是和某人说话或写信交流。",
+      "start": 32.37,
+      "end": 36.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, we are communicating now, Georgie, we're speaking in person.",
+      "zh": "是的，Georgie，我们现在就在沟通，我们是当面在说话。",
+      "start": 36.69,
+      "end": 40.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "That means we are both together to talk.",
+      "zh": "那就是说我们两个人聚在一起聊天。",
+      "start": 41.15,
+      "end": 43.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, do you like to speak to people in person?",
+      "zh": "那么 Neil，你喜欢当面和人说话吗？",
+      "start": 44.31,
+      "end": 47.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, sometimes, yes.",
+      "zh": "嗯，有时候喜欢。",
+      "start": 48.25,
+      "end": 50.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "It depends, I guess.",
+      "zh": "我想这要看情况。",
+      "start": 50.43,
+      "end": 51.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like to speak to my friends in person, but I probably prefer to arrange things using email or something like that.",
+      "zh": "我喜欢当面和朋友说话，但安排事情的时候，我大概更喜欢用电子邮件之类的方式。",
+      "start": 52.01,
+      "end": 63.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 63.13,
+      "end": 64.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you like speaking on the phone?",
+      "zh": "你喜欢打电话吗？",
+      "start": 64.67,
+      "end": 66.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, I'm not a big fan of speaking on the phone.",
+      "zh": "不，我不太喜欢打电话。",
+      "start": 67.67,
+      "end": 71.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In fact, I almost hate speaking on the phone.",
+      "zh": "其实，我几乎讨厌打电话。",
+      "start": 71.41,
+      "end": 74.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Really?",
+      "zh": "真的吗？",
+      "start": 75.01,
+      "end": 75.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "What, to anybody?",
+      "zh": "什么，跟谁打都讨厌吗？",
+      "start": 75.97,
+      "end": 76.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No.",
+      "zh": "不是的。",
+      "start": 77.13,
+      "end": 77.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I speak to my family on the phone.",
+      "zh": "我会和家人打电话。",
+      "start": 77.47,
+      "end": 79.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I speak to my friends on the phone as well.",
+      "zh": "我也会和朋友打电话。",
+      "start": 80.33,
+      "end": 82.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But it has to be arranged in advance.",
+      "zh": "但必须事先约好。",
+      "start": 82.33,
+      "end": 85.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't like it when people call me without telling me they're going to call me.",
+      "zh": "我不喜欢别人没提前告诉我，就直接打电话过来。",
+      "start": 85.99,
+      "end": 91.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But I think that's a millennial thing.",
+      "zh": "但我觉得这是千禧一代的特点。",
+      "start": 91.33,
+      "end": 94.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 94.23,
+      "end": 95.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have the same problem?",
+      "zh": "你也有同样的问题吗？",
+      "start": 95.15,
+      "end": 96.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "I used to speak on the phone more, I guess.",
+      "zh": "我想我以前打电话更多一些。",
+      "start": 97.65,
+      "end": 101.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's the strange thing about mobile phones.",
+      "zh": "手机奇怪的地方就在这里。",
+      "start": 101.61,
+      "end": 103.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "They do everything, but we don't really use them to talk on very much, do we?",
+      "zh": "它们什么都能做，但我们其实并不怎么用它们来打电话，对吧？",
+      "start": 104.27,
+      "end": 108.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, no we don't.",
+      "zh": "对，我们确实不怎么用。",
+      "start": 109.49,
+      "end": 111.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I usually just like to communicate with people via text.",
+      "zh": "我通常喜欢用短信和人沟通。",
+      "start": 111.89,
+      "end": 115.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I find it it's less distracting.",
+      "zh": "我觉得这样更不容易分心。",
+      "start": 115.57,
+      "end": 117.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When someone calls me, it takes my attention away from the thing that I'm doing in that moment.",
+      "zh": "当有人给我打电话时，它会把我的注意力从我当时正在做的事情上拉走。",
+      "start": 118.35,
+      "end": 125.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I know what you mean.",
+      "zh": "是啊，我懂你的意思。",
+      "start": 125.69,
+      "end": 126.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sometimes, I think it's more fun to have a conversation on an app because you can send emojis.",
+      "zh": "有时候我觉得在应用上聊天更有趣，因为你可以发表情包。",
+      "start": 127.61,
+      "end": 135.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can send pictures and also you can drop and pick up the conversation over many hours.",
+      "zh": "你可以发图片，还可以在好几个小时里断断续续地聊，随时放下、随时捡起来。",
+      "start": 135.53,
+      "end": 142.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah that's true.",
+      "zh": "对，确实是这样。",
+      "start": 143.27,
+      "end": 144.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And also, you can have group chats on apps as well.",
+      "zh": "而且你还可以在应用上群聊。",
+      "start": 144.35,
+      "end": 147.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's quite nice.",
+      "zh": "那挺不错的。",
+      "start": 147.45,
+      "end": 148.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can do group calls as well but it's not as common.",
+      "zh": "你也可以群组通话，但没那么常见。",
+      "start": 149.03,
+      "end": 152.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't do that much, do you?",
+      "zh": "我不怎么那样做，你呢？",
+      "start": 152.49,
+      "end": 153.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "No.",
+      "zh": "不。",
+      "start": 154.03,
+      "end": 154.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's too much like work.",
+      "zh": "那太像工作了。",
+      "start": 154.39,
+      "end": 155.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 156.49,
+      "end": 157.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you write letters anymore?",
+      "zh": "你现在还写信吗？",
+      "start": 157.65,
+      "end": 159.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't usually write letters, but when it's someone's birthday or a special occasion, I write cards.",
+      "zh": "我通常不写信，但如果是某人的生日或特殊场合，我会写贺卡。",
+      "start": 160.39,
+      "end": 168.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I like to write quite a lot, like a meaningful message to my friends and family.",
+      "zh": "而且我喜欢写很多，比如给朋友和家人写一条有意义的留言。",
+      "start": 168.67,
+      "end": 173.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, it's quite sad, actually, that people don't write letters much anymore because it's a different kind of communication.",
+      "zh": "是啊，其实人们不怎么写信了，这挺可惜的，因为那是另一种沟通方式。",
+      "start": 173.37,
+      "end": 182.33
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's quite special.",
+      "zh": "那很特别。",
+      "start": 182.69,
+      "end": 183.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "You spend a lot of time writing the letter and maybe really thinking about what you want to say.",
+      "zh": "你会花很多时间写信，可能还会认真思考自己想说什么。",
+      "start": 184.55,
+      "end": 190.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, it takes more effort, doesn't it?",
+      "zh": "对，那需要付出更多努力，对吧？",
+      "start": 191.23,
+      "end": 193.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 193.13,
+      "end": 193.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's more, more meaningful.",
+      "zh": "它更有……更有意义。",
+      "start": 193.45,
+      "end": 196.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "Are there any other ways that you like to communicate with people.",
+      "zh": "还有其他你喜欢的与人沟通的方式吗？",
+      "start": 197.13,
+      "end": 200.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you do stuff on social media?",
+      "zh": "你会在社交媒体上做些什么吗？",
+      "start": 201.23,
+      "end": 202.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "会的。",
+      "start": 202.89,
+      "end": 203.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In my old job I used to have some social media accounts where I made teaching content as well.",
+      "zh": "我以前的工作里，我有一些社交媒体账号，我也在上面制作教学内容。",
+      "start": 203.31,
+      "end": 210.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I used to speak a lot with people that I didn't know as well, using their instant messaging, and comments as well.",
+      "zh": "我以前还会用即时通讯和评论，和很多我不认识的人聊天。",
+      "start": 210.19,
+      "end": 220.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't really like commenting on public posts.",
+      "zh": "我不太喜欢在公开帖子下面评论。",
+      "start": 220.95,
+      "end": 224.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "I feel, it feels strange when a stranger says something about my point of view.",
+      "zh": "我觉得，当一个陌生人对我的观点说三道四时，感觉很奇怪。",
+      "start": 225.49,
+      "end": 232.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sometimes, they're quite rude.",
+      "zh": "有时候他们还挺粗鲁的。",
+      "start": 232.59,
+      "end": 233.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, it's a, it's a difficult place to be, the internet.",
+      "zh": "是啊，互联网是个……是个很难待的地方。",
+      "start": 234.47,
+      "end": 237.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, what's your favourite way to communicate?",
+      "zh": "Neil，你最喜欢的沟通方式是什么？",
+      "start": 238.69,
+      "end": 240.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think face to face communication with friends is the best because it's the most fun, the most immediate.",
+      "zh": "我觉得和朋友面对面沟通是最好的，因为那最有趣，也最即时。",
+      "start": 241.85,
+      "end": 252.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "You get to see people's faces.",
+      "zh": "你能看到人们的脸。",
+      "start": 252.49,
+      "end": 254.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "You know how they're responding or reacting.",
+      "zh": "你知道他们在如何回应或反应。",
+      "start": 255.17,
+      "end": 257.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "So how about you, Georgie?",
+      "zh": "那么你呢，Georgie？",
+      "start": 259.09,
+      "end": 260.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think I like instant messaging apps because they are the easiest way to communicate for me.",
+      "zh": "我觉得我喜欢即时通讯应用，因为对我来说它们是最容易的沟通方式。",
+      "start": 261.05,
+      "end": 267.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap some of the vocabulary we heard during the conversation.",
+      "zh": "让我们回顾一下对话中听到的一些词汇。",
+      "start": 273.5,
+      "end": 276.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We had communicate, speak or write to someone.",
+      "zh": "我们学了 communicate，和某人说话或写信交流。",
+      "start": 277.78,
+      "end": 281.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard in person, meeting with someone rather than talking on the phone or writing to them.",
+      "zh": "我们听到了 in person，和某人见面，而不是打电话或写信。",
+      "start": 281.8,
+      "end": 287.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Prefer, like something more than another thing.",
+      "zh": "Prefer，更喜欢某样东西胜过另一样。",
+      "start": 287.38,
+      "end": 290.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I prefer instant messaging apps to phoning someone.",
+      "zh": "比如，我更喜欢用即时通讯应用，而不是给某人打电话。",
+      "start": 290.96,
+      "end": 295.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we learnt some superlatives, ways to talk about something being the best.",
+      "zh": "我们还学了一些最高级，用来谈论某样东西是最好的说法。",
+      "start": 296.12,
+      "end": 300.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, we had best and we also heard easiest.",
+      "zh": "比如，我们学了 best，还听到了 easiest。",
+      "start": 300.96,
+      "end": 304.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 305.3,
+      "end": 305.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, I think instant messaging is the easiest way to talk to my friends.",
+      "zh": "比如，我觉得即时通讯是我和朋友聊天最容易的方式。",
+      "start": 305.74,
+      "end": 310.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 312.26,
+      "end": 315.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "To test what you've learned, try the worksheet on our website.",
+      "zh": "想测试你学到了什么，试试我们网站上的工作表吧。",
+      "start": 315.7,
+      "end": 319.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find a link in the notes for this episode.",
+      "zh": "你可以在本期节目的说明里找到链接。",
+      "start": 319.74,
+      "end": 322.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Next week, we'll talk about our wishes.",
+      "zh": "下周我们会聊聊我们的愿望。",
+      "start": 323.24,
+      "end": 325.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "See you then.",
+      "zh": "到时候见。",
+      "start": 326.18,
+      "end": 326.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 326.8,
+      "end": 327.06
+    }
+  ],
+  "duration": 340.13
+}

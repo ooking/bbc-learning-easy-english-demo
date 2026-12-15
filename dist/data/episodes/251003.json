@@ -1,0 +1,632 @@
+{
+  "id": "251003",
+  "pid": "p0m6j3g6",
+  "title": "Real Easy English: Talking about snacks",
+  "date": "2025-10-03",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_snacks_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0m6j3g6",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/251003",
+  "worksheet": null,
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_snacks_transcript.pdf",
+  "vocab": [
+    {
+      "term": "snack",
+      "definition": "small thing that we eat between meals",
+      "zh": "零食/小吃"
+    },
+    {
+      "term": "snack on",
+      "definition": "(phrasal verb) eat a little bit of something over a period of time",
+      "zh": "吃……当零食"
+    },
+    {
+      "term": "junk food",
+      "definition": "food that is bad for our health",
+      "zh": "垃圾食品"
+    },
+    {
+      "term": "guilty pleasure",
+      "definition": "something we enjoy even though we know it's bad for us",
+      "zh": "负罪享受（明知不好却喜欢的东西）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.8
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 4.52,
+      "end": 10.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.68,
+      "end": 11.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 11.28,
+      "end": 12.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Why not watch a video version of this podcast on our website so that you can read the subtitles as you listen?",
+      "zh": "为什么不在我们的网站上看这个播客的视频版，这样你就可以边听边读字幕了？",
+      "start": 12.72,
+      "end": 19.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 20.48,
+      "end": 20.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hello, Neil.",
+      "zh": "你好，Neil。",
+      "start": 29.26,
+      "end": 29.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 29.8,
+      "end": 30.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well.",
+      "zh": "我很好。",
+      "start": 30.54,
+      "end": 31.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you, Beth?",
+      "zh": "你呢，Beth？",
+      "start": 31.46,
+      "end": 32.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very good, thank you.",
+      "zh": "我非常好，谢谢。",
+      "start": 32.24,
+      "end": 34.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "I am quite hungry, though.",
+      "zh": "不过，我有点饿。",
+      "start": 34.12,
+      "end": 36.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, it's nearly lunch.",
+      "zh": "对，快到午饭时间了。",
+      "start": 37.12,
+      "end": 38.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "And before we came in here, I had a little snack.",
+      "zh": "在我们进来之前，我吃了一点小零食。",
+      "start": 38.4,
+      "end": 42.24
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, what did you have?",
+      "zh": "哦，你吃了什么？",
+      "start": 42.62,
+      "end": 43.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "I had an apple.",
+      "zh": "我吃了一个苹果。",
+      "start": 44.06,
+      "end": 44.86
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's very healthy.",
+      "zh": "那很健康。",
+      "start": 45.48,
+      "end": 46.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "And interestingly, today we are talking about snacks.",
+      "zh": "有趣的是，今天我们来聊零食。",
+      "start": 47.48,
+      "end": 50.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "They are the small things that we eat between meals.",
+      "zh": "它们是我们在两餐之间吃的小东西。",
+      "start": 51.68,
+      "end": 54.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "I could really do with a snack because it's not quite lunchtime.",
+      "zh": "我真的很想吃点零食，因为还没到午饭时间。",
+      "start": 55.3,
+      "end": 58.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, you had an apple before we started this podcast – do you have snacks often?",
+      "zh": "你在这个播客开始前吃了一个苹果——你经常吃零食吗？",
+      "start": 59.48,
+      "end": 64.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do have snacks often.",
+      "zh": "我经常吃零食。",
+      "start": 65.24,
+      "end": 67.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like snacks.",
+      "zh": "我喜欢零食。",
+      "start": 67.38,
+      "end": 68.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "But snacks can be healthy or unhealthy.",
+      "zh": "但零食可以健康，也可以不健康。",
+      "start": 70.24,
+      "end": 72.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I had an apple – that makes me sound very good.",
+      "zh": "我吃了一个苹果——这让我听起来很不错。",
+      "start": 73.9,
+      "end": 77.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do like to have an apple for a snack, but I also like unhealthy snacks too.",
+      "zh": "我确实喜欢吃苹果当零食，但我也喜欢不健康的零食。",
+      "start": 78.52,
+      "end": 84.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you have some unhealthy snacks with you today at work?",
+      "zh": "你今天在上班的地方带了不健康的零食吗？",
+      "start": 84.88,
+      "end": 88.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think I have a chocolate bar.",
+      "zh": "我想我有一块巧克力。",
+      "start": 88.72,
+      "end": 90.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "Ooh!",
+      "zh": "哦！",
+      "start": 90.82,
+      "end": 91.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "And maybe some crisps.",
+      "zh": "可能还有一些薯片。",
+      "start": 91.36,
+      "end": 92.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "No other fruit?",
+      "zh": "没有其他水果了？",
+      "start": 94.2,
+      "end": 95.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do – I have an orange.",
+      "zh": "有——我有一个橙子。",
+      "start": 95.96,
+      "end": 97.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, you've got loads of snacks!",
+      "zh": "哦，你有好多零食！",
+      "start": 97.72,
+      "end": 99.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "I always bring a box of snacks to work.",
+      "zh": "我总是带一盒零食去上班。",
+      "start": 100.44,
+      "end": 103.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I do the same.",
+      "zh": "对，我也一样。",
+      "start": 103.62,
+      "end": 105.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "I have some rice cakes with me today.",
+      "zh": "我今天带了一些米饼。",
+      "start": 106.02,
+      "end": 108.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I also have a little oat bar, and the oat bar – in my head, I like to think it's healthy, like a healthy snack, but it's probably full of sugar.",
+      "zh": "我还有一根小燕麦棒，在我心里，我喜欢觉得它是健康的，像健康零食，但它可能全是糖。",
+      "start": 109.82,
+      "end": 121.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 121.06,
+      "end": 122.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "When you're not at work, do you have a favourite kind of snack when you're just hanging around at home?",
+      "zh": "不在上班的时候，你在家闲逛时，有最喜欢的零食吗？",
+      "start": 122.02,
+      "end": 129.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "This will make me sound very healthy, but I really like eating frozen fruit.",
+      "zh": "这会让我听起来很健康，但我真的很喜欢吃冷冻水果。",
+      "start": 130.6,
+      "end": 135.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, in my freezer, I have frozen mango, frozen grapes, frozen pineapple, frozen berries.",
+      "zh": "比如，在我的冰箱里，我有冷冻芒果、冷冻葡萄、冷冻菠萝、冷冻浆果。",
+      "start": 136.2,
+      "end": 145.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I like to put them in a glass, and I give them a wash, and then I just eat the frozen fruit.",
+      "zh": "我喜欢把它们放进玻璃杯，洗一下，然后就吃冷冻水果。",
+      "start": 145.34,
+      "end": 150.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "And it's a very... It's a good snack after dinner, if I'm still a bit hungry but I shouldn't have something a bit naughty – so, then I have some fruit.",
+      "zh": "它是一个非常……晚饭后很好的零食，如果我还有点饿，但不应该吃有点放纵的东西——那我就吃点水果。",
+      "start": 151.0,
+      "end": 161.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's a good snack.",
+      "zh": "那是很好的零食。",
+      "start": 161.84,
+      "end": 162.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, if you're at home, what kind of snacks do you have?",
+      "zh": "如果你在家，你会吃什么样的零食？",
+      "start": 163.46,
+      "end": 167.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, it depends.",
+      "zh": "看情况。",
+      "start": 168.56,
+      "end": 169.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like to have a snack when I'm... If I'm preparing a meal, sometimes I like to have a nibble of maybe crisps, or nuts, olives – that kind of thing.",
+      "zh": "我喜欢在……如果我在准备一顿饭，有时我喜欢吃一点薯片，或者坚果、橄榄——那类东西。",
+      "start": 169.92,
+      "end": 184.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Nice.",
+      "zh": "不错。",
+      "start": 185.36,
+      "end": 185.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "You don't snack on the food you're making while you're making it?",
+      "zh": "你不会在做饭的时候吃你正在做的食物吗？",
+      "start": 185.82,
+      "end": 189.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, I just taste the food that I'm making.",
+      "zh": "不会，我只是尝尝我正在做的食物。",
+      "start": 189.6,
+      "end": 191.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 191.54,
+      "end": 192.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, by the time it's ready, often I'm full.",
+      "zh": "所以等它做好了，我经常已经饱了。",
+      "start": 192.54,
+      "end": 197.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's very silly!",
+      "zh": "那太傻了！",
+      "start": 198.64,
+      "end": 199.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, you have healthy and unhealthy snacks.",
+      "zh": "你有健康的和不健康的零食。",
+      "start": 201.08,
+      "end": 204.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "Generally, is it good to snack, do you think?",
+      "zh": "你觉得一般来说，吃零食好吗？",
+      "start": 205.54,
+      "end": 210.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think, actually, it's not very good to snack.",
+      "zh": "我觉得其实吃零食不太好。",
+      "start": 210.62,
+      "end": 213.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think your stomach needs a rest – needs a break between meals.",
+      "zh": "我觉得你的胃需要休息——两餐之间需要休息一下。",
+      "start": 214.1,
+      "end": 218.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, eating all the time is not very good for you, I think.",
+      "zh": "所以一直吃东西对你不太好，我觉得。",
+      "start": 219.34,
+      "end": 222.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 222.9,
+      "end": 223.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's quite easy as well to snack on junk food because a lot of the snacks out there – if you go to the supermarket and you see snacks, they might look healthy but they're not.",
+      "zh": "吃垃圾食品当零食也很容易，因为市面上很多零食——如果你去超市看到零食，它们可能看起来健康，但其实不健康。",
+      "start": 223.62,
+      "end": 239.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "They are junk food.",
+      "zh": "它们是垃圾食品。",
+      "start": 239.76,
+      "end": 240.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "They're really bad for you.",
+      "zh": "它们对你真的很不好。",
+      "start": 241.06,
+      "end": 243.24
+    },
+    {
+      "speaker": "Beth",
+      "en": "Like the oat bars that I have – the oats are good but, like I said, the rest of the ingredients are definitely not healthy.",
+      "zh": "就像我带的燕麦棒——燕麦是好的，但就像我说的，其他配料绝对不健康。",
+      "start": 243.5,
+      "end": 250.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you have a guilty pleasure for a snack?",
+      "zh": "你有让你有负罪感的零食享受吗？",
+      "start": 250.6,
+      "end": 253.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "It used to be biscuits.",
+      "zh": "以前是饼干。",
+      "start": 255.94,
+      "end": 257.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "Biscuits were my guilty pleasure.",
+      "zh": "饼干曾是我的负罪享受。",
+      "start": 257.74,
+      "end": 259.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would try not to eat them but I would anyway.",
+      "zh": "我会尽量不吃它们，但还是会吃。",
+      "start": 259.48,
+      "end": 261.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I don't really eat biscuits anymore.",
+      "zh": "但我现在不怎么吃饼干了。",
+      "start": 263.08,
+      "end": 265.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm not sure I have a guilty pleasure now.",
+      "zh": "我不确定我现在还有没有负罪享受。",
+      "start": 266.82,
+      "end": 268.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you?",
+      "zh": "你有吗？",
+      "start": 268.92,
+      "end": 269.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think eating biscuits late in the evening is a bad habit and a guilty pleasure, because if you're watching a film or something on TV, it's quite nice to have biscuits with your tea or something.",
+      "zh": "我觉得深夜吃饼干是个坏习惯，也是一种负罪享受，因为如果你在看电影或电视上的什么节目，配着茶吃饼干之类的很不错。",
+      "start": 270.12,
+      "end": 284.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's true.",
+      "zh": "没错。",
+      "start": 285.52,
+      "end": 286.04
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 286.04,
+      "end": 293.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's recap the language we heard during the conversation.",
+      "zh": "我们来回顾一下对话中听到的语言。",
+      "start": 293.36,
+      "end": 297.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had snack – and a snack is a small thing that you eat between meals.",
+      "zh": "我们学了 snack——零食是你在两餐之间吃的小东西。",
+      "start": 298.18,
+      "end": 303.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also use snack on something – that's a phrasal verb, and it means to eat a little bit of something over a period of time.",
+      "zh": "我们也用 snack on something——那是一个短语动词，意思是在一段时间内吃一点某样东西。",
+      "start": 304.32,
+      "end": 313.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, for example, I snack on peanuts while I'm cooking.",
+      "zh": "比如，我做饭时吃花生当零食。",
+      "start": 313.58,
+      "end": 317.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "Some snacks are junk food – that is food that is bad for us.",
+      "zh": "有些零食是 junk food——那是对我们不好的食物。",
+      "start": 318.52,
+      "end": 322.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "If a food is a guilty pleasure, we enjoy it even though we know it's bad for us.",
+      "zh": "如果一种食物是 guilty pleasure，我们享受它，即使知道它对我们不好。",
+      "start": 323.9,
+      "end": 329.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一期 Real Easy English 就到这里。",
+      "start": 330.24,
+      "end": 333.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "You can learn more phrasal verbs for eating with Georgie's series Phrasal Verbs with Georgie.",
+      "zh": "你可以通过 Georgie 的系列 Phrasal Verbs with Georgie 学习更多关于吃的短语动词。",
+      "start": 333.98,
+      "end": 341.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "Find it on our website: bbclearningenglish.com.",
+      "zh": "在我们的网站上找到它：bbclearningenglish.com。",
+      "start": 341.84,
+      "end": 343.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you can also find a free worksheet on our website to practise what you've heard in this podcast.",
+      "zh": "你还可以在我们的网站上找到免费练习题，练习你听到的内容。",
+      "start": 345.78,
+      "end": 352.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "谢谢你的收听，再见。",
+      "start": 352.94,
+      "end": 354.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 354.26,
+      "end": 354.58
+    }
+  ],
+  "duration": 360.44
+}

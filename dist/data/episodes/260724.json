@@ -1,0 +1,562 @@
+{
+  "id": "260724",
+  "pid": "p0ny394c",
+  "title": "Real Easy English: Talking about your family tree",
+  "date": "2026-07-24",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260724_REE_family_tree_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0ny394c",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260724",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260724_REE_family_tree_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260724_REE_family_tree_transcript.pdf",
+  "vocab": [
+    {
+      "term": "close with / close to",
+      "definition": "seeing regularly and friendly with",
+      "zh": "关系亲近的；经常见面、相处融洽"
+    },
+    {
+      "term": "family tree",
+      "definition": "diagram or image which shows members of your wider family and their connections to each other",
+      "zh": "家谱；家族树"
+    },
+    {
+      "term": "ancestors",
+      "definition": "relatives from a long time ago",
+      "zh": "祖先；先人"
+    },
+    {
+      "term": "look up",
+      "definition": "find out information",
+      "zh": "查阅；查找（信息）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hello, I'm Phil.",
+      "zh": "你好，我是 Phil。",
+      "start": 0.0,
+      "end": 1.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 2.04,
+      "end": 3.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "Welcome to Real Easy English.",
+      "zh": "欢迎收听 Real Easy English。",
+      "start": 3.74,
+      "end": 5.94
+    },
+    {
+      "speaker": "Phil",
+      "en": "Remember, you can find the vocabulary from this episode and test yourself with a free worksheet on our website, bbclearningenglish.com.",
+      "zh": "别忘了，你可以在我们的网站 bbclearningenglish.com 上找到本集的词汇，还可以用免费学习资料来测试自己。",
+      "start": 6.38,
+      "end": 10.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hi Georgie, how are you?",
+      "zh": "嗨，Georgie，你好吗？",
+      "start": 18.48,
+      "end": 20.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you, Phil.",
+      "zh": "我很好，谢谢你，Phil。",
+      "start": 20.36,
+      "end": 22.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 22.08,
+      "end": 22.72
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm really good.",
+      "zh": "我非常好。",
+      "start": 22.82,
+      "end": 24.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "Today we're going to talk about our families and particularly our extended families.",
+      "zh": "今天我们要聊聊我们的家庭，特别是我们的大家庭成员。",
+      "start": 24.52,
+      "end": 30.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "Georgie, do you have a big family?",
+      "zh": "Georgie，你的家庭大吗？",
+      "start": 31.86,
+      "end": 34.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't actually.",
+      "zh": "其实不大。",
+      "start": 35.28,
+      "end": 36.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I have my two parents, a sister and then outside of that, my family is quite small.",
+      "zh": "我有父母两人、一个姐妹，除此之外，我的家人就比较少了。",
+      "start": 37.28,
+      "end": 43.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've got one aunt, two uncles, and only one of my uncles has children, so I don't have many cousins.",
+      "zh": "我有一个阿姨、两个叔叔，而且只有一个叔叔有孩子，所以我的表兄弟姐妹不多。",
+      "start": 44.18,
+      "end": 51.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 52.14,
+      "end": 52.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you have a big family?",
+      "zh": "你的家庭大吗？",
+      "start": 52.94,
+      "end": 55.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "Actually, my family is probably similar.",
+      "zh": "其实，我家情况可能差不多。",
+      "start": 56.04,
+      "end": 56.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "I've got... I've got a brother, and then I've got two aunts, three uncles.",
+      "zh": "我有……我有一个兄弟，然后有两个阿姨、三个叔叔。",
+      "start": 57.8,
+      "end": 63.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "I've got... Well, I've got three cousins that I know and a cousin somewhere lost in Australia.",
+      "zh": "我有……嗯，我认识的表兄弟姐妹有三个，还有一个表亲不知道在哪儿，好像在澳大利亚失联了。",
+      "start": 64.54,
+      "end": 70.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh wow!",
+      "zh": "哦，哇！",
+      "start": 70.5,
+      "end": 71.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Interesting.",
+      "zh": "有意思。",
+      "start": 71.7,
+      "end": 71.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, we both have quite small extended families.",
+      "zh": "所以，我们俩的大家庭都比较小。",
+      "start": 72.54,
+      "end": 75.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you see yours much?",
+      "zh": "你经常见到你的亲戚们吗？",
+      "start": 76.5,
+      "end": 78.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "Usually only at times, like at Christmas I'll often see especially my uncles and my aunts.",
+      "zh": "通常只在某些时候，比如圣诞节，我经常会见到我的叔叔和阿姨。",
+      "start": 78.42,
+      "end": 83.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "I see them fairly regularly.",
+      "zh": "我见他们的次数还算比较规律。",
+      "start": 84.04,
+      "end": 85.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "My cousins – yeah, often Christmas or New Year or something like that.",
+      "zh": "我的表兄弟姐妹——对，经常是圣诞节或新年之类的时候见。",
+      "start": 86.16,
+      "end": 90.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Same with me, really.",
+      "zh": "我也差不多，真的。",
+      "start": 90.94,
+      "end": 92.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Growing up, my uncle, who has children who are my cousins, they lived quite far away, so it was similar.",
+      "zh": "小时候，我那个有孩子的叔叔——他的孩子就是我的表兄弟姐妹——他们住得很远，所以情况也差不多。",
+      "start": 92.88,
+      "end": 101.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We only really saw them at Christmas and times like that.",
+      "zh": "我们真的只有在圣诞节和类似的时候才见到他们。",
+      "start": 101.76,
+      "end": 105.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And nowadays I only really see my extended family at events like weddings and, sadly, funerals.",
+      "zh": "而现在，我真的只有在婚礼，还有很遗憾，葬礼这样的场合才会见到我的大家庭成员。",
+      "start": 105.8,
+      "end": 113.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'd probably like to see them more.",
+      "zh": "我大概希望能多见见他们。",
+      "start": 113.86,
+      "end": 115.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But this is life.",
+      "zh": "但生活就是这样。",
+      "start": 116.16,
+      "end": 117.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 117.76,
+      "end": 118.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "Georgie, what about your grandparents?",
+      "zh": "Georgie，那你的祖父母呢？",
+      "start": 118.76,
+      "end": 120.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "Have you been close with your grandparents?",
+      "zh": "你和你的祖父母关系亲近吗？",
+      "start": 121.2,
+      "end": 122.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "亲近。",
+      "start": 123.58,
+      "end": 123.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, sadly, I don't have any grandparents left.",
+      "zh": "嗯，很遗憾，我已经没有祖父母在世了。",
+      "start": 124.44,
+      "end": 127.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They've all died, but I was really close with particularly my grandmothers.",
+      "zh": "他们都去世了，但我和他们关系特别亲近，尤其是两位祖母。",
+      "start": 127.18,
+      "end": 135.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Both of them lived quite close to me, so that was really nice.",
+      "zh": "她们俩都住得离我很近，所以真的很好。",
+      "start": 136.02,
+      "end": 137.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I could spend a lot of time with them.",
+      "zh": "我能花很多时间和她们在一起。",
+      "start": 137.52,
+      "end": 139.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They were big personalities – really funny, really loving, caring.",
+      "zh": "她们性格都很鲜明——特别有趣、特别慈爱、很会关心人。",
+      "start": 140.28,
+      "end": 146.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And yeah, I was really close with them.",
+      "zh": "对，我和她们关系真的很亲近。",
+      "start": 147.08,
+      "end": 148.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 148.6,
+      "end": 149.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, I think for me it's kind of similar to your story, really.",
+      "zh": "对，我觉得我的情况和你的经历有点像，真的。",
+      "start": 149.64,
+      "end": 153.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "I don't have any grandparents now, but when I was younger, the two grandparents that were still alive then, I was quite close to.",
+      "zh": "我现在也没有祖父母了，但我小时候，和当时还在世的那两位祖父母关系挺亲近的。",
+      "start": 153.4,
+      "end": 162.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "I used to see my granddad every week.",
+      "zh": "我以前每周都会见我爷爷。",
+      "start": 162.58,
+      "end": 164.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "He used to come and do the shopping for my mum, and I'd see my grandma quite regularly as well.",
+      "zh": "他以前会来帮我妈妈买东西，我也经常能见到我奶奶。",
+      "start": 164.82,
+      "end": 171.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, I was quite close with them when I was younger.",
+      "zh": "对，我小时候和他们关系挺亲近的。",
+      "start": 172.72,
+      "end": 174.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "To talk about our extended families, we often look at family trees.",
+      "zh": "聊到大家庭时，我们经常会看家谱（家族树）。",
+      "start": 175.16,
+      "end": 181.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's like a diagram that shows your family history.",
+      "zh": "那就像一张展示你家族历史的图表。",
+      "start": 181.46,
+      "end": 184.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you researched your family tree?",
+      "zh": "你研究过你的家谱吗？",
+      "start": 185.96,
+      "end": 188.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "I personally haven't researched my family tree, but other people in my family have researched it quite a lot, so I can see the bits of my family going back lots of generations – going back to Scotland, to Ireland, to Norway, to Armenia and places like this.",
+      "zh": "我自己没研究过我的家谱，但我家里其他人研究了很多，所以我能看到我家族的各个分支追溯很多代——追溯到苏格兰、爱尔兰、挪威、亚美尼亚等地方。",
+      "start": 188.82,
+      "end": 208.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 208.7,
+      "end": 209.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, your ancestors are from all over the world, it sounds like?",
+      "zh": "所以听起来，你的祖先来自世界各地？",
+      "start": 209.24,
+      "end": 213.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "Quite a few places, yeah.",
+      "zh": "来自挺多地方的，对。",
+      "start": 213.32,
+      "end": 214.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I also have not researched my family tree, but I really would like to because I do know that my great grandmother was Italian and my great grandfather was from the US, so I would love to, kind of, find some family members from those countries and maybe become close with them.",
+      "zh": "对，我也没研究过我的家谱，但我真的很想研究，因为我知道我的曾祖母是意大利人，我的曾祖父来自美国，所以我很想找到那些国家的家人，也许还能和他们变得亲近。",
+      "start": 215.38,
+      "end": 237.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think that would be really interesting to, kind of, understand more about my history.",
+      "zh": "我觉得那会真的很有意思，能让我更了解自己的家族历史。",
+      "start": 237.76,
+      "end": 242.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you want to know more about your family history, I think you can often look it up.",
+      "zh": "如果你想更了解自己的家族历史，我觉得你通常可以去查。",
+      "start": 244.3,
+      "end": 250.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can... you can look it up in records in government offices, but also I think there's a lot of websites where you can look things up now and find... find out your family history – find out about your ancestors.",
+      "zh": "你可以……你可以在政府部门的记录里查，不过我觉得现在也有很多网站，你可以在上面查找信息，找到……了解你的家族历史——了解你的祖先。",
+      "start": 250.26,
+      "end": 263.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 263.56,
+      "end": 263.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, actually, there is a story that my family tells that I'm not sure is true, but one of my ancestors apparently has a connection to royalty – a big event in history.",
+      "zh": "嗯，其实我们家流传着一个故事，我不确定是不是真的，但据说我的一个祖先和王室有关系——和历史上的一件大事有关。",
+      "start": 263.9,
+      "end": 277.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But again, I don't know if it's true, so I'd love to look it up and find out the facts.",
+      "zh": "但还是那句话，我不知道这是不是真的，所以我想去查一查，弄清事实。",
+      "start": 278.26,
+      "end": 284.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think that would be good.",
+      "zh": "我觉得那会很好。",
+      "start": 284.54,
+      "end": 285.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 285.76,
+      "end": 292.75
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's recap the vocabulary that we've looked at in this episode, starting with close.",
+      "zh": "我们来回顾一下本集学到的词汇，先从 close 开始。",
+      "start": 292.75,
+      "end": 298.43
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you're close with or close to a family member, then it's someone whom you see a lot and you get on well with.",
+      "zh": "如果你和某个家人 close with 或 close to，意思就是你经常见到他/她，而且相处得很好。",
+      "start": 298.77,
+      "end": 307.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Your family tree is a diagram or image which shows your family history.",
+      "zh": "你的 family tree（家谱）是一张展示你家族历史的图表或图片。",
+      "start": 307.67,
+      "end": 312.37
+    },
+    {
+      "speaker": "Phil",
+      "en": "Your ancestors are your relatives from a long time ago.",
+      "zh": "你的 ancestors（祖先）是你很久以前的亲人。",
+      "start": 312.61,
+      "end": 316.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Lots of people like to look up their ancestors.",
+      "zh": "很多人喜欢查找自己祖先的信息。",
+      "start": 317.07,
+      "end": 319.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you look something up, you try to find out information – for example, by searching online or reading books.",
+      "zh": "如果你 look something up，意思就是你试图查到信息——比如通过上网搜索或看书。",
+      "start": 319.85,
+      "end": 326.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "本集 Real Easy English 就到这里。",
+      "start": 327.15,
+      "end": 330.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "We'll be back next week with another episode in easy English.",
+      "zh": "下周我们会带着另一集简单英语节目回来。",
+      "start": 330.91,
+      "end": 335.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And if you want to learn to talk more about your family, we have a collection of episodes all about this topic.",
+      "zh": "如果你想学习更多谈论家人的表达，我们有一系列关于这个话题的节目。",
+      "start": 335.79,
+      "end": 341.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "请访问 bbclearningenglish.com。",
+      "start": 342.21,
+      "end": 342.69
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye for now!",
+      "zh": "先说再见啦！",
+      "start": 345.35,
+      "end": 345.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 345.83,
+      "end": 349.91
+    }
+  ],
+  "duration": 349.91
+}

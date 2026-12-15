@@ -1,0 +1,525 @@
+{
+  "id": "260612",
+  "pid": "p0nrltz6",
+  "title": "Real Easy English: Talking about hot weather",
+  "date": "2026-06-12",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260612_REE_hot_weather_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0nrltz6",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260612",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260612_REE_hot_weather_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260612_REE_hot_weather_transcript.pdf",
+  "vocab": [
+    {
+      "term": "heatwave",
+      "definition": "period of time when the weather is hotter than normal for that time of year",
+      "zh": "热浪"
+    },
+    {
+      "term": "make the most of (something)",
+      "definition": "enjoy something as much as you can",
+      "zh": "充分利用（某事）"
+    },
+    {
+      "term": "cool down / cool off",
+      "definition": "feel less hot",
+      "zh": "凉快下来"
+    },
+    {
+      "term": "air conditioning / air con / AC",
+      "definition": "method of making the air cooler in an enclosed space",
+      "zh": "空调系统 / 空调"
+    },
+    {
+      "term": "air conditioner",
+      "definition": "machine that makes the air cooler",
+      "zh": "空调（机器）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hello and welcome to Real Easy English from BBC Learning English.",
+      "zh": "你好，欢迎来到 BBC Learning English 的 Real Easy English。",
+      "start": 0.05,
+      "end": 5.79
+    },
+    {
+      "speaker": "Phil",
+      "en": "Each week we have a real conversation in easy English to help you learn.",
+      "zh": "每周我们都会用简单的英语进行一场真实对话，帮助你学习。",
+      "start": 6.57,
+      "end": 12.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 13.15,
+      "end": 13.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 13.97,
+      "end": 14.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find a video version of this podcast on our website, along with a free worksheet, subtitles and a transcript.",
+      "zh": "你可以在我们的网站上找到这个播客的视频版，还有免费的学习资料、字幕和文字稿。",
+      "start": 15.21,
+      "end": 22.97
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 23.33,
+      "end": 23.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, how are things, Becca?",
+      "zh": "那么 Becca，最近怎么样？",
+      "start": 31.97,
+      "end": 33.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, things are going really well, thank you, Phil.",
+      "zh": "嗯，一切都很好，谢谢你，Phil。",
+      "start": 33.89,
+      "end": 36.79
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've just had a really lovely weekend.",
+      "zh": "我们刚过了一个非常愉快的周末。",
+      "start": 36.89,
+      "end": 39.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's very sunny, very nice.",
+      "zh": "天气很晴朗，非常好。",
+      "start": 39.65,
+      "end": 41.73
+    },
+    {
+      "speaker": "Becca",
+      "en": "How are things for you?",
+      "zh": "你最近怎么样？",
+      "start": 41.87,
+      "end": 42.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, they're very good.",
+      "zh": "嗯，我很好。",
+      "start": 43.57,
+      "end": 44.59
+    },
+    {
+      "speaker": "Phil",
+      "en": "As you said, it was a very sunny weekend and, yeah, I love the sunshine.",
+      "zh": "就像你说的，这是个阳光明媚的周末，而且，我很喜欢阳光。",
+      "start": 44.59,
+      "end": 50.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "I love it when the weather is a bit warmer.",
+      "zh": "我喜欢天气暖和一点的时候。",
+      "start": 50.43,
+      "end": 53.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's what we're going to be talking about today.",
+      "zh": "这正是我们今天要聊的。",
+      "start": 53.69,
+      "end": 56.61
+    },
+    {
+      "speaker": "Phil",
+      "en": "We're going to be talking about hot weather and what you do to stay cool.",
+      "zh": "我们要聊聊炎热的天气，以及你会做什么来保持凉爽。",
+      "start": 56.97,
+      "end": 61.23
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I love hot weather.",
+      "zh": "是啊，我喜欢炎热的天气。",
+      "start": 61.23,
+      "end": 63.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm very excited for summer to come here soon.",
+      "zh": "我非常期待夏天快点到来。",
+      "start": 64.89,
+      "end": 69.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "I really enjoy eating ice cream when it is very hot.",
+      "zh": "天气很热的时候，我真的很喜欢吃冰淇淋。",
+      "start": 70.35,
+      "end": 74.29
+    },
+    {
+      "speaker": "Becca",
+      "en": "That helps me to stay cool.",
+      "zh": "那能帮我保持凉爽。",
+      "start": 74.55,
+      "end": 75.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 76.45,
+      "end": 77.01
+    },
+    {
+      "speaker": "Phil",
+      "en": "Are there any other things?",
+      "zh": "还有其他事情吗？",
+      "start": 77.11,
+      "end": 78.25
+    },
+    {
+      "speaker": "Phil",
+      "en": "Are there any activities that you do when the weather's hot?",
+      "zh": "天气热的时候，你会做哪些活动吗？",
+      "start": 78.39,
+      "end": 81.67
+    },
+    {
+      "speaker": "Becca",
+      "en": "You mean apart from eating ice cream...",
+      "zh": "你是说除了吃冰淇淋之外……",
+      "start": 81.67,
+      "end": 83.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "Apart from eating ice cream, yeah!",
+      "zh": "除了吃冰淇淋，对！",
+      "start": 83.63,
+      "end": 84.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "I really don't like being hot when I'm in the city because I feel like the heat, kind of, stays and it's very difficult to find, like, a swimming pool or... I love to go to the beach.",
+      "zh": "我真的不喜欢在城市里感到炎热，因为我觉得热气好像会滞留，很难找到游泳池或者……我喜欢去海滩。",
+      "start": 86.05,
+      "end": 98.77
+    },
+    {
+      "speaker": "Becca",
+      "en": "I think being in water can really help you cool down.",
+      "zh": "我觉得待在水里真的能帮你凉快下来。",
+      "start": 98.77,
+      "end": 102.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about yourself?",
+      "zh": "你呢？",
+      "start": 102.51,
+      "end": 103.45
+    },
+    {
+      "speaker": "Phil",
+      "en": "When it's really hot, when we get a heatwave, which is when you get a few days and it's a long way above normal temperatures, then I like to put a paddling pool in the back garden, which is like a little swimming pool, and you just fill it with water and then jump in.",
+      "zh": "当天气真的很热、出现 heatwave 的时候——就是连续几天温度远高于正常水平——我喜欢在后花园放一个儿童戏水池，就是那种小游泳池，往里面装满水，然后跳进去。",
+      "start": 103.77,
+      "end": 121.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, water can really help you cool off or cool down to become cold.",
+      "zh": "是啊，水真的能帮你 cool off 或 cool down，也就是变凉快。",
+      "start": 122.15,
+      "end": 126.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, how do you make the most of hot weather then?",
+      "zh": "那么，你怎样充分利用炎热的天气呢？",
+      "start": 127.19,
+      "end": 129.73
+    },
+    {
+      "speaker": "Becca",
+      "en": "Because you mentioned we don't have many days of very hot weather here in the UK.",
+      "zh": "因为你提到，我们在英国没有很多非常炎热的日子。",
+      "start": 129.89,
+      "end": 135.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "I spend a lot more time outside than I do during the winter, for example.",
+      "zh": "比如，我在户外待的时间比冬天多得多。",
+      "start": 135.93,
+      "end": 142.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "If we've got nice warm weather and it's not raining, it's nice to be outside just to sit, spend some time reading, whatever... cooking outside, having a barbecue.",
+      "zh": "如果天气温暖宜人又不下雨，待在户外就很好，坐一坐，花点时间看书，或者随便做什么……在户外做饭，来一场烧烤。",
+      "start": 142.47,
+      "end": 156.77
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 156.77,
+      "end": 157.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "Eating outside – you can sit in the garden and eat dinner outside.",
+      "zh": "在户外吃饭——你可以坐在花园里，在户外吃晚餐。",
+      "start": 157.89,
+      "end": 162.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "All of those things you can do in the summer when it's warm and, of course, when it's not raining.",
+      "zh": "这些都是你夏天天气暖和、当然也不下雨时可以做的事情。",
+      "start": 163.51,
+      "end": 168.59
+    },
+    {
+      "speaker": "Becca",
+      "en": "But that sounds lovely – really making the most of those long, hot days.",
+      "zh": "但这听起来很棒——真的充分利用了那些漫长炎热的日子。",
+      "start": 168.91,
+      "end": 173.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 173.15,
+      "end": 173.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, to make the most of something is to do as much as you can within the time or the space that you're in.",
+      "zh": "所以，make the most of something 就是在你所处的时间或空间里尽可能多地做事。",
+      "start": 173.89,
+      "end": 180.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "If it's a very hot day, do you prefer to be outside in the sun or to be inside near a fan, or near the air conditioner?",
+      "zh": "如果天气很热，你更喜欢待在户外晒太阳，还是待在室内电风扇旁或空调旁？",
+      "start": 181.11,
+      "end": 190.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ah OK.",
+      "zh": "啊，好的。",
+      "start": 191.89,
+      "end": 192.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 193.93,
+      "end": 194.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I prefer to be outside.",
+      "zh": "是啊，我更喜欢待在户外。",
+      "start": 194.23,
+      "end": 197.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "I remember going on holiday with my friends, and they wanted to stay inside shopping centres where there was an air con, an AC, but I wanted to be out and walking.",
+      "zh": "我记得和朋友们去度假时，他们想待在有空调的购物中心里，而我想出去走走。",
+      "start": 198.23,
+      "end": 210.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "Although it's very important that if you are outside when it's very hot, that you drink water and you find places where you can cool down.",
+      "zh": "不过，如果天气很热时你在户外，喝水并找到可以凉快下来的地方非常重要。",
+      "start": 210.25,
+      "end": 221.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "It depends as well on the country as well, I guess, because in England the summers are never very, very hot, but in other parts of the world, I guess it can probably be quite dangerous.",
+      "zh": "我猜这也取决于国家，因为英格兰的夏天从来不会非常非常热，但在世界其他地方，我猜这可能相当危险。",
+      "start": 221.63,
+      "end": 232.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 233.23,
+      "end": 233.63
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 233.59,
+      "end": 233.73
+    },
+    {
+      "speaker": "Becca",
+      "en": "And also adding on to that, because it isn't very hot often in the UK, in England, we aren't very well prepared for the heat.",
+      "zh": "另外补充一点，因为英国不经常很热，在英格兰，我们对炎热并没有做好充分准备。",
+      "start": 233.95,
+      "end": 247.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, yeah, if you do come and visit the UK, just know that on a very, very hot day, it could be quite difficult to find an area that does have a fan or air conditioning.",
+      "zh": "所以，如果你来英国游玩，要知道在非常非常热的日子里，可能很难找到有电风扇或空调的地方。",
+      "start": 248.61,
+      "end": 260.45
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 260.45,
+      "end": 267.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's recap the vocabulary that we heard during the conversation, starting with heatwave.",
+      "zh": "我们来回顾一下对话中听到的词汇，先从 heatwave 开始。",
+      "start": 267.12,
+      "end": 273.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now, a heatwave is a period of time with very hot weather.",
+      "zh": "heatwave 是一段天气非常炎热的时期。",
+      "start": 275.32,
+      "end": 280.36
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you make the most of something, you enjoy it as much as you can.",
+      "zh": "如果你 make the most of something，就是尽可能地享受它。",
+      "start": 280.72,
+      "end": 285.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, I make the most of hot days by going outside for walks and getting an ice cream.",
+      "zh": "比如，我通过去户外散步和吃冰淇淋来充分利用炎热的日子。",
+      "start": 286.0,
+      "end": 292.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "We also heard cool down, which means to feel less hot.",
+      "zh": "我们还听到了 cool down，意思是感到不那么热了。",
+      "start": 292.54,
+      "end": 298.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, for example, when it's really hot, I like to cool down by jumping in a paddling pool.",
+      "zh": "比如，天气真的很热时，我喜欢跳进儿童戏水池里凉快一下。",
+      "start": 299.04,
+      "end": 305.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we can also say cool off, which means the same in this context.",
+      "zh": "我们也可以说 cool off，在这个语境下意思相同。",
+      "start": 306.12,
+      "end": 310.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we had air conditioning.",
+      "zh": "我们还学了 air conditioning。",
+      "start": 310.92,
+      "end": 312.7
+    },
+    {
+      "speaker": "Becca",
+      "en": "That is a machine that helps the space that you're in – so it could be your house or your work office – it helps that space feel less hot.",
+      "zh": "那是一种能帮助你所在的空间——可以是你的家或办公室——让那个空间感觉不那么热的机器。",
+      "start": 312.88,
+      "end": 322.72
+    },
+    {
+      "speaker": "Becca",
+      "en": "It helps it feel colder.",
+      "zh": "它能让空间感觉更凉快。",
+      "start": 322.9,
+      "end": 324.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "You might hear it shortened to air con or AC.",
+      "zh": "你可能会听到它被简称为 air con 或 AC。",
+      "start": 324.76,
+      "end": 327.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集的 Real Easy English 就到这里。",
+      "start": 327.98,
+      "end": 331.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "Try the worksheet on our website to test what you've learned.",
+      "zh": "试试我们网站上的学习资料，检验一下你学到了什么。",
+      "start": 332.3,
+      "end": 335.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 336.0,
+      "end": 336.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll see you next week with another real conversation in easy English.",
+      "zh": "我们下周会带着另一场简单英语的真实对话和大家见面。",
+      "start": 340.02,
+      "end": 345.36
+    },
+    {
+      "speaker": "Becca",
+      "en": "But for now, it's goodbye!",
+      "zh": "但现在，要说再见啦！",
+      "start": 345.7,
+      "end": 346.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 346.68,
+      "end": 347.24
+    }
+  ],
+  "duration": 353.49
+}

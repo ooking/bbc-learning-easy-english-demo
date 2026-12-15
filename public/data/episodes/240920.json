@@ -1,0 +1,525 @@
+{
+  "id": "240920",
+  "pid": "p0jrqy2v",
+  "title": "Real Easy English: Talking about family jobs",
+  "date": "2024-09-20",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e10_family_jobs.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jrqy2v",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240920",
+  "worksheet": null,
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_transcript_s2e10_family__jobs.pdf",
+  "vocab": [
+    {
+      "term": "nurse",
+      "definition": "someone who assists doctors and helps patients in hospital",
+      "zh": "护士"
+    },
+    {
+      "term": "estate agent",
+      "definition": "someone who sells or rents houses or flats",
+      "zh": "房地产中介"
+    },
+    {
+      "term": "retired",
+      "definition": "someone who stops working, usually because of their age",
+      "zh": "已退休的"
+    },
+    {
+      "term": "counsellor",
+      "definition": "someone who talks to people who have problems to help them feel better",
+      "zh": "咨询师"
+    },
+    {
+      "term": "florist",
+      "definition": "someone who creates designs with flowers and sells them",
+      "zh": "花艺师"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎收听 Real Easy English。",
+      "start": 0.0,
+      "end": 3.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this podcast, we have a different conversation in easy English each week to help you learn.",
+      "zh": "在这个播客里，我们每周都会用简单的英语聊一个不同的话题，帮助你学习。",
+      "start": 3.34,
+      "end": 9.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 10.04,
+      "end": 10.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 10.56,
+      "end": 11.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you want to read along with the programme, visit our website for a text version: bbclearningenglish.com.",
+      "zh": "如果你想跟着节目一起读，可以去我们的网站看文字版：bbclearningenglish.com。",
+      "start": 12.0,
+      "end": 18.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi, Neil, how are you?",
+      "zh": "嗨，Neil，你好吗？",
+      "start": 27.49,
+      "end": 28.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you, Georgie.",
+      "zh": "我很好，谢谢你，Georgie。",
+      "start": 28.73,
+      "end": 30.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 30.61,
+      "end": 31.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I'm also very well, thank you.",
+      "zh": "嗯，我也很好，谢谢。",
+      "start": 31.37,
+      "end": 33.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What are we talking about in this episode?",
+      "zh": "这一集我们要聊什么？",
+      "start": 33.73,
+      "end": 36.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, today we're talking more about jobs.",
+      "zh": "嗯，今天我们再来聊聊工作。",
+      "start": 37.21,
+      "end": 40.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "We talked before in the podcast about some of the jobs we've done.",
+      "zh": "我们之前在播客里聊过我们做过的一些工作。",
+      "start": 41.35,
+      "end": 46.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "Beth told us she had a job where she looked after goats.",
+      "zh": "Beth 跟我们说，她有一份照看山羊的工作。",
+      "start": 46.75,
+      "end": 50.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "But today, we're going to talk about the jobs our families and friends do.",
+      "zh": "但今天，我们要聊聊家人和朋友们做的工作。",
+      "start": 51.55,
+      "end": 56.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sounds good.",
+      "zh": "听起来不错。",
+      "start": 57.05,
+      "end": 57.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, what jobs do your parents do?",
+      "zh": "那么，Neil，你父母是做什么工作的？",
+      "start": 58.23,
+      "end": 60.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, my parents are retired.",
+      "zh": "嗯，我父母已经退休了。",
+      "start": 60.29,
+      "end": 63.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "That means they don't work anymore because they are too old.",
+      "zh": "也就是说，他们年纪大了，不再工作了。",
+      "start": 63.59,
+      "end": 68.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "But my dad worked in a bank and my mum had lots of different jobs, but her last job was a counsellor.",
+      "zh": "不过我爸爸以前在银行工作，我妈妈做过很多不同的工作，她最后一份工作是咨询师。",
+      "start": 69.17,
+      "end": 79.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, you said your mum was a counsellor.",
+      "zh": "Neil，你说你妈妈是咨询师。",
+      "start": 80.31,
+      "end": 82.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What… what is a counsellor?",
+      "zh": "什……什么是咨询师？",
+      "start": 82.67,
+      "end": 83.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "A counsellor is somebody who talks to people who have problems and they need to discuss or talk about their problems to help them get better.",
+      "zh": "咨询师就是和有烦恼的人聊天的人，他们需要倾诉自己的问题，这样能帮助他们好起来。",
+      "start": 83.91,
+      "end": 97.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, so she's probably quite kind.",
+      "zh": "好吧，那她应该挺善良的。",
+      "start": 98.61,
+      "end": 100.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "She's good at listening to people, I think.",
+      "zh": "我觉得她很擅长倾听别人说话。",
+      "start": 101.39,
+      "end": 104.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, well my dad is also retired, but my mum still works.",
+      "zh": "好吧，我爸爸也退休了，但我妈妈还在工作。",
+      "start": 105.63,
+      "end": 109.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "She works as an estate agent.",
+      "zh": "她是一名房地产中介。",
+      "start": 109.81,
+      "end": 112.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's someone who works with houses.",
+      "zh": "就是做房子相关工作的人。",
+      "start": 112.19,
+      "end": 115.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "She sells and rents houses for people.",
+      "zh": "她帮人们卖房子、租房子。",
+      "start": 115.79,
+      "end": 119.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, so did your mum have any other jobs before she was an estate agent?",
+      "zh": "好吧，那你妈妈在做房地产中介之前，还做过其他工作吗？",
+      "start": 119.91,
+      "end": 125.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, she did.",
+      "zh": "是的，做过。",
+      "start": 125.73,
+      "end": 126.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When she first started working, she worked as a nurse, so that's someone who works in a hospital.",
+      "zh": "她刚开始工作的时候做过护士，就是在医院工作的人。",
+      "start": 126.93,
+      "end": 133.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And she also sometimes works as a hairdresser because she has curly hair, so she does this treatment to make her hair straighter and she does it for other people as well.",
+      "zh": "她有时候也会做美发师，因为她是卷发，所以她会做一种让头发变直的护理，也会帮别人做。",
+      "start": 134.75,
+      "end": 145.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, do you have any friends or family that have some other interesting jobs?",
+      "zh": "Neil，你有没有朋友或家人做其他有意思的工作？",
+      "start": 145.55,
+      "end": 149.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, my sister is a teacher.",
+      "zh": "嗯，我姐姐是一名老师。",
+      "start": 150.93,
+      "end": 153.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "She teaches in schools.",
+      "zh": "她在学校教书。",
+      "start": 153.45,
+      "end": 154.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "And my wife is a florist.",
+      "zh": "我妻子是一名花艺师。",
+      "start": 155.63,
+      "end": 156.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 157.69,
+      "end": 158.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What's a florist?",
+      "zh": "什么是花艺师？",
+      "start": 158.37,
+      "end": 158.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "A florist is somebody who makes designs with flowers for events like weddings, funerals, parties and that kind of thing.",
+      "zh": "花艺师就是为婚礼、葬礼、派对这类活动用鲜花做造型设计的人。",
+      "start": 159.21,
+      "end": 170.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, wow.",
+      "zh": "哦，哇。",
+      "start": 171.07,
+      "end": 171.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So she must be quite creative, then?",
+      "zh": "那她一定很有创意吧？",
+      "start": 171.65,
+      "end": 173.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, she is.",
+      "zh": "是的，她很有创意。",
+      "start": 174.29,
+      "end": 174.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "She loves making things look nice, she's good at it.",
+      "zh": "她喜欢把东西弄得好看，她很擅长这个。",
+      "start": 175.29,
+      "end": 178.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ah, that's nice.",
+      "zh": "啊，那真好。",
+      "start": 179.21,
+      "end": 180.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "Georgie, what is your dream job?",
+      "zh": "Georgie，你的梦想工作是什么？",
+      "start": 180.95,
+      "end": 183.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "What job would you love to do?",
+      "zh": "你最想做什么工作？",
+      "start": 183.59,
+      "end": 186.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I really like this job that we have.",
+      "zh": "我真的很喜欢我们现在这份工作。",
+      "start": 186.39,
+      "end": 188.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But my dream job is a travel photographer because I really like travelling and I really like taking photos.",
+      "zh": "但我的梦想工作是做一名旅行摄影师，因为我真的很喜欢旅行，也很喜欢拍照。",
+      "start": 189.03,
+      "end": 196.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So that's a great combination I think for a job.",
+      "zh": "所以我觉得，这对一份工作来说是个很棒的组合。",
+      "start": 196.83,
+      "end": 201.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 201.77,
+      "end": 202.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, I would definitely be a professional sportsman of some kind.",
+      "zh": "哦，我肯定会做某种职业运动员。",
+      "start": 203.11,
+      "end": 207.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK!",
+      "zh": "好吧！",
+      "start": 207.45,
+      "end": 208.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "Or a rock star!",
+      "zh": "或者做摇滚明星！",
+      "start": 208.15,
+      "end": 209.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you play any instruments?",
+      "zh": "你会弹什么乐器吗？",
+      "start": 211.39,
+      "end": 212.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I play guitar.",
+      "zh": "会啊，我会弹吉他。",
+      "start": 212.81,
+      "end": 213.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm probably slightly better at guitar than I am at football or cricket.",
+      "zh": "我弹吉他大概比踢足球或打板球稍微好一点。",
+      "start": 214.53,
+      "end": 219.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "Definitely not professional standard.",
+      "zh": "肯定还没到职业水平。",
+      "start": 222.33,
+      "end": 224.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's look at some of the vocabulary about jobs we learned during the conversation.",
+      "zh": "我们来看看对话里学到的一些关于工作的词汇吧。",
+      "start": 231.66,
+      "end": 236.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We've had nurse, someone who assists doctors and helps patients in hospital.",
+      "zh": "我们学了nurse，护士，就是在医院协助医生、照顾病人的人。",
+      "start": 237.1,
+      "end": 241.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard estate agent, someone who sells or rents houses and flats.",
+      "zh": "我们听到了 estate agent，房地产中介，就是卖房子和公寓、或者帮人出租房子和公寓的人。",
+      "start": 243.28,
+      "end": 248.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Retired, someone who stops working, usually because of their age.",
+      "zh": "Retired，退休的，就是停止工作的人，通常是因为年纪大了。",
+      "start": 250.02,
+      "end": 254.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard counsellor, someone who talks to people who have problems to help them feel better.",
+      "zh": "我们听到了 counsellor，咨询师，就是和有烦恼的人聊天、帮助他们感觉好起来的人。",
+      "start": 255.44,
+      "end": 261.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And florist, someone who creates designs with flowers and sells them.",
+      "zh": "还有 florist，花艺师，就是用鲜花做造型设计并出售的人。",
+      "start": 261.06,
+      "end": 266.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for listening to Real Easy English.",
+      "zh": "感谢收听 Real Easy English。",
+      "start": 269.28,
+      "end": 271.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "For more from us try The London to Edinburgh Challenge.",
+      "zh": "想听我们更多节目，可以试试 The London to Edinburgh Challenge。",
+      "start": 272.5,
+      "end": 276.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's an easy English series where three people race from London all the way to Edinburgh Castle and it's great for learning simple English phrases, grammar and vocabulary.",
+      "zh": "这是一个简单的英语系列节目，三个人从伦敦一路比赛到爱丁堡城堡，很适合学习简单的英语短语、语法和词汇。",
+      "start": 276.5,
+      "end": 287.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Find it on our website: bbclearningenglish.com",
+      "zh": "在我们的网站上可以找到它：bbclearningenglish.com",
+      "start": 288.26,
+      "end": 289.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Bye for now.",
+      "zh": "先说再见啦。",
+      "start": 292.12,
+      "end": 293.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 293.26,
+      "end": 293.44
+    }
+  ],
+  "duration": 296.43
+}

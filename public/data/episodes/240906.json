@@ -1,0 +1,639 @@
+{
+  "id": "240906",
+  "pid": "p0jnyh2s",
+  "title": "Real Easy English: Talking about the weather",
+  "date": "2024-09-06",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e8_weather.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jnyh2s",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240906",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "boiling",
+      "definition": "very hot",
+      "zh": "热得要命"
+    },
+    {
+      "term": "freezing",
+      "definition": "very cold",
+      "zh": "冷得要命"
+    },
+    {
+      "term": "showers",
+      "definition": "rain for short amounts of time",
+      "zh": "阵雨"
+    },
+    {
+      "term": "Grammar tip:",
+      "definition": "Use if + present simple and will + infinitive to talk about possibilities",
+      "zh": "语法小贴士"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English from BBC Learning English.",
+      "zh": "大家好，欢迎收听 BBC Learning English 的《Real Easy English》。",
+      "start": 0.0,
+      "end": 6.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we talk in easy English about a different topic each week to help you learn.",
+      "zh": "在这个播客里，我们每周用简单的英语聊一个不同的话题，帮助你学习。",
+      "start": 6.4,
+      "end": 13.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 14.12,
+      "end": 14.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 14.54,
+      "end": 15.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you want to read along with this episode, visit our website for a text version and all the vocabulary: bbclearningenglish.com.",
+      "zh": "如果你想跟着这一集一起读，可以访问我们的网站看文字版和全部词汇：bbclearningenglish.com。",
+      "start": 16.12,
+      "end": 22.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Beth.",
+      "zh": "嗨，Beth。",
+      "start": 32.78,
+      "end": 33.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you today?",
+      "zh": "你今天怎么样？",
+      "start": 33.54,
+      "end": 34.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm very well, thank you, Neil.",
+      "zh": "我很好，谢谢你，Neil。",
+      "start": 34.7,
+      "end": 36.94
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 36.98,
+      "end": 37.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, the sun is shining today, Beth, so I'm very happy.",
+      "zh": "嗯，今天阳光明媚，Beth，所以我很开心。",
+      "start": 38.4,
+      "end": 42.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are we talking about in today's episode?",
+      "zh": "我们今天这一集要聊什么？",
+      "start": 42.96,
+      "end": 45.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, funnily enough, we are talking about the weather.",
+      "zh": "说来也巧，我们要聊天气。",
+      "start": 46.38,
+      "end": 49.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Excellent!",
+      "zh": "太好了！",
+      "start": 49.82,
+      "end": 50.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "In the UK, we love to talk about the weather because it changes a lot.",
+      "zh": "在英国，我们特别喜欢聊天气，因为天气变化很大。",
+      "start": 50.24,
+      "end": 56.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "It does, it can be raining and then sunny, all sorts of temperatures, in just one day.",
+      "zh": "确实，同一天里可能一会儿下雨、一会儿晴天，气温也各种各样。",
+      "start": 57.66,
+      "end": 63.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "But what's the weather like today?",
+      "zh": "那今天天气怎么样？",
+      "start": 63.88,
+      "end": 67.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, today, it's sunny.",
+      "zh": "今天是晴天。",
+      "start": 67.76,
+      "end": 69.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "There are blue skies.",
+      "zh": "天空湛蓝。",
+      "start": 69.78,
+      "end": 70.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's really nice.",
+      "zh": "天气真的很好。",
+      "start": 71.46,
+      "end": 72.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "But later on, it's supposed to get very hot, boiling.",
+      "zh": "不过晚些时候据说会变得非常热，热得要命。",
+      "start": 72.62,
+      "end": 77.52
+    },
+    {
+      "speaker": "",
+      "en": "?",
+      "zh": "boiling？",
+      "start": 77.52,
+      "end": 79.96
+    },
+    {
+      "speaker": "",
+      "en": "is water that's one hundred degrees.",
+      "zh": "boiling 指的是一百度的水。",
+      "start": 79.96,
+      "end": 84.2
+    },
+    {
+      "speaker": "",
+      "en": "It has those bubbles in it.",
+      "zh": "水里会冒泡泡。",
+      "start": 84.62,
+      "end": 86.4
+    },
+    {
+      "speaker": "",
+      "en": "But we use boiling also to talk about very hot weather.",
+      "zh": "但我们也用 boiling 来形容非常炎热的天气。",
+      "start": 86.42,
+      "end": 92.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "Do you like it when it's boiling, Neil?",
+      "zh": "Neil，你喜欢热得要命的天气吗？",
+      "start": 93.22,
+      "end": 95.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, I don't like it when it's boiling.",
+      "zh": "不，我不喜欢热得要命。",
+      "start": 95.74,
+      "end": 98.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like it when it's warm and sunny.",
+      "zh": "我喜欢温暖晴朗的天气。",
+      "start": 98.78,
+      "end": 101.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "But if it's boiling, that's too hot for me.",
+      "zh": "但如果热得要命，对我来说就太热了。",
+      "start": 102.0,
+      "end": 105.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "I would agree.",
+      "zh": "我同意。",
+      "start": 106.64,
+      "end": 107.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "What sort of weather do you like?",
+      "zh": "你喜欢什么样的天气？",
+      "start": 107.92,
+      "end": 109.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like it when it's sunny.",
+      "zh": "我喜欢晴天。",
+      "start": 110.58,
+      "end": 112.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't mind if it it's cold on a sunny day.",
+      "zh": "晴天里就算冷一点，我也不介意。",
+      "start": 112.88,
+      "end": 117.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's fine for me.",
+      "zh": "对我来说没问题。",
+      "start": 117.86,
+      "end": 119.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, we have that in the winter quite a lot here.",
+      "zh": "是啊，我们这里冬天经常这样。",
+      "start": 119.64,
+      "end": 123.09
+    },
+    {
+      "speaker": "Beth",
+      "en": "It might be blue sky, sunshine, but freezing, really cold.",
+      "zh": "可能蓝天白云、阳光明媚，却冷得要命，非常冷。",
+      "start": 123.86,
+      "end": 129.38
+    },
+    {
+      "speaker": "",
+      "en": ".",
+      "zh": "freezing。",
+      "start": 129.38,
+      "end": 130.94
+    },
+    {
+      "speaker": "",
+      "en": "is literally zero degrees, when the water turns into ice.",
+      "zh": "freezing 字面意思是零度，也就是水结成冰的温度。",
+      "start": 130.94,
+      "end": 138.48
+    },
+    {
+      "speaker": "",
+      "en": "But also we use freezing just to mean that something is very cold.",
+      "zh": "但我们也用 freezing 来表示某样东西非常冷。",
+      "start": 139.32,
+      "end": 144.76
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 144.76,
+      "end": 145.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, if you forget your coat, then you might be very cold.",
+      "zh": "比如你忘了穿外套，就会觉得很冷。",
+      "start": 145.78,
+      "end": 150.5
+    },
+    {
+      "speaker": "Beth",
+      "en": "You’d say ‘Oh, it's freezing ’.",
+      "zh": "你会说：‘哦，冷死了。’",
+      "start": 150.68,
+      "end": 152.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "But, actually, maybe it's ten degrees outside.",
+      "zh": "但其实外面可能有十度。",
+      "start": 152.6,
+      "end": 155.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I went camping at the weekend, Beth.",
+      "zh": "是啊，Beth，我周末去露营了。",
+      "start": 156.22,
+      "end": 159.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "Ooh, very nice!",
+      "zh": "哦，太好了！",
+      "start": 160.42,
+      "end": 161.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "The weather is very important when you're camping.",
+      "zh": "露营的时候天气非常重要。",
+      "start": 161.12,
+      "end": 164.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "It is.",
+      "zh": "确实。",
+      "start": 164.58,
+      "end": 165.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "How was it?",
+      "zh": "天气怎么样？",
+      "start": 165.04,
+      "end": 165.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was warm and sunny in the daytime and at night time, the temperature dropped.",
+      "zh": "白天温暖晴朗，到了晚上气温就降下来了。",
+      "start": 166.22,
+      "end": 173.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "It felt freezing.",
+      "zh": "感觉冷得要命。",
+      "start": 173.08,
+      "end": 174.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "It wasn't freezing, but it felt very, very cold.",
+      "zh": "其实没到冰点，但感觉非常非常冷。",
+      "start": 175.76,
+      "end": 178.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, that happens when you go camping in the UK.",
+      "zh": "是啊，在英国露营经常会这样。",
+      "start": 179.02,
+      "end": 182.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "Did it rain?",
+      "zh": "下雨了吗？",
+      "start": 183.26,
+      "end": 184.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "It didn't rain.",
+      "zh": "没下雨。",
+      "start": 185.04,
+      "end": 186.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "I was very lucky.",
+      "zh": "我非常幸运。",
+      "start": 186.56,
+      "end": 187.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "There was only one short shower.",
+      "zh": "只下了一场短暂的阵雨。",
+      "start": 189.14,
+      "end": 192.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "You had a shower?",
+      "zh": "你洗了个澡？",
+      "start": 193.28,
+      "end": 194.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, I was camping!",
+      "zh": "没有，我在露营！",
+      "start": 195.0,
+      "end": 196.54
+    },
+    {
+      "speaker": "Beth",
+      "en": "You were dirty!",
+      "zh": "那你肯定脏兮兮的！",
+      "start": 196.7,
+      "end": 197.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "But we can use the word shower to mean a short time of rain.",
+      "zh": "不过 shower 这个词也可以表示短时间下雨。",
+      "start": 198.78,
+      "end": 206.92
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 207.04,
+      "end": 207.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "We often hear about showers on the weather forecast.",
+      "zh": "天气预报里经常听到 showers。",
+      "start": 207.54,
+      "end": 211.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "They say there will be showers today, which means rain on and off.",
+      "zh": "他们说今天会有阵雨，意思就是雨一阵一阵地断断续续下。",
+      "start": 211.96,
+      "end": 217.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "In the UK, the weather is very important for our plans, especially in the summer.",
+      "zh": "在英国，天气对我们的计划非常重要，尤其是在夏天。",
+      "start": 217.94,
+      "end": 225.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, do you have any plans?",
+      "zh": "Beth，你有什么计划吗？",
+      "start": 225.06,
+      "end": 228.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are you doing this weekend?",
+      "zh": "你这个周末打算做什么？",
+      "start": 228.3,
+      "end": 230.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I am meeting some friends and the weather will be important because if it is sunny and warm, then we will go for a walk.",
+      "zh": "我要和朋友见面，天气会很重要，因为如果晴朗温暖，我们就去散步。",
+      "start": 231.02,
+      "end": 242.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "But if it's raining, we might stay inside.",
+      "zh": "但如果下雨，我们可能就待在室内。",
+      "start": 243.32,
+      "end": 245.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 246.0,
+      "end": 246.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, my son plays cricket and he has a match at the weekend.",
+      "zh": "我儿子打板球，他周末有一场比赛。",
+      "start": 247.3,
+      "end": 254.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "But if it's raining, he won't play cricket because you can't play cricket in the rain.",
+      "zh": "但如果下雨，他就不能打板球了，因为下雨天没法打板球。",
+      "start": 254.58,
+      "end": 261.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, hopefully, it won't be too hot later because we don't like boiling weather.",
+      "zh": "希望晚些时候不会太热，因为我们不喜欢热得要命的天气。",
+      "start": 268.24,
+      "end": 274.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do we, Beth?",
+      "zh": "对吧，Beth？",
+      "start": 274.1,
+      "end": 274.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "No, definitely not.",
+      "zh": "对，绝对不喜欢。",
+      "start": 274.66,
+      "end": 276.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's look at the vocabulary we learned during the conversation.",
+      "zh": "我们来看看对话里学到的词汇吧。",
+      "start": 276.52,
+      "end": 279.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had boiling which we use to say that it's very hot.",
+      "zh": "我们学了 boiling，用来表示非常热。",
+      "start": 280.44,
+      "end": 285.16
+    },
+    {
+      "speaker": "",
+      "en": ", which we use to say that it's very cold.",
+      "zh": "freezing，用来表示非常冷。",
+      "start": 286.34,
+      "end": 289.1
+    },
+    {
+      "speaker": "",
+      "en": "– rain for short amounts of time.",
+      "zh": "showers——短时间下雨，也就是阵雨。",
+      "start": 290.18,
+      "end": 293.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we learnt a way to talk about possibilities using if.",
+      "zh": "我们还学了用 if 来谈论可能性。",
+      "start": 294.12,
+      "end": 298.56
+    },
+    {
+      "speaker": "Beth",
+      "en": "For example, if it's sunny this weekend, I'll go for a walk.",
+      "zh": "比如：如果这个周末天气晴朗，我就去散步。",
+      "start": 298.8,
+      "end": 303.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集《Real Easy English》就到这里。",
+      "start": 303.7,
+      "end": 307.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you want more programmes from BBC Learning English try our learning English stories podcast, where we tell classic stories and dramas in English to help you learn.",
+      "zh": "如果你想听更多 BBC Learning English 的节目，可以试试我们的《Learning English Stories》播客，我们在里面用英语讲经典故事和戏剧，帮助你学习。",
+      "start": 307.6,
+      "end": 321.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Search Learning English Stories on your podcast app or visit our website: bbclearningenglish.com.",
+      "zh": "在播客应用里搜索 Learning English Stories，或者访问我们的网站：bbclearningenglish.com。",
+      "start": 321.68,
+      "end": 326.44
+    },
+    {
+      "speaker": "Beth",
+      "en": "And next time, we'll talk about cooking.",
+      "zh": "下一次我们聊做饭。",
+      "start": 329.36,
+      "end": 332.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm!",
+      "zh": "嗯！",
+      "start": 332.72,
+      "end": 333.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then.",
+      "zh": "到时候见。",
+      "start": 333.72,
+      "end": 334.28
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 334.32,
+      "end": 334.82
+    }
+  ],
+  "duration": 337.26
+}

@@ -1,0 +1,562 @@
+{
+  "id": "260501",
+  "pid": "p0nhrlbd",
+  "title": "Real Easy English: Talking about the dentist",
+  "date": "2026-05-01",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260501_REE_the_dentist_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0nhrlbd",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260501",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_dentist__worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260501_REE_the_dentist__transcript.pdf",
+  "vocab": [
+    {
+      "term": "check-up",
+      "definition": "visit to the dentist to check the health of your teeth, or to other health professionals to check for other health issues",
+      "zh": "（牙科）检查"
+    },
+    {
+      "term": "toothache",
+      "definition": "pain in your tooth",
+      "zh": "牙痛"
+    },
+    {
+      "term": "filling",
+      "definition": "material used to fill a hole in your tooth",
+      "zh": "补牙材料 / 补牙"
+    },
+    {
+      "term": "braces",
+      "definition": "devices, often made from wire, used to straighten or reposition teeth",
+      "zh": "牙套"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "你好，欢迎来到 Real Easy English。",
+      "start": 0.02,
+      "end": 3.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 3.28,
+      "end": 8.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.8,
+      "end": 9.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 9.44,
+      "end": 9.76
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find a video version of this podcast with subtitles on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到这个播客带字幕的视频版。",
+      "start": 10.48,
+      "end": 15.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Becca.",
+      "zh": "嗨，Becca。",
+      "start": 25.72,
+      "end": 25.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 26.18,
+      "end": 26.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I'm really good, thanks Neil.",
+      "zh": "是啊，我很好，谢谢 Neil。",
+      "start": 26.64,
+      "end": 28.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "How about yourself?",
+      "zh": "你呢？",
+      "start": 28.1,
+      "end": 28.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 29.32,
+      "end": 30.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Your teeth are looking very bright today.",
+      "zh": "你今天的牙齿看起来非常亮白。",
+      "start": 30.96,
+      "end": 32.92
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh, well thank you.",
+      "zh": "哦，嗯，谢谢你。",
+      "start": 33.6,
+      "end": 34.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "I recently went to the dentist, um, and I had a very good clean at the dentist.",
+      "zh": "我最近去看了牙医，嗯，我在牙医那里做了一次非常好的清洁。",
+      "start": 34.52,
+      "end": 40.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Wow!",
+      "zh": "哇！",
+      "start": 41.26,
+      "end": 41.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, we're talking about the dentist today.",
+      "zh": "嗯，我们今天聊的是牙医。",
+      "start": 42.48,
+      "end": 45.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh really?",
+      "zh": "哦，真的吗？",
+      "start": 45.34,
+      "end": 46.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "We are, yes.",
+      "zh": "是的，我们是的。",
+      "start": 46.32,
+      "end": 47.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you like going to the dentist?",
+      "zh": "你喜欢去看牙医吗？",
+      "start": 47.16,
+      "end": 48.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "Does anyone like going to the dentist?",
+      "zh": "有人喜欢去看牙医吗？",
+      "start": 49.1,
+      "end": 51.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "It can be a bit scary sometimes.",
+      "zh": "有时候会有点吓人。",
+      "start": 52.06,
+      "end": 54.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "How do you feel about the dentist?",
+      "zh": "你对牙医有什么感觉？",
+      "start": 54.22,
+      "end": 56.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Um, well, I haven't been to the dentist for a long time.",
+      "zh": "嗯，我已经很久没去看牙医了。",
+      "start": 57.2,
+      "end": 60.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "When was the last time that you had a check-up at the dentist?",
+      "zh": "你上次在牙医那里做 check-up 是什么时候？",
+      "start": 60.98,
+      "end": 63.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "A check-up is when you have your teeth looked at by the dentist.",
+      "zh": "check-up 就是让牙医检查你的牙齿。",
+      "start": 63.8,
+      "end": 68.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "Um, well, I haven't had a check-up for a while, um, but the dentist said my teeth were OK.",
+      "zh": "嗯，我已经有一段时间没做检查了，但牙医说我的牙齿没问题。",
+      "start": 69.74,
+      "end": 78.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "There were no problems and, um, I don't have any toothache, so I don't feel like I need to go.",
+      "zh": "没有问题，而且我没有牙痛，所以我觉得我不需要去。",
+      "start": 79.0,
+      "end": 86.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 86.26,
+      "end": 86.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "And a toothache is when you feel pain in your teeth.",
+      "zh": "toothache 就是你感到牙齿疼痛。",
+      "start": 86.8,
+      "end": 90.0
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 90.0,
+      "end": 90.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Have you ever had anything done to your teeth?",
+      "zh": "你曾经对你的牙齿做过什么吗？",
+      "start": 90.72,
+      "end": 94.56
+    },
+    {
+      "speaker": "Becca",
+      "en": "I have, yeah.",
+      "zh": "我做过，是啊。",
+      "start": 95.52,
+      "end": 95.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, when I was 13, I had braces put on my teeth.",
+      "zh": "所以，当我 13 岁时，我戴上了牙套。",
+      "start": 96.8,
+      "end": 101.36
+    },
+    {
+      "speaker": "Becca",
+      "en": "And so, braces are, kind of like a wire that go across your teeth, um, and you have them done because they help to straighten your teeth.",
+      "zh": "braces 有点像横跨你牙齿的金属丝，嗯，你戴它们是因为它们有助于矫正你的牙齿。",
+      "start": 102.02,
+      "end": 112.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "My daughter had braces and they came off about a year ago, I think.",
+      "zh": "我女儿戴过牙套，大概一年前摘掉了，我想。",
+      "start": 112.66,
+      "end": 117.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 117.66,
+      "end": 117.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's funny when the braces come off because they... the kids look different!",
+      "zh": "牙套摘掉时很有趣，因为他们……孩子们看起来不一样了！",
+      "start": 117.82,
+      "end": 124.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "You're used to seeing them with braces.",
+      "zh": "你习惯了看到他们戴着牙套。",
+      "start": 125.74,
+      "end": 127.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, yeah.",
+      "zh": "是啊，是啊。",
+      "start": 127.02,
+      "end": 128.52
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's also really lovely to see a straight smile as well, with lovely straight white teeth.",
+      "zh": "看到整齐的笑容、漂亮整齐的白牙也真的很美好。",
+      "start": 128.52,
+      "end": 134.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "Lots of people don't really like the dentist because they have to go in for a filling.",
+      "zh": "很多人不太喜欢牙医，因为他们必须去做 filling。",
+      "start": 135.62,
+      "end": 142.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "What's a filling?",
+      "zh": "filling 是什么？",
+      "start": 142.76,
+      "end": 143.4
+    },
+    {
+      "speaker": "Becca",
+      "en": "A filling – I've never had one.",
+      "zh": "filling——我从来没有做过。",
+      "start": 143.48,
+      "end": 145.5
+    },
+    {
+      "speaker": "Becca",
+      "en": "But a filling is when a dentist will fill a hole in your teeth with some kind of material.",
+      "zh": "但 filling 是牙医用某种材料填补你牙齿上的洞。",
+      "start": 145.5,
+      "end": 150.76
+    },
+    {
+      "speaker": "Becca",
+      "en": "And usually that hole can get bigger over time if you, for example, have too much sugar in your diet.",
+      "zh": "通常那个洞会随着时间变大，比如，如果你的饮食中糖分过多。",
+      "start": 151.42,
+      "end": 158.44
+    },
+    {
+      "speaker": "Becca",
+      "en": "So I'm surprised that I've never needed a filling because I love sugar.",
+      "zh": "所以我很惊讶我从来不需要补牙，因为我爱吃糖。",
+      "start": 158.64,
+      "end": 163.78
+    },
+    {
+      "speaker": "Becca",
+      "en": "Have you ever had a filling?",
+      "zh": "你曾经补过牙吗？",
+      "start": 164.5,
+      "end": 165.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "I had a filling in a baby tooth.",
+      "zh": "我在一颗乳牙上补过牙。",
+      "start": 165.6,
+      "end": 168.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we sometimes call baby teeth 'milk teeth' as well.",
+      "zh": "我们有时候也把 baby teeth 称为 'milk teeth'。",
+      "start": 169.56,
+      "end": 173.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Those are the first set of teeth you have that fall out when you're still very young.",
+      "zh": "那些是你拥有的第一套牙齿，当你还很小的时候它们会脱落。",
+      "start": 173.62,
+      "end": 180.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "But since then, I have never had a filling.",
+      "zh": "但从那以后，我再也没有补过牙。",
+      "start": 182.16,
+      "end": 184.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "Have you ever had a really bad experience at the dentist?",
+      "zh": "你在牙医那里有过真的很糟糕的经历吗？",
+      "start": 184.28,
+      "end": 192.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, when I was really young, I had to have a piece of gum removed.",
+      "zh": "嗯，当我还很小的时候，我不得不切除一块牙龈。",
+      "start": 192.02,
+      "end": 192.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Gum is the pink bit that your teeth come out of.",
+      "zh": "牙龈是你的牙齿长出来的粉红色部分。",
+      "start": 192.42,
+      "end": 192.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "I had to have that cut away, and that was very painful.",
+      "zh": "我不得不把它切掉，那非常疼。",
+      "start": 192.82,
+      "end": 193.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "I had an injection.",
+      "zh": "我打了一针。",
+      "start": 193.22,
+      "end": 193.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "The injection was more painful.",
+      "zh": "那一针更疼。",
+      "start": 193.62,
+      "end": 194.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "Oh, it is sometimes, isn't it?",
+      "zh": "哦，有时候是这样，对吧？",
+      "start": 194.02,
+      "end": 194.42
+    },
+    {
+      "speaker": "Becca",
+      "en": "Was it an injection to make you – or to help you not to feel...",
+      "zh": "那是一针让你——或者帮助你感觉不到……",
+      "start": 194.42,
+      "end": 194.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 194.82,
+      "end": 195.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "the gum coming away?",
+      "zh": "牙龈被切掉吗？",
+      "start": 195.22,
+      "end": 195.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, it is necessary that you have that injection or it will be really, really uncomfortable.",
+      "zh": "所以，你有必要打那一针，否则会真的、真的很不舒服。",
+      "start": 195.62,
+      "end": 196.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Time now for a recap of the vocabulary that we heard in this episode, starting with check-up.",
+      "zh": "现在是回顾我们这一集听到的词汇的时间了，先从 check-up 开始。",
+      "start": 195.62,
+      "end": 197.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "A check-up is when you go to the dentist for the dentist to check the health of your teeth.",
+      "zh": "check-up 就是你去看牙医，让牙医检查你牙齿的健康状况。",
+      "start": 198.28,
+      "end": 203.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, and we also had toothache.",
+      "zh": "是的，我们还学了 toothache。",
+      "start": 204.6,
+      "end": 207.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "Now, you'll go to the dentist when you have a toothache.",
+      "zh": "现在，当你牙痛时，你会去看牙医。",
+      "start": 207.18,
+      "end": 209.74
+    },
+    {
+      "speaker": "Becca",
+      "en": "An ache is a pain.",
+      "zh": "ache 是一种疼痛。",
+      "start": 210.44,
+      "end": 211.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, a toothache is a pain in your teeth.",
+      "zh": "所以，toothache 就是你牙齿的疼痛。",
+      "start": 211.52,
+      "end": 213.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard the word filling.",
+      "zh": "我们还听到了 filling 这个词。",
+      "start": 214.72,
+      "end": 216.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "A filling is a piece of material which is put into a hole in your tooth, and you get the hole in your tooth if you don't look after your teeth properly.",
+      "zh": "filling 是放入你牙齿洞中的一块材料，如果你不好好照顾你的牙齿，你的牙齿就会有洞。",
+      "start": 217.1,
+      "end": 227.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "We also had braces.",
+      "zh": "我们还学了 braces。",
+      "start": 227.64,
+      "end": 228.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "And braces are something that you attach to your teeth to help put them in the correct position or straighten them.",
+      "zh": "braces 是你附着在牙齿上、帮助它们处于正确位置或矫正它们的东西。",
+      "start": 229.44,
+      "end": 235.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English, but don't forget to test what you've learnt with the free worksheet that's on our website, bbclearningenglish.com.",
+      "zh": "这一集的 Real Easy English 就到这里，但别忘了用我们网站 bbclearningenglish.com 上的免费学习资料检验你学到的东西。",
+      "start": 236.16,
+      "end": 243.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll be back next week with another conversation in real, easy English.",
+      "zh": "我们下周会带着另一场真实、简单英语的对话回来。",
+      "start": 246.42,
+      "end": 250.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "But for now, it's goodbye.",
+      "zh": "但现在，要说再见了。",
+      "start": 250.72,
+      "end": 251.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 252.06,
+      "end": 252.34
+    }
+  ],
+  "duration": 258.04
+}

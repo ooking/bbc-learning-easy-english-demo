@@ -1,0 +1,590 @@
+{
+  "id": "240809",
+  "pid": "p0jhh2fk",
+  "title": "Real Easy English: Talking about school",
+  "date": "2024-08-09",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_s2e4_school.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0jhh2fk",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240809",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "quite",
+      "definition": "a little bit",
+      "zh": "有点儿、相当"
+    },
+    {
+      "term": "very and really",
+      "definition": "a lot",
+      "zh": "非常、真的"
+    },
+    {
+      "term": "nerd",
+      "definition": "an informal word for someone who does well at school",
+      "zh": "学霸、书呆子"
+    },
+    {
+      "term": "qualifications",
+      "definition": "a record that you have completed an exam or course",
+      "zh": "资格证书"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello.",
+      "zh": "大家好。",
+      "start": 0.66,
+      "end": 1.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "This is Real Easy English, the podcast where we have conversations in easy English to help you learn.",
+      "zh": "这里是《Real Easy English》，在这个播客里，我们用简单的英语对话，帮助你学习。",
+      "start": 2.24,
+      "end": 10.3
+    },
+    {
+      "speaker": "Beth",
+      "en": "I’m Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.94,
+      "end": 11.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 11.36,
+      "end": 12.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "Remember, you can find all the vocabulary for this episode and a text version on our website: bbclearningenglish.com",
+      "zh": "记住，你可以在我们的网站 bbclearningenglish.com 找到这一集的全部词汇和文字版。",
+      "start": 12.7,
+      "end": 19.26
+    },
+    {
+      "speaker": "Beth",
+      "en": "How are you today, Neil?",
+      "zh": "Neil，你今天怎么样？",
+      "start": 27.24,
+      "end": 28.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you, Beth.",
+      "zh": "我很好，谢谢你，Beth。",
+      "start": 29.28,
+      "end": 31.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 31.36,
+      "end": 32.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm good, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 32.1,
+      "end": 34.0
+    },
+    {
+      "speaker": "Beth",
+      "en": "What is the topic of our conversation today?",
+      "zh": "我们今天对话的话题是什么？",
+      "start": 34.3,
+      "end": 37.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, today, Beth, we're talking about schools.",
+      "zh": "Beth，今天我们聊学校。",
+      "start": 37.62,
+      "end": 40.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll talk about our favourite subjects and what qualifications we have.",
+      "zh": "我们会聊我们最喜欢的科目，以及我们有哪些资格证书。",
+      "start": 41.12,
+      "end": 46.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, Neil.",
+      "zh": "好的，Neil。",
+      "start": 47.26,
+      "end": 47.58
+    },
+    {
+      "speaker": "Beth",
+      "en": "First, can you explain the word qualifications?",
+      "zh": "首先，你能解释一下 qualifications 这个词吗？",
+      "start": 48.02,
+      "end": 51.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, a qualification is an official record that you have successfully done an exam or training for something.",
+      "zh": "可以，qualification 是一份官方记录，证明你成功通过了某项考试或完成了某项培训。",
+      "start": 51.7,
+      "end": 60.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, for example, you can receive a qualification in speaking English if you pass a certain exam.",
+      "zh": "比如，如果你通过了某项考试，你就可以获得英语口语方面的资格证书。",
+      "start": 60.08,
+      "end": 68.14
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK, great.",
+      "zh": "好的，太好了。",
+      "start": 68.76,
+      "end": 69.36
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Neil, what qualifications did you do at school?",
+      "zh": "Neil，你在学校考了哪些资格证书？",
+      "start": 69.72,
+      "end": 73.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I took all of the normal exams we do in the UK: GCSEs and then A Levels.",
+      "zh": "我参加了我们在英国通常要考的所有考试：GCSE，然后是 A Level。",
+      "start": 73.94,
+      "end": 81.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "These are school exams.",
+      "zh": "这些都是学校考试。",
+      "start": 81.72,
+      "end": 82.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then university degrees.",
+      "zh": "然后还有大学学位。",
+      "start": 83.58,
+      "end": 85.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 86.42,
+      "end": 87.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I am the same.",
+      "zh": "我也一样。",
+      "start": 87.22,
+      "end": 89.18
+    },
+    {
+      "speaker": "Beth",
+      "en": "I went to school in the UK and did all the same exams probably that you did.",
+      "zh": "我在英国上学，参加的考试大概和你一样。",
+      "start": 89.38,
+      "end": 95.64
+    },
+    {
+      "speaker": "Beth",
+      "en": "Did you like school?",
+      "zh": "你喜欢学校吗？",
+      "start": 96.18,
+      "end": 97.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "喜欢。",
+      "start": 97.58,
+      "end": 98.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "I did like school.",
+      "zh": "我确实喜欢学校。",
+      "start": 98.34,
+      "end": 99.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think I just liked being with my friends, and I thought most subjects were quite interesting.",
+      "zh": "我觉得我就是喜欢和朋友们在一起，而且我觉得大多数科目都挺有意思的。",
+      "start": 100.72,
+      "end": 107.32
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah, I think I'm the same.",
+      "zh": "是啊，我觉得我也一样。",
+      "start": 107.74,
+      "end": 109.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "What were your favourite subjects, Beth?",
+      "zh": "Beth，你最喜欢的科目是什么？",
+      "start": 109.74,
+      "end": 111.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "I really liked English, which sounds quite predictable because now English is part of my job.",
+      "zh": "我真的很喜欢英语，这听起来挺可预测的，因为现在英语是我工作的一部分。",
+      "start": 111.74,
+      "end": 121.78
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I also quite liked textiles, which was a subject all about how to make clothes, and I made a hat.",
+      "zh": "但我也挺喜欢纺织课，那是一门讲如何做衣服的科目，我还做了一顶帽子。",
+      "start": 122.78,
+      "end": 132.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "So it was quite a practical subject, and I enjoyed that.",
+      "zh": "所以那是一门挺实用的科目，我很享受。",
+      "start": 133.24,
+      "end": 137.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you still wear the hat?",
+      "zh": "你还戴那顶帽子吗？",
+      "start": 137.56,
+      "end": 138.96
+    },
+    {
+      "speaker": "Beth",
+      "en": "I do not.",
+      "zh": "不戴了。",
+      "start": 139.78,
+      "end": 140.98
+    },
+    {
+      "speaker": "Beth",
+      "en": "It was not a good hat.",
+      "zh": "那顶帽子做得不好。",
+      "start": 141.44,
+      "end": 143.6
+    },
+    {
+      "speaker": "Beth",
+      "en": "What was your favourite subject?",
+      "zh": "你最喜欢的科目是什么？",
+      "start": 144.36,
+      "end": 146.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "I also liked English, but I think my favourite subject was history.",
+      "zh": "我也喜欢英语，但我觉得我最喜欢的科目是历史。",
+      "start": 146.7,
+      "end": 152.12
+    },
+    {
+      "speaker": "Beth",
+      "en": "What about your least favourite subject?",
+      "zh": "你最不喜欢的科目呢？",
+      "start": 153.48,
+      "end": 155.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's easy!",
+      "zh": "这个太容易回答了！",
+      "start": 155.88,
+      "end": 156.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Maths.",
+      "zh": "数学。",
+      "start": 157.42,
+      "end": 157.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "I hate maths.",
+      "zh": "我讨厌数学。",
+      "start": 158.12,
+      "end": 159.16
+    },
+    {
+      "speaker": "Beth",
+      "en": "You still hate maths?",
+      "zh": "你现在还讨厌数学吗？",
+      "start": 159.34,
+      "end": 160.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "I still hate maths!",
+      "zh": "我现在还讨厌数学！",
+      "start": 160.88,
+      "end": 162.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, in this conversation about school we used words like quite, very and really.",
+      "zh": "在这段关于学校的对话里，我们用到了 quite、very 和 really 这类词。",
+      "start": 163.34,
+      "end": 172.86
+    },
+    {
+      "speaker": "",
+      "en": "good means a little bit good.",
+      "zh": "quite good 的意思是“有点儿好”。",
+      "start": 173.86,
+      "end": 176.71
+    },
+    {
+      "speaker": "",
+      "en": "good and really good mean a lot.",
+      "zh": "very good 和 really good 的意思是“非常好”。",
+      "start": 177.7,
+      "end": 180.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, for example, Neil I quite like history, but you really like history.",
+      "zh": "比如，Neil，我有点儿喜欢历史，但你非常喜欢历史。",
+      "start": 181.1,
+      "end": 188.7
+    },
+    {
+      "speaker": "Beth",
+      "en": "You liked it a lot at school, whereas I liked it a bit.",
+      "zh": "你在学校时非常喜欢它，而我只是有点儿喜欢。",
+      "start": 188.7,
+      "end": 192.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, did you not like maths because you weren't very good at it?",
+      "zh": "你不喜欢数学，是因为你数学不太好吗？",
+      "start": 193.28,
+      "end": 197.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, I think I was really bad at maths, and I didn't like it because I found it very hard.",
+      "zh": "是的，我觉得我数学真的很差，我不喜欢它，因为我觉得它非常难。",
+      "start": 199.26,
+      "end": 208.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 209.2,
+      "end": 210.42
+    },
+    {
+      "speaker": "Beth",
+      "en": "I quite liked maths.",
+      "zh": "我有点儿喜欢数学。",
+      "start": 211.14,
+      "end": 213.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "I don't think there was a subject that I didn't really like.",
+      "zh": "我觉得没有哪门科目是我真的不喜欢的。",
+      "start": 213.5,
+      "end": 217.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Beth, it sounds like you were good at everything at school and worked hard.",
+      "zh": "Beth，听起来你在学校什么都学得好，而且很努力。",
+      "start": 217.14,
+      "end": 223.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, do you think you were a nerd?",
+      "zh": "你觉得你以前是个学霸吗？",
+      "start": 223.58,
+      "end": 225.84
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, a nerd is an informal word for somebody who is very good at school.",
+      "zh": "nerd 是一个非正式的词，指在学校成绩非常好的人。",
+      "start": 226.68,
+      "end": 233.74
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, was I a nerd?",
+      "zh": "那我以前是学霸吗？",
+      "start": 234.2,
+      "end": 235.72
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well, I did enjoy school, and I worked hard.",
+      "zh": "我确实喜欢学校，也很努力。",
+      "start": 236.2,
+      "end": 240.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "And one time my friend and I asked our teacher why we hadn't been given full marks for a presentation and then she said, “Oh, I'll just give you full marks”.",
+      "zh": "有一次，我和朋友问老师，为什么我们的演讲没有得到满分，然后她说：“哦，我直接给你们满分吧。”",
+      "start": 240.38,
+      "end": 250.9
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think that was probably quite nerdy thing to do.",
+      "zh": "我觉得那大概是一件挺学霸的事。",
+      "start": 251.78,
+      "end": 255.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "So maybe!",
+      "zh": "所以也许是吧！",
+      "start": 255.58,
+      "end": 256.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's very nerdy, Beth!",
+      "zh": "Beth，那太学霸了！",
+      "start": 256.88,
+      "end": 258.38
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's look at the vocabulary we learned during the conversation.",
+      "zh": "我们来看看对话里学到的词汇吧。",
+      "start": 264.99,
+      "end": 269.45
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had qualification, a record that you have completed an exam or a course.",
+      "zh": "我们学了 qualification，一份证明你完成了考试或课程的记录。",
+      "start": 269.45,
+      "end": 276.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had quite.",
+      "zh": "我们学了 quite。",
+      "start": 277.83,
+      "end": 278.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "This usually means a little.",
+      "zh": "它通常表示“有点儿”。",
+      "start": 278.79,
+      "end": 281.65
+    },
+    {
+      "speaker": "",
+      "en": "and really are both used to mean a lot.",
+      "zh": "very 和 really 都用来表示“非常”。",
+      "start": 282.57,
+      "end": 286.61
+    },
+    {
+      "speaker": "",
+      "en": "So, for example, I'm very good at maths.",
+      "zh": "比如，我数学非常好（I'm very good at maths）。",
+      "start": 287.27,
+      "end": 290.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "And nerd, which is an informal word for someone who is good at school.",
+      "zh": "还有 nerd，一个非正式的词，指在学校成绩好的人。",
+      "start": 291.29,
+      "end": 296.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "Like you, Beth.",
+      "zh": "就像你一样，Beth。",
+      "start": 296.97,
+      "end": 297.69
+    },
+    {
+      "speaker": "Beth",
+      "en": "Thanks.",
+      "zh": "谢谢。",
+      "start": 297.85,
+      "end": 298.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "And thanks for listening to Real Easy English.",
+      "zh": "也谢谢大家收听《Real Easy English》。",
+      "start": 300.59,
+      "end": 304.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "We’ll be back next week to talk about our weekend plans.",
+      "zh": "我们下周回来聊我们的周末计划。",
+      "start": 304.95,
+      "end": 308.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "Until then, you can find more programmes to improve your English on our website.",
+      "zh": "在此之前，你可以在我们的网站上找到更多提高英语的节目。",
+      "start": 308.93,
+      "end": 314.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "Why not try some of our dramas and stories?",
+      "zh": "为什么不试试我们的广播剧和故事呢？",
+      "start": 314.93,
+      "end": 317.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "Visit bbclearningenglish.com",
+      "zh": "访问 bbclearningenglish.com。",
+      "start": 318.75,
+      "end": 318.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye for now.",
+      "zh": "先说再见啦。",
+      "start": 321.25,
+      "end": 322.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 322.49,
+      "end": 322.79
+    }
+  ],
+  "duration": 328.53
+}

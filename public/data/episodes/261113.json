@@ -1,0 +1,623 @@
+{
+  "id": "261113",
+  "pid": "p0pmsm9x",
+  "title": "Real Easy English: Talking about the countryside",
+  "date": "2026-11-13",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261113_REE_countryside_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0pmsm9x",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261113",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261113_REE_countryside_worksheet.pdf",
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "countryside",
+      "definition": "area outside of the cities, where not many people live and there are more green spaces",
+      "zh": "乡村；乡间"
+    },
+    {
+      "term": "wildlife",
+      "definition": "animals which live in natural environments, like badgers and birds",
+      "zh": "野生动物"
+    },
+    {
+      "term": "lush",
+      "definition": "green, healthy and full of plantlife",
+      "zh": "郁郁葱葱的；植被茂盛的"
+    },
+    {
+      "term": "remote",
+      "definition": "far from towns and cities",
+      "zh": "偏远的"
+    },
+    {
+      "term": "scenery",
+      "definition": "what you can see in a place",
+      "zh": "风景；景色"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hi Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 0.0,
+      "end": 0.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 1.02,
+      "end": 1.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you, Neil.",
+      "zh": "我很好，谢谢你，Neil。",
+      "start": 1.52,
+      "end": 3.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've just spent the weekend in the countryside, so I'm feeling very relaxed.",
+      "zh": "我刚在乡村度过了周末，所以感觉非常放松。",
+      "start": 3.46,
+      "end": 8.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I had a lot of fresh air.",
+      "zh": "我呼吸了很多新鲜空气。",
+      "start": 8.44,
+      "end": 9.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you doing?",
+      "zh": "你怎么样？",
+      "start": 10.26,
+      "end": 11.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm OK.",
+      "zh": "我还好。",
+      "start": 11.5,
+      "end": 11.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm a bit jealous because the countryside is a fantastic place to relax, and that's what we're talking about in this episode of Real Easy English.",
+      "zh": "我有点羡慕，因为乡村是放松的绝佳去处，而这正是我们本期 Real Easy English 要聊的话题。",
+      "start": 12.16,
+      "end": 21.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "But people need to know, they can get a worksheet and a transcript from our website, bbclearningenglish.com.",
+      "zh": "不过大家需要知道，可以从我们的网站 bbclearningenglish.com 获取练习材料和文字稿。",
+      "start": 21.14,
+      "end": 27.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, we have talked about the countryside on this podcast in Real Easy English before, but we've had some people commenting asking, \"What actually is the countryside?\"",
+      "zh": "我们之前在这个 Real Easy English 播客里聊过乡村，但有些人留言问：“乡村到底是什么？”",
+      "start": 34.56,
+      "end": 45.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, maybe you can help us out.",
+      "zh": "所以，Neil，也许你可以帮我们解释一下。",
+      "start": 46.32,
+      "end": 48.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, that's a good question actually, because the countryside is the green area outside of the city, with hills and grass and fields, but we also talk about villages and small towns outside of the city as the countryside.",
+      "zh": "嗯，这其实是个好问题，因为乡村是城市外面的绿色地带，有山丘、草地和田野，但我们也把城市外面的村庄和小镇称为乡村。",
+      "start": 48.44,
+      "end": 67.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, you said, \"My parents live in the countryside.\"",
+      "zh": "所以，你说“我父母住在乡村”。",
+      "start": 67.84,
+      "end": 71.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "It doesn't mean they live in a field!",
+      "zh": "这并不意味着他们住在田里！",
+      "start": 71.34,
+      "end": 74.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, they live in a small town.",
+      "zh": "不，他们住在一个小镇上。",
+      "start": 74.42,
+      "end": 76.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But they can... yeah, you can say, \"I live in the countryside,\" if you live in a small town.",
+      "zh": "但他们可以……是的，如果你住在一个小镇上，你可以说“我住在乡村”。",
+      "start": 76.64,
+      "end": 82.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, what do you like about the British countryside?",
+      "zh": "Neil，你喜欢英国乡村的什么？",
+      "start": 82.84,
+      "end": 85.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, the countryside, like you said, is very relaxing.",
+      "zh": "嗯，就像你说的，乡村非常让人放松。",
+      "start": 85.14,
+      "end": 89.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's not busy.",
+      "zh": "那里不忙碌。",
+      "start": 90.94,
+      "end": 92.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "And there's fresh air, and you can walk in hills, fields, with great views very easily.",
+      "zh": "而且那里空气清新，你可以很轻松地在山丘和田野间散步，欣赏美景。",
+      "start": 92.12,
+      "end": 101.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What I really like about the British countryside in particular is that it's very green and lush.",
+      "zh": "我特别喜欢英国乡村的一点是，它非常绿、植被茂盛。",
+      "start": 101.52,
+      "end": 109.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's because we get a lot of rain.",
+      "zh": "那是因为我们这里雨水很多。",
+      "start": 110.56,
+      "end": 112.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But I also really like being close to the wildlife as well.",
+      "zh": "但我也非常喜欢亲近野生动物。",
+      "start": 113.12,
+      "end": 117.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I once came very close to a baby badger, which is an animal that you can find in the... well, it's actually not very easy to find in the UK.",
+      "zh": "我曾经离一只小獾非常近，那是一种你能在……嗯，其实在英国不太容易找到的动物。",
+      "start": 118.3,
+      "end": 131.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's black and white, and I saw it during Covid and it came very close to us.",
+      "zh": "它是黑白相间的，我是在新冠疫情期间看到它的，它离我们非常近。",
+      "start": 131.5,
+      "end": 135.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, you also like leaves, don't you?",
+      "zh": "你还喜欢树叶，对吧？",
+      "start": 135.7,
+      "end": 138.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 139.26,
+      "end": 139.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I have a little booklet, which has pictures of leaves so that I can identify different trees, so I can... Sometimes I go for a walk and I put the pictures up next to the trees, and I can identify which ones I'm seeing.",
+      "zh": "我有一本小册子，里面有树叶的图片，这样我就能辨认不同的树，所以我可以……有时候我去散步，会把图片举到树旁边对比，就能认出我看到的是什么树。",
+      "start": 139.9,
+      "end": 160.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I've learnt a lot, actually.",
+      "zh": "其实我学到了很多。",
+      "start": 160.3,
+      "end": 162.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Wow!",
+      "zh": "哇！",
+      "start": 163.18,
+      "end": 163.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "I must come on a walk with you in the countryside.",
+      "zh": "我一定要和你一起去乡村散步。",
+      "start": 163.6,
+      "end": 167.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You must.",
+      "zh": "你一定要来。",
+      "start": 168.0,
+      "end": 168.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It does slow you down a bit, but we don't need to have a fast pace when we're in the countryside.",
+      "zh": "这确实会让你慢下来一点，但我们在乡村时不需要快节奏。",
+      "start": 168.84,
+      "end": 174.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, Georgie, what is it about the countryside that you don't like?",
+      "zh": "Georgie，你不喜欢乡村的什么？",
+      "start": 175.04,
+      "end": 179.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, the reason I like the countryside is because it's green, because we get lots of rain.",
+      "zh": "嗯，我喜欢乡村是因为它很绿，因为我们这里雨水很多。",
+      "start": 179.24,
+      "end": 185.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But the downside of all the rain is that sometimes the countryside can be very muddy.",
+      "zh": "但雨水多的缺点是，有时候乡村会非常泥泞。",
+      "start": 185.46,
+      "end": 191.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, this means that the ground is very wet and sludgy, and it can make your shoes very dirty, so that's not very fun.",
+      "zh": "这意味着地面非常潮湿、泥泞，会把鞋子弄得很脏，所以这不太好玩。",
+      "start": 191.62,
+      "end": 201.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 201.2,
+      "end": 202.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, when I was a teenager, I lived in the countryside, and I think it's kind of boring.",
+      "zh": "嗯，我十几岁的时候住在乡村，我觉得那里有点无聊。",
+      "start": 202.16,
+      "end": 210.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you start liking music and you want to go to concerts and do things which are usually in the city, then living in the countryside can be a bit dull.",
+      "zh": "如果你开始喜欢音乐，想去听演唱会，做那些通常在城市里做的事，那么住在乡村就会有点乏味。",
+      "start": 211.9,
+      "end": 224.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, particularly if you live in a place that's very remote.",
+      "zh": "是的，尤其是如果你住在一个非常偏远的地方。",
+      "start": 224.14,
+      "end": 228.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, a remote place is somewhere that's far away from towns and cities.",
+      "zh": "偏远的地方就是远离城镇和城市的地方。",
+      "start": 228.54,
+      "end": 232.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It can be very difficult to find things to do, or exciting things to do.",
+      "zh": "在那里很难找到事情做，或者找到令人兴奋的事情做。",
+      "start": 233.68,
+      "end": 238.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, it's difficult to get around as well unless you drive, so again... unless when you're a teenager, you have parents who want to drive you around everywhere.",
+      "zh": "是啊，出行也很难，除非你开车，所以还是那句话……除非你十几岁的时候，有愿意开车带你到处跑的父母。",
+      "start": 238.28,
+      "end": 250.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's very true actually.",
+      "zh": "这确实很对。",
+      "start": 251.88,
+      "end": 253.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When I turned 17, which is the age that you can start driving in the UK, my parents pushed me to take lessons immediately because they were very tired of driving me around everywhere.",
+      "zh": "我满17岁时，也就是在英国可以开始开车的年龄，我父母催我立刻去学车，因为他们已经厌倦了开车带我到处跑。",
+      "start": 253.48,
+      "end": 267.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 267.38,
+      "end": 268.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Now, Neil, I know that you have recently been on a little trip, haven't you?",
+      "zh": "Neil，我知道你最近去了一趟小旅行，对吧？",
+      "start": 268.38,
+      "end": 273.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You went to the Lake District in the north of England.",
+      "zh": "你去了英格兰北部的湖区（Lake District）。",
+      "start": 273.04,
+      "end": 275.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "I did, and it's fantastically beautiful.",
+      "zh": "是的，那里美得令人惊叹。",
+      "start": 275.96,
+      "end": 279.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "There are mountains and lakes, and it's very lush green because of all the rain.",
+      "zh": "那里有山有湖，因为雨水多，绿得非常茂盛。",
+      "start": 280.46,
+      "end": 287.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 288.4,
+      "end": 288.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you can go hiking and you can see fantastic scenery.",
+      "zh": "你可以去徒步，还能看到绝美的风景。",
+      "start": 288.6,
+      "end": 294.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 294.48,
+      "end": 294.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a great place.",
+      "zh": "那是个很棒的地方。",
+      "start": 294.7,
+      "end": 296.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Would you say it's your favourite countryside area in the UK?",
+      "zh": "你会说那是你最喜欢的英国乡村地区吗？",
+      "start": 296.62,
+      "end": 300.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, probably.",
+      "zh": "是啊，大概是吧。",
+      "start": 300.9,
+      "end": 303.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "I mean, parts of Scotland are really spectacular, with even bigger mountains, but in England the Lake District is fantastic.",
+      "zh": "我的意思是，苏格兰的一些地方真的很壮观，山更高，但在英格兰，湖区非常棒。",
+      "start": 303.4,
+      "end": 312.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "And in Wales I recently went to the Pembrokeshire coast – that's in the west of Wales – and there's just stunning scenery there.",
+      "zh": "在威尔士，我最近去了彭布罗克郡海岸（Pembrokeshire coast）——那在威尔士西部——那里的风景简直美得惊人。",
+      "start": 313.14,
+      "end": 323.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Beaches, coastal walks.",
+      "zh": "海滩、海岸步道。",
+      "start": 324.06,
+      "end": 325.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "Fantastic.",
+      "zh": "太棒了。",
+      "start": 326.88,
+      "end": 327.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I saw the photos of that trip.",
+      "zh": "是的，我看到了那次旅行的照片。",
+      "start": 326.88,
+      "end": 329.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It looked amazing.",
+      "zh": "看起来太美了。",
+      "start": 329.16,
+      "end": 330.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "My favourite countryside area is probably Cornwall and Devon – southwest of England.",
+      "zh": "我最喜欢的乡村地区大概是康沃尔（Cornwall）和德文（Devon）——英格兰西南部。",
+      "start": 331.56,
+      "end": 337.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once you start driving down there, the roads are very small.",
+      "zh": "一旦你开车往那边去，道路就非常窄。",
+      "start": 338.28,
+      "end": 343.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "There's no... there's not a lot of busy traffic.",
+      "zh": "那里没有……交通不是很繁忙。",
+      "start": 343.74,
+      "end": 345.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It can be quite stressful, though, because the roads are one way, and on either side of the road you have these big hedges, so you can't really see around the corners... and if a car is coming towards you, it's not good!",
+      "zh": "不过这可能会让人挺紧张的，因为道路只能容一辆车通过，路两边有高高的树篱，所以你看不清拐弯处……如果有车朝你开过来，那就不好了！",
+      "start": 345.92,
+      "end": 361.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, it's a nightmare.",
+      "zh": "不，那简直是噩梦。",
+      "start": 362.08,
+      "end": 362.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "You might have to reverse for ages.",
+      "zh": "你可能得倒车倒很久。",
+      "start": 363.24,
+      "end": 365.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah!",
+      "zh": "是啊！",
+      "start": 365.86,
+      "end": 366.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "I really hate that!",
+      "zh": "我真的很讨厌那样！",
+      "start": 365.86,
+      "end": 366.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "Time now, then, to recap the vocabulary that we've used in this episode, starting with countryside.",
+      "zh": "现在我们来回顾一下本期用到的词汇，先从 countryside 开始。",
+      "start": 372.56,
+      "end": 379.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, the countryside is the area outside of the cities, where not many people live, and there's lots of nature and wildlife.",
+      "zh": "乡村是城市外面的地区，那里住的人不多，有很多自然风光和野生动物。",
+      "start": 379.76,
+      "end": 389.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, and wildlife is animals which live in natural environments – for example, badgers and birds.",
+      "zh": "是的，wildlife 指生活在自然环境中的动物——比如獾和鸟类。",
+      "start": 390.08,
+      "end": 396.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard the adjective lush, which describes a green area full of healthy plants and trees.",
+      "zh": "我们还听到了形容词 lush，它描述的是长满健康植物和树木的绿色地带。",
+      "start": 396.22,
+      "end": 403.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard the adjective remote, which describes a place that's far away from towns and cities.",
+      "zh": "我们还听到了形容词 remote，它描述的是远离城镇和城市的地方。",
+      "start": 403.88,
+      "end": 409.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard scenery, and scenery is what you can see in a place.",
+      "zh": "我们还听到了 scenery，scenery 指你在一个地方能看到的景象。",
+      "start": 410.26,
+      "end": 414.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "And in the countryside, the scenery is often beautiful.",
+      "zh": "在乡村，风景往往很美。",
+      "start": 414.72,
+      "end": 417.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 417.44,
+      "end": 418.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, that is it for this episode of Real Easy English, but don't forget to sign up to our email newsletter.",
+      "zh": "本期 Real Easy English 就到这里，不过别忘了订阅我们的电子邮件通讯。",
+      "start": 418.16,
+      "end": 424.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can get weekly tips and updates from your favourite presenters.",
+      "zh": "你可以收到你最喜欢的主持人每周的贴士和最新消息。",
+      "start": 424.82,
+      "end": 428.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "We'll be back next week with another episode, but bye for now!",
+      "zh": "我们下周会带着新一期回来，先说再见啦！",
+      "start": 428.54,
+      "end": 431.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 431.6,
+      "end": 431.9
+    }
+  ],
+  "duration": 436.51
+}

@@ -1,0 +1,599 @@
+{
+  "id": "260731",
+  "pid": "p0p1yrsx",
+  "title": "Real Easy English: Talking about cities",
+  "date": "2026-07-31",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260731_REE_cities_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0p1yrsx",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260731",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260731_REE_cities_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260731_REE_cities_transcript.pdf",
+  "vocab": [
+    {
+      "term": "bustling",
+      "definition": "busy with lots of people and activity",
+      "zh": "热闹繁忙的；人多、活动多的"
+    },
+    {
+      "term": "convenient",
+      "definition": "easy to do or use, saving time or effort",
+      "zh": "方便的；省时省力的"
+    },
+    {
+      "term": "would like to",
+      "definition": "used to talk about possible plans for the future",
+      "zh": "想要；希望（表示将来的打算）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello, I'm Neil.",
+      "zh": "你好，我是 Neil。",
+      "start": 0.02,
+      "end": 1.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 1.74,
+      "end": 2.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Welcome to Real Easy English.",
+      "zh": "欢迎收听 Real Easy English。",
+      "start": 2.92,
+      "end": 4.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find a worksheet and transcript for this episode on our website, bbclearningenglish.com",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的学习资料和文字稿。",
+      "start": 5.32,
+      "end": 9.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello Neil.",
+      "zh": "你好，Neil。",
+      "start": 18.35,
+      "end": 18.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you doing?",
+      "zh": "你最近怎么样？",
+      "start": 18.97,
+      "end": 19.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well, thank you, Georgie.",
+      "zh": "我很好，谢谢你，Georgie。",
+      "start": 20.27,
+      "end": 21.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 21.89,
+      "end": 22.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I'm very well, thank you.",
+      "zh": "我也很好，谢谢。",
+      "start": 22.63,
+      "end": 24.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, today we're talking about cities.",
+      "zh": "Neil，我们今天来聊聊城市。",
+      "start": 25.31,
+      "end": 28.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We both live and work in London, which is a very big city.",
+      "zh": "我们都在伦敦生活和工作，那是一座很大的城市。",
+      "start": 29.11,
+      "end": 33.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "It is.",
+      "zh": "是啊。",
+      "start": 33.25,
+      "end": 34.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a huge city – very busy and bustling.",
+      "zh": "它是一座超级大的城市——非常繁忙、热闹。",
+      "start": 34.63,
+      "end": 38.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bustling means there's lots of activity, lots of things going on, busy.",
+      "zh": "bustling 的意思是活动很多、到处都有事情在发生，很热闹繁忙。",
+      "start": 40.39,
+      "end": 46.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Speaking of, what do you like about living in a big, bustling city?",
+      "zh": "说到这个，你喜欢住在一座大而热闹的城市的哪些方面？",
+      "start": 46.93,
+      "end": 51.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, there are lots of good things about living in a big city.",
+      "zh": "嗯，住在大城市有很多好处。",
+      "start": 52.29,
+      "end": 57.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's convenient.",
+      "zh": "很方便。",
+      "start": 57.91,
+      "end": 59.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's very convenient.",
+      "zh": "非常方便。",
+      "start": 60.09,
+      "end": 60.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, there is lots of public transport, which is sometimes good.",
+      "zh": "比如，公共交通很多，有时候还挺不错的。",
+      "start": 61.57,
+      "end": 67.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you can get things that you need quite easily.",
+      "zh": "而且你需要的东西都能比较容易地买到。",
+      "start": 70.19,
+      "end": 75.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's very true.",
+      "zh": "确实是这样。",
+      "start": 75.35,
+      "end": 76.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 76.73,
+      "end": 77.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 77.29,
+      "end": 77.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "There's also a lot of things to do.",
+      "zh": "还有很多事情可以做。",
+      "start": 77.53,
+      "end": 79.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We are lucky in London to have lots of theatres where you can see plays.",
+      "zh": "我们很幸运，伦敦有很多剧院，可以去看戏剧。",
+      "start": 80.59,
+      "end": 86.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "There's a really good music scene, so you can watch and listen to a lot of live music.",
+      "zh": "这里的音乐氛围也特别好，可以看和听很多现场音乐。",
+      "start": 86.09,
+      "end": 93.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you have no plans on a day, you can always find plans, spontaneous plans, so we are really lucky in that sense.",
+      "zh": "如果你某天没什么安排，总能临时找到安排——说走就走的那种，所以从这方面来说我们真的很幸运。",
+      "start": 94.13,
+      "end": 102.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, and if you like art, there's all kinds of exhibitions and galleries and museums.",
+      "zh": "对，而且如果你喜欢艺术，还有各种各样的展览、画廊和博物馆。",
+      "start": 103.13,
+      "end": 110.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Lots of good things.",
+      "zh": "好处很多。",
+      "start": 111.21,
+      "end": 113.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But there are obviously some bad things about living in a city, aren't there?",
+      "zh": "但住在城市里显然也有一些不好的地方，对吧？",
+      "start": 113.87,
+      "end": 118.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 118.57,
+      "end": 119.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you want to tell us some?",
+      "zh": "你想跟我们说说吗？",
+      "start": 119.31,
+      "end": 120.49
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "好啊。",
+      "start": 120.85,
+      "end": 121.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, it's very noisy and dirty...",
+      "zh": "嗯，这里很吵、很脏……",
+      "start": 121.29,
+      "end": 125.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 125.23,
+      "end": 125.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "and busy and expensive.",
+      "zh": "还很拥挤、很贵。",
+      "start": 125.23,
+      "end": 128.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 128.83,
+      "end": 129.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's always more expensive in a big city, especially the capital city.",
+      "zh": "大城市总是更贵，尤其是首都。",
+      "start": 129.39,
+      "end": 134.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, you can do all of the things that we just talked about...",
+      "zh": "所以，我们刚才聊的那些事情你都可以做……",
+      "start": 136.01,
+      "end": 140.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 140.49,
+      "end": 140.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "but you have to pay for them.",
+      "zh": "但你得为它们花钱。",
+      "start": 140.85,
+      "end": 141.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah!",
+      "zh": "对！",
+      "start": 141.95,
+      "end": 142.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "And things like eating out, especially going for a drink, is a really expensive thing to do in the capital city.",
+      "zh": "像在外面吃饭，尤其是去喝一杯，在首都都是很贵的事情。",
+      "start": 142.75,
+      "end": 151.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I feel like every time I leave the house I just spend loads of money and that is quite frustrating, but you have to pay for good... for good times, I guess.",
+      "zh": "我觉得每次一出门就会花掉很多钱，这挺让人郁闷的，但我想，快乐的时光就是得花钱买吧。",
+      "start": 151.85,
+      "end": 162.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 162.99,
+      "end": 163.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Have you ever lived in another city apart from London?",
+      "zh": "除了伦敦，你还在别的城市住过吗？",
+      "start": 163.39,
+      "end": 167.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I have.",
+      "zh": "住过。",
+      "start": 168.01,
+      "end": 168.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I used to live in Barcelona, which is quite different to London because, well, it has a beach and the sea on one side and on the other side it has mountains, so it's contained by nature and you can get to the nature quite quickly, which is really nice.",
+      "zh": "我以前住在巴塞罗那，那里和伦敦很不一样，因为它一侧有海滩和大海，另一侧有山，所以被大自然环绕，而且能很快就走进大自然，真的很棒。",
+      "start": 169.05,
+      "end": 189.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 189.27,
+      "end": 189.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you lived anywhere different?",
+      "zh": "你在其他地方住过吗？",
+      "start": 189.89,
+      "end": 191.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I've lived in a few big cities – a few capital cities, actually.",
+      "zh": "住过，我住过好几座大城市——其实是好几座首都。",
+      "start": 191.45,
+      "end": 196.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've also lived in Spain, but in Madrid.",
+      "zh": "我也在西班牙住过，不过是在马德里。",
+      "start": 197.67,
+      "end": 200.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "I lived and worked in Prague and that is a really pretty... it's a beautiful city.",
+      "zh": "我在布拉格生活和工作过，那里真的很漂亮……是一座美丽的城市。",
+      "start": 201.55,
+      "end": 209.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 209.27,
+      "end": 209.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "The architecture looks fantastic.",
+      "zh": "那里的建筑看起来特别棒。",
+      "start": 209.79,
+      "end": 212.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Nice buildings.",
+      "zh": "建筑很漂亮。",
+      "start": 212.75,
+      "end": 213.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Talking about nice buildings, I lived in Edinburgh because I did my master's degree there and that has beautiful buildings.",
+      "zh": "说到漂亮的建筑，我在爱丁堡住过，因为我在那里读了硕士学位，那里有很漂亮的建筑。",
+      "start": 214.11,
+      "end": 223.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I loved that city.",
+      "zh": "我很喜欢那座城市。",
+      "start": 223.91,
+      "end": 225.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It has a castle on a big rock in the middle and it's just amazing to look at.",
+      "zh": "市中心一块大岩石上有一座城堡，看起来特别震撼。",
+      "start": 225.65,
+      "end": 231.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, we've talked about cities we've been to.",
+      "zh": "好，我们聊了我们去过的城市。",
+      "start": 231.65,
+      "end": 234.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about the future?",
+      "zh": "未来呢？",
+      "start": 234.65,
+      "end": 235.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are there any cities you really want to visit or maybe even live in?",
+      "zh": "有没有哪座城市你特别想去看看，甚至想住在那里？",
+      "start": 235.97,
+      "end": 240.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, that's an interesting question!",
+      "zh": "哦，这个问题很有意思！",
+      "start": 240.65,
+      "end": 242.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've never been to Georgia or Armenia or that part of the world, so I'm going to say I 'd like to go to Tbilisi in Georgia.",
+      "zh": "我从没去过格鲁吉亚、亚美尼亚或者世界的那一片地区，所以我要说，我想去格鲁吉亚的第比利斯。",
+      "start": 244.41,
+      "end": 255.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's a good answer.",
+      "zh": "这个回答不错。",
+      "start": 255.97,
+      "end": 257.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'd love to go there as well.",
+      "zh": "我也很想去那里。",
+      "start": 257.39,
+      "end": 258.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For me, I'm desperate to go to Latin America.",
+      "zh": "对我来说，我特别想去拉丁美洲。",
+      "start": 259.15,
+      "end": 262.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I really want to go to Rio de Janeiro, and at the time when the carnival is there, because that sounds really fun and I like to party!",
+      "zh": "我真的很想去里约热内卢，而且要赶在狂欢节的时候去，因为那听起来特别好玩，我也喜欢热闹派对！",
+      "start": 263.41,
+      "end": 273.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the vocabulary we heard during the conversation, starting with bustling, which means busy with lots of people and activity.",
+      "zh": "我们来回顾一下对话中听到的词汇，先从 bustling 开始，它的意思是人很多、活动很多，很繁忙热闹。",
+      "start": 280.5,
+      "end": 289.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard convenient.",
+      "zh": "我们还听到了 convenient。",
+      "start": 290.2,
+      "end": 291.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "If something is convenient, it means it's very easy to do it.",
+      "zh": "如果某件事很 convenient，意思就是做起来非常方便容易。",
+      "start": 292.42,
+      "end": 297.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, there's lots of public transport in London, so it's convenient for travel.",
+      "zh": "比如，伦敦公共交通很多，所以出行很方便。",
+      "start": 297.34,
+      "end": 303.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we talked about possible plans for the future, using would like to.",
+      "zh": "我们还用 would like to 聊了将来可能的计划。",
+      "start": 303.44,
+      "end": 307.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, I 'd like to visit Tbilisi in Georgia.",
+      "zh": "比如，我想去格鲁吉亚的第比利斯看看。",
+      "start": 307.82,
+      "end": 311.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's it for this episode of Real Easy English, but we'll be back next week with another conversation in easy English.",
+      "zh": "本集 Real Easy English 就到这里，下周我们会带着另一段简单英语对话回来。",
+      "start": 312.5,
+      "end": 319.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you should check out our series The London to Edinburgh Challenge.",
+      "zh": "你还应该看看我们的系列节目《伦敦到爱丁堡挑战》。",
+      "start": 320.26,
+      "end": 324.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "We've been talking about Edinburgh today.",
+      "zh": "我们今天聊到了爱丁堡。",
+      "start": 324.62,
+      "end": 326.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a beautiful place and you can see it in this series.",
+      "zh": "那是个美丽的地方，你可以在这个系列里看到它。",
+      "start": 326.98,
+      "end": 330.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's on our website, bbclearningenglish.com.",
+      "zh": "它在我们的网站 bbclearningenglish.com 上。",
+      "start": 330.4,
+      "end": 331.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "先说再见啦。",
+      "start": 334.12,
+      "end": 335.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 335.54,
+      "end": 335.84
+    }
+  ],
+  "duration": 341.81
+}

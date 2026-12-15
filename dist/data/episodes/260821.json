@@ -1,0 +1,737 @@
+{
+  "id": "260821",
+  "pid": "p0p5mt60",
+  "title": "Real Easy English: Talking about coffee",
+  "date": "2026-08-21",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260821_REE_coffee_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0p5mt60",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260821",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260821_REE_coffee_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260821_REE_coffee_transcript.pdf",
+  "vocab": [
+    {
+      "term": "take (your) coffee (white/black)",
+      "definition": "prefer your coffee (with milk/without milk)",
+      "zh": "喝加奶的咖啡 / 喝黑咖啡"
+    },
+    {
+      "term": "caffeine",
+      "definition": "chemical which naturally occurs in coffee and tea, as well as other food and drink, which helps people to stay alert",
+      "zh": "咖啡因"
+    },
+    {
+      "term": "decaffeinated / decaf",
+      "definition": "with caffeine removed or reduced",
+      "zh": "无咖啡因的；低因的"
+    },
+    {
+      "term": "cut down on / cut back on",
+      "definition": "have less of something",
+      "zh": "减少；削减"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hi Neil.",
+      "zh": "嗨，Neil。",
+      "start": 21.03,
+      "end": 21.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 21.49,
+      "end": 22.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well thank you, Georgie.",
+      "zh": "我很好，谢谢你，Georgie。",
+      "start": 22.43,
+      "end": 23.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Are you enjoying your coffee?",
+      "zh": "你的咖啡好喝吗？",
+      "start": 23.85,
+      "end": 25.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I am, but it's got a bit cool now.",
+      "zh": "好喝，不过现在有点凉了。",
+      "start": 26.29,
+      "end": 29.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I prefer my coffee hot, but... oh well!",
+      "zh": "我更喜欢热咖啡，不过……算啦！",
+      "start": 30.05,
+      "end": 32.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Are you enjoying yours?",
+      "zh": "你的好喝吗？",
+      "start": 33.31,
+      "end": 35.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've finished mine.",
+      "zh": "我已经喝完了。",
+      "start": 35.37,
+      "end": 36.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, that's a shame.",
+      "zh": "哦，真可惜。",
+      "start": 36.25,
+      "end": 37.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a sad moment when I've finished my second coffee of the day, because that's it.",
+      "zh": "当我喝完今天的第二杯咖啡时，那是个悲伤的时刻，因为就到此为止了。",
+      "start": 37.61,
+      "end": 44.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't have more than two.",
+      "zh": "我一天不会喝超过两杯。",
+      "start": 44.67,
+      "end": 46.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, we're talking about coffee in this episode, aren't we?",
+      "zh": "所以，我们这一期要聊咖啡，对吧？",
+      "start": 47.43,
+      "end": 47.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "We are.",
+      "zh": "没错。",
+      "start": 47.71,
+      "end": 48.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "But before we start, of course, everyone needs to know that there is a free worksheet on our website.",
+      "zh": "但在开始之前，当然，每个人都需要知道我们的网站上有一份免费练习题。",
+      "start": 48.11,
+      "end": 48.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网站是 bbclearningenglish.com。",
+      "start": 48.51,
+      "end": 48.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, they can also find a free transcript, can't they?",
+      "zh": "对，他们还可以找到免费的文字稿，对吧？",
+      "start": 48.91,
+      "end": 49.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "They can, yes, at the same address.",
+      "zh": "可以，对，在同一个网址。",
+      "start": 49.31,
+      "end": 49.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, we're talking about coffee.",
+      "zh": "那么 Georgie，我们在聊咖啡。",
+      "start": 49.31,
+      "end": 49.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "How much coffee, or how many coffees if we're talking about cups of coffee – how many do you have a day?",
+      "zh": "多少咖啡，或者如果我们说的是几杯咖啡——你一天喝几杯？",
+      "start": 50.43,
+      "end": 58.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I usually have two, and I know that you do as well, because we drink them both in the office, don't we?",
+      "zh": "我通常喝两杯，我知道你也是，因为我们都是在办公室喝的，对吧？",
+      "start": 59.01,
+      "end": 65.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We have one cup of coffee in the morning and one usually in the afternoon, when we need to regain some energy and alertness.",
+      "zh": "我们早上喝一杯咖啡，下午通常再喝一杯，在我们需要恢复精力和警觉性的时候。",
+      "start": 65.85,
+      "end": 76.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 77.17,
+      "end": 77.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "And so, we all know because we make each other... At BBC Learning English, we make each other coffee, so we know how we take our coffee.",
+      "zh": "而且我们都知道，因为我们会给彼此泡……在 BBC Learning English，我们会给彼此泡咖啡，所以我们知道我们各自怎么喝咖啡。",
+      "start": 77.87,
+      "end": 88.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 88.41,
+      "end": 88.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How we take our coffee is how we like it – what we like to put in it.",
+      "zh": "我们怎么喝咖啡，就是我们喜欢它什么样——我们喜欢往里面加什么。",
+      "start": 89.33,
+      "end": 94.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, sugar or milk.",
+      "zh": "比如，糖或牛奶。",
+      "start": 94.21,
+      "end": 96.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I know that you don't like milk in your coffee.",
+      "zh": "我知道你不喜欢咖啡里加牛奶。",
+      "start": 96.99,
+      "end": 99.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You take your coffee black.",
+      "zh": "你喝黑咖啡。",
+      "start": 100.25,
+      "end": 102.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do.",
+      "zh": "对。",
+      "start": 102.71,
+      "end": 103.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like black coffee and you take your coffee white and you used to have sugar, but you don't anymore.",
+      "zh": "我喜欢黑咖啡，而你喝加奶的咖啡，你以前还加糖，但现在不加了。",
+      "start": 103.29,
+      "end": 109.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's right.",
+      "zh": "没错。",
+      "start": 109.91,
+      "end": 110.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Occasionally when I'm at home I put some honey in my coffee to make it a bit sweeter.",
+      "zh": "偶尔我在家时，会往咖啡里加一点蜂蜜，让它甜一点。",
+      "start": 111.51,
+      "end": 117.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Eurgh!",
+      "zh": "呃！",
+      "start": 117.09,
+      "end": 117.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "Honey in coffee?",
+      "zh": "咖啡里加蜂蜜？",
+      "start": 117.69,
+      "end": 119.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 119.81,
+      "end": 120.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is that surprising?",
+      "zh": "这很令人惊讶吗？",
+      "start": 120.19,
+      "end": 120.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "I've never heard of that.",
+      "zh": "我从来没听说过。",
+      "start": 121.97,
+      "end": 123.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Really?",
+      "zh": "真的吗？",
+      "start": 123.19,
+      "end": 123.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sugar, but not honey.",
+      "zh": "加糖听说过，但蜂蜜没听说过。",
+      "start": 124.35,
+      "end": 126.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But why would that be so bad?",
+      "zh": "但为什么那会那么糟糕呢？",
+      "start": 126.69,
+      "end": 129.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I don't know.",
+      "zh": "嗯，我不知道。",
+      "start": 129.79,
+      "end": 131.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's just I've never heard of it.",
+      "zh": "只是我从来没听说过。",
+      "start": 131.51,
+      "end": 132.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's really good.",
+      "zh": "真的很好喝。",
+      "start": 134.11,
+      "end": 135.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I would recommend.",
+      "zh": "我推荐试试。",
+      "start": 135.37,
+      "end": 136.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 136.17,
+      "end": 139.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, what happens if you don't have your coffee?",
+      "zh": "那么 Georgie，如果你没喝咖啡会怎么样？",
+      "start": 139.27,
+      "end": 143.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, in the morning if I don't have coffee, I feel very grumpy and very tired.",
+      "zh": "嗯，早上如果我没喝咖啡，我会觉得非常暴躁、非常累。",
+      "start": 144.81,
+      "end": 151.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In the afternoon if I don't have a coffee, it's not terrible, but I would prefer to have my afternoon coffee.",
+      "zh": "下午如果我没喝咖啡，不算太糟，但我还是更愿意喝我的下午咖啡。",
+      "start": 152.79,
+      "end": 160.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How about you?",
+      "zh": "你呢？",
+      "start": 160.65,
+      "end": 161.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I need my coffee, especially in the morning, but I don't have my coffee first thing in the morning.",
+      "zh": "对，我需要我的咖啡，尤其是早上，但我不会一大早就喝咖啡。",
+      "start": 161.86,
+      "end": 169.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, interesting.",
+      "zh": "哦，有意思。",
+      "start": 169.28,
+      "end": 170.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "I have it, kind of, I don't know... work time – nine o'clock.",
+      "zh": "我喝咖啡的时间，大概是，我也不知道……上班时间——九点钟。",
+      "start": 170.48,
+      "end": 174.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why is that?",
+      "zh": "为什么？",
+      "start": 175.0,
+      "end": 176.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think it's too strong, too powerful.",
+      "zh": "我想它太浓了，劲儿太大了。",
+      "start": 176.3,
+      "end": 178.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Or maybe just the way I drink it.",
+      "zh": "或者也许只是我喝它的方式。",
+      "start": 178.98,
+      "end": 180.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What happens if you drink too much coffee?",
+      "zh": "如果你喝太多咖啡会怎么样？",
+      "start": 180.92,
+      "end": 183.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ooh, then it's difficult to sleep because of the caffeine.",
+      "zh": "哦，那样就很难睡着了，因为咖啡因。",
+      "start": 184.48,
+      "end": 189.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Caffeine is that chemical in coffee and tea that makes you feel awake and alert.",
+      "zh": "咖啡因是咖啡和茶里的那种化学物质，它让你感到清醒和警觉。",
+      "start": 189.0,
+      "end": 197.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "But too much means you're too alert.",
+      "zh": "但太多就意味着你太警觉了。",
+      "start": 197.5,
+      "end": 200.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't think that caffeine has a big effect on me.",
+      "zh": "我觉得咖啡因对我影响不大。",
+      "start": 201.22,
+      "end": 205.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't think I have trouble sleeping if I drink too much coffee.",
+      "zh": "我觉得即使我喝太多咖啡，我也不会睡不着。",
+      "start": 206.84,
+      "end": 210.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's strange.",
+      "zh": "这很奇怪。",
+      "start": 211.16,
+      "end": 212.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, because sometimes I'll have an espresso after dinner.",
+      "zh": "对，因为有时我晚饭后会喝一杯浓缩咖啡。",
+      "start": 212.44,
+      "end": 215.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Really?",
+      "zh": "真的吗？",
+      "start": 215.9,
+      "end": 216.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 216.42,
+      "end": 216.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I can still sleep.",
+      "zh": "而且我还是能睡着。",
+      "start": 216.96,
+      "end": 218.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's crazy.",
+      "zh": "这太疯狂了。",
+      "start": 218.02,
+      "end": 219.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 219.16,
+      "end": 219.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Lucky me.",
+      "zh": "我真幸运。",
+      "start": 219.88,
+      "end": 220.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Lucky you!",
+      "zh": "你真幸运！",
+      "start": 220.76,
+      "end": 221.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, have you ever tried to cut down on coffee?",
+      "zh": "Neil，你试过少喝咖啡吗？",
+      "start": 222.88,
+      "end": 225.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "Cut down on... You mean have less?",
+      "zh": "Cut down on……你的意思是喝得少一点？",
+      "start": 226.58,
+      "end": 228.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "No, I haven't tried to cut down on coffee, but I've tried to cut down on caffeine.",
+      "zh": "没有，我没试过少喝咖啡，但我试过减少咖啡因摄入。",
+      "start": 229.86,
+      "end": 236.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 236.02,
+      "end": 237.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I... for a while, I only drank decaffeinated coffee, or decaf, as we call it.",
+      "zh": "所以，我……有一段时间，我只喝无咖啡因咖啡，或者我们说的 decaf。",
+      "start": 237.28,
+      "end": 245.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 245.66,
+      "end": 246.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And how was that?",
+      "zh": "那感觉怎么样？",
+      "start": 246.28,
+      "end": 247.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I didn't miss caffeine at the time, I don't think.",
+      "zh": "嗯，我想当时我并不想念咖啡因。",
+      "start": 247.62,
+      "end": 253.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "It lasted for a long time, but now I drink caffeine.",
+      "zh": "那持续了很长时间，但现在我喝含咖啡因的了。",
+      "start": 253.32,
+      "end": 258.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't care.",
+      "zh": "我不在乎了。",
+      "start": 258.8,
+      "end": 259.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 259.52,
+      "end": 266.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, it's time to recap the vocabulary we used in the conversation.",
+      "zh": "Neil，该回顾一下我们在这次对话中用到的词汇了。",
+      "start": 266.76,
+      "end": 270.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We used the verb take.",
+      "zh": "我们用了动词 take。",
+      "start": 271.54,
+      "end": 273.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, how do you take your coffee?",
+      "zh": "所以 Neil，你怎么喝你的咖啡？",
+      "start": 273.56,
+      "end": 275.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "I take my coffee black, and I know you take your coffee white.",
+      "zh": "我喝黑咖啡，我知道你喝加奶的咖啡。",
+      "start": 275.38,
+      "end": 280.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 280.98,
+      "end": 281.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard caffeine, which is the chemical that is in coffee, which makes you feel more awake.",
+      "zh": "我们还听到了 caffeine（咖啡因），它是咖啡里的化学物质，让你感到更清醒。",
+      "start": 281.18,
+      "end": 287.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, but you can also get decaffeinated coffee or tea – it means there's no caffeine.",
+      "zh": "对，但你也可以买 decaffeinated（无咖啡因的）咖啡或茶——意思是里面没有咖啡因。",
+      "start": 288.52,
+      "end": 294.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "And we usually shorten that just to decaf – decaf coffee.",
+      "zh": "我们通常把它缩短成 decaf——decaf coffee（低因咖啡）。",
+      "start": 294.02,
+      "end": 298.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 299.0,
+      "end": 299.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard the phrasal verb cut down on, which means you have less of something.",
+      "zh": "我们还听到了短语动词 cut down on，意思是你少摄入某样东西。",
+      "start": 299.48,
+      "end": 304.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yep.",
+      "zh": "对。",
+      "start": 304.42,
+      "end": 304.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you can also say cut back on.",
+      "zh": "你也可以说 cut back on。",
+      "start": 305.06,
+      "end": 307.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "It means the same thing.",
+      "zh": "意思是一样的。",
+      "start": 307.34,
+      "end": 308.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 308.38,
+      "end": 309.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, that is the end of this conversation about coffee in Real Easy English.",
+      "zh": "嗯，这就是 Real Easy English 里这次关于咖啡的对话的结尾了。",
+      "start": 309.32,
+      "end": 313.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, and if people want to watch more episodes of Real Easy English, what should they do?",
+      "zh": "对，如果人们想看更多 Real Easy English 的节目，他们应该怎么做？",
+      "start": 314.64,
+      "end": 319.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They should go to our website, bbclearningenglish.com, where they can find a free worksheet to test what they've learned.",
+      "zh": "他们应该去我们的网站 bbclearningenglish.com，在那里他们可以找到一份免费练习题来检验所学。",
+      "start": 319.84,
+      "end": 326.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "这次先说再见啦。",
+      "start": 326.96,
+      "end": 327.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 327.76,
+      "end": 328.0
+    }
+  ],
+  "duration": 362.68
+}

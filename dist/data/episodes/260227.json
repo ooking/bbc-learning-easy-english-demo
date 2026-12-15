@@ -1,0 +1,548 @@
+{
+  "id": "260227",
+  "pid": "p0n3p828",
+  "title": "Real Easy English: Talking about playing sports",
+  "date": "2026-02-27",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260227_REE_playing_sport_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0n3p828",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260227",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260227_REE_playing_sport_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260227_REE_playing_sport_transcript.pdf",
+  "vocab": [
+    {
+      "term": "teamwork",
+      "definition": "working together with other people",
+      "zh": "团队合作"
+    },
+    {
+      "term": "competitive",
+      "definition": "wanting to win and willing to try hard to do so",
+      "zh": "好胜的；有竞争意识的"
+    },
+    {
+      "term": "pressure",
+      "definition": "feeling of anxiety or intensity brought on by wanting to win",
+      "zh": "压力"
+    },
+    {
+      "term": "tournament",
+      "definition": "sports competition played with many teams or people to find out who is best",
+      "zh": "锦标赛"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
+      "zh": "大家好，欢迎收听 Real Easy English。在这个播客里，我们用简单的英语进行真实的对话，帮助你学习。",
+      "start": 0.0,
+      "end": 8.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 8.78,
+      "end": 9.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 9.34,
+      "end": 10.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find a video version of this podcast with subtitles to help you learn over on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到这个播客的带字幕视频版，帮助你学习。",
+      "start": 10.26,
+      "end": 15.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Georgie, how are you?",
+      "zh": "你好，Georgie，你怎么样？",
+      "start": 23.48,
+      "end": 25.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 25.16,
+      "end": 26.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 26.6,
+      "end": 27.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm good.",
+      "zh": "我挺好的。",
+      "start": 27.12,
+      "end": 27.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 27.66,
+      "end": 28.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "We're talking today about sport and playing sport.",
+      "zh": "我们今天聊的话题是运动，还有参加运动。",
+      "start": 28.02,
+      "end": 31.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you play sport?",
+      "zh": "你参加运动吗？",
+      "start": 31.68,
+      "end": 33.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I used to play a lot of sport at school.",
+      "zh": "我上学时经常运动。",
+      "start": 33.02,
+      "end": 36.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm not in any team sports at the moment, but I do enjoy playing sports in a casual way.",
+      "zh": "我现在没有参加任何团队运动，不过我很喜欢随意地玩玩运动。",
+      "start": 37.02,
+      "end": 44.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, you know, at a picnic in the park, for example, if someone gets a bat and a ball, or a frisbee.",
+      "zh": "比如在公园野餐的时候，如果有人拿出球棒和球，或者飞盘。",
+      "start": 44.86,
+      "end": 50.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I love doing things like that, just for fun.",
+      "zh": "我很喜欢做这类事，纯粹为了好玩。",
+      "start": 52.02,
+      "end": 54.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 54.98,
+      "end": 55.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I love sport.",
+      "zh": "是啊，我很喜欢运动。",
+      "start": 56.04,
+      "end": 57.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "I played lots of sport when I was younger – football, cricket, hockey, basketball.",
+      "zh": "我年轻时玩很多运动——足球、板球、曲棍球、篮球。",
+      "start": 58.12,
+      "end": 64.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "And now my son plays lots of sport, so sport is a big part of my life.",
+      "zh": "现在我儿子也玩很多运动，所以运动是我生活中很重要的一部分。",
+      "start": 66.32,
+      "end": 70.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Does... does your son mostly play team sports?",
+      "zh": "你儿子主要参加团队运动吗？",
+      "start": 71.52,
+      "end": 74.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, he does.",
+      "zh": "对，是的。",
+      "start": 74.48,
+      "end": 75.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 75.58,
+      "end": 76.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 76.0,
+      "end": 76.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "And he really enjoys it.",
+      "zh": "而且他真的很喜欢。",
+      "start": 76.02,
+      "end": 77.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What do you think are some good things about playing team sports?",
+      "zh": "你觉得参加团队运动有什么好处？",
+      "start": 77.14,
+      "end": 81.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think playing team sports is really good for you, especially for kids, because they learn about teamwork, about personal responsibility, trying to do your best.",
+      "zh": "我觉得参加团队运动对你很有好处，尤其是对孩子，因为他们能学到团队合作、个人责任感，还有尽力做到最好。",
+      "start": 81.28,
+      "end": 94.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "You keep fit and you learn valuable life skills, like how to lose...",
+      "zh": "你能保持健康，还能学到宝贵的人生技能，比如如何面对失败……",
+      "start": 95.86,
+      "end": 101.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 101.6,
+      "end": 102.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "how to win.",
+      "zh": "如何赢。",
+      "start": 102.28,
+      "end": 103.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 103.08,
+      "end": 103.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "And how to deal with those emotions.",
+      "zh": "还有如何处理这些情绪。",
+      "start": 103.26,
+      "end": 106.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mmm, yeah.",
+      "zh": "嗯，是的。",
+      "start": 106.94,
+      "end": 107.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How to control your emotions and work in a team.",
+      "zh": "如何控制情绪、在团队中合作。",
+      "start": 107.54,
+      "end": 111.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Teamwork is very important when playing team sports... obviously!",
+      "zh": "参加团队运动时，团队合作非常重要……这很明显！",
+      "start": 111.22,
+      "end": 114.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about individual sports?",
+      "zh": "那个人运动呢？",
+      "start": 116.22,
+      "end": 118.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What's good about that?",
+      "zh": "它有什么好处？",
+      "start": 119.08,
+      "end": 120.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I think in individual sports, you don't... maybe you don't feel the same pressure, because you're playing for yourself and if you let someone down, that person is yourself.",
+      "zh": "我觉得在个人运动中，你可能不会感受到同样的压力，因为你是为自己而战，如果你让谁失望了，那个人就是你自己。",
+      "start": 122.18,
+      "end": 136.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "But then I guess probably there's added pressure because of that sometimes.",
+      "zh": "但我想，有时候正因为这样，压力反而会更大。",
+      "start": 138.26,
+      "end": 144.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, I think if you play tennis, it must be very lonely because you don't have a team and when things are down, only you can help yourself.",
+      "zh": "所以我觉得，如果你打网球，一定会很孤单，因为你没有团队，当情况不顺时，只有你能帮自己。",
+      "start": 145.06,
+      "end": 153.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I think I prefer playing team sports because for me the enjoyment comes from being with people and the community and things like that.",
+      "zh": "是啊，我觉得我更喜欢团队运动，因为对我来说，乐趣来自于和大家在一起、那种集体感之类的。",
+      "start": 153.76,
+      "end": 164.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Individual sports, like you said, are a bit lonely.",
+      "zh": "就像你说的，个人运动有点孤单。",
+      "start": 164.68,
+      "end": 167.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 167.92,
+      "end": 168.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Have you ever entered a competition in sport?",
+      "zh": "你参加过体育比赛吗？",
+      "start": 168.72,
+      "end": 171.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I have actually.",
+      "zh": "我还真参加过。",
+      "start": 171.94,
+      "end": 173.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "When I was at school, I was actually the fastest runner.",
+      "zh": "上学的时候，我其实是跑得最快的人。",
+      "start": 173.84,
+      "end": 177.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "Wow!",
+      "zh": "哇！",
+      "start": 178.18,
+      "end": 178.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, so I entered an athletics competition to do some sprinting.",
+      "zh": "是啊，所以我参加了一个田径比赛，跑短跑。",
+      "start": 178.88,
+      "end": 186.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, sprinting is really fast running.",
+      "zh": "短跑就是跑得非常快。",
+      "start": 186.8,
+      "end": 188.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I didn't do so well.",
+      "zh": "我表现得不太好。",
+      "start": 189.04,
+      "end": 190.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It turns out that at school, I was really good, but when I was competing with lots of other people, I wasn't so good.",
+      "zh": "结果发现，在学校时我很厉害，但和很多其他人比赛时，我就没那么厉害了。",
+      "start": 191.34,
+      "end": 198.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 199.84,
+      "end": 201.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, I played team sports in league and cup competitions, so every time you play, you can go up or down in the league.",
+      "zh": "我参加过联赛和杯赛的团队运动，所以每场比赛，你在联赛中的排名都会上升或下降。",
+      "start": 202.0,
+      "end": 211.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, there was that competition all the time.",
+      "zh": "所以那种竞争一直都在。",
+      "start": 212.18,
+      "end": 214.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And what do you think is important when you start playing a sport?",
+      "zh": "你觉得开始一项运动时，什么最重要？",
+      "start": 215.26,
+      "end": 219.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's important that you enjoy it, mainly.",
+      "zh": "主要是你要享受它，这很重要。",
+      "start": 220.1,
+      "end": 223.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's the most important thing, I think, because if you don't enjoy it there's no point.",
+      "zh": "我觉得这是最重要的事，因为如果你不享受，就没有意义。",
+      "start": 224.1,
+      "end": 228.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think you need to understand that you will learn skills and if you practise and try hard you will probably get better.",
+      "zh": "我觉得你需要明白，你会学到技能，如果你练习并努力，你很可能会进步。",
+      "start": 230.0,
+      "end": 240.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 241.78,
+      "end": 241.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Not... Don't put too much pressure on yourself, I think is good... good advice.",
+      "zh": "不要给自己太大压力，我觉得这是很好的建议。",
+      "start": 242.14,
+      "end": 246.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 247.86,
+      "end": 254.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's recap the vocabulary we've heard in today's podcast, starting with teamwork.",
+      "zh": "我们来回顾一下今天播客里听到的词汇，从 teamwork（团队合作）开始。",
+      "start": 254.15,
+      "end": 259.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "Teamwork is how we describe working together with other people.",
+      "zh": "Teamwork 指的是和其他人一起合作。",
+      "start": 260.39,
+      "end": 264.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you are competitive, it means you really want to win at something and will try really hard to do that.",
+      "zh": "如果你很 competitive（好胜），意思是你非常想在某件事上获胜，并会为此非常努力。",
+      "start": 265.03,
+      "end": 270.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "We also heard pressure.",
+      "zh": "我们还听到了 pressure（压力）。",
+      "start": 270.63,
+      "end": 272.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "Pressure is that feeling that you need to win, and it can be quite a stressful feeling.",
+      "zh": "Pressure 是那种你觉得必须赢的感觉，它可能是一种相当有压力的感觉。",
+      "start": 272.79,
+      "end": 280.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And you might feel a lot of pressure in a tournament when you need to reach the next level.",
+      "zh": "在锦标赛中，当你需要进入下一轮时，你可能会感受到很大的压力。",
+      "start": 280.67,
+      "end": 284.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And a tournament is a sports competition, where you play against a lot of other teams or people to find out who is best.",
+      "zh": "而 tournament（锦标赛）是一种体育比赛，你和很多其他队伍或选手比赛，来决出谁最厉害。",
+      "start": 285.21,
+      "end": 292.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这就是本期 Real Easy English 的全部内容。",
+      "start": 292.59,
+      "end": 295.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget to go to our website to find a free worksheet.",
+      "zh": "别忘了去我们的网站获取免费练习册。",
+      "start": 295.45,
+      "end": 299.31
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's at bbclearningenglish.com.",
+      "zh": "网址是 bbclearningenglish.com。",
+      "start": 299.73,
+      "end": 300.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we'll be back next week with another conversation in easy English.",
+      "zh": "下周我们会带着另一场简单英语对话回来。",
+      "start": 302.23,
+      "end": 306.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "先说再见啦。",
+      "start": 306.55,
+      "end": 306.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 307.01,
+      "end": 307.21
+    }
+  ],
+  "duration": 312.68
+}

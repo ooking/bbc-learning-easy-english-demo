@@ -1,0 +1,548 @@
+{
+  "id": "240621",
+  "pid": "p0j5m3pl",
+  "title": "Real Easy English: Social media",
+  "date": "2024-06-21",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_ep8_socialmedia.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0j5m3pl",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240621",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "maybe",
+      "definition": "used to talk about something that is not certain",
+      "zh": "也许"
+    },
+    {
+      "term": "probably",
+      "definition": "used to talk about something that is most likely",
+      "zh": "大概、很可能"
+    },
+    {
+      "term": "definitely",
+      "definition": "used to talk about something that is certain",
+      "zh": "肯定、当然"
+    },
+    {
+      "term": "catch up with",
+      "definition": "talk to someone you haven't seen for a long time",
+      "zh": "叙旧、聊近况"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 0.0,
+      "end": 0.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "You're listening to Real Easy English from BBC Learning English.",
+      "zh": "你正在收听 BBC Learning English 的《Real Easy English》。",
+      "start": 0.86,
+      "end": 5.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "I’m Neil.",
+      "zh": "我是 Neil。",
+      "start": 5.78,
+      "end": 6.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 6.36,
+      "end": 7.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this podcast, we talk in easy English about a different topic each week to help improve your English skills.",
+      "zh": "在这个播客里，我们每周用简单的英语谈论一个不同的话题，帮助你提高英语技能。",
+      "start": 7.82,
+      "end": 14.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you want to read a long, you can visit our website: bbclearningenglish.com.",
+      "zh": "如果你想跟着一起读，可以访问我们的网站：bbclearningenglish.com。",
+      "start": 14.68,
+      "end": 18.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi, Neil.",
+      "zh": "你好，Neil。",
+      "start": 26.68,
+      "end": 27.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi, Georgie, how are you?",
+      "zh": "你好，Georgie，你怎么样？",
+      "start": 27.72,
+      "end": 29.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm pretty good, thanks.",
+      "zh": "我挺好的，谢谢。",
+      "start": 29.38,
+      "end": 30.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你呢？",
+      "start": 30.44,
+      "end": 31.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm very well thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 31.16,
+      "end": 32.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What are we talking about today, Neil?",
+      "zh": "Neil，我们今天聊什么？",
+      "start": 32.72,
+      "end": 34.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "Today we're talking about social media and how much we use it.",
+      "zh": "今天我们聊社交媒体，以及我们用得有多多。",
+      "start": 35.38,
+      "end": 40.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, I use social media all the time, so I have lots of things to say.",
+      "zh": "嗯，我一直都在用社交媒体，所以我有很多话要说。",
+      "start": 41.34,
+      "end": 45.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Great!",
+      "zh": "太好了！",
+      "start": 45.54,
+      "end": 46.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Georgie, so you said you use social media a lot.",
+      "zh": "好，Georgie，你说你经常使用社交媒体。",
+      "start": 46.4,
+      "end": 51.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Why do you like it?",
+      "zh": "你为什么喜欢它？",
+      "start": 51.74,
+      "end": 53.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, the reason I like it is actually the reason I dislike it as well.",
+      "zh": "嗯，我喜欢它的原因，其实也是我不喜欢它的原因。",
+      "start": 53.68,
+      "end": 58.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I use it when I'm bored.",
+      "zh": "我无聊的时候会用它。",
+      "start": 58.76,
+      "end": 61.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's… it can be very entertaining, especially TikTok, for example, yeah, the videos I watch are very fun and entertaining.",
+      "zh": "它……它可以非常有趣，尤其是 TikTok，比如说，我看的视频非常有趣、很吸引人。",
+      "start": 61.62,
+      "end": 69.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I like that about it, but it's also something I hate because it can be very addictive and you can waste a lot of time watching TikTok videos.",
+      "zh": "我喜欢这一点，但我也讨厌它，因为它非常容易让人上瘾，你可能会浪费很多时间看 TikTok 视频。",
+      "start": 70.14,
+      "end": 81.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, do you watch TikTok videos?",
+      "zh": "Neil，你看 TikTok 视频吗？",
+      "start": 82.28,
+      "end": 84.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "I try not to, to be honest, because I'm too old.",
+      "zh": "说实话，我尽量不看，因为我太老了。",
+      "start": 84.26,
+      "end": 89.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You're never too old for TikTok videos!",
+      "zh": "看 TikTok 视频永远不会太老！",
+      "start": 89.84,
+      "end": 92.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I always think I'm using it too much.",
+      "zh": "但我总是觉得自己用得太多了。",
+      "start": 93.22,
+      "end": 97.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you think you use social media too much, Georgie?",
+      "zh": "Georgie，你觉得你用社交媒体太多了吗？",
+      "start": 97.34,
+      "end": 100.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think definitely I use social media too much!",
+      "zh": "我觉得我肯定用社交媒体太多了！",
+      "start": 100.4,
+      "end": 104.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Georgie, you used the word definitely.",
+      "zh": "好，Georgie，你用了 definitely 这个词。",
+      "start": 104.46,
+      "end": 107.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Tell us more about definitely.",
+      "zh": "多给我们讲讲 definitely 吧。",
+      "start": 107.66,
+      "end": 109.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, well definitely means that something is certainly the case.",
+      "zh": "是的，definitely 的意思是某事肯定是这样。",
+      "start": 109.98,
+      "end": 113.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you definitely do something there is no doubt that you did it.",
+      "zh": "如果你肯定做了某事，那就毫无疑问你确实做了。",
+      "start": 113.72,
+      "end": 118.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You certainly did it.",
+      "zh": "你确实做了。",
+      "start": 119.06,
+      "end": 120.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 120.36,
+      "end": 121.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "So what do you use social media for?",
+      "zh": "那么，你用社交媒体做什么？",
+      "start": 121.36,
+      "end": 124.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "You said you watch videos, but anything else?",
+      "zh": "你说你看视频，还有其他用途吗？",
+      "start": 124.48,
+      "end": 126.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The main reason I think is to stay in touch with my friends.",
+      "zh": "我认为主要原因是和朋友保持联系。",
+      "start": 127.24,
+      "end": 131.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This was definitely true when I lived in Spain.",
+      "zh": "当我住在西班牙时，这一点尤其如此。",
+      "start": 132.4,
+      "end": 135.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was a good way for me to see what my friends in England were doing.",
+      "zh": "这是我了解英格兰的朋友们在做什么的好方法。",
+      "start": 135.18,
+      "end": 140.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I also posted things myself, so it was a way to show everyone else what I was doing as well.",
+      "zh": "我自己也会发东西，这样也能让其他人看到我在做什么。",
+      "start": 141.0,
+      "end": 146.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, what do you use social media for?",
+      "zh": "Neil，你用社交媒体做什么？",
+      "start": 147.62,
+      "end": 150.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I like messaging apps, mainly, and group chats, so that I can catch up with friends who live far away that I can't actually see in person.",
+      "zh": "嗯，我主要喜欢即时通讯应用和群聊，这样我就可以和住得很远、无法亲自见面的朋友叙叙旧、聊聊近况。",
+      "start": 151.12,
+      "end": 161.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I also use it for that.",
+      "zh": "是的，我也用它来做这个。",
+      "start": 162.52,
+      "end": 164.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, you just used the verb catch up with.",
+      "zh": "Neil，你刚刚用了动词短语 catch up with。",
+      "start": 164.86,
+      "end": 167.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Can you explain that a bit more, please?",
+      "zh": "你能再多解释一下吗？",
+      "start": 167.22,
+      "end": 169.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "好的。",
+      "start": 169.5,
+      "end": 169.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, if you catch up with someone it means you speak to them, you contact them and you find out what they've been doing in their life.",
+      "zh": "如果你和某人 catch up，就是你和他们交谈、联系他们，了解他们生活中一直在做什么。",
+      "start": 169.86,
+      "end": 180.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Find out what activities or what changes in their lives have happened.",
+      "zh": "了解他们的活动，或者生活中发生了什么变化。",
+      "start": 180.4,
+      "end": 186.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, when you catch up with someone, it brings you up to date with their life and what they’ve been doing since you last saw them.",
+      "zh": "是的，当你和某人叙旧时，你就能了解到他们生活的最新情况，以及自上次见面以来他们一直在做什么。",
+      "start": 186.36,
+      "end": 193.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Georgie, you said you think you use your phone too much for social media.",
+      "zh": "那么，Georgie，你说你觉得自己用手机刷社交媒体太多了。",
+      "start": 193.58,
+      "end": 198.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you have any plans to use your phone less?",
+      "zh": "你有什么计划少用手机吗？",
+      "start": 198.62,
+      "end": 202.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I would love to use my phone less.",
+      "zh": "我很想少用手机。",
+      "start": 203.72,
+      "end": 206.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But if I'm being realistic, I think I will probably continue using my phone in the same way.",
+      "zh": "但实话实说，我想我大概还是会继续像现在这样用手机。",
+      "start": 206.28,
+      "end": 213.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It’s just too difficult to reduce the screen time, it's so addictive.",
+      "zh": "减少屏幕使用时间实在太难了，它太让人上瘾了。",
+      "start": 213.34,
+      "end": 217.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But maybe in the future, I will put those limits that your phone can put to help me reduce my screen time.",
+      "zh": "但也许将来，我会设置手机里那种限制功能，来帮助我减少屏幕使用时间。",
+      "start": 217.82,
+      "end": 226.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Georgie, you used words like maybe and probably and we use these when we're not sure or not certain if we are going to do something.",
+      "zh": "Georgie，你用了 maybe 和 probably 这样的词，当我们不确定是否要做某事时，就会用这些词。",
+      "start": 227.42,
+      "end": 241.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 242.46,
+      "end": 242.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So maybe I will use my phone less, maybe I will continue using my phone in the same way.",
+      "zh": "所以，也许我会少用手机，也许我会继续像现在这样用手机。",
+      "start": 243.16,
+      "end": 249.32
+    },
+    {
+      "speaker": "",
+      "en": ", I will continue using my phone in the same way.",
+      "zh": "大概，我会继续像现在这样用手机。",
+      "start": 249.78,
+      "end": 252.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, Georgie, it sounds like you use your phone a lot.",
+      "zh": "嗯，Georgie，听起来你用手机很多。",
+      "start": 258.77,
+      "end": 263.23
+    },
+    {
+      "speaker": "",
+      "en": "you should have a break or just relax a bit!",
+      "zh": "也许你应该休息一下，或者放松一下！",
+      "start": 263.75,
+      "end": 267.21
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, Neil.",
+      "zh": "是的，Neil。",
+      "start": 267.45,
+      "end": 268.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think you're right.",
+      "zh": "我觉得你说得对。",
+      "start": 268.19,
+      "end": 269.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's quickly recap the words and phrases we learned during the conversation.",
+      "zh": "我们来快速回顾一下对话中学到的单词和短语。",
+      "start": 269.69,
+      "end": 273.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had maybe which we use to talk about something that is not certain.",
+      "zh": "我们学了 maybe，用来谈论不确定的事情。",
+      "start": 274.37,
+      "end": 279.57
+    },
+    {
+      "speaker": "",
+      "en": ", which means most likely.",
+      "zh": "probably，意思是最有可能、大概。",
+      "start": 280.85,
+      "end": 282.47
+    },
+    {
+      "speaker": "",
+      "en": ", which we use to say something is certain.",
+      "zh": "definitely，我们用它来表示某事是确定的。",
+      "start": 284.11,
+      "end": 286.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And catch up with - talking to someone you haven't seen for a long time.",
+      "zh": "还有 catch up with——和很久没见的人交谈、叙旧。",
+      "start": 286.85,
+      "end": 291.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for listening to Real Easy English.",
+      "zh": "感谢收听《Real Easy English》。",
+      "start": 291.93,
+      "end": 299.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "Remember, you can find more programmes to help you with your English at bbclearningenglish.com.",
+      "zh": "记住，你可以在 bbclearningenglish.com 找到更多帮助你学英语的节目。",
+      "start": 299.93,
+      "end": 307.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "Next time, we'll talk about journeys and how we get to work.",
+      "zh": "下次，我们会谈论出行以及我们如何去上班。",
+      "start": 307.93,
+      "end": 315.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "See you, then.",
+      "zh": "到时见。",
+      "start": 315.93,
+      "end": 321.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 321.76,
+      "end": 322.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 322.16,
+      "end": 322.56
+    }
+  ],
+  "duration": 321.76
+}

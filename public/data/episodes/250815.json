@@ -1,0 +1,730 @@
+{
+  "id": "250815",
+  "pid": "p0lx4kt6",
+  "title": "Real Easy English: Talking about secrets",
+  "date": "2025-08-15",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_secrets_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0lx4kt6",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/250815",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_secrets__worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_secrets__transcript.pdf",
+  "vocab": [
+    {
+      "term": "secret",
+      "definition": "a piece of information that you don't tell other people keep a secret not share a piece of information with other people",
+      "zh": "秘密"
+    },
+    {
+      "term": "(an) open book",
+      "definition": "refers to someone who is honest and doesn't keep secrets",
+      "zh": "坦诚的人；心里藏不住事的人"
+    },
+    {
+      "term": "lie",
+      "definition": "say something that isn't true on purpose",
+      "zh": "撒谎"
+    },
+    {
+      "term": "liar",
+      "definition": "someone who lies a lot",
+      "zh": "说谎的人；骗子"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Beth",
+      "en": "Hello and welcome to Real Easy English.",
+      "zh": "大家好，欢迎收听 Real Easy English。",
+      "start": 0.11,
+      "end": 3.83
+    },
+    {
+      "speaker": "Beth",
+      "en": "In this podcast, we have real conversations in easy English to help you learn.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你学习。",
+      "start": 4.27,
+      "end": 10.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm Beth.",
+      "zh": "我是 Beth。",
+      "start": 10.65,
+      "end": 10.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 10.99,
+      "end": 12.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find a video version of this podcast and a worksheet to help you learn all on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到这个播客的视频版，还有帮助你学习的学习单。",
+      "start": 12.79,
+      "end": 18.85
+    },
+    {
+      "speaker": "Beth",
+      "en": "Hi, Georgie.",
+      "zh": "嗨，Georgie。",
+      "start": 27.09,
+      "end": 28.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello, Beth.",
+      "zh": "你好，Beth。",
+      "start": 28.43,
+      "end": 29.03
+    },
+    {
+      "speaker": "Beth",
+      "en": "How is your week going?",
+      "zh": "你这周过得怎么样？",
+      "start": 29.13,
+      "end": 30.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's going well.",
+      "zh": "挺好的。",
+      "start": 30.65,
+      "end": 31.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's quite a busy one, isn't it?",
+      "zh": "这周挺忙的，对吧？",
+      "start": 31.29,
+      "end": 32.89
+    },
+    {
+      "speaker": "Beth",
+      "en": "It is.",
+      "zh": "是啊。",
+      "start": 32.91,
+      "end": 33.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's only Wednesday.",
+      "zh": "这才星期三呢。",
+      "start": 33.63,
+      "end": 34.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 34.23,
+      "end": 34.79
+    },
+    {
+      "speaker": "Beth",
+      "en": "It feels like Friday, but today we're talking about secrets.",
+      "zh": "感觉像星期五了，不过我们今天要聊的是秘密。",
+      "start": 35.17,
+      "end": 40.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Secrets?",
+      "zh": "秘密？",
+      "start": 40.03,
+      "end": 41.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "A secret is a piece of information that you don't tell other people.",
+      "zh": "秘密就是你不告诉别人的信息。",
+      "start": 41.55,
+      "end": 46.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Beth, does that mean you're going to tell me all of your secrets?",
+      "zh": "Beth，这意思是你要把你的所有秘密都告诉我吗？",
+      "start": 46.67,
+      "end": 49.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "No.",
+      "zh": "不。",
+      "start": 51.33,
+      "end": 51.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "Not now.",
+      "zh": "现在还不行。",
+      "start": 54.15,
+      "end": 55.06
+    },
+    {
+      "speaker": "Beth",
+      "en": "Maybe later.",
+      "zh": "也许以后吧。",
+      "start": 55.65,
+      "end": 56.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oo, OK.",
+      "zh": "哦，好吧。",
+      "start": 56.33,
+      "end": 58.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "So, Georgie, are you good at keeping secrets?",
+      "zh": "那么 Georgie，你擅长保守秘密吗？",
+      "start": 58.11,
+      "end": 61.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, I'm definitely not good at keeping secrets.",
+      "zh": "不，我绝对不擅长保守秘密。",
+      "start": 61.39,
+      "end": 65.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm a bit of an open book, which means the opposite of someone who is good at keeping secrets.",
+      "zh": "我有点像一本打开的书，也就是和擅长保守秘密的人正好相反。",
+      "start": 65.99,
+      "end": 71.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You're very honest and share things, maybe too much.",
+      "zh": "你非常诚实，什么都分享，可能分享得太多了。",
+      "start": 72.77,
+      "end": 75.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 75.91,
+      "end": 76.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "OK.",
+      "zh": "嗯。",
+      "start": 76.91,
+      "end": 80.13
+    },
+    {
+      "speaker": "Beth",
+      "en": "I am probably the same as you.",
+      "zh": "我可能和你一样。",
+      "start": 80.13,
+      "end": 82.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think I'm not good at keeping secrets, but if it's a really important secret and I've been told, please don't tell anyone, then I won't tell anyone.",
+      "zh": "我觉得我不擅长保守秘密，但如果真的是很重要的秘密，而且有人跟我说“请千万别告诉任何人”，那我就不会告诉任何人。",
+      "start": 84.57,
+      "end": 94.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "嗯。",
+      "start": 95.13,
+      "end": 95.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Beth, what is the biggest secret you've had to keep?",
+      "zh": "那么 Beth，你保守过的最大的秘密是什么？",
+      "start": 95.77,
+      "end": 100.05
+    },
+    {
+      "speaker": "Beth",
+      "en": "I flew abroad to surprise my boyfriend at the time, his dad.",
+      "zh": "我飞到国外，去给当时男朋友的爸爸一个惊喜。",
+      "start": 103.59,
+      "end": 111.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we had to keep it a secret.",
+      "zh": "我们必须保守这个秘密。",
+      "start": 111.27,
+      "end": 114.37
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we even called him in the morning on a video call and pretended we were at home, and we were actually in a different country.",
+      "zh": "我们甚至早上还和他视频通话，假装我们在家，其实我们当时在另一个国家。",
+      "start": 114.37,
+      "end": 123.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh my gosh.",
+      "zh": "天哪。",
+      "start": 124.47,
+      "end": 125.19
+    },
+    {
+      "speaker": "Beth",
+      "en": "So that was a big secret.",
+      "zh": "所以那是个大秘密。",
+      "start": 125.25,
+      "end": 126.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So it went well.",
+      "zh": "所以一切都很顺利。",
+      "start": 127.19,
+      "end": 128.03
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Was he surprised?",
+      "zh": "他惊喜吗？",
+      "start": 128.21,
+      "end": 128.67
+    },
+    {
+      "speaker": "Beth",
+      "en": "It did.",
+      "zh": "很顺利。",
+      "start": 128.67,
+      "end": 129.07
+    },
+    {
+      "speaker": "Beth",
+      "en": "He was very surprised.",
+      "zh": "他非常惊喜。",
+      "start": 128.99,
+      "end": 130.35
+    },
+    {
+      "speaker": "Beth",
+      "en": "We were very pleased that we kept it a secret.",
+      "zh": "我们守住了秘密，感到非常开心。",
+      "start": 130.95,
+      "end": 133.39
+    },
+    {
+      "speaker": "Beth",
+      "en": "We did well.",
+      "zh": "我们做得很好。",
+      "start": 133.71,
+      "end": 134.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well done, well done.",
+      "zh": "干得好，干得好。",
+      "start": 134.75,
+      "end": 135.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've had to keep a big secret.",
+      "zh": "我也保守过一个大秘密。",
+      "start": 136.39,
+      "end": 138.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Last year, my friend told me that she was going to propose to her girlfriend.",
+      "zh": "去年，我朋友告诉我，她要向她的女朋友求婚。",
+      "start": 139.19,
+      "end": 145.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But she told me I had to keep it a secret.",
+      "zh": "但她告诉我，我必须保守这个秘密。",
+      "start": 145.65,
+      "end": 148.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And it's really, it was really difficult because we have a group of friends, and I really wanted to tell them, but I couldn't.",
+      "zh": "这真的很难，因为我们有一群朋友，我真的很想告诉她们，但我不能说。",
+      "start": 148.47,
+      "end": 156.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I managed to keep it a secret, so I was very proud of myself.",
+      "zh": "我成功守住了这个秘密，所以我为自己感到非常自豪。",
+      "start": 156.71,
+      "end": 161.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "That's good.",
+      "zh": "那很好。",
+      "start": 161.91,
+      "end": 162.25
+    },
+    {
+      "speaker": "Beth",
+      "en": "Well done.",
+      "zh": "干得好。",
+      "start": 162.49,
+      "end": 162.73
+    },
+    {
+      "speaker": "Beth",
+      "en": "That reminds me, I had a big secret, too.",
+      "zh": "这让我想起来，我也有过一个大秘密。",
+      "start": 163.27,
+      "end": 167.61
+    },
+    {
+      "speaker": "Beth",
+      "en": "My friend told me, don't tell anyone and don't tell your mum.",
+      "zh": "我朋友告诉我，不要告诉任何人，也不要告诉你妈妈。",
+      "start": 167.69,
+      "end": 171.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "And I told my mum by accident.",
+      "zh": "结果我不小心告诉了我妈妈。",
+      "start": 171.27,
+      "end": 173.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh, no.",
+      "zh": "哦，不。",
+      "start": 174.97,
+      "end": 175.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Can you reveal the secret to us?",
+      "zh": "你能把这个秘密告诉我们吗？",
+      "start": 175.67,
+      "end": 177.11
+    },
+    {
+      "speaker": "Beth",
+      "en": "Oh, yeah.",
+      "zh": "哦，可以啊。",
+      "start": 177.11,
+      "end": 177.77
+    },
+    {
+      "speaker": "Beth",
+      "en": "She was pregnant.",
+      "zh": "她怀孕了。",
+      "start": 177.93,
+      "end": 178.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "She's now had the baby.",
+      "zh": "她现在已经生了宝宝。",
+      "start": 178.69,
+      "end": 179.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "嗯。",
+      "start": 179.71,
+      "end": 180.43
+    },
+    {
+      "speaker": "Beth",
+      "en": "But she said, yeah, I'm pregnant.",
+      "zh": "但她当时说：是的，我怀孕了。",
+      "start": 180.43,
+      "end": 181.49
+    },
+    {
+      "speaker": "Beth",
+      "en": "But it's really early, so please don't tell anyone.",
+      "zh": "但现在还很早，所以请不要告诉任何人。",
+      "start": 181.49,
+      "end": 184.27
+    },
+    {
+      "speaker": "Beth",
+      "en": "Don't even tell your mum.",
+      "zh": "连你妈妈也不要告诉。",
+      "start": 184.39,
+      "end": 185.55
+    },
+    {
+      "speaker": "Beth",
+      "en": "And then I spoke to my mum a few weeks later and said, you don't know, she's pregnant.",
+      "zh": "几周后我和我妈妈聊天时说：你还不知道吧，她怀孕了。",
+      "start": 185.55,
+      "end": 191.95
+    },
+    {
+      "speaker": "Beth",
+      "en": "And then I realised, oh, no, I wasn't supposed to tell you.",
+      "zh": "然后我才意识到：哦，不，我本来不该告诉你的。",
+      "start": 192.83,
+      "end": 196.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But that was kind of an accident.",
+      "zh": "但那算是个意外。",
+      "start": 197.17,
+      "end": 198.75
+    },
+    {
+      "speaker": "Beth",
+      "en": "It was definitely an accident.",
+      "zh": "那绝对是个意外。",
+      "start": 199.21,
+      "end": 200.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 200.59,
+      "end": 200.71
+    },
+    {
+      "speaker": "Beth",
+      "en": "But I felt really bad.",
+      "zh": "但我心里非常过意不去。",
+      "start": 200.71,
+      "end": 201.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, now she's had the baby.",
+      "zh": "嗯，现在她已经生了宝宝。",
+      "start": 202.71,
+      "end": 203.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's OK.",
+      "zh": "没事了。",
+      "start": 204.11,
+      "end": 204.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's not a surprise anymore.",
+      "zh": "这已经不是惊喜了。",
+      "start": 205.01,
+      "end": 205.91
+    },
+    {
+      "speaker": "Beth",
+      "en": "Sorry!",
+      "zh": "对不起！",
+      "start": 205.91,
+      "end": 210.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Beth, do you think secrets are a good or a bad thing?",
+      "zh": "Beth，你觉得秘密是好事还是坏事？",
+      "start": 210.4,
+      "end": 214.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think it really depends on the secret.",
+      "zh": "我觉得这真的要看是什么秘密。",
+      "start": 215.42,
+      "end": 218.88
+    },
+    {
+      "speaker": "Beth",
+      "en": "There are good secrets, like proposing or having a baby.",
+      "zh": "有些是好的秘密，比如求婚或者生宝宝。",
+      "start": 219.68,
+      "end": 224.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "And then I guess a bad secret really is a lie.",
+      "zh": "然后我想，坏的秘密其实就是谎言。",
+      "start": 224.72,
+      "end": 228.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "If you have to lie, then that's not good.",
+      "zh": "如果你不得不撒谎，那就不太好了。",
+      "start": 228.48,
+      "end": 231.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I agree.",
+      "zh": "对，我同意。",
+      "start": 231.98,
+      "end": 233.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's, it's not, yeah, it's not good to lie.",
+      "zh": "撒谎……嗯，撒谎不好。",
+      "start": 234.18,
+      "end": 236.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I think that's a reason why I'm not very good at keeping secrets.",
+      "zh": "我觉得这也是我不太擅长保守秘密的一个原因。",
+      "start": 237.16,
+      "end": 240.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Because I'm a really bad liar.",
+      "zh": "因为我特别不会撒谎。",
+      "start": 240.98,
+      "end": 244.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can see it in my face if I'm holding, holding in a secret.",
+      "zh": "如果我心里藏着一个秘密，你从我脸上就能看出来。",
+      "start": 245.36,
+      "end": 248.66
+    },
+    {
+      "speaker": "Beth",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 249.42,
+      "end": 249.82
+    },
+    {
+      "speaker": "Beth",
+      "en": "I think sometimes you can look at someone's face and know what they're thinking.",
+      "zh": "我觉得有时候你看一个人的脸，就能知道他们在想什么。",
+      "start": 249.42,
+      "end": 253.34
+    },
+    {
+      "speaker": "Beth",
+      "en": "I'm definitely like that.",
+      "zh": "我绝对是这样。",
+      "start": 254.4,
+      "end": 255.62
+    },
+    {
+      "speaker": "Beth",
+      "en": "If I'm annoyed or angry or something, you can tell from my face.",
+      "zh": "如果我烦躁、生气什么的，你从我脸上就能看出来。",
+      "start": 255.72,
+      "end": 260.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well that's good because I'll always know that you're being honest and not keeping any secrets from me.",
+      "zh": "那很好，因为我总能知道你说的是实话，没有对我隐瞒任何秘密。",
+      "start": 260.44,
+      "end": 266.22
+    },
+    {
+      "speaker": "Beth",
+      "en": "Let's recap the vocabulary we heard during the conversation.",
+      "zh": "我们来回顾一下对话中听到的词汇吧。",
+      "start": 272.38,
+      "end": 276.02
+    },
+    {
+      "speaker": "Beth",
+      "en": "We had a secret, which is a piece of information that you can't tell other people.",
+      "zh": "我们学了 secret，也就是不能告诉别人的信息。",
+      "start": 276.68,
+      "end": 282.52
+    },
+    {
+      "speaker": "Beth",
+      "en": "And we also have the phrase keep a secret, which means to not share that piece of information.",
+      "zh": "我们还有短语 keep a secret，意思是不要分享那条信息。",
+      "start": 283.22,
+      "end": 289.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If someone is an open book, they don't have secrets and they're honest about their life.",
+      "zh": "如果一个人是 open book，他们就没有秘密，对自己的生活很坦诚。",
+      "start": 290.16,
+      "end": 295.2
+    },
+    {
+      "speaker": "Beth",
+      "en": "And if you lie, you say something that's not true.",
+      "zh": "如果你 lie，你就是在说不真实的话。",
+      "start": 295.78,
+      "end": 299.4
+    },
+    {
+      "speaker": "Beth",
+      "en": "It's usually seen as negative, but sometimes you have to lie if you want to keep a secret.",
+      "zh": "这通常被看作是负面的，但有时候你想保守秘密，就不得不撒谎。",
+      "start": 299.94,
+      "end": 305.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And we call someone who lies a lot a liar.",
+      "zh": "我们把经常撒谎的人叫做 liar。",
+      "start": 306.02,
+      "end": 308.48
+    },
+    {
+      "speaker": "Beth",
+      "en": "And that's it for this episode of Real Easy English.",
+      "zh": "这一期 Real Easy English 就到这里了。",
+      "start": 309.36,
+      "end": 313.08
+    },
+    {
+      "speaker": "Beth",
+      "en": "Test what you've learned with the free worksheet on our website, bbclearningenglish.com",
+      "zh": "用我们网站 bbclearningenglish.com 上的免费学习单来检验一下你学到的内容吧。",
+      "start": 313.42,
+      "end": 316.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We'll be back next week with another conversation in easy English.",
+      "zh": "我们下周会带着另一段简单英语对话回来。",
+      "start": 319.06,
+      "end": 322.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 322.7,
+      "end": 323.1
+    },
+    {
+      "speaker": "Beth",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 323.0,
+      "end": 323.32
+    }
+  ],
+  "duration": 329.56
+}

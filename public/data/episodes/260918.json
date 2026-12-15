@@ -1,0 +1,616 @@
+{
+  "id": "260918",
+  "pid": "p0pb8q7s",
+  "title": "Real Easy English: Talking about hard jobs",
+  "date": "2026-09-18",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/260918_REE_hard_jobs_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0pb8q7s",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/260918",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "stressful",
+      "definition": "causing worry or tension",
+      "zh": "压力大的；令人紧张的"
+    },
+    {
+      "term": "exhausting",
+      "definition": "very tiring; taking away all your energy",
+      "zh": "令人筋疲力尽的"
+    },
+    {
+      "term": "annoying",
+      "definition": "causing impatience or slight anger",
+      "zh": "令人恼火的；讨厌的"
+    },
+    {
+      "term": "take (something) personally",
+      "definition": "feel like someone is criticising you, when they are actually criticising the situation",
+      "zh": "把（某事）往心里去；对号入座"
+    },
+    {
+      "term": "take (something) to heart",
+      "definition": "allow someone's words or actions to hurt you deeply",
+      "zh": "把（某事）放在心上；深受伤害"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello Neil.",
+      "zh": "你好，Neil。",
+      "start": 22.66,
+      "end": 23.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Georgie.",
+      "zh": "嗨，Georgie。",
+      "start": 23.44,
+      "end": 24.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 24.06,
+      "end": 24.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you.",
+      "zh": "我很好，谢谢。",
+      "start": 24.6,
+      "end": 25.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 25.76,
+      "end": 26.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm excellent, thank you.",
+      "zh": "我棒极了，谢谢。",
+      "start": 26.4,
+      "end": 27.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 28.14,
+      "end": 28.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, have you ever had a bad or difficult job?",
+      "zh": "Neil，你有没有做过糟糕或者辛苦的工作？",
+      "start": 28.36,
+      "end": 31.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh yes.",
+      "zh": "哦，有。",
+      "start": 31.4,
+      "end": 32.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "There's one in particular that I remember.",
+      "zh": "有一份我记得特别清楚。",
+      "start": 33.32,
+      "end": 36.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ooh, that's intriguing.",
+      "zh": "哦，这真让人好奇。",
+      "start": 36.9,
+      "end": 37.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm sure we're going to hear about it a bit later because that's what we're talking about today in Real Easy English – bad or difficult jobs we've had.",
+      "zh": "我相信我们一会儿就会听到了，因为这正是我们今天在 Real Easy English 里要聊的——我们做过的糟糕或辛苦的工作。",
+      "start": 38.14,
+      "end": 46.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, and people should remember that they can get a free worksheet for this podcast at bbclearningenglish.com.",
+      "zh": "对，大家应该记得，他们可以在 bbclearningenglish.com 拿到这期播客的免费练习题。",
+      "start": 46.84,
+      "end": 47.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's right.",
+      "zh": "没错。",
+      "start": 47.34,
+      "end": 47.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, tell us all about your bad or difficult job.",
+      "zh": "那么 Neil，跟我们好好讲讲你那份糟糕或辛苦的工作吧。",
+      "start": 47.34,
+      "end": 51.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, what happened was I found a job picking beans on a student holiday while I was in Canada.",
+      "zh": "嗯，事情是这样的：我在加拿大学生假期时，找到了一份摘豆子的工作。",
+      "start": 51.36,
+      "end": 64.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ooh.",
+      "zh": "哦。",
+      "start": 64.4,
+      "end": 65.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "On a farm?",
+      "zh": "在农场上？",
+      "start": 65.42,
+      "end": 66.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, but we had to travel a long way.",
+      "zh": "对，但我们得走很远的路。",
+      "start": 66.56,
+      "end": 69.28
+    },
+    {
+      "speaker": "Neil",
+      "en": "And when we got there, we discovered that you got paid by the amount that you picked.",
+      "zh": "等我们到了那里才发现，工资是按你摘的数量来付的。",
+      "start": 69.84,
+      "end": 76.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 76.54,
+      "end": 78.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "And it cost $10 to get to this place on the coach and we worked really hard all day.",
+      "zh": "坐长途汽车去那个地方要花 10 美元，我们一整天拼命干活。",
+      "start": 78.12,
+      "end": 83.84
+    },
+    {
+      "speaker": "Neil",
+      "en": "And then I got my beans and weighed them.",
+      "zh": "然后我把摘的豆子拿去称重。",
+      "start": 83.84,
+      "end": 87.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I got paid $8.",
+      "zh": "结果我只拿到了 8 美元。",
+      "start": 87.18,
+      "end": 89.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh wow.",
+      "zh": "哦，天哪。",
+      "start": 89.86,
+      "end": 90.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Was it a full day's work?",
+      "zh": "那是一整天的工作吗？",
+      "start": 90.68,
+      "end": 91.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh yeah.",
+      "zh": "哦，对。",
+      "start": 91.9,
+      "end": 92.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hard, hard work in the heat, in a field.",
+      "zh": "在炎热的天气里、在田地里，辛苦、非常辛苦地干活。",
+      "start": 93.48,
+      "end": 95.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Was it fun, at least?",
+      "zh": "至少好玩吗？",
+      "start": 96.48,
+      "end": 97.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Were you with friends?",
+      "zh": "你是和朋友一起吗？",
+      "start": 97.9,
+      "end": 98.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a good story now...",
+      "zh": "现在这成了一个好故事……",
+      "start": 98.96,
+      "end": 100.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 100.92,
+      "end": 102.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "but at the time, it was very annoying.",
+      "zh": "但在当时，那真的很让人恼火。",
+      "start": 102.64,
+      "end": 105.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Exhausting, it sounds.",
+      "zh": "听起来筋疲力尽的。",
+      "start": 106.96,
+      "end": 107.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was exhausting.",
+      "zh": "确实筋疲力尽。",
+      "start": 107.62,
+      "end": 108.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "All day in the heat.",
+      "zh": "一整天都在炎热中。",
+      "start": 108.52,
+      "end": 109.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I had quite a difficult job – it was just a temporary one.",
+      "zh": "我做过一份相当辛苦的工作——只是临时的。",
+      "start": 111.04,
+      "end": 115.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I was working in customer service, so I had to pick up calls from customers who were needing help or were unhappy about the service they had.",
+      "zh": "我当时在做客服，所以我得接客户的电话，他们要么需要帮助，要么对我们的服务不满意。",
+      "start": 115.72,
+      "end": 127.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好吧。",
+      "start": 127.04,
+      "end": 127.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "That sounds interesting.",
+      "zh": "听起来挺有意思的。",
+      "start": 127.96,
+      "end": 128.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "What didn't you like about this job?",
+      "zh": "你不喜欢这份工作的什么？",
+      "start": 129.62,
+      "end": 131.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, the company was having a difficult time, so many or most of the customers that were calling were unhappy about the service, and so I had to talk to people who were very angry, and it felt like they were angry with me, even though it wasn't my fault.",
+      "zh": "嗯，公司当时正处于困难时期，所以打来电话的很多甚至大多数客户都对服务不满意，于是我不得不和非常愤怒的人说话，感觉他们好像在生我的气，尽管那不是我的错。",
+      "start": 132.58,
+      "end": 154.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The company changed the warehouse where they kept the products and the delivery company at the same time, so it was just all a big mess and I found it really stressful.",
+      "zh": "公司同时更换了存放产品的仓库和配送公司，所以一切都乱成一团，我觉得压力特别大。",
+      "start": 154.86,
+      "end": 167.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, you say stressful.",
+      "zh": "对，你说压力大。",
+      "start": 168.0,
+      "end": 169.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "How else did it make you feel?",
+      "zh": "它还让你有什么感觉？",
+      "start": 170.18,
+      "end": 171.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It made me feel very anxious because I took it too personally.",
+      "zh": "它让我感到非常焦虑，因为我太往心里去了。",
+      "start": 172.76,
+      "end": 179.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like I said, it felt like they were angry with me, even though I had nothing to do with it.",
+      "zh": "就像我说的，感觉他们在生我的气，尽管我和这件事毫无关系。",
+      "start": 179.86,
+      "end": 184.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you heard somebody else talking about this kind of job, what advice would you give them?",
+      "zh": "如果你听到别人谈论这种工作，你会给他们什么建议？",
+      "start": 185.16,
+      "end": 191.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ooh, I would say, don't take it to heart.",
+      "zh": "哦，我会说，不要往心里去。",
+      "start": 193.6,
+      "end": 196.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "As I said, I was taking it too personally, but you need to realise that you can only do your best.",
+      "zh": "就像我说的，我当时太往心里去了，但你需要意识到，你只能尽力而为。",
+      "start": 196.6,
+      "end": 204.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And at the end of the day, you can go home and enjoy yourself, relax, and tomorrow is a new day.",
+      "zh": "一天结束时，你可以回家好好享受、放松，明天又是新的一天。",
+      "start": 205.18,
+      "end": 212.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's a very positive attitude.",
+      "zh": "这是非常积极的态度。",
+      "start": 212.06,
+      "end": 213.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 214.5,
+      "end": 214.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What advice would you give to people doing the job that you had in Canada?",
+      "zh": "你会给做你加拿大那份工作的人什么建议？",
+      "start": 214.98,
+      "end": 220.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think it's really important to do some research before you say yes to a job, if you're lucky to be able to choose.",
+      "zh": "我觉得在答应一份工作之前做些调查真的很重要，如果你幸运地能自己选择的话。",
+      "start": 221.06,
+      "end": 230.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, probably find out how much you're going to get paid, what it means, and how much you have to pay to get to the place to do the job.",
+      "zh": "所以，大概先弄清楚你能拿到多少钱、这意味着什么，以及去工作地点要花多少钱。",
+      "start": 232.7,
+      "end": 243.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, that's very important.",
+      "zh": "对，这非常重要。",
+      "start": 243.64,
+      "end": 244.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that's some good advice.",
+      "zh": "这是很好的建议。",
+      "start": 244.82,
+      "end": 245.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 245.74,
+      "end": 253.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, let's recap the vocabulary that we used in the conversation.",
+      "zh": "那么，让我们回顾一下我们在对话中用到的词汇。",
+      "start": 254.04,
+      "end": 257.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Good idea.",
+      "zh": "好主意。",
+      "start": 258.12,
+      "end": 258.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had a few adjectives to describe work.",
+      "zh": "我们用了几个形容工作的形容词。",
+      "start": 259.1,
+      "end": 262.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "You said that your job was stressful.",
+      "zh": "你说你的工作是 stressful（压力大的）。",
+      "start": 262.6,
+      "end": 264.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I did.",
+      "zh": "我是这么说的。",
+      "start": 265.3,
+      "end": 266.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, you can describe something as stressful, and the emotion that you feel is stressed.",
+      "zh": "所以，你可以用 stressful 来形容某件事，而你感受到的情绪是 stressed（感到有压力的）。",
+      "start": 267.12,
+      "end": 272.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You said that your job was exhausting, so it was very hard work, so you got very tired doing it.",
+      "zh": "你说你的工作是 exhausting（令人筋疲力尽的），也就是工作非常辛苦，所以你做着做着就非常累。",
+      "start": 273.42,
+      "end": 280.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's exhausting and the feeling is exhausted.",
+      "zh": "那是 exhausting，而那种感觉是 exhausted（筋疲力尽的）。",
+      "start": 280.6,
+      "end": 284.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 284.78,
+      "end": 285.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I think I also said my job was annoying.",
+      "zh": "我想我还说我的工作是 annoying（令人恼火的）。",
+      "start": 285.24,
+      "end": 288.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 288.0,
+      "end": 288.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "And if something is annoying, it makes you feel annoyed.",
+      "zh": "如果某件事是 annoying，它就会让你感到 annoyed（恼火的）。",
+      "start": 290.3,
+      "end": 294.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, that's right.",
+      "zh": "对，没错。",
+      "start": 295.2,
+      "end": 296.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I also used the expression take something personally, which is when you feel that someone is angry with you when they're actually angry at the situation.",
+      "zh": "我还用了 take something personally（往心里去）这个表达，就是当你觉得某人在生你的气，而他们其实是在生这个局面的气的时候。",
+      "start": 296.16,
+      "end": 305.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 305.72,
+      "end": 306.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you used another expression with a similar meaning – take something to heart.",
+      "zh": "你还用了另一个意思相近的表达——take something to heart（把某事放在心上、往心里去）。",
+      "start": 306.08,
+      "end": 311.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you take something to heart, just as you explained, you feel bad.",
+      "zh": "如果你 take something to heart，就像你刚才解释的，你会感到难受。",
+      "start": 312.1,
+      "end": 316.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "You feel someone is attacking you, but it's just the job.",
+      "zh": "你觉得有人在攻击你，但其实那只是工作而已。",
+      "start": 316.64,
+      "end": 320.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 320.56,
+      "end": 322.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, that is the end of this episode of Real Easy English, but Neil we'll be back next week, won't we?",
+      "zh": "嗯，这就是这一期 Real Easy English 的结尾了，不过 Neil，我们下周还会回来，对吧？",
+      "start": 322.02,
+      "end": 325.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "We will.",
+      "zh": "会的。",
+      "start": 325.42,
+      "end": 330.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thank you for listening and goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 330.94,
+      "end": 333.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 334.52,
+      "end": 334.72
+    }
+  ],
+  "duration": 368.93
+}

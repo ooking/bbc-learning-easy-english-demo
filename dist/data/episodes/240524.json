@@ -1,0 +1,604 @@
+{
+  "id": "240524",
+  "pid": "p0j01m62",
+  "title": "Real Easy English: Holidays",
+  "date": "2024-05-24",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/RealEasyEnglish_ep4_holidays.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0j01m62",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/240524",
+  "worksheet": null,
+  "transcriptPdf": null,
+  "vocab": [
+    {
+      "term": "destination",
+      "definition": "a place we are going to or would like to go to",
+      "zh": "目的地"
+    },
+    {
+      "term": "should",
+      "definition": "used to give advice or talk about things that are a good idea to do",
+      "zh": "应该"
+    },
+    {
+      "term": "could",
+      "definition": "used to talk about things that are possible",
+      "zh": "可以、可能"
+    },
+    {
+      "term": "staycation",
+      "definition": "a holiday at or near home",
+      "zh": "宅度假"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello!",
+      "zh": "你好！",
+      "start": 0.34,
+      "end": 0.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Welcome to Real Easy English from BBC Learning English.",
+      "zh": "欢迎收听 BBC Learning English 的《Real Easy English》。",
+      "start": 0.98,
+      "end": 5.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 5.46,
+      "end": 6.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I’m Neil.",
+      "zh": "我是 Neil。",
+      "start": 6.54,
+      "end": 7.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "And in this podcast, we have real conversations in easy English to help you improve your English.",
+      "zh": "在这个播客里，我们用简单的英语进行真实对话，帮助你提高英语。",
+      "start": 7.4,
+      "end": 16.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Remember you can read what we're saying on our website: bbclearningenglish.com",
+      "zh": "记住，你可以在我们的网站 bbclearningenglish.com 上读到我们说的话。",
+      "start": 16.7,
+      "end": 20.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "How are you today, Georgie?",
+      "zh": "Georgie，你今天怎么样？",
+      "start": 30.24,
+      "end": 32.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm pretty good, Neil, thank you.",
+      "zh": "我挺好的，Neil，谢谢。",
+      "start": 32.4,
+      "end": 34.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm happy that it’s Friday.",
+      "zh": "我很高兴今天是星期五。",
+      "start": 35.02,
+      "end": 36.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Me too!",
+      "zh": "我也是！",
+      "start": 36.76,
+      "end": 37.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "So today we're talking about holidays and our dream destinations.",
+      "zh": "今天我们聊假期和我们梦想的目的地。",
+      "start": 38.32,
+      "end": 45.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Great, I love this topic.",
+      "zh": "太好了，我爱这个话题。",
+      "start": 45.5,
+      "end": 46.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But can you explain what you mean by destination, Neil?",
+      "zh": "但 Neil，你能解释一下 destination 是什么意思吗？",
+      "start": 47.3,
+      "end": 50.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "A destination is what we call a place we are going to, a place we would like to go to.",
+      "zh": "destination 是我们对我们要去的地方、想去的地方的称呼。",
+      "start": 51.68,
+      "end": 59.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 59.64,
+      "end": 60.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, if we are on a train to visit London, London is our destination.",
+      "zh": "所以，如果我们乘火车去伦敦，伦敦就是我们的目的地。",
+      "start": 60.68,
+      "end": 65.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But we often use it when we're talking about holidays or special journeys.",
+      "zh": "但我们经常在谈论假期或特别旅程时用它。",
+      "start": 66.24,
+      "end": 70.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's right.",
+      "zh": "没错。",
+      "start": 70.9,
+      "end": 71.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, a dream destination is somewhere we would really like to go and travel on our holiday.",
+      "zh": "所以，梦想目的地就是我们非常想去度假旅行的地方。",
+      "start": 71.62,
+      "end": 78.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, so, where is your dream holiday destination, Neil?",
+      "zh": "好，那么，Neil，你梦想的度假目的地是哪里？",
+      "start": 79.8,
+      "end": 82.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like two different kinds of holidays.",
+      "zh": "我喜欢两种不同的假期。",
+      "start": 83.68,
+      "end": 86.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "I like interesting cities… interesting old cities, like European cities.",
+      "zh": "我喜欢有趣的城市……有趣的古城，比如欧洲城市。",
+      "start": 87.26,
+      "end": 92.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "But I also like mountains and countryside and those kind of places like in South America.",
+      "zh": "但我也喜欢山脉和乡村，以及南美洲那样的地方。",
+      "start": 93.18,
+      "end": 101.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I also have two different types of holidays that I like.",
+      "zh": "是的，我也喜欢两种不同类型的假期。",
+      "start": 102.92,
+      "end": 107.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If I want to relax, I usually want to be in the sun by the beach, but I also love to see new and interesting places, places that you can't see in your own country.",
+      "zh": "如果我想放松，我通常想在海滩边晒太阳，但我也爱看新奇有趣的地方，那些在自己国家看不到的地方。",
+      "start": 108.44,
+      "end": 120.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, where's your favourite place you've ever been to?",
+      "zh": "Neil，你去过的最喜欢的地方是哪里？",
+      "start": 121.4,
+      "end": 124.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Oh, well, I really, really liked Japan when I visited Japan.",
+      "zh": "哦，嗯，我去日本时非常非常喜欢日本。",
+      "start": 125.06,
+      "end": 130.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, so if I go to Japan, what should I do there?",
+      "zh": "好，那么如果我去日本，我应该在那里做什么？",
+      "start": 131.74,
+      "end": 134.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "You should eat as much food as you can, ‘cause the food is fantastic.",
+      "zh": "你应该尽可能多吃食物，因为那里的食物太棒了。",
+      "start": 135.4,
+      "end": 140.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "And you can eat in a little noodle shop or you can eat in a big, posh restaurant and it's all amazing.",
+      "zh": "你可以在小面馆吃，也可以在高档大餐厅吃，一切都很棒。",
+      "start": 141.0,
+      "end": 148.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Mmm that sounds so good, and I love food!",
+      "zh": "嗯，那听起来太好了，我爱美食！",
+      "start": 149.1,
+      "end": 151.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ok so, you said I should try some Japanese restaurants.",
+      "zh": "好，你说我应该去试试日本餐厅。",
+      "start": 152.44,
+      "end": 156.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What is this word should?",
+      "zh": "should 这个词是什么？",
+      "start": 156.78,
+      "end": 157.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What does it mean?",
+      "zh": "它是什么意思？",
+      "start": 158.04,
+      "end": 158.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "It means I think it's a good idea for you to do that.",
+      "zh": "它的意思是我认为你做那件事是个好主意。",
+      "start": 158.84,
+      "end": 162.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's my advice to you.",
+      "zh": "这是我给你的建议。",
+      "start": 163.44,
+      "end": 164.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Ok so it's kind of like a recommendation in this case?",
+      "zh": "好，所以在这种情况下，它有点像推荐？",
+      "start": 165.48,
+      "end": 169.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 169.52,
+      "end": 169.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "So when you go to Japan, you should eat sushi.",
+      "zh": "所以当你去日本时，你应该吃寿司。",
+      "start": 170.08,
+      "end": 172.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "When you go to Japan, you should visit Kyoto to see Zen gardens.",
+      "zh": "当你去日本时，你应该去京都看禅宗花园。",
+      "start": 173.02,
+      "end": 179.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "So how about you, Georgie?",
+      "zh": "你呢，Georgie？",
+      "start": 180.04,
+      "end": 182.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "What's… what's the best place you've ever been on holiday?",
+      "zh": "什么是……你去度假去过的最好的地方是哪里？",
+      "start": 182.64,
+      "end": 185.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I really love Edinburgh in Scotland.",
+      "zh": "我非常爱苏格兰的爱丁堡。",
+      "start": 186.38,
+      "end": 189.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I love it because it's very green.",
+      "zh": "我爱它因为它非常绿。",
+      "start": 189.8,
+      "end": 191.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The city is very close to nature and it’s very beautiful.",
+      "zh": "这座城市非常接近大自然，而且非常美丽。",
+      "start": 192.24,
+      "end": 195.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The buildings are really beautiful.",
+      "zh": "建筑真的很漂亮。",
+      "start": 195.8,
+      "end": 197.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, so Edinburgh, Georgie.",
+      "zh": "好，那么爱丁堡，Georgie。",
+      "start": 198.94,
+      "end": 200.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "What could I do in Edinburgh?",
+      "zh": "我在爱丁堡可以做什么？",
+      "start": 200.44,
+      "end": 202.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, in August, for example, you could go to the Fringe Festival, which is a comedy and arts festival.",
+      "zh": "嗯，比如在八月，你可以去艺穗节，那是一个喜剧和艺术节。",
+      "start": 202.72,
+      "end": 210.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So you could see some shows.",
+      "zh": "你可以看一些演出。",
+      "start": 210.72,
+      "end": 212.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or you could go for a walk in the national parks outside of the city.",
+      "zh": "或者你可以去城外的国家公园散步。",
+      "start": 212.74,
+      "end": 218.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or you could go to see some of the museums they have.",
+      "zh": "或者你可以去看看他们那里的博物馆。",
+      "start": 218.24,
+      "end": 222.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "There’s lots of things you could do.",
+      "zh": "你可以做很多事情。",
+      "start": 223.2,
+      "end": 224.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, and when we use could, we're talking about things that are possible.",
+      "zh": "是的，当我们用 could 时，我们谈论的是可能的事情。",
+      "start": 224.54,
+      "end": 228.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, and that's different from should, because when I say you should do something, it means that it’s a good idea or I'm giving you advice.",
+      "zh": "是的，这和 should 不同，因为当我说你应该做某事时，意思是这是个好主意，或者我在给你建议。",
+      "start": 229.68,
+      "end": 238.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But could, I'm just giving you some options, things that are possible for you to do.",
+      "zh": "但 could，我只是在给你一些选择，你可以做的可能的事情。",
+      "start": 238.24,
+      "end": 243.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, we don't always go to another country on holiday or even a different city, do we?",
+      "zh": "现在，我们度假并不总是去另一个国家，甚至不去不同的城市，对吧？",
+      "start": 243.34,
+      "end": 249.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, now it's actually quite popular to go on holiday inside your own country and we have a word for this, don't we Neil?",
+      "zh": "是的，现在在自己国家度假其实相当流行，我们有一个词来形容这个，对吧，Neil？",
+      "start": 249.92,
+      "end": 256.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, we do.",
+      "zh": "是的，我们有。",
+      "start": 257.22,
+      "end": 258.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "It combines two words.",
+      "zh": "它结合了两个词。",
+      "start": 258.38,
+      "end": 259.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "The word stay and the word vacation.",
+      "zh": "stay 这个词和 vacation 这个词。",
+      "start": 259.98,
+      "end": 262.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Put them together and you have staycation.",
+      "zh": "把它们放在一起，你就得到了 staycation。",
+      "start": 262.86,
+      "end": 264.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "And a staycation is a holiday at, actually in, your house or near your house.",
+      "zh": "staycation 是在你家里或家附近度假。",
+      "start": 265.9,
+      "end": 271.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you ever done a staycation, Neil?",
+      "zh": "Neil，你宅度假过吗？",
+      "start": 271.58,
+      "end": 274.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, plenty of times!",
+      "zh": "是的，很多次！",
+      "start": 275.08,
+      "end": 276.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Often on a staycation you might do day trips, so go and visit places in the area, but come home in the evening.",
+      "zh": "宅度假时，你可能会进行一日游，去参观当地的地方，但晚上回家。",
+      "start": 277.64,
+      "end": 284.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now the problem with holidays is they are expensive.",
+      "zh": "假期的问题是它们很贵。",
+      "start": 291.09,
+      "end": 293.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "We probably need to save up money if we want to travel to all these places, apart from the staycation.",
+      "zh": "如果我们想去所有这些地方旅行，除了宅度假，我们可能需要攒钱。",
+      "start": 294.15,
+      "end": 300.17
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, we should save up some money, exactly.",
+      "zh": "是的，我们应该攒些钱，没错。",
+      "start": 300.43,
+      "end": 302.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the language we learned during the conversation.",
+      "zh": "我们来回顾一下对话中学到的语言。",
+      "start": 303.71,
+      "end": 306.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "We learned destination, which we use to talk about a place we are going to, or we would like to go to.",
+      "zh": "我们学了 destination，用来谈论我们要去的地方，或者想去的地方。",
+      "start": 307.79,
+      "end": 316.63
+    },
+    {
+      "speaker": "",
+      "en": ", which we use to talk about something that is possible.",
+      "zh": "could，我们用它来谈论可能的事情。",
+      "start": 316.63,
+      "end": 319.45
+    },
+    {
+      "speaker": "",
+      "en": ", which we use to talk about something that it's a good idea to do.",
+      "zh": "should，我们用它来谈论做某事是个好主意。",
+      "start": 320.87,
+      "end": 325.43
+    },
+    {
+      "speaker": "",
+      "en": "This is advice.",
+      "zh": "这是建议。",
+      "start": 325.69,
+      "end": 326.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And staycation which is a fun word to talk about a holiday at or near home.",
+      "zh": "还有 staycation，这是一个有趣的词，用来谈论在家或家附近的假期。",
+      "start": 327.51,
+      "end": 333.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Real Easy English.",
+      "zh": "这一集《Real Easy English》就到这里了。",
+      "start": 336.11,
+      "end": 339.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "Visit our website for more activities and courses to help you with your English: bbclearningenglish.com",
+      "zh": "访问我们的网站，获取更多帮助你学英语的活动和课程：bbclearningenglish.com",
+      "start": 339.65,
+      "end": 344.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Next time.",
+      "zh": "下次。",
+      "start": 347.71,
+      "end": 349.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We'll be talking about work and jobs.",
+      "zh": "我们会谈论工作和职业。",
+      "start": 349.07,
+      "end": 351.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "See you then, goodbye.",
+      "zh": "到时见，再见。",
+      "start": 352.01,
+      "end": 352.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 353.21,
+      "end": 353.37
+    }
+  ],
+  "duration": 363.68
+}

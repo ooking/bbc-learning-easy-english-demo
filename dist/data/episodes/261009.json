@@ -1,0 +1,700 @@
+{
+  "id": "261009",
+  "pid": "p0pfvsyy",
+  "title": "Real Easy English: Talking about the cinema",
+  "date": "2026-10-09",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/REE_cinema_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0pfvsyy",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261009",
+  "worksheet": null,
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261009_REE_cinema_transcript.pdf",
+  "vocab": [
+    {
+      "term": "trailers",
+      "definition": "short adverts for new films, usually shown at the cinema before the feature film",
+      "zh": "预告片"
+    },
+    {
+      "term": "popcorn",
+      "definition": "snack made from puffed kernals of corn, usually flavoured with salt or sugar and often sold at cinemas",
+      "zh": "爆米花"
+    },
+    {
+      "term": "spectacular",
+      "definition": "extremely exciting to watch",
+      "zh": "壮观的；震撼的"
+    },
+    {
+      "term": "distractions",
+      "definition": "things that take your attention away from something on which you want to focus",
+      "zh": "干扰；让人分心的事物"
+    },
+    {
+      "term": "film / movie",
+      "definition": "motion pictures, often shown in cinemas before being released for watching at home",
+      "zh": "电影"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hi Phil.",
+      "zh": "嗨，Phil。",
+      "start": 0.0,
+      "end": 0.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hi Georgie.",
+      "zh": "嗨，Georgie。",
+      "start": 1.2,
+      "end": 1.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "How's your week going?",
+      "zh": "你这周过得怎么样？",
+      "start": 2.18,
+      "end": 3.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's going very well, thank you.",
+      "zh": "过得很不错，谢谢。",
+      "start": 3.62,
+      "end": 5.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I watched a really good film last night.",
+      "zh": "我昨晚看了一部特别好看的电影。",
+      "start": 5.7,
+      "end": 7.26
+    },
+    {
+      "speaker": "Phil",
+      "en": "Did you watch it at home or at the cinema?",
+      "zh": "你是在家看的，还是去电影院看的？",
+      "start": 7.36,
+      "end": 9.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I watched it at home on my sofa with my housemates.",
+      "zh": "我是在家和室友们一起坐在沙发上看的。",
+      "start": 10.42,
+      "end": 14.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "Oh, was it good?",
+      "zh": "哦，好看吗？",
+      "start": 14.48,
+      "end": 15.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was very good.",
+      "zh": "非常好看。",
+      "start": 15.74,
+      "end": 17.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Now, I told you I watched a film last night at home, but in this episode of Real Easy English, we're talking about cinema.",
+      "zh": "刚才我说昨晚在家看了一部电影，不过在这一期 Real Easy English 里，我们要聊的是电影院。",
+      "start": 17.46,
+      "end": 25.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, the cinema is where you watch films, or in American English they're sometimes called movies.",
+      "zh": "电影院就是看电影的地方；美式英语里，电影有时也叫 movie。",
+      "start": 26.1,
+      "end": 31.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "And before we get started, let's just remind everyone that if you go to bbclearningenglish.com, there's a worksheet where you can practise all the language that you'll hear in this episode.",
+      "zh": "开始之前先提醒大家：去 bbclearningenglish.com，那里有一份练习题，可以练习你在这一期里听到的所有语言。",
+      "start": 32.08,
+      "end": 43.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Phil, do you go to the cinema often?",
+      "zh": "那么 Phil，你经常去电影院吗？",
+      "start": 49.51,
+      "end": 52.57
+    },
+    {
+      "speaker": "Phil",
+      "en": "No.",
+      "zh": "不。",
+      "start": 53.99,
+      "end": 54.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "No, I don't go very often at all.",
+      "zh": "不，我一点也不常去。",
+      "start": 54.89,
+      "end": 58.25
+    },
+    {
+      "speaker": "Phil",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 59.19,
+      "end": 59.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't go often, but I did go a couple of weeks ago.",
+      "zh": "我也不常去，不过几周前刚去过一次。",
+      "start": 60.39,
+      "end": 63.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I went to see an action film, a recent action film, and it was really spectacular.",
+      "zh": "我去看了一部动作片，一部新上映的动作片，场面真的非常震撼。",
+      "start": 64.19,
+      "end": 69.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm not a big fan of action movies – action films.",
+      "zh": "我其实不太喜欢动作片。",
+      "start": 69.71,
+      "end": 74.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I prefer films that are a bit less stressful, so I wouldn't usually watch action films at home, but in the cinema it was really an amazing experience because you have the big screen.",
+      "zh": "我更喜欢没那么紧张刺激的电影，所以平时在家我不会看动作片；但在电影院里看，那真是一次很棒的体验，因为有大银幕。",
+      "start": 75.05,
+      "end": 90.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You have amazing sound.",
+      "zh": "音响效果也特别棒。",
+      "start": 90.55,
+      "end": 92.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I really enjoyed it!",
+      "zh": "我看得特别开心！",
+      "start": 92.29,
+      "end": 94.91
+    },
+    {
+      "speaker": "Phil",
+      "en": "I've not actually been to the cinema for maybe two years, I think.",
+      "zh": "我大概有两年没去过电影院了，我想。",
+      "start": 95.17,
+      "end": 100.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow, Phil!",
+      "zh": "哇，Phil！",
+      "start": 101.19,
+      "end": 101.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why don't you go to the cinema?",
+      "zh": "你为什么不去电影院？",
+      "start": 101.65,
+      "end": 102.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you not like it?",
+      "zh": "你不喜欢吗？",
+      "start": 103.25,
+      "end": 103.95
+    },
+    {
+      "speaker": "Phil",
+      "en": "I like... I like the cinema as an event, so the last time I went, I went with my kids.",
+      "zh": "我喜欢……我喜欢把去电影院当成一个活动；上次去的时候，我是和孩子们一起去的。",
+      "start": 103.95,
+      "end": 110.55
+    },
+    {
+      "speaker": "Phil",
+      "en": "I can't remember what film, but it was a big thing for them to go and they were excited about it, but I don't know... I like the big screen.",
+      "zh": "我记不清看的是什么电影了，但对孩子们来说去电影院是件大事，他们特别兴奋，不过我也说不好……我喜欢大银幕。",
+      "start": 111.01,
+      "end": 120.05
+    },
+    {
+      "speaker": "Phil",
+      "en": "I like the sound.",
+      "zh": "我喜欢那个音效。",
+      "start": 120.65,
+      "end": 121.69
+    },
+    {
+      "speaker": "Phil",
+      "en": "I like the event.",
+      "zh": "我喜欢那种活动感。",
+      "start": 122.07,
+      "end": 123.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "But if you want to spend time with people, I think in a cinema you can't talk to anyone.",
+      "zh": "但如果你想和人待在一起，我觉得在电影院里你没法和任何人聊天。",
+      "start": 123.85,
+      "end": 130.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "You sit in the dark.",
+      "zh": "你就坐在黑暗里。",
+      "start": 131.57,
+      "end": 132.41
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can't talk.",
+      "zh": "不能说话。",
+      "start": 132.81,
+      "end": 134.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "And it's not the best when you want to talk to people, when you want to get to know people, so I tend to watch films more at home, to be honest.",
+      "zh": "如果你想和人聊天、想了解别人，电影院不是最好的地方，所以说实话，我更倾向于在家看电影。",
+      "start": 134.47,
+      "end": 143.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, but what about if you go to the cinema with people that you see very often and you don't need to catch up or find out about their lives?",
+      "zh": "对，但如果你是和经常见面的人一起去，不需要叙旧、也不需要了解彼此的生活呢？",
+      "start": 144.57,
+      "end": 152.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You're just going to watch a film and to relax.",
+      "zh": "你就只是去看场电影、放松一下。",
+      "start": 152.43,
+      "end": 155.19
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 155.75,
+      "end": 156.05
+    },
+    {
+      "speaker": "Phil",
+      "en": "I mean, yeah, that makes sense because it is... it is nice to get out.",
+      "zh": "我是说，对，这么说也有道理，因为出门一趟确实挺好的。",
+      "start": 156.05,
+      "end": 160.05
+    },
+    {
+      "speaker": "Phil",
+      "en": "It is nice to get out of the house and see it on a big screen.",
+      "zh": "走出家门、在大银幕上看电影，确实很不错。",
+      "start": 160.07,
+      "end": 163.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "There are also other downsides to going to the cinema.",
+      "zh": "去电影院也有其他缺点。",
+      "start": 164.11,
+      "end": 166.85
+    },
+    {
+      "speaker": "Georgie",
+      "en": "My big thing with the cinema is that the seats are not very comfortable.",
+      "zh": "我对电影院最大的意见是，座椅不太舒服。",
+      "start": 167.39,
+      "end": 172.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's much more comfortable to watch a film at home because you might have a sofa, blankets – you can lie down.",
+      "zh": "在家看电影舒服多了，因为你可以有沙发、有毯子，还能躺下来。",
+      "start": 172.85,
+      "end": 180.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You don't have to sit like we are now in a chair upright.",
+      "zh": "不用像我们现在这样在椅子上坐得笔直。",
+      "start": 181.03,
+      "end": 185.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, it's really nice at home.",
+      "zh": "对，在家真的很舒服。",
+      "start": 186.87,
+      "end": 188.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You have your snacks.",
+      "zh": "你有自己的零食。",
+      "start": 188.69,
+      "end": 189.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You don't have to pay for them as well.",
+      "zh": "还不用为零食付钱。",
+      "start": 189.87,
+      "end": 191.71
+    },
+    {
+      "speaker": "Phil",
+      "en": "I also think TVs that people have at home now are much better than they used to be.",
+      "zh": "我也觉得，现在人们家里的电视比以前好多了。",
+      "start": 191.89,
+      "end": 196.41
+    },
+    {
+      "speaker": "Phil",
+      "en": "When I was a kid, you had a tiny little TV and it was so different to watching something at the cinema.",
+      "zh": "我小时候，电视只有小小的一台，和在电影院看完全不一样。",
+      "start": 196.45,
+      "end": 201.75
+    },
+    {
+      "speaker": "Phil",
+      "en": "But now I've got quite a nice telly.",
+      "zh": "但现在我家的电视还挺不错的。",
+      "start": 201.75,
+      "end": 203.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Phil, you talked about going to the cinema as, like, an event.",
+      "zh": "Phil，你刚才说去电影院像是一个活动。",
+      "start": 203.43,
+      "end": 207.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, something we do for special occasions.",
+      "zh": "就是我们在特殊场合才会做的事情。",
+      "start": 207.77,
+      "end": 210.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I really feel that.",
+      "zh": "我特别有同感。",
+      "start": 210.85,
+      "end": 211.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I love going to the cinema because you can buy snacks that you wouldn't normally eat.",
+      "zh": "我喜欢去电影院，因为你可以买一些平时不会吃的零食。",
+      "start": 211.73,
+      "end": 216.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like, popcorn is something I don't eat at home, but I eat at the cinema.",
+      "zh": "比如爆米花，我在家不吃，但在电影院会吃。",
+      "start": 216.77,
+      "end": 220.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And then going in a little bit early and watching the film trailers, which are short adverts for films that are coming up soon that are shown at the cinema.",
+      "zh": "然后稍微早一点进去，看电影预告片，就是在电影院放映的、即将上映电影的短广告。",
+      "start": 220.71,
+      "end": 230.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is there anything else you like about the cinema?",
+      "zh": "电影院还有什么你喜欢的地方吗？",
+      "start": 230.95,
+      "end": 232.75
+    },
+    {
+      "speaker": "Phil",
+      "en": "What is nice about the cinema is that you can have no distractions.",
+      "zh": "电影院好就好在，你可以不受任何干扰。",
+      "start": 233.43,
+      "end": 238.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "You just have the film.",
+      "zh": "你就只有这部电影。",
+      "start": 239.15,
+      "end": 240.17
+    },
+    {
+      "speaker": "Phil",
+      "en": "You put your phone away.",
+      "zh": "把手机收起来。",
+      "start": 240.67,
+      "end": 242.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "At least you should put your phone away!",
+      "zh": "至少你应该把手机收起来！",
+      "start": 242.33,
+      "end": 244.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "Some people... some people in the cinema don't follow the rules, but hopefully everyone watching puts their phone away.",
+      "zh": "有些人……电影院里有些人不守规矩，不过希望正在看节目的每个人都会把手机收起来。",
+      "start": 244.35,
+      "end": 251.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "There's no distractions.",
+      "zh": "没有任何干扰。",
+      "start": 251.75,
+      "end": 252.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can just relax and get involved in the film.",
+      "zh": "你可以放松下来，沉浸到电影里。",
+      "start": 253.65,
+      "end": 257.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's really nice.",
+      "zh": "真的很棒。",
+      "start": 257.87,
+      "end": 259.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It is really annoying when people in front of you or next to you are talking really loudly throughout the film.",
+      "zh": "不过，如果坐在你前面或旁边的人在整场电影里大声说话，那就真的很烦人。",
+      "start": 259.65,
+      "end": 266.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's OK to whisper.",
+      "zh": "小声耳语是可以的。",
+      "start": 266.95,
+      "end": 268.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, that's when you whisper like that.",
+      "zh": "就是像这样悄悄说话。",
+      "start": 268.37,
+      "end": 270.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's OK to do that every now and again, but if they're talking all the way through the film, that is really annoying.",
+      "zh": "偶尔这样没问题，但如果他们整场电影都在说话，那就真的很讨厌。",
+      "start": 271.07,
+      "end": 277.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, I can't stand that.",
+      "zh": "对，我受不了那样。",
+      "start": 278.11,
+      "end": 279.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, what kind of films do you like to watch at the cinema?",
+      "zh": "Phil，你喜欢在电影院看什么样的电影？",
+      "start": 279.65,
+      "end": 283.81
+    },
+    {
+      "speaker": "Phil",
+      "en": "I think a film that takes you to a different place.",
+      "zh": "我想是那种能把你带到另一个地方的电影。",
+      "start": 283.81,
+      "end": 288.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, something that's quite spectacular – there's a lot happening.",
+      "zh": "就是那种场面很震撼的——有很多事情发生。",
+      "start": 288.85,
+      "end": 293.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "There's a lot to see.",
+      "zh": "有很多东西可看。",
+      "start": 294.27,
+      "end": 295.61
+    },
+    {
+      "speaker": "Phil",
+      "en": "Or maybe a film that shows you a bit of the world that's interesting that you don't know that well.",
+      "zh": "或者也许是那种带你看世界某个角落的电影，那个地方很有意思，而你又不太了解。",
+      "start": 295.61,
+      "end": 302.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "I kind of like films like that – films that take you somewhere, that show you something you wouldn't normally see.",
+      "zh": "我挺喜欢那样的电影——能把你带到某个地方、让你看到平时看不到的东西的电影。",
+      "start": 302.35,
+      "end": 309.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's definitely good to watch on a big screen.",
+      "zh": "那样的电影肯定适合在大银幕上看。",
+      "start": 310.17,
+      "end": 312.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I agree.",
+      "zh": "对，我同意。",
+      "start": 312.97,
+      "end": 313.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I wouldn't go to the cinema to watch a romantic comedy, a romcom.",
+      "zh": "我不会去电影院看浪漫喜剧，也就是 romcom。",
+      "start": 313.61,
+      "end": 316.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I agree with you.",
+      "zh": "我同意你的看法。",
+      "start": 317.73,
+      "end": 318.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'd like to watch something, yeah, spectacular.",
+      "zh": "我想看点……对，震撼的。",
+      "start": 318.63,
+      "end": 319.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 319.83,
+      "end": 327.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, it's time to look at some of the vocabulary we heard in this conversation, starting with trailers, which are short adverts for new films shown at the cinema.",
+      "zh": "Phil，该回顾一下我们在这次对话里听到的词汇了，先从 trailers（预告片）开始，它是在电影院放映的新电影短广告。",
+      "start": 328.99,
+      "end": 338.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we also talked about popcorn.",
+      "zh": "我们还聊到了 popcorn（爆米花）。",
+      "start": 338.89,
+      "end": 341.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now, popcorn – it's a snack.",
+      "zh": "爆米花是一种零食。",
+      "start": 341.77,
+      "end": 344.09
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's made of corn, and it's usually either sweet or salty, and it's very nice and you get it at the cinema.",
+      "zh": "它是用玉米做的，通常是甜的或咸的，非常好吃，在电影院能买到。",
+      "start": 344.75,
+      "end": 352.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard spectacular, which is a very strong adjective to describe something that is very exciting to look at.",
+      "zh": "我们还听到了 spectacular（壮观的、震撼的），这是一个语气很强的形容词，用来形容看起来非常激动人心的东西。",
+      "start": 353.61,
+      "end": 360.83
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we talked about distractions.",
+      "zh": "我们还聊到了 distractions（干扰）。",
+      "start": 361.05,
+      "end": 363.35
+    },
+    {
+      "speaker": "Phil",
+      "en": "Things that are distractions are things that make you look at something you might not have wanted to look at, like someone's phone screen instead of the film.",
+      "zh": "干扰你的东西，就是让你去看你本来不想看的东西，比如别人的手机屏幕，而不是电影本身。",
+      "start": 364.49,
+      "end": 373.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And the things that you watch in the cinema are called films, or sometimes called movies as well.",
+      "zh": "你在电影院看的东西叫 film，有时也叫 movie。",
+      "start": 373.95,
+      "end": 378.81
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 378.81,
+      "end": 379.35
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's it for this week's episode of Real Easy English, but don't worry – we'll be back next week with another episode in easy English.",
+      "zh": "这就是本周 Real Easy English 的全部内容了，不过别担心——下周我们会带着新的一期简单英语节目回来。",
+      "start": 379.35,
+      "end": 388.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And don't forget to download a free worksheet to test what you've learned at bbclearningenglish.com.",
+      "zh": "别忘了在 bbclearningenglish.com 下载免费练习题，检验一下你学到的内容。",
+      "start": 389.09,
+      "end": 392.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "这次就先说再见啦。",
+      "start": 395.57,
+      "end": 396.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 396.37,
+      "end": 396.69
+    }
+  ],
+  "duration": 400.01
+}
