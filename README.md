@@ -1,10 +1,9 @@
 # 听语 Listening Atlas · BBC Learning Easy English 双语精听
 
 把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
-界面设计系统源自开源项目 [Word Atlas 词光](https://github.com/designfuchen/word-atlas)（MIT，见 NOTICE.md）
-（暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题），
-逐句双语对照、单句循环、听写、盲听、点词翻译、XP/等级进度，
-移动端有底部导航栏。
+多课程双语精听：课程库按 A1–C1 级别排列（当前上线 BBC Learning Easy English，
+其余课程规划中占位），暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题，
+逐句双语对照、单句循环、点词翻译、XP/等级进度，移动端有底部导航栏。
 
 **在线地址**：https://ooking.github.io/bbc-learning-easy-english-demo/
 
@@ -31,10 +30,10 @@
 
 - 🌙 深浅双主题（默认深色暖纸夜空），Fraunces 衬线标题，移动端底部导航 + 底部弹出查词面板。
 - 🔁 单句循环（∞/3/5/10 次）、句间停顿、0.75×/1×/1.25× 变速。
-- 📝 精听 / 听写（自动判分）/ 盲听三种模式；双语/英文/中文/无字幕切换。
+- 📚 课程库（A1–C1）→ 课程页（筛选/随便听听）→ 精听页（字幕舞台为核心，逐句对照与本集生词折叠抽屉）。
 - 🔤 点任意单词查中文翻译 + 音标 + 英文释义（MyMemory + dictionaryapi.dev），
   可发音、加入生词本（localStorage）。
-- 🏆 XP、等级、连对、每集完成进度，全部存 localStorage。
+- 🏆 XP、等级、连续天数、本周柱状、每集完成进度，全部存 localStorage。
 - ⌨️ 空格播放/暂停，←/→ 上/下一句，L 循环本句，R 重播本句。
 
 ## 定期更新

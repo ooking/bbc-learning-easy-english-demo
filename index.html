@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0d1120" />
-    <title>听语 Listening Atlas · BBC Easy English 双语精听</title>
-    <meta name="description" content="BBC Learning Easy English 全部 132 集双语精听：逐句对照、单句循环、听写、盲听、点词翻译。音频直链 BBC，不下载不转存，每周自动更新。" />
+    <title>听语 Listening Atlas · 多课程双语精听</title>
+    <meta name="description" content="听语：多课程双语精听。逐句对照、单句循环、点词翻译，音频直链不下载，每周自动更新。" />
     <link rel="icon" type="image/svg+xml" href="logo.svg" />
     <script>
       try {
@@ -38,9 +38,7 @@
           </span>
         </a>
         <nav class="topnav" aria-label="主导航">
-          <a href="#/home" data-view="home" class="active">今日</a>
-          <a href="#/player" data-view="player">精听</a>
-          <a href="#/episodes" data-view="episodes">剧集</a>
+          <a href="#/home" data-view="home" class="active">课程</a>
           <a href="#/wordbook" data-view="wordbook">生词本</a>
         </nav>
         <div class="topbar-tools">
@@ -48,7 +46,7 @@
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
             <span>搜索剧集…</span><kbd>/</kbd>
           </button>
-          <span class="streak-pill" title="连对句数">✦ <span id="hud-streak">0</span></span>
+          <span class="streak-pill" title="连续学习天数">🔥 <span id="hud-streak">0</span></span>
           <button class="icon-btn" id="btn-theme" type="button" aria-label="切换深浅主题">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
           </button>
@@ -56,192 +54,53 @@
       </header>
 
       <main class="main">
-        <!-- ===== 今日 ===== -->
+        <!-- ===== 课程库（首页） ===== -->
         <section class="page view active" id="view-home">
-          <header class="greet">
-            <p class="eyebrow" id="greet-date"></p>
-            <h1 class="display" id="greet-title">你好，探索者。</h1>
-          </header>
-
-          <section id="journey" class="journey">
-            <img class="journey-art" src="https://ichef.bbci.co.uk/images/ic/1600x900/p0hsrvhm.jpg" alt="" />
-            <div class="journey-body">
-              <p class="eyebrow eyebrow-light">今日旅程 · BBC Learning Easy English</p>
-              <h2 id="ep-title">加载中…</h2>
-              <p id="ep-desc" class="journey-lede"></p>
-              <div class="ep-meta light">
-                <span id="ep-date"></span>
-                <span id="ep-status" class="chip chip-status"></span>
-                <a id="ep-bbc-link" target="_blank" rel="noopener">BBC 原页 ↗</a>
-                <a id="ep-learn-link" target="_blank" rel="noopener">官方 transcript ↗</a>
+          <div class="home-head">
+            <header>
+              <p class="eyebrow">Listening Atlas · 多课程精听</p>
+              <h1 class="display">选一门课，开始今天的精听</h1>
+            </header>
+            <div class="stats-bar" aria-label="学习统计">
+              <div class="stat-card">
+                <b id="hud-level">Lv.1</b>
+                <small>等级 · <span id="hud-xp">0 XP</span></small>
+                <div class="xp-bar"><div id="xp-fill"></div></div>
               </div>
-              <div class="journey-actions">
-                <button id="btn-start" class="btn btn-primary btn-xl" type="button">开始今天的旅程
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
-                </button>
-                <button id="btn-episodes" class="btn btn-glass btn-xl" type="button">换一集</button>
-                <button id="btn-random" class="btn btn-glass btn-xl" type="button">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" /></svg>
-                  随便听听
-                </button>
+              <div class="stat-card"><b>🔥 <span id="stat-days">0</span></b><small>连续天数</small></div>
+              <div class="stat-card"><b id="stat-lit-eps">0</b><small>已点亮集数</small></div>
+              <div class="stat-card stat-week">
+                <ol class="week week-mini" id="week-bars"></ol>
+                <small id="week-summary">本周 · 目标 20 句/天</small>
               </div>
             </div>
-          </section>
-
-          <div class="today-grid">
-            <section class="panel wotd" id="word-of-episode">
-              <div class="wotd-art plate" aria-hidden="true">
-                <span class="plate-word" id="woe-plate">word</span>
-                <span class="plate-rule"></span>
-              </div>
-              <div class="wotd-body">
-                <h3 class="eyebrow">本集一词</h3>
-                <p class="wotd-word" id="woe-term" lang="en">—</p>
-                <p class="wotd-zh" id="woe-zh"></p>
-                <p class="wotd-ex" id="woe-example" lang="en"></p>
-              </div>
-            </section>
-
-            <section class="panel streak-panel">
-              <div class="panel-head">
-                <h3 class="eyebrow">这一周</h3>
-                <span class="streak" id="week-summary"></span>
-              </div>
-              <div class="streak-body">
-                <div class="ring" id="today-ring"></div>
-                <ol class="week" id="week-bars"></ol>
-              </div>
-              <dl class="mini-stats">
-                <div><dt>已点亮</dt><dd><span id="stat-lit">0</span><small>句</small></dd></div>
-                <div><dt>等级</dt><dd id="hud-level">Lv.1</dd></div>
-                <div><dt>经验</dt><dd id="hud-xp">0<small>XP</small></dd></div>
-              </dl>
-              <div class="xp-bar"><div id="xp-fill"></div></div>
-            </section>
-
-            <section class="panel path-panel">
-              <div class="panel-head">
-                <h3 class="eyebrow">学习路线 · 最近六集</h3>
-                <span class="legend"><i class="lg-seen"></i> 已点亮 <i class="lg-done"></i> 已完成</span>
-              </div>
-              <ol class="route" id="route"></ol>
-            </section>
-
-            <section class="panel topics-panel">
-              <div class="panel-head">
-                <h3 class="eyebrow">本集生词</h3>
-                <span class="muted">点一个词，看翻译</span>
-              </div>
-              <div id="vocab-row" class="chips"></div>
-            </section>
           </div>
+
+          <button class="continue-card" id="continue-card" type="button">
+            <span class="continue-play">▶</span>
+            <span class="continue-body">
+              <small id="continue-course">继续学习</small>
+              <b id="continue-title">加载中…</b>
+              <span class="continue-bar"><i id="continue-fill"></i></span>
+            </span>
+            <span class="continue-pct" id="continue-pct"></span>
+          </button>
+
+          <div class="course-grid" id="course-grid"></div>
         </section>
 
-        <!-- ===== 精听 ===== -->
-        <section class="page view" id="view-player">
-          <div class="learn-top">
-            <span class="stage-label"><span class="dot dot-new"></span><span id="player-title">精听</span></span>
-            <div class="learn-progress"><span id="episode-progress"></span></div>
-            <span class="learn-count" id="progress-label"></span>
-          </div>
-
-          <div class="scene-switch" role="tablist" aria-label="精听场景">
-            <button id="scene-stage-btn" class="scene-btn active" type="button" role="tab">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M7 15h6M7 11.5h10" /></svg>
-              <span><b>字幕舞台</b><small>大字幕 · 循环 / 听写 / 盲听</small></span>
-            </button>
-            <button id="scene-transcript-btn" class="scene-btn" type="button" role="tab">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" /></svg>
-              <span><b>逐句对照</b><small>全文双语 · 点一句从那里听</small></span>
-            </button>
-          </div>
-
-          <div class="player-grid scene-stage" id="player-grid">
-            <div class="stage-col">
-              <section id="stage" class="panel">
-                <div class="sentence-head">
-                  <span id="sentence-speaker" class="chip"></span>
-                  <span id="sentence-index" class="muted"></span>
-                  <span id="loop-state"></span>
-                </div>
-                <div class="subtitle-zone">
-                  <p id="sentence-en" lang="en"></p>
-                  <p id="sentence-zh"></p>
-                </div>
-                <div id="dictation" hidden>
-                  <input id="dictation-input" type="text" placeholder="听写这一句，输入你听到的英文…" autocomplete="off" />
-                  <button id="dictation-check" class="btn btn-primary" type="button">检查</button>
-                  <span id="dictation-result"></span>
-                </div>
-              </section>
-
-              <section id="controls" class="panel">
-                <input id="seek" type="range" min="0" max="1000" value="0" aria-label="进度" />
-                <div class="transport">
-                  <button id="btn-prev" class="round-btn" type="button" title="上一句" aria-label="上一句">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9.5 12z" /></svg>
-                  </button>
-                  <button id="btn-play" type="button" title="播放/暂停" aria-label="播放/暂停">▶</button>
-                  <button id="btn-next" class="round-btn" type="button" title="下一句" aria-label="下一句">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z" /></svg>
-                  </button>
-                  <span id="time-label">0:00 / 0:00</span>
-                </div>
-                <div class="control-groups">
-                  <div class="segmented" role="group" aria-label="模式">
-                    <button data-mode="listen" class="mode-btn active" type="button">精听</button>
-                    <button data-mode="dictation" class="mode-btn" type="button">听写</button>
-                    <button data-mode="blind" class="mode-btn" type="button">盲听</button>
-                  </div>
-                  <div class="segmented" role="group" aria-label="字幕">
-                    <button data-subs="both" class="subs-btn active" type="button">双语</button>
-                    <button data-subs="en" class="subs-btn" type="button">英文</button>
-                    <button data-subs="zh" class="subs-btn" type="button">中文</button>
-                    <button data-subs="none" class="subs-btn" type="button">无字幕</button>
-                  </div>
-                  <div class="segmented" role="group" aria-label="速度">
-                    <button data-speed="0.75" class="speed-btn" type="button">0.75×</button>
-                    <button data-speed="1" class="speed-btn active" type="button">1×</button>
-                    <button data-speed="1.25" class="speed-btn" type="button">1.25×</button>
-                  </div>
-                  <div class="group">
-                    <button id="btn-loop" class="chip-btn" type="button" aria-pressed="false">🔁 循环本句</button>
-                    <select id="loop-count" title="循环次数">
-                      <option value="0">∞ 次</option>
-                      <option value="3">3 次</option>
-                      <option value="5">5 次</option>
-                      <option value="10">10 次</option>
-                    </select>
-                    <label class="pause-toggle"><input id="pause-between" type="checkbox" /> 句间停顿</label>
-                  </div>
-                </div>
-                <p class="hint">点任意单词查翻译 · <kbd>空格</kbd> 播放/暂停 · <kbd>←</kbd><kbd>→</kbd> 上/下一句 · <kbd>L</kbd> 循环 · <kbd>R</kbd> 重播 · <kbd>T</kbd> 切换场景</p>
-              </section>
-            </div>
-
-            <section id="transcript-card" class="panel">
-              <div id="mini-player">
-                <button id="mini-prev" class="round-btn sm" type="button" aria-label="上一句">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9.5 12z" /></svg>
-                </button>
-                <button id="mini-play" type="button" aria-label="播放/暂停">▶</button>
-                <button id="mini-next" class="round-btn sm" type="button" aria-label="下一句">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z" /></svg>
-                </button>
-                <span id="mini-sentence"></span>
-                <span id="mini-time"></span>
-              </div>
-              <div id="transcript"></div>
-            </section>
-          </div>
-        </section>
-
-        <!-- ===== 剧集 ===== -->
-        <section class="page view" id="view-episodes">
+        <!-- ===== 课程页 ===== -->
+        <section class="page view" id="view-course">
+          <button class="crumb" id="course-back" type="button">← 全部课程</button>
           <div class="atlas-head">
             <div>
-              <p class="eyebrow">学习路线 · BBC Learning Easy English</p>
-              <h2 class="display">全部剧集</h2>
+              <p class="eyebrow" id="course-eyebrow">BBC · A2 · 日常对话</p>
+              <h2 class="display" id="course-title">Learning Easy English</h2>
+              <p class="lede" id="course-desc"></p>
+              <div class="course-progress">
+                <div class="continue-bar"><i id="course-fill"></i></div>
+                <span id="course-progress-label"></span>
+              </div>
             </div>
             <label class="search">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.8-3.8" /></svg>
@@ -254,6 +113,7 @@
               <button class="chip-btn filter-chip active" data-filter="all" type="button">全部</button>
               <button class="chip-btn filter-chip" data-filter="ready" type="button">双语精听</button>
               <button class="chip-btn filter-chip" data-filter="lit" type="button">已点亮</button>
+              <button class="chip-btn" id="btn-random" type="button">🎲 随便听听</button>
               <span class="result-count" id="episode-count"></span>
             </div>
             <div class="filters-row">
@@ -280,15 +140,106 @@
           </div>
           <div id="episode-list" class="tile-grid"></div>
           <p class="panel-foot">
-            音频直链 BBC CDN 播放，本站不下载、不转存 MP3。
-            每周六自动抓取 BBC RSS 更新目录；英文稿来自 BBC 官方 transcript，中文为本站自译，版权归 BBC。
+            音频直链播放，本站不下载、不转存 MP3。
+            每周自动抓取更新目录；英文稿来自官方 transcript，中文为本站自译，版权归原出品方。
           </p>
+        </section>
+
+        <!-- ===== 精听 ===== -->
+        <section class="page view" id="view-player">
+          <div class="player-wrap">
+            <div class="player-crumb">
+              <button class="crumb" id="player-back" type="button">← <span id="player-course">Learning Easy English</span></button>
+              <span class="player-links">
+                <a id="ep-bbc-link" target="_blank" rel="noopener">原页 ↗</a>
+                <a id="ep-learn-link" target="_blank" rel="noopener">官方 transcript ↗</a>
+              </span>
+            </div>
+            <div class="learn-top">
+              <span class="stage-label"><span class="dot dot-new"></span><span id="player-title">精听</span></span>
+              <div class="learn-progress"><span id="episode-progress"></span></div>
+              <span class="learn-count" id="progress-label"></span>
+            </div>
+
+            <section id="stage" class="panel">
+              <div class="sentence-head">
+                <span id="sentence-speaker" class="chip"></span>
+                <span id="sentence-index" class="muted"></span>
+                <span id="loop-state"></span>
+              </div>
+              <div class="subtitle-zone">
+                <p id="sentence-en" lang="en"></p>
+                <p id="sentence-zh"></p>
+              </div>
+            </section>
+
+            <section id="controls" class="panel">
+              <input id="seek" type="range" min="0" max="1000" value="0" aria-label="进度" />
+              <div class="transport">
+                <button id="btn-prev" class="round-btn" type="button" title="上一句" aria-label="上一句">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9.5 12z" /></svg>
+                </button>
+                <button id="btn-play" type="button" title="播放/暂停" aria-label="播放/暂停">▶</button>
+                <button id="btn-next" class="round-btn" type="button" title="下一句" aria-label="下一句">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z" /></svg>
+                </button>
+                <span id="time-label">0:00 / 0:00</span>
+              </div>
+              <div class="control-groups">
+                <div class="segmented" role="group" aria-label="速度">
+                  <button data-speed="0.75" class="speed-btn" type="button">0.75×</button>
+                  <button data-speed="1" class="speed-btn active" type="button">1×</button>
+                  <button data-speed="1.25" class="speed-btn" type="button">1.25×</button>
+                </div>
+                <div class="group">
+                  <button id="btn-loop" class="chip-btn" type="button" aria-pressed="false">🔁 循环本句</button>
+                  <select id="loop-count" title="循环次数">
+                    <option value="0">∞ 次</option>
+                    <option value="3">3 次</option>
+                    <option value="5">5 次</option>
+                    <option value="10">10 次</option>
+                  </select>
+                  <label class="pause-toggle"><input id="pause-between" type="checkbox" /> 句间停顿</label>
+                </div>
+              </div>
+              <p class="hint">点任意单词查翻译 · <kbd>空格</kbd> 播放/暂停 · <kbd>←</kbd><kbd>→</kbd> 上/下一句 · <kbd>L</kbd> 循环 · <kbd>R</kbd> 重播</p>
+            </section>
+
+            <div class="drawer-toggles">
+              <button class="chip-btn drawer-btn" id="toggle-transcript" type="button" aria-expanded="false">逐句对照</button>
+              <button class="chip-btn drawer-btn" id="toggle-vocab" type="button" aria-expanded="false">本集生词</button>
+              <button class="chip-btn" id="btn-next-episode" type="button">下一集 →</button>
+            </div>
+
+            <section id="vocab-drawer" class="panel drawer" hidden>
+              <div class="panel-head">
+                <h3 class="eyebrow">本集生词</h3>
+                <span class="muted">点一个词，看翻译</span>
+              </div>
+              <div id="vocab-row" class="chips"></div>
+            </section>
+
+            <section id="transcript-card" class="panel drawer" hidden>
+              <div id="mini-player">
+                <button id="mini-prev" class="round-btn sm" type="button" aria-label="上一句">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9.5 12z" /></svg>
+                </button>
+                <button id="mini-play" type="button" aria-label="播放/暂停">▶</button>
+                <button id="mini-next" class="round-btn sm" type="button" aria-label="下一句">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z" /></svg>
+                </button>
+                <span id="mini-sentence"></span>
+                <span id="mini-time"></span>
+              </div>
+              <div id="transcript"></div>
+            </section>
+          </div>
         </section>
 
         <!-- ===== 生词本 ===== -->
         <section class="page view" id="view-wordbook">
           <div class="page-head">
-            <p class="eyebrow">收藏</p>
+            <p class="eyebrow">收藏 · 跨课程</p>
             <h2 class="display">生词本</h2>
             <p class="lede" id="wordbook-count"></p>
           </div>
@@ -312,28 +263,18 @@
           <span class="logo-text"><b>听语</b><small>Listening Atlas</small></span>
         </span>
         <span>
-          内容来源 BBC Learning English · 界面设计源自开源项目
-          <a href="https://github.com/designfuchen/word-atlas" target="_blank" rel="noopener">Word Atlas 词光</a>（MIT）·
-          个人学习用途 · <a href="https://github.com/ooking/bbc-learning-easy-english" target="_blank" rel="noopener">GitHub ↗</a>
+          内容来源 BBC / VOA 等原出品方 · 个人学习用途 · <a href="https://github.com/ooking/bbc-learning-easy-english-demo" target="_blank" rel="noopener">GitHub ↗</a>
         </span>
       </footer>
 
       <nav class="tabbar" aria-label="主导航">
         <a href="#/home" data-view="home" class="active">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
-          今日
-        </a>
-        <a href="#/player" data-view="player">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0 1 16 0v1" /><rect x="2.5" y="13" width="4.5" height="7" rx="2" /><rect x="17" y="13" width="4.5" height="7" rx="2" /><path d="M19.5 20a3 3 0 0 1-3 2h-2" /></svg>
-          精听
-        </a>
-        <a href="#/episodes" data-view="episodes">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z" /><path d="m3 13 9 5 9-5" /></svg>
-          剧集
+          课程
         </a>
         <a href="#/wordbook" data-view="wordbook">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.2L5 21V4a1 1 0 0 1 1-1Z" /></svg>
-          生词
+          生词本
         </a>
       </nav>
     </div>

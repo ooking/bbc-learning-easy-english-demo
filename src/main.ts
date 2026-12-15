@@ -1,6 +1,11 @@
 import './style.css';
 import '@fontsource-variable/fraunces';
 
+interface Course {
+  id: string; title: string; provider: string; level: string; topic: string;
+  description: string; status: 'live' | 'planned'; hue: string;
+  catalogUrl?: string; episodesDir?: string;
+}
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
   duration: number | null; description: string;
@@ -27,8 +32,10 @@ const audio = $<HTMLAudioElement>('#audio');
 interface Progress {
   xp: number;
   completed: Record<string, number[]>;
+  totals?: Record<string, number>;
   wordbook: string[];
   lastEpisode?: string;
+  lastCourse?: string;
   days?: Record<string, number>;
 }
 const progress: Progress = JSON.parse(
@@ -36,16 +43,29 @@ const progress: Progress = JSON.parse(
 );
 const saveProgress = () => localStorage.setItem('bbc-easy-progress', JSON.stringify(progress));
 
+const dayKey = (d: Date) => d.toISOString().slice(0, 10);
+function dayStreak(): number {
+  const days = progress.days ?? {};
+  let n = 0;
+  const d = new Date();
+  if (!days[dayKey(d)]) d.setDate(d.getDate() - 1); // today not yet studied: count from yesterday
+  while (days[dayKey(d)]) { n += 1; d.setDate(d.getDate() - 1); }
+  return n;
+}
+const litEpisodes = () =>
+  Object.values(progress.completed).filter((a) => a.length > 0).length;
+
 function renderHud() {
   const level = Math.floor(Math.sqrt(progress.xp / 60)) + 1;
   const floor = (level - 1) ** 2 * 60;
   const ceil = level ** 2 * 60;
   $('#hud-level').textContent = `Lv.${level}`;
-  $('#hud-xp').innerHTML = `${progress.xp}<small>XP</small>`;
+  $('#hud-xp').textContent = `${progress.xp} XP`;
   $('#xp-fill').style.width = `${Math.min(100, ((progress.xp - floor) / (ceil - floor)) * 100)}%`;
+  $('#hud-streak').textContent = String(dayStreak());
+  $('#stat-days').textContent = String(dayStreak());
+  $('#stat-lit-eps').textContent = String(litEpisodes());
 }
-let streak = 0;
-const renderStreak = () => { $('#hud-streak').textContent = String(streak); };
 
 let toastTimer = 0;
 function toast(msg: string) {
@@ -57,16 +77,18 @@ function toast(msg: string) {
 }
 
 // ---------- state ----------
+let courses: Course[] = [];
+let currentCourse: Course | null = null;
 let catalog: EpisodeMeta[] = [];
 let current: EpisodeMeta | null = null;
 let data: EpisodeData | null = null;
 let sentences: Sentence[] = [];
 let activeIndex = -1;
-let mode: 'listen' | 'dictation' | 'blind' = 'listen';
-let subs: 'both' | 'en' | 'zh' | 'none' = 'both';
 let loopOn = false;
 let loopsLeft = Infinity;
 let pauseTimer = 0;
+type Drawer = 'none' | 'transcript' | 'vocab';
+let drawer: Drawer = 'none';
 
 const fmt = (s: number) => {
   if (!Number.isFinite(s)) return '0:00';
@@ -85,7 +107,84 @@ function wordSpans(text: string): string {
   }).join('');
 }
 
-// ---------- episode list ----------
+// ---------- course library (home) ----------
+const LEVEL_RANK: Record<string, number> = {
+  'A1': 1, 'A2': 2, 'A2–B1': 3, 'B1': 4, 'B1–B2': 5, 'B2': 6, 'B2–C1': 7, 'C1': 8,
+};
+const liveCourse = () => courses.find((c) => c.status === 'live') ?? null;
+
+function renderCourses() {
+  const sorted = [...courses].sort((a, b) =>
+    (LEVEL_RANK[a.level] ?? 9) - (LEVEL_RANK[b.level] ?? 9));
+  $('#course-grid').innerHTML = sorted.map((c) => {
+    const live = c.status === 'live';
+    const meta = live
+      ? `<span class="tag">${catalog.length} 集</span><span class="tag">已学 ${litEpisodes()}</span>`
+      : '<span class="tag tag-planned">规划中</span>';
+    return `
+    <button type="button" class="course-card ${live ? '' : 'planned'}" data-course="${c.id}">
+      <span class="course-cover" style="--hue:${c.hue}">
+        <span class="level-badge">${c.level}</span>
+        <span class="course-cover-title">${escapeHtml(c.title)}</span>
+      </span>
+      <span class="course-text">
+        <b>${escapeHtml(c.title)}</b>
+        <small>${escapeHtml(c.provider)} · ${escapeHtml(c.topic)}</small>
+        <small class="course-desc">${escapeHtml(c.description)}</small>
+        <span class="course-tags">${meta}</span>
+      </span>
+    </button>`;
+  }).join('');
+  $('#course-grid').querySelectorAll<HTMLButtonElement>('.course-card').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const c = courses.find((x) => x.id === btn.dataset.course);
+      if (!c) return;
+      if (c.status !== 'live') { toast(`《${c.title}》规划中，敬请期待`); return; }
+      openCourse(c);
+    });
+  });
+}
+
+function renderContinue() {
+  const ep = current ?? catalog[0];
+  if (!ep) return;
+  const total = progress.totals?.[ep.id] ?? sentences.length ?? 0;
+  const done = progress.completed[ep.id]?.length ?? 0;
+  const pct = total ? Math.min(100, Math.round((done / total) * 100)) : 0;
+  $('#continue-course').textContent =
+    `继续学习 · ${currentCourse?.title ?? liveCourse()?.title ?? ''}`;
+  $('#continue-title').textContent = ep.title;
+  $('#continue-fill').style.width = `${pct}%`;
+  const remain = ep.duration ? Math.max(0, Math.round(ep.duration * (1 - pct / 100) / 60)) : 0;
+  $('#continue-pct').textContent = total ? `${pct}%${remain ? ` · 还剩约 ${remain} 分钟` : ''}` : '';
+}
+$('#continue-card').addEventListener('click', () => {
+  if (!current) return;
+  showView('player');
+  if (sentences.length && audio.paused && audio.currentTime === 0) {
+    seekToSentence(activeIndex < 0 ? 0 : activeIndex);
+  }
+  play();
+});
+
+function renderWeek() {
+  const days = progress.days ?? {};
+  const items = Array.from({ length: 7 }, (_, i) => {
+    const d = new Date();
+    d.setDate(d.getDate() - (6 - i));
+    return { label: '日一二三四五六'[d.getDay()], v: days[dayKey(d)] ?? 0, today: i === 6 };
+  });
+  const max = Math.max(10, ...items.map((x) => x.v));
+  $('#week-bars').innerHTML = items.map((x) => `
+    <li class="${x.v ? 'has' : ''} ${x.today ? 'today' : ''}" title="${x.v} 句">
+      <span class="bar" style="--h:${x.v / max}"></span>
+      <span class="dow">${x.label}</span>
+    </li>`).join('');
+  const total = items.reduce((n, x) => n + x.v, 0);
+  $('#week-summary').textContent = total ? `本周点亮 ${total} 句 · 目标 20 句/天` : '本周 · 目标 20 句/天';
+}
+
+// ---------- course page / episode list ----------
 let episodeFilter: 'all' | 'ready' | 'lit' = 'all';
 let sceneFilter = 'all';
 let dateFilter = 'all';
@@ -103,11 +202,37 @@ const SCENES: Record<string, string[]> = {
   '娱乐文化': ['the cinema', 'books', 'Halloween', 'summer plans', 'games', 'traditions', 'TV shows', 'hobbies', 'music', 'films', "New Year's resolutions", 'your year', 'future plans', 'creativity'],
   '金钱购物': ['online shopping', 'shopping', 'saving money', 'money', 'fashion'],
 };
+const shortTitle = (t: string) =>
+  t.replace(/^Real Easy English:\s*/, '').replace(/^Talking about\s*/i, '');
 const sceneOf = (ep: EpisodeMeta): string => {
   const t = shortTitle(ep.title);
   for (const [name, titles] of Object.entries(SCENES)) if (titles.includes(t)) return name;
   return '其他';
 };
+const HUES = ['#c4573a', '#a87a1c', '#5c7a54', '#4f7596'];
+const hueOf = (id: string) =>
+  HUES[[...id].reduce((n, c) => n + c.charCodeAt(0), 0) % HUES.length];
+const litCount = (id: string) => progress.completed[id]?.length ?? 0;
+
+function openCourse(c: Course) {
+  currentCourse = c;
+  progress.lastCourse = c.id;
+  saveProgress();
+  $('#course-eyebrow').textContent = `${c.provider} · ${c.level} · ${c.topic}`;
+  $('#course-title').textContent = c.title;
+  $('#course-desc').textContent = c.description;
+  renderCourseProgress();
+  renderEpisodeList();
+  showView('course');
+}
+function renderCourseProgress() {
+  const lit = litEpisodes();
+  const total = catalog.length;
+  const pct = total ? Math.round((lit / total) * 100) : 0;
+  $('#course-fill').style.width = `${pct}%`;
+  $('#course-progress-label').textContent =
+    `已点亮 ${lit} / ${total} 集 · ${pct}%`;
+}
 
 function renderSceneChips() {
   const counts = new Map<string, number>();
@@ -124,12 +249,6 @@ function renderSceneChips() {
     });
   });
 }
-const HUES = ['#c4573a', '#a87a1c', '#5c7a54', '#4f7596'];
-const hueOf = (id: string) =>
-  HUES[[...id].reduce((n, c) => n + c.charCodeAt(0), 0) % HUES.length];
-const shortTitle = (t: string) =>
-  t.replace(/^Real Easy English:\s*/, '').replace(/^Talking about\s*/i, '');
-const litCount = (id: string) => progress.completed[id]?.length ?? 0;
 
 function renderEpisodeList() {
   const query = $<HTMLInputElement>('#episode-search').value.trim().toLowerCase();
@@ -149,7 +268,7 @@ function renderEpisodeList() {
     sortMode === 'short' ? (a.duration ?? 9e9) - (b.duration ?? 9e9) :
     (b.duration ?? 0) - (a.duration ?? 0));
   $('#episode-count').textContent = `${shown.length} / ${catalog.length} 集`;
-  list.innerHTML = shown.map((ep, i) => {
+  list.innerHTML = shown.map((ep) => {
     const lit = litCount(ep.id);
     return `
     <button type="button" class="tile ${current?.id === ep.id ? 'current' : ''}" data-id="${ep.id}">
@@ -177,36 +296,23 @@ function renderEpisodeList() {
     });
   });
 }
-
-function renderRoute() {
-  const recent = catalog.slice(0, 6);
-  $('#route').innerHTML = recent.map((ep) => {
-    const lit = litCount(ep.id);
-    const seen = Math.min(1, lit / 90);
-    const done = lit >= 60 ? seen : 0;
-    return `
-    <li class="${current?.id === ep.id ? 'is-current' : ''}">
-      <button type="button" data-id="${ep.id}">
-        <span class="station" style="--seen:${seen};--done:${done}">
-          ${current?.id === ep.id ? '<span class="station-flag">在听</span>' : ''}
-          <b>${ep.date.slice(5).replace('-', '/')}</b>
-        </span>
-        <span class="station-name">${escapeHtml(shortTitle(ep.title))}</span>
-        <span class="station-count">${lit}<small> / 约90 句</small></span>
-      </button>
-    </li>`;
-  }).join('');
-  $('#route').querySelectorAll<HTMLButtonElement>('button').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const ep = catalog.find((e) => e.id === btn.dataset.id);
-      if (ep) { void loadEpisode(ep); showView('player'); }
-    });
-  });
-}
+$('#course-back').addEventListener('click', () => showView('home'));
+$('#player-back').addEventListener('click', () => {
+  if (currentCourse) openCourse(currentCourse);
+  else showView('home');
+});
+$('#btn-random').addEventListener('click', async () => {
+  const pool = catalog.filter((e) => e.status === 'ready' && e.id !== current?.id);
+  if (!pool.length) return;
+  const ep = pool[Math.floor(Math.random() * pool.length)];
+  await loadEpisode(ep);
+  showView('player');
+  seekToSentence(0);
+  play();
+  toast(`🎲 随便听听 · ${ep.title}`);
+});
 
 // ---------- audio source: Xiaoyuzhou mirror first, BBC fallback ----------
-// Primary: media.xyzcdn.net (China CDN, direct-linkable). If it fails to
-// load, fall back to the BBC download MP3 for the same episode.
 let fellBack = false;
 function primaryUrl(ep: EpisodeMeta): string {
   return ep.xyzUrl ?? data?.audioUrl ?? ep.audioUrl;
@@ -230,22 +336,19 @@ async function loadEpisode(ep: EpisodeMeta) {
   sentences = [];
   activeIndex = -1;
   progress.lastEpisode = ep.id;
+  if (currentCourse) progress.lastCourse = currentCourse.id;
   saveProgress();
   renderEpisodeList();
-  renderRoute();
+  renderContinue();
 
-  $('#ep-title').textContent = ep.title;
   $('#player-title').textContent = ep.title;
-  $('#ep-date').textContent = ep.date;
-  $('#ep-desc').textContent = ep.description;
-  const badge = $('#ep-status');
-  badge.textContent = ep.status === 'ready' ? '双语精听 ✓' : '目录集 · 待生成双语';
-  badge.className = ep.status === 'ready' ? 'chip chip-status' : 'chip chip-status catalog';
+  $('#player-course').textContent = currentCourse?.title ?? liveCourse()?.title ?? '全部课程';
   $<HTMLAnchorElement>('#ep-bbc-link').href = ep.bbcUrl;
   const learn = $<HTMLAnchorElement>('#ep-learn-link');
   learn.style.display = ep.learnUrl ? '' : 'none';
   if (ep.learnUrl) learn.href = ep.learnUrl;
   $('#vocab-row').innerHTML = '';
+  renderNextEpisode();
 
   audio.pause();
   fellBack = false;
@@ -255,13 +358,17 @@ async function loadEpisode(ep: EpisodeMeta) {
 
   if (ep.status !== 'catalog') {
     try {
-      const res = await fetch(`data/episodes/${ep.id}.json`);
+      const dir = currentCourse?.episodesDir ?? liveCourse()?.episodesDir ?? 'data/episodes';
+      const res = await fetch(`${dir}/${ep.id}.json`);
       if (res.ok) {
         data = (await res.json()) as EpisodeData;
         sentences = data.sentences;
+        progress.totals = progress.totals ?? {};
+        progress.totals[ep.id] = sentences.length;
+        saveProgress();
         if (!ep.xyzUrl) audio.src = primaryUrl(ep);
         renderVocab();
-        renderWordOfEpisode();
+        renderContinue();
       }
     } catch { /* fall through to catalog view */ }
   }
@@ -271,9 +378,30 @@ async function loadEpisode(ep: EpisodeMeta) {
   updateProgressLabel();
 }
 
+/** Catalog is newest-first; the next episode to learn is the newer one. */
+const nextEpisode = (): EpisodeMeta | null => {
+  if (!current) return null;
+  const i = catalog.findIndex((e) => e.id === current!.id);
+  return i > 0 ? catalog[i - 1] : null;
+};
+function renderNextEpisode() {
+  const next = nextEpisode();
+  const btn = $<HTMLButtonElement>('#btn-next-episode');
+  btn.textContent = next ? `下一集：${shortTitle(next.title)} →` : '已是最新一集';
+  btn.disabled = !next;
+}
+$('#btn-next-episode').addEventListener('click', async () => {
+  const next = nextEpisode();
+  if (!next) return;
+  await loadEpisode(next);
+  seekToSentence(0);
+  play();
+});
+
 function renderVocab() {
-  if (!data?.vocab?.length) return;
-  $('#vocab-row').innerHTML = data.vocab.map((v) =>
+  const vocab = data?.vocab ?? [];
+  $('#toggle-vocab').textContent = vocab.length ? `本集生词 · ${vocab.length}` : '本集生词';
+  $('#vocab-row').innerHTML = vocab.map((v) =>
     `<button type="button" class="vocab-chip" data-word="${escapeHtml(v.term.replace(/^a /, ''))}" title="${escapeHtml(v.definition)}"><b>${escapeHtml(v.term)}</b>${v.zh ? ` · ${escapeHtml(v.zh)}` : ''}</button>`,
   ).join('');
   $('#vocab-row').querySelectorAll<HTMLElement>('[data-word]').forEach((el) => {
@@ -285,11 +413,9 @@ function renderTranscript() {
   const box = $('#transcript');
   if (!sentences.length) {
     box.innerHTML = `<p class="empty-note">
-      这一集已收录进目录，可以直接播放 BBC 直链音频练盲听。<br />
-      双语逐句对照（翻译 + 时间轴对齐）尚未生成——生成管线已就绪：
-      <code>npm run fetch -- --only=${current?.id ?? ''}</code> 抓官方 transcript，
-      再用 <code>scripts/align.py</code> 对齐时间轴、补中文翻译后把状态改为 ready。
-      ${current?.learnUrl ? `<br />现在也可以先看 <a href="${current.learnUrl}" target="_blank" rel="noopener">BBC 官方 transcript ↗</a>` : ''}
+      这一集已收录进目录，可以直接播放直链音频。
+      双语逐句对照（翻译 + 时间轴对齐）尚未生成。
+      ${current?.learnUrl ? `<br />现在也可以先看 <a href="${current.learnUrl}" target="_blank" rel="noopener">官方 transcript ↗</a>` : ''}
     </p>`;
     return;
   }
@@ -304,45 +430,37 @@ function renderTranscript() {
     </button>`).join('');
   box.querySelectorAll<HTMLButtonElement>('.line').forEach((el) => {
     el.addEventListener('click', () => {
-      const i = Number(el.dataset.i);
-      seekToSentence(i);
+      seekToSentence(Number(el.dataset.i));
       play();
     });
   });
 }
 
 function updateProgressLabel() {
-  const totalLit = Object.values(progress.completed).reduce((n, a) => n + a.length, 0);
-  $('#stat-lit').textContent = String(totalLit);
   if (!current || !sentences.length) { $('#progress-label').textContent = ''; return; }
   const done = (progress.completed[current.id] ?? []).length;
   $('#progress-label').innerHTML = `${done} <small>/ ${sentences.length}</small>`;
   $('#episode-progress').style.width = `${(done / sentences.length) * 100}%`;
 }
 
-// ---------- sentence card ----------
+// ---------- sentence card (bilingual subtitles, always on) ----------
 function renderSentenceCard() {
-  const card = $('#stage');
-  card.classList.toggle('blind', mode === 'blind');
   const s = sentences[activeIndex];
   if (!s) {
     $('#sentence-speaker').textContent = '';
-    $('#sentence-index').textContent = sentences.length ? '' : '盲听模式 · 直接播放';
-    $('#sentence-en').textContent = sentences.length ? '' : '🎧 先盲听一遍，抓住大意';
-    $('#sentence-zh').textContent = sentences.length ? '' : '选一集带「双语精听 ✓」的开始逐句练习';
+    $('#sentence-index').textContent = '';
+    $('#sentence-en').textContent = sentences.length ? '' : '🎧 这一集还没有双语字幕';
+    $('#sentence-zh').textContent = sentences.length ? '' : '先直接播放听大意，或换一集带双语的';
     return;
   }
   $('#sentence-speaker').textContent = s.speaker;
   $('#sentence-index').textContent = `第 ${activeIndex + 1} / ${sentences.length} 句`;
   $('#mini-sentence').textContent = s.en;
-  $('#sentence-en').innerHTML =
-    subs === 'en' || subs === 'both' ? wordSpans(s.en) : '···';
-  $('#sentence-zh').textContent =
-    subs === 'zh' || subs === 'both' ? s.zh : '';
+  $('#sentence-en').innerHTML = wordSpans(s.en);
+  $('#sentence-zh').textContent = s.zh;
   $('#sentence-en').querySelectorAll<HTMLElement>('.word').forEach((el) => {
     el.addEventListener('click', () => lookupWord(el.dataset.word ?? ''));
   });
-  $('#dictation').hidden = mode !== 'dictation';
 }
 
 let transcriptHoldUntil = 0;
@@ -351,15 +469,10 @@ function centerActiveLine() {
   const el = box.querySelector<HTMLElement>('.line.active');
   if (!el || Date.now() < transcriptHoldUntil) return;
   if (box.scrollHeight > box.clientHeight + 4) {
-    // Keep the current sentence in the middle of the list, never pinned
-    // to the bottom edge.
     box.scrollTo({
       top: el.offsetTop - box.clientHeight / 2 + el.clientHeight / 2,
       behavior: 'smooth',
     });
-  } else if (currentView === 'player' && !audio.paused) {
-    const y = el.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.58;
-    window.scrollTo({ top: y, behavior: 'smooth' });
   }
 }
 
@@ -370,10 +483,7 @@ function setActive(i: number, scroll = true) {
   document.querySelectorAll('.line').forEach((el, j) => {
     el.classList.toggle('active', j === i);
   });
-  if (scroll) centerActiveLine();
-  const input = $<HTMLInputElement>('#dictation-input');
-  input.value = '';
-  $('#dictation-result').textContent = '';
+  if (scroll && drawer === 'transcript') centerActiveLine();
 }
 
 function seekToSentence(i: number) {
@@ -396,14 +506,13 @@ function markCompleted(i: number) {
     done.add(i);
     progress.completed[current.id] = [...done];
     progress.xp += 10;
-    const day = new Date().toISOString().slice(0, 10);
     progress.days = progress.days ?? {};
+    const day = dayKey(new Date());
     progress.days[day] = (progress.days[day] ?? 0) + 1;
-    renderWeek();
-    streak += 1;
     saveProgress();
     renderHud();
-    renderStreak();
+    renderWeek();
+    renderContinue();
     document.querySelectorAll('.line')[i]?.classList.add('done');
     updateProgressLabel();
     if (done.size === sentences.length && sentences.length) {
@@ -423,11 +532,9 @@ function togglePlay() {
   if (audio.paused) play();
   else audio.pause();
 }
-
 audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; $('#mini-play').textContent = '⏸'; });
 audio.addEventListener('pause', () => { $('#btn-play').textContent = '▶'; $('#mini-play').textContent = '▶'; });
 audio.addEventListener('error', () => {
-  // If CORS ever blocks the analyser route, retry plain (no crossorigin).
   if (audio.crossOrigin) {
     audio.removeAttribute('crossorigin');
     const src = audio.src;
@@ -455,10 +562,7 @@ function tick() {
       audio.currentTime = Math.max(0, (s.start ?? 0) - 0.05);
       return;
     }
-    if (loopOn) { // budget exhausted: stop looping, move on
-      loopOn = false;
-      syncLoopButton();
-    }
+    if (loopOn) { loopOn = false; syncLoopButton(); }
     const next = activeIndex + 1;
     if ($<HTMLInputElement>('#pause-between').checked && next < sentences.length) {
       audio.pause();
@@ -470,7 +574,6 @@ function tick() {
     if (next < sentences.length) setActive(next);
     return;
   }
-  // Free playback / seeking: find the sentence under the playhead.
   const idx = sentences.findIndex(
     (x) => x.start != null && x.end != null && t >= x.start && t < x.end,
   );
@@ -495,32 +598,14 @@ $<HTMLInputElement>('#seek').addEventListener('input', (e) => {
   const v = Number((e.target as HTMLInputElement).value) / 1000;
   if (Number.isFinite(audio.duration)) audio.currentTime = v * audio.duration;
 });
-
-document.querySelectorAll<HTMLButtonElement>('.mode-btn').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    mode = btn.dataset.mode as typeof mode;
-    document.querySelectorAll('.mode-btn').forEach((b) => b.classList.toggle('active', b === btn));
-    renderSentenceCard();
-    if (mode === 'dictation') $<HTMLInputElement>('#dictation-input').focus();
-  });
-});
-document.querySelectorAll<HTMLButtonElement>('.subs-btn').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    subs = btn.dataset.subs as typeof subs;
-    document.querySelectorAll('.subs-btn').forEach((b) => b.classList.toggle('active', b === btn));
-    renderSentenceCard();
-  });
-});
 document.querySelectorAll<HTMLButtonElement>('.speed-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
     audio.playbackRate = Number(btn.dataset.speed);
     document.querySelectorAll('.speed-btn').forEach((b) => b.classList.toggle('active', b === btn));
   });
 });
-
 function syncLoopButton() {
-  const btn = $('#btn-loop');
-  btn.setAttribute('aria-pressed', String(loopOn));
+  $('#btn-loop').setAttribute('aria-pressed', String(loopOn));
   $('#loop-state').textContent = loopOn ? '🔁 循环中' : '';
 }
 function toggleLoop() {
@@ -532,87 +617,42 @@ function toggleLoop() {
 $('#btn-loop').addEventListener('click', toggleLoop);
 $<HTMLSelectElement>('#loop-count').addEventListener('change', () => { loopsLeft = loopBudget(); });
 
-// Dictation check: normalised word overlap.
-function checkDictation() {
-  const s = sentences[activeIndex];
-  if (!s) return;
-  const norm = (x: string) => x.toLowerCase().replace(/[^a-z0-9' ]/g, '').split(/\s+/).filter(Boolean);
-  const target = norm(s.en);
-  const guess = norm($<HTMLInputElement>('#dictation-input').value);
-  const hits = target.filter((w) => guess.includes(w)).length;
-  const score = target.length ? hits / target.length : 0;
-  const result = $('#dictation-result');
-  if (score >= 0.9) {
-    result.textContent = `✅ 听对了！${Math.round(score * 100)}%`;
-    result.className = 'ok';
-    markCompleted(activeIndex);
-    progress.xp += 5;
-    saveProgress();
-    renderHud();
-  } else {
-    result.textContent = `再听一次：对了 ${Math.round(score * 100)}%，漏了 ${target.filter((w) => !guess.includes(w)).slice(0, 4).join(' / ')}…`;
-    result.className = 'bad';
-    streak = 0;
-    renderStreak();
+// ---------- drawers: transcript XOR vocab, both closed by default ----------
+function setDrawer(next: Drawer) {
+  drawer = drawer === next ? 'none' : next;
+  $('#transcript-card').hidden = drawer !== 'transcript';
+  $('#vocab-drawer').hidden = drawer !== 'vocab';
+  for (const [id, name] of [['#toggle-transcript', 'transcript'], ['#toggle-vocab', 'vocab']] as const) {
+    const btn = $(id);
+    btn.classList.toggle('active', drawer === name);
+    btn.setAttribute('aria-expanded', String(drawer === name));
   }
+  if (drawer === 'transcript') requestAnimationFrame(centerActiveLine);
 }
-$('#dictation-check').addEventListener('click', checkDictation);
-$<HTMLInputElement>('#dictation-input').addEventListener('keydown', (e) => {
-  if (e.key === 'Enter') checkDictation();
-  e.stopPropagation();
-});
-
-// ---------- player scenes: stage XOR transcript ----------
-type Scene = 'stage' | 'transcript';
-let scene: Scene = (localStorage.getItem('listening-atlas:scene') as Scene) || 'stage';
-function setScene(next: Scene) {
-  scene = next;
-  localStorage.setItem('listening-atlas:scene', next);
-  $('#player-grid').className = `player-grid scene-${next}`;
-  $('#scene-stage-btn').classList.toggle('active', next === 'stage');
-  $('#scene-transcript-btn').classList.toggle('active', next === 'transcript');
-  if (next === 'transcript') requestAnimationFrame(centerActiveLine);
-}
-$('#scene-stage-btn').addEventListener('click', () => setScene('stage'));
-$('#scene-transcript-btn').addEventListener('click', () => setScene('transcript'));
-setScene(scene);
+$('#toggle-transcript').addEventListener('click', () => setDrawer('transcript'));
+$('#toggle-vocab').addEventListener('click', () => setDrawer('vocab'));
 
 // ---------- views ----------
-type View = 'home' | 'player' | 'episodes' | 'wordbook';
+type View = 'home' | 'course' | 'player' | 'wordbook';
 let currentView: View = 'home';
+const VIEWS: View[] = ['home', 'course', 'player', 'wordbook'];
 function showView(view: View) {
   currentView = view;
   document.querySelectorAll('.view').forEach((el) =>
     el.classList.toggle('active', el.id === `view-${view}`));
   document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) =>
-    el.classList.toggle('active', el.dataset.view === view));
+    el.classList.toggle('active', el.dataset.view === view ||
+      (view === 'course' && el.dataset.view === 'home')));
   history.replaceState(null, '', `#/${view}`);
   window.scrollTo({ top: 0 });
-  if (view === 'player' && scene === 'transcript') requestAnimationFrame(centerActiveLine);
+  if (view === 'home') { renderCourses(); renderContinue(); renderHud(); renderWeek(); }
+  if (view === 'course') renderCourseProgress();
 }
 document.querySelectorAll<HTMLElement>('[data-view]').forEach((el) => {
   el.addEventListener('click', (e) => {
     e.preventDefault();
     showView((el.dataset.view ?? 'home') as View);
   });
-});
-$('#btn-episodes').addEventListener('click', () => showView('episodes'));
-$('#btn-random').addEventListener('click', async () => {
-  const pool = catalog.filter((e) => e.status === 'ready' && e.id !== current?.id);
-  if (!pool.length) return;
-  const ep = pool[Math.floor(Math.random() * pool.length)];
-  await loadEpisode(ep);
-  showView('player');
-  seekToSentence(0);
-  play();
-  toast(`🎲 随便听听 · ${ep.title}`);
-});
-$('#btn-start').addEventListener('click', () => {
-  showView('player');
-  if (sentences.length && audio.paused && audio.currentTime === 0) {
-    seekToSentence(activeIndex < 0 ? 0 : activeIndex);
-  }
-  play();
 });
 const effectiveTheme = () =>
   document.documentElement.getAttribute('data-theme') ??
@@ -646,11 +686,11 @@ document.querySelectorAll<HTMLButtonElement>('.sort-btn').forEach((btn) => {
   });
 });
 const openSearch = () => {
-  showView('episodes');
+  const c = currentCourse ?? liveCourse();
+  if (c) openCourse(c);
   requestAnimationFrame(() => $<HTMLInputElement>('#episode-search').focus());
 };
 $('#btn-search').addEventListener('click', openSearch);
-// Manual transcript scrolling pauses auto-centering for a few seconds.
 ['wheel', 'touchmove'].forEach((evt) =>
   $('#transcript').addEventListener(evt, () => { transcriptHoldUntil = Date.now() + 6000; }, { passive: true }));
 
@@ -663,7 +703,7 @@ window.addEventListener('keydown', (e) => {
   else if (e.key.toLowerCase() === 'l') toggleLoop();
   else if (e.key.toLowerCase() === 'r' && sentences.length) { seekToSentence(activeIndex); play(); }
   else if (e.key === '/') { e.preventDefault(); openSearch(); }
-  else if (e.key.toLowerCase() === 't' && currentView === 'player') setScene(scene === 'stage' ? 'transcript' : 'stage');
+  else if (e.key.toLowerCase() === 't' && currentView === 'player') setDrawer('transcript');
   else if (e.key === 'Escape') { $('#word-pop').hidden = true; }
 });
 
@@ -743,89 +783,41 @@ function renderWordbook() {
   });
 }
 
-function renderGreeting() {
-  const now = new Date();
-  const h = now.getHours();
-  const greet = h < 5 ? '夜深了' : h < 11 ? '早上好' : h < 14 ? '中午好' : h < 18 ? '下午好' : '晚上好';
-  $('#greet-date').textContent = `${now.getMonth() + 1}月${now.getDate()}日 · 星期${'日一二三四五六'[now.getDay()]}`;
-  $('#greet-title').textContent = `${greet}，探索者。`;
-}
-
-function renderWeek() {
-  const days = progress.days ?? {};
-  const items = Array.from({ length: 7 }, (_, i) => {
-    const d = new Date();
-    d.setDate(d.getDate() - (6 - i));
-    const key = d.toISOString().slice(0, 10);
-    return { label: '日一二三四五六'[d.getDay()], v: days[key] ?? 0, today: i === 6 };
-  });
-  const max = Math.max(10, ...items.map((x) => x.v));
-  $('#week-bars').innerHTML = items.map((x) => `
-    <li class="${x.v ? 'has' : ''} ${x.today ? 'today' : ''}" title="${x.v} 句">
-      <span class="bar" style="--h:${x.v / max}"></span>
-      <span class="dow">${x.label}</span>
-    </li>`).join('');
-  const todayCount = items[6].v;
-  const goal = 20;
-  const frac = Math.min(1, todayCount / goal);
-  const circ = 2 * Math.PI * 34;
-  $('#today-ring').innerHTML = `
-    <svg width="84" height="84" viewBox="0 0 84 84">
-      <circle cx="42" cy="42" r="34" fill="none" stroke="var(--paper-3)" stroke-width="7"/>
-      <circle class="ring-arc" cx="42" cy="42" r="34" fill="none" stroke="var(--terra)"
-        stroke-width="7" stroke-linecap="round" transform="rotate(-90 42 42)"
-        stroke-dasharray="${circ}" stroke-dashoffset="${circ * (1 - frac)}"/>
-    </svg>
-    <span class="ring-body"><b>${todayCount}</b><small>今日句数</small></span>`;
-  const total = items.reduce((n, x) => n + x.v, 0);
-  $('#week-summary').textContent = total ? `本周点亮 ${total} 句` : '从今天开始点亮';
-}
-
-function renderWordOfEpisode() {
-  const vocab = data?.vocab ?? [];
-  if (!vocab.length) {
-    $('#woe-term').textContent = '—';
-    $('#woe-plate').textContent = 'word';
-    $('#woe-zh').textContent = '这一集还没有生词数据';
-    $('#woe-example').textContent = '';
-    return;
-  }
-  const pick = vocab[new Date().getDate() % vocab.length];
-  $('#woe-term').textContent = pick.term;
-  $('#woe-plate').textContent = pick.term;
-  ($('.wotd-art') as HTMLElement).style.setProperty('--hue', hueOf(pick.term));
-  $('#woe-zh').textContent = pick.zh ? `${pick.zh} · ${pick.definition}` : pick.definition;
-  const bare = pick.term.replace(/^a /, '');
-  const example = sentences.find((x) => x.en.toLowerCase().includes(bare.split(' ')[0]));
-  $('#woe-example').innerHTML = example
-    ? escapeHtml(example.en).replace(new RegExp(`(${bare.replace(/[.*+?^${'{}'}()|[\]\\]/g, '\\$&')})`, 'i'), '<mark>$1</mark>')
-    : '';
-  $('#woe-term').onclick = () => lookupWord(bare);
-}
-
 // ---------- boot ----------
-const initialView = location.hash.replace('#/', '') as View;
-if (['home', 'player', 'episodes', 'wordbook'].includes(initialView)) showView(initialView);
+const hashView = (): View => {
+  const v = location.hash.replace('#/', '');
+  if (v === 'episodes') return 'course'; // legacy links
+  return VIEWS.includes(v as View) ? (v as View) : 'home';
+};
+showView(hashView());
 window.addEventListener('hashchange', () => {
-  const v = location.hash.replace('#/', '') as View;
-  if (['home', 'player', 'episodes', 'wordbook'].includes(v) && v !== currentView) showView(v);
+  const v = hashView();
+  if (v !== currentView) showView(v);
 });
-renderGreeting();
-renderWeek();
 renderHud();
-renderStreak();
+renderWeek();
 renderWordbook();
-updateProgressLabel();
-fetch('data/episodes.json')
-  .then((r) => r.json())
-  .then((catalogJson: { episodes: EpisodeMeta[] }) => {
-    catalog = catalogJson.episodes;
-    const start =
-      catalog.find((e) => e.id === progress.lastEpisode) ??
-      catalog.find((e) => e.status === 'ready') ??
-      catalog[0];
-    renderSceneChips();
-    renderEpisodeList();
-    if (start) void loadEpisode(start);
-  })
-  .catch(() => toast('剧集目录加载失败'));
+Promise.all([
+  fetch('data/courses.json').then((r) => r.json()) as Promise<{ courses: Course[] }>,
+  fetch('data/episodes.json').then((r) => r.json()) as Promise<{ episodes: EpisodeMeta[] }>,
+]).then(([coursesJson, catalogJson]) => {
+  courses = coursesJson.courses;
+  catalog = catalogJson.episodes;
+  currentCourse =
+    courses.find((c) => c.id === progress.lastCourse && c.status === 'live') ?? liveCourse();
+  if (currentCourse) {
+    $('#course-eyebrow').textContent =
+      `${currentCourse.provider} · ${currentCourse.level} · ${currentCourse.topic}`;
+    $('#course-title').textContent = currentCourse.title;
+    $('#course-desc').textContent = currentCourse.description;
+  }
+  renderCourses();
+  renderSceneChips();
+  renderEpisodeList();
+  renderCourseProgress();
+  const start =
+    catalog.find((e) => e.id === progress.lastEpisode) ??
+    catalog.find((e) => e.status === 'ready') ??
+    catalog[0];
+  if (start) void loadEpisode(start);
+}).catch(() => toast('课程目录加载失败'));
