@@ -559,6 +559,11 @@ kbd {
 }
 .scene-btn.active svg { color: var(--terra); }
 .player-grid { max-width: 880px; margin: 0 auto; }
+.source-row {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  max-width: 880px; margin: 0 auto 16px; flex-wrap: wrap;
+}
+.source-row .filter-label { width: auto; }
 .stage-col { display: flex; flex-direction: column; gap: 16px; }
 .player-grid.scene-stage #transcript-card { display: none; }
 .player-grid.scene-transcript .stage-col { display: none; }

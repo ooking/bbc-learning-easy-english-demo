@@ -4,7 +4,7 @@ import '@fontsource-variable/fraunces';
 interface EpisodeMeta {
   id: string; pid: string; title: string; date: string;
   duration: number | null; description: string;
-  audioUrl: string; bbcUrl: string; learnUrl: string | null;
+  audioUrl: string; vpid?: string | null; bbcUrl: string; learnUrl: string | null;
   status: 'catalog' | 'skeleton' | 'ready';
 }
 interface Sentence {
@@ -204,6 +204,46 @@ function renderRoute() {
   });
 }
 
+// ---------- audio sources (all verified CORS: Access-Control-Allow-Origin *) ----------
+type AudioSource = 'download' | 'standard' | 'low' | 'podcast';
+let audioSource: AudioSource =
+  (localStorage.getItem('listening-atlas:source') as AudioSource) || 'download';
+const MEDIASETS: Record<Exclude<AudioSource, 'download'>, string> = {
+  standard: 'audio-nondrm-download',
+  low: 'audio-nondrm-download-low',
+  podcast: 'audio-nondrm-download-rss',
+};
+function sourceUrl(ep: EpisodeMeta): string {
+  if (audioSource !== 'download' && ep.vpid) {
+    return `https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/${MEDIASETS[audioSource]}/proto/https/vpid/${ep.vpid}.mp3`;
+  }
+  return data?.audioUrl ?? ep.audioUrl;
+}
+function renderSourceSeg() {
+  document.querySelectorAll<HTMLButtonElement>('.source-btn').forEach((b) =>
+    b.classList.toggle('active', b.dataset.source === audioSource));
+}
+document.querySelectorAll<HTMLButtonElement>('.source-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const next = (btn.dataset.source ?? 'download') as AudioSource;
+    if (next === audioSource || !current) { audioSource = next; renderSourceSeg(); return; }
+    audioSource = next;
+    localStorage.setItem('listening-atlas:source', next);
+    renderSourceSeg();
+    const t = audio.currentTime;
+    const wasPlaying = !audio.paused;
+    audio.src = sourceUrl(current);
+    audio.addEventListener('loadedmetadata', () => {
+      audio.currentTime = t;
+      if (wasPlaying) play();
+    }, { once: true });
+    toast(next === 'podcast'
+      ? '⚠ 播客版带广告插入，逐句时间戳会偏移'
+      : `音源已切换：${btn.textContent}`);
+  });
+});
+renderSourceSeg();
+
 async function loadEpisode(ep: EpisodeMeta) {
   current = ep;
   data = null;
@@ -228,7 +268,7 @@ async function loadEpisode(ep: EpisodeMeta) {
   $('#vocab-row').innerHTML = '';
 
   audio.pause();
-  audio.src = ep.audioUrl;
+  audio.src = sourceUrl(ep);
   $('#btn-play').textContent = '▶';
   $('#mini-play').textContent = '▶';
 
@@ -238,7 +278,7 @@ async function loadEpisode(ep: EpisodeMeta) {
       if (res.ok) {
         data = (await res.json()) as EpisodeData;
         sentences = data.sentences;
-        if (data.audioUrl && data.audioUrl !== ep.audioUrl) audio.src = data.audioUrl;
+        audio.src = sourceUrl(ep);
         renderVocab();
         renderWordOfEpisode();
       }

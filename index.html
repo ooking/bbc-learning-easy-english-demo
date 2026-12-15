@@ -156,6 +156,16 @@
             </button>
           </div>
 
+          <div class="source-row">
+            <span class="filter-label">音源</span>
+            <div class="segmented" id="source-seg" role="group" aria-label="音频来源">
+              <button class="source-btn active" data-source="download" type="button" title="downloads.bbc.co.uk · 高音质 · 无广告">BBC 下载版</button>
+              <button class="source-btn" data-source="standard" type="button" title="BBC Akamai CDN · 128k">Akamai 标准</button>
+              <button class="source-btn" data-source="low" type="button" title="BBC Akamai CDN · 64k · 省流量">Akamai 低码率</button>
+              <button class="source-btn" data-source="podcast" type="button" title="Triton 播客分发 · 带广告，时间戳会偏移">播客版 ⚠</button>
+            </div>
+          </div>
+
           <div class="player-grid scene-stage" id="player-grid">
             <div class="stage-col">
               <section id="stage" class="panel">

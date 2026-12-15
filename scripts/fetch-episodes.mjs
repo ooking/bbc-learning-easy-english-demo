@@ -151,6 +151,7 @@ async function main() {
       duration,
       description: stripTags(descriptionHtml.split(/<p>Get the video|<p>Find the video|<p>VIDEO/)[0]),
       audioUrl: decode(enclosure).replace('http://', 'https://').replace('/proto/http/', '/proto/https/'),
+      vpid: enclosure.match(/vpid\/([a-z0-9]+)/)?.[1] ?? null,
       bbcUrl: link,
       learnUrl,
       image,
