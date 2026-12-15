@@ -1,0 +1,544 @@
+import './style.css';
+import { QuestScene } from './scene';
+
+interface EpisodeMeta {
+  id: string; pid: string; title: string; date: string;
+  duration: number | null; description: string;
+  audioUrl: string; bbcUrl: string; learnUrl: string | null;
+  status: 'catalog' | 'skeleton' | 'ready';
+}
+interface Sentence {
+  speaker: string; en: string; zh: string;
+  start: number | null; end: number | null;
+}
+interface Vocab { term: string; definition: string; zh?: string }
+interface EpisodeData {
+  id: string; title: string; status: string; audioUrl: string;
+  duration?: number; vocab: Vocab[]; sentences: Sentence[];
+  worksheet?: string | null; transcriptPdf?: string | null;
+}
+
+const $ = <T extends HTMLElement = HTMLElement>(sel: string) =>
+  document.querySelector(sel) as T;
+
+const audio = $<HTMLAudioElement>('#audio');
+const scene = new QuestScene($<HTMLCanvasElement>('#scene'));
+scene.init().then((backend) => { $('#hud-backend').textContent = backend; });
+
+// ---------- persistent progress ----------
+interface Progress {
+  xp: number;
+  completed: Record<string, number[]>;
+  wordbook: string[];
+  lastEpisode?: string;
+}
+const progress: Progress = JSON.parse(
+  localStorage.getItem('bbc-easy-progress') ?? '{"xp":0,"completed":{},"wordbook":[]}',
+);
+const saveProgress = () => localStorage.setItem('bbc-easy-progress', JSON.stringify(progress));
+
+function renderHud() {
+  const level = Math.floor(Math.sqrt(progress.xp / 60)) + 1;
+  const floor = (level - 1) ** 2 * 60;
+  const ceil = level ** 2 * 60;
+  $('#hud-level').textContent = `Lv.${level}`;
+  $('#hud-xp').textContent = `${progress.xp} XP`;
+  $('#xp-fill').style.width = `${Math.min(100, ((progress.xp - floor) / (ceil - floor)) * 100)}%`;
+}
+let streak = 0;
+const renderStreak = () => { $('#hud-streak').textContent = String(streak); };
+
+let toastTimer = 0;
+function toast(msg: string) {
+  const el = $('#toast');
+  el.textContent = msg;
+  el.hidden = false;
+  window.clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(() => { el.hidden = true; }, 2600);
+}
+
+// ---------- state ----------
+let catalog: EpisodeMeta[] = [];
+let current: EpisodeMeta | null = null;
+let data: EpisodeData | null = null;
+let sentences: Sentence[] = [];
+let activeIndex = -1;
+let mode: 'listen' | 'dictation' | 'blind' = 'listen';
+let subs: 'both' | 'en' | 'zh' | 'none' = 'both';
+let loopOn = false;
+let loopsLeft = Infinity;
+let pauseTimer = 0;
+
+const fmt = (s: number) => {
+  if (!Number.isFinite(s)) return '0:00';
+  const m = Math.floor(s / 60);
+  return `${m}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+};
+const escapeHtml = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/** Wrap each English word in a clickable span for dictionary lookup. */
+function wordSpans(text: string): string {
+  return text.split(/(\s+)/).map((part) => {
+    const m = part.match(/^([^A-Za-z']*)([A-Za-z][A-Za-z'-]*)([^A-Za-z']*)$/);
+    if (!m) return escapeHtml(part);
+    return `${escapeHtml(m[1])}<span class="word" data-word="${m[2].toLowerCase()}">${escapeHtml(m[2])}</span>${escapeHtml(m[3])}`;
+  }).join('');
+}
+
+// ---------- episode list ----------
+function renderEpisodeList() {
+  const query = $<HTMLInputElement>('#episode-search').value.trim().toLowerCase();
+  const readyOnly = $<HTMLInputElement>('#filter-ready').checked;
+  const list = $('#episode-list');
+  const shown = catalog.filter((ep) =>
+    (!readyOnly || ep.status === 'ready') &&
+    (!query || ep.title.toLowerCase().includes(query)));
+  $('#episode-count').textContent = `${shown.length} / ${catalog.length} 集`;
+  list.innerHTML = shown.map((ep) => `
+    <button type="button" class="episode-item ${current?.id === ep.id ? 'current' : ''}" data-id="${ep.id}">
+      <div class="t">${escapeHtml(ep.title)}</div>
+      <div class="m">
+        <span>${ep.date}</span>
+        <span>${ep.duration ? fmt(ep.duration) : ''}</span>
+        ${ep.status === 'ready'
+          ? '<span class="badge">双语精听 ✓</span>'
+          : '<span class="badge catalog">可播放 · 待生成</span>'}
+      </div>
+    </button>`).join('');
+  list.querySelectorAll<HTMLButtonElement>('.episode-item').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const ep = catalog.find((e) => e.id === btn.dataset.id);
+      if (ep) { loadEpisode(ep); $('#episode-panel').classList.remove('open'); }
+    });
+  });
+}
+
+async function loadEpisode(ep: EpisodeMeta) {
+  current = ep;
+  data = null;
+  sentences = [];
+  activeIndex = -1;
+  progress.lastEpisode = ep.id;
+  saveProgress();
+  renderEpisodeList();
+
+  $('#ep-title').textContent = ep.title;
+  $('#ep-date').textContent = ep.date;
+  $('#ep-desc').textContent = ep.description;
+  const badge = $('#ep-status');
+  badge.textContent = ep.status === 'ready' ? '双语精听 ✓' : '目录集 · 待生成双语';
+  badge.className = ep.status === 'ready' ? 'badge' : 'badge catalog';
+  $<HTMLAnchorElement>('#ep-bbc-link').href = ep.bbcUrl;
+  const learn = $<HTMLAnchorElement>('#ep-learn-link');
+  learn.style.display = ep.learnUrl ? '' : 'none';
+  if (ep.learnUrl) learn.href = ep.learnUrl;
+  $('#vocab-row').innerHTML = '';
+
+  audio.pause();
+  audio.src = ep.audioUrl;
+  $('#btn-play').textContent = '▶';
+
+  if (ep.status !== 'catalog') {
+    try {
+      const res = await fetch(`data/episodes/${ep.id}.json`);
+      if (res.ok) {
+        data = (await res.json()) as EpisodeData;
+        sentences = data.sentences;
+        if (data.audioUrl && data.audioUrl !== ep.audioUrl) audio.src = data.audioUrl;
+        renderVocab();
+      }
+    } catch { /* fall through to catalog view */ }
+  }
+  renderTranscript();
+  const done = new Set(progress.completed[ep.id] ?? []);
+  scene.setNodes(sentences.length, done);
+  if (sentences.length) setActive(0, false);
+  else renderSentenceCard();
+  updateProgressLabel();
+}
+
+function renderVocab() {
+  if (!data?.vocab?.length) return;
+  $('#vocab-row').innerHTML = data.vocab.map((v) =>
+    `<button type="button" class="vocab-chip" data-word="${escapeHtml(v.term.replace(/^a /, ''))}" title="${escapeHtml(v.definition)}"><b>${escapeHtml(v.term)}</b>${v.zh ? ` · ${escapeHtml(v.zh)}` : ''}</button>`,
+  ).join('');
+  $('#vocab-row').querySelectorAll<HTMLElement>('[data-word]').forEach((el) => {
+    el.addEventListener('click', () => lookupWord(el.dataset.word ?? ''));
+  });
+}
+
+function renderTranscript() {
+  const box = $('#transcript');
+  if (!sentences.length) {
+    box.innerHTML = `<p class="empty-note">
+      这一集已收录进目录，可以直接播放 BBC 直链音频练盲听。<br />
+      双语逐句对照（翻译 + 时间轴对齐）尚未生成——生成管线已就绪：
+      <code>npm run fetch -- --only=${current?.id ?? ''}</code> 抓官方 transcript，
+      再用 <code>scripts/align.py</code> 对齐时间轴、补中文翻译后把状态改为 ready。
+      ${current?.learnUrl ? `<br />现在也可以先看 <a href="${current.learnUrl}" target="_blank" rel="noopener">BBC 官方 transcript ↗</a>` : ''}
+    </p>`;
+    return;
+  }
+  const done = new Set(progress.completed[current!.id] ?? []);
+  box.innerHTML = sentences.map((s, i) => `
+    <button type="button" class="line ${done.has(i) ? 'done' : ''}" data-i="${i}">
+      <span class="who">${escapeHtml(s.speaker)}<br /><span class="ts">${s.start != null ? fmt(s.start) : ''}</span></span>
+      <span>
+        <span class="line-en">${escapeHtml(s.en)}</span>
+        ${s.zh ? `<span class="line-zh"><br />${escapeHtml(s.zh)}</span>` : ''}
+      </span>
+    </button>`).join('');
+  box.querySelectorAll<HTMLButtonElement>('.line').forEach((el) => {
+    el.addEventListener('click', () => {
+      const i = Number(el.dataset.i);
+      seekToSentence(i);
+      play();
+    });
+  });
+}
+
+function updateProgressLabel() {
+  if (!current || !sentences.length) { $('#progress-label').textContent = ''; return; }
+  const done = (progress.completed[current.id] ?? []).length;
+  $('#progress-label').textContent = `已完成 ${done} / ${sentences.length} 句`;
+}
+
+// ---------- sentence card ----------
+function renderSentenceCard() {
+  const card = $('#sentence-card');
+  card.classList.toggle('blind', mode === 'blind');
+  const s = sentences[activeIndex];
+  if (!s) {
+    $('#sentence-speaker').textContent = '';
+    $('#sentence-index').textContent = sentences.length ? '' : '盲听模式 · 直接播放';
+    $('#sentence-en').textContent = sentences.length ? '' : '🎧 先盲听一遍，抓住大意';
+    $('#sentence-zh').textContent = sentences.length ? '' : '选一集带「双语精听 ✓」的开始逐句练习';
+    return;
+  }
+  $('#sentence-speaker').textContent = s.speaker;
+  $('#sentence-index').textContent = `第 ${activeIndex + 1} / ${sentences.length} 句`;
+  $('#sentence-en').innerHTML =
+    subs === 'en' || subs === 'both' ? wordSpans(s.en) : '···';
+  $('#sentence-zh').textContent =
+    subs === 'zh' || subs === 'both' ? s.zh : '';
+  $('#sentence-en').querySelectorAll<HTMLElement>('.word').forEach((el) => {
+    el.addEventListener('click', () => lookupWord(el.dataset.word ?? ''));
+  });
+  $('#dictation').hidden = mode !== 'dictation';
+}
+
+function setActive(i: number, scroll = true) {
+  if (i === activeIndex) { renderSentenceCard(); return; }
+  activeIndex = i;
+  scene.setActive(i);
+  renderSentenceCard();
+  document.querySelectorAll('.line').forEach((el, j) => {
+    el.classList.toggle('active', j === i);
+    if (j === i && scroll) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+  const input = $<HTMLInputElement>('#dictation-input');
+  input.value = '';
+  $('#dictation-result').textContent = '';
+}
+
+function seekToSentence(i: number) {
+  const s = sentences[i];
+  if (!s || s.start == null) return;
+  loopsLeft = loopBudget();
+  audio.currentTime = Math.max(0, s.start - 0.05);
+  setActive(i);
+}
+
+const loopBudget = () => {
+  const v = Number($<HTMLSelectElement>('#loop-count').value);
+  return v === 0 ? Infinity : v;
+};
+
+function markCompleted(i: number) {
+  if (!current || i < 0) return;
+  const done = new Set(progress.completed[current.id] ?? []);
+  if (!done.has(i)) {
+    done.add(i);
+    progress.completed[current.id] = [...done];
+    progress.xp += 10;
+    streak += 1;
+    saveProgress();
+    renderHud();
+    renderStreak();
+    scene.markCompleted(i);
+    document.querySelectorAll('.line')[i]?.classList.add('done');
+    updateProgressLabel();
+    if (done.size === sentences.length && sentences.length) {
+      toast('🏆 本集全部完成！+100 XP');
+      progress.xp += 100;
+      saveProgress();
+      renderHud();
+    }
+  }
+}
+
+// ---------- audio + analyser ----------
+let analyser: AnalyserNode | null = null;
+let freqData: Uint8Array | null = null;
+function ensureAnalyser() {
+  if (analyser) return;
+  try {
+    const ctx = new AudioContext();
+    const source = ctx.createMediaElementSource(audio);
+    analyser = ctx.createAnalyser();
+    analyser.fftSize = 512;
+    freqData = new Uint8Array(analyser.frequencyBinCount);
+    source.connect(analyser);
+    analyser.connect(ctx.destination);
+    void ctx.resume();
+  } catch {
+    analyser = null; // visualiser is optional; playback must never break
+  }
+}
+function audioLevel(): number {
+  if (!analyser || !freqData) return audio.paused ? 0 : 0.35;
+  analyser.getByteFrequencyData(freqData as Uint8Array<ArrayBuffer>);
+  let sum = 0;
+  const n = Math.floor(freqData.length * 0.55);
+  for (let i = 2; i < n; i++) sum += freqData[i];
+  return Math.min(1, sum / n / 130);
+}
+
+function play() {
+  ensureAnalyser();
+  void audio.play().catch(() => toast('音频加载失败，检查网络后重试'));
+}
+function togglePlay() {
+  if (audio.paused) play();
+  else audio.pause();
+}
+
+audio.addEventListener('play', () => { $('#btn-play').textContent = '⏸'; });
+audio.addEventListener('pause', () => { $('#btn-play').textContent = '▶'; });
+audio.addEventListener('error', () => {
+  // If CORS ever blocks the analyser route, retry plain (no crossorigin).
+  if (audio.crossOrigin) {
+    audio.removeAttribute('crossorigin');
+    const src = audio.src;
+    audio.src = src;
+  }
+});
+
+// Playback engine: sentence tracking, looping, pause-between, XP.
+function tick() {
+  requestAnimationFrame(tick);
+  scene.setAudio(audioLevel(), !audio.paused);
+  if (Number.isFinite(audio.duration) && audio.duration > 0) {
+    $<HTMLInputElement>('#seek').value = String((audio.currentTime / audio.duration) * 1000);
+    $('#time-label').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`;
+  }
+  if (audio.paused || !sentences.length) return;
+
+  const t = audio.currentTime;
+  const s = sentences[activeIndex];
+  if (s && s.end != null && t >= s.end - 0.03) {
+    markCompleted(activeIndex);
+    if (loopOn && loopsLeft > 1) {
+      loopsLeft -= 1;
+      $('#loop-state').textContent = loopsLeft === Infinity ? '🔁 循环中' : `🔁 还剩 ${loopsLeft} 次`;
+      audio.currentTime = Math.max(0, (s.start ?? 0) - 0.05);
+      return;
+    }
+    if (loopOn) { // budget exhausted: stop looping, move on
+      loopOn = false;
+      syncLoopButton();
+    }
+    const next = activeIndex + 1;
+    if ($<HTMLInputElement>('#pause-between').checked && next < sentences.length) {
+      audio.pause();
+      window.clearTimeout(pauseTimer);
+      pauseTimer = window.setTimeout(() => { seekToSentence(next); play(); }, 1600);
+      setActive(next);
+      return;
+    }
+    if (next < sentences.length) setActive(next);
+    return;
+  }
+  // Free playback / seeking: find the sentence under the playhead.
+  const idx = sentences.findIndex(
+    (x) => x.start != null && x.end != null && t >= x.start && t < x.end,
+  );
+  if (idx >= 0 && idx !== activeIndex) setActive(idx);
+}
+requestAnimationFrame(tick);
+
+// ---------- controls ----------
+$('#btn-play').addEventListener('click', togglePlay);
+$('#btn-prev').addEventListener('click', () => {
+  if (sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
+  else audio.currentTime = Math.max(0, audio.currentTime - 10);
+});
+$('#btn-next').addEventListener('click', () => {
+  if (sentences.length) { seekToSentence(Math.min(sentences.length - 1, activeIndex + 1)); play(); }
+  else audio.currentTime += 10;
+});
+$<HTMLInputElement>('#seek').addEventListener('input', (e) => {
+  const v = Number((e.target as HTMLInputElement).value) / 1000;
+  if (Number.isFinite(audio.duration)) audio.currentTime = v * audio.duration;
+});
+
+document.querySelectorAll<HTMLButtonElement>('.mode-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    mode = btn.dataset.mode as typeof mode;
+    document.querySelectorAll('.mode-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderSentenceCard();
+    if (mode === 'dictation') $<HTMLInputElement>('#dictation-input').focus();
+  });
+});
+document.querySelectorAll<HTMLButtonElement>('.subs-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    subs = btn.dataset.subs as typeof subs;
+    document.querySelectorAll('.subs-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderSentenceCard();
+  });
+});
+document.querySelectorAll<HTMLButtonElement>('.speed-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    audio.playbackRate = Number(btn.dataset.speed);
+    document.querySelectorAll('.speed-btn').forEach((b) => b.classList.toggle('active', b === btn));
+  });
+});
+
+function syncLoopButton() {
+  const btn = $('#btn-loop');
+  btn.setAttribute('aria-pressed', String(loopOn));
+  $('#loop-state').textContent = loopOn ? '🔁 循环中' : '';
+}
+function toggleLoop() {
+  loopOn = !loopOn;
+  loopsLeft = loopBudget();
+  syncLoopButton();
+  if (loopOn && sentences.length) { seekToSentence(activeIndex); play(); }
+}
+$('#btn-loop').addEventListener('click', toggleLoop);
+$<HTMLSelectElement>('#loop-count').addEventListener('change', () => { loopsLeft = loopBudget(); });
+
+// Dictation check: normalised word overlap.
+function checkDictation() {
+  const s = sentences[activeIndex];
+  if (!s) return;
+  const norm = (x: string) => x.toLowerCase().replace(/[^a-z0-9' ]/g, '').split(/\s+/).filter(Boolean);
+  const target = norm(s.en);
+  const guess = norm($<HTMLInputElement>('#dictation-input').value);
+  const hits = target.filter((w) => guess.includes(w)).length;
+  const score = target.length ? hits / target.length : 0;
+  const result = $('#dictation-result');
+  if (score >= 0.9) {
+    result.textContent = `✅ 听对了！${Math.round(score * 100)}%`;
+    result.className = 'ok';
+    markCompleted(activeIndex);
+    progress.xp += 5;
+    saveProgress();
+    renderHud();
+  } else {
+    result.textContent = `再听一次：对了 ${Math.round(score * 100)}%，漏了 ${target.filter((w) => !guess.includes(w)).slice(0, 4).join(' / ')}…`;
+    result.className = 'bad';
+    streak = 0;
+    renderStreak();
+  }
+}
+$('#dictation-check').addEventListener('click', checkDictation);
+$<HTMLInputElement>('#dictation-input').addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') checkDictation();
+  e.stopPropagation();
+});
+
+// Panel
+$('#btn-episodes').addEventListener('click', () => $('#episode-panel').classList.toggle('open'));
+$('#btn-close-panel').addEventListener('click', () => $('#episode-panel').classList.remove('open'));
+$<HTMLInputElement>('#episode-search').addEventListener('input', renderEpisodeList);
+$<HTMLInputElement>('#filter-ready').addEventListener('change', renderEpisodeList);
+
+// Keyboard
+window.addEventListener('keydown', (e) => {
+  if ((e.target as HTMLElement).tagName === 'INPUT') return;
+  if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
+  else if (e.key === 'ArrowRight' && sentences.length) { seekToSentence(Math.min(sentences.length - 1, activeIndex + 1)); play(); }
+  else if (e.key === 'ArrowLeft' && sentences.length) { seekToSentence(Math.max(0, activeIndex - 1)); play(); }
+  else if (e.key.toLowerCase() === 'l') toggleLoop();
+  else if (e.key.toLowerCase() === 'r' && sentences.length) { seekToSentence(activeIndex); play(); }
+});
+
+// ---------- word lookup ----------
+const wordCache = new Map<string, { zh: string; phonetic: string; def: string }>(
+  JSON.parse(localStorage.getItem('bbc-easy-words') ?? '[]'),
+);
+let currentWord = '';
+
+async function lookupWord(raw: string) {
+  const word = raw.toLowerCase().replace(/[^a-z'-]/g, '');
+  if (!word) return;
+  currentWord = word;
+  const pop = $('#word-pop');
+  pop.hidden = false;
+  $('#word-title').textContent = word;
+  $('#word-zh').textContent = '查询中…';
+  $('#word-phonetic').textContent = '';
+  $('#word-def').textContent = '';
+  $('#word-save').textContent = progress.wordbook.includes(word) ? '⭐ 已在生词本' : '⭐ 加入生词本';
+
+  const cached = wordCache.get(word);
+  if (cached) { showWord(cached); return; }
+
+  const [zh, dict] = await Promise.allSettled([
+    fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(word)}&langpair=en|zh-CN`)
+      .then((r) => r.json())
+      .then((j) => (j?.responseData?.translatedText as string) ?? ''),
+    fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))),
+  ]);
+  const entry = dict.status === 'fulfilled' ? dict.value?.[0] : null;
+  const result = {
+    zh: zh.status === 'fulfilled' ? zh.value : '',
+    phonetic: entry?.phonetic ?? entry?.phonetics?.find((p: { text?: string }) => p.text)?.text ?? '',
+    def: entry?.meanings?.[0]
+      ? `${entry.meanings[0].partOfSpeech} · ${entry.meanings[0].definitions?.[0]?.definition ?? ''}`
+      : '',
+  };
+  if (!result.zh && !result.def) result.zh = '没查到，换个词形试试';
+  wordCache.set(word, result);
+  localStorage.setItem('bbc-easy-words', JSON.stringify([...wordCache].slice(-300)));
+  if (currentWord === word) showWord(result);
+}
+function showWord(r: { zh: string; phonetic: string; def: string }) {
+  $('#word-zh').textContent = r.zh;
+  $('#word-phonetic').textContent = r.phonetic;
+  $('#word-def').textContent = r.def;
+}
+$('#word-close').addEventListener('click', () => { $('#word-pop').hidden = true; });
+$('#word-speak').addEventListener('click', () => {
+  const u = new SpeechSynthesisUtterance(currentWord);
+  u.lang = 'en-GB';
+  speechSynthesis.speak(u);
+});
+$('#word-save').addEventListener('click', () => {
+  if (!currentWord) return;
+  if (!progress.wordbook.includes(currentWord)) {
+    progress.wordbook.push(currentWord);
+    saveProgress();
+    toast(`⭐ ${currentWord} 已加入生词本（共 ${progress.wordbook.length} 个）`);
+  }
+  $('#word-save').textContent = '⭐ 已在生词本';
+});
+
+// ---------- boot ----------
+renderHud();
+renderStreak();
+fetch('data/episodes.json')
+  .then((r) => r.json())
+  .then((catalogJson: { episodes: EpisodeMeta[] }) => {
+    catalog = catalogJson.episodes;
+    const start =
+      catalog.find((e) => e.id === progress.lastEpisode) ??
+      catalog.find((e) => e.status === 'ready') ??
+      catalog[0];
+    renderEpisodeList();
+    if (start) void loadEpisode(start);
+  })
+  .catch(() => toast('剧集目录加载失败'));

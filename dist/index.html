@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>BBC Learning Easy English · 听力冒险</title>
+    <meta name="description" content="BBC Learning Easy English 双语精听：逐句循环、单词翻译、听写模式，Three.js + WebGPU 游戏化场景。音频直链 BBC，不下载不转存。" />
+    <link rel="icon" href="https://ichef.bbci.co.uk/images/ic/128x128/p0hsrvhm.jpg" />
+    <script type="module" crossorigin src="./assets/index-Csvuzw7q.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CLVBQAio.css">
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <div id="vignette"></div>
+
+    <header id="hud">
+      <div class="brand">
+        <img src="https://ichef.bbci.co.uk/images/ic/128x128/p0hsrvhm.jpg" alt="BBC Learning Easy English" />
+        <div>
+          <h1>听力冒险</h1>
+          <p>BBC Learning Easy English</p>
+        </div>
+      </div>
+      <div class="hud-stats">
+        <div class="stat"><span class="stat-label">等级</span><strong id="hud-level">Lv.1</strong></div>
+        <div class="stat xp">
+          <span class="stat-label">经验 <span id="hud-xp">0 XP</span></span>
+          <div class="xp-bar"><div id="xp-fill"></div></div>
+        </div>
+        <div class="stat"><span class="stat-label">连对</span><strong id="hud-streak">0</strong></div>
+        <div class="stat"><span class="stat-label">渲染</span><strong id="hud-backend">…</strong></div>
+      </div>
+      <button id="btn-episodes" class="hud-btn" type="button">☰ 选集</button>
+    </header>
+
+    <aside id="episode-panel">
+      <div class="panel-head">
+        <h2>任务地图 · 全部剧集</h2>
+        <button id="btn-close-panel" type="button" aria-label="关闭">✕</button>
+      </div>
+      <input id="episode-search" type="search" placeholder="搜索剧集，如 tea / shopping…" />
+      <label class="filter-row">
+        <input id="filter-ready" type="checkbox" /> 只看已生成双语精听
+        <span id="episode-count"></span>
+      </label>
+      <div id="episode-list"></div>
+      <p class="panel-foot">
+        音频直链 BBC CDN 播放，本站不下载、不转存 MP3。<br />
+        每周自动抓取 BBC RSS 更新目录。
+      </p>
+    </aside>
+
+    <main id="stage">
+      <section id="episode-card" class="glass">
+        <div class="ep-meta">
+          <span id="ep-date"></span>
+          <span id="ep-status" class="badge"></span>
+          <a id="ep-bbc-link" target="_blank" rel="noopener">BBC 原页 ↗</a>
+          <a id="ep-learn-link" target="_blank" rel="noopener">官方 transcript ↗</a>
+        </div>
+        <h2 id="ep-title">加载中…</h2>
+        <p id="ep-desc"></p>
+        <div id="vocab-row"></div>
+      </section>
+
+      <section id="sentence-card" class="glass">
+        <div class="sentence-head">
+          <span id="sentence-speaker"></span>
+          <span id="sentence-index"></span>
+          <span id="loop-state"></span>
+        </div>
+        <p id="sentence-en"></p>
+        <p id="sentence-zh"></p>
+        <div id="dictation" hidden>
+          <input id="dictation-input" type="text" placeholder="听写这一句，输入你听到的英文…" autocomplete="off" />
+          <button id="dictation-check" type="button">检查</button>
+          <span id="dictation-result"></span>
+        </div>
+        <p class="hint">点任意单词查翻译 · 空格播放/暂停 · ←/→ 上/下一句 · L 循环本句 · R 重播本句</p>
+      </section>
+
+      <section id="controls" class="glass">
+        <div class="transport">
+          <button id="btn-prev" type="button" title="上一句">⏮</button>
+          <button id="btn-play" type="button" title="播放/暂停">▶</button>
+          <button id="btn-next" type="button" title="下一句">⏭</button>
+          <span id="time-label">0:00 / 0:00</span>
+        </div>
+        <input id="seek" type="range" min="0" max="1000" value="0" />
+        <div class="control-groups">
+          <div class="group" role="group" aria-label="模式">
+            <button data-mode="listen" class="mode-btn active" type="button">精听</button>
+            <button data-mode="dictation" class="mode-btn" type="button">听写</button>
+            <button data-mode="blind" class="mode-btn" type="button">盲听</button>
+          </div>
+          <div class="group" role="group" aria-label="字幕">
+            <button data-subs="both" class="subs-btn active" type="button">双语</button>
+            <button data-subs="en" class="subs-btn" type="button">英文</button>
+            <button data-subs="zh" class="subs-btn" type="button">中文</button>
+            <button data-subs="none" class="subs-btn" type="button">无字幕</button>
+          </div>
+          <div class="group" role="group" aria-label="速度">
+            <button data-speed="0.75" class="speed-btn" type="button">0.75×</button>
+            <button data-speed="1" class="speed-btn active" type="button">1×</button>
+            <button data-speed="1.25" class="speed-btn" type="button">1.25×</button>
+          </div>
+          <div class="group">
+            <button id="btn-loop" type="button" aria-pressed="false">🔁 循环本句</button>
+            <select id="loop-count" title="循环次数">
+              <option value="0">∞ 次</option>
+              <option value="3">3 次</option>
+              <option value="5">5 次</option>
+              <option value="10">10 次</option>
+            </select>
+            <label class="pause-toggle"><input id="pause-between" type="checkbox" /> 句间停顿</label>
+          </div>
+        </div>
+      </section>
+
+      <section id="transcript-card" class="glass">
+        <div class="transcript-head">
+          <h3>逐句对照</h3>
+          <span id="progress-label"></span>
+        </div>
+        <div id="transcript"></div>
+      </section>
+    </main>
+
+    <div id="word-pop" class="glass" hidden>
+      <button id="word-close" type="button" aria-label="关闭">✕</button>
+      <h3 id="word-title"></h3>
+      <p id="word-phonetic"></p>
+      <p id="word-zh"></p>
+      <p id="word-def"></p>
+      <div class="word-actions">
+        <button id="word-speak" type="button">🔊 发音</button>
+        <button id="word-save" type="button">⭐ 加入生词本</button>
+      </div>
+    </div>
+
+    <div id="toast" hidden></div>
+    <audio id="audio" crossorigin="anonymous" preload="metadata"></audio>
+  </body>
+</html>

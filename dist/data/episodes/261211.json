@@ -1,0 +1,736 @@
+{
+  "id": "261211",
+  "pid": "p0psqbxy",
+  "title": "Talking about organising",
+  "date": "2026-12-11",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261211_REE_organising_download.mp3",
+  "bbcUrl": "https://www.bbc.co.uk/programmes/p0psqbxy",
+  "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261211",
+  "worksheet": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261211_REE_organising_worksheet.pdf",
+  "transcriptPdf": "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261211_REE_organising_transcript.pdf",
+  "vocab": [
+    {
+      "term": "a mess",
+      "definition": "a disorganised space",
+      "zh": "乱糟糟的一团"
+    },
+    {
+      "term": "messy",
+      "definition": "untidy or disorganised",
+      "zh": "凌乱的"
+    },
+    {
+      "term": "put away",
+      "definition": "store somewhere",
+      "zh": "收起来、放回原处"
+    },
+    {
+      "term": "put on",
+      "definition": "place on top of a surface, such as a shelf",
+      "zh": "放在……上面"
+    },
+    {
+      "term": "put in",
+      "definition": "place inside something, such as a box or drawer",
+      "zh": "放进……里面"
+    },
+    {
+      "term": "hoard",
+      "definition": "keep things even though you don't need them anymore",
+      "zh": "囤积"
+    },
+    {
+      "term": "clear out",
+      "definition": "go through your possessions and get rid of items you do not need anymore",
+      "zh": "清理、清掉"
+    },
+    {
+      "term": "a clear-out",
+      "definition": "an effort to get rid of possessions you don't need anymore",
+      "zh": "一次大清理"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hi Becca.",
+      "zh": "嗨，Becca。",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you feeling?",
+      "zh": "你感觉怎么样？",
+      "start": 0.66,
+      "end": 1.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "Ooh, I'm feeling alright, Georgie, but I had a little bit of a stressful morning.",
+      "zh": "哦，我感觉还不错，Georgie，不过我上午有点压力大。",
+      "start": 1.82,
+      "end": 6.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no!",
+      "zh": "哦，不！",
+      "start": 6.68,
+      "end": 6.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "Because when I got to work, I realised that I didn't have my work pass on me.",
+      "zh": "因为我到公司时，发现自己没带工牌。",
+      "start": 7.4,
+      "end": 11.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, my work pass... you need to get into the building.",
+      "zh": "就是我的工牌……你需要它才能进大楼。",
+      "start": 12.78,
+      "end": 15.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oh no!",
+      "zh": "哦，不！",
+      "start": 15.5,
+      "end": 15.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "And, yeah, I think I might have left it in a different jacket.",
+      "zh": "嗯，我想我可能把它落在另一件夹克里了。",
+      "start": 16.24,
+      "end": 20.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Becca, are you a disorganised person?",
+      "zh": "Becca，你是个没条理的人吗？",
+      "start": 21.54,
+      "end": 23.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm a little bit disorganised, Georgie.",
+      "zh": "我有点没条理，Georgie。",
+      "start": 24.14,
+      "end": 26.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, Becca, in this episode of Real Easy English, we're talking about organising.",
+      "zh": "好吧，Becca，在这一期《Real Easy English》里，我们聊聊整理收纳。",
+      "start": 26.36,
+      "end": 31.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, but before we get into that, we need to remind our viewers and listeners that they can get a free worksheet and a transcript for this episode over on our website, bbclearningenglish.com",
+      "zh": "是的，不过在开始之前，我们要提醒观众和听众，可以在我们的网站 bbclearningenglish.com 上拿到本期的免费练习册和文字稿。",
+      "start": 32.58,
+      "end": 43.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK Becca.",
+      "zh": "好的，Becca。",
+      "start": 50.86,
+      "end": 51.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, it seems like you're not a very organised person, maybe?",
+      "zh": "所以，看起来你好像不是一个很有条理的人？",
+      "start": 51.26,
+      "end": 54.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But what about your living space?",
+      "zh": "那你的生活空间呢？",
+      "start": 55.16,
+      "end": 57.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you keep that well organised?",
+      "zh": "你把生活空间整理得很好吗？",
+      "start": 57.68,
+      "end": 58.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "I try to.",
+      "zh": "我尽量整理。",
+      "start": 58.8,
+      "end": 60.64
+    },
+    {
+      "speaker": "Becca",
+      "en": "I think that if you have a tidy living space, then you can very easily have the things that you need around you and you can see what you need.",
+      "zh": "我觉得，如果你的生活空间整洁，你就能很容易地把需要的东西放在身边，也能看清自己需要什么。",
+      "start": 61.0,
+      "end": 70.78
+    },
+    {
+      "speaker": "Becca",
+      "en": "But I sometimes forget to put things away where they should be – to put them away, like in the drawer, or to put them in a place that they need to be.",
+      "zh": "但我有时会忘记把东西放回它们该在的地方——把它们收起来，比如放进抽屉，或者放到它们应该在的位置。",
+      "start": 73.0,
+      "end": 84.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that's why I forget things.",
+      "zh": "这就是我忘东西的原因。",
+      "start": 85.2,
+      "end": 86.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 86.76,
+      "end": 87.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Do you find that you feel better if you have an organised space?",
+      "zh": "你觉得生活空间有条理时，心情会更好吗？",
+      "start": 87.5,
+      "end": 92.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do.",
+      "zh": "会的。",
+      "start": 93.87,
+      "end": 94.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do, but I don't always have an organised space.",
+      "zh": "会的，但我的空间并不总是有条理。",
+      "start": 95.1,
+      "end": 98.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "I usually leave it until the end of the week to, kind of, organise things again.",
+      "zh": "我通常拖到周末才重新整理东西。",
+      "start": 98.38,
+      "end": 104.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 104.42,
+      "end": 105.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "It gets messy in the week and then I'll try my best.",
+      "zh": "一周里它会变乱，然后我再尽力收拾。",
+      "start": 105.3,
+      "end": 109.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "Georgie, what do you find to be the most difficult things to organise?",
+      "zh": "Georgie，你觉得什么东西最难整理？",
+      "start": 110.06,
+      "end": 114.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The first thing that comes to mind is those plastic food containers – you know, what you put your food leftovers in.",
+      "zh": "我首先想到的是那些塑料食品盒——就是你装剩菜的那种。",
+      "start": 114.6,
+      "end": 124.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm just imagining my cupboard right now, full of those plastic boxes that have different shaped lids.",
+      "zh": "我现在正想象着我的橱柜，里面塞满了盖子形状各不相同的塑料盒。",
+      "start": 125.3,
+      "end": 133.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They're really difficult to store and put into piles.",
+      "zh": "它们真的很难收纳和叠放。",
+      "start": 133.66,
+      "end": 137.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And every time you open that cupboard, you don't know whether everything's going to just come at you.",
+      "zh": "而且每次打开那个橱柜，你都不知道里面的东西会不会全朝你扑过来。",
+      "start": 137.04,
+      "end": 142.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 142.72,
+      "end": 143.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 142.72,
+      "end": 143.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "That happens in my kitchen as well.",
+      "zh": "我家厨房也这样。",
+      "start": 143.44,
+      "end": 145.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "As soon as I open that cupboard, they all just fall out.",
+      "zh": "我一打开橱柜，它们就全掉出来了。",
+      "start": 146.08,
+      "end": 148.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 148.68,
+      "end": 148.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And other things that are difficult to organise are things that don't fit in a specific category.",
+      "zh": "还有其他难整理的东西，就是那些不属于某个具体类别的东西。",
+      "start": 148.8,
+      "end": 154.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, for example, I have a place for my T-shirts, I have a place for my shoes.",
+      "zh": "比如，我有放 T 恤的地方，也有放鞋的地方。",
+      "start": 154.66,
+      "end": 159.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But things like, you know, random things I've collected, or paperclips, or creams – things like that.",
+      "zh": "但像我收集的各种零碎东西、回形针、护手霜之类的东西……",
+      "start": 159.78,
+      "end": 167.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And they... in my room, they don't have a place, so they just end up being on my desk or on random surfaces.",
+      "zh": "它们在我的房间里没有固定的位置，所以最后就堆在我的桌子上，或者各种随机的台面上。",
+      "start": 168.04,
+      "end": 174.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I don't like it.",
+      "zh": "我不喜欢这样。",
+      "start": 174.9,
+      "end": 176.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It looks messy.",
+      "zh": "看起来很乱。",
+      "start": 176.62,
+      "end": 177.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yeah, I find that similar with some of the things that I carry with me in my backpack.",
+      "zh": "对，我背包里带的一些东西也有类似的问题。",
+      "start": 177.62,
+      "end": 183.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, like, you know, hand creams like you mentioned, or lip balm.",
+      "zh": "比如你提到的护手霜，或者润唇膏。",
+      "start": 183.66,
+      "end": 188.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'll just have those randomly all over the place, because where do I put them?",
+      "zh": "它们就随机散落在各个地方，因为我该把它们放哪儿呢？",
+      "start": 188.52,
+      "end": 193.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Becca, do you think it's important to be organised?",
+      "zh": "Becca，你觉得有条理重要吗？",
+      "start": 193.94,
+      "end": 195.78
+    },
+    {
+      "speaker": "Becca",
+      "en": "I think so, yes.",
+      "zh": "我觉得重要，是的。",
+      "start": 196.76,
+      "end": 199.52
+    },
+    {
+      "speaker": "Becca",
+      "en": "It depends on the room and your living situation.",
+      "zh": "这取决于房间和你的居住情况。",
+      "start": 199.52,
+      "end": 203.0
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I don't want to be disorganised in the kitchen, for example, because lots of people are sharing that space.",
+      "zh": "比如在厨房，我不想没条理，因为很多人共用那个空间。",
+      "start": 203.64,
+      "end": 212.52
+    },
+    {
+      "speaker": "Becca",
+      "en": "But in my own space, in my own room...",
+      "zh": "但在我自己的空间、我自己的房间里……",
+      "start": 213.12,
+      "end": 215.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 216.18,
+      "end": 216.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "I'm a bit disorganised.",
+      "zh": "我有点没条理。",
+      "start": 216.4,
+      "end": 216.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do hoard things sometimes.",
+      "zh": "我有时确实会囤东西。",
+      "start": 218.64,
+      "end": 221.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, to hoard is to keep things for a long time, usually things that you don't really need.",
+      "zh": "囤东西就是把东西留很久，通常是那些你并不真正需要的东西。",
+      "start": 221.86,
+      "end": 228.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 228.82,
+      "end": 230.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "But it's nice to have them!",
+      "zh": "但留着它们感觉挺好的！",
+      "start": 230.02,
+      "end": 231.28
+    },
+    {
+      "speaker": "Becca",
+      "en": "Georgie, do you think some people take organising too far?",
+      "zh": "Georgie，你觉得有些人整理得太过头了吗？",
+      "start": 231.68,
+      "end": 236.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm not sure.",
+      "zh": "我不确定。",
+      "start": 237.78,
+      "end": 239.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Becca, what do you think about it?",
+      "zh": "Becca，你怎么看？",
+      "start": 239.62,
+      "end": 240.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do think some people take it a bit too far.",
+      "zh": "我确实觉得有些人有点过头了。",
+      "start": 241.02,
+      "end": 244.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "Like, when you walk into someone's home and they don't really have anything around, and it maybe is a bit too clean and too organised.",
+      "zh": "比如你走进某人的家，里面几乎什么东西都没有，可能太干净、太整齐了。",
+      "start": 244.68,
+      "end": 252.34
+    },
+    {
+      "speaker": "Becca",
+      "en": "It doesn't feel very homely or lived in.",
+      "zh": "感觉不像个家，也没有生活气息。",
+      "start": 253.28,
+      "end": 255.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "I personally love having a big clear-out once a year, usually in January, the beginning of a new year.",
+      "zh": "我个人很喜欢每年大清理一次，通常在 1 月，新年开始的时候。",
+      "start": 256.24,
+      "end": 265.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, a clear-out is when you go through all of your things and you throw all of the things that you just don't need.",
+      "zh": "大清理就是把你所有的东西过一遍，扔掉那些你不需要的。",
+      "start": 265.4,
+      "end": 271.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, I'll hoard everything for a year, and then I'll do a big clear-out.",
+      "zh": "所以我会囤一整年东西，然后来一次大清理。",
+      "start": 271.5,
+      "end": 275.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah.",
+      "zh": "嗯。",
+      "start": 275.26,
+      "end": 276.5
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that's probably the limits of my, like, my organisation skills, I guess.",
+      "zh": "这大概就是我的整理能力极限了，我猜。",
+      "start": 276.5,
+      "end": 284.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I absolutely love having a clear-out.",
+      "zh": "对，我特别喜欢大清理。",
+      "start": 284.28,
+      "end": 286.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I feel like it does great things for my brain.",
+      "zh": "我觉得它对我的大脑很有好处。",
+      "start": 287.12,
+      "end": 289.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You feel lighter.",
+      "zh": "你会感觉更轻松。",
+      "start": 290.36,
+      "end": 290.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You just feel better.",
+      "zh": "你就是会感觉更好。",
+      "start": 291.74,
+      "end": 292.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They do say tidy space, tidy mind.",
+      "zh": "人们常说：空间整洁，头脑清醒。",
+      "start": 293.34,
+      "end": 295.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you heard that?",
+      "zh": "你听过这句话吗？",
+      "start": 296.2,
+      "end": 296.7
+    },
+    {
+      "speaker": "Becca",
+      "en": "I have heard of that before, yeah.",
+      "zh": "我以前听过，对。",
+      "start": 297.14,
+      "end": 299.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have people said it to you?",
+      "zh": "有人对你说过吗？",
+      "start": 299.62,
+      "end": 300.56
+    },
+    {
+      "speaker": "Becca",
+      "en": "They've said it to me often.",
+      "zh": "他们经常对我说。",
+      "start": 300.74,
+      "end": 301.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "Usually my mum, talking about my very disorganised bedroom!",
+      "zh": "通常是我妈妈，说我那间非常没条理的卧室时！",
+      "start": 301.96,
+      "end": 306.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "But, yeah, tidy space, tidy mind.",
+      "zh": "不过，嗯，空间整洁，头脑清醒。",
+      "start": 307.08,
+      "end": 309.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK.",
+      "zh": "好的。",
+      "start": 315.05,
+      "end": 315.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Becca, it's time to recap the vocabulary we heard in this conversation, starting with a mess.",
+      "zh": "Becca，现在我们来回顾一下这段对话里听到的词汇，先从 a mess（乱糟糟）开始。",
+      "start": 315.79,
+      "end": 321.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We can call a disorganised space a mess.",
+      "zh": "我们可以把一个没条理的空间叫作 a mess。",
+      "start": 321.79,
+      "end": 324.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And messy is the adjective to describe the disorganised space.",
+      "zh": "messy 是形容词，用来形容没条理的空间。",
+      "start": 325.23,
+      "end": 327.97
+    },
+    {
+      "speaker": "Becca",
+      "en": "We also had put something away and that's if you store it somewhere.",
+      "zh": "我们还学了 put something away，就是把东西收存到某个地方。",
+      "start": 329.31,
+      "end": 333.65
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can put things on a surface, like on shelves, or you can put them in a place, like in a box or a drawer, or in a room.",
+      "zh": "你可以把东西放在台面上，比如架子上；也可以把它们放进某个地方，比如盒子、抽屉或房间里。",
+      "start": 334.25,
+      "end": 342.55
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we talked about plastic containers and how we put them in a cupboard in our kitchen, but they often fall out.",
+      "zh": "我们还聊了塑料盒，以及我们把它们放进厨房橱柜，但它们经常掉出来。",
+      "start": 343.19,
+      "end": 350.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We also heard hoard.",
+      "zh": "我们还听到了 hoard（囤积）。",
+      "start": 351.03,
+      "end": 351.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you hoard things, then you keep things that you might not need anymore.",
+      "zh": "如果你囤积东西，就是留着那些你可能不再需要的东西。",
+      "start": 352.43,
+      "end": 356.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You don't like to throw things away.",
+      "zh": "你不喜欢扔东西。",
+      "start": 356.55,
+      "end": 357.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Becca, you said that you hoard things, don't you?",
+      "zh": "Becca，你说过你会囤东西，对吧？",
+      "start": 358.59,
+      "end": 360.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "I do, yes, but I will, once a year, clear them out.",
+      "zh": "是的，不过我每年会清理一次。",
+      "start": 361.19,
+      "end": 365.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, when you clear things out, you throw those things away that you don't really need anymore.",
+      "zh": "清理东西的时候，你会扔掉那些不再真正需要的东西。",
+      "start": 365.55,
+      "end": 370.81
+    },
+    {
+      "speaker": "Becca",
+      "en": "It can also be a noun, so you can have a clear-out when you want to get rid of things.",
+      "zh": "它也可以作名词，所以你可以来一次 clear-out（大清理），当你想摆脱一些东西的时候。",
+      "start": 371.35,
+      "end": 376.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That is it for this episode of Real Easy English, but don't forget to go to our website, bbclearningenglish.com, to find a free worksheet to test what you've learned.",
+      "zh": "这一期《Real Easy English》就到这里，别忘了去我们的网站 bbclearningenglish.com，找一份免费练习册，测试一下你学到了什么。",
+      "start": 377.31,
+      "end": 387.63
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll be back next week with another conversation in Real Easy English.",
+      "zh": "下周我们会带着另一段《Real Easy English》对话回来。",
+      "start": 388.01,
+      "end": 392.21
+    },
+    {
+      "speaker": "Becca",
+      "en": "But for now, it's goodbye.",
+      "zh": "不过现在，要说再见了。",
+      "start": 392.91,
+      "end": 393.87
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 394.37,
+      "end": 394.51
+    }
+  ],
+  "duration": 400.51
+}

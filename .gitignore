@@ -1,0 +1,6 @@
+node_modules/
+.venv/
+*.mp3
+.DS_Store
+# dist/ is committed on purpose: the repo carries both source and build output.
+.shots/

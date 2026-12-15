@@ -1,0 +1,75 @@
+# BBC Learning Easy English · 听力冒险
+
+把 BBC Learning Easy English 的全部播客做成一个游戏化双语精听网站：
+Three.js + WebGPU 的 3D 任务星图（不支持 WebGPU 时自动回退 WebGL2），
+逐句双语对照、单句循环、听写、盲听、点词翻译、XP/等级进度。
+
+**在线地址**：https://ooking.github.io/bbc-learning-easy-english/
+
+## 数据来源与版权
+
+- 剧集目录来自 BBC 官方播客 RSS：
+  `https://podcasts.files.bbci.co.uk/p0hsrwv5.rss`
+  （即 https://www.bbc.co.uk/programmes/p0hsrwv5/episodes/downloads 的数据源）
+- **MP3 不下载、不转存、不进仓库**，播放时直链 BBC CDN
+  （`downloads.bbc.co.uk` / `open.live.bbc.co.uk`，均带 CORS，可做音频可视化）。
+- 已生成精听的剧集，英文稿来自 BBC Learning English 官方 transcript 页，
+  中文翻译为本站自译，页面内保留 BBC 原页与官方 transcript 链接。
+  音频与英文稿版权归 BBC 所有；本站为个人学习用途，非商业。
+  如 BBC 要求下架，请联系仓库维护者，将立即移除对应内容。
+
+## 当前状态
+
+- 目录：全部 132 集（2024-04 至今），均可直链播放。
+- 双语精听（逐句翻译 + Whisper 时间轴对齐）：先做 1 集测试
+  ——2026-12-11《Talking about organising》，97 句。
+- 其余剧集在选集面板里标「可播放 · 待生成」，生成管线见下。
+
+## 功能
+
+- 🎮 3D 场景：每句一个发光节点组成的螺旋星图，相机跟随当前句；
+  中央核心随音频电平脉动；完成句子节点变金色。
+  光影：半球光 + 带阴影的主光 + 青/品红轮廓点光 + ACES 色调映射 + 指数雾。
+- 🔁 单句循环（∞/3/5/10 次）、句间停顿、0.75×/1×/1.25× 变速。
+- 📝 精听 / 听写（自动判分）/ 盲听三种模式；双语/英文/中文/无字幕切换。
+- 🔤 点任意单词查中文翻译 + 音标 + 英文释义（MyMemory + dictionaryapi.dev），
+  可发音、加入生词本（localStorage）。
+- 🏆 XP、等级、连对、每集完成进度，全部存 localStorage。
+- ⌨️ 空格播放/暂停，←/→ 上/下一句，L 循环本句，R 重播本句。
+
+## 定期更新
+
+GitHub Actions 每周六 02:00 UTC（北京时间周六 10:00，BBC 周五更新后）
+自动运行 `scripts/fetch-episodes.mjs` 抓取 RSS 更新目录，有变化则提交并重新部署。
+push 到 main 也会自动构建部署到 GitHub Pages。
+
+## 生成新一集的双语精听
+
+```bash
+# 1. 抓官方 transcript，生成骨架（句子 + 生词 + 直链 MP3）
+node scripts/fetch-episodes.mjs --only=261204
+
+# 2. Whisper 对齐时间轴（MP3 只在本地临时读取，不提交）
+python3 -m venv .venv && .venv/bin/pip install faster-whisper numpy
+.venv/bin/python scripts/align.py public/data/episodes/261204.json --download
+
+# 3. 给每句补 zh 中文翻译、生词补 zh，把 status 改为 "ready"
+# 4. 刷新目录状态并构建
+node scripts/fetch-episodes.mjs
+npm run build
+```
+
+批量抓全部 transcript 骨架：`npm run fetch:transcripts`
+（118 集有官方 transcript 页；其余 14 集只有 RSS 音频。）
+
+## 开发
+
+```bash
+npm install
+npm run dev      # 本地开发
+npm run build    # 构建到 dist/（构建产物也提交进仓库）
+npm run fetch    # 更新剧集目录
+```
+
+技术栈：Vite + TypeScript + Three.js（WebGPURenderer，WebGL2 自动回退）。
+无后端，纯静态，部署在 GitHub Pages。
