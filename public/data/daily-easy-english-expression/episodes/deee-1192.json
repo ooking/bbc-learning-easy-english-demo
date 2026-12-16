@@ -1,0 +1,594 @@
+{
+  "id": "deee-1192",
+  "pid": "1192",
+  "title": "1192 — Grinds My Gears!",
+  "date": "2026-12-03",
+  "status": "ready",
+  "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1192.mp3?dest-id=197908",
+  "pageUrl": "https://dailyeasyenglish.libsyn.com/1192-grinds-my-gears-daily-easy-english-expression",
+  "vocab": [
+    {
+      "term": "grind my gears",
+      "definition": "to really irritate or annoy me (informal, humorous)",
+      "zh": "让我恼火；惹我烦"
+    },
+    {
+      "term": "annoying",
+      "definition": "making you feel a little angry or impatient",
+      "zh": "恼人的；烦人的"
+    },
+    {
+      "term": "have had enough",
+      "definition": "to be unable to accept something any longer",
+      "zh": "受够了"
+    },
+    {
+      "term": "running late",
+      "definition": "arriving later than planned",
+      "zh": "要迟到了"
+    },
+    {
+      "term": "mechanic",
+      "definition": "a person who repairs cars and machines",
+      "zh": "修车工；机械师"
+    },
+    {
+      "term": "get on your nerves",
+      "definition": "to annoy or irritate you",
+      "zh": "让你心烦；惹你讨厌"
+    },
+    {
+      "term": "gear",
+      "definition": "a mechanical part with teeth that turns in a machine",
+      "zh": "齿轮"
+    },
+    {
+      "term": "figuratively",
+      "definition": "not in the literal, physical sense",
+      "zh": "比喻地；非字面地"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Coach Shane",
+      "en": "Hello, everybody. My name is Coach Shane and welcome to Easy English Expressions.",
+      "zh": "大家好。我是 Coach Shane，欢迎来到 Easy English Expressions。",
+      "start": 4.24,
+      "end": 10.8
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Come on, let's master English.",
+      "zh": "来吧，让我们一起精通英语。",
+      "start": 11.34,
+      "end": 13.72
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Hey, everybody. Welcome back to e-cubed, Daily Easy English Expression.",
+      "zh": "嘿，大家好。欢迎回到 e-cubed，Daily Easy English Expression。",
+      "start": 15.6,
+      "end": 20.66
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I'm your coach, Coach Shane.",
+      "zh": "我是你们的教练，Coach Shane。",
+      "start": 21.2,
+      "end": 22.92
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Today's expression is grinds my gears.",
+      "zh": "今天的表达是 grinds my gears（让我恼火）。",
+      "start": 23.72,
+      "end": 27.38
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Grinds my gears.",
+      "zh": "grinds my gears。",
+      "start": 28.26,
+      "end": 29.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That sounds like something you might say about a car.",
+      "zh": "这听起来像是你会用来形容汽车的话。",
+      "start": 30.82,
+      "end": 33.14
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But our dialogue is about a person.",
+      "zh": "但我们的对话讲的是一个人。",
+      "start": 33.14,
+      "end": 36.28
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Someone keeps doing the same annoying thing, and one friend has had enough.",
+      "zh": "有人一直做同一件恼人的事，一位朋友已经受够了。",
+      "start": 37.12,
+      "end": 43.04
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "What does the expression mean?",
+      "zh": "这个表达是什么意思？",
+      "start": 43.86,
+      "end": 45.24
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Listen first, I'll explain after the dialogue.",
+      "zh": "先听对话，之后我再解释。",
+      "start": 45.76,
+      "end": 48.58
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "By the way, the complete script, every word, is in our Let's Master English community at skool.com/lme, all lowercase.",
+      "zh": "顺便说一下，完整脚本、每一个字，都在我们的 Let's Master English 社区，网址 skool.com/lme，全部小写。",
+      "start": 49.5,
+      "end": 59.12
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "All right, listen carefully.",
+      "zh": "好，仔细听。",
+      "start": 59.68,
+      "end": 61.1
+    },
+    {
+      "speaker": "Man",
+      "en": "Where's Tommy? We told him six o'clock.",
+      "zh": "Tommy 在哪儿？我们跟他说六点。",
+      "start": 62.54,
+      "end": 65.48
+    },
+    {
+      "speaker": "Friend",
+      "en": "He texted. He's running a little late.",
+      "zh": "他发短信了。他要晚一点到。",
+      "start": 66.14,
+      "end": 68.36
+    },
+    {
+      "speaker": "Man",
+      "en": "Again? This is the third time this week.",
+      "zh": "又迟到？这周第三次了。",
+      "start": 68.88,
+      "end": 72.14
+    },
+    {
+      "speaker": "Friend",
+      "en": "Well, technically, Monday he was only forty minutes late.",
+      "zh": "嗯，严格来说，星期一他只迟到了四十分钟。",
+      "start": 73.04,
+      "end": 76.88
+    },
+    {
+      "speaker": "Man",
+      "en": "That's exactly what grinds my gears!",
+      "zh": "这正是让我恼火的地方！",
+      "start": 77.26,
+      "end": 80.06
+    },
+    {
+      "speaker": "Friend",
+      "en": "Oh, your car? I know a good mechanic.",
+      "zh": "哦，你的车？我认识一个很好的修车工。",
+      "start": 80.88,
+      "end": 83.2
+    },
+    {
+      "speaker": "Man",
+      "en": "No. Tommy. Tommy grinds my gears.",
+      "zh": "不。是 Tommy。Tommy 让我恼火。",
+      "start": 83.84,
+      "end": 87.54
+    },
+    {
+      "speaker": "Friend",
+      "en": "Maybe we should get him a mechanic.",
+      "zh": "也许我们应该给他找个修车工。",
+      "start": 88.32,
+      "end": 90.04
+    },
+    {
+      "speaker": "Man",
+      "en": "I think what he needs is a clock.",
+      "zh": "我觉得他需要的是一个时钟。",
+      "start": 90.04,
+      "end": 93.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "A mechanic for Tommy? Not a bad idea.",
+      "zh": "给 Tommy 找个修车工？主意不错。",
+      "start": 97.06,
+      "end": 101.0
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Okay, today's expression is grinds my gears.",
+      "zh": "好，今天的表达是 grinds my gears。",
+      "start": 102.1,
+      "end": 105.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "If something grinds your gears, it really irritates you.",
+      "zh": "如果某件事 grinds your gears，它真的让你恼火。",
+      "start": 106.86,
+      "end": 110.88
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It annoys you. It gets on your nerves.",
+      "zh": "它惹你烦。它让你心烦。",
+      "start": 111.1,
+      "end": 113.68
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In our dialogue, Tommy is late again and his friend is frustrated.",
+      "zh": "在对话里，Tommy 又迟到了，他朋友很沮丧。",
+      "start": 114.38,
+      "end": 119.38
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "He says, that's exactly what grinds my gears.",
+      "zh": "他说：这正是让我恼火的地方。",
+      "start": 119.38,
+      "end": 123.36
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "He means that behavior really annoys me.",
+      "zh": "他的意思是那种行为真的让我恼火。",
+      "start": 124.16,
+      "end": 127.66
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Not that something is wrong with his car.",
+      "zh": "不是他的车出了问题。",
+      "start": 127.9,
+      "end": 130.06
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now a gear is a mechanical part.",
+      "zh": "齿轮是一种机械零件。",
+      "start": 131.06,
+      "end": 133.62
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "When gears grind, the sound is unpleasant.",
+      "zh": "齿轮摩擦时，声音很难听。",
+      "start": 134.02,
+      "end": 137.34
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That gives us a great picture of irritation.",
+      "zh": "这给了我们一个很好的恼火画面。",
+      "start": 137.96,
+      "end": 140.6
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But we're using the phrase figuratively.",
+      "zh": "但我们是在比喻地使用这个短语。",
+      "start": 141.3,
+      "end": 143.88
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Here's another example.",
+      "zh": "再举一个例子。",
+      "start": 144.62,
+      "end": 145.66
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It really grinds my gears when people talk loudly during a movie.",
+      "zh": "看电影时有人大声说话，真的让我恼火。",
+      "start": 145.66,
+      "end": 150.72
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Or, you know what grinds my gears? When someone leaves the last drop of coffee in the pot.",
+      "zh": "或者，你知道什么让我恼火吗？有人把咖啡壶里最后一滴咖啡留着不倒。",
+      "start": 151.42,
+      "end": 157.42
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "One important point.",
+      "zh": "一个重要的点。",
+      "start": 158.42,
+      "end": 159.64
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "This expression is informal and a bit dramatic or humorous.",
+      "zh": "这个表达是非正式的，有点夸张或幽默。",
+      "start": 160.04,
+      "end": 164.4
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It fits conversations with friends, but it might sound too strong in a polite meeting.",
+      "zh": "它适合和朋友聊天，但在礼貌的会议上可能显得太强烈。",
+      "start": 164.96,
+      "end": 170.44
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "At work, you might say, that's frustrating, or that bothers me.",
+      "zh": "在工作中，你可以说 that's frustrating（这让人沮丧），或 that bothers me（这让我困扰）。",
+      "start": 170.44,
+      "end": 176.08
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And remember the grammar.",
+      "zh": "记住语法。",
+      "start": 176.64,
+      "end": 177.7
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It grinds my gears. That grinds his gears.",
+      "zh": "It grinds my gears。That grinds his gears。",
+      "start": 178.34,
+      "end": 182.08
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You know what really grinds her gears?",
+      "zh": "You know what really grinds her gears?（你知道什么真的让她恼火吗？）",
+      "start": 182.64,
+      "end": 184.82
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "We change my, his, her, or your to match the person.",
+      "zh": "我们根据人称换用 my、his、her 或 your。",
+      "start": 185.5,
+      "end": 190.0
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now think of one everyday habit that annoys you.",
+      "zh": "现在想一个让你恼火的日常习惯。",
+      "start": 190.98,
+      "end": 194.4
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It can be funny. It can be small.",
+      "zh": "它可以很有趣。也可以很小。",
+      "start": 194.64,
+      "end": 196.6
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's your practice sentence.",
+      "zh": "这就是你的练习句。",
+      "start": 197.04,
+      "end": 198.5
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Okay, let's hear our two friends again.",
+      "zh": "好，我们再听一遍两位朋友的对话。",
+      "start": 199.22,
+      "end": 201.78
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Same dialogue. See if you catch the joke this time.",
+      "zh": "同一段对话。看看这次你能不能听懂笑话。",
+      "start": 202.0,
+      "end": 205.28
+    },
+    {
+      "speaker": "Man",
+      "en": "Where's Tommy? We told him six o'clock.",
+      "zh": "Tommy 在哪儿？我们跟他说六点。",
+      "start": 206.44,
+      "end": 209.26
+    },
+    {
+      "speaker": "Friend",
+      "en": "He texted. He's running a little late.",
+      "zh": "他发短信了。他要晚一点到。",
+      "start": 210.0,
+      "end": 212.2
+    },
+    {
+      "speaker": "Man",
+      "en": "Again? This is the third time this week.",
+      "zh": "又迟到？这周第三次了。",
+      "start": 212.72,
+      "end": 216.04
+    },
+    {
+      "speaker": "Friend",
+      "en": "Well, technically, Monday he was only forty minutes late.",
+      "zh": "嗯，严格来说，星期一他只迟到了四十分钟。",
+      "start": 216.64,
+      "end": 220.76
+    },
+    {
+      "speaker": "Man",
+      "en": "That's exactly what grinds my gears!",
+      "zh": "这正是让我恼火的地方！",
+      "start": 221.12,
+      "end": 223.92
+    },
+    {
+      "speaker": "Friend",
+      "en": "Oh, your car? I know a good mechanic.",
+      "zh": "哦，你的车？我认识一个很好的修车工。",
+      "start": 224.78,
+      "end": 227.02
+    },
+    {
+      "speaker": "Man",
+      "en": "No. Tommy. Tommy grinds my gears.",
+      "zh": "不。是 Tommy。Tommy 让我恼火。",
+      "start": 227.68,
+      "end": 231.5
+    },
+    {
+      "speaker": "Friend",
+      "en": "Maybe we should get him a mechanic.",
+      "zh": "也许我们应该给他找个修车工。",
+      "start": 232.36,
+      "end": 233.96
+    },
+    {
+      "speaker": "Man",
+      "en": "I think what he needs is a clock.",
+      "zh": "我觉得他需要的是一个时钟。",
+      "start": 234.92,
+      "end": 237.28
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And that was grinds my gears.",
+      "zh": "这就是 grinds my gears。",
+      "start": 240.98,
+      "end": 243.52
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Something that really annoys you.",
+      "zh": "真正让你恼火的事。",
+      "start": 244.3,
+      "end": 246.2
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Guys, I want to hear from you.",
+      "zh": "各位，我想听听你们的。",
+      "start": 247.1,
+      "end": 248.92
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "What's one little thing that grinds your gears?",
+      "zh": "有什么小事让你恼火？",
+      "start": 249.24,
+      "end": 252.64
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Write a sentence in our Skool community and read another member's answer.",
+      "zh": "在我们的 Skool 社区写一句话，再读读另一位成员的回答。",
+      "start": 253.32,
+      "end": 256.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "See what you have in common.",
+      "zh": "看看你们有什么共同点。",
+      "start": 256.96,
+      "end": 258.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "If you want to catch funny, fast conversations like this more easily, take a look at our DDM listening training.",
+      "zh": "如果你想更容易听懂这样有趣又快速的对话，看看我们的 DDM 听力训练吧。",
+      "start": 259.2,
+      "end": 265.2
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And if you want to say expressions with natural American intonation and rhythm, that's what we practice in PIRF, pronounced \"perf\".",
+      "zh": "如果你想用自然的美式语调和节奏说表达，那正是我们在 PIRF（读作 perf）里练习的。",
+      "start": 265.68,
+      "end": 274.56
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Different courses, one goal: better real-world communication.",
+      "zh": "不同的课程，一个目标：更好的真实沟通。",
+      "start": 275.26,
+      "end": 279.18
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Our community brings adults from around the world together to listen, speak, share ideas, and practice.",
+      "zh": "我们的社区把世界各地的成年学习者聚在一起听、说、分享想法和练习。",
+      "start": 279.98,
+      "end": 286.82
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You can find the full transcript of this podcast there too.",
+      "zh": "你也可以在那里找到这集播客的完整逐字稿。",
+      "start": 287.34,
+      "end": 290.4
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Membership starts at five dollars a month.",
+      "zh": "会员费每月五美元起。",
+      "start": 290.88,
+      "end": 292.98
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Access to different courses and live training depends on your membership.",
+      "zh": "能使用哪些课程和直播培训取决于你的会员等级。",
+      "start": 293.26,
+      "end": 296.68
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Go to skool.com/lme. Those last three letters are lowercase.",
+      "zh": "去 skool.com/lme。最后三个字母是小写。",
+      "start": 297.42,
+      "end": 305.72
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's S-K-O-O-L dot com.",
+      "zh": "就是 S-K-O-O-L 点 com。",
+      "start": 306.28,
+      "end": 307.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I'm your coach, Coach Shane.",
+      "zh": "我是你们的教练，Coach Shane。",
+      "start": 309.32,
+      "end": 311.72
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Thanks for listening.",
+      "zh": "谢谢收听。",
+      "start": 312.2,
+      "end": 312.78
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Together, let's master English.",
+      "zh": "让我们一起精通英语。",
+      "start": 313.42,
+      "end": 315.68
+    }
+  ],
+  "duration": 321.13,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/05/99368959-a8c6-452e-8993-530132076158.mp3"
+}

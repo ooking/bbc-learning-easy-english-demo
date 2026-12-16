@@ -1,0 +1,580 @@
+{
+  "id": "deee-1198",
+  "pid": "1198",
+  "title": "1198 — Two Dollars Short!",
+  "date": "2026-12-10",
+  "status": "ready",
+  "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1198.mp3?dest-id=197908",
+  "pageUrl": "https://dailyeasyenglish.libsyn.com/1198-two-dollars-short-daily-easy-english-expression",
+  "vocab": [
+    {
+      "term": "two dollars short",
+      "definition": "needing two more dollars to have enough money",
+      "zh": "差两美元；还差两块钱"
+    },
+    {
+      "term": "short",
+      "definition": "not enough (of money, time, etc.)",
+      "zh": "不够的；短缺的"
+    },
+    {
+      "term": "bucks",
+      "definition": "casual American English for dollars",
+      "zh": "美元（口语）"
+    },
+    {
+      "term": "short on cash",
+      "definition": "not having much money available",
+      "zh": "手头紧；现金不够"
+    },
+    {
+      "term": "short on time",
+      "definition": "not having enough time",
+      "zh": "时间不够"
+    },
+    {
+      "term": "groceries",
+      "definition": "food and household items bought at a store",
+      "zh": "食品杂货"
+    },
+    {
+      "term": "pump",
+      "definition": "one push of a syrup dispenser; a measured amount of syrup",
+      "zh": "（糖浆）一泵的量"
+    },
+    {
+      "term": "espresso",
+      "definition": "strong coffee made by forcing hot water through ground coffee",
+      "zh": "浓缩咖啡"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Coach Shane",
+      "en": "Hello, everybody, my name is Coach Shane and welcome to Easy English Expressions.",
+      "zh": "大家好，我是 Coach Shane，欢迎来到 Easy English Expressions。",
+      "start": 4.24,
+      "end": 10.94
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Come on, let's master English.",
+      "zh": "来吧，让我们一起精通英语。",
+      "start": 11.34,
+      "end": 13.82
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Hey, everybody, Coach Shane here.",
+      "zh": "嘿，大家好，我是 Coach Shane。",
+      "start": 15.44,
+      "end": 17.44
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "This is e-cubed, episode 1198.",
+      "zh": "这是 e-cubed 第 1198 集。",
+      "start": 17.74,
+      "end": 20.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Imagine going to the store with enough money for groceries and coming home without one thing on the list.",
+      "zh": "想象一下：你带着足够买食品杂货的钱去商店，回家时却少了清单上的一样东西。",
+      "start": 21.56,
+      "end": 29.12
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Our expression is two dollars short.",
+      "zh": "我们的表达是 two dollars short（差两美元）。",
+      "start": 29.92,
+      "end": 32.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "How could a cup of coffee cause so much trouble?",
+      "zh": "一杯咖啡怎么会惹出这么多麻烦？",
+      "start": 33.12,
+      "end": 36.3
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Listen to the conversation first.",
+      "zh": "先听对话。",
+      "start": 36.94,
+      "end": 38.68
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "The complete transcript is in our Let's Master English community at skool.com/lme, all lowercase.",
+      "zh": "完整逐字稿在我们的 Let's Master English 社区，网址 skool.com/lme，全部小写。",
+      "start": 39.28,
+      "end": 49.46
+    },
+    {
+      "speaker": "Wife",
+      "en": "Honey, did you get everything?",
+      "zh": "亲爱的，你都买齐了吗？",
+      "start": 50.22,
+      "end": 52.82
+    },
+    {
+      "speaker": "Husband",
+      "en": "Everything except the tomatoes. I was two dollars short.",
+      "zh": "除了西红柿都买了。我差两美元。",
+      "start": 53.06,
+      "end": 57.24
+    },
+    {
+      "speaker": "Wife",
+      "en": "Two dollars short? I gave you fifty bucks.",
+      "zh": "差两美元？我给了你五十块啊。",
+      "start": 57.34,
+      "end": 60.9
+    },
+    {
+      "speaker": "Husband",
+      "en": "Yeah, but I bought everything else on the list.",
+      "zh": "是啊，但清单上的其他东西我都买了。",
+      "start": 61.3,
+      "end": 63.72
+    },
+    {
+      "speaker": "Wife",
+      "en": "Then what's that Starbucks cup?",
+      "zh": "那那个星巴克杯子是怎么回事？",
+      "start": 63.72,
+      "end": 66.88
+    },
+    {
+      "speaker": "Husband",
+      "en": "A caramel macchiato. Two pumps of vanilla, extra shot of espresso.",
+      "zh": "焦糖玛奇朵。两泵香草糖浆，额外一份浓缩咖啡。",
+      "start": 66.88,
+      "end": 71.64
+    },
+    {
+      "speaker": "Wife",
+      "en": "How much was that?",
+      "zh": "那杯多少钱？",
+      "start": 71.64,
+      "end": 73.58
+    },
+    {
+      "speaker": "Husband",
+      "en": "Eight dollars and fifty cents.",
+      "zh": "八美元五十美分。",
+      "start": 73.58,
+      "end": 75.34
+    },
+    {
+      "speaker": "Wife",
+      "en": "Eight fifty? For coffee?",
+      "zh": "八块五？一杯咖啡？",
+      "start": 75.34,
+      "end": 77.92
+    },
+    {
+      "speaker": "Husband",
+      "en": "Well, I saved money. I only got two pumps of vanilla.",
+      "zh": "嗯，我省钱了。我只加了两泵香草糖浆。",
+      "start": 78.22,
+      "end": 82.38
+    },
+    {
+      "speaker": "Wife",
+      "en": "That's not how saving money works.",
+      "zh": "省钱不是这么省的。",
+      "start": 82.38,
+      "end": 84.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That husband thinks buying only two pumps of vanilla means he saved money. His wife is not impressed.",
+      "zh": "这位丈夫觉得只加两泵香草糖浆就是省钱了。他妻子可不这么认为。",
+      "start": 89.22,
+      "end": 97.56
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Today's expression is two dollars short.",
+      "zh": "今天的表达是 two dollars short。",
+      "start": 98.6,
+      "end": 101.68
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "If an item costs five dollars and you have three dollars, you need two dollars.",
+      "zh": "如果一样东西五美元，而你只有三美元，你还差两美元。",
+      "start": 102.32,
+      "end": 107.92
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You are two dollars short.",
+      "zh": "你差两美元。",
+      "start": 108.82,
+      "end": 110.9
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Short here means not enough.",
+      "zh": "这里的 short 意思是“不够”。",
+      "start": 111.78,
+      "end": 114.24
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It doesn't mean the man is physically short.",
+      "zh": "它不是说这个男人个子矮。",
+      "start": 114.82,
+      "end": 117.1
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It means the money he has is less than the amount he needs.",
+      "zh": "意思是他有的钱少于他需要的金额。",
+      "start": 117.64,
+      "end": 121.64
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In our conversation, the husband says, I was two dollars short.",
+      "zh": "在对话里，丈夫说：我差两美元。",
+      "start": 121.64,
+      "end": 126.68
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "His wife gave him fifty dollars.",
+      "zh": "他妻子给了他五十美元。",
+      "start": 127.32,
+      "end": 128.64
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "He bought the other groceries and he also bought an expensive coffee.",
+      "zh": "他买了其他食品杂货，还买了一杯昂贵的咖啡。",
+      "start": 129.36,
+      "end": 133.26
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "When he got to the tomatoes, he didn't have quite enough left.",
+      "zh": "等买到西红柿时，他剩下的钱就不太够了。",
+      "start": 133.88,
+      "end": 137.56
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now here's something funny.",
+      "zh": "现在说件有趣的事。",
+      "start": 138.06,
+      "end": 139.78
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That coffee order is actually my order.",
+      "zh": "那杯咖啡其实是我平时点的。",
+      "start": 140.32,
+      "end": 142.98
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "When I go to Starbucks, I like a caramel macchiato with only two pumps of vanilla and an extra shot of espresso.",
+      "zh": "我去星巴克时，喜欢点焦糖玛奇朵，只加两泵香草糖浆，再加一份浓缩咖啡。",
+      "start": 143.48,
+      "end": 150.1
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And it costs $8.50.",
+      "zh": "它要 8.50 美元。",
+      "start": 150.1,
+      "end": 152.88
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's a pretty expensive cup of coffee.",
+      "zh": "这杯咖啡相当贵。",
+      "start": 153.6,
+      "end": 155.92
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "If my coffee costs $8.50, but I only have $6.50, I'm two dollars short.",
+      "zh": "如果我的咖啡要 8.50 美元，而我只有 6.50 美元，我就差两美元。",
+      "start": 156.68,
+      "end": 164.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I need two more dollars.",
+      "zh": "我还需要两美元。",
+      "start": 165.26,
+      "end": 166.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You can say, I'm five bucks short.",
+      "zh": "你可以说：I'm five bucks short（我差五块钱）。",
+      "start": 167.42,
+      "end": 170.1
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Bucks is casual American English for dollars.",
+      "zh": "bucks 是美元的口语说法。",
+      "start": 170.96,
+      "end": 173.64
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Or, we're a little short on cash.",
+      "zh": "或者：we're a little short on cash（我们手头有点紧）。",
+      "start": 174.1,
+      "end": 176.5
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That means we don't have much money available.",
+      "zh": "意思是我们可用的钱不多。",
+      "start": 176.5,
+      "end": 179.5
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And short on time means we don't have enough time.",
+      "zh": "short on time 意思是我们时间不够。",
+      "start": 180.48,
+      "end": 184.28
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "For example, sorry, I'm short on time this morning.",
+      "zh": "比如：抱歉，我今早时间不够。",
+      "start": 184.5,
+      "end": 187.66
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You may also hear, I'm short two dollars.",
+      "zh": "你也可能听到 I'm short two dollars。",
+      "start": 188.44,
+      "end": 191.1
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That is possible too, but I'm two dollars short is a very natural pattern.",
+      "zh": "那样也可以，但 I'm two dollars short 是非常自然的句式。",
+      "start": 191.76,
+      "end": 196.98
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Try it.",
+      "zh": "试试看。",
+      "start": 197.26,
+      "end": 197.8
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I'm three dollars short.",
+      "zh": "我差三美元。",
+      "start": 198.4,
+      "end": 199.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Or, I'm short on time today.",
+      "zh": "或者：我今天时间不够。",
+      "start": 200.12,
+      "end": 202.54
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Think of your own example.",
+      "zh": "想一个你自己的例子。",
+      "start": 203.5,
+      "end": 204.64
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Okay, listen again.",
+      "zh": "好，再听一遍。",
+      "start": 204.64,
+      "end": 207.3
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Notice how the wife reacts when she discovers how much that coffee costs.",
+      "zh": "注意妻子发现那杯咖啡的价格时的反应。",
+      "start": 207.76,
+      "end": 212.2
+    },
+    {
+      "speaker": "Wife",
+      "en": "Honey, did you get everything?",
+      "zh": "亲爱的，你都买齐了吗？",
+      "start": 213.46,
+      "end": 215.32
+    },
+    {
+      "speaker": "Husband",
+      "en": "Everything except the tomatoes. I was two dollars short.",
+      "zh": "除了西红柿都买了。我差两美元。",
+      "start": 215.84,
+      "end": 219.94
+    },
+    {
+      "speaker": "Wife",
+      "en": "Two dollars short? I gave you fifty bucks.",
+      "zh": "差两美元？我给了你五十块啊。",
+      "start": 220.14,
+      "end": 223.6
+    },
+    {
+      "speaker": "Husband",
+      "en": "Yeah, but I bought everything else on the list.",
+      "zh": "是啊，但清单上的其他东西我都买了。",
+      "start": 224.04,
+      "end": 226.56
+    },
+    {
+      "speaker": "Wife",
+      "en": "Then what's that Starbucks cup?",
+      "zh": "那那个星巴克杯子是怎么回事？",
+      "start": 226.84,
+      "end": 229.56
+    },
+    {
+      "speaker": "Husband",
+      "en": "A caramel macchiato. Two pumps of vanilla, extra shot of espresso.",
+      "zh": "焦糖玛奇朵。两泵香草糖浆，额外一份浓缩咖啡。",
+      "start": 230.02,
+      "end": 234.44
+    },
+    {
+      "speaker": "Wife",
+      "en": "How much was that?",
+      "zh": "那杯多少钱？",
+      "start": 234.44,
+      "end": 236.12
+    },
+    {
+      "speaker": "Husband",
+      "en": "$8.50.",
+      "zh": "8.50 美元。",
+      "start": 237.04,
+      "end": 237.7
+    },
+    {
+      "speaker": "Wife",
+      "en": "$8.50? For coffee?",
+      "zh": "8.50 美元？一杯咖啡？",
+      "start": 238.24,
+      "end": 240.58
+    },
+    {
+      "speaker": "Husband",
+      "en": "Well, I saved money. I only got two pumps of vanilla.",
+      "zh": "嗯，我省钱了。我只加了两泵香草糖浆。",
+      "start": 241.22,
+      "end": 245.12
+    },
+    {
+      "speaker": "Wife",
+      "en": "That's not how saving money works.",
+      "zh": "省钱不是这么省的。",
+      "start": 245.92,
+      "end": 247.94
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Guys, have you ever been at a store and realized you were a little short on cash?",
+      "zh": "各位，你有没有在商店里发现自己手头有点紧？",
+      "start": 251.29,
+      "end": 256.81
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Hopefully you didn't spend all your money on coffee.",
+      "zh": "希望你没有把钱都花在咖啡上。",
+      "start": 257.67,
+      "end": 260.37
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And here's another useful expression: short on time.",
+      "zh": "再送一个有用的表达：short on time。",
+      "start": 261.17,
+      "end": 265.01
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I know a lot of you are short on time.",
+      "zh": "我知道你们很多人时间都不够。",
+      "start": 265.75,
+      "end": 267.95
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You're busy with work, family, and everyday life.",
+      "zh": "你们忙于工作、家庭和日常生活。",
+      "start": 268.23,
+      "end": 271.67
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But you can still improve your English.",
+      "zh": "但你仍然可以提高英语。",
+      "start": 271.89,
+      "end": 274.25
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "A few minutes of meaningful practice every day can make a difference.",
+      "zh": "每天几分钟有意义的练习就能带来改变。",
+      "start": 274.83,
+      "end": 278.67
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Come join our Let's Master English community.",
+      "zh": "来加入我们的 Let's Master English 社区吧。",
+      "start": 279.27,
+      "end": 281.77
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You can get the complete transcript of today's podcast, practice your own English sentences, and learn alongside adults from all over the world.",
+      "zh": "你可以拿到今天播客的完整逐字稿、练习自己的英语句子，并与世界各地的成年学习者一起学习。",
+      "start": 282.25,
+      "end": 290.77
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Find us at skool.com/lme.",
+      "zh": "在 skool.com/lme 找到我们。",
+      "start": 290.77,
+      "end": 297.81
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "All lowercase.",
+      "zh": "全部小写。",
+      "start": 297.85,
+      "end": 298.97
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Together, let's master English.",
+      "zh": "让我们一起精通英语。",
+      "start": 299.87,
+      "end": 301.85
+    }
+  ],
+  "duration": 307.46,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/11/2f0046c0-10b0-4659-82fd-6845042b421a.mp3"
+}
