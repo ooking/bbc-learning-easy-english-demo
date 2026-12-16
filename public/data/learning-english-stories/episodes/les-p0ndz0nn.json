@@ -1,0 +1,386 @@
+{
+  "id": "les-p0ndz0nn",
+  "pid": "p0ndz0nn",
+  "title": "Classic Stories: 1984",
+  "date": "2026-04-17",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ndyzbp.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0ndz0nn",
+  "vocab": [
+    {
+      "definition": "an imagined society where things are very unfair and people suffer",
+      "term": "dystopia",
+      "zh": "反乌托邦；黑暗社会"
+    },
+    {
+      "definition": "to make someone or something weaker or less powerful",
+      "term": "undermine",
+      "zh": "削弱；破坏"
+    },
+    {
+      "definition": "worried or uncomfortable about something",
+      "term": "uneasy",
+      "zh": "不安的；不自在的"
+    },
+    {
+      "definition": "a very frightening dream",
+      "term": "nightmare",
+      "zh": "噩梦"
+    },
+    {
+      "definition": "thinking that someone may have done something wrong",
+      "term": "suspicious",
+      "zh": "怀疑的；起疑心的"
+    },
+    {
+      "definition": "to hurt someone who trusts you by helping their enemies",
+      "term": "betray",
+      "zh": "背叛；出卖"
+    },
+    {
+      "definition": "forcing someone to change their beliefs by repeated pressure",
+      "term": "brainwashing",
+      "zh": "洗脑"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Mariam",
+      "en": "Hello, my name is Mariam.",
+      "zh": "大家好，我叫 Mariam。",
+      "start": 10.3,
+      "end": 11.45
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Today's story is set in a dark and scary version of London.",
+      "zh": "今天的故事发生在一个黑暗可怕的伦敦。",
+      "start": 11.77,
+      "end": 15.91
+    },
+    {
+      "speaker": "Mariam",
+      "en": "It's called a dystopia, an imagined society where things are very unfair.",
+      "zh": "这叫反乌托邦——一个想象中的社会，那里的一切都非常不公平。",
+      "start": 16.71,
+      "end": 21.77
+    },
+    {
+      "speaker": "Mariam",
+      "en": "In this world, everything is run by an organisation called the Party.",
+      "zh": "在这个世界里，一切都由一个叫“党”的组织掌控。",
+      "start": 22.65,
+      "end": 27.27
+    },
+    {
+      "speaker": "Mariam",
+      "en": "The Party's watchword is control.",
+      "zh": "党的口号就是“控制”。",
+      "start": 28.27,
+      "end": 30.89
+    },
+    {
+      "speaker": "Mariam",
+      "en": "They can see everything everyone is doing, and will punish anyone who disagrees with them.",
+      "zh": "他们能看到每个人在做的一切，并会惩罚任何与他们意见不同的人。",
+      "start": 31.59,
+      "end": 38.03
+    },
+    {
+      "speaker": "Mariam",
+      "en": "The Party have even created a new language called Newspeak, which doesn't contain any words which could undermine them.",
+      "zh": "党甚至创造了一种叫“新话”的新语言，里面没有任何可能削弱他们的词语。",
+      "start": 38.39,
+      "end": 46.85
+    },
+    {
+      "speaker": "Mariam",
+      "en": "And the Party is ruled by a person called Big Brother.",
+      "zh": "而党由一个叫“老大哥”的人统治。",
+      "start": 47.15,
+      "end": 51.59
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Everywhere you look, there are posters which say, 'Big Brother is watching you.'",
+      "zh": "你随处都能看到海报，上面写着：“老大哥在看着你。”",
+      "start": 52.41,
+      "end": 57.45
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston Smith lives in this strange version of London and works for the government in the Ministry of Truth. His job is to change historical records whenever they contradict what the Party wants people to think.",
+      "zh": "温斯顿·史密斯住在这个奇怪的伦敦，在政府的真理部工作。他的工作是修改历史记录，只要记录与党想让人们相信的东西不一致，就要改掉。",
+      "start": 59.01,
+      "end": 73.43
+    },
+    {
+      "speaker": "Mariam",
+      "en": "But watch this space: Winston isn't sure about Big Brother at all, and thinks the government have too much control over people.",
+      "zh": "但请留意接下来的发展：温斯顿对老大哥充满怀疑，觉得政府对人们的控制太多了。",
+      "start": 74.17,
+      "end": 82.67
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Everywhere Winston goes, he is surrounded by cameras which monitor what he is doing and make him uneasy.",
+      "zh": "温斯顿走到哪里，周围都有摄像头监视他的一举一动，让他很不安。",
+      "start": 83.11,
+      "end": 88.97
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Throughout the story, he also has nightmares about rats and is terrified of them.",
+      "zh": "在整个故事里，他还经常做关于老鼠的噩梦，对老鼠怕得要命。",
+      "start": 89.95,
+      "end": 96.23
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston decides to buy a diary and secretly writes down his thoughts, but disagreeing with the Party even in your head is illegal,",
+      "zh": "温斯顿决定买一本日记，偷偷写下自己的想法。可是，哪怕只是在脑子里不同意党，也是违法的，",
+      "start": 106.62,
+      "end": 115.5
+    },
+    {
+      "speaker": "Mariam",
+      "en": "and London is patrolled by the thought police, who punish anyone who thinks for themselves.",
+      "zh": "而且伦敦有思想警察巡逻，他们会惩罚任何有独立想法的人。",
+      "start": 116.06,
+      "end": 122.04
+    },
+    {
+      "speaker": "Mariam",
+      "en": "So Winston has to watch out for anyone who might be suspicious of what he is thinking, and for anyone who might secretly hate the Party too.",
+      "zh": "所以温斯顿必须提防任何可能怀疑他在想什么的人，也要提防任何可能同样暗地里痛恨党的人。",
+      "start": 123.28,
+      "end": 132.76
+    },
+    {
+      "speaker": "Mariam",
+      "en": "One day at work, Winston catches the eye of a colleague called O'Brien.",
+      "zh": "有一天在工作中，温斯顿注意到一位叫奥布赖恩的同事在看他。",
+      "start": 133.68,
+      "end": 138.68
+    },
+    {
+      "speaker": "Mariam",
+      "en": "He believes that O'Brien might be part of the Brotherhood, which is a secret organisation working to defeat the Party.",
+      "zh": "他相信奥布赖恩可能是“兄弟会”的一员——那是一个致力于推翻党的秘密组织。",
+      "start": 139.48,
+      "end": 146.92
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston also notices a girl with dark hair, and worries that she might report him to the thought police.",
+      "zh": "温斯顿还注意到一个黑头发的女孩，担心她会向思想警察举报他。",
+      "start": 147.9,
+      "end": 154.98
+    },
+    {
+      "speaker": "Mariam",
+      "en": "But soon, the girl passes him a secret note.",
+      "zh": "但不久，女孩偷偷递给他一张纸条。",
+      "start": 155.88,
+      "end": 159.04
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Her name is Julia, and the note says, 'I love you.'",
+      "zh": "她叫朱莉娅，纸条上写着：“我爱你。”",
+      "start": 159.54,
+      "end": 163.72
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston and Julia are able to meet in a poorer part of London, where there are fewer cameras watching them.",
+      "zh": "温斯顿和朱莉娅能在伦敦一个较贫穷的地区见面，那里监视他们的摄像头比较少。",
+      "start": 164.26,
+      "end": 170.04
+    },
+    {
+      "speaker": "Mariam",
+      "en": "They fall in love, and agree that the Party is dangerous, but they must watch their step.",
+      "zh": "他们相爱了，都认为党很危险，但他们必须小心行事。",
+      "start": 170.44,
+      "end": 175.94
+    },
+    {
+      "speaker": "Mariam",
+      "en": "If anyone discovers their secret meetings, they will be punished.",
+      "zh": "如果有人发现他们的秘密约会，他们就会受到惩罚。",
+      "start": 176.56,
+      "end": 180.04
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Finally, Winston's hopes about O'Brien seem to be confirmed when O'Brien asks to meet him and Julia.",
+      "zh": "最后，奥布赖恩提出要见温斯顿和朱莉娅，温斯顿对奥布赖恩的期望似乎得到了证实。",
+      "start": 181.08,
+      "end": 187.82
+    },
+    {
+      "speaker": "Mariam",
+      "en": "O'Brien tells the couple that he hates the Party too.",
+      "zh": "奥布赖恩告诉这对恋人，他也痛恨党。",
+      "start": 188.56,
+      "end": 191.92
+    },
+    {
+      "speaker": "Mariam",
+      "en": "He says he's been watching over them, and arranges to give Winston a book written by the leader of the Brotherhood that will help them fight the Party in secret.",
+      "zh": "他说他一直在暗中照看他们，并安排给温斯顿一本兄弟会领袖写的书，帮助他们秘密对抗党。",
+      "start": 192.1,
+      "end": 201.4
+    },
+    {
+      "speaker": "Mariam",
+      "en": "But it's a trap.",
+      "zh": "但这是一个陷阱。",
+      "start": 202.5,
+      "end": 203.36
+    },
+    {
+      "speaker": "Mariam",
+      "en": "When Winston reads the book to Julia at one of their secret meetings,",
+      "zh": "当温斯顿在一次秘密约会中给朱莉娅读书时，",
+      "start": 203.78,
+      "end": 207.3
+    },
+    {
+      "speaker": "Mariam",
+      "en": "the thought police rush in and carry him away to a place called the Ministry of Love.",
+      "zh": "思想警察冲了进来，把他带到了一个叫“友爱部”的地方。",
+      "start": 207.82,
+      "end": 213.0
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston realises that O'Brien has betrayed him.",
+      "zh": "温斯顿意识到奥布赖恩背叛了他。",
+      "start": 223.29,
+      "end": 226.27
+    },
+    {
+      "speaker": "Mariam",
+      "en": "In fact, it turns out that O'Brien is a member of the thought police, and has been keeping a close watch on Winston for seven years, waiting for the right moment to have him arrested.",
+      "zh": "事实上，奥布赖恩原来是思想警察的一员，七年来一直严密监视着温斯顿，等待合适的时机逮捕他。",
+      "start": 226.57,
+      "end": 238.39
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Inside the Ministry of Love, Winston is tortured for his crimes.",
+      "zh": "在友爱部里，温斯顿因他的“罪行”受到酷刑折磨。",
+      "start": 239.83,
+      "end": 244.21
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston believes his love for Julia is strong, but he struggles to withstand the torture and brainwashing of the Party.",
+      "zh": "温斯顿相信他对朱莉娅的爱很坚定，但他很难抵挡党的酷刑和洗脑。",
+      "start": 245.11,
+      "end": 251.95
+    },
+    {
+      "speaker": "Mariam",
+      "en": "And then, O'Brien takes him to a place called Room 101.",
+      "zh": "然后，奥布赖恩把他带到一个叫“101号房”的地方。",
+      "start": 252.75,
+      "end": 256.53
+    },
+    {
+      "speaker": "Mariam",
+      "en": "In Room 101, the prisoner has to face their greatest fear.",
+      "zh": "在101号房里，囚犯必须面对自己最大的恐惧。",
+      "start": 257.79,
+      "end": 261.87
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Remember I told you that Winston is terrified of rats?",
+      "zh": "还记得我告诉过你，温斯顿怕老鼠怕得要命吗？",
+      "start": 262.29,
+      "end": 265.05
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Well, as a cage of rats is lowered towards Winston's head, ready to eat him, he breaks, and pleads with O'Brien to take Julia to Room 101 instead.",
+      "zh": "当一笼老鼠被放低到温斯顿头边、准备咬他时，他崩溃了，哀求奥布赖恩把朱莉娅送进101号房，代替他。",
+      "start": 265.91,
+      "end": 276.97
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Now that Winston has betrayed Julia, O'Brien is satisfied and allows him to be released.",
+      "zh": "温斯顿背叛了朱莉娅，奥布赖恩满意了，允许释放他。",
+      "start": 277.85,
+      "end": 283.97
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston returns to the outside world.",
+      "zh": "温斯顿回到了外面的世界。",
+      "start": 285.27,
+      "end": 287.45
+    },
+    {
+      "speaker": "Mariam",
+      "en": "He sees Julia, and it is clear her beliefs have been broken by the Ministry of Love too.",
+      "zh": "他见到了朱莉娅，很明显，她的信念也被友爱部摧毁了。",
+      "start": 288.01,
+      "end": 293.71
+    },
+    {
+      "speaker": "Mariam",
+      "en": "But it doesn't matter.",
+      "zh": "但这已经不重要了。",
+      "start": 294.75,
+      "end": 295.69
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Winston has only one love now.",
+      "zh": "温斯顿现在只有一个爱的对象了。",
+      "start": 296.75,
+      "end": 298.53
+    },
+    {
+      "speaker": "Mariam",
+      "en": "He loves Big Brother.",
+      "zh": "他爱老大哥。",
+      "start": 299.25,
+      "end": 300.77
+    },
+    {
+      "speaker": "Mariam",
+      "en": "Well, that was a very strange and unsettling story.",
+      "zh": "嗯，这真是一个非常奇怪、令人不安的故事。",
+      "start": 301.93,
+      "end": 305.19
+    },
+    {
+      "speaker": "Mariam",
+      "en": "I definitely wouldn't like a trip to Room 101.",
+      "zh": "我肯定不想去101号房走一趟。",
+      "start": 305.93,
+      "end": 307.93
+    },
+    {
+      "speaker": "Mariam",
+      "en": "I'll be back soon with another classic story.",
+      "zh": "我很快会带着另一个经典故事回来。",
+      "start": 309.05,
+      "end": 311.27
+    },
+    {
+      "speaker": "Mariam",
+      "en": "I hope you'll join me then.",
+      "zh": "希望到时你能来收听。",
+      "start": 311.81,
+      "end": 313.17
+    }
+  ],
+  "duration": 324.04,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/04/18/8e87f729-7706-43aa-ad95-09cb33e57db7.mp3"
+}
