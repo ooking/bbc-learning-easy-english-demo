@@ -387,32 +387,37 @@ $('#btn-random').addEventListener('click', async () => {
   toast(`随便听听 · ${ep.title}`, 'shuffle');
 });
 
-// ---------- audio source: China-reachable mirror first, origin fallback ----------
-// Learning Easy English: Xiaoyuzhou mirror -> BBC. Spotlight: ListenLeap
-// mirror (static.listenleap.com) -> Spreaker (unreachable in mainland China).
-let fellBack = false;
-const MIRROR_HOSTS = ['xyzcdn.net', 'static.listenleap.com'];
-const onMirror = () => MIRROR_HOSTS.some((h) => audio.src.includes(h));
-function primaryUrl(ep: EpisodeMeta): string {
-  return ep.xyzUrl ?? ep.mirrorUrl ?? data?.mirrorUrl ?? data?.audioUrl ?? ep.audioUrl;
+// ---------- audio source: China-reachable mirrors first, origin fallback ----------
+// Priority chain: Xiaoyuzhou (xyzUrl) -> ListenLeap mirror (mirrorUrl)
+// -> official audioUrl. On error, step down the chain one source at a
+// time, preserving position and play state.
+let sourceQueue: string[] = [];
+function sourceChain(ep: EpisodeMeta): string[] {
+  const urls = [ep.xyzUrl, ep.mirrorUrl ?? data?.mirrorUrl, data?.audioUrl ?? ep.audioUrl];
+  return [...new Set(urls.filter((u): u is string => !!u))];
 }
+const sourceLabel = (url: string) =>
+  url.includes('xyzcdn.net') ? '小宇宙源'
+    : url.includes('static.listenleap.com') ? 'ListenLeap 镜像源'
+    : '官方源';
 audio.addEventListener('error', () => {
-  if (current && !onMirror() &&
-      audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
-    toast('音频加载失败，检查网络后重试');
+  if (!current) return;
+  const failed = sourceQueue.shift();
+  const next = sourceQueue[0];
+  if (!failed || !next) {
+    if (audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+      toast('音频加载失败，检查网络后重试');
+    }
     return;
   }
-  if (!current || fellBack || !onMirror()) return;
-  fellBack = true;
-  const wasListenLeap = audio.src.includes('static.listenleap.com');
   const t = audio.currentTime;
   const wasPlaying = !audio.paused;
-  audio.src = data?.audioUrl ?? current.audioUrl;
+  audio.src = next;
   audio.addEventListener('loadedmetadata', () => {
     audio.currentTime = t;
     if (wasPlaying) play();
   }, { once: true });
-  toast(wasListenLeap ? '镜像源加载失败，已回退 Spreaker 源' : '小宇宙源加载失败，已回退 BBC 源');
+  toast(`${sourceLabel(failed)}加载失败，已回退${sourceLabel(next)}`);
 });
 
 async function loadEpisode(ep: EpisodeMeta, course?: Course) {
@@ -444,8 +449,8 @@ async function loadEpisode(ep: EpisodeMeta, course?: Course) {
   renderNextEpisode();
 
   audio.pause();
-  fellBack = false;
-  audio.src = primaryUrl(ep);
+  sourceQueue = sourceChain(ep);
+  audio.src = sourceQueue[0];
   setPlayIcon(false);
   updateNowPlaying();
 
@@ -459,7 +464,7 @@ async function loadEpisode(ep: EpisodeMeta, course?: Course) {
         progress.totals = progress.totals ?? {};
         progress.totals[ep.id] = sentences.length;
         saveProgress();
-        if (!ep.xyzUrl && !ep.mirrorUrl) audio.src = primaryUrl(ep);
+        if (!ep.xyzUrl && !ep.mirrorUrl) { sourceQueue = sourceChain(ep); audio.src = sourceQueue[0]; }
         renderVocab();
         renderContinue();
       }
