@@ -1,0 +1,566 @@
+{
+  "id": "les-p0j01zys",
+  "pid": "p0j01zys",
+  "title": "Alice in Wonderland: Part 9: Who stole the tarts?",
+  "date": "2024-05-31",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0j01s6r.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0j01zys",
+  "vocab": [
+    {
+      "term": "courtroom",
+      "definition": "the room where a trial takes place",
+      "zh": "法庭"
+    },
+    {
+      "term": "throne",
+      "definition": "a special chair for a king or queen",
+      "zh": "宝座；王座"
+    },
+    {
+      "term": "trumpet",
+      "definition": "a brass musical instrument you blow into",
+      "zh": "小号"
+    },
+    {
+      "term": "tart",
+      "definition": "a small pie with a sweet filling",
+      "zh": "馅饼；果馅饼"
+    },
+    {
+      "term": "witness",
+      "definition": "a person who gives evidence in a court",
+      "zh": "证人"
+    },
+    {
+      "term": "evidence",
+      "definition": "facts that help prove something in court",
+      "zh": "证词；证据"
+    },
+    {
+      "term": "sneeze",
+      "definition": "to suddenly blow air out through your nose",
+      "zh": "打喷嚏"
+    },
+    {
+      "term": "curious",
+      "definition": "strange and unusual",
+      "zh": "奇怪的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello and welcome to this podcast from the BBC World Service.",
+      "zh": "大家好，欢迎收听 BBC 世界服务带来的这档播客。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 94.0,
+      "end": 95.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice is having lots of adventures in Wonderland.",
+      "zh": "爱丽丝在仙境里经历了许多冒险。",
+      "start": 96.0,
+      "end": 99.0
+    },
+    {
+      "speaker": "",
+      "en": "Now, she's in a courtroom full of animals.",
+      "zh": "现在，她身处一间挤满动物的法庭里。",
+      "start": 100.0,
+      "end": 103.0
+    },
+    {
+      "speaker": "",
+      "en": "Everybody is waiting for the trial to start.",
+      "zh": "所有人都在等待审判开始。",
+      "start": 104.0,
+      "end": 107.0
+    },
+    {
+      "speaker": "",
+      "en": "The Queen and the King of Hearts have already arrived,",
+      "zh": "红心王后和红心国王已经到了，",
+      "start": 107.0,
+      "end": 111.0
+    },
+    {
+      "speaker": "",
+      "en": "and are sitting on their thrones.",
+      "zh": "正坐在他们的宝座上。",
+      "start": 111.0,
+      "end": 113.0
+    },
+    {
+      "speaker": "",
+      "en": "The rest of the room was filled with birds and animals",
+      "zh": "房间里其余的地方挤满了鸟儿和动物，",
+      "start": 113.0,
+      "end": 120.0
+    },
+    {
+      "speaker": "",
+      "en": "And the whole pack of playing card people.",
+      "zh": "还有整副纸牌人。",
+      "start": 120.0,
+      "end": 122.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice saw the White Rabbit.",
+      "zh": "爱丽丝看到了白兔。",
+      "start": 123.0,
+      "end": 124.0
+    },
+    {
+      "speaker": "",
+      "en": "He was holding a trumpet in one hand and a large piece of paper in the other.",
+      "zh": "他一手拿着小号，另一手拿着一大张纸。",
+      "start": 125.0,
+      "end": 129.0
+    },
+    {
+      "speaker": "",
+      "en": "The White Rabbit blew the trumpet.",
+      "zh": "白兔吹响了小号。",
+      "start": 131.0,
+      "end": 132.0
+    },
+    {
+      "speaker": "",
+      "en": "Silence in the court.",
+      "zh": "“法庭肃静！”",
+      "start": 137.0,
+      "end": 139.0
+    },
+    {
+      "speaker": "",
+      "en": "The trial started.",
+      "zh": "审判开始了。",
+      "start": 140.0,
+      "end": 141.0
+    },
+    {
+      "speaker": "",
+      "en": "The King was the judge and 12 animals were the jury.",
+      "zh": "国王是法官，十二只动物组成陪审团。",
+      "start": 142.0,
+      "end": 145.0
+    },
+    {
+      "speaker": "",
+      "en": "The King spoke first.",
+      "zh": "国王先开口了。",
+      "start": 146.0,
+      "end": 148.0
+    },
+    {
+      "speaker": "",
+      "en": "The Queen of Hearts, she made some tarts all on a summer day.",
+      "zh": "“红心王后，她做了一些馅饼，就在一个夏日里。",
+      "start": 155.0,
+      "end": 160.0
+    },
+    {
+      "speaker": "",
+      "en": "The Knave of Hearts, he stole those tarts and took them quite away.",
+      "zh": "红心杰克，他偷走了那些馅饼，把它们全拿走了。”",
+      "start": 161.0,
+      "end": 166.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Knave of Hearts,",
+      "zh": "“红心杰克，",
+      "start": 166.0,
+      "end": 169.0
+    },
+    {
+      "speaker": "",
+      "en": "What do you say?",
+      "zh": "你有什么要说的？”",
+      "start": 170.0,
+      "end": 171.0
+    },
+    {
+      "speaker": "",
+      "en": "It wasn't me.",
+      "zh": "“不是我。",
+      "start": 173.0,
+      "end": 174.0
+    },
+    {
+      "speaker": "",
+      "en": "I didn't do it.",
+      "zh": "我没干。”",
+      "start": 175.0,
+      "end": 176.0
+    },
+    {
+      "speaker": "",
+      "en": "Silence.",
+      "zh": "“肃静！",
+      "start": 177.0,
+      "end": 177.1
+    },
+    {
+      "speaker": "",
+      "en": "Call the first witness.",
+      "zh": "传唤第一位证人。”",
+      "start": 179.0,
+      "end": 180.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Bring in the first witness.\"",
+      "zh": "“带第一位证人进来。”",
+      "start": 185.0,
+      "end": 187.0
+    },
+    {
+      "speaker": "",
+      "en": "The first witness was the Hatter.",
+      "zh": "第一位证人是帽匠。",
+      "start": 188.0,
+      "end": 190.0
+    },
+    {
+      "speaker": "",
+      "en": "He looked very nervous.",
+      "zh": "他看起来非常紧张。",
+      "start": 191.0,
+      "end": 192.0
+    },
+    {
+      "speaker": "",
+      "en": "He came into the court with a cup of tea in one shaking hand",
+      "zh": "他走进法庭，一只颤抖的手里端着一杯茶，",
+      "start": 193.0,
+      "end": 196.0
+    },
+    {
+      "speaker": "",
+      "en": "And a piece of bread and butter in the other.",
+      "zh": "另一只手里拿着一片涂了黄油的面包。",
+      "start": 196.0,
+      "end": 199.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Give your evidence, Hatter,",
+      "zh": "“提供你的证词，帽匠，",
+      "start": 201.0,
+      "end": 202.0
+    },
+    {
+      "speaker": "",
+      "en": "And don't be nervous.",
+      "zh": "别紧张，",
+      "start": 203.0,
+      "end": 204.0
+    },
+    {
+      "speaker": "",
+      "en": "or I'll have your head.\"",
+      "zh": "否则砍掉你的头。”",
+      "start": 205.0,
+      "end": 207.0
+    },
+    {
+      "speaker": "",
+      "en": "The King's words made the Hatter even more frightened.",
+      "zh": "国王的话让帽匠更加害怕了。",
+      "start": 210.0,
+      "end": 212.0
+    },
+    {
+      "speaker": "",
+      "en": "He was so confused that he took a large bite out of his tea cup",
+      "zh": "他慌乱得在茶杯上咬了一大口，",
+      "start": 212.0,
+      "end": 217.0
+    },
+    {
+      "speaker": "",
+      "en": "Instead of his bread and butter.",
+      "zh": "而不是咬他的黄油面包。",
+      "start": 217.0,
+      "end": 218.0
+    },
+    {
+      "speaker": "",
+      "en": "I'm a poor man, your majesty.",
+      "zh": "“我是个穷人，陛下。”",
+      "start": 219.0,
+      "end": 224.0
+    },
+    {
+      "speaker": "",
+      "en": "You are a very poor speaker.",
+      "zh": "“你是个很差劲的演说者。”",
+      "start": 226.0,
+      "end": 229.0
+    },
+    {
+      "speaker": "",
+      "en": "Poor Hatter.",
+      "zh": "可怜的帽匠。",
+      "start": 229.0,
+      "end": 230.0
+    },
+    {
+      "speaker": "",
+      "en": "He didn't used to be mad, you know.",
+      "zh": "“你知道，他以前并不疯。",
+      "start": 233.0,
+      "end": 235.0
+    },
+    {
+      "speaker": "",
+      "en": "He used to be quite normal.",
+      "zh": "他以前很正常。”",
+      "start": 236.0,
+      "end": 237.0
+    },
+    {
+      "speaker": "",
+      "en": "And I used to be taller.",
+      "zh": "“而我以前个子更高。”",
+      "start": 239.0,
+      "end": 240.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice began to have a curious feeling.",
+      "zh": "爱丽丝开始有一种奇怪的感觉。",
+      "start": 242.0,
+      "end": 244.0
+    },
+    {
+      "speaker": "",
+      "en": "It was a feeling she remembered.",
+      "zh": "那是一种她熟悉的感觉。",
+      "start": 245.0,
+      "end": 246.0
+    },
+    {
+      "speaker": "",
+      "en": "Oh, I'm growing again.",
+      "zh": "“哦，我又在长高了。”",
+      "start": 248.0,
+      "end": 250.0
+    },
+    {
+      "speaker": "",
+      "en": "No one noticed that Alice was getting taller.",
+      "zh": "没有人注意到爱丽丝在长高。",
+      "start": 252.0,
+      "end": 254.0
+    },
+    {
+      "speaker": "",
+      "en": "They were all watching the Hatter, who was too frightened to speak.",
+      "zh": "他们全都在看着帽匠，他吓得说不出话来。",
+      "start": 255.0,
+      "end": 258.0
+    },
+    {
+      "speaker": "",
+      "en": "You may go.",
+      "zh": "“你可以走了。",
+      "start": 260.0,
+      "end": 260.1
+    },
+    {
+      "speaker": "",
+      "en": "Call the next witness.",
+      "zh": "传唤下一位证人。”",
+      "start": 262.0,
+      "end": 263.0
+    },
+    {
+      "speaker": "",
+      "en": "The next witness was the cook.",
+      "zh": "下一位证人是厨师。",
+      "start": 265.0,
+      "end": 270.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Achoo!\"",
+      "zh": "“阿嚏！”",
+      "start": 271.0,
+      "end": 272.0
+    },
+    {
+      "speaker": "",
+      "en": "Cook.",
+      "zh": "“厨师，",
+      "start": 272.0,
+      "end": 273.0
+    },
+    {
+      "speaker": "",
+      "en": "What are tarts made of?",
+      "zh": "馅饼是用什么做的？”",
+      "start": 274.0,
+      "end": 276.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Achoo!\"",
+      "zh": "“阿嚏！”",
+      "start": 277.0,
+      "end": 277.1
+    },
+    {
+      "speaker": "",
+      "en": "\"Pepper, mostly.\"",
+      "zh": "“主要是胡椒。”",
+      "start": 278.0,
+      "end": 279.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Achoo!\"",
+      "zh": "“阿嚏！”",
+      "start": 280.0,
+      "end": 281.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Achoo!\"",
+      "zh": "“阿嚏！”",
+      "start": 282.0,
+      "end": 283.0
+    },
+    {
+      "speaker": "",
+      "en": "Everybody started sneezing.",
+      "zh": "所有人都开始打喷嚏。",
+      "start": 284.0,
+      "end": 285.0
+    },
+    {
+      "speaker": "",
+      "en": "Nobody seemed to notice Alice growing taller and taller.",
+      "zh": "似乎没有人注意到爱丽丝越长越高。",
+      "start": 288.0,
+      "end": 291.0
+    },
+    {
+      "speaker": "",
+      "en": "By the time they stopped sneezing,",
+      "zh": "等他们停止打喷嚏时，",
+      "start": 292.0,
+      "end": 294.0
+    },
+    {
+      "speaker": "",
+      "en": "The cook had disappeared.",
+      "zh": "厨师已经不见了。",
+      "start": 294.0,
+      "end": 296.0
+    },
+    {
+      "speaker": "",
+      "en": "Never mind.",
+      "zh": "“没关系。",
+      "start": 297.0,
+      "end": 298.0
+    },
+    {
+      "speaker": "",
+      "en": "Call the next witness.",
+      "zh": "传唤下一位证人。”",
+      "start": 299.0,
+      "end": 300.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice watched as the White Rabbit studied the piece of paper,",
+      "zh": "爱丽丝看着白兔仔细研究那张纸，",
+      "start": 302.0,
+      "end": 308.0
+    },
+    {
+      "speaker": "",
+      "en": "Looking for the name of the next witness.",
+      "zh": "寻找下一位证人的名字。",
+      "start": 309.0,
+      "end": 311.0
+    },
+    {
+      "speaker": "",
+      "en": "Imagine her surprise when he straightened up, took a deep breath,",
+      "zh": "想象一下，当他直起身子、深吸一口气，",
+      "start": 312.0,
+      "end": 315.0
+    },
+    {
+      "speaker": "",
+      "en": "And shouted the name of the next witness.",
+      "zh": "喊出下一位证人的名字时，她有多惊讶。",
+      "start": 316.0,
+      "end": 318.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice.",
+      "zh": "“爱丽丝！”",
+      "start": 320.0,
+      "end": 320.1
+    },
+    {
+      "speaker": "",
+      "en": "Everybody in the courtroom turned to look at Alice.",
+      "zh": "法庭里的所有人都转过头来看着爱丽丝。",
+      "start": 322.0,
+      "end": 325.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice felt herself grow a little taller as she took a deep breath and stepped forward.",
+      "zh": "爱丽丝深吸一口气走上前去，感觉自己又长高了一点。",
+      "start": 326.0,
+      "end": 330.0
+    },
+    {
+      "speaker": "",
+      "en": "Next time, I'll tell you what happened when Alice gives her evidence,",
+      "zh": "下一次，我会告诉你们爱丽丝作证时发生了什么，",
+      "start": 332.0,
+      "end": 337.0
+    },
+    {
+      "speaker": "",
+      "en": "and the White Rabbit reads a letter from the Knave of Hearts.",
+      "zh": "以及白兔朗读红心杰克的一封信。",
+      "start": 338.0,
+      "end": 341.0
+    },
+    {
+      "speaker": "",
+      "en": "Curiouser and curiouser!",
+      "zh": "越来越奇怪，越来越奇怪了！",
+      "start": 342.0,
+      "end": 343.0
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 344.0,
+      "end": 344.1
+    }
+  ],
+  "duration": 415,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/07/16/3289103e-25e5-408d-84b9-b0c600e5388c.mp3"
+}

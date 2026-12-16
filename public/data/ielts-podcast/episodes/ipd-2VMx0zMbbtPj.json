@@ -1,0 +1,1175 @@
+{
+  "id": "ipd-2VMx0zMbbtPj",
+  "pid": "2VMx0zMbbtPjm2XbKvxy0f",
+  "title": "How to Answer Map Questions (Vocabulary List Included)",
+  "date": "2025-02-23",
+  "status": "ready",
+  "audioUrl": "https://traffic.libsyn.com/secure/ieltspodcast/How_to_answer_map_questions.mp3?dest-id=612727",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/07/11/95badcb0-d7f7-4bc8-9c7a-2351c3973ec8.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1214,
+  "vocab": [
+    {
+      "term": "scale",
+      "definition": "the ratio showing real size on a map",
+      "zh": "比例尺"
+    },
+    {
+      "term": "accommodation block",
+      "definition": "a building where people stay",
+      "zh": "住宿楼"
+    },
+    {
+      "term": "pier",
+      "definition": "a structure extending into the sea for boats",
+      "zh": "码头"
+    },
+    {
+      "term": "transformed into",
+      "definition": "changed completely into something else",
+      "zh": "转变为"
+    },
+    {
+      "term": "derelict",
+      "definition": "abandoned and in poor condition",
+      "zh": "废弃的；破败的"
+    },
+    {
+      "term": "demolish",
+      "definition": "to knock down a building",
+      "zh": "拆除"
+    },
+    {
+      "term": "urban regeneration",
+      "definition": "improving and redeveloping a town area",
+      "zh": "城市再生"
+    },
+    {
+      "term": "compared to",
+      "definition": "in comparison with",
+      "zh": "与……相比"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello there IELTS students.",
+      "zh": "大家好，雅思考生们。",
+      "start": 0.0,
+      "end": 1.46
+    },
+    {
+      "speaker": "",
+      "en": "Welcome to the IELTS Podcast. You no longer have to worry, fret or panic about IELTS because we are here to guide you through this test jungle.",
+      "zh": "欢迎收听 IELTS Podcast。你们不用再为雅思担忧、烦恼或恐慌了，因为我们会带你们走出这片考试的丛林。",
+      "start": 1.62,
+      "end": 12.2
+    },
+    {
+      "speaker": "",
+      "en": "My name is Daphne, and today I'm going to focus on Task 1 map questions, which, like the process diagrams or flowcharts, are a bit more unusual, but nevertheless it's really important to be able to answer them and to have had a bit of practice before your exam.",
+      "zh": "我叫 Daphne，今天我要聚焦 Task 1 地图题，它像流程图或流程图一样有点不寻常，但尽管如此，能够回答它们并在考试前做一些练习真的很重要。",
+      "start": 31.46,
+      "end": 47.56
+    },
+    {
+      "speaker": "",
+      "en": "So today we're going to do three things.",
+      "zh": "今天我们要做三件事。",
+      "start": 48.24,
+      "end": 50.28
+    },
+    {
+      "speaker": "",
+      "en": "We're going to look at a Task 1 map question, using two students' essays and seeing why one scored a Band 7.5 and the other scored a Band 6.",
+      "zh": "我们要看一道 Task 1 地图题，使用两位学生的作文，看看为什么一篇得 Band 7.5，另一篇得 Band 6。",
+      "start": 50.6,
+      "end": 63.98
+    },
+    {
+      "speaker": "",
+      "en": "And we'll look at another Task 1 map question from a course book and see how we could answer this one.",
+      "zh": "我们还会看教材中的另一道 Task 地图题，看看我们如何回答这道题。",
+      "start": 64.44,
+      "end": 69.62
+    },
+    {
+      "speaker": "",
+      "en": "And then I want to give you lots of really useful and important vocab, which is crucial — that's to say, really important — for successfully answering these questions in your exam.",
+      "zh": "然后我想给你们很多真的有用、重要的词汇，这对在考试中成功回答这些问题至关重要——也就是说真的很重要。",
+      "start": 69.9,
+      "end": 79.46
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so here we go.",
+      "zh": "好，我们开始。",
+      "start": 81.16,
+      "end": 82.52
+    },
+    {
+      "speaker": "",
+      "en": "You'll be able to see all the diagrams. So have a look at these, as this will help you to understand and visualise what I'm talking about.",
+      "zh": "你们能看到所有图表，这会帮你们理解并想象我在谈什么。",
+      "start": 82.8,
+      "end": 93.22
+    },
+    {
+      "speaker": "",
+      "en": "So, to guide you, I've colour-coded my corrections and recommendations to make sure that they correspond really easily to the band grades we're talking about.",
+      "zh": "为了指导你们，我把我的纠正和建议用颜色编码，确保它们很容易与我们谈的分数对应。",
+      "start": 93.9,
+      "end": 102.88
+    },
+    {
+      "speaker": "",
+      "en": "As you know, there are four areas of assessment: so top comments I make to do with task achievement I'm going to mark in red; coherence and cohesion, blue; lexical resource, green; grammatical range and accuracy, purple. So if you haven't yet come across the Task 1 map question, they usually consist of two maps, which might be of a landscape or island or a town, one before and one after some kind of change, and the question rubric asks you to summarise the information by selecting and reporting the main features and make comparisons when necessary.",
+      "zh": "如你们所知，有四个评估领域：我对任务完成的主要评论会标为红色，连贯与衔接蓝色，词汇资源绿色，语法范围与准确性紫色。所以如果你还没遇到 Task 1 地图题，它们通常由两幅地图组成，可能是景观、岛屿或城镇，一幅在某种变化之前，一幅在之后，题目说明要求你通过选择和报告主要特征来总结信息，并在必要时做比较。",
+      "start": 103.42,
+      "end": 139.58
+    },
+    {
+      "speaker": "",
+      "en": "And like other Task 1s, the guide suggests 20 minutes and to write at least 150 words.",
+      "zh": "像其他 Task 1 一样，指南建议 20 分钟，至少写 150 词。",
+      "start": 139.92,
+      "end": 147.26
+    },
+    {
+      "speaker": "",
+      "en": "So the one we're going to look at is the map question. On this image there are two almost rectangular islands, before and after some development work. On the first one we can see a beach on the western side, and then only nine trees or wooded areas scattered around the island, some in the north-western corner...",
+      "zh": "我们要看的是地图题。在这幅图像上，有两个几乎矩形的岛屿，在一些开发工作之前和之后。在第一幅上，我们可以看到西侧的海滩，然后只有九棵树或林地散布在岛屿周围，一些在西北角，",
+      "start": 147.72,
+      "end": 187.32
+    },
+    {
+      "speaker": "",
+      "en": "Some on the north-eastern coast and others located to the south.",
+      "zh": "一些在东北海岸，其他位于南部。",
+      "start": 187.58,
+      "end": 192.02
+    },
+    {
+      "speaker": "",
+      "en": "In the after picture there are some accommodation blocks.",
+      "zh": "在之后的图片中，有一些住宿楼。",
+      "start": 192.24,
+      "end": 196.24
+    },
+    {
+      "speaker": "",
+      "en": "These are labelled 'accommodation blocks' on the diagram, on the western side; three larger independent buildings in the centre, and next to them two further accommodation blocks in a circular shape.",
+      "zh": "这些在图表上标为住宿楼，在西侧；中心有三栋较大的独立建筑，旁边是另外两栋圆形住宿楼。",
+      "start": 196.4,
+      "end": 208.7
+    },
+    {
+      "speaker": "",
+      "en": "On the right-hand side is a lake.",
+      "zh": "地图右侧——右侧是一个湖。",
+      "start": 209.72,
+      "end": 213.96
+    },
+    {
+      "speaker": "",
+      "en": "So footpaths and a vehicle track link the new buildings to a newly developed pier.",
+      "zh": "小路和车辆轨道把新建筑与新开发的码头连接起来。",
+      "start": 214.42,
+      "end": 219.86
+    },
+    {
+      "speaker": "",
+      "en": "So a pier sticks out into the sea, and there are a few sailing boats in the sea.",
+      "zh": "码头伸入海中，海中有几艘帆船。",
+      "start": 220.2,
+      "end": 225.0
+    },
+    {
+      "speaker": "",
+      "en": "So you can hear, if you're listening carefully, I'm already using quite specific language to describe directions.",
+      "zh": "如果你仔细听，我已经在使用相当具体的语言描述方向。",
+      "start": 225.44,
+      "end": 231.9
+    },
+    {
+      "speaker": "",
+      "en": "This is really important; you are going to need this in this kind of task.",
+      "zh": "这真的很重要，你在这类任务中会需要这个。",
+      "start": 232.04,
+      "end": 235.7
+    },
+    {
+      "speaker": "",
+      "en": "On the left-hand side or western side, in the northwestern corner, to the south, in the centre, to the east of, and so on.",
+      "zh": "在左侧或西侧，在西北角，在南部，在中心，在……东部，等等。",
+      "start": 236.16,
+      "end": 246.5
+    },
+    {
+      "speaker": "",
+      "en": "So make sure you're happy about directions: north, south, east, west, and then the more specific northwest, southeast, and so on.",
+      "zh": "确保你对方向感到自在：北、南、东、西，然后更具体的西北、东南，等等。",
+      "start": 246.62,
+      "end": 255.56
+    },
+    {
+      "speaker": "",
+      "en": "Also note in English, we write these directions without a capital letter.",
+      "zh": "还要注意，在英语中，我们写这些方向时不用大写字母。",
+      "start": 256.42,
+      "end": 261.46
+    },
+    {
+      "speaker": "",
+      "en": "They can work as adjectives.",
+      "zh": "它们可以作形容词。",
+      "start": 261.92,
+      "end": 263.84
+    },
+    {
+      "speaker": "",
+      "en": "So, in the southwestern corner, or as a noun, simply in the northeast. So how do we start with these questions?",
+      "zh": "所以 in the southwestern corner（在西南角），或作名词，简单地 in the northeast（在东北）。我们如何开始这些问题？",
+      "start": 263.84,
+      "end": 272.64
+    },
+    {
+      "speaker": "",
+      "en": "So, quite simply, the same way as I recommend you start with a pie chart or a line graph: you take a pencil and you circle the significant differences between the two images.",
+      "zh": "相当简单，与我建议你开始饼图或折线图的方式相同：你拿铅笔，圈出两幅图像之间的显著差异。",
+      "start": 272.82,
+      "end": 282.98
+    },
+    {
+      "speaker": "",
+      "en": "Look for clues. And in this map, there are two or three huge clues which many students miss, or don't really think about what the clues are kind of saying, before they start.",
+      "zh": "寻找线索。在这幅地图中，有两三个巨大线索，很多学生错过或在开始前不真正思考线索在说什么。",
+      "start": 283.48,
+      "end": 297.3
+    },
+    {
+      "speaker": "",
+      "en": "So the clues here are really important to answering the task correctly.",
+      "zh": "这里的线索对正确回答任务真的很重要。",
+      "start": 297.46,
+      "end": 301.34
+    },
+    {
+      "speaker": "",
+      "en": "The first clue. If there is one, look at the scale.",
+      "zh": "第一个线索。如果有，看比例尺。",
+      "start": 302.08,
+      "end": 305.56
+    },
+    {
+      "speaker": "",
+      "en": "This is the clue to how big the island really is.",
+      "zh": "这是岛屿实际多大的线索。",
+      "start": 305.8,
+      "end": 308.84
+    },
+    {
+      "speaker": "",
+      "en": "Now, this island is actually really small.",
+      "zh": "现在，这个岛屿实际上真的很小。",
+      "start": 308.94,
+      "end": 311.4
+    },
+    {
+      "speaker": "",
+      "en": "It's only about 500 metres, half a kilometre, long.",
+      "zh": "它只有约 500 米长，半公里。",
+      "start": 311.56,
+      "end": 314.92
+    },
+    {
+      "speaker": "",
+      "en": "And this must give us a clue as to what kind of development has taken place.",
+      "zh": "这必须给我们线索，发生了什么类型的开发。",
+      "start": 315.22,
+      "end": 319.24
+    },
+    {
+      "speaker": "",
+      "en": "It is far more likely to be a holiday resort than a large new urban town. Now, any responses I read that talk to me about urban regeneration — no, it definitely could not be that on such a small island. Also, it has no roads; that would be a problem. Other clues are in the labels, so look carefully; if you're given any labels, look at these really carefully too.",
+      "zh": "它远更可能是度假胜地，而不是大型新城镇。现在，我读的任何谈城市再生的回答——不，在如此小的岛屿上肯定不可能是那个。还有，它没有道路，那会是个问题。其他线索在标签中，所以仔细看；如果你得到任何标签，也非常仔细地看这些。",
+      "start": 319.24,
+      "end": 346.92
+    },
+    {
+      "speaker": "",
+      "en": "Words like 'accommodation' and 'footpath' are more likely to be associated with a hotel or resort than a big new town.",
+      "zh": "住宿和小路等词更可能与酒店或度假胜地相关，而不是大新城镇。",
+      "start": 347.2,
+      "end": 355.2
+    },
+    {
+      "speaker": "",
+      "en": "Finally, the drawing of the two sailing boats in the 'after' picture also adds to the idea of this being a holiday resort.",
+      "zh": "最后，之后图片中两艘帆船的图画也增加了这是度假胜地的想法。",
+      "start": 356.12,
+      "end": 363.8
+    },
+    {
+      "speaker": "",
+      "en": "So let's look at these two students' essays and see how they answered this question.",
+      "zh": "我们来看这两位学生的作文，看看他们如何回答这个问题。",
+      "start": 364.08,
+      "end": 368.1
+    },
+    {
+      "speaker": "",
+      "en": "So the first one, which is graded around Band 6, starts...",
+      "zh": "第一篇，评分约 Band 6，这样开始：",
+      "start": 368.5,
+      "end": 373.12
+    },
+    {
+      "speaker": "",
+      "en": "'The illustration shows a piece of land before and after it went through a process of civilisation.' OK. Whereas the second one, which is more like a Band 7, 7.5, begins: 'The two maps represent a plan of construction for a new resort on a previously undeveloped island.' So immediately you can see which one gives me more information, and the second one is making some things very clear.",
+      "zh": "插图显示了一块土地在经历文明过程之前和之后，好。而第二篇，更像 Band 7、7.5，这样开始：两幅地图代表了在一个以前未开发岛屿上建设新度假胜地的计划。所以你立刻可以看到哪篇给我更多信息，第二篇让一些事情非常清晰。",
+      "start": 373.52,
+      "end": 397.32
+    },
+    {
+      "speaker": "",
+      "en": "The students looked at the scale, assumed the changes are part of a resort development, and told me the island was previously undeveloped.",
+      "zh": "学生看了比例尺，假设变化是度假胜地开发的一部分，并告诉我岛屿以前未充分开发。",
+      "start": 397.76,
+      "end": 405.78
+    },
+    {
+      "speaker": "",
+      "en": "So these observations will help score highly for task achievement.",
+      "zh": "这些观察会帮你在任务完成方面得高分。",
+      "start": 405.86,
+      "end": 409.48
+    },
+    {
+      "speaker": "",
+      "en": "The first one talks about the process of civilisation, which is not wrong, but it doesn't sound very natural.",
+      "zh": "第一篇谈文明过程，这没错，但听起来不太自然。",
+      "start": 409.98,
+      "end": 416.94
+    },
+    {
+      "speaker": "",
+      "en": "The overview sentences look like this.",
+      "zh": "概述句看起来像这样。",
+      "start": 417.9,
+      "end": 420.26
+    },
+    {
+      "speaker": "",
+      "en": "The first one says: 'Overall, there are significant changes can be found.' So we should correct that: 'Significant changes can be found on the island, particularly the new accommodation facilities, public buildings at the centre and sea transportation at the southern part.' So let's look at this in more detail. 'Significant' — we like that word — so they talk about 'significant changes can be found'.",
+      "zh": "第一篇说：总体而言，可以发现显著变化。所以我们应该纠正那：岛屿上可以发现显著变化，特别是新的住宿设施、中心的公共建筑和南部海运。所以我们更详细地看这个：significant（显著的），我们喜欢那个词，所以他们谈显著变化可以被发现。",
+      "start": 420.26,
+      "end": 447.4
+    },
+    {
+      "speaker": "",
+      "en": "So, nice passive voice, that's great.",
+      "zh": "很好的被动语态，那很好。",
+      "start": 447.64,
+      "end": 449.32
+    },
+    {
+      "speaker": "",
+      "en": "New accommodation, yes, fine, that's labelled, so we know what that is.",
+      "zh": "新住宿，是的，没问题，那是标明的，所以我们知道那是什么。",
+      "start": 449.52,
+      "end": 453.54
+    },
+    {
+      "speaker": "",
+      "en": "'Public buildings' — I'm not sure about this.",
+      "zh": "公共建筑，我对这个不确定。",
+      "start": 453.96,
+      "end": 456.92
+    },
+    {
+      "speaker": "",
+      "en": "So, for me, a public building is like a library or a museum, something big.",
+      "zh": "对我来说，公共建筑像图书馆或博物馆，某种大的东西。",
+      "start": 457.06,
+      "end": 461.56
+    },
+    {
+      "speaker": "",
+      "en": "'Sea transportation' — again, not sure.",
+      "zh": "海运，再次，不确定。",
+      "start": 462.22,
+      "end": 464.72
+    },
+    {
+      "speaker": "",
+      "en": "There's a picture of two small sailing boats, whereas 'sea transportation' is suggesting to me a big cargo ship, so I don't think the students really understood the scale of the map, and because of this, their understanding of the changes isn't right, and this would impact on task achievement. There's some language used for directions, 'at the centre' and 'at the southern part', but the wrong preposition, so we would say 'in the centre' and 'in the south of the island'. So the second essay reads: 'Overall, the resort will be built all over the island and will include a hotel, a reception, houses, an artificial...'",
+      "zh": "有两艘小帆船的图片，而海运向我暗示大型货船。所以我认为学生真的没有理解地图的比例，因此他们对变化的理解不对，这会影响任务完成。有一些方向语言：at the center 和 at the southern part，但介词错误，所以我们会说 in the centre 和 in the south of the island。所以第二篇作文写道：总体而言，度假胜地将建在整个岛屿上，包括酒店、接待处、房屋、人工——",
+      "start": 464.96,
+      "end": 507.56
+    },
+    {
+      "speaker": "",
+      "en": "'Lake and a pier.' Now, you may notice here that there is the future passive voice.",
+      "zh": "湖和码头。现在，你可能注意到这里有将来被动语态。",
+      "start": 507.56,
+      "end": 513.1
+    },
+    {
+      "speaker": "",
+      "en": "This is quite unusual.",
+      "zh": "这相当不寻常。",
+      "start": 513.3,
+      "end": 514.28
+    },
+    {
+      "speaker": "",
+      "en": "It runs throughout this essay.",
+      "zh": "它贯穿这篇作文。",
+      "start": 514.5,
+      "end": 516.22
+    },
+    {
+      "speaker": "",
+      "en": "It's been done very well.",
+      "zh": "它做得非常好。",
+      "start": 516.32,
+      "end": 518.22
+    },
+    {
+      "speaker": "",
+      "en": "It's correct all the way through.",
+      "zh": "它自始至终正确。",
+      "start": 518.3,
+      "end": 519.9
+    },
+    {
+      "speaker": "",
+      "en": "Personally, however, I'm not sure about the use of the future here.",
+      "zh": "然而，我个人对这里使用将来时不确定。",
+      "start": 520.68,
+      "end": 524.74
+    },
+    {
+      "speaker": "",
+      "en": "Here, but in the first sentence, the students already suggested that the maps were a plan of construction, which would suggest a future idea.",
+      "zh": "这里，但在第一句中，学生已经暗示地图是建设计划，这会暗示将来想法。",
+      "start": 524.74,
+      "end": 532.34
+    },
+    {
+      "speaker": "",
+      "en": "Imagine that there were two architects looking at maps, so that's why they're using the future voice here.",
+      "zh": "想象有两个建筑师在看地图，这就是他们在这里使用将来语态的原因。",
+      "start": 532.58,
+      "end": 539.4
+    },
+    {
+      "speaker": "",
+      "en": "I think it would have been better to use the present perfect passive, followed by the present tense.",
+      "zh": "我认为使用现在完成被动语态后跟现在时会更好。",
+      "start": 540.0,
+      "end": 544.58
+    },
+    {
+      "speaker": "",
+      "en": "So my sentence would read: 'Overall, the island has been transformed into a new resort, which includes...' and then you could say your hotel, your reception, whatever.",
+      "zh": "我的句子会写道：总体而言，岛屿已被转变为新度假胜地，包括……然后你可以说你的酒店、你的接待处，无论什么。",
+      "start": 544.7,
+      "end": 554.2
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so let's look at the first essay again.",
+      "zh": "好，我们再看第一篇作文。",
+      "start": 555.52,
+      "end": 558.08
+    },
+    {
+      "speaker": "",
+      "en": "This is the next paragraph.",
+      "zh": "这是下一段。",
+      "start": 558.32,
+      "end": 559.82
+    },
+    {
+      "speaker": "",
+      "en": "The piece of land presented has a wide seashore, with only about a fifth of its borders tied to land.",
+      "zh": "所呈现的土地有宽阔的海岸，只有约五分之一的边界与陆地相连。",
+      "start": 560.44,
+      "end": 566.16
+    },
+    {
+      "speaker": "",
+      "en": "During the process of civilisation the area went through, the vegetation there was reduced extraordinarily, and both residences and buildings of social use were built, one of them being a pier, in order to make use of the territory's shore.",
+      "zh": "在该地区经历的文明过程中，那里的植被被极大地减少，住宅和社会用途建筑被建造，其中之一是码头，以利用该领土的海岸。",
+      "start": 566.88,
+      "end": 579.86
+    },
+    {
+      "speaker": "",
+      "en": "Another noticeable change was the appearance of a lake.",
+      "zh": "另一个显著变化是湖的出现。",
+      "start": 580.28,
+      "end": 583.58
+    },
+    {
+      "speaker": "",
+      "en": "Right. So, there's some good stuff here.",
+      "zh": "好，这里有一些好东西。",
+      "start": 584.78,
+      "end": 587.38
+    },
+    {
+      "speaker": "",
+      "en": "Nice passive verbs.",
+      "zh": "很好的被动动词。",
+      "start": 587.44,
+      "end": 588.46
+    },
+    {
+      "speaker": "",
+      "en": "Vegetation was reduced.",
+      "zh": "植被被减少。",
+      "start": 589.2,
+      "end": 590.28
+    },
+    {
+      "speaker": "",
+      "en": "Residences were built.",
+      "zh": "住宅被建造。",
+      "start": 590.84,
+      "end": 591.96
+    },
+    {
+      "speaker": "",
+      "en": "And some good lexical phrases.",
+      "zh": "一些很好的词汇短语。",
+      "start": 592.1,
+      "end": 593.98
+    },
+    {
+      "speaker": "",
+      "en": "So, 'a fifth of its borders tied to land', 'during the process of civilisation'.",
+      "zh": "所以 a fifth of its borders tied to land（五分之一的边界与陆地相连）、during the process of civilization（在文明过程中）。",
+      "start": 594.54,
+      "end": 599.08
+    },
+    {
+      "speaker": "",
+      "en": "'One of them being a pier in order to make...' blah, blah, blah.",
+      "zh": "One of them being a pier in order to make...（其中之一是码头，以……），等等。",
+      "start": 599.62,
+      "end": 603.34
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so there's some nice stuff going on there.",
+      "zh": "好，这里有一些很好的东西在发生。",
+      "start": 603.34,
+      "end": 606.46
+    },
+    {
+      "speaker": "",
+      "en": "However, my biggest problem is how this relates to the actual picture.",
+      "zh": "然而，我最大的问题是这与实际图片如何相关。",
+      "start": 606.72,
+      "end": 611.0
+    },
+    {
+      "speaker": "",
+      "en": "So, because this is an island, none of it is connected to land.",
+      "zh": "因为这是岛屿，它没有任何部分与陆地相连。",
+      "start": 611.18,
+      "end": 615.3
+    },
+    {
+      "speaker": "",
+      "en": "An island is not connected to land.",
+      "zh": "岛屿不与陆地相连。",
+      "start": 615.46,
+      "end": 617.5
+    },
+    {
+      "speaker": "",
+      "en": "So, in terms of coherence and lexis, we wouldn't talk about 'buildings of social use', but we'd probably say 'residential buildings'.",
+      "zh": "在连贯和词汇方面，我们不会谈 buildings of social use（社会用途建筑），但我们大概会说 residential buildings（住宅建筑）。",
+      "start": 618.1,
+      "end": 626.86
+    },
+    {
+      "speaker": "",
+      "en": "And I'm not sure, but for me, 'the process of civilisation' sounds more like evolution, like how man came into being.",
+      "zh": "我不确定，但对我来说，文明过程听起来更像进化，如人类如何产生。",
+      "start": 627.72,
+      "end": 634.5
+    },
+    {
+      "speaker": "",
+      "en": "So I would prefer to say the development phase, something like that, or the development stage.",
+      "zh": "我更愿意说 development phase（开发阶段），类似的东西，或 development stage（开发阶段）。",
+      "start": 634.8,
+      "end": 641.02
+    },
+    {
+      "speaker": "",
+      "en": "So there are problems there relating to the coherence and also, obviously, to the task achievement, although there is some good stuff there too.",
+      "zh": "所以那里有与连贯相关的问题，显然也与任务完成相关，尽管那里也有一些好东西。",
+      "start": 642.32,
+      "end": 650.1
+    },
+    {
+      "speaker": "",
+      "en": "So the second essay, for me, is much more concise and precise.",
+      "zh": "第二篇作文对我来说简洁、精确得多。",
+      "start": 650.48,
+      "end": 654.32
+    },
+    {
+      "speaker": "",
+      "en": "And I think from this, you could probably draw the map, which is always a test: if you can draw the map, then that's good, without even looking at it.",
+      "zh": "我认为从这个，你大概可以画出地图，这总是一个测试。如果你能画出地图，那很好，甚至不用看它。",
+      "start": 654.6,
+      "end": 662.48
+    },
+    {
+      "speaker": "",
+      "en": "So the island is about 200 metres long and 800 metres wide.",
+      "zh": "岛屿约 200 米长、800 米宽。",
+      "start": 662.8,
+      "end": 667.34
+    },
+    {
+      "speaker": "",
+      "en": "It is surrounded by the sea, with a beach on the west side.",
+      "zh": "它被海包围，西侧有海滩。",
+      "start": 667.7,
+      "end": 671.64
+    },
+    {
+      "speaker": "",
+      "en": "There are also some trees at various places close to the coast. According to the new plan, there will be a hotel with a reception and one more facility building in the centre of the island, while on both sides of the hotel there will be placed houses as accommodation for guests.",
+      "zh": "海岸附近不同地方也有一些树。根据新计划，岛屿中心将有一家带接待处的酒店和另一栋设施建筑，而酒店两侧将放置房屋作为客人的住宿。",
+      "start": 671.96,
+      "end": 688.44
+    },
+    {
+      "speaker": "",
+      "en": "So there's confident use here of the present passive voice.",
+      "zh": "这里自信使用现在被动语态。",
+      "start": 689.2,
+      "end": 692.8
+    },
+    {
+      "speaker": "",
+      "en": "It is surrounded by the sea.",
+      "zh": "它被海包围。",
+      "start": 693.14,
+      "end": 694.9
+    },
+    {
+      "speaker": "",
+      "en": "A hotel will be placed.",
+      "zh": "酒店将被放置。",
+      "start": 695.04,
+      "end": 696.76
+    },
+    {
+      "speaker": "",
+      "en": "And I like the fact that the student's given me a size of the island and used vocabulary relating to resorts.",
+      "zh": "我喜欢学生给我岛屿大小并使用与度假胜地相关词汇的事实。",
+      "start": 697.08,
+      "end": 703.3
+    },
+    {
+      "speaker": "",
+      "en": "So, a nice lexical range here.",
+      "zh": "很好的词汇范围。",
+      "start": 703.4,
+      "end": 705.4
+    },
+    {
+      "speaker": "",
+      "en": "Hotel, reception, facility building, accommodation for guests.",
+      "zh": "酒店、接待处、设施建筑、客人的住宿。",
+      "start": 705.5,
+      "end": 709.26
+    },
+    {
+      "speaker": "",
+      "en": "This all works well with the assumption that the changes are part of a new resort.",
+      "zh": "这一切都与变化是新度假胜地一部分的假设很好地配合。",
+      "start": 709.52,
+      "end": 714.58
+    },
+    {
+      "speaker": "",
+      "en": "And showing me the size of the island immediately reassures me: the student — aha, they've looked at the information they've been given, they're using that information to make some realistic assumptions.",
+      "zh": "向我展示岛屿大小立刻让我放心：学生，啊哈，他们看了给他们的信息，他们在使用那个信息做一些现实假设。",
+      "start": 714.84,
+      "end": 727.94
+    },
+    {
+      "speaker": "",
+      "en": "The first essay — back to the first essay, then — the final paragraph reads like this.",
+      "zh": "第一篇作文，回到第一篇作文，最后一段写道：",
+      "start": 729.4,
+      "end": 734.48
+    },
+    {
+      "speaker": "",
+      "en": "The town, as it presents itself after all the modifications, displays three main buildings at its centre and two formations of house accommodations, one on each side.",
+      "zh": "城镇，如它在所有修改后呈现的，在中心展示三栋主要建筑和两组房屋住宿，每侧一组。",
+      "start": 734.92,
+      "end": 745.96
+    },
+    {
+      "speaker": "",
+      "en": "There are two different kinds of path in the land's disposition: a footpath and a vehicle track, that connect all main areas and enable the citizens' mobility.",
+      "zh": "土地布局中有两种不同的路径：小路和车辆轨道，连接所有主要区域，使市民能够移动。",
+      "start": 746.24,
+      "end": 756.86
+    },
+    {
+      "speaker": "",
+      "en": "OK, so although there are no major grammatical errors here, there is still the problem that the construction work is clearly not a town, and I think the students therefore miss the opportunity to use some key vocab for adding geographical positioning.",
+      "zh": "好，虽然这里没有重大语法错误，仍有问题：建设工作显然不是城镇，我认为学生因此错过了使用一些地理定位关键词汇的机会。",
+      "start": 757.94,
+      "end": 773.64
+    },
+    {
+      "speaker": "",
+      "en": "So we could have had: 'To the south-west, accommodation blocks have been built; on the far eastern shore, a lake has been created.'",
+      "zh": "我们可以有：to the south-west, accommodation blocks have been built（在西南，住宿楼已被建造）；on the far eastern shore, a lake has been created（在远东海岸，湖已被创建）。",
+      "start": 774.04,
+      "end": 782.0
+    },
+    {
+      "speaker": "",
+      "en": "Also, the tense running through this: they've just used the simple present, and I think this task — like the process diagrams as well — shouts at you: use the passive tense.",
+      "zh": "还有，贯穿这个的时态，他们只是使用了一般现在时，我认为这个任务，像流程图一样，对你喊：使用被动时态。",
+      "start": 783.3,
+      "end": 794.16
+    },
+    {
+      "speaker": "",
+      "en": "It's a passive voice.",
+      "zh": "它是被动语态。",
+      "start": 794.44,
+      "end": 795.6
+    },
+    {
+      "speaker": "",
+      "en": "It is the best opportunity to show off your passive, which is really, really important.",
+      "zh": "它是展示你被动语态的最佳机会，这真的、真的很重要。",
+      "start": 795.74,
+      "end": 802.16
+    },
+    {
+      "speaker": "",
+      "en": "And that gets you good points for grammatical range and accuracy.",
+      "zh": "那让你在语法范围和准确性方面得好分。",
+      "start": 802.36,
+      "end": 807.18
+    },
+    {
+      "speaker": "",
+      "en": "Accuracy. So the second essay, the Band 7 final paragraph, is as follows.",
+      "zh": "准确性。所以第二篇作文，Band 7 最后一段如下。",
+      "start": 807.18,
+      "end": 811.32
+    },
+    {
+      "speaker": "",
+      "en": "The hotel, the reception and the facility building will be connected by a vehicle track, while between the houses there will be footpaths.",
+      "zh": "酒店、接待处和设施建筑将通过车辆轨道连接，而房屋之间将有小路。",
+      "start": 811.76,
+      "end": 818.9
+    },
+    {
+      "speaker": "",
+      "en": "On the southern coast, a pier will be placed to provide a safe port for sailing boats.",
+      "zh": "在南海岸，将放置码头，为帆船提供安全港口。",
+      "start": 819.0,
+      "end": 824.54
+    },
+    {
+      "speaker": "",
+      "en": "There is also a plan to create an artificial lake on the east end of the island.",
+      "zh": "还有计划在岛屿东端创建人工湖。",
+      "start": 825.0,
+      "end": 829.58
+    },
+    {
+      "speaker": "",
+      "en": "'Comparing to the initial' — so 'compared to' should be — 'look of the island, only the beach and some trees will be in the same place, while the general prospects of the island will change significantly.'",
+      "zh": "与岛屿的初始外观相比——compared to 应该是——只有海滩和一些树将在同一地方，而岛屿的总体前景将显著变化。",
+      "start": 830.58,
+      "end": 841.52
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so I'm sure you agree.",
+      "zh": "好，我确信你们同意。",
+      "start": 842.12,
+      "end": 844.16
+    },
+    {
+      "speaker": "",
+      "en": "This is much more coherent and all in all a very good response.",
+      "zh": "这连贯得多，总的来说是非常好的回答。",
+      "start": 844.26,
+      "end": 847.94
+    },
+    {
+      "speaker": "",
+      "en": "There's some great vocab which is just what we need.",
+      "zh": "有一些很好的词汇，正是我们需要的。",
+      "start": 848.34,
+      "end": 851.44
+    },
+    {
+      "speaker": "",
+      "en": "We're talking about useful vocab for this kind of task.",
+      "zh": "我们在谈这类任务的有用词汇。",
+      "start": 851.48,
+      "end": 853.96
+    },
+    {
+      "speaker": "",
+      "en": "'Connected by', 'placed', 'positioned', 'create', 'change significantly'.",
+      "zh": "Connected by（通过……连接）、placed（放置）、positioned（定位）、create（创建）、change significantly（显著变化）。",
+      "start": 854.42,
+      "end": 858.8
+    },
+    {
+      "speaker": "",
+      "en": "I love the word significantly.",
+      "zh": "我喜欢 significantly（显著地）这个词。",
+      "start": 859.06,
+      "end": 860.4
+    },
+    {
+      "speaker": "",
+      "en": "So for me, that's a great word. And grammatically, the student continues with the future passive.",
+      "zh": "对我来说，那是很好的词。语法上，学生继续使用将来被动语态。",
+      "start": 860.64,
+      "end": 866.24
+    },
+    {
+      "speaker": "",
+      "en": "That's how they've started.",
+      "zh": "那是他们开始的方式。",
+      "start": 866.3,
+      "end": 867.44
+    },
+    {
+      "speaker": "",
+      "en": "So, at least they're consistent going all the way through.",
+      "zh": "至少他们自始至终一致。",
+      "start": 867.58,
+      "end": 869.86
+    },
+    {
+      "speaker": "",
+      "en": "And use some good connecting words.",
+      "zh": "使用一些很好的连接词。",
+      "start": 870.66,
+      "end": 872.28
+    },
+    {
+      "speaker": "",
+      "en": "'While' — really useful connecting word. You've heard us say that before.",
+      "zh": "While，真的有用的连接词。你们以前听我们说过。",
+      "start": 872.56,
+      "end": 875.98
+    },
+    {
+      "speaker": "",
+      "en": "And also, compared to.",
+      "zh": "还有 compared to（与……相比）。",
+      "start": 876.34,
+      "end": 878.16
+    },
+    {
+      "speaker": "",
+      "en": "Obviously, because they're comparing the first picture before the development and then the second picture.",
+      "zh": "显然，因为他们在比较开发前的第一幅图片和第二幅图片。",
+      "start": 878.84,
+      "end": 883.82
+    },
+    {
+      "speaker": "",
+      "en": "Okay. So, hopefully, that's given you an idea there for that kind of map question.",
+      "zh": "好，希望那给你们关于那种地图题的想法。",
+      "start": 884.02,
+      "end": 888.62
+    },
+    {
+      "speaker": "",
+      "en": "What to do and what to watch out for.",
+      "zh": "做什么、注意什么。",
+      "start": 888.86,
+      "end": 891.1
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look now at a different kind of map question.",
+      "zh": "现在我们来看不同类型的地图题。",
+      "start": 892.0,
+      "end": 895.02
+    },
+    {
+      "speaker": "",
+      "en": "This image is taken from the course book called Ready for IELTS, published by Macmillan Exams, and here there are two maps dated 2000 and 2009, representing changes in a town, and it clearly gives the name of the town, which is Lakeside.",
+      "zh": "这幅图像取自名为《Ready for IELTS》的教材，由 Mellon Exams 出版，这里有两幅标为 2000–2009 年的地图，代表城镇的变化，它清楚地给出了城镇名称，即 Lakeside。",
+      "start": 895.18,
+      "end": 911.24
+    },
+    {
+      "speaker": "",
+      "en": "So let me read you a few sentences from the sample answer which is given to this question, just to illustrate some useful vocab for this kind of task.",
+      "zh": "让我给你们读这个问题的范文中的几句话，只是说明这类任务的一些有用词汇。",
+      "start": 911.7,
+      "end": 919.14
+    },
+    {
+      "speaker": "",
+      "en": "So firstly: 'The residential area and neighbourhood in the southwest of the town was transformed into a shopping centre, and the industrial complex expanded to replace the wooded area in the southeast.' OK, that's a pretty intense sentence.",
+      "zh": "首先，城镇西南的住宅区和社区被转变为购物中心，工业综合体扩展，取代了东南的林地。好，那是相当密集的句子。",
+      "start": 919.24,
+      "end": 936.36
+    },
+    {
+      "speaker": "",
+      "en": "So the response is using some of the labels given, so this map is quite clearly labelled, and it's OK, the labels are there to help you, you can do that, but it also uses some really good vocabulary for describing change and some very good passive verbs and geographical lexis as well. So you can see that 'the southwest of the town was transformed' — so nice geographical and nice passive — and again, 'industrial complex expanded to replace the wooded area in the southeast', so every single word there is doing a really good job.",
+      "zh": "回答在使用给出的一些标签，所以这幅地图标得很清楚，没关系，标签在那里帮你，你可以那样做，但它也使用一些描述变化的真的很好的词汇、一些非常好的被动动词和地理词汇。所以你可以看到 the southwest of the town was transformed（城镇西南被转变），很好的地理和很好的被动语态；再次，industrial complex expanded to replace the wooded area in the southeast（工业综合体扩展，取代东南的林地）。所以那里的每个词都在做真的很好的工作。",
+      "start": 937.06,
+      "end": 973.54
+    },
+    {
+      "speaker": "",
+      "en": "Another sentence, let me give you an example.",
+      "zh": "另一句，让我给你们一个例子。",
+      "start": 974.5,
+      "end": 976.88
+    },
+    {
+      "speaker": "",
+      "en": "'The old town and derelict warehouse in the north were knocked down and replaced by a car park and the construction of some offices.'",
+      "zh": "北部的旧城镇和废弃仓库被拆毁，被停车场和一些办公室的建设取代。",
+      "start": 977.22,
+      "end": 985.14
+    },
+    {
+      "speaker": "",
+      "en": "So, the old town and derelict warehouse, really useful adjectives there.",
+      "zh": "旧城镇和废弃仓库，那里真的有用的形容词。",
+      "start": 985.58,
+      "end": 991.12
+    },
+    {
+      "speaker": "",
+      "en": "Derelict means not used anymore, abandoned.",
+      "zh": "Derelict 意味着不再使用、被遗弃。",
+      "start": 991.16,
+      "end": 993.2
+    },
+    {
+      "speaker": "",
+      "en": "'In the north were knocked down and replaced by.'",
+      "zh": "In the north were knocked down and replaced by（在北部被拆毁并被……取代）。",
+      "start": 993.58,
+      "end": 996.96
+    },
+    {
+      "speaker": "",
+      "en": "So you've got a nice phrasal verb there, 'knocked down', in the passive, and 'replaced by'.",
+      "zh": "你有很好的短语动词 knocked down 在被动语态中，和 replaced by。",
+      "start": 997.16,
+      "end": 1002.1
+    },
+    {
+      "speaker": "",
+      "en": "Watch out for these prepositions: 'replaced by' — really important — 'expanded to'.",
+      "zh": "注意这些介词：replaced by，真的很重要；expanded to。",
+      "start": 1003.02,
+      "end": 1008.6
+    },
+    {
+      "speaker": "",
+      "en": "Always learn the preposition with the verb, and 'construction of some offices'.",
+      "zh": "总是把介词与动词一起学；construction of some offices（一些办公室的建设）。",
+      "start": 1010.24,
+      "end": 1015.64
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so there's some good stuff in that one.",
+      "zh": "好，那里有一些好东西。",
+      "start": 1015.94,
+      "end": 1018.36
+    },
+    {
+      "speaker": "",
+      "en": "See, have a look at the picture.",
+      "zh": "看，看图片。",
+      "start": 1019.62,
+      "end": 1020.9
+    },
+    {
+      "speaker": "",
+      "en": "Maybe you can see if you can write your own response to that, using some of the words that we're using here, we're mentioning.",
+      "zh": "也许你可以看看你能否使用我们在这里使用的一些词、我们提到的词写你自己的回答。",
+      "start": 1020.96,
+      "end": 1027.4
+    },
+    {
+      "speaker": "",
+      "en": "And I want to just sum up this tutorial here by giving you some really useful words and some vocab which you could use for these questions.",
+      "zh": "我想通过给你们一些真的有用的词和词汇来总结这个节目，你们可以为这些问题使用它们。",
+      "start": 1027.6,
+      "end": 1037.46
+    },
+    {
+      "speaker": "",
+      "en": "So, if you're not happy with this vocab, make a note of it because it is really, really important.",
+      "zh": "如果你对这个词汇不满意，记下它，因为它真的、真的很重要。",
+      "start": 1037.68,
+      "end": 1043.34
+    },
+    {
+      "speaker": "",
+      "en": "I would suggest verbs such as 'transformed into'.",
+      "zh": "我建议动词如 transformed into（转变为）。",
+      "start": 1044.38,
+      "end": 1048.12
+    },
+    {
+      "speaker": "",
+      "en": "So, watch out for the prepositions here.",
+      "zh": "注意这里的介词。",
+      "start": 1048.54,
+      "end": 1050.46
+    },
+    {
+      "speaker": "",
+      "en": "'Replaced by', 'developed', 'expanded'.",
+      "zh": "Replaced by（被……取代）、developed（开发）、expanded（扩展）。",
+      "start": 1050.9,
+      "end": 1054.76
+    },
+    {
+      "speaker": "",
+      "en": "So we can have 'expand into', something like that; 'construct', 'demolish', 'extend', and 'become'.",
+      "zh": "我们可以有 expand into（扩展到），类似的东西；construct（建设）、demolish（拆除）、extend（延伸）和 become（成为）。",
+      "start": 1055.16,
+      "end": 1063.32
+    },
+    {
+      "speaker": "",
+      "en": "These are all really, really good verbs here.",
+      "zh": "这些都是这里真的、真的很好的动词。",
+      "start": 1063.58,
+      "end": 1065.86
+    },
+    {
+      "speaker": "",
+      "en": "Now, if you like playing with words — 'transformation' — you will know that, as an extra bonus, these can all be transformed into nouns.",
+      "zh": "现在，如果你喜欢玩词，transformation（转变），你会知道作为额外奖励，这些都可以转变为名词。",
+      "start": 1066.62,
+      "end": 1075.86
+    },
+    {
+      "speaker": "",
+      "en": "So you can have 'development', 'construction', 'demolition', 'extension', 'expansion', and so on.",
+      "zh": "你可以有 development（开发）、construction（建设）、demolition（拆除）、extension（延伸）、expansion（扩展），等等。",
+      "start": 1076.02,
+      "end": 1084.52
+    },
+    {
+      "speaker": "",
+      "en": "So, that makes these words super flexible and will show a great lexical range.",
+      "zh": "那让这些词超级灵活，展示很好的词汇范围。",
+      "start": 1084.52,
+      "end": 1088.86
+    },
+    {
+      "speaker": "",
+      "en": "You're showing the examiner you can manipulate these words from a verb to a noun, even as an adjective, some of them.",
+      "zh": "你向考官展示你能把这些词从动词操纵为名词，甚至作形容词，其中一些。",
+      "start": 1089.06,
+      "end": 1096.36
+    },
+    {
+      "speaker": "",
+      "en": "So, that's really, really helpful.",
+      "zh": "那真的、真的有帮助。",
+      "start": 1096.4,
+      "end": 1097.56
+    },
+    {
+      "speaker": "",
+      "en": "You can also use some expressions.",
+      "zh": "你也可以使用一些表达。",
+      "start": 1097.98,
+      "end": 1099.9
+    },
+    {
+      "speaker": "",
+      "en": "So: 'built in place of', 'turned into', 'built on the site of', 'reconstructed to become', and other really useful expressions.",
+      "zh": "Built in place of（建在……位置）、turned into（变成）、built on the site of（建在……遗址上）、reconstructed to become（重建成为），和其他真的有用的表达。",
+      "start": 1099.92,
+      "end": 1110.4
+    },
+    {
+      "speaker": "",
+      "en": "So these are nice collocations here: 'urban transformation', 'urban renewal' or 'urban regeneration'.",
+      "zh": "这些是很好的搭配：urban transformation（城市转变）、urban renewal（城市更新）或 urban regeneration（城市再生）。",
+      "start": 1110.4,
+      "end": 1117.66
+    },
+    {
+      "speaker": "",
+      "en": "Not only is this quite good vocab for the Task 1 maps, it's also really useful for your Task 2 essays as well, especially if you're writing about towns or anything to do with that.",
+      "zh": "这不仅是 Task 1 地图的相当好的词汇，它对你的 Task 2 作文也真的有用，尤其如果你在写城镇或与之相关的任何东西。",
+      "start": 1118.8,
+      "end": 1128.7
+    },
+    {
+      "speaker": "",
+      "en": "So, there we have it.",
+      "zh": "好了，就这样。",
+      "start": 1129.18,
+      "end": 1130.94
+    },
+    {
+      "speaker": "",
+      "en": "We have looked at a Band 6 type Task 1 map essay and compared this to a Band 7 map essay. We've also looked at another type of map question, the one about towns, and reviewed some core vocabulary which I think is needed for this kind of question.",
+      "zh": "我们看了 Band 6 类型的 Task 1 地图作文，并把它与 Band 7 地图作文比较；我们还看了另一种地图题，关于城镇的，并复习了一些我认为这类问题需要的核心词汇。",
+      "start": 1131.26,
+      "end": 1148.8
+    },
+    {
+      "speaker": "",
+      "en": "So I hope you found this useful.",
+      "zh": "希望你们觉得这有用。",
+      "start": 1149.08,
+      "end": 1171.62
+    },
+    {
+      "speaker": "",
+      "en": "Good luck to all of you with your preparation and talk to you soon.",
+      "zh": "祝你们所有人备考顺利，回头见。",
+      "start": 1188.68,
+      "end": 1192.28
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 1192.4,
+      "end": 1193.22
+    }
+  ]
+}

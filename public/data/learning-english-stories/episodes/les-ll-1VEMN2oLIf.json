@@ -1,0 +1,377 @@
+{
+  "id": "les-ll-1VEMN2oLIf",
+  "pid": "ll-1VEMN2oLIf",
+  "title": "Classic Stories: A Tale of Two Cities",
+  "date": "2025-05-09",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0l96mh1.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p02pc9s1",
+  "vocab": [
+    {
+      "term": "epic",
+      "definition": "a long story of heroic events",
+      "zh": "史诗"
+    },
+    {
+      "term": "falsely imprisoned",
+      "definition": "put in prison for a crime you did not commit",
+      "zh": "被冤枉关押"
+    },
+    {
+      "term": "treason",
+      "definition": "the crime of betraying your country",
+      "zh": "叛国罪"
+    },
+    {
+      "term": "framed",
+      "definition": "made to seem guilty of a crime you did not commit",
+      "zh": "被陷害"
+    },
+    {
+      "term": "acquitted",
+      "definition": "officially declared not guilty in court",
+      "zh": "被判无罪"
+    },
+    {
+      "term": "aristocracy",
+      "definition": "the highest social class, with titles and land",
+      "zh": "贵族"
+    },
+    {
+      "term": "testify",
+      "definition": "to give evidence in court",
+      "zh": "作证"
+    },
+    {
+      "term": "ancestors",
+      "definition": "relatives who lived long before you",
+      "zh": "祖先"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "My name's Tim. It was the best of times.",
+      "zh": "我叫 Tim。这是最好时代。",
+      "start": 79.68,
+      "end": 82.84
+    },
+    {
+      "speaker": "",
+      "en": "It was the worst of times.",
+      "zh": "这是最坏时代。",
+      "start": 82.84,
+      "end": 84.66
+    },
+    {
+      "speaker": "",
+      "en": "Today's story has one of the most famous opening lines of all time.",
+      "zh": "今天的故事有有史以来最著名的开篇之一。",
+      "start": 85.24,
+      "end": 89.9
+    },
+    {
+      "speaker": "",
+      "en": "It's an epic tale of terrible cruelty and terrific courage, set around the French revolution.",
+      "zh": "这是一部史诗，讲可怕的残酷与非凡的勇气，背景是法国大革命。",
+      "start": 90.44,
+      "end": 97.6
+    },
+    {
+      "speaker": "",
+      "en": "We begin in 1775. The time is ten past eleven at night, and Jarvis Lorry, manager of Tellson's Bank, is given a message asking him to meet a young woman, Lucie Manette, at Dover.",
+      "zh": "故事开始于 1775 年。夜里 11 点 10 分，Tellson 银行经理 Jarvis Lorry 收到消息，请他在 Dover 与一位年轻女子 Lucie Manette 见面。",
+      "start": 98.66,
+      "end": 114.96
+    },
+    {
+      "speaker": "",
+      "en": "Lorry tells her some astonishing news.",
+      "zh": "Lorry 告诉她一个惊人的消息。",
+      "start": 115.88,
+      "end": 118.62
+    },
+    {
+      "speaker": "",
+      "en": "Her father, who has spent 18 years falsely imprisoned in the Bastille, an infamous Parisian prison, has just been released.",
+      "zh": "她父亲在巴黎臭名昭著的 Bastille 监狱被冤枉关押 18 年，刚刚获释。",
+      "start": 119.38,
+      "end": 129.22
+    },
+    {
+      "speaker": "",
+      "en": "They travel to France and find him living above a wine shop owned by his former servants, Ernest and Thérèse Defarge.",
+      "zh": "他们前往法国，发现他住在前仆人 Ernest 和 Thérèse Defarge 开的酒铺楼上。",
+      "start": 130.18,
+      "end": 138.86
+    },
+    {
+      "speaker": "",
+      "en": "He has been in prison for such a long time that he's gone mad and spends his time obsessively making shoes.",
+      "zh": "他坐牢太久，已经疯了，整天痴迷地做鞋。",
+      "start": 139.64,
+      "end": 148.66
+    },
+    {
+      "speaker": "",
+      "en": "Lorry reassures Lucie that with love and care he will recover in no time, and they all return home.",
+      "zh": "Lorry 安慰 Lucie，有爱与照料，他很快会康复，他们一起回家。",
+      "start": 149.7,
+      "end": 157.1
+    },
+    {
+      "speaker": "",
+      "en": "Five years later the French émigré Charles Darnay is on trial in London for treason.",
+      "zh": "五年后，法国流亡者 Charles Darnay 在伦敦因叛国罪受审。",
+      "start": 158.42,
+      "end": 165.36
+    },
+    {
+      "speaker": "",
+      "en": "He has been framed by two spies, Cly and Barsad, who claimed that they would recognise him anywhere.",
+      "zh": "他被两名间谍 Cly 和 Barsad 陷害，他们声称无论在哪都能认出他。",
+      "start": 166.38,
+      "end": 173.88
+    },
+    {
+      "speaker": "",
+      "en": "Darnay's lawyer points out that his colleague, Sydney Carton, looks almost identical to Darnay, so they can't possibly be sure that Darnay is the right man.",
+      "zh": "Darnay 的律师指出，他的同事 Sydney Carton 与 Darnay 长得几乎一模一样，所以他们不可能确定 Darnay 是对的人。",
+      "start": 174.62,
+      "end": 186.88
+    },
+    {
+      "speaker": "",
+      "en": "The tactic works. Darnay is acquitted.",
+      "zh": "这一招奏效了。Darnay 被判无罪。",
+      "start": 187.48,
+      "end": 190.7
+    },
+    {
+      "speaker": "",
+      "en": "Back in France, the reprehensible Marquis St Evrémonde speeds his coach through the streets, striking and killing a child.",
+      "zh": "回到法国，可憎的 St Evrémonde 侯爵驾马车在街头疾驰，撞死了一个孩子。",
+      "start": 200.04,
+      "end": 210.2
+    },
+    {
+      "speaker": "",
+      "en": "Barely taking the time to stop, he tosses a coin to the father and drives on.",
+      "zh": "他几乎没停下，扔给孩子父亲一枚硬币便扬长而去。",
+      "start": 210.94,
+      "end": 216.82
+    },
+    {
+      "speaker": "",
+      "en": "We learn that his nephew and heir is none other than Charles Darnay who has renounced his family title and changed his name.",
+      "zh": "我们得知，他的侄子兼继承人正是 Charles Darnay，他已放弃家族头衔并改名。",
+      "start": 216.82,
+      "end": 226.32
+    },
+    {
+      "speaker": "",
+      "en": "That night the Marquis is murdered by the father of the child he killed.",
+      "zh": "那天夜里，侯爵被他撞死的孩子的父亲谋杀。",
+      "start": 227.0,
+      "end": 231.46
+    },
+    {
+      "speaker": "",
+      "en": "Darnay asks Lucie's father for permission to marry her.",
+      "zh": "Darnay 请求 Lucie 的父亲允许他娶她。",
+      "start": 232.54,
+      "end": 236.2
+    },
+    {
+      "speaker": "",
+      "en": "Carton also loves Lucie but knows he has no chance due to his reputation as a drunkard who wastes his time in cynicism and self-loathing.",
+      "zh": "Carton 也爱 Lucie，但知道自己没机会，因为他名声是酒鬼，在愤世嫉俗与自我厌恶中虚度时光。",
+      "start": 237.04,
+      "end": 248.36
+    },
+    {
+      "speaker": "",
+      "en": "Nevertheless, he promises to love and support Lucie.",
+      "zh": "尽管如此，他承诺爱护并支持 Lucie。",
+      "start": 248.94,
+      "end": 252.52
+    },
+    {
+      "speaker": "",
+      "en": "Time passes and Darnay and Lucie raise a family.",
+      "zh": "时光流逝，Darnay 和 Lucie 组建了家庭。",
+      "start": 253.48,
+      "end": 256.74
+    },
+    {
+      "speaker": "",
+      "en": "The year is now 1789 and revolution breaks out in France.",
+      "zh": "现在是 1789 年，法国爆发革命。",
+      "start": 257.58,
+      "end": 262.74
+    },
+    {
+      "speaker": "",
+      "en": "Defarge leads the storming of the Bastille, while Madame Defarge passes the time patiently knitting out a registry of people the Revolution should execute.",
+      "zh": "Defarge 领导攻占 Bastille，Defarge 太太则耐心编织一份革命应处决人员的名单打发时间。",
+      "start": 263.66,
+      "end": 274.16
+    },
+    {
+      "speaker": "",
+      "en": "Looks like time's up for the aristocracy.",
+      "zh": "贵族的末日到了。",
+      "start": 274.74,
+      "end": 276.88
+    },
+    {
+      "speaker": "",
+      "en": "Darnay receives a letter from a former family servant who has been imprisoned by the revolutionaries.",
+      "zh": "Darnay 收到一封信，来自一位被革命者囚禁的前家族仆人。",
+      "start": 278.32,
+      "end": 285.26
+    },
+    {
+      "speaker": "",
+      "en": "As the current Marquis Evrémonde, he decides it's his duty to help.",
+      "zh": "作为现任 Evrémonde 侯爵，他觉得自己有责任帮忙。",
+      "start": 286.04,
+      "end": 291.48
+    },
+    {
+      "speaker": "",
+      "en": "He heads to France but is immediately arrested.",
+      "zh": "他前往法国，却立刻被捕。",
+      "start": 292.24,
+      "end": 296.24
+    },
+    {
+      "speaker": "",
+      "en": "Lucie and her father rush to the rescue, staying near Lorry, who is in Paris for business.",
+      "zh": "Lucie 和父亲赶去救援，住在因公在巴黎的 Lorry 附近。",
+      "start": 296.88,
+      "end": 302.74
+    },
+    {
+      "speaker": "",
+      "en": "Lucie's father's long stint in the Bastille has made him legendary.",
+      "zh": "Lucie 的父亲在 Bastille 的漫长岁月使他成为传奇。",
+      "start": 313.24,
+      "end": 318.74
+    },
+    {
+      "speaker": "",
+      "en": "So, when he testifies for Darnay, the court initially releases him.",
+      "zh": "因此他为 Darnay 作证时，法庭最初释放了他。",
+      "start": 319.34,
+      "end": 324.1
+    },
+    {
+      "speaker": "",
+      "en": "However, Defarge has preserved a document from the Bastille.",
+      "zh": "然而 Defarge 保存了一份 Bastille 的文件。",
+      "start": 324.84,
+      "end": 329.28
+    },
+    {
+      "speaker": "",
+      "en": "It explains how Darnay's relatives assaulted a young woman and murdered her brother.",
+      "zh": "文件说明 Darnay 的亲戚如何袭击一名年轻女子并谋杀她的哥哥。",
+      "start": 329.7,
+      "end": 335.76
+    },
+    {
+      "speaker": "",
+      "en": "Lucy's father had been arrested all that time ago simply for trying to help.",
+      "zh": "Lucie 的父亲多年前被捕，仅仅因为试图帮忙。",
+      "start": 336.82,
+      "end": 343.1
+    },
+    {
+      "speaker": "",
+      "en": "The evidence is devastating and Darnay is sentenced to death to answer for his ancestors' crimes.",
+      "zh": "证据毁灭性十足，Darnay 被判死刑，为祖先的罪行负责。",
+      "start": 343.1,
+      "end": 351.26
+    },
+    {
+      "speaker": "",
+      "en": "Carton is in Paris too and bumps into Barsad, the spy from years earlier, who is posing as a Frenchman and working in Darnay's jail.",
+      "zh": "Carton 也在巴黎，偶遇多年前的间谍 Barsad，他伪装成法国人，在 Darnay 的监狱工作。",
+      "start": 352.56,
+      "end": 363.72
+    },
+    {
+      "speaker": "",
+      "en": "Carton threatens to reveal his identity unless he helps.",
+      "zh": "Carton 威胁要揭露他的身份，除非他帮忙。",
+      "start": 364.78,
+      "end": 368.68
+    },
+    {
+      "speaker": "",
+      "en": "Barsad lets Carton enter the jail in secret, where he swaps places with Darnay.",
+      "zh": "Barsad 让 Carton 秘密进入监狱，他与 Darnay 交换了位置。",
+      "start": 369.7,
+      "end": 376.34
+    },
+    {
+      "speaker": "",
+      "en": "Outside, Lucie is waiting in a carriage with her family.",
+      "zh": "外面，Lucie 和家人在马车里等候。",
+      "start": 376.98,
+      "end": 380.56
+    },
+    {
+      "speaker": "",
+      "en": "There is no time to lose – they flee for England.",
+      "zh": "刻不容缓——他们逃往英格兰。",
+      "start": 381.28,
+      "end": 384.64
+    },
+    {
+      "speaker": "",
+      "en": "Awaiting his death, Carton has a vision of a happier future.",
+      "zh": "等待死亡时，Carton 展望更幸福的未来。",
+      "start": 385.76,
+      "end": 390.1
+    },
+    {
+      "speaker": "",
+      "en": "The story ends with him content to die, knowing that his life finally has meaning.",
+      "zh": "故事以他心甘情愿赴死结束，他知道自己的生命终于有了意义。",
+      "start": 391.04,
+      "end": 397.56
+    },
+    {
+      "speaker": "",
+      "en": "It's a brilliant story.",
+      "zh": "这是一部精彩的故事。",
+      "start": 398.62,
+      "end": 400.3
+    },
+    {
+      "speaker": "",
+      "en": "I could have gone on longer but we would have run out of time.",
+      "zh": "我本可以讲得更长，但时间会不够。",
+      "start": 400.56,
+      "end": 403.78
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed it too and that you'll join me again soon for another classic story.",
+      "zh": "希望你也喜欢，希望很快再来听另一个经典故事。",
+      "start": 404.12,
+      "end": 409.16
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 409.86,
+      "end": 425.52
+    }
+  ],
+  "duration": 456,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/05/09/b11d3459-ae12-4826-965e-879dc0876d94.mp3"
+}

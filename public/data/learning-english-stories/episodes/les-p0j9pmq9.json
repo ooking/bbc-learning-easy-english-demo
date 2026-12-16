@@ -1,0 +1,300 @@
+{
+  "id": "les-p0j9pmq9",
+  "pid": "p0j9pmq9",
+  "title": "Classic Stories: Far From the Madding Crowd",
+  "date": "2024-08-09",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0j9pl57.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0j9pmq9",
+  "vocab": [
+    {
+      "term": "countryside",
+      "definition": "land outside towns and cities, with fields and farms",
+      "zh": "乡间"
+    },
+    {
+      "term": "flock",
+      "definition": "a group of sheep or birds",
+      "zh": "羊群"
+    },
+    {
+      "term": "shepherd",
+      "definition": "a person who looks after sheep",
+      "zh": "牧羊人"
+    },
+    {
+      "term": "inherit",
+      "definition": "to receive property from someone who has died",
+      "zh": "继承"
+    },
+    {
+      "term": "landowner",
+      "definition": "a person who owns a lot of land",
+      "zh": "地主"
+    },
+    {
+      "term": "obsessed",
+      "definition": "thinking about someone or something all the time",
+      "zh": "痴迷的"
+    },
+    {
+      "term": "sergeant",
+      "definition": "an officer of middle rank in the army",
+      "zh": "中士"
+    },
+    {
+      "term": "widow",
+      "definition": "a woman whose husband has died",
+      "zh": "寡妇"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello and welcome to this podcast from the BBC World Service.",
+      "zh": "大家好，欢迎收听 BBC 世界服务播客。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Hello, my name's Mariam.",
+      "zh": "大家好，我叫玛丽亚姆。",
+      "start": 101.0,
+      "end": 103.0
+    },
+    {
+      "speaker": "",
+      "en": "Today's story is set 200 years ago in the beautiful English countryside.",
+      "zh": "今天的故事设定在200年前的美丽英格兰乡间。",
+      "start": 103.0,
+      "end": 109.0
+    },
+    {
+      "speaker": "",
+      "en": "It's about the life and relationships of a young woman called Bathsheba, who works hard on her uncle's farm, where she attracts the attention of three men who all set their sights on marrying her.",
+      "zh": "它讲的是一位名叫芭丝谢芭的年轻女子的生活和关系，她在叔叔的农场辛勤工作，在那里她吸引了三个男人的注意，他们都想娶她。",
+      "start": 109.0,
+      "end": 123.0
+    },
+    {
+      "speaker": "",
+      "en": "Let me tell you about the first man.",
+      "zh": "让我告诉你第一个男人。",
+      "start": 123.0,
+      "end": 127.0
+    },
+    {
+      "speaker": "",
+      "en": "His name is Gabriel Oak, and he is also a farmer.",
+      "zh": "他的名字是加布里埃尔·奥克，他也是一位农民。",
+      "start": 128.0,
+      "end": 131.0
+    },
+    {
+      "speaker": "",
+      "en": "So you would think they have a lot in common.",
+      "zh": "所以你会认为他们有很多共同点。",
+      "start": 131.0,
+      "end": 134.0
+    },
+    {
+      "speaker": "",
+      "en": "She saves his life, and then he asks her to marry him.",
+      "zh": "她救了他的命，然后他向她求婚。",
+      "start": 135.0,
+      "end": 139.0
+    },
+    {
+      "speaker": "",
+      "en": "However, she is dead set against the idea, and so says no.",
+      "zh": "然而，她坚决反对这个想法，所以拒绝了。",
+      "start": 147.0,
+      "end": 152.0
+    },
+    {
+      "speaker": "",
+      "en": "Later, Gabriel's flock of sheep is destroyed, and he sets off to find new work.",
+      "zh": "后来，加布里埃尔的羊群被毁，他出发寻找新工作。",
+      "start": 154.0,
+      "end": 159.0
+    },
+    {
+      "speaker": "",
+      "en": "He finds a job as a shepherd on Bathsheba's farm, which she has now inherited from her uncle.",
+      "zh": "他在芭丝谢芭的农场找到牧羊人的工作，她现在从叔叔那里继承了农场。",
+      "start": 160.0,
+      "end": 166.0
+    },
+    {
+      "speaker": "",
+      "en": "She sets out to manage this farm by herself, despite some people saying that as a woman she won't be able to cope.",
+      "zh": "她着手自己管理这个农场，尽管有些人说作为女人她无法应付。",
+      "start": 166.0,
+      "end": 175.0
+    },
+    {
+      "speaker": "",
+      "en": "Anyway, one day for fun, she sends a Valentine card to her neighbour, a wealthy landowner called Mr",
+      "zh": "不管怎样，一天为了好玩，她给邻居寄了一张情人节卡片，邻居是一位富有的地主，名叫……先生",
+      "start": 176.0,
+      "end": 184.0
+    },
+    {
+      "speaker": "",
+      "en": "Boldwood. This sets him off thinking that she's keen on him, so he asks her to marry him.",
+      "zh": "博尔德伍德。这让他开始认为她对他有意，所以他向她求婚。",
+      "start": 184.0,
+      "end": 191.0
+    },
+    {
+      "speaker": "",
+      "en": "But once again, she says no.",
+      "zh": "但她再次拒绝了。",
+      "start": 192.0,
+      "end": 194.0
+    },
+    {
+      "speaker": "",
+      "en": "However, he becomes obsessed by her, and pursues her, hoping that one day she will say yes.",
+      "zh": "然而，他对她痴迷，追求她，希望有一天她会答应。",
+      "start": 195.0,
+      "end": 203.0
+    },
+    {
+      "speaker": "",
+      "en": "Now enter the third man.",
+      "zh": "现在第三个男人登场。",
+      "start": 204.0,
+      "end": 206.0
+    },
+    {
+      "speaker": "",
+      "en": "Sergeant Francis Troy, a charming military man who attracts Bathsheba's attention, and eventually they get married.",
+      "zh": "弗朗西斯·特洛伊中士，一位迷人的军人，吸引了芭丝谢芭的注意，最终他们结婚了。",
+      "start": 206.0,
+      "end": 216.0
+    },
+    {
+      "speaker": "",
+      "en": "Months later, there's a setback.",
+      "zh": "几个月后，出现挫折。",
+      "start": 218.0,
+      "end": 220.0
+    },
+    {
+      "speaker": "",
+      "en": "Bathsheba discovers that a woman that Troy had got pregnant and was set to marry, has died in childbirth.",
+      "zh": "芭丝谢芭发现特洛伊让其怀孕并准备娶的女子在分娩时去世。",
+      "start": 221.0,
+      "end": 229.0
+    },
+    {
+      "speaker": "",
+      "en": "Bathsheba feels incredibly responsible, but is relieved when Troy disappears.",
+      "zh": "芭丝谢芭感到非常负责任，但当特洛伊消失时松了一口气。",
+      "start": 229.0,
+      "end": 235.0
+    },
+    {
+      "speaker": "",
+      "en": "Troy's clothes are found by the sea, and most people assume that he has died.",
+      "zh": "特洛伊的衣服在海边被发现，大多数人认为他已经死了。",
+      "start": 236.0,
+      "end": 242.0
+    },
+    {
+      "speaker": "",
+      "en": "A year later, her neighbour Mr",
+      "zh": "一年后，她的邻居……先生",
+      "start": 244.0,
+      "end": 246.0
+    },
+    {
+      "speaker": "",
+      "en": "Boldwood is still crazy for Bathsheba, and is still set on marrying her when she legally becomes a widow.",
+      "zh": "博尔德伍德仍然为芭丝谢芭疯狂，仍然决心在她合法成为寡妇时娶她。",
+      "start": 246.0,
+      "end": 252.0
+    },
+    {
+      "speaker": "",
+      "en": "She finally agrees, and Mr",
+      "zh": "她最终同意了，……先生",
+      "start": 254.0,
+      "end": 257.0
+    },
+    {
+      "speaker": "",
+      "en": "Boldwood throws a big party, but guess who turns up?",
+      "zh": "博尔德伍德举办了一个大派对，但猜猜谁出现了？",
+      "start": 257.0,
+      "end": 260.0
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it's Troy. The jealous and angry Mr",
+      "zh": "是的，是特洛伊。嫉妒愤怒的……先生",
+      "start": 261.0,
+      "end": 273.0
+    },
+    {
+      "speaker": "",
+      "en": "Boldwood sets on Troy and shoots him dead.",
+      "zh": "博尔德伍德袭击特洛伊，开枪打死了他。",
+      "start": 273.0,
+      "end": 276.0
+    },
+    {
+      "speaker": "",
+      "en": "Mr. Boldwood is arrested and sent to prison.",
+      "zh": "博尔德伍德先生被逮捕并送进监狱。",
+      "start": 276.0,
+      "end": 279.0
+    },
+    {
+      "speaker": "",
+      "en": "This leaves Gabriel, who's been loyally working on Bathsheba's farm.",
+      "zh": "这留下了加布里埃尔，他一直忠诚地在芭丝谢芭的农场工作。",
+      "start": 280.0,
+      "end": 285.0
+    },
+    {
+      "speaker": "",
+      "en": "She realises his goodness, and they finally get married, and are all set for a happy life together.",
+      "zh": "她意识到他的善良，他们最终结婚，准备一起幸福生活。",
+      "start": 286.0,
+      "end": 292.0
+    },
+    {
+      "speaker": "",
+      "en": "So, everything works out well for Bathsheba.",
+      "zh": "所以，一切对芭丝谢芭来说都圆满了。",
+      "start": 294.0,
+      "end": 297.0
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's the end of this story.",
+      "zh": "嗯，这就是这个故事的结尾。",
+      "start": 298.0,
+      "end": 300.0
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed it, and join me for another one soon.",
+      "zh": "希望你喜欢它，很快再来听我讲另一个。",
+      "start": 300.0,
+      "end": 304.0
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "再见。",
+      "start": 304.0,
+      "end": 325.0
+    }
+  ],
+  "duration": 350,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/08/12/6218543e-83c9-45a6-b58d-bb94b4ee2f9d.mp3"
+}

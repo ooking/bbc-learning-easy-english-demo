@@ -1,0 +1,454 @@
+{
+  "id": "les-p0j46tjm",
+  "pid": "p0j46tjm",
+  "title": "Classic Stories: Hansel and Gretel",
+  "date": "2024-06-14",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0j46mzy.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0j46tjm",
+  "vocab": [
+    {
+      "term": "stepmother",
+      "definition": "the wife of your father who is not your mother",
+      "zh": "继母"
+    },
+    {
+      "term": "turn a blind eye",
+      "definition": "to pretend not to notice something",
+      "zh": "视而不见"
+    },
+    {
+      "term": "trail",
+      "definition": "a path or a series of marks left behind",
+      "zh": "踪迹；标记路线"
+    },
+    {
+      "term": "stranded",
+      "definition": "left somewhere with no way to leave",
+      "zh": "被困的；滞留的"
+    },
+    {
+      "term": "cottage",
+      "definition": "a small house, usually in the countryside",
+      "zh": "小屋"
+    },
+    {
+      "term": "witch",
+      "definition": "a woman believed to have magic powers",
+      "zh": "女巫"
+    },
+    {
+      "term": "cage",
+      "definition": "a structure of bars for keeping animals or people in",
+      "zh": "笼子"
+    },
+    {
+      "term": "treasure",
+      "definition": "valuable things such as gold and jewels",
+      "zh": "宝藏"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello and welcome to this podcast from the BBC World Service.",
+      "zh": "大家好，欢迎收听 BBC 世界服务带来的这档播客。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Hello, my name is Mariam.",
+      "zh": "大家好，我叫玛丽亚姆。",
+      "start": 65.0,
+      "end": 67.0
+    },
+    {
+      "speaker": "",
+      "en": "Today's story is one that you may have last heard when you were very young.",
+      "zh": "今天的故事，你上次听到时可能还很小。",
+      "start": 67.0,
+      "end": 71.0
+    },
+    {
+      "speaker": "",
+      "en": "It involves two children who head off into a forest where things take a turn for the worse.",
+      "zh": "故事讲的是两个孩子走进森林，事情变得越来越糟。",
+      "start": 72.0,
+      "end": 79.0
+    },
+    {
+      "speaker": "",
+      "en": "These children are a girl and boy called Hansel and Gretel.",
+      "zh": "这两个孩子是一男一女，名叫汉塞尔和格蕾特尔。",
+      "start": 80.0,
+      "end": 84.0
+    },
+    {
+      "speaker": "",
+      "en": "When they were very young, their mother died, but their father remarried.",
+      "zh": "他们很小的时候母亲就去世了，但父亲再婚了。",
+      "start": 84.0,
+      "end": 89.0
+    },
+    {
+      "speaker": "",
+      "en": "Of course, as is always the way in fairy tales, the children's new stepmother turns out to be cruel and evil.",
+      "zh": "当然，和童话里一贯的套路一样，孩子们的新继母残忍又邪恶。",
+      "start": 89.0,
+      "end": 98.0
+    },
+    {
+      "speaker": "",
+      "en": "This is how cruel she is.",
+      "zh": "她有多残忍呢？",
+      "start": 100.0,
+      "end": 101.0
+    },
+    {
+      "speaker": "",
+      "en": "One day, she leaves the children deep in the forest.",
+      "zh": "一天，她把孩子们带到森林深处丢下。",
+      "start": 101.0,
+      "end": 106.0
+    },
+    {
+      "speaker": "",
+      "en": "The children are scared, especially as their father has told them never to go there.",
+      "zh": "孩子们很害怕，尤其是父亲曾告诉他们永远不要去那里。",
+      "start": 106.0,
+      "end": 112.0
+    },
+    {
+      "speaker": "",
+      "en": "But she turns a blind eye and leads them deeper and deeper into the forest,",
+      "zh": "但她视而不见，带着他们越走越深，",
+      "start": 112.0,
+      "end": 118.0
+    },
+    {
+      "speaker": "",
+      "en": "turning this way and that.",
+      "zh": "左拐右拐。",
+      "start": 118.0,
+      "end": 120.0
+    },
+    {
+      "speaker": "",
+      "en": "And then she leaves them there alone, apart from the birds and the squirrels and some other wildlife.",
+      "zh": "然后她把他们独自留在那里，只有鸟儿、松鼠和其他一些野生动物作伴。",
+      "start": 121.0,
+      "end": 127.0
+    },
+    {
+      "speaker": "",
+      "en": "But that smart-thinking Hansel has used some breadcrumbs that he found in his pocket",
+      "zh": "但机灵的汉塞尔用他在口袋里找到的一些面包屑",
+      "start": 127.0,
+      "end": 132.0
+    },
+    {
+      "speaker": "",
+      "en": "to lay a trail so they can find their way home. Simple.",
+      "zh": "沿途做了标记，这样他们就能找到回家的路。很简单。",
+      "start": 132.0,
+      "end": 136.0
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately, when they turn back to follow the trail,",
+      "zh": "不幸的是，当他们转身沿着标记往回走时，",
+      "start": 143.0,
+      "end": 146.0
+    },
+    {
+      "speaker": "",
+      "en": "they realise that those birds that I just mentioned have eaten all the breadcrumbs.",
+      "zh": "他们发现我刚才提到的那些鸟儿已经把面包屑全吃光了。",
+      "start": 147.0,
+      "end": 152.0
+    },
+    {
+      "speaker": "",
+      "en": "So the children are stranded in the deep dark forest.",
+      "zh": "于是孩子们被困在了幽深黑暗的森林里。",
+      "start": 153.0,
+      "end": 156.0
+    },
+    {
+      "speaker": "",
+      "en": "And to make matters worse, they walk further and further into the forest.",
+      "zh": "更糟的是，他们越走越深入森林。",
+      "start": 156.0,
+      "end": 163.0
+    },
+    {
+      "speaker": "",
+      "en": "By now, they are hungry and tired.",
+      "zh": "这时，他们又饿又累。",
+      "start": 163.0,
+      "end": 166.0
+    },
+    {
+      "speaker": "",
+      "en": "And there's no fast food burger bar to be seen.",
+      "zh": "而且周围连一家快餐汉堡店都看不到。",
+      "start": 167.0,
+      "end": 170.0
+    },
+    {
+      "speaker": "",
+      "en": "Then there's an interesting turn of events.",
+      "zh": "然后事情出现了有趣的转折。",
+      "start": 171.0,
+      "end": 173.0
+    },
+    {
+      "speaker": "",
+      "en": "They suddenly turn up at a beautiful and colourful little cottage.",
+      "zh": "他们突然来到一栋漂亮多彩的小屋前。",
+      "start": 174.0,
+      "end": 178.0
+    },
+    {
+      "speaker": "",
+      "en": "Amazingly, the cottage is made out of sweets and cakes.",
+      "zh": "令人惊奇的是，这栋小屋是用糖果和蛋糕做的。",
+      "start": 178.0,
+      "end": 183.0
+    },
+    {
+      "speaker": "",
+      "en": "Imagine that!",
+      "zh": "想象一下！",
+      "start": 184.0,
+      "end": 185.0
+    },
+    {
+      "speaker": "",
+      "en": "So without delay, they start to eat it.",
+      "zh": "于是他们毫不迟疑地吃了起来。",
+      "start": 186.0,
+      "end": 189.0
+    },
+    {
+      "speaker": "",
+      "en": "Mmm, it tastes delicious.",
+      "zh": "嗯，味道真美味。",
+      "start": 189.0,
+      "end": 192.0
+    },
+    {
+      "speaker": "",
+      "en": "So the children are eating the house made of sweets when suddenly,",
+      "zh": "孩子们正吃着这栋糖果屋，突然，",
+      "start": 194.0,
+      "end": 197.0
+    },
+    {
+      "speaker": "",
+      "en": "out pops a witch who lives there.",
+      "zh": "住在那里的女巫蹦了出来。",
+      "start": 198.0,
+      "end": 200.0
+    },
+    {
+      "speaker": "",
+      "en": "She turns to the children and threatens to eat them.",
+      "zh": "她转向孩子们，威胁要吃掉他们。",
+      "start": 201.0,
+      "end": 204.0
+    },
+    {
+      "speaker": "",
+      "en": "That's not very nice, is it?",
+      "zh": "这可不太友好，是不是？",
+      "start": 205.0,
+      "end": 207.0
+    },
+    {
+      "speaker": "",
+      "en": "She grabs hold of them and locks them in a cage.",
+      "zh": "她抓住他们，把他们锁进笼子里。",
+      "start": 207.0,
+      "end": 210.0
+    },
+    {
+      "speaker": "",
+      "en": "This old witch is quite good at cooking children,",
+      "zh": "这个老女巫很擅长烹煮小孩，",
+      "start": 211.0,
+      "end": 214.0
+    },
+    {
+      "speaker": "",
+      "en": "so she's not going to turn her nose up at the chance of using them in her soup.",
+      "zh": "所以她不会放过把他们放进汤里的机会。",
+      "start": 214.0,
+      "end": 218.0
+    },
+    {
+      "speaker": "",
+      "en": "As Hansel has just turned eight, he's the oldest,",
+      "zh": "汉塞尔刚满八岁，是年纪较大的，",
+      "start": 219.0,
+      "end": 223.0
+    },
+    {
+      "speaker": "",
+      "en": "and so she decides to cook him first.",
+      "zh": "所以她决定先煮他。",
+      "start": 223.0,
+      "end": 225.0
+    },
+    {
+      "speaker": "",
+      "en": "She starts to boil up a big pot of water,",
+      "zh": "她开始烧一大锅水，",
+      "start": 227.0,
+      "end": 230.0
+    },
+    {
+      "speaker": "",
+      "en": "but doesn't realise that behind her,",
+      "zh": "却没有意识到在她身后，",
+      "start": 230.0,
+      "end": 232.0
+    },
+    {
+      "speaker": "",
+      "en": "Gretel has escaped from her cage.",
+      "zh": "格蕾特尔已经从笼子里逃了出来。",
+      "start": 233.0,
+      "end": 235.0
+    },
+    {
+      "speaker": "",
+      "en": "Gretel gives the wicked witch a big push,",
+      "zh": "格蕾特尔用力推了邪恶的女巫一把，",
+      "start": 236.0,
+      "end": 239.0
+    },
+    {
+      "speaker": "",
+      "en": "and the witch falls straight into the boiling water.",
+      "zh": "女巫径直掉进了沸水里。",
+      "start": 239.0,
+      "end": 242.0
+    },
+    {
+      "speaker": "",
+      "en": "Bye-bye, witch.",
+      "zh": "再见了，女巫。",
+      "start": 243.0,
+      "end": 244.0
+    },
+    {
+      "speaker": "",
+      "en": "She's dead.",
+      "zh": "她死了。",
+      "start": 244.0,
+      "end": 245.0
+    },
+    {
+      "speaker": "",
+      "en": "Then the children have to find their way home.",
+      "zh": "然后孩子们得找到回家的路。",
+      "start": 253.0,
+      "end": 255.0
+    },
+    {
+      "speaker": "",
+      "en": "But before they do, they find lots of treasure lying around the house.",
+      "zh": "但在此之前，他们发现屋里到处都是宝藏。",
+      "start": 256.0,
+      "end": 260.0
+    },
+    {
+      "speaker": "",
+      "en": "They quickly gather it all up and make their way home.",
+      "zh": "他们迅速把宝藏收集起来，踏上了回家之路。",
+      "start": 261.0,
+      "end": 264.0
+    },
+    {
+      "speaker": "",
+      "en": "They walk for miles,",
+      "zh": "他们走了好几英里，",
+      "start": 265.0,
+      "end": 266.0
+    },
+    {
+      "speaker": "",
+      "en": "But eventually they get home and are greeted by their father,",
+      "zh": "但最终回到了家，父亲迎接了他们，",
+      "start": 267.0,
+      "end": 271.0
+    },
+    {
+      "speaker": "",
+      "en": "who tells them that their stepmother has died.",
+      "zh": "父亲告诉他们，继母已经去世了。",
+      "start": 271.0,
+      "end": 274.0
+    },
+    {
+      "speaker": "",
+      "en": "Hooray!",
+      "zh": "太好了！",
+      "start": 275.0,
+      "end": 275.1
+    },
+    {
+      "speaker": "",
+      "en": "The children sell the treasure,",
+      "zh": "孩子们卖掉了宝藏，",
+      "start": 275.0,
+      "end": 277.0
+    },
+    {
+      "speaker": "",
+      "en": "and in turn, use the money to buy food.",
+      "zh": "然后用卖得的钱买食物。",
+      "start": 278.0,
+      "end": 281.0
+    },
+    {
+      "speaker": "",
+      "en": "And they never go hungry again.",
+      "zh": "他们再也没有挨过饿。",
+      "start": 282.0,
+      "end": 283.0
+    },
+    {
+      "speaker": "",
+      "en": "A happy ending then,",
+      "zh": "这是一个幸福的结局，",
+      "start": 285.0,
+      "end": 286.0
+    },
+    {
+      "speaker": "",
+      "en": "unless you're the wicked witch or the evil stepmother.",
+      "zh": "除非你是那个邪恶的女巫或恶毒的继母。",
+      "start": 286.0,
+      "end": 289.0
+    },
+    {
+      "speaker": "",
+      "en": "Well, I hope you enjoy the story,",
+      "zh": "好了，希望你喜欢这个故事，",
+      "start": 290.0,
+      "end": 291.0
+    },
+    {
+      "speaker": "",
+      "en": "and that you'll join me for another one soon.",
+      "zh": "也希望你很快再来听我讲下一个。",
+      "start": 291.0,
+      "end": 294.0
+    }
+  ],
+  "duration": 355,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/07/16/8980d093-bfe3-425d-a8f2-d31b3f0c0694.mp3"
+}

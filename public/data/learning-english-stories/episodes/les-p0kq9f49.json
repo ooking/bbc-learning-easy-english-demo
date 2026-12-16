@@ -1,0 +1,272 @@
+{
+  "id": "les-p0kq9f49",
+  "pid": "p0kq9f49",
+  "title": "Classic Stories: The Wind in the Willows",
+  "date": "2025-02-28",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0kq9cx9.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0kq9f49",
+  "vocab": [
+    {
+      "term": "burrow",
+      "definition": "a hole or tunnel dug by an animal to live in",
+      "zh": "洞穴"
+    },
+    {
+      "term": "curiosity",
+      "definition": "a strong desire to know or learn something",
+      "zh": "好奇心"
+    },
+    {
+      "term": "boastful",
+      "definition": "talking too proudly about yourself",
+      "zh": "爱吹牛的"
+    },
+    {
+      "term": "vain",
+      "definition": "too proud of your appearance or abilities",
+      "zh": "虚荣的"
+    },
+    {
+      "term": "obsession",
+      "definition": "an interest or idea that fills your mind all the time",
+      "zh": "痴迷"
+    },
+    {
+      "term": "lurking",
+      "definition": "hiding and waiting, often to do something bad",
+      "zh": "潜伏的"
+    },
+    {
+      "term": "disguised",
+      "definition": "wearing clothes that hide who you really are",
+      "zh": "乔装的"
+    },
+    {
+      "term": "cunning",
+      "definition": "clever at tricking people",
+      "zh": "狡猾的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, my name's Tim.",
+      "zh": "大家好，我叫蒂姆。",
+      "start": 47.0,
+      "end": 49.0
+    },
+    {
+      "speaker": "",
+      "en": "Today's story involves a circle of animal friends whose adventures in the English countryside teach them the true meaning of friendship.",
+      "zh": "今天的故事讲的是一群动物朋友，它们在英格兰乡间的冒险让它们懂得了友谊的真谛。",
+      "start": 49.0,
+      "end": 58.0
+    },
+    {
+      "speaker": "",
+      "en": "Although each is very different in character, the animals have lots of fun together.",
+      "zh": "虽然性格各不相同，但这些动物在一起玩得非常开心。",
+      "start": 59.0,
+      "end": 65.0
+    },
+    {
+      "speaker": "",
+      "en": "Any idea who they might be?",
+      "zh": "猜猜它们会是谁？",
+      "start": 65.0,
+      "end": 67.0
+    },
+    {
+      "speaker": "",
+      "en": "Let's find out. We begin one warm spring day.",
+      "zh": "我们来看看吧。故事从一个温暖的春日开始。",
+      "start": 67.0,
+      "end": 73.0
+    },
+    {
+      "speaker": "",
+      "en": "The last of the snow has melted and Mr Mole emerges from the safety of his burrow into the sun for the first time.",
+      "zh": "最后一场雪已经融化，鼹鼠先生第一次从安全的洞穴里钻出来，来到阳光下。",
+      "start": 74.0,
+      "end": 82.0
+    },
+    {
+      "speaker": "",
+      "en": "Young and full of curiosity, Mole explores the riverbank and meets an older river dweller, Mr Rat, who invites him to go boating.",
+      "zh": "年轻又充满好奇心的鼹鼠在河岸边探索，遇到了年长一些的河边居民河鼠先生，河鼠邀请他去划船。",
+      "start": 82.0,
+      "end": 93.0
+    },
+    {
+      "speaker": "",
+      "en": "Messing about in the river, Rat and Mole see something flash past.",
+      "zh": "河鼠和鼹鼠在河里悠闲地玩着，忽然看见什么东西一闪而过。",
+      "start": 94.0,
+      "end": 99.0
+    },
+    {
+      "speaker": "",
+      "en": "Who could that be? Boastful and full of wind, it's Mr Toad, racing along in his latest toy, a fast wooden rowboat.",
+      "zh": "那会是谁呢？爱吹牛、满嘴大话的，是蟾蜍先生，他正驾着自己最新的玩具——一艘快速的木划艇——疾驰而过。",
+      "start": 100.0,
+      "end": 111.0
+    },
+    {
+      "speaker": "",
+      "en": "\"He always sails close to the wind,\" cautions Rat about the vain Mr Toad, but Mole seems very impressed indeed.",
+      "zh": "“他总是铤而走险，”河鼠提醒道，说的是虚荣的蟾蜍先生，但鼹鼠似乎印象深刻。",
+      "start": 112.0,
+      "end": 120.0
+    },
+    {
+      "speaker": "",
+      "en": "That summer, Mole and Rat get wind of the news that Toad has bought a colourful new wagon.",
+      "zh": "那年夏天，鼹鼠和河鼠听说蟾蜍买了一辆色彩鲜艳的新马车。",
+      "start": 121.0,
+      "end": 128.0
+    },
+    {
+      "speaker": "",
+      "en": "They decide to swim upstream to Toad Hall for a ride.",
+      "zh": "他们决定逆流游到蟾蜍庄园去兜兜风。",
+      "start": 128.0,
+      "end": 132.0
+    },
+    {
+      "speaker": "",
+      "en": "Toad drives his new wagon like the wind, but disaster strikes as a speeding motor car bumps them off the road, winding Rat and starting in Toad a sudden obsession for a motor car of his own.",
+      "zh": "蟾蜍把新马车开得飞快，但灾难发生了：一辆疾驰的汽车把他们撞下了路，河鼠被撞得喘不过气，蟾蜍却突然迷上了想拥有一辆自己的汽车。",
+      "start": 133.0,
+      "end": 148.0
+    },
+    {
+      "speaker": "",
+      "en": "Slowly autumn turns to winter as the wind blows the leaves from the trees.",
+      "zh": "秋天慢慢变成冬天，风把树叶吹落。",
+      "start": 158.0,
+      "end": 164.0
+    },
+    {
+      "speaker": "",
+      "en": "Experienced in the ways of the world, Rat warns Mole about the weasels and other dangers lurking in the wild wood.",
+      "zh": "河鼠见多识广，警告鼹鼠要小心黄鼠狼和野林子里潜伏的其他危险。",
+      "start": 165.0,
+      "end": 173.0
+    },
+    {
+      "speaker": "",
+      "en": "This really puts the wind up Mole, but also makes him more curious than ever about what lies beyond the riverbank.",
+      "zh": "这着实把鼹鼠吓坏了，但也让他对河岸之外有什么更加好奇。",
+      "start": 173.0,
+      "end": 181.0
+    },
+    {
+      "speaker": "",
+      "en": "Throwing caution to the wind, Mole sets out alone.",
+      "zh": "鼹鼠不顾一切，独自出发了。",
+      "start": 182.0,
+      "end": 186.0
+    },
+    {
+      "speaker": "",
+      "en": "However, it soon starts to snow, and he becomes hopelessly lost.",
+      "zh": "然而不久就下起了雪，他彻底迷了路。",
+      "start": 187.0,
+      "end": 192.0
+    },
+    {
+      "speaker": "",
+      "en": "Worried for his friend, Rat comes to the rescue, finding Mole hiding in a tree and leading him to the safety of Badger's house, where they are fed and cared for by wise old Mr",
+      "zh": "河鼠担心朋友，赶来救援，发现鼹鼠躲在一棵树里，便带他到獾先生的房子里避难，在那里，睿智的老……",
+      "start": 193.0,
+      "end": 205.0
+    },
+    {
+      "speaker": "",
+      "en": "Badger. \"Changes in the wind,\" warns Badger, telling them that the weasels of the Wild Wood are preparing to attack Toad Hall.",
+      "zh": "獾先生给他们吃的、照顾他们。“风向要变了，”獾警告说，野林子里的黄鼠狼正准备进攻蟾蜍庄园。",
+      "start": 205.0,
+      "end": 214.0
+    },
+    {
+      "speaker": "",
+      "en": "Springtime rolls around again, and Toad's obsession with motor cars is worse than ever.",
+      "zh": "春天又到了，蟾蜍对汽车的痴迷比以往更严重。",
+      "start": 215.0,
+      "end": 221.0
+    },
+    {
+      "speaker": "",
+      "en": "Badger, Mole and Rat try locking Toad in his room, but he escapes and steals a motor car, which he then crashes, ending up in jail.",
+      "zh": "獾、鼹鼠和河鼠试图把蟾蜍锁在房间里，但他逃了出来，偷了一辆汽车，随后撞了车，最后进了监狱。",
+      "start": 221.0,
+      "end": 231.0
+    },
+    {
+      "speaker": "",
+      "en": "Disguised as a washerwoman, Toad escapes jail, but chased by the police, he falls into the river and floats downstream to be rescued by Rat.",
+      "zh": "蟾蜍扮成洗衣妇逃出监狱，但被警察追赶，掉进了河里，顺流漂下，被河鼠救起。",
+      "start": 232.0,
+      "end": 242.0
+    },
+    {
+      "speaker": "",
+      "en": "Toad cries at the news that the weasels, armed with guns, have taken over his home.",
+      "zh": "听说黄鼠狼拿着枪占领了自己的家，蟾蜍哭了起来。",
+      "start": 243.0,
+      "end": 250.0
+    },
+    {
+      "speaker": "",
+      "en": "He realises that this disaster was the result of his boasting and obsession with motor cars and begs his friends for help.",
+      "zh": "他意识到这场灾难是自己的吹牛和对汽车的痴迷造成的，于是恳求朋友们帮忙。",
+      "start": 259.0,
+      "end": 268.0
+    },
+    {
+      "speaker": "",
+      "en": "Mole cleverly tricks his way into Toad Hall and together Rat, Badger and Toad defeat the cunning weasels, sending them scurrying back to the woods.",
+      "zh": "鼹鼠巧妙地骗进了蟾蜍庄园，他和河鼠、獾、蟾蜍一起打败了狡猾的黄鼠狼，把它们赶回了林子。",
+      "start": 269.0,
+      "end": 279.0
+    },
+    {
+      "speaker": "",
+      "en": "We leave our animal friends with the wind in their sails.",
+      "zh": "故事结束时，我们的动物朋友们正顺风顺水。",
+      "start": 280.0,
+      "end": 284.0
+    },
+    {
+      "speaker": "",
+      "en": "Rat has had lots of fun and rescued his friends from danger.",
+      "zh": "河鼠玩得很开心，还把朋友们从危险中救了出来。",
+      "start": 285.0,
+      "end": 288.0
+    },
+    {
+      "speaker": "",
+      "en": "Mole has learned the ways of the riverbank and even Mr Toad, although still an old windbag, is a little less boastful than before.",
+      "zh": "鼹鼠学会了河岸边的生活方式，就连蟾蜍先生，虽然还是个爱吹牛的老家伙，也比以前少了些自夸。",
+      "start": 289.0,
+      "end": 299.0
+    },
+    {
+      "speaker": "",
+      "en": "I hope you'll join me again soon for another classic story.",
+      "zh": "希望你很快再来听我讲另一个经典故事。",
+      "start": 299.0,
+      "end": 303.0
+    },
+    {
+      "speaker": "",
+      "en": "But for now, it's goodbye.",
+      "zh": "但现在，先说再见了。",
+      "start": 303.0,
+      "end": 305.0
+    }
+  ],
+  "duration": 351,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/03/05/d047d4bc-0f10-4f34-8d58-35c8cc816b4c.mp3"
+}

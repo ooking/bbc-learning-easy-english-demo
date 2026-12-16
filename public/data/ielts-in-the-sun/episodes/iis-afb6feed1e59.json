@@ -1,0 +1,631 @@
+{
+  "id": "iis-afb6feed1e59",
+  "pid": "afb6feed1e59b9ca009b06cca348edad",
+  "title": "#8 Listening Part 1, Tip 3: Learn Numbers",
+  "date": "2025-01-31",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/ff54c734/podcast/play/97781415/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-30%2F51055c90-c2d6-311a-9de0-915479c93c7c.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/bbc95b33-6536-4f3f-b377-16f9446e95ff.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 647,
+  "vocab": [
+    {
+      "term": "ordinal numbers",
+      "definition": "numbers showing position: first, second, third",
+      "zh": "序数词"
+    },
+    {
+      "term": "cardinal directions",
+      "definition": "north, south, east and west",
+      "zh": "基本方向（东南西北）"
+    },
+    {
+      "term": "replicate",
+      "definition": "to copy or reproduce something",
+      "zh": "复制；再现"
+    },
+    {
+      "term": "spell out",
+      "definition": "to say the letters of a word one by one",
+      "zh": "逐字母拼读"
+    },
+    {
+      "term": "chronological order",
+      "definition": "arranged in the order things happened",
+      "zh": "时间顺序"
+    },
+    {
+      "term": "down pat",
+      "definition": "learned perfectly and able to do easily",
+      "zh": "熟练掌握"
+    },
+    {
+      "term": "increment",
+      "definition": "an amount by which something increases",
+      "zh": "增量"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Episode 8.",
+      "zh": "第8集。",
+      "start": 0.03,
+      "end": 0.85
+    },
+    {
+      "speaker": "",
+      "en": "Listening Part 1.",
+      "zh": "听力第一部分。",
+      "start": 1.74,
+      "end": 2.78
+    },
+    {
+      "speaker": "",
+      "en": "Tip 3.",
+      "zh": "技巧3。",
+      "start": 3.65,
+      "end": 4.27
+    },
+    {
+      "speaker": "",
+      "en": "Learn numbers.",
+      "zh": "学习数字。",
+      "start": 4.91,
+      "end": 6.28
+    },
+    {
+      "speaker": "",
+      "en": "G'day.",
+      "zh": "你好。",
+      "start": 31.64,
+      "end": 32.26
+    },
+    {
+      "speaker": "",
+      "en": "My name is Glenn Spearing and I've been teaching English as a second language and English as a foreign language for nearly 10 years, both in Australia and overseas.",
+      "zh": "我叫 Glenn Spearing，近10年来一直在澳大利亚和海外教授英语作为第二语言和外语。",
+      "start": 32.3,
+      "end": 41.05
+    },
+    {
+      "speaker": "",
+      "en": "I've prepared exam students throughout that time and have taught communication skills at university level to students who have entered through the IELTS and English as a second language pathway.",
+      "zh": "这期间我辅导过备考学生，也在大学层面教过通过雅思和英语作为第二语言途径入学的学生沟通技巧。",
+      "start": 41.79,
+      "end": 51.79
+    },
+    {
+      "speaker": "",
+      "en": "Some of my students have scored extremely highly in their IELTS exams and, as a result, have been able to work for internationally renowned organisations such as the United Nations.",
+      "zh": "我的一些学生在雅思考试中取得了极高分数，因此得以在联合国等国际知名机构工作。",
+      "start": 52.43,
+      "end": 62.18
+    },
+    {
+      "speaker": "",
+      "en": "This podcast is a combination of the strategies, tips and tricks that I've learned over that time to make sure that you have the best chance possible to achieve your maximum score.",
+      "zh": "这个播客汇集了我这些年学到的策略、技巧和窍门，确保你有最大机会取得最高分。",
+      "start": 63.06,
+      "end": 73.36
+    },
+    {
+      "speaker": "",
+      "en": "Are you ready?",
+      "zh": "准备好了吗？",
+      "start": 73.4,
+      "end": 74.42
+    },
+    {
+      "speaker": "",
+      "en": "Let's go.",
+      "zh": "开始吧。",
+      "start": 75.32,
+      "end": 76.02
+    },
+    {
+      "speaker": "",
+      "en": "Welcome back to IELTS in the Sun, the podcast to help you prepare for your IELTS exam.",
+      "zh": "欢迎回到《IELTS in the Sun》，这个播客帮助你准备雅思考试。",
+      "start": 80.73,
+      "end": 85.56
+    },
+    {
+      "speaker": "",
+      "en": "I'm your host, Glenn Spearing.",
+      "zh": "我是主持人 Glenn Spearing。",
+      "start": 86.22,
+      "end": 87.78
+    },
+    {
+      "speaker": "",
+      "en": "Just wrapping up from the previous episode, I forgot to mention exposure to one particular accent, the British accent.",
+      "zh": "总结上一集，我忘了提接触一种特定的口音，英国口音。",
+      "start": 89.08,
+      "end": 95.77
+    },
+    {
+      "speaker": "",
+      "en": "There are a huge variety of British accents, but when someone says the British accent, they generally mean the BBC accent, which is what you're most likely to hear in your exam.",
+      "zh": "英国口音种类繁多，但当有人说英国口音时，他们通常指的是 BBC 口音，这是你在考试中最可能听到的。",
+      "start": 96.55,
+      "end": 107.41
+    },
+    {
+      "speaker": "",
+      "en": "And if you listen to the BBC Grammar and English Learning podcast, then that is enough exposure to the British accent.",
+      "zh": "如果你听 BBC 的语法和英语学习播客，那么那就足以接触英国口音了。",
+      "start": 107.93,
+      "end": 116.34
+    },
+    {
+      "speaker": "",
+      "en": "The reality is that if you're watching TV or documentaries or listening to music, then you're going to have enough exposure to the American and the British accents in any case.",
+      "zh": "现实是，如果你在看电视或纪录片或听音乐，那么无论如何你都会有足够的机会接触美国和英国口音。",
+      "start": 117.1,
+      "end": 132.62
+    },
+    {
+      "speaker": "",
+      "en": "This episode is going to give you an overview of Listening Part 1, what question types to expect, what to listen for and how to study for this part of the exam.",
+      "zh": "本集将概述听力第一部分、预期什么题型、听什么以及如何为考试的这一部分学习。",
+      "start": 137.04,
+      "end": 147.28
+    },
+    {
+      "speaker": "",
+      "en": "Your listening task for today is, what is the phone number that I give you in this episode?",
+      "zh": "你今天的听力任务是：我在本集中给你的电话号码是多少？",
+      "start": 155.29,
+      "end": 162.1
+    },
+    {
+      "speaker": "",
+      "en": "Listening part one is generally the easiest part of the four parts in the listening exam.",
+      "zh": "听力第一部分通常是听力考试四个部分中最容易的。",
+      "start": 173.39,
+      "end": 179.46
+    },
+    {
+      "speaker": "",
+      "en": "Each recording gets progressively harder, which is why it's important to be ready to go in this part of the exam and get the maximum score you possibly can in the first part of the listening exam.",
+      "zh": "每段录音逐渐变难，这就是为什么在考试这部分准备好出发、在听力考试第一部分取得尽可能高的分数很重要。",
+      "start": 180.62,
+      "end": 191.95
+    },
+    {
+      "speaker": "",
+      "en": "In listening part one, you're going to hear a conversation between two people.",
+      "zh": "在听力第一部分，你将听到两个人之间的对话。",
+      "start": 194.09,
+      "end": 197.76
+    },
+    {
+      "speaker": "",
+      "en": "They could be organizing a date, going to a concert, asking for directions or even ordering something from a shop.",
+      "zh": "他们可能在安排约会、去听音乐会、问路，甚至从商店订购东西。",
+      "start": 198.76,
+      "end": 205.77
+    },
+    {
+      "speaker": "",
+      "en": "Whatever the situation, it will be something that replicates a real-world experience.",
+      "zh": "无论什么情况，它都将是复制现实世界体验的东西。",
+      "start": 207.07,
+      "end": 212.12
+    },
+    {
+      "speaker": "",
+      "en": "The key things in this part of the exam to expect are numbers, both ordinal and normal, i.e.",
+      "zh": "在考试这部分要预期的关键东西是数字，包括序数和普通数字，即",
+      "start": 213.62,
+      "end": 220.95
+    },
+    {
+      "speaker": "",
+      "en": "1, 2, 3, 4, 5, 6, etc.",
+      "zh": "1、2、3、4、5、6等等。",
+      "start": 221.19,
+      "end": 225.4
+    },
+    {
+      "speaker": "",
+      "en": "Or possibly measurements such as centimetres, metres, kilometres and possibly even cardinal directions.",
+      "zh": "或者可能是厘米、米、公里等度量，甚至可能是基本方向。",
+      "start": 225.97,
+      "end": 233.54
+    },
+    {
+      "speaker": "",
+      "en": "So north, south, east, west and other types of directions: left, right, back, behind, straight ahead, etc.",
+      "zh": "所以北、南、东、西和其他类型的方向：左、右、后、后面、直走等等。",
+      "start": 234.12,
+      "end": 242.09
+    },
+    {
+      "speaker": "",
+      "en": "The most likely question and task types that you're likely to get in Listening Part 1: filling out a form, table or application completion, short answer and possibly even multiple choice questions as well.",
+      "zh": "你在听力第一部分最可能遇到的题型和任务类型：填表格、表格或申请表填空、简答，甚至可能还有选择题。",
+      "start": 242.55,
+      "end": 256.84
+    },
+    {
+      "speaker": "",
+      "en": "Eventually I will have an episode on each of these question types and how to answer them, but there are some strategies to help you put in place at this stage anyway.",
+      "zh": "最终我会有一集讲这些题型中的每一个以及如何回答它们，但现阶段有一些策略可以帮助你实施。",
+      "start": 257.52,
+      "end": 267.44
+    },
+    {
+      "speaker": "",
+      "en": "When you first get your questions, you will see whether or not you have a form to complete, a table to complete or something similar.",
+      "zh": "当你第一次拿到题目时，你会看到你是否有一个表格要填、一个表格要完成或类似的东西。",
+      "start": 267.72,
+      "end": 276.49
+    },
+    {
+      "speaker": "",
+      "en": "You'll get a fair indication of what to listen for.",
+      "zh": "你会得到关于听什么的相当指示。",
+      "start": 277.27,
+      "end": 280.08
+    },
+    {
+      "speaker": "",
+      "en": "You might have measurements, so you may see letters like CM or MM or KM.",
+      "zh": "你可能有度量，所以你可能看到 CM 或 MM 或 KM 这样的字母。",
+      "start": 281.02,
+      "end": 288.13
+    },
+    {
+      "speaker": "",
+      "en": "You might have dates or months or seasons, so this can give you an indication as to what you are going to hear and what you need to listen for.",
+      "zh": "你可能有日期或月份或季节，所以这可以指示你将听到什么以及你需要听什么。",
+      "start": 288.87,
+      "end": 299.54
+    },
+    {
+      "speaker": "",
+      "en": "You're also likely to have someone spell out a name or a location in this part of the exam.",
+      "zh": "你也很可能在考试这部分听到有人拼读一个名字或地点。",
+      "start": 299.58,
+      "end": 306.65
+    },
+    {
+      "speaker": "",
+      "en": "For example, my name is Glenn, G-L-E-N-N, which is why, in the previous episode, I recommended getting the letter-sound recognition revised, making sure that you know the alphabet sounds and that you can recognise each letter individually.",
+      "zh": "例如，我的名字是 Glenn，G-L-E-N-N，这就是为什么在上一集中我建议复习字母发音识别，确保你知道字母表发音，并且能单独识别每个字母。",
+      "start": 307.59,
+      "end": 329.49
+    },
+    {
+      "speaker": "",
+      "en": "You're also likely to hear a phone number.",
+      "zh": "你也很可能会听到一个电话号码。",
+      "start": 329.53,
+      "end": 332.79
+    },
+    {
+      "speaker": "",
+      "en": "For example, my example phone number for this listening task is nine three three one six, one five zero. That's 9331 6150.",
+      "zh": "例如，我为这个听力任务举例的电话号码是九三三一六、一五零。就是 9331 6150。",
+      "start": 333.15,
+      "end": 342.99
+    },
+    {
+      "speaker": "",
+      "en": "It is often common for them to give you some kind of basic confusion.",
+      "zh": "他们常常会给你某种基本的混淆。",
+      "start": 344.25,
+      "end": 351.08
+    },
+    {
+      "speaker": "",
+      "en": "So when you're listening to the recording, make sure you always listen for the confirmation.",
+      "zh": "所以当你听录音时，确保你总是听确认。",
+      "start": 351.84,
+      "end": 357.15
+    },
+    {
+      "speaker": "",
+      "en": "For example, one of the voices might say something like, can you meet on Wednesday?",
+      "zh": "例如，一个声音可能会说：你能在星期三见面吗？",
+      "start": 357.93,
+      "end": 363.46
+    },
+    {
+      "speaker": "",
+      "en": "The other voice might say, I can't on Wednesday.",
+      "zh": "另一个声音可能会说：我星期三不行。",
+      "start": 363.52,
+      "end": 367.64
+    },
+    {
+      "speaker": "",
+      "en": "What about Tuesday?",
+      "zh": "星期二怎么样？",
+      "start": 367.8,
+      "end": 369.01
+    },
+    {
+      "speaker": "",
+      "en": "And then the first voice might say, okay, let's do it Tuesday.",
+      "zh": "然后第一个声音可能会说：好，我们星期二见。",
+      "start": 369.58,
+      "end": 373.93
+    },
+    {
+      "speaker": "",
+      "en": "And so the answer is Tuesday.",
+      "zh": "所以答案是星期二。",
+      "start": 374.89,
+      "end": 376.59
+    },
+    {
+      "speaker": "",
+      "en": "But Wednesday might be one of the possible answers.",
+      "zh": "但星期三可能是可能的答案之一。",
+      "start": 377.29,
+      "end": 380.66
+    },
+    {
+      "speaker": "",
+      "en": "And they are trying to confuse you with that.",
+      "zh": "他们试图用那个来混淆你。",
+      "start": 381.2,
+      "end": 383.01
+    },
+    {
+      "speaker": "",
+      "en": "It's the same if they are giving you directions as well.",
+      "zh": "如果他们给你指路也是一样。",
+      "start": 383.89,
+      "end": 387.31
+    },
+    {
+      "speaker": "",
+      "en": "As I mentioned in the previous episode, you don't lose points for a wrong answer.",
+      "zh": "正如我在上一集中提到的，答错不扣分。",
+      "start": 388.7,
+      "end": 393.46
+    },
+    {
+      "speaker": "",
+      "en": "So make sure you give a response even if you are not sure of the correct answer.",
+      "zh": "所以即使你不确定正确答案，也确保给出回答。",
+      "start": 393.88,
+      "end": 397.99
+    },
+    {
+      "speaker": "",
+      "en": "The questions will also be in chronological order as well.",
+      "zh": "题目也会按时间顺序排列。",
+      "start": 398.73,
+      "end": 402.13
+    },
+    {
+      "speaker": "",
+      "en": "So don't get confused.",
+      "zh": "所以不要混淆。",
+      "start": 402.71,
+      "end": 404.19
+    },
+    {
+      "speaker": "",
+      "en": "Don't lose where you are in the recording.",
+      "zh": "不要在录音中迷失位置。",
+      "start": 404.21,
+      "end": 406.83
+    },
+    {
+      "speaker": "",
+      "en": "Use the questions to help you place yourself.",
+      "zh": "用题目来帮助你定位自己。",
+      "start": 407.06,
+      "end": 409.44
+    },
+    {
+      "speaker": "",
+      "en": "From this little overview, you should have a good idea as to the things you need to study.",
+      "zh": "从这个小概述中，你应该对需要学习的东西有很好的了解。",
+      "start": 414.06,
+      "end": 422.6
+    },
+    {
+      "speaker": "",
+      "en": "Obviously, numbers being the biggest one, the most obvious one.",
+      "zh": "显然，数字是最大的、最明显的一个。",
+      "start": 422.62,
+      "end": 427.26
+    },
+    {
+      "speaker": "",
+      "en": "But also when we're talking about ordinal numbers, so first, second, third, fourth, fifth, fifteenth, fiftieth, sixtieth, etc.",
+      "zh": "但当我们谈论序数时也是如此，比如 first、second、third、fourth、fifth、fifteenth、fiftieth、sixtieth 等等。",
+      "start": 428.04,
+      "end": 436.34
+    },
+    {
+      "speaker": "",
+      "en": "But make sure you have a handle on the bigger numbers as well.",
+      "zh": "但确保你也掌握大数字。",
+      "start": 436.86,
+      "end": 440.28
+    },
+    {
+      "speaker": "",
+      "en": "So 100, 1,000, 1,500, 10,000, a million.",
+      "zh": "所以100、1,000、1,500、10,000、一百万。",
+      "start": 440.3,
+      "end": 445.31
+    },
+    {
+      "speaker": "",
+      "en": "All these will help you throughout the listening exam as well.",
+      "zh": "所有这些也将在整个听力考试中帮助你。",
+      "start": 445.91,
+      "end": 448.71
+    },
+    {
+      "speaker": "",
+      "en": "And also make sure that you have the increments down pat of this as well.",
+      "zh": "还要确保你熟练掌握这方面的增量。",
+      "start": 449.39,
+      "end": 453.66
+    },
+    {
+      "speaker": "",
+      "en": "So 150, 250, etc.",
+      "zh": "所以150、250等等。",
+      "start": 453.72,
+      "end": 454.52
+    },
+    {
+      "speaker": "",
+      "en": "These sorts of numbers will also help you.",
+      "zh": "这类数字也会帮助你。",
+      "start": 454.64,
+      "end": 459.29
+    },
+    {
+      "speaker": "",
+      "en": "You can also think about how you would direct someone on a map in order to get your directions correct.",
+      "zh": "你也可以想想你会如何在地图上给某人指路，以便把方向弄对。",
+      "start": 460.35,
+      "end": 470.0
+    },
+    {
+      "speaker": "",
+      "en": "So making sure that you have your left and right sorted, your north and south and east and west sorted.",
+      "zh": "所以确保你弄清左右、北南和东西。",
+      "start": 470.12,
+      "end": 475.55
+    },
+    {
+      "speaker": "",
+      "en": "These kinds of things are going to help you immensely during the exam.",
+      "zh": "这类东西将在考试中极大地帮助你。",
+      "start": 475.59,
+      "end": 480.55
+    },
+    {
+      "speaker": "",
+      "en": "It's also why listening to podcasts that have a bias towards numbers is also very helpful for you.",
+      "zh": "这也是为什么听偏向数字的播客对你也非常有帮助。",
+      "start": 481.47,
+      "end": 487.94
+    },
+    {
+      "speaker": "",
+      "en": "Previously, I've recommended science podcasts, but they're not the only ones.",
+      "zh": "之前我推荐过科学播客，但它们不是唯一的选择。",
+      "start": 488.44,
+      "end": 492.43
+    },
+    {
+      "speaker": "",
+      "en": "Things like economics podcasts can also be quite helpful when they're talking about percentages and numbers and so on and whatever.",
+      "zh": "像经济学播客这样的东西，在谈论百分比和数字等等时，也可能相当有帮助。",
+      "start": 492.65,
+      "end": 500.73
+    },
+    {
+      "speaker": "",
+      "en": "This will get you exposure to these numbers that you're definitely going to hear throughout the listening exam.",
+      "zh": "这将让你接触到这些你肯定会在整个听力考试中听到的数字。",
+      "start": 501.29,
+      "end": 507.13
+    },
+    {
+      "speaker": "",
+      "en": "But that's it for today's episode.",
+      "zh": "但今天这一集就到此为止。",
+      "start": 518.41,
+      "end": 520.9
+    },
+    {
+      "speaker": "",
+      "en": "It's not a long one.",
+      "zh": "它不长。",
+      "start": 520.94,
+      "end": 521.64
+    },
+    {
+      "speaker": "",
+      "en": "It's not a detailed one.",
+      "zh": "它不详细。",
+      "start": 521.68,
+      "end": 522.78
+    },
+    {
+      "speaker": "",
+      "en": "But, expanding on the listening tips that I've given you in the previous episode, this shouldn't be a problem for you.",
+      "zh": "但扩展我在上一集中给你的听力技巧，这对你不应该是个问题。",
+      "start": 522.82,
+      "end": 529.49
+    },
+    {
+      "speaker": "",
+      "en": "Just make sure that you have your numbers down pat, your alphabet down pat, and you will be on your way to getting 10 out of 10 possible correct answers in this section.",
+      "zh": "只要确保你熟练掌握数字、熟练掌握字母表，你就会走在在这一部分获得10道题全部答对的路上。",
+      "start": 530.01,
+      "end": 542.58
+    },
+    {
+      "speaker": "",
+      "en": "A reminder that your listening task for today is what is my phone number?",
+      "zh": "提醒一下，你今天的听力任务是：我的电话号码是多少？",
+      "start": 543.29,
+      "end": 547.48
+    },
+    {
+      "speaker": "",
+      "en": "The example phone number that I've given you in this episode.",
+      "zh": "我在本集中给你的示例电话号码。",
+      "start": 547.82,
+      "end": 551.77
+    },
+    {
+      "speaker": "",
+      "en": "In the next episode, we will be looking at Listening Part 2, which is slightly different.",
+      "zh": "在下一集中，我们将看听力第二部分，它稍有不同。",
+      "start": 552.89,
+      "end": 558.43
+    },
+    {
+      "speaker": "",
+      "en": "And also there are some other tips that we can use for getting a better mark in that part of the listening exam as well.",
+      "zh": "还有一些其他技巧，我们可以用它们在听力考试那部分获得更好的分数。",
+      "start": 558.63,
+      "end": 566.23
+    },
+    {
+      "speaker": "",
+      "en": "So from myself, Glenn, here at IELTS in the Sun, it's me saying, have a good one.",
+      "zh": "所以我是《IELTS in the Sun》的 Glenn，我说，祝你一切顺利。",
+      "start": 566.87,
+      "end": 572.4
+    },
+    {
+      "speaker": "",
+      "en": "Hooroo.",
+      "zh": "再见。",
+      "start": 572.46,
+      "end": 573.52
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 573.84,
+      "end": 574.18
+    },
+    {
+      "speaker": "",
+      "en": "See ya.",
+      "zh": "回头见。",
+      "start": 574.64,
+      "end": 581.63
+    }
+  ]
+}

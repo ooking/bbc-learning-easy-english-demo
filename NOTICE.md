@@ -41,3 +41,16 @@ JSON, manually proofread; Chinese translations are original to this
 project (revised sentence by sentence from the subtitle draft). Audio
 and original text remain © their respective owners. Personal,
 non-commercial study use; removal on request.
+
+## IELTS courses (content)
+
+IELTS Speaking for Success, IELTS Energy English 7+, IELTS Podcast,
+IELTS with Fiona, IELTS in the Sun and My IELTS Classroom Podcast are
+audio podcasts (not video-origin). Episode audio is not stored in
+this repository; playback defaults to the ListenLeap mirror CDN
+(static.listenleap.com) and falls back to the original direct link.
+English text comes from ListenLeap ASR subtitle JSON, manually
+proofread; Chinese translations are original to this project
+(translated/revised sentence by sentence). Audio and original text
+remain © their respective owners. Personal, non-commercial study
+use; removal on request.

@@ -1,0 +1,1896 @@
+{
+  "id": "iwf-30c98ad5840a",
+  "pid": "30c98ad5840a967cf4f62ce544b75289",
+  "title": "IELTS Reading: Plant thermometers 🌡️",
+  "date": "2025-05-08",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/d3dbf0/podcast/play/102308458/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-7%2Fd567818f-a08c-a16b-e41b-6d9594fbaecb.m4a",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/af1aff93-77dc-4242-bec2-27955384cb42.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1812,
+  "vocab": [
+    {
+      "term": "photoreceptor",
+      "definition": "a molecule or cell that responds to light",
+      "zh": "光受体"
+    },
+    {
+      "term": "resilient",
+      "definition": "able to withstand or recover from difficult conditions",
+      "zh": "有韧性的；能耐受的"
+    },
+    {
+      "term": "yield",
+      "definition": "the amount of a crop produced",
+      "zh": "产量"
+    },
+    {
+      "term": "thermal stress",
+      "definition": "harm caused by extreme heat",
+      "zh": "热胁迫"
+    },
+    {
+      "term": "phytochrome",
+      "definition": "a light-sensitive pigment in plants",
+      "zh": "光敏色素"
+    },
+    {
+      "term": "dark reversion",
+      "definition": "the change of phytochromes back to their inactive state in darkness",
+      "zh": "暗回复"
+    },
+    {
+      "term": "hedging",
+      "definition": "using cautious language to avoid making absolute claims",
+      "zh": "模糊限定；谨慎措辞"
+    },
+    {
+      "term": "pinpoint",
+      "definition": "to identify something exactly",
+      "zh": "准确指出；精确定位"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hi guys, this is Fiona from IELTS with Fiona and the Members Academy.",
+      "zh": "大家好，我是 Fiona，来自 IELTS with Fiona 和 Members Academy。",
+      "start": 1.2,
+      "end": 6.32
+    },
+    {
+      "speaker": "",
+      "en": "Now the reading I'm looking at today.",
+      "zh": "说说我今天看的这篇阅读。",
+      "start": 7.32,
+      "end": 9.89
+    },
+    {
+      "speaker": "",
+      "en": "Believe it or not, I planned this reading to coincide with the first day of spring, which was March the 1st, and then, when I planned the lesson, I found the reading so difficult that I kept putting it off.",
+      "zh": "信不信由你，我原本计划让这篇阅读与春天的第一天，也就是 3 月 1 日相配合，后来备课时发现这篇阅读太难，就一直拖延。",
+      "start": 10.45,
+      "end": 27.57
+    },
+    {
+      "speaker": "",
+      "en": "I waited till April the 1st and then May the 1st came, and I still haven't done a podcast on this.",
+      "zh": "我等到 4 月 1 日，然后 5 月 1 日也来了，我还是没做关于它的播客。",
+      "start": 28.09,
+      "end": 38.01
+    },
+    {
+      "speaker": "",
+      "en": "I find it really difficult.",
+      "zh": "我觉得它真的很难。",
+      "start": 38.69,
+      "end": 40.19
+    },
+    {
+      "speaker": "",
+      "en": "It's Passage 3 from Academic Book 16, and it's Test 3, so it is a difficult reading.",
+      "zh": "这是学术类第 16 册 Test 3 的 Passage 3，所以是一篇难的阅读。",
+      "start": 40.21,
+      "end": 51.02
+    },
+    {
+      "speaker": "",
+      "en": "I've even asked ChatGPT to make a simplified version.",
+      "zh": "我甚至让 ChatGPT 做了一个简化版。",
+      "start": 51.58,
+      "end": 57.02
+    },
+    {
+      "speaker": "",
+      "en": "So do bear with me.",
+      "zh": "所以请多包涵。",
+      "start": 57.72,
+      "end": 59.5
+    },
+    {
+      "speaker": "",
+      "en": "I am going to give you some hope that when you get a difficult text, the questions tend to be easier.",
+      "zh": "我想给你们一点希望：当你遇到难的文本时，题目往往更容易。",
+      "start": 60.02,
+      "end": 71.13
+    },
+    {
+      "speaker": "",
+      "en": "So I'm going to show you why I think that the questions are actually okay.",
+      "zh": "所以我来向你们说明为什么我觉得题目其实还好。",
+      "start": 71.86,
+      "end": 78.28
+    },
+    {
+      "speaker": "",
+      "en": "So the title is 'Plant thermometer triggers springtime growth by measuring night-time heat'.",
+      "zh": "标题是《植物温度计通过测量夜间热量触发春季生长》。",
+      "start": 79.77,
+      "end": 91.84
+    },
+    {
+      "speaker": "",
+      "en": "So we know it's something about plants and how they grow in response to the weather and heat, and they grow, actually.",
+      "zh": "我们知道它讲的是植物以及它们如何响应天气和热量生长，而且它们确实会生长。",
+      "start": 92.98,
+      "end": 105.02
+    },
+    {
+      "speaker": "",
+      "en": "They give us a subtitle which explains that again.",
+      "zh": "他们还给了一个副标题，再次说明这一点。",
+      "start": 105.14,
+      "end": 109.47
+    },
+    {
+      "speaker": "",
+      "en": "I thought it might be useful here to talk about prefixes and how they can help you guess words.",
+      "zh": "我觉得在这里谈谈前缀以及它们如何帮助猜词，可能会有用。",
+      "start": 109.48,
+      "end": 121.06
+    },
+    {
+      "speaker": "",
+      "en": "So you probably know thermometer and what it is.",
+      "zh": "你们大概知道 thermometer（温度计）以及它是什么。",
+      "start": 121.92,
+      "end": 127.95
+    },
+    {
+      "speaker": "",
+      "en": "It measures heat.",
+      "zh": "它测量热量。",
+      "start": 128.07,
+      "end": 129.74
+    },
+    {
+      "speaker": "",
+      "en": "So thermo means heat.",
+      "zh": "所以 thermo 表示热。",
+      "start": 129.84,
+      "end": 132.2
+    },
+    {
+      "speaker": "",
+      "en": "But the first line here is 'a photoreceptor molecule'.",
+      "zh": "但这里第一行是 photoreceptor molecule（光受体分子）。",
+      "start": 133.38,
+      "end": 139.46
+    },
+    {
+      "speaker": "",
+      "en": "So, of course, you know, photograph and other words beginning with photo.",
+      "zh": "当然，你们知道 photograph（照片）和其他以 photo 开头的词。",
+      "start": 139.88,
+      "end": 144.79
+    },
+    {
+      "speaker": "",
+      "en": "So I think it might help us guess some meanings here that photo means light.",
+      "zh": "所以我觉得这能帮助我们猜一些意思：photo 表示光。",
+      "start": 145.11,
+      "end": 151.61
+    },
+    {
+      "speaker": "",
+      "en": "So the first line says 'a photoreceptor molecule in plant cells'.",
+      "zh": "第一行说的是植物细胞中的一种光受体分子。",
+      "start": 152.85,
+      "end": 160.9
+    },
+    {
+      "speaker": "",
+      "en": "So it's something in the plant cells which help the plants recognize light or react to light.",
+      "zh": "所以它是植物细胞中帮助植物识别光或对光作出反应的东西。",
+      "start": 161.44,
+      "end": 171.55
+    },
+    {
+      "speaker": "",
+      "en": "So we can guess that plants have these molecules, these cells.",
+      "zh": "我们可以猜测植物有这些分子、这些细胞。",
+      "start": 172.84,
+      "end": 178.54
+    },
+    {
+      "speaker": "",
+      "en": "We can guess, we know that plants react to light and heat, but according to this article, they've discovered that the thing which reacts to light actually changes at night time and then it reacts to heat.",
+      "zh": "我们可以猜测，我们知道植物对光和热有反应，但据这篇文章，他们发现对光作出反应的东西实际上在夜间会改变，然后对热作出反应。",
+      "start": 179.22,
+      "end": 201.12
+    },
+    {
+      "speaker": "",
+      "en": "Apparently, they didn't know this before.",
+      "zh": "显然，他们以前并不知道这一点。",
+      "start": 202.08,
+      "end": 204.36
+    },
+    {
+      "speaker": "",
+      "en": "So the first sentence says a photoreceptor molecule in plant cells has been found to have a second job as a thermometer after dark, allowing plants to read seasonal temperature changes.",
+      "zh": "第一句话说，植物细胞中的一种光受体分子被发现还有第二份工作：天黑后充当温度计，让植物能够读取季节性的温度变化。",
+      "start": 204.74,
+      "end": 227.34
+    },
+    {
+      "speaker": "",
+      "en": "I thought that was obvious, but maybe it wasn't.",
+      "zh": "我以为这是显而易见的，但也许不是。",
+      "start": 228.6,
+      "end": 231.93
+    },
+    {
+      "speaker": "",
+      "en": "I'm not a scientist.",
+      "zh": "我不是科学家。",
+      "start": 232.11,
+      "end": 233.29
+    },
+    {
+      "speaker": "",
+      "en": "What do I know?",
+      "zh": "我懂什么呢？",
+      "start": 233.53,
+      "end": 234.27
+    },
+    {
+      "speaker": "",
+      "en": "I thought that plants reacted to heat as well as light.",
+      "zh": "我以为植物既对热有反应，也对光有反应。",
+      "start": 234.77,
+      "end": 238.65
+    },
+    {
+      "speaker": "",
+      "en": "Maybe we will learn more during the article.",
+      "zh": "也许我们在文章中会了解更多。",
+      "start": 240.4,
+      "end": 243.54
+    },
+    {
+      "speaker": "",
+      "en": "Scientists say the discovery could help breed crops that are more resilient to the temperatures expected to result from climate change.",
+      "zh": "科学家说，这一发现可能有助于培育更能耐受气候变化预计带来的温度的作物。",
+      "start": 244.7,
+      "end": 259.44
+    },
+    {
+      "speaker": "",
+      "en": "So some really good vocabulary coming up here.",
+      "zh": "接下来会有一些很好的词汇。",
+      "start": 261.21,
+      "end": 264.39
+    },
+    {
+      "speaker": "",
+      "en": "Very typical IELTS vocabulary about crops and how we make them resilient, stronger, resistant, and the problems we expect from climate change.",
+      "zh": "非常典型的雅思词汇，关于作物以及我们如何让它们更具韧性、更强、更有抵抗力，还有我们预计气候变化会带来的问题。",
+      "start": 264.43,
+      "end": 279.75
+    },
+    {
+      "speaker": "",
+      "en": "So that's the introduction, and paragraphs A and B seem to kind of say the same thing.",
+      "zh": "这就是引言，A 段和 B 段似乎在说同样的事。",
+      "start": 281.09,
+      "end": 289.12
+    },
+    {
+      "speaker": "",
+      "en": "Basically, they introduce an international team of scientists from Cambridge University who have discovered the thermometer molecule helps plants develop according to seasonal temperature changes. They've revealed that the molecules are called phytochromes. Now again, you don't need to know that word because they've told you that they are a kind of molecule.",
+      "zh": "基本上他们介绍说，一个来自剑桥大学的国际科学家团队发现这种温度计分子帮助植物根据季节性温度变化发育；他们揭示这些分子叫光敏色素——同样，你不需要知道这个词，因为他们已经告诉你它们是一种分子。",
+      "start": 289.98,
+      "end": 319.99
+    },
+    {
+      "speaker": "",
+      "en": "But again, for future reference, phyto, P-H-Y-T-O, means plant, and chrome means colour.",
+      "zh": "不过为了以后参考，phyto（P-H-Y-T-O）表示植物，chrome 表示颜色。",
+      "start": 320.03,
+      "end": 330.2
+    },
+    {
+      "speaker": "",
+      "en": "So we've got phytochromes.",
+      "zh": "所以我们有了 phytochromes（光敏色素）。",
+      "start": 330.96,
+      "end": 332.58
+    },
+    {
+      "speaker": "",
+      "en": "That's what they're called, and they're molecules.",
+      "zh": "这就是它们的名字，它们是分子。",
+      "start": 332.66,
+      "end": 335.64
+    },
+    {
+      "speaker": "",
+      "en": "They are used by plants to detect light during the day.",
+      "zh": "植物用它们在白天探测光。",
+      "start": 336.36,
+      "end": 340.37
+    },
+    {
+      "speaker": "",
+      "en": "They've just told us they actually change their function in darkness to become temperature gauges that measure the heat of the night.",
+      "zh": "他们刚告诉我们，它们实际上在黑暗中改变功能，成为测量夜间热量的温度计。",
+      "start": 340.41,
+      "end": 350.62
+    },
+    {
+      "speaker": "",
+      "en": "So we know this now.",
+      "zh": "所以我们现在知道了。",
+      "start": 351.6,
+      "end": 352.68
+    },
+    {
+      "speaker": "",
+      "en": "And this.",
+      "zh": "还有这个。",
+      "start": 354.86,
+      "end": 355.74
+    },
+    {
+      "speaker": "",
+      "en": "It says.",
+      "zh": "上面写着。",
+      "start": 356.84,
+      "end": 357.4
+    },
+    {
+      "speaker": "",
+      "en": "The new findings show that these molecules control genetic switches in response to temperature as well as light to dictate plant development.",
+      "zh": "新发现表明，这些分子根据温度和光来控制基因开关，从而决定植物的发育。",
+      "start": 357.5,
+      "end": 371.89
+    },
+    {
+      "speaker": "",
+      "en": "So I think there's no harm in hearing these words repeated again and again, because they help us remember them and they help us to understand them better.",
+      "zh": "我觉得多听几遍这些词没有坏处，因为它们能帮助我们记住，也帮助我们更好地理解。",
+      "start": 372.61,
+      "end": 384.85
+    },
+    {
+      "speaker": "",
+      "en": "So I am going to read a little bit.",
+      "zh": "所以我要读一点。",
+      "start": 384.89,
+      "end": 388.41
+    },
+    {
+      "speaker": "",
+      "en": "You might think this is the same, but it's paraphrasing in a different way, saying the same thing in a different way.",
+      "zh": "你可能觉得这是一样的，但它是在用不同方式改述，用不同方式说同一件事。",
+      "start": 388.69,
+      "end": 396.24
+    },
+    {
+      "speaker": "",
+      "en": "So in paragraph B, again it says the same thing.",
+      "zh": "B 段又说了同样的事。",
+      "start": 397.04,
+      "end": 400.4
+    },
+    {
+      "speaker": "",
+      "en": "At night, these molecules change state, and they change the pace.",
+      "zh": "夜间，这些分子改变状态，改变速度。",
+      "start": 400.44,
+      "end": 407.47
+    },
+    {
+      "speaker": "",
+      "en": "So the speed in proportion to temperature.",
+      "zh": "也就是速度与温度成比例。",
+      "start": 407.71,
+      "end": 412.71
+    },
+    {
+      "speaker": "",
+      "en": "So they maybe speed up or slow down depending on the temperature, exactly like a thermometer, and the warmer it is, the faster the change, and this stimulates plant growth.",
+      "zh": "所以它们可能根据温度加速或减慢，正像温度计一样，温度越高，变化越快，这会刺激植物生长。",
+      "start": 413.27,
+      "end": 429.73
+    },
+    {
+      "speaker": "",
+      "en": "Again, this is kind of guessable.",
+      "zh": "同样，这多少是可以猜到的。",
+      "start": 430.55,
+      "end": 433.77
+    },
+    {
+      "speaker": "",
+      "en": "And it even says that.",
+      "zh": "文章甚至也这么说。",
+      "start": 434.29,
+      "end": 435.67
+    },
+    {
+      "speaker": "",
+      "en": "In paragraph C, it says farmers and gardeners have known for hundreds of years that plants respond to temperature.",
+      "zh": "C 段说，农民和园丁几百年来就知道植物对温度有反应。",
+      "start": 435.81,
+      "end": 446.21
+    },
+    {
+      "speaker": "",
+      "en": "Warm winters cause trees and flowers to bud early.",
+      "zh": "暖冬会使树木和花朵提前发芽。",
+      "start": 447.11,
+      "end": 451.82
+    },
+    {
+      "speaker": "",
+      "en": "Something humans have long used to predict weather and harvest times.",
+      "zh": "人类长期以来用这一点来预测天气和收获时间。",
+      "start": 453.0,
+      "end": 458.97
+    },
+    {
+      "speaker": "",
+      "en": "This is nothing new.",
+      "zh": "这没什么新鲜的。",
+      "start": 459.35,
+      "end": 460.35
+    },
+    {
+      "speaker": "",
+      "en": "But the latest research pinpoints for the first time a mechanism in plants that reacts to temperature.",
+      "zh": "但最新研究首次 pinpoint（准确指出）了植物中对温度作出反应的机制。",
+      "start": 461.21,
+      "end": 470.86
+    },
+    {
+      "speaker": "",
+      "en": "OK, so it's saying the same thing again.",
+      "zh": "好吧，它又在说同样的事。",
+      "start": 471.69,
+      "end": 473.53
+    },
+    {
+      "speaker": "",
+      "en": "Now, paragraph D says why this is important.",
+      "zh": "现在 D 段说这为什么重要。",
+      "start": 475.29,
+      "end": 478.48
+    },
+    {
+      "speaker": "",
+      "en": "So it comes back to this idea of climate change and how plants might need to adapt.",
+      "zh": "它回到气候变化这个想法，以及植物可能需要如何适应。",
+      "start": 478.62,
+      "end": 487.25
+    },
+    {
+      "speaker": "",
+      "en": "ADAPT, it says.",
+      "zh": "ADAPT（适应），上面写着。",
+      "start": 488.5,
+      "end": 489.54
+    },
+    {
+      "speaker": "",
+      "en": "With weather and temperatures set to become more unpredictable due to climate change, researchers say the discovery could help us breed tougher crops, so stronger crops.",
+      "zh": "随着天气和温度因气候变化而变得更加不可预测，研究人员说这一发现可能帮助我们培育更强韧的作物，也就是更强的作物。",
+      "start": 489.56,
+      "end": 507.54
+    },
+    {
+      "speaker": "",
+      "en": "It is estimated that agricultural yields — now this yield word comes up a lot in the topic of farming and agriculture.",
+      "zh": "据估计，农业产量——yield 这个词在农业话题中经常出现。",
+      "start": 509.52,
+      "end": 520.83
+    },
+    {
+      "speaker": "",
+      "en": "So meaning how much the land produces.",
+      "zh": "意思是土地产出多少。",
+      "start": 520.89,
+      "end": 524.52
+    },
+    {
+      "speaker": "",
+      "en": "And at the moment, we're not producing enough, it says.",
+      "zh": "而目前，我们产得不够，文章说。",
+      "start": 525.58,
+      "end": 529.73
+    },
+    {
+      "speaker": "",
+      "en": "Yields will need to double by 2050, to double.",
+      "zh": "产量到 2050 年需要翻一番，翻一番。",
+      "start": 530.35,
+      "end": 536.4
+    },
+    {
+      "speaker": "",
+      "en": "But climate change is a major threat to achieving this.",
+      "zh": "但气候变化是实现这一目标的重大威胁。",
+      "start": 537.76,
+      "end": 543.29
+    },
+    {
+      "speaker": "",
+      "en": "This is important later on when we look at the questions.",
+      "zh": "这一点在我们后面看题目时很重要。",
+      "start": 544.3,
+      "end": 547.42
+    },
+    {
+      "speaker": "",
+      "en": "We need it to double, but climate change might stop this.",
+      "zh": "我们需要它翻一番，但气候变化可能阻止这一点。",
+      "start": 548.11,
+      "end": 552.15
+    },
+    {
+      "speaker": "",
+      "en": "Crops, key crops such as wheat and rice are sensitive to high temperatures.",
+      "zh": "小麦和水稻等关键作物对高温敏感。",
+      "start": 553.38,
+      "end": 559.99
+    },
+    {
+      "speaker": "",
+      "en": "Thermal stress.",
+      "zh": "热胁迫。",
+      "start": 561.61,
+      "end": 563.11
+    },
+    {
+      "speaker": "",
+      "en": "Now we had that word from thermometer, thermal meaning heat.",
+      "zh": "我们刚从 thermometer 学了这个词，thermal 表示热。",
+      "start": 563.21,
+      "end": 567.68
+    },
+    {
+      "speaker": "",
+      "en": "Thermal stress reduces crop yields by 10% for every one-degree increase in temperature.",
+      "zh": "热胁迫使作物产量每升高一摄氏度就下降 10%。",
+      "start": 568.48,
+      "end": 577.72
+    },
+    {
+      "speaker": "",
+      "en": "And so, according to Philip Wigge from Cambridge, discovering the molecules that allow plants to sense temperature has the potential to accelerate, to speed up, the breeding of crops.",
+      "zh": "因此，据剑桥的 Philip Wigge 说，发现让植物感知温度的分子，有可能加速作物的培育。",
+      "start": 579.24,
+      "end": 598.04
+    },
+    {
+      "speaker": "",
+      "en": "Resilient to — another important word — resilient to thermal stress and climate change.",
+      "zh": "对……有韧性，又一个重要词，对热胁迫和气候变化有韧性。",
+      "start": 598.52,
+      "end": 606.17
+    },
+    {
+      "speaker": "",
+      "en": "So again, a little repetition there.",
+      "zh": "又有一点重复。",
+      "start": 606.19,
+      "end": 608.85
+    },
+    {
+      "speaker": "",
+      "en": "They seem to keep saying the same thing in a different way.",
+      "zh": "他们似乎不断用不同方式说同一件事。",
+      "start": 608.99,
+      "end": 613.03
+    },
+    {
+      "speaker": "",
+      "en": "Now, this is where the difficulty comes in when they explain the scientific process behind this.",
+      "zh": "现在，难点来了：他们解释这背后的科学过程。",
+      "start": 613.88,
+      "end": 620.98
+    },
+    {
+      "speaker": "",
+      "en": "So first of all, in their active state, these molecules restrict plant growth.",
+      "zh": "首先，在活跃状态下，这些分子抑制植物生长。",
+      "start": 622.52,
+      "end": 630.12
+    },
+    {
+      "speaker": "",
+      "en": "So that's what I found difficult: that when they are active, they actually slow down the growth.",
+      "zh": "这就是我觉得难的地方：它们活跃时实际上会减慢生长。",
+      "start": 630.66,
+      "end": 638.49
+    },
+    {
+      "speaker": "",
+      "en": "So think about that.",
+      "zh": "想一想。",
+      "start": 640.23,
+      "end": 641.29
+    },
+    {
+      "speaker": "",
+      "en": "During the day sunlight makes these molecules active.",
+      "zh": "白天，阳光使这些分子变得活跃。",
+      "start": 643.42,
+      "end": 649.6
+    },
+    {
+      "speaker": "",
+      "en": "But this slows down growth.",
+      "zh": "但这会减慢生长。",
+      "start": 650.12,
+      "end": 653.17
+    },
+    {
+      "speaker": "",
+      "en": "I thought sunlight made things grow, but actually sunlight activates these molecules which restrict and slow down the growth of the plant.",
+      "zh": "我以为阳光使东西生长，但实际上阳光激活这些分子，而它们抑制、减慢植物的生长。",
+      "start": 654.67,
+      "end": 668.06
+    },
+    {
+      "speaker": "",
+      "en": "So an easy way they explain to understand this is if a plant is in the shade, away from sun, then these restrictions are inactivated.",
+      "zh": "所以他们给出的一个容易理解的解释是：如果植物在阴凉处、远离阳光，这些抑制就会被解除。",
+      "start": 669.34,
+      "end": 684.64
+    },
+    {
+      "speaker": "",
+      "en": "So it helps the plant grow faster in order to find sunlight again.",
+      "zh": "这样植物就能长得更快，以便重新找到阳光。",
+      "start": 685.76,
+      "end": 692.35
+    },
+    {
+      "speaker": "",
+      "en": "Do you see what I mean?",
+      "zh": "你明白我的意思吗？",
+      "start": 693.79,
+      "end": 694.75
+    },
+    {
+      "speaker": "",
+      "en": "I think that's tricky.",
+      "zh": "我觉得这很 tricky（棘手）。",
+      "start": 694.77,
+      "end": 696.4
+    },
+    {
+      "speaker": "",
+      "en": "And this is how plants compete to escape each other's shade.",
+      "zh": "植物就是这样竞争、摆脱彼此的阴影的。",
+      "start": 698.26,
+      "end": 703.05
+    },
+    {
+      "speaker": "",
+      "en": "But at night, It's different.",
+      "zh": "但夜间不同。",
+      "start": 705.37,
+      "end": 707.7
+    },
+    {
+      "speaker": "",
+      "en": "So, instead of this rapid deactivation following sundown, the molecules change from active to inactive.",
+      "zh": "与日落后那种快速失活不同，这些分子从活跃逐渐变为不活跃。",
+      "start": 709.48,
+      "end": 720.98
+    },
+    {
+      "speaker": "",
+      "en": "Now remember when they are active, they slow growth.",
+      "zh": "记住，它们活跃时会减慢生长。",
+      "start": 721.06,
+      "end": 725.78
+    },
+    {
+      "speaker": "",
+      "en": "So when they are inactive, that means growth can happen.",
+      "zh": "所以它们不活跃时，就意味着生长可以发生。",
+      "start": 726.57,
+      "end": 731.53
+    },
+    {
+      "speaker": "",
+      "en": "And this is called dark reversion.",
+      "zh": "这叫做暗回复（dark reversion）。",
+      "start": 733.37,
+      "end": 736.47
+    },
+    {
+      "speaker": "",
+      "en": "Just as mercury rises in a thermometer, the rate at which these phytochromes revert to their inactive state is a direct measure of temperature.",
+      "zh": "正如温度计中的水银上升一样，这些光敏色素回复到不活跃状态的速率直接衡量温度。",
+      "start": 737.86,
+      "end": 754.64
+    },
+    {
+      "speaker": "",
+      "en": "So it's like the speed at which they become inactive depends on the temperature and it can measure the temperature.",
+      "zh": "也就是说，它们变不活跃的速度取决于温度，并且能测量温度。",
+      "start": 755.18,
+      "end": 764.98
+    },
+    {
+      "speaker": "",
+      "en": "Paragraph F explains more: the lower the temperature, the slower they become inactive.",
+      "zh": "F 段进一步解释：温度越低，它们变不活跃越慢。",
+      "start": 767.84,
+      "end": 776.21
+    },
+    {
+      "speaker": "",
+      "en": "So they spend more time in their active state suppressing growth.",
+      "zh": "所以它们在活跃状态停留更久，抑制生长。",
+      "start": 778.25,
+      "end": 786.42
+    },
+    {
+      "speaker": "",
+      "en": "So remember, while they are active they push down the growth.",
+      "zh": "记住，它们活跃时会把生长压下去。",
+      "start": 786.52,
+      "end": 790.92
+    },
+    {
+      "speaker": "",
+      "en": "Think of it like that.",
+      "zh": "这样想。",
+      "start": 791.0,
+      "end": 792.16
+    },
+    {
+      "speaker": "",
+      "en": "They're actively pushing down the growth when they are active.",
+      "zh": "它们活跃时在主动压制生长。",
+      "start": 792.82,
+      "end": 797.57
+    },
+    {
+      "speaker": "",
+      "en": "And this is why plants are slower to grow in winter.",
+      "zh": "这就是植物在冬天生长较慢的原因。",
+      "start": 799.13,
+      "end": 802.59
+    },
+    {
+      "speaker": "",
+      "en": "Warm temperatures accelerate dark reversion.",
+      "zh": "温暖的温度加速暗回复。",
+      "start": 803.97,
+      "end": 809.2
+    },
+    {
+      "speaker": "",
+      "en": "This is where I started to get lost.",
+      "zh": "我就是从这里开始跟不上了。",
+      "start": 809.74,
+      "end": 811.82
+    },
+    {
+      "speaker": "",
+      "en": "So phytochromes rapidly reach an inactive state.",
+      "zh": "所以光敏色素迅速达到不活跃状态。",
+      "start": 813.43,
+      "end": 819.6
+    },
+    {
+      "speaker": "",
+      "en": "Oh my God.",
+      "zh": "天哪。",
+      "start": 820.12,
+      "end": 821.11
+    },
+    {
+      "speaker": "",
+      "en": "Allowing genes to be expressed and plant growth to resume.",
+      "zh": "让基因得以表达，植物生长得以恢复。",
+      "start": 823.15,
+      "end": 827.79
+    },
+    {
+      "speaker": "",
+      "en": "You know they still.",
+      "zh": "你知道，他们还是……",
+      "start": 828.22,
+      "end": 829.36
+    },
+    {
+      "speaker": "",
+      "en": "They're saying the same thing, but they.",
+      "zh": "他们在说同一件事，但他们……",
+      "start": 829.44,
+      "end": 831.88
+    },
+    {
+      "speaker": "",
+      "en": "I think the difficulty is it looks like they're saying something new, but they're not.",
+      "zh": "我觉得难点在于，看起来他们在说新东西，但其实不是。",
+      "start": 832.18,
+      "end": 837.01
+    },
+    {
+      "speaker": "",
+      "en": "They keep saying when these molecules are inactive, not working, that's when the plant can grow.",
+      "zh": "他们不断说，当这些分子不活跃、不工作时，植物才能生长。",
+      "start": 837.53,
+      "end": 847.03
+    },
+    {
+      "speaker": "",
+      "en": "So we're nearly finished, don't worry.",
+      "zh": "我们快讲完了，别担心。",
+      "start": 849.73,
+      "end": 851.59
+    },
+    {
+      "speaker": "",
+      "en": "Paragraph G. Some plants use day length as an indicator of the season.",
+      "zh": "G 段。有些植物用日长作为季节的指标。",
+      "start": 852.61,
+      "end": 860.24
+    },
+    {
+      "speaker": "",
+      "en": "Other species, such as daffodils, the national symbol of my country Wales, have considerable temperature sensitivity.",
+      "zh": "其他物种，如水仙花——我祖国威尔士的国家象征——对温度相当敏感。",
+      "start": 861.3,
+      "end": 871.71
+    },
+    {
+      "speaker": "",
+      "en": "And they can flower months in advance during a warm winter.",
+      "zh": "在暖冬里，它们能提前几个月开花。",
+      "start": 872.27,
+      "end": 877.93
+    },
+    {
+      "speaker": "",
+      "en": "So if you've seen daffodils in maybe January or February, it's because they are sensitive, very sensitive to day length.",
+      "zh": "所以如果你在一月或二月看到水仙花，那是因为它们敏感，对日长非常敏感。",
+      "start": 878.98,
+      "end": 889.53
+    },
+    {
+      "speaker": "",
+      "en": "According to this,",
+      "zh": "据此，",
+      "start": 889.83,
+      "end": 890.67
+    },
+    {
+      "speaker": "",
+      "en": "And then it mentions a kind of old, well-known rhyme that was used to predict the coming season.",
+      "zh": "然后它提到一种古老的、广为人知的韵语，过去用来预测即将到来的季节。",
+      "start": 893.77,
+      "end": 903.06
+    },
+    {
+      "speaker": "",
+      "en": "It said, 'Oak before ash, we'll have a splash', meaning if the oak tree flowers before the ash tree, we'll have a splash, it will rain.",
+      "zh": "它说，橡树先于白蜡树，我们将有阵雨，意思是如果橡树在白蜡树之前开花，我们就会有阵雨，就会下雨。",
+      "start": 903.82,
+      "end": 914.0
+    },
+    {
+      "speaker": "",
+      "en": "But if the ash comes before the oak, we're in for a soak.",
+      "zh": "但如果白蜡树先于橡树，我们就会被淋透。",
+      "start": 915.36,
+      "end": 919.99
+    },
+    {
+      "speaker": "",
+      "en": "We'll have a strong rain.",
+      "zh": "会有大雨。",
+      "start": 920.0,
+      "end": 922.13
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 922.29,
+      "end": 922.77
+    },
+    {
+      "speaker": "",
+      "en": "I've never heard that rhyme, but it's in the questions later.",
+      "zh": "我从没听过那首韵语，但它在后面的题目里。",
+      "start": 922.89,
+      "end": 926.86
+    },
+    {
+      "speaker": "",
+      "en": "So I have to show it to you.",
+      "zh": "所以我得给你们看。",
+      "start": 926.88,
+      "end": 928.5
+    },
+    {
+      "speaker": "",
+      "en": "This scientist explains the science behind this.",
+      "zh": "这位科学家解释了这背后的科学。",
+      "start": 930.28,
+      "end": 934.51
+    },
+    {
+      "speaker": "",
+      "en": "Oak trees rely much more on temperature, whereas ash trees rely more on day length.",
+      "zh": "橡树更多依赖温度，而白蜡树更多依赖日长。",
+      "start": 935.31,
+      "end": 946.05
+    },
+    {
+      "speaker": "",
+      "en": "And that science explains the saying.",
+      "zh": "这门科学解释了那句俗语。",
+      "start": 948.41,
+      "end": 952.03
+    },
+    {
+      "speaker": "",
+      "en": "I'm not going to go into that.",
+      "zh": "我不打算深入讲。",
+      "start": 952.13,
+      "end": 953.39
+    },
+    {
+      "speaker": "",
+      "en": "It's no point.",
+      "zh": "没意义。",
+      "start": 953.83,
+      "end": 954.45
+    },
+    {
+      "speaker": "",
+      "en": "But it does come up later in the questions.",
+      "zh": "但它确实在后面的题目中出现。",
+      "start": 954.81,
+      "end": 956.68
+    },
+    {
+      "speaker": "",
+      "en": "Finally, paragraph H.",
+      "zh": "最后，H 段。",
+      "start": 958.48,
+      "end": 960.62
+    },
+    {
+      "speaker": "",
+      "en": "The new findings are the culmination of 12 years of research involving scientists from Germany, Argentina and the US, as well as the Cambridge team.",
+      "zh": "新发现是 12 年研究的成果，参与的有来自德国、阿根廷和美国的科学家，以及剑桥团队。",
+      "start": 961.14,
+      "end": 972.29
+    },
+    {
+      "speaker": "",
+      "en": "Now, this is important.",
+      "zh": "这一点很重要。",
+      "start": 973.32,
+      "end": 974.5
+    },
+    {
+      "speaker": "",
+      "en": "The work was done in a model system using a mustard plant called Arabidopsis.",
+      "zh": "这项工作是在一个模型系统中使用一种叫拟南芥（Arabidopsis）的芥菜类植物完成的。",
+      "start": 974.83,
+      "end": 984.74
+    },
+    {
+      "speaker": "",
+      "en": "Now that's in italics so that will help us find an answer later.",
+      "zh": "这个词是斜体，这能帮助我们之后找答案。",
+      "start": 984.82,
+      "end": 988.81
+    },
+    {
+      "speaker": "",
+      "en": "And that's about it.",
+      "zh": "就这些了。",
+      "start": 991.09,
+      "end": 992.93
+    },
+    {
+      "speaker": "",
+      "en": "That's it.",
+      "zh": "就这些。",
+      "start": 993.07,
+      "end": 993.51
+    },
+    {
+      "speaker": "",
+      "en": "I won't explain any more.",
+      "zh": "我不再解释了。",
+      "start": 994.15,
+      "end": 995.69
+    },
+    {
+      "speaker": "",
+      "en": "It's very complicated so let's move on to look at the questions.",
+      "zh": "它非常复杂，所以我们转到题目吧。",
+      "start": 996.19,
+      "end": 999.96
+    },
+    {
+      "speaker": "",
+      "en": "Now, the first set of questions is True/False/Not Given, and 27 said — maybe you could try to guess this from what you know already of the tips I give you about True/False/Not Given — the Cambridge scientists' discovery of the thermometer molecule caused surprise among other scientists. Well, to be honest, there's no mention of other scientists apart from maybe at the end, but it doesn't mention any emotion, there's no mention of surprise, and, you know, we tend to say in these academic texts there won't be emotional responses, usually.",
+      "zh": "第一组题目是判断正误（True/False/Not Given），第 27 题——也许你可以根据你已经知道的我给的判断题技巧来猜：剑桥科学家发现温度计分子令其他科学家感到惊讶。说实话，文章除了结尾可能提到，没有提及其他科学家，也没有提到任何情绪，没有提到惊讶；你知道，在这些学术文本中，通常不会有情绪反应。",
+      "start": 1000.44,
+      "end": 1056.99
+    },
+    {
+      "speaker": "",
+      "en": "So I would guess 27 is not given.",
+      "zh": "所以我猜第 27 题是 Not Given（未提及）。",
+      "start": 1057.67,
+      "end": 1062.11
+    },
+    {
+      "speaker": "",
+      "en": "I'm just going to double check.",
+      "zh": "我再核对一下。",
+      "start": 1062.33,
+      "end": 1063.58
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it is not given.",
+      "zh": "是的，是 Not Given。",
+      "start": 1063.6,
+      "end": 1065.06
+    },
+    {
+      "speaker": "",
+      "en": "28.",
+      "zh": "28。",
+      "start": 1065.08,
+      "end": 1066.94
+    },
+    {
+      "speaker": "",
+      "en": "Now you can get this answer right now.",
+      "zh": "现在你马上就能得到这个答案。",
+      "start": 1067.78,
+      "end": 1070.7
+    },
+    {
+      "speaker": "",
+      "en": "The target for agricultural production by 2050 could be missed.",
+      "zh": "2050 年农业生产目标可能无法实现。",
+      "start": 1072.11,
+      "end": 1080.98
+    },
+    {
+      "speaker": "",
+      "en": "So you jump to that paragraph D where you can easily find 2050.",
+      "zh": "你跳到 D 段，在那里很容易找到 2050。",
+      "start": 1081.92,
+      "end": 1087.07
+    },
+    {
+      "speaker": "",
+      "en": "And do we think that the target could be missed?",
+      "zh": "我们认为目标可能无法实现吗？",
+      "start": 1088.39,
+      "end": 1092.45
+    },
+    {
+      "speaker": "",
+      "en": "So we have a target.",
+      "zh": "我们有一个目标。",
+      "start": 1093.63,
+      "end": 1094.84
+    },
+    {
+      "speaker": "",
+      "en": "Yields need to double.",
+      "zh": "产量需要翻一番。",
+      "start": 1095.7,
+      "end": 1097.22
+    },
+    {
+      "speaker": "",
+      "en": "But climate change is a threat, a major threat to achieving this.",
+      "zh": "但气候变化是一个威胁，是实现这一目标的重大威胁。",
+      "start": 1098.3,
+      "end": 1104.29
+    },
+    {
+      "speaker": "",
+      "en": "So yes, this target could certainly be missed.",
+      "zh": "所以是的，这个目标肯定可能无法实现。",
+      "start": 1104.75,
+      "end": 1109.95
+    },
+    {
+      "speaker": "",
+      "en": "28 is true.",
+      "zh": "第 28 题是 True（正确）。",
+      "start": 1110.37,
+      "end": 1112.73
+    },
+    {
+      "speaker": "",
+      "en": "Another little tip is if you've got any kind of hedging like this, it could be missed.",
+      "zh": "另一个小技巧是，如果有这种模糊限定语，如 could be missed（可能无法实现），",
+      "start": 1112.77,
+      "end": 1119.28
+    },
+    {
+      "speaker": "",
+      "en": "It's very likely to be true, because it's careful, and careful language is what we need in, like, Writing Task 2, this language of hedging.",
+      "zh": "它很可能是 True，因为它很谨慎，而谨慎的语言正是我们在写作 Task 2 中需要的，这种模糊限定（hedging）的语言。",
+      "start": 1119.92,
+      "end": 1135.52
+    },
+    {
+      "speaker": "",
+      "en": "29.",
+      "zh": "29。",
+      "start": 1137.46,
+      "end": 1140.31
+    },
+    {
+      "speaker": "",
+      "en": "Wheat and rice suffer from a rise in temperatures.",
+      "zh": "小麦和水稻遭受气温上升之害。",
+      "start": 1142.17,
+      "end": 1147.02
+    },
+    {
+      "speaker": "",
+      "en": "Now, I think you could probably guess that, but go to the text.",
+      "zh": "我想你大概能猜到，但去看文本。",
+      "start": 1147.06,
+      "end": 1152.74
+    },
+    {
+      "speaker": "",
+      "en": "And what does it say about wheat and rice?",
+      "zh": "它对小麦和水稻说了什么？",
+      "start": 1152.88,
+      "end": 1155.49
+    },
+    {
+      "speaker": "",
+      "en": "It's exactly next to 2050.",
+      "zh": "就在 2050 旁边。",
+      "start": 1155.57,
+      "end": 1158.13
+    },
+    {
+      "speaker": "",
+      "en": "It says they are sensitive to high temperatures.",
+      "zh": "它说它们对高温敏感。",
+      "start": 1158.27,
+      "end": 1162.0
+    },
+    {
+      "speaker": "",
+      "en": "Thermal stress reduces crop yields.",
+      "zh": "热胁迫降低作物产量。",
+      "start": 1162.68,
+      "end": 1166.43
+    },
+    {
+      "speaker": "",
+      "en": "So, yes, key crops such as wheat and rice are sensitive to high temperatures.",
+      "zh": "所以是的，小麦和水稻等关键作物对高温敏感。",
+      "start": 1167.07,
+      "end": 1174.3
+    },
+    {
+      "speaker": "",
+      "en": "And so 29, yes, they suffer from a rise in temperatures.",
+      "zh": "因此第 29 题，是的，它们遭受气温上升之害。",
+      "start": 1175.0,
+      "end": 1181.24
+    },
+    {
+      "speaker": "",
+      "en": "30.",
+      "zh": "30。",
+      "start": 1183.66,
+      "end": 1184.14
+    },
+    {
+      "speaker": "",
+      "en": "It may be possible to develop crops that require...",
+      "zh": "也许有可能培育出需要……",
+      "start": 1184.81,
+      "end": 1190.21
+    },
+    {
+      "speaker": "",
+      "en": "Less water.",
+      "zh": "更少水分的作物。",
+      "start": 1190.41,
+      "end": 1192.51
+    },
+    {
+      "speaker": "",
+      "en": "Now we've talked about crops which are resilient to thermal stress and climate change, but there's no mention of water.",
+      "zh": "我们谈过对热胁迫和气候变化有韧性的作物，但没有提到水。",
+      "start": 1193.67,
+      "end": 1205.51
+    },
+    {
+      "speaker": "",
+      "en": "So you might think.",
+      "zh": "所以你可能想。",
+      "start": 1206.09,
+      "end": 1207.23
+    },
+    {
+      "speaker": "",
+      "en": "Well, you might guess.",
+      "zh": "嗯，你可能猜。",
+      "start": 1207.35,
+      "end": 1208.77
+    },
+    {
+      "speaker": "",
+      "en": "Yes, in other contexts it may be possible, but it's certainly not mentioned here.",
+      "zh": "是的，在其他语境中也许可能，但这里肯定没有提到。",
+      "start": 1209.28,
+      "end": 1216.84
+    },
+    {
+      "speaker": "",
+      "en": "There is no mention of water, so that one, 30, is Not Given. 31.",
+      "zh": "没有提到水，所以第 30 题是 Not Given。31。",
+      "start": 1216.88,
+      "end": 1225.72
+    },
+    {
+      "speaker": "",
+      "en": "Plants grow faster in sunlight than in shade.",
+      "zh": "植物在阳光下比在阴凉处长得更快。",
+      "start": 1228.29,
+      "end": 1232.77
+    },
+    {
+      "speaker": "",
+      "en": "Now, normally I say that comparisons are dangerous in true false, not given questions.",
+      "zh": "通常我说比较在判断题中很危险。",
+      "start": 1233.31,
+      "end": 1245.42
+    },
+    {
+      "speaker": "",
+      "en": "They are usually not given because there's no comparison in the text.",
+      "zh": "它们通常是 Not Given，因为文本中没有比较。",
+      "start": 1245.9,
+      "end": 1251.27
+    },
+    {
+      "speaker": "",
+      "en": "However, in this text there is a very clear comparison, and it's...",
+      "zh": "然而，这篇文本中有一个非常明确的比较，而且……",
+      "start": 1252.29,
+      "end": 1264.16
+    },
+    {
+      "speaker": "",
+      "en": "Again, they say it in different ways throughout, to be honest, so I'm just going to find exactly the one that we could use here.",
+      "zh": "他们在全文中用不同方式说它，说实话，所以我要找到我们能用的确切那句。",
+      "start": 1264.6,
+      "end": 1274.49
+    },
+    {
+      "speaker": "",
+      "en": "In paragraph E, it says during the day sunlight activates the molecules, slowing down growth.",
+      "zh": "E 段说，白天阳光激活这些分子，减慢生长。",
+      "start": 1276.51,
+      "end": 1285.26
+    },
+    {
+      "speaker": "",
+      "en": "If a plant finds itself in shade, phytochromes are quickly inactivated, enabling it to grow faster to find sunlight again.",
+      "zh": "如果植物处于阴凉处，光敏色素会迅速失活，使它能长得更快以重新找到阳光。",
+      "start": 1286.75,
+      "end": 1299.67
+    },
+    {
+      "speaker": "",
+      "en": "So that thing about plants grow faster in sunlight than in shade, you might guess.",
+      "zh": "所以关于植物在阳光下比在阴凉处长得更快，你可能会猜。",
+      "start": 1299.71,
+      "end": 1306.64
+    },
+    {
+      "speaker": "",
+      "en": "Yes, as we talked about before, this was the confusing part of this text.",
+      "zh": "是的，正如我们之前谈到的，这是文本中令人困惑的部分。",
+      "start": 1306.68,
+      "end": 1313.93
+    },
+    {
+      "speaker": "",
+      "en": "But the answer is false, because sunlight slows down growth.",
+      "zh": "但答案是 False（错误），因为阳光减慢生长。",
+      "start": 1314.43,
+      "end": 1322.24
+    },
+    {
+      "speaker": "",
+      "en": "So I don't like that one.",
+      "zh": "所以我不喜欢这一题。",
+      "start": 1324.85,
+      "end": 1327.02
+    },
+    {
+      "speaker": "",
+      "en": "OK, let's just lose that point.",
+      "zh": "好吧，就丢掉这一分吧。",
+      "start": 1327.08,
+      "end": 1328.7
+    },
+    {
+      "speaker": "",
+      "en": "Last one, 32.",
+      "zh": "最后一题，32。",
+      "start": 1330.24,
+      "end": 1331.32
+    },
+    {
+      "speaker": "",
+      "en": "Phytochromes change their state at the same speed.",
+      "zh": "光敏色素以相同速度改变状态。",
+      "start": 1332.82,
+      "end": 1337.29
+    },
+    {
+      "speaker": "",
+      "en": "So we've kind of got another comparison here, but it's related to this idea we just saw about changes at day and at night.",
+      "zh": "这里又有一种比较，但它与我们刚看到的白天和夜间的变化有关。",
+      "start": 1337.51,
+      "end": 1350.7
+    },
+    {
+      "speaker": "",
+      "en": "So do they change their state at the same speed, day and night?",
+      "zh": "它们在白天和夜间以相同速度改变状态吗？",
+      "start": 1350.92,
+      "end": 1356.91
+    },
+    {
+      "speaker": "",
+      "en": "Well, no, because remember at night in paragraph E, it's a different story.",
+      "zh": "不，因为记住夜间在 E 段是另一回事。",
+      "start": 1357.55,
+      "end": 1365.01
+    },
+    {
+      "speaker": "",
+      "en": "Instead of rapid deactivation, the molecules gradually change, gradually change.",
+      "zh": "与快速失活不同，这些分子逐渐改变，逐渐改变。",
+      "start": 1365.97,
+      "end": 1374.38
+    },
+    {
+      "speaker": "",
+      "en": "So the pace is different at night, night and during the day.",
+      "zh": "所以夜间和白天的速度不同。",
+      "start": 1376.06,
+      "end": 1382.12
+    },
+    {
+      "speaker": "",
+      "en": "So 32 is also false.",
+      "zh": "所以第 32 题也是 False。",
+      "start": 1382.16,
+      "end": 1386.75
+    },
+    {
+      "speaker": "",
+      "en": "Now, yeah, we've got two False, two True, two Not Given.",
+      "zh": "现在我们有两道 False、两道 True、两道 Not Given。",
+      "start": 1387.47,
+      "end": 1391.96
+    },
+    {
+      "speaker": "",
+      "en": "That's nice and neat, but those last two, honestly, I don't know how to explain those, even to myself.",
+      "zh": "这很整齐，但最后两道说实话，我不知道怎么解释，连对我自己也解释不清。",
+      "start": 1392.04,
+      "end": 1400.69
+    },
+    {
+      "speaker": "",
+      "en": "I had to read it over and over again.",
+      "zh": "我不得不一遍又一遍地读。",
+      "start": 1401.25,
+      "end": 1403.53
+    },
+    {
+      "speaker": "",
+      "en": "So I'm sorry.",
+      "zh": "所以抱歉。",
+      "start": 1403.55,
+      "end": 1405.01
+    },
+    {
+      "speaker": "",
+      "en": "I hope you find it easier than I did.",
+      "zh": "希望你们觉得它比我觉得的容易。",
+      "start": 1406.61,
+      "end": 1408.46
+    },
+    {
+      "speaker": "",
+      "en": "Let's go on to an easier bit now and this is matching information.",
+      "zh": "我们现在转到更容易的部分，这是信息匹配题。",
+      "start": 1410.82,
+      "end": 1415.57
+    },
+    {
+      "speaker": "",
+      "en": "I think this is much easier.",
+      "zh": "我觉得这容易得多。",
+      "start": 1415.61,
+      "end": 1418.15
+    },
+    {
+      "speaker": "",
+      "en": "So first of all, we need mention of specialists who can make use of these research findings.",
+      "zh": "首先，我们需要提到能利用这些研究发现的专家。",
+      "start": 1419.01,
+      "end": 1428.33
+    },
+    {
+      "speaker": "",
+      "en": "Now, in an academic text, the uses of the findings usually come at the end, so they kind of say, so what?",
+      "zh": "在学术文本中，发现的用途通常在结尾，所以他们会说：那又怎样？",
+      "start": 1428.87,
+      "end": 1443.16
+    },
+    {
+      "speaker": "",
+      "en": "What's the point of all of this information?",
+      "zh": "所有这些信息有什么意义？",
+      "start": 1443.26,
+      "end": 1445.48
+    },
+    {
+      "speaker": "",
+      "en": "And this is exactly what you'll find.",
+      "zh": "这正是你会找到的。",
+      "start": 1446.97,
+      "end": 1451.55
+    },
+    {
+      "speaker": "",
+      "en": "It's in paragraph H, and specifically it says, rapid advances now mean that scientists are able to identify blah, blah, blah.",
+      "zh": "它在 H 段，具体说，快速进展现在意味着科学家能够识别等等等等。",
+      "start": 1451.59,
+      "end": 1464.73
+    },
+    {
+      "speaker": "",
+      "en": "Cambridge is uniquely well positioned to do this kind of research, and this can help us transfer this knowledge into the field.",
+      "zh": "剑桥在做这类研究方面具有独特的优势，这能帮助我们把这些知识转移到田间。",
+      "start": 1465.3,
+      "end": 1474.59
+    },
+    {
+      "speaker": "",
+      "en": "So it's all there in paragraph H.",
+      "zh": "所以全都在 H 段。",
+      "start": 1474.65,
+      "end": 1477.35
+    },
+    {
+      "speaker": "",
+      "en": "34, a reference to a potential benefit.",
+      "zh": "34，提到一个潜在益处。",
+      "start": 1477.37,
+      "end": 1483.9
+    },
+    {
+      "speaker": "",
+      "en": "Again.",
+      "zh": "再次。",
+      "start": 1484.58,
+      "end": 1485.34
+    },
+    {
+      "speaker": "",
+      "en": "I mean they mentioned it a few times, but it's in paragraph D where it announces the benefit.",
+      "zh": "我的意思是他们提到了几次，但它在 D 段，那里宣布了益处。",
+      "start": 1485.36,
+      "end": 1493.05
+    },
+    {
+      "speaker": "",
+      "en": "Discovering the molecules has the potential to accelerate the breeding of crops resilient to thermal stress and climate change.",
+      "zh": "发现这些分子有可能加速培育对热胁迫和气候变化有韧性的作物。",
+      "start": 1493.93,
+      "end": 1503.1
+    },
+    {
+      "speaker": "",
+      "en": "So it's kind of after the introduction, when they explained the science behind it, they then said how they can apply it.",
+      "zh": "所以是在引言之后，当他们解释了背后的科学，然后说如何应用它。",
+      "start": 1503.83,
+      "end": 1512.73
+    },
+    {
+      "speaker": "",
+      "en": "35, scientific support for a traditional saying.",
+      "zh": "35，对一句传统俗语的科学支持。",
+      "start": 1512.76,
+      "end": 1519.86
+    },
+    {
+      "speaker": "",
+      "en": "Well, all you need to do is find the traditional saying.",
+      "zh": "你只需要找到那句传统俗语。",
+      "start": 1520.48,
+      "end": 1524.33
+    },
+    {
+      "speaker": "",
+      "en": "This thing about the oak and the ash — the synonym is 'a well-known rhyme' — is a traditional saying, and it's in paragraph G.",
+      "zh": "橡树和白蜡树这件事，同义词是广为人知的韵语，就是传统俗语，它在 G 段。",
+      "start": 1525.13,
+      "end": 1536.94
+    },
+    {
+      "speaker": "",
+      "en": "36, a reference to people traditionally making plans based on plant behaviour.",
+      "zh": "36，提到人们传统上根据植物行为做计划。",
+      "start": 1539.13,
+      "end": 1547.62
+    },
+    {
+      "speaker": "",
+      "en": "So it comes back again to those farmers and gardeners that used to predict the weather from the flowers and the trees.",
+      "zh": "这又回到那些过去根据花草树木预测天气的农民和园丁。",
+      "start": 1548.28,
+      "end": 1559.94
+    },
+    {
+      "speaker": "",
+      "en": "That was in paragraph C.",
+      "zh": "那在 C 段。",
+      "start": 1560.42,
+      "end": 1561.98
+    },
+    {
+      "speaker": "",
+      "en": "37.",
+      "zh": "37。",
+      "start": 1562.34,
+      "end": 1566.11
+    },
+    {
+      "speaker": "",
+      "en": "Last one, reference to where the research has been reported, and you just need to find the name of a journal.",
+      "zh": "最后一题，提到研究在哪里发表，你只需要找到一本期刊的名字。",
+      "start": 1566.29,
+      "end": 1575.51
+    },
+    {
+      "speaker": "",
+      "en": "It's in paragraph A: the new findings, synonym for research, published in the journal Science, and that's easy to find because of the italics.",
+      "zh": "它在 A 段，新发现——研究的同义词——发表在《科学》（Science）期刊上，这很容易找到，因为是斜体。",
+      "start": 1576.25,
+      "end": 1590.01
+    },
+    {
+      "speaker": "",
+      "en": "The last three questions are gap-fill words, and I think you could guess them. 38.",
+      "zh": "最后三道题是填空词，我想你们能猜到。38。",
+      "start": 1592.4,
+      "end": 1599.89
+    },
+    {
+      "speaker": "",
+      "en": "Daffodils, the yellow flowers.",
+      "zh": "水仙花，黄色的花。",
+      "start": 1600.49,
+      "end": 1602.37
+    },
+    {
+      "speaker": "",
+      "en": "Daffodils are likely to flower early in response to something weather, so kind of an adjective to describe the weather.",
+      "zh": "水仙花很可能因某种天气而提前开花，所以是描述天气的形容词。",
+      "start": 1603.13,
+      "end": 1613.94
+    },
+    {
+      "speaker": "",
+      "en": "We could guess probably warm weather, and that is the correct answer.",
+      "zh": "我们可以猜大概是温暖的天气，这就是正确答案。",
+      "start": 1613.98,
+      "end": 1622.73
+    },
+    {
+      "speaker": "",
+      "en": "It's in paragraph G.",
+      "zh": "它在 G 段。",
+      "start": 1623.95,
+      "end": 1625.63
+    },
+    {
+      "speaker": "",
+      "en": "They can flower months in advance during a warm winter.",
+      "zh": "它们在暖冬里能提前几个月开花。",
+      "start": 1626.25,
+      "end": 1630.53
+    },
+    {
+      "speaker": "",
+      "en": "You are allowed two words.",
+      "zh": "允许用两个词。",
+      "start": 1631.11,
+      "end": 1633.13
+    },
+    {
+      "speaker": "",
+      "en": "So if you put warm winter weather, that's actually OK.",
+      "zh": "所以如果你写 warm winter weather（温暖的冬季天气），实际上也可以。",
+      "start": 1633.76,
+      "end": 1638.8
+    },
+    {
+      "speaker": "",
+      "en": "But warm is the correct meaning and that's also OK.",
+      "zh": "但 warm 是正确的意思，那也可以。",
+      "start": 1639.56,
+      "end": 1644.47
+    },
+    {
+      "speaker": "",
+      "en": "Now, remember this ash trees and oak trees.",
+      "zh": "现在，记住白蜡树和橡树。",
+      "start": 1646.01,
+      "end": 1649.75
+    },
+    {
+      "speaker": "",
+      "en": "If ash trees come into leaf before oak trees, the weather in something will probably be wet.",
+      "zh": "如果白蜡树在橡树之前长叶，某时期的天气很可能会潮湿。",
+      "start": 1650.41,
+      "end": 1660.5
+    },
+    {
+      "speaker": "",
+      "en": "Now, we're looking for a place or a season, and this is talking generally.",
+      "zh": "现在，我们在找地点或季节，而这是在泛泛而谈。",
+      "start": 1661.18,
+      "end": 1668.7
+    },
+    {
+      "speaker": "",
+      "en": "So we're looking for a season, and it says a colder summer is likely to be a rain soak.",
+      "zh": "所以我们在找季节，它说较冷的夏天很可能意味着一场雨淋（soak）。",
+      "start": 1668.86,
+      "end": 1677.93
+    },
+    {
+      "speaker": "",
+      "en": "One.",
+      "zh": "一。",
+      "start": 1678.42,
+      "end": 1678.92
+    },
+    {
+      "speaker": "",
+      "en": "So the answer is summer.",
+      "zh": "所以答案是 summer（夏天）。",
+      "start": 1678.94,
+      "end": 1681.68
+    },
+    {
+      "speaker": "",
+      "en": "It's the only one.",
+      "zh": "只有这个。",
+      "start": 1682.18,
+      "end": 1683.18
+    },
+    {
+      "speaker": "",
+      "en": "They don't mention winter or autumn.",
+      "zh": "他们没有提到冬天或秋天。",
+      "start": 1683.22,
+      "end": 1687.21
+    },
+    {
+      "speaker": "",
+      "en": "Well, they mentioned winter in the previous thing, but anyway, the answer is summer.",
+      "zh": "嗯，他们在前一题提到了冬天，但不管怎样，答案是 summer。",
+      "start": 1688.59,
+      "end": 1693.28
+    },
+    {
+      "speaker": "",
+      "en": "And the last one.",
+      "zh": "最后一题。",
+      "start": 1694.74,
+      "end": 1695.86
+    },
+    {
+      "speaker": "",
+      "en": "The research was carried out using a particular species of...",
+      "zh": "这项研究是使用某种特定的……进行的。",
+      "start": 1697.08,
+      "end": 1701.97
+    },
+    {
+      "speaker": "",
+      "en": "Now, remember we had those italics.",
+      "zh": "记住我们有那些斜体词。",
+      "start": 1702.95,
+      "end": 1704.93
+    },
+    {
+      "speaker": "",
+      "en": "And it says the work was done using a mustard plant called Arabidopsis.",
+      "zh": "它说这项工作是使用一种叫拟南芥的芥菜类植物完成的。",
+      "start": 1705.4,
+      "end": 1711.53
+    },
+    {
+      "speaker": "",
+      "en": "Arabidopsis is a mustard plant.",
+      "zh": "拟南芥是一种芥菜类植物。",
+      "start": 1712.32,
+      "end": 1715.0
+    },
+    {
+      "speaker": "",
+      "en": "So a particular species of and the answer is mustard.",
+      "zh": "所以某种特定的……答案是 mustard（芥菜）。",
+      "start": 1715.58,
+      "end": 1721.71
+    },
+    {
+      "speaker": "",
+      "en": "You could write mustard plant or mustard.",
+      "zh": "你可以写 mustard plant 或 mustard。",
+      "start": 1723.13,
+      "end": 1726.16
+    },
+    {
+      "speaker": "",
+      "en": "Plants plural is OK.",
+      "zh": "plants 用复数也可以。",
+      "start": 1727.05,
+      "end": 1728.86
+    },
+    {
+      "speaker": "",
+      "en": "Or you could just write mustard and that would be acceptable.",
+      "zh": "或者你只写 mustard 也可接受。",
+      "start": 1729.5,
+      "end": 1735.99
+    },
+    {
+      "speaker": "",
+      "en": "Correct.",
+      "zh": "正确。",
+      "start": 1736.31,
+      "end": 1736.77
+    },
+    {
+      "speaker": "",
+      "en": "OK, so that was a long and difficult text.",
+      "zh": "好吧，这是一篇又长又难的文本。",
+      "start": 1738.89,
+      "end": 1744.25
+    },
+    {
+      "speaker": "",
+      "en": "Look, it doesn't matter if this was difficult.",
+      "zh": "听着，如果这很难，没关系。",
+      "start": 1744.27,
+      "end": 1747.7
+    },
+    {
+      "speaker": "",
+      "en": "The main thing is, if you listen to this, you're starting to activate that vocabulary, that way of thinking, that IELTS, how it does stuff.",
+      "zh": "最重要的是，如果你听了这个，你就开始激活那些词汇、那种思维方式、雅思的运作方式。",
+      "start": 1747.74,
+      "end": 1759.05
+    },
+    {
+      "speaker": "",
+      "en": "All of that is being activated in your language brain.",
+      "zh": "所有这些都在你的语言大脑中被激活。",
+      "start": 1759.83,
+      "end": 1764.67
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't matter if you only understood half of it.",
+      "zh": "即使你只理解了一半也没关系。",
+      "start": 1764.71,
+      "end": 1768.96
+    },
+    {
+      "speaker": "",
+      "en": "That is doing something that will honestly pay dividends later.",
+      "zh": "这正在做一些将来真的会带来回报的事情。",
+      "start": 1770.02,
+      "end": 1777.35
+    },
+    {
+      "speaker": "",
+      "en": "I promise.",
+      "zh": "我保证。",
+      "start": 1778.91,
+      "end": 1779.51
+    },
+    {
+      "speaker": "",
+      "en": "So please let me know if you've read something or listened to something in IELTS that you found particularly difficult, and I'm very happy to go through it with you in a podcast.",
+      "zh": "所以请告诉我你是否在雅思中读过或听过什么你觉得特别难的东西，我很乐意在播客中和你一起讲。",
+      "start": 1781.01,
+      "end": 1795.03
+    },
+    {
+      "speaker": "",
+      "en": "I will try not to wait so long this time.",
+      "zh": "这次我会尽量不拖那么久。",
+      "start": 1795.33,
+      "end": 1799.22
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to choose an easier one. Thank you very much for your patience, and thank you for listening.",
+      "zh": "我要选一篇更容易的。非常感谢你们的耐心，感谢收听。",
+      "start": 1799.58,
+      "end": 1807.27
+    },
+    {
+      "speaker": "",
+      "en": "And I hope we'll chat again soon.",
+      "zh": "希望我们很快再聊。",
+      "start": 1808.03,
+      "end": 1810.19
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 1811.14,
+      "end": 1811.74
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 1811.8,
+      "end": 1812.24
+    }
+  ]
+}

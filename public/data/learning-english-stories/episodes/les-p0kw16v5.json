@@ -1,0 +1,356 @@
+{
+  "id": "les-p0kw16v5",
+  "pid": "p0kw16v5",
+  "title": "Classic Stories: Great Expectations",
+  "date": "2025-03-07",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0kw1575.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0kw16v5",
+  "vocab": [
+    {
+      "term": "orphan",
+      "definition": "a child whose parents have died",
+      "zh": "孤儿"
+    },
+    {
+      "term": "convict",
+      "definition": "a person found guilty of a crime and sent to prison",
+      "zh": "罪犯；囚犯"
+    },
+    {
+      "term": "shackles",
+      "definition": "chains used to fasten a prisoner's arms or legs",
+      "zh": "镣铐"
+    },
+    {
+      "term": "altar",
+      "definition": "the place in a church where a wedding ceremony happens",
+      "zh": "（婚礼的）圣坛"
+    },
+    {
+      "term": "apprentice",
+      "definition": "a person learning a job by working for someone skilled",
+      "zh": "学徒"
+    },
+    {
+      "term": "inherit",
+      "definition": "to receive money or property from someone who has died",
+      "zh": "继承"
+    },
+    {
+      "term": "snob",
+      "definition": "a person who thinks they are better than people of a lower class",
+      "zh": "势利眼"
+    },
+    {
+      "term": "fortune",
+      "definition": "a very large amount of money",
+      "zh": "一大笔钱；财产"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, welcome to Classic Stories.",
+      "zh": "大家好，欢迎收听《经典故事》。",
+      "start": 47.64,
+      "end": 50.22
+    },
+    {
+      "speaker": "",
+      "en": "Today's story is about a boy who starts life off poor and then has a taste of greatness.",
+      "zh": "今天的故事讲的是一个男孩，他出身贫寒，后来尝到了显赫的滋味。",
+      "start": 50.7,
+      "end": 57.44
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoy it.",
+      "zh": "希望你会喜欢。",
+      "start": 57.78,
+      "end": 59.04
+    },
+    {
+      "speaker": "",
+      "en": "Our story is all about a boy called Pip.",
+      "zh": "我们的故事主角是一个名叫皮普的男孩。",
+      "start": 59.92,
+      "end": 63.18
+    },
+    {
+      "speaker": "",
+      "en": "Pip is an orphan who lives with his sister and her husband, a kind blacksmith called Joe.",
+      "zh": "皮普是个孤儿，和姐姐以及姐夫——心地善良的铁匠乔——住在一起。",
+      "start": 63.64,
+      "end": 70.48
+    },
+    {
+      "speaker": "",
+      "en": "One night, Pip visits his parents' graves and meets a convict called Magwitch, who is trying to escape.",
+      "zh": "一天夜里，皮普去父母的墓前，遇到了一个名叫马格维奇的逃犯，他正试图逃跑。",
+      "start": 71.12,
+      "end": 79.16
+    },
+    {
+      "speaker": "",
+      "en": "Pip helps Magwitch with food and a tool to break his shackles, but Magwitch is captured and sent to Australia.",
+      "zh": "皮普给了马格维奇食物和一件弄断镣铐的工具，但马格维奇还是被抓，并被送往澳大利亚。",
+      "start": 80.88,
+      "end": 88.92
+    },
+    {
+      "speaker": "",
+      "en": "A little while later, Pip is taken to a great big house to spend time with Miss Havisham.",
+      "zh": "不久之后，皮普被带到一座大宅子里，陪伴郝薇香小姐。",
+      "start": 89.86,
+      "end": 96.42
+    },
+    {
+      "speaker": "",
+      "en": "Miss Havisham is a strange and rich old lady.",
+      "zh": "郝薇香小姐是一位古怪而富有的老妇人。",
+      "start": 106.2,
+      "end": 109.68
+    },
+    {
+      "speaker": "",
+      "en": "She wears an old wedding dress and has shut herself away ever since she was left at the altar as a young woman.",
+      "zh": "她穿着旧婚纱，自从年轻时在婚礼上被抛弃后，就一直把自己关在屋里。",
+      "start": 110.02,
+      "end": 117.78
+    },
+    {
+      "speaker": "",
+      "en": "Miss Havisham lives with a young girl she has adopted called Estella.",
+      "zh": "郝薇香小姐和她收养的一个小女孩住在一起，女孩名叫埃丝黛拉。",
+      "start": 118.48,
+      "end": 122.44
+    },
+    {
+      "speaker": "",
+      "en": "Pip falls in love with Estella and returns to the house often.",
+      "zh": "皮普爱上了埃丝黛拉，常常回到那座宅子。",
+      "start": 123.22,
+      "end": 126.96
+    },
+    {
+      "speaker": "",
+      "en": "He goes to great lengths to impress Miss Havisham and hopes that she may give him the money to pursue a career in London and become part of the great and the good, the upper classes.",
+      "zh": "他想方设法讨好郝薇香小姐，希望她能出钱让他在伦敦发展事业，成为上流社会的一员。",
+      "start": 127.26,
+      "end": 138.66
+    },
+    {
+      "speaker": "",
+      "en": "But Miss Havisham only gives him the money to become Joe's apprentice, which disappoints him.",
+      "zh": "但郝薇香小姐只给了他当乔的学徒的钱，这让他很失望。",
+      "start": 139.12,
+      "end": 144.74
+    },
+    {
+      "speaker": "",
+      "en": "Pip's sister is attacked and becomes unable to care for the family.",
+      "zh": "皮普的姐姐遭到袭击，无法再照顾家里。",
+      "start": 145.4,
+      "end": 149.92
+    },
+    {
+      "speaker": "",
+      "en": "Pip's friend Biddy moves in to help out and also helps Pip with his studies.",
+      "zh": "皮普的朋友毕蒂搬来帮忙，还辅导他的功课。",
+      "start": 150.8,
+      "end": 155.32
+    },
+    {
+      "speaker": "",
+      "en": "One day, Pip is visited by a lawyer from London, Mr Jaggers, who says he has inherited a great deal of money.",
+      "zh": "一天，一位来自伦敦的律师贾格斯先生来访，说皮普继承了一大笔钱。",
+      "start": 156.16,
+      "end": 163.7
+    },
+    {
+      "speaker": "",
+      "en": "Pip believes the money has come from Miss Havisham and hopes this means she wants him to marry Estella when they are older.",
+      "zh": "皮普以为这笔钱来自郝薇香小姐，并希望这意味着等他们长大后，她想让他娶埃丝黛拉。",
+      "start": 163.96,
+      "end": 171.22
+    },
+    {
+      "speaker": "",
+      "en": "Pip moves to London and becomes friends with Herbert Pocket, who teaches him how to behave like upper-class people.",
+      "zh": "皮普搬到伦敦，和赫伯特·波克特成了朋友，赫伯特教他如何像上流社会的人那样举止得体。",
+      "start": 171.94,
+      "end": 178.8
+    },
+    {
+      "speaker": "",
+      "en": "He wears expensive clothes and begins to speak more formally.",
+      "zh": "他穿昂贵的衣服，说话也变得更正式了。",
+      "start": 179.44,
+      "end": 183.52
+    },
+    {
+      "speaker": "",
+      "en": "He also meets up with Estella and falls more in love with her.",
+      "zh": "他还和埃丝黛拉见面，更加爱她了。",
+      "start": 183.98,
+      "end": 188.08
+    },
+    {
+      "speaker": "",
+      "en": "Pip's money has given him status and power, but with great power comes great responsibility.",
+      "zh": "金钱给了皮普地位和权力，但权力越大，责任也越大。",
+      "start": 188.84,
+      "end": 196.56
+    },
+    {
+      "speaker": "",
+      "en": "As time goes by, Pip becomes a bit of a snob.",
+      "zh": "随着时间推移，皮普变得有点势利。",
+      "start": 197.22,
+      "end": 201.8
+    },
+    {
+      "speaker": "",
+      "en": "He forgets his family and finds talking to Joe uncomfortable when he returns home for his sister's funeral. One night, Pip gets a visit from a man from his past. It is Magwitch, who tells Pip that when he got to Australia, he made a lot of money, which he sent to Pip for his education, to thank him for his help all those years ago. He has secretly returned from Australia to thank Pip in person, though if the police catch him, he will be punished.",
+      "zh": "他忘了家人，回家参加姐姐的葬礼时，和乔说话都觉得不自在。一天夜里，一个过去的人来拜访皮普。那是马格维奇，他告诉皮普，自己到了澳大利亚后赚了很多钱，并把钱寄给皮普供他受教育，以感谢他多年前给予的帮助。他偷偷从澳大利亚回来，想当面感谢皮普，尽管如果被警察抓住，他会受到惩罚。",
+      "start": 201.8,
+      "end": 233.9
+    },
+    {
+      "speaker": "",
+      "en": "Pip is horrified to learn where his money has come from and disappointed that it is not from Miss Havisham as he assumed.",
+      "zh": "皮普得知钱的来源后十分震惊，也很失望，因为钱并不像他以为的那样来自郝薇香小姐。",
+      "start": 234.54,
+      "end": 242.38
+    },
+    {
+      "speaker": "",
+      "en": "In fact, Pip discovers that Miss Havisham never wanted Pip to marry Estella.",
+      "zh": "事实上，皮普发现郝薇香小姐从未想过让他娶埃丝黛拉。",
+      "start": 242.82,
+      "end": 247.54
+    },
+    {
+      "speaker": "",
+      "en": "She had raised Estella to break men's hearts and Pip was just a boy for Estella to practice on.",
+      "zh": "她把埃丝黛拉培养成一个让男人心碎的人，而皮普只是让埃丝黛拉练手的一个男孩。",
+      "start": 247.92,
+      "end": 255.46
+    },
+    {
+      "speaker": "",
+      "en": "Pip comes to see the good in Magwitch and decides to help him escape England again.",
+      "zh": "皮普渐渐看到了马格维奇身上的善良，决定帮他再次逃离英格兰。",
+      "start": 264.9,
+      "end": 270.84
+    },
+    {
+      "speaker": "",
+      "en": "Estella marries someone else, and Pip visits Miss Havisham, who asks for his forgiveness.",
+      "zh": "埃丝黛拉嫁给了别人，皮普去看望郝薇香小姐，她请求他的原谅。",
+      "start": 271.62,
+      "end": 277.62
+    },
+    {
+      "speaker": "",
+      "en": "But after his visit, her old wedding dress catches fire and she is badly burned.",
+      "zh": "但他探望之后，她的旧婚纱着了火，她被严重烧伤。",
+      "start": 278.12,
+      "end": 284.74
+    },
+    {
+      "speaker": "",
+      "en": "Pip and his friends carry out their plan to help Magwitch escape, but they're caught by the police.",
+      "zh": "皮普和朋友们实施了帮助马格维奇逃跑的计划，但被警察抓住了。",
+      "start": 285.06,
+      "end": 291.58
+    },
+    {
+      "speaker": "",
+      "en": "Magwitch is sentenced to death and Pip loses his fortune.",
+      "zh": "马格维奇被判死刑，皮普也失去了财产。",
+      "start": 292.34,
+      "end": 296.4
+    },
+    {
+      "speaker": "",
+      "en": "Pip has worked out that Estella is Magwitch's long-lost daughter, and he tells her he will always love her.",
+      "zh": "皮普已经弄清埃丝黛拉是马格维奇失散多年的女儿，他告诉她，自己会永远爱她。",
+      "start": 297.33,
+      "end": 305.08
+    },
+    {
+      "speaker": "",
+      "en": "Pip becomes ill and Joe comes to look after him.",
+      "zh": "皮普病倒了，乔来照顾他。",
+      "start": 305.58,
+      "end": 309.16
+    },
+    {
+      "speaker": "",
+      "en": "Pip realises he's been wrong to forget his family and decides to go home and marry Biddy.",
+      "zh": "皮普意识到自己不该忘记家人，决定回家娶毕蒂。",
+      "start": 310.19,
+      "end": 315.92
+    },
+    {
+      "speaker": "",
+      "en": "But when he gets there, he realises she has already married Joe.",
+      "zh": "但等他到家时，才发现她已经嫁给了乔。",
+      "start": 316.6,
+      "end": 320.94
+    },
+    {
+      "speaker": "",
+      "en": "So Pip decides to go and work abroad with his friend Herbert.",
+      "zh": "于是皮普决定和朋友赫伯特一起去国外工作。",
+      "start": 321.4,
+      "end": 325.32
+    },
+    {
+      "speaker": "",
+      "en": "When he returns many years later, he runs into Estella in the old gardens at Miss Havisham's house.",
+      "zh": "多年后他回来，在郝薇香小姐宅子的旧花园里偶遇了埃丝黛拉。",
+      "start": 325.98,
+      "end": 333.24
+    },
+    {
+      "speaker": "",
+      "en": "Her husband has died and it seems like maybe Pip may have a chance with her again.",
+      "zh": "她的丈夫已经去世，看起来皮普也许又有了和她在一起的机会。",
+      "start": 333.5,
+      "end": 339.74
+    },
+    {
+      "speaker": "",
+      "en": "Well, I hope you enjoyed that story.",
+      "zh": "嗯，希望你喜欢这个故事。",
+      "start": 340.26,
+      "end": 342.14
+    },
+    {
+      "speaker": "",
+      "en": "What would you do if you were given a great deal of money?",
+      "zh": "如果你得到一大笔钱，你会怎么做？",
+      "start": 342.14,
+      "end": 346.4
+    },
+    {
+      "speaker": "",
+      "en": "I'll be back again soon with another story.",
+      "zh": "我很快会带着另一个故事回来。",
+      "start": 347.06,
+      "end": 349.32
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "再见。",
+      "start": 355.88,
+      "end": 375.9
+    }
+  ],
+  "duration": 402,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/03/10/b379f8b1-d707-4e75-ae97-18370b267a62.mp3"
+}

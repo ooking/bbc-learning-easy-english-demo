@@ -1,0 +1,398 @@
+{
+  "id": "les-p0ld18jc",
+  "pid": "p0ld18jc",
+  "title": "Classic Stories: Romeo and Juliet",
+  "date": "2025-05-23",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ld1636.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0ld18jc",
+  "vocab": [
+    {
+      "term": "star-crossed lovers",
+      "definition": "lovers whose relationship is doomed by fate",
+      "zh": "命运多舛的恋人"
+    },
+    {
+      "term": "unrequited love",
+      "definition": "love that is not returned",
+      "zh": "单相思"
+    },
+    {
+      "term": "crash a party",
+      "definition": "to go to a party without being invited",
+      "zh": "混进派对；不请自来"
+    },
+    {
+      "term": "love at first sight",
+      "definition": "falling in love the first time you see someone",
+      "zh": "一见钟情"
+    },
+    {
+      "term": "cross that bridge when he comes to it",
+      "definition": "to deal with a problem only when it happens",
+      "zh": "船到桥头自然直"
+    },
+    {
+      "term": "duel",
+      "definition": "a formal fight between two people with weapons",
+      "zh": "决斗"
+    },
+    {
+      "term": "banish",
+      "definition": "to send someone away from a place forever",
+      "zh": "流放"
+    },
+    {
+      "term": "get his wires crossed",
+      "definition": "to misunderstand a situation or message",
+      "zh": "误解；阴差阳错"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, my name's Tim.",
+      "zh": "你好，我叫 Tim。",
+      "start": 6.52,
+      "end": 11.8
+    },
+    {
+      "speaker": "",
+      "en": "Today we have the ultimate love story, Romeo and Juliet.",
+      "zh": "今天我们讲终极爱情故事《罗密欧与朱丽叶》。",
+      "start": 12.24,
+      "end": 15.84
+    },
+    {
+      "speaker": "",
+      "en": "You may already know what fate awaits these star -crossed lovers, but it never gets old.",
+      "zh": "你可能已经知道这对命运多舛的恋人的结局，但它永远不会过时。",
+      "start": 16.36,
+      "end": 22.48
+    },
+    {
+      "speaker": "",
+      "en": "We begin in fair Verona, where two families, the Montagues and the Capulets, are crossing swords in the street.",
+      "zh": "故事开始于美丽的维罗纳，Montague 和 Capulet 两大家族在街头刀剑相向。",
+      "start": 22.98,
+      "end": 31.33
+    },
+    {
+      "speaker": "",
+      "en": "They have always hated each other, and Escalus, Prince of Verona, has had enough.",
+      "zh": "他们一直彼此仇恨，维罗纳亲王 Escalus 受够了。",
+      "start": 31.99,
+      "end": 37.63
+    },
+    {
+      "speaker": "",
+      "en": "He declares a death sentence on anyone who disturbs the peace again.",
+      "zh": "他宣布，任何人再扰乱和平，将被判死刑。",
+      "start": 38.39,
+      "end": 43.15
+    },
+    {
+      "speaker": "",
+      "en": "Prince Escalus's friend, Paris, wants to marry Juliet, a Capulet, but her father tells him she is too young.",
+      "zh": "Escalus 亲王的朋友 Paris 想娶 Capulet 家的 Juliet，但她父亲说她太小。",
+      "start": 44.21,
+      "end": 51.81
+    },
+    {
+      "speaker": "",
+      "en": "He likes Paris and invites him to a masked ball so Juliet can get to know him.",
+      "zh": "他喜欢 Paris，邀请他参加化装舞会，让 Juliet 认识他。",
+      "start": 51.81,
+      "end": 57.93
+    },
+    {
+      "speaker": "",
+      "en": "Meanwhile, Romeo, a Montague, sits cross -legged under a sycamore tree, moping about his unrequited love with Rosaline.",
+      "zh": "与此同时，Montague 家的 Romeo 盘腿坐在梧桐树下，为对 Rosaline 的单相思闷闷不乐。",
+      "start": 58.39,
+      "end": 67.59
+    },
+    {
+      "speaker": "",
+      "en": "When his cousin Benvolio crosses paths with him, Benvolio suggests they crash the Capulets' masked ball.",
+      "zh": "表兄 Benvolio 遇见他，建议他们混进 Capulet 家的化装舞会。",
+      "start": 68.17,
+      "end": 75.19
+    },
+    {
+      "speaker": "",
+      "en": "Romeo can find another girl there.",
+      "zh": "Romeo 可以在那里找另一个女孩。",
+      "start": 75.69,
+      "end": 77.87
+    },
+    {
+      "speaker": "",
+      "en": "Romeo, Benvolio, and their friend Mercutio arrive in masks so they won't be identified.",
+      "zh": "Romeo、Benvolio 和朋友 Mercutio 戴着面具到场，以免被认出。",
+      "start": 77.87,
+      "end": 85.01
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately, Juliet's cousin Tybalt recognises Romeo's voice.",
+      "zh": "可惜 Juliet 的表兄 Tybalt 认出了 Romeo 的声音。",
+      "start": 85.83,
+      "end": 90.65
+    },
+    {
+      "speaker": "",
+      "en": "It didn't cross his mind to disguise that too.",
+      "zh": "他没想到把声音也伪装一下。",
+      "start": 91.23,
+      "end": 94.19
+    },
+    {
+      "speaker": "",
+      "en": "Tybalt is cross that the Montagues have crashed the party and almost attacks them.",
+      "zh": "Tybalt 对 Montague 家混进派对很恼火，差点攻击他们。",
+      "start": 94.79,
+      "end": 99.93
+    },
+    {
+      "speaker": "",
+      "en": "Romeo sees Juliet and crosses the room to meet her.",
+      "zh": "Romeo 看见 Juliet，穿过房间去见她。",
+      "start": 100.61,
+      "end": 103.83
+    },
+    {
+      "speaker": "",
+      "en": "It is love at first sight.",
+      "zh": "一见钟情。",
+      "start": 104.13,
+      "end": 106.07
+    },
+    {
+      "speaker": "",
+      "en": "After a brief conversation, they kiss.",
+      "zh": "短暂交谈后，他们接吻了。",
+      "start": 106.07,
+      "end": 109.41
+    },
+    {
+      "speaker": "",
+      "en": "When she leaves, Romeo is shocked to discover that she is a Capulet and therefore a sworn enemy.",
+      "zh": "她离开后，Romeo 震惊地发现她是 Capulet 家的人，因此是死敌。",
+      "start": 110.23,
+      "end": 116.95
+    },
+    {
+      "speaker": "",
+      "en": "Juliet hears Romeo is a Montague and is similarly upset.",
+      "zh": "Juliet 听说 Romeo 是 Montague 家的人，同样难过。",
+      "start": 117.77,
+      "end": 121.69
+    },
+    {
+      "speaker": "",
+      "en": "Romeo knows their families are a problem, but decides to cross that bridge when he comes to it.",
+      "zh": "Romeo 知道家族是问题，但决定船到桥头自然直。",
+      "start": 132.77,
+      "end": 138.43
+    },
+    {
+      "speaker": "",
+      "en": "He sees Juliet at her window, calling his name to the night air, and questioning why family names should matter.",
+      "zh": "他看见 Juliet 在窗口，对着夜空呼唤他的名字，质问家族姓氏为何重要。",
+      "start": 138.77,
+      "end": 145.53
+    },
+    {
+      "speaker": "",
+      "en": "After all, a rose by any other name would smell as sweet.",
+      "zh": "毕竟，玫瑰换个名字，依然芬芳。",
+      "start": 145.93,
+      "end": 149.69
+    },
+    {
+      "speaker": "",
+      "en": "They declare their love for each other.",
+      "zh": "他们向彼此表白爱意。",
+      "start": 150.19,
+      "end": 151.87
+    },
+    {
+      "speaker": "",
+      "en": "The next morning Romeo finds Friar Lawrence, who agrees he will marry them in secret.",
+      "zh": "第二天早上 Romeo 找到 Lawrence 神父，他同意秘密为他们证婚。",
+      "start": 152.47,
+      "end": 158.19
+    },
+    {
+      "speaker": "",
+      "en": "Romeo sends Juliet a message and she sets off immediately.",
+      "zh": "Romeo 给 Juliet 送信，她立刻出发。",
+      "start": 158.91,
+      "end": 162.53
+    },
+    {
+      "speaker": "",
+      "en": "Benvolio and Mercutio run into Tybalt, who thinks Romeo crossed a line by crashing the ball and challenges him to a duel.",
+      "zh": "Benvolio 和 Mercutio 遇见 Tybalt，他认为 Romeo 混进舞会越了界，向他挑战决斗。",
+      "start": 163.53,
+      "end": 171.55
+    },
+    {
+      "speaker": "",
+      "en": "Romeo arrives fresh from his wedding and unwilling to fight his new cousin -in -law.",
+      "zh": "Romeo 刚结完婚赶来，不愿与新表兄打斗。",
+      "start": 172.41,
+      "end": 177.83
+    },
+    {
+      "speaker": "",
+      "en": "Mercutio is outraged by this vile submission.",
+      "zh": "Mercutio 对这种可耻的屈服感到愤怒。",
+      "start": 177.83,
+      "end": 181.99
+    },
+    {
+      "speaker": "",
+      "en": "Romeo tries to calm him down but they are talking at cross purposes, and Mercutio starts fighting Tybalt himself.",
+      "zh": "Romeo 试图安抚他，但两人话不投机，Mercutio 自己与 Tybalt 打了起来。",
+      "start": 182.77,
+      "end": 189.29
+    },
+    {
+      "speaker": "",
+      "en": "Romeo flings himself between them but Tybalt stabs Mercutio.",
+      "zh": "Romeo 扑到两人之间，Tybalt 却刺伤了 Mercutio。",
+      "start": 189.95,
+      "end": 194.23
+    },
+    {
+      "speaker": "",
+      "en": "Dying, Mercutio calls out, 'A plague on both your houses!'",
+      "zh": "临终的 Mercutio 喊道：‘诅咒你们两家！’",
+      "start": 194.87,
+      "end": 199.53
+    },
+    {
+      "speaker": "",
+      "en": "Mercutio's death is Romeo's cross to bear.",
+      "zh": "Mercutio 的死是 Romeo 必须背负的十字架。",
+      "start": 200.25,
+      "end": 203.11
+    },
+    {
+      "speaker": "",
+      "en": "When Tybalt returns, Romeo slays him in revenge.",
+      "zh": "Tybalt 返回时，Romeo 出于报复杀了他。",
+      "start": 203.11,
+      "end": 207.65
+    },
+    {
+      "speaker": "",
+      "en": "Prince Escalus hears of it and banishes Romeo from Verona forever.",
+      "zh": "Escalus 亲王听说后，将 Romeo 永远流放出维罗纳。",
+      "start": 208.31,
+      "end": 212.55
+    },
+    {
+      "speaker": "",
+      "en": "That night, Romeo sneaks through Juliet's window and they consummate their marriage.",
+      "zh": "那天夜里，Romeo 潜入 Juliet 的窗口，他们圆了房。",
+      "start": 213.37,
+      "end": 218.49
+    },
+    {
+      "speaker": "",
+      "en": "Next morning, they bid a tearful farewell and Romeo flees Verona.",
+      "zh": "第二天早上，他们含泪告别，Romeo 逃离维罗纳。",
+      "start": 219.07,
+      "end": 224.77
+    },
+    {
+      "speaker": "",
+      "en": "Juliet's father decides that she must marry Paris immediately.",
+      "zh": "Juliet 的父亲决定她必须立刻嫁给 Paris。",
+      "start": 236.25,
+      "end": 240.05
+    },
+    {
+      "speaker": "",
+      "en": "She asks for help from Friar Lawrence, who gives her a potion that will make her appear to be dead.",
+      "zh": "她向 Lawrence 神父求助，他给了她一种药水，能让她看起来像死了。",
+      "start": 240.87,
+      "end": 247.05
+    },
+    {
+      "speaker": "",
+      "en": "She must drink it the night before the wedding, while he gets a message to Romeo.",
+      "zh": "她必须在婚礼前夜喝下，同时他给 Romeo 送信。",
+      "start": 247.63,
+      "end": 252.47
+    },
+    {
+      "speaker": "",
+      "en": "When she is laid in the family tomb, they will collect her and escape together.",
+      "zh": "当她被安放在家族墓穴后，他们会接她一起逃走。",
+      "start": 253.23,
+      "end": 257.69
+    },
+    {
+      "speaker": "",
+      "en": "Disaster. Friar Lawrence's message never reaches Romeo, so he gets his wires crossed, hearing only that Juliet is dead.",
+      "zh": "灾难降临。Lawrence 神父的信从未送达 Romeo，他阴差阳错，只听说 Juliet 死了。",
+      "start": 258.81,
+      "end": 267.45
+    },
+    {
+      "speaker": "",
+      "en": "He cannot imagine living without her, so buys some poison and heads to her tomb to die by her side.",
+      "zh": "他无法想象没有她的生活，买了毒药，前往她的墓穴，想死在她身旁。",
+      "start": 268.01,
+      "end": 275.11
+    },
+    {
+      "speaker": "",
+      "en": "Paris is there. In his misery, Romeo thinks Paris has somehow crossed him and kills him before entering the tomb, drinking the poison, and dying.",
+      "zh": "Paris 在那里。悲痛中 Romeo 以为 Paris 挡了他的路，杀了他，然后进入墓穴，喝下毒药死去。",
+      "start": 275.83,
+      "end": 286.53
+    },
+    {
+      "speaker": "",
+      "en": "Juliet awakens and sees what Romeo has done.",
+      "zh": "Juliet 醒来，看见 Romeo 所做的一切。",
+      "start": 286.53,
+      "end": 290.27
+    },
+    {
+      "speaker": "",
+      "en": "Grief-stricken, she kisses his poisoned lips and thrusts his sword into her chest. The Prince, Montagues and Capulets arrive.",
+      "zh": "悲痛欲绝，她吻了他的毒唇，把他的剑刺进自己胸膛。亲王、Montague 和 Capulet 两家赶到。",
+      "start": 291.17,
+      "end": 301.57
+    },
+    {
+      "speaker": "",
+      "en": "Seeing this disaster, they agree to make peace with each other at last. It's a tragic end to one of the greatest romances in the English language.",
+      "zh": "看到这场灾难，他们终于同意讲和。这是英语文学最伟大爱情故事之一的悲惨结局。",
+      "start": 302.17,
+      "end": 311.91
+    },
+    {
+      "speaker": "",
+      "en": "I hope it doesn't put you off falling in love, and that you'll join me here again for another classic story.",
+      "zh": "希望这不会让你不敢恋爱，希望再来听另一个经典故事。",
+      "start": 312.31,
+      "end": 318.75
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 319.33,
+      "end": 319.51
+    }
+  ],
+  "duration": 330,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/05/24/45a8c5f2-d388-4c2a-958a-1db14dbc7351.mp3"
+}

@@ -1,0 +1,6684 @@
+{
+  "id": "mic-33a3d6a2a20b",
+  "pid": "33a3d6a2a20b6b4ec5e810a4116af4bf",
+  "title": "The Ultimate Guide to IELTS Bar Charts",
+  "date": "2023-04-25",
+  "status": "ready",
+  "audioUrl": "https://www.buzzsprout.com/1022455/episodes/12715247-the-ultimate-guide-to-ielts-bar-charts.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/e61e533a-c435-45d4-a3f0-9ef1d02d9ce6.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 3565,
+  "vocab": [
+    {
+      "term": "overview",
+      "definition": "a short summary of the main trends or features in a chart",
+      "zh": "概述；总览"
+    },
+    {
+      "term": "key feature",
+      "definition": "one of the most important patterns or facts shown in the data",
+      "zh": "关键特征"
+    },
+    {
+      "term": "with the exception of",
+      "definition": "apart from; not including a particular item",
+      "zh": "……除外"
+    },
+    {
+      "term": "fluctuation",
+      "definition": "a small rise and fall in a level or amount",
+      "zh": "波动"
+    },
+    {
+      "term": "hit a peak",
+      "definition": "to reach the highest point",
+      "zh": "达到峰值"
+    },
+    {
+      "term": "a trough",
+      "definition": "the lowest point in a trend",
+      "zh": "低谷；最低点"
+    },
+    {
+      "term": "age bracket",
+      "definition": "a particular age range used to group people",
+      "zh": "年龄段"
+    },
+    {
+      "term": "ranging from ... to ...",
+      "definition": "covering all values between a lowest and a highest figure",
+      "zh": "从……到……不等"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Welcome to My IELTS Classroom, the podcast where two English experts talk all things IELTS.",
+      "zh": "欢迎来到《My IELTS Classroom》，一档由两位英语专家聊雅思方方面面的播客。",
+      "start": 3.86,
+      "end": 10.64
+    },
+    {
+      "speaker": "",
+      "en": "I'm Shelley Cornick.",
+      "zh": "我是 Shelley Cornick。",
+      "start": 10.88,
+      "end": 11.78
+    },
+    {
+      "speaker": "",
+      "en": "And I'm Nick Lowney.",
+      "zh": "我是 Nick Lowney。",
+      "start": 11.88,
+      "end": 12.56
+    },
+    {
+      "speaker": "",
+      "en": "And today we are looking at bar charts.",
+      "zh": "今天我们来聊柱状图。",
+      "start": 13.2,
+      "end": 16.91
+    },
+    {
+      "speaker": "",
+      "en": "What's the difference between a compare bar chart and a change bar chart?",
+      "zh": "比较型柱状图和变化型柱状图有什么区别？",
+      "start": 17.16,
+      "end": 21.35
+    },
+    {
+      "speaker": "",
+      "en": "How should you approach each of them?",
+      "zh": "每一种该如何着手？",
+      "start": 22.01,
+      "end": 24.48
+    },
+    {
+      "speaker": "",
+      "en": "And what makes a bar chart that has got age groups completely different?",
+      "zh": "而带有年龄组的柱状图，为什么又完全不同？",
+      "start": 25.04,
+      "end": 30.23
+    },
+    {
+      "speaker": "",
+      "en": "Good evening Nick.",
+      "zh": "晚上好，Nick。",
+      "start": 30.23,
+      "end": 32.57
+    },
+    {
+      "speaker": "",
+      "en": "Good evening.",
+      "zh": "晚上好。",
+      "start": 32.73,
+      "end": 33.27
+    },
+    {
+      "speaker": "",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 33.73,
+      "end": 34.23
+    },
+    {
+      "speaker": "",
+      "en": "I'm not too bad this weekend.",
+      "zh": "这个周末还不错。",
+      "start": 34.73,
+      "end": 35.98
+    },
+    {
+      "speaker": "",
+      "en": "It's been quite a nice weekend.",
+      "zh": "周末过得挺好的。",
+      "start": 36.02,
+      "end": 37.38
+    },
+    {
+      "speaker": "",
+      "en": "22 degrees yesterday.",
+      "zh": "昨天有 22 度。",
+      "start": 37.4,
+      "end": 39.69
+    },
+    {
+      "speaker": "",
+      "en": "Was it?",
+      "zh": "是吗？",
+      "start": 39.73,
+      "end": 40.83
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, we went for a nice long walk in the woods with young Charles.",
+      "zh": "对，我们带着小 Charles 去树林里走了很长一段路。",
+      "start": 40.87,
+      "end": 44.58
+    },
+    {
+      "speaker": "",
+      "en": "Wow, that's proper, proper spring slash summer weather.",
+      "zh": "哇，那真是正儿八经的春天，或者说夏天的天气。",
+      "start": 45.41,
+      "end": 49.17
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it was nice.",
+      "zh": "对，很舒服。",
+      "start": 49.57,
+      "end": 50.47
+    },
+    {
+      "speaker": "",
+      "en": "It was really nice.",
+      "zh": "真的很舒服。",
+      "start": 50.49,
+      "end": 52.28
+    },
+    {
+      "speaker": "",
+      "en": "It was quite rainy here, I have to say.",
+      "zh": "我得说，我们这边雨下得挺多。",
+      "start": 52.3,
+      "end": 53.86
+    },
+    {
+      "speaker": "",
+      "en": "It is England.",
+      "zh": "这可是英格兰。",
+      "start": 54.22,
+      "end": 54.78
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's true.",
+      "zh": "嗯，确实。",
+      "start": 55.36,
+      "end": 57.7
+    },
+    {
+      "speaker": "",
+      "en": "But I'm still hopeful that next weekend for the bank holiday, the sun will come and the glory will be restored.",
+      "zh": "不过我还是希望下周末的银行假日能出太阳，让好天气回来。",
+      "start": 57.72,
+      "end": 64.15
+    },
+    {
+      "speaker": "",
+      "en": "I've had a difficult week, Nick.",
+      "zh": "Nick，我这一周过得很艰难。",
+      "start": 64.81,
+      "end": 66.61
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 66.64,
+      "end": 66.76
+    },
+    {
+      "speaker": "",
+      "en": "I, last week, out of nowhere, got one of those migraines.",
+      "zh": "上周，我毫无征兆地偏头痛发作了。",
+      "start": 66.77,
+      "end": 71.75
+    },
+    {
+      "speaker": "",
+      "en": "I don't know if you ever get migraines, but you know I get the type of migraine where it's like the universe is split and your vision you can't see properly.",
+      "zh": "不知道你会不会偏头痛，我发作时就像整个世界被劈开了一样，视线模糊，看不清楚。",
+      "start": 71.77,
+      "end": 78.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I've had them before.",
+      "zh": "对，我以前也发作过。",
+      "start": 78.65,
+      "end": 79.45
+    },
+    {
+      "speaker": "",
+      "en": "It's terrible.",
+      "zh": "那太难受了。",
+      "start": 79.47,
+      "end": 79.83
+    },
+    {
+      "speaker": "",
+      "en": "Have you?",
+      "zh": "你也发作过？",
+      "start": 79.85,
+      "end": 80.31
+    },
+    {
+      "speaker": "",
+      "en": "It's horrible, yeah.",
+      "zh": "对，太可怕了。",
+      "start": 80.45,
+      "end": 81.33
+    },
+    {
+      "speaker": "",
+      "en": "And I was at the supermarket and I thought, I'm not sure I'm going to be able to drive home.",
+      "zh": "当时我在超市，心想我恐怕没法开车回家了。",
+      "start": 81.33,
+      "end": 84.75
+    },
+    {
+      "speaker": "",
+      "en": "And I managed to get home.",
+      "zh": "最后我还是设法回到了家。",
+      "start": 84.81,
+      "end": 85.81
+    },
+    {
+      "speaker": "",
+      "en": "And what I do when I get them is I just go straight to bed.",
+      "zh": "我偏头痛时通常直接上床睡觉。",
+      "start": 85.85,
+      "end": 88.25
+    },
+    {
+      "speaker": "",
+      "en": "And it was about two o'clock.",
+      "zh": "当时大约两点。",
+      "start": 89.16,
+      "end": 90.3
+    },
+    {
+      "speaker": "",
+      "en": "And I remember that two things happened before I properly woke up again.",
+      "zh": "我记得在我真正醒来之前，发生了两件事。",
+      "start": 90.46,
+      "end": 93.51
+    },
+    {
+      "speaker": "",
+      "en": "One was that there was an Amazon delivery.",
+      "zh": "一件事是亚马逊送货上门。",
+      "start": 94.33,
+      "end": 97.02
+    },
+    {
+      "speaker": "",
+      "en": "Ooh.",
+      "zh": "哦。",
+      "start": 97.06,
+      "end": 97.64
+    },
+    {
+      "speaker": "",
+      "en": "And I put my arm around the door to take the package.",
+      "zh": "我把胳膊伸到门外去拿包裹。",
+      "start": 97.65,
+      "end": 100.32
+    },
+    {
+      "speaker": "",
+      "en": "And the other was that, did I tell you last week I'm cat sitting for our friend?",
+      "zh": "另一件事是——我上周告诉过你吗？我在帮朋友照看猫。",
+      "start": 100.56,
+      "end": 104.07
+    },
+    {
+      "speaker": "",
+      "en": "You did tell me, yeah.",
+      "zh": "你告诉过我，对。",
+      "start": 104.09,
+      "end": 104.92
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 105.2,
+      "end": 105.52
+    },
+    {
+      "speaker": "",
+      "en": "So Mal, the cat that I'm cat sitting for, there was a crash.",
+      "zh": "我照看的那只猫叫 Mal，当时传来一声巨响。",
+      "start": 105.64,
+      "end": 109.59
+    },
+    {
+      "speaker": "",
+      "en": "And the door slams to the en suite bathroom and I had to open it because she was scratching to get out.",
+      "zh": "套间浴室的门砰地关上了，我不得不打开它，因为她在里面抓门想出来。",
+      "start": 110.41,
+      "end": 116.08
+    },
+    {
+      "speaker": "",
+      "en": "So those two things happened somewhere in the three hours when I was asleep.",
+      "zh": "这两件事就发生在我睡着的那三个小时里的某个时候。",
+      "start": 116.28,
+      "end": 120.15
+    },
+    {
+      "speaker": "",
+      "en": "And then when I woke up at half past five, guess what?",
+      "zh": "然后我五点半醒来，你猜怎么着？",
+      "start": 120.87,
+      "end": 124.0
+    },
+    {
+      "speaker": "",
+      "en": "Cat in the bath?",
+      "zh": "猫在浴缸里？",
+      "start": 124.82,
+      "end": 125.42
+    },
+    {
+      "speaker": "",
+      "en": "No cat.",
+      "zh": "猫不见了。",
+      "start": 126.64,
+      "end": 127.15
+    },
+    {
+      "speaker": "",
+      "en": "Oh dear.",
+      "zh": "哎呀。",
+      "start": 127.69,
+      "end": 128.07
+    },
+    {
+      "speaker": "",
+      "en": "She just was not anywhere.",
+      "zh": "她到处都不在。",
+      "start": 128.69,
+      "end": 129.67
+    },
+    {
+      "speaker": "",
+      "en": "I looked.",
+      "zh": "我找过了。",
+      "start": 130.93,
+      "end": 131.33
+    },
+    {
+      "speaker": "",
+      "en": "No, it was not good at all.",
+      "zh": "不，情况一点都不好。",
+      "start": 131.77,
+      "end": 132.66
+    },
+    {
+      "speaker": "",
+      "en": "I was spent, you know, the first 10 minutes sort of waking up, not feeling great, thinking oh she must be here somewhere.",
+      "zh": "刚醒来的头十分钟我还没缓过来，感觉很不舒服，心想她肯定在某个地方。",
+      "start": 132.68,
+      "end": 137.5
+    },
+    {
+      "speaker": "",
+      "en": "She's probably asleep.",
+      "zh": "她大概睡着了。",
+      "start": 137.52,
+      "end": 138.41
+    },
+    {
+      "speaker": "",
+      "en": "Had a quick look around, thought, oh, I'll check properly in a minute.",
+      "zh": "我快速看了一圈，心想一会儿再仔细找。",
+      "start": 139.33,
+      "end": 142.19
+    },
+    {
+      "speaker": "",
+      "en": "Half an hour later, I had checked everywhere.",
+      "zh": "半小时后，我把每个地方都找遍了。",
+      "start": 142.55,
+      "end": 144.38
+    },
+    {
+      "speaker": "",
+      "en": "Still no cat.",
+      "zh": "还是没有猫。",
+      "start": 144.41,
+      "end": 145.18
+    },
+    {
+      "speaker": "",
+      "en": "So then I called the vet and I said, what do you do when a cat escapes?",
+      "zh": "于是我给兽医打电话，问猫跑丢了该怎么办。",
+      "start": 145.88,
+      "end": 149.09
+    },
+    {
+      "speaker": "",
+      "en": "And they said, is she microchipped?",
+      "zh": "他们问，她装了微芯片吗？",
+      "start": 149.13,
+      "end": 150.87
+    },
+    {
+      "speaker": "",
+      "en": "And I said, I don't know, probably, but I don't want to tell the owners because they're on holiday.",
+      "zh": "我说不知道，可能装了吧，但我不想告诉主人，因为他们在度假。",
+      "start": 150.89,
+      "end": 158.07
+    },
+    {
+      "speaker": "",
+      "en": "So she said well, look if the cat has got.",
+      "zh": "她说，你看，如果猫已经……",
+      "start": 158.42,
+      "end": 160.85
+    },
+    {
+      "speaker": "",
+      "en": "She said it's probably still in the house, but if it has got out, usually they don't go very far.",
+      "zh": "她说猫很可能还在屋里，但如果已经跑出去了，通常不会走太远。",
+      "start": 160.87,
+      "end": 166.26
+    },
+    {
+      "speaker": "",
+      "en": "They go about 500 meters.",
+      "zh": "大约走 500 米。",
+      "start": 166.28,
+      "end": 168.56
+    },
+    {
+      "speaker": "",
+      "en": "That's quite far to be honest.",
+      "zh": "老实说，那已经挺远了。",
+      "start": 168.6,
+      "end": 169.65
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's just what I was thinking.",
+      "zh": "嗯，我当时也是这么想的。",
+      "start": 170.07,
+      "end": 171.13
+    },
+    {
+      "speaker": "",
+      "en": "In any direction.",
+      "zh": "朝任何方向都有可能。",
+      "start": 171.15,
+      "end": 171.77
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 172.43,
+      "end": 172.82
+    },
+    {
+      "speaker": "",
+      "en": "And I'm like, there's a big road behind me.",
+      "zh": "我心想，我家后面有一条大马路。",
+      "start": 172.82,
+      "end": 174.82
+    },
+    {
+      "speaker": "",
+      "en": "In front of me is a huge grass area with, you know, foxes on it.",
+      "zh": "前面是一大片草地，上面还有狐狸。",
+      "start": 174.98,
+      "end": 179.09
+    },
+    {
+      "speaker": "",
+      "en": "So I went to the right first and knocked on all the doors.",
+      "zh": "于是我先往右边走，敲了所有的门。",
+      "start": 179.13,
+      "end": 182.47
+    },
+    {
+      "speaker": "",
+      "en": "Met some lovely people.",
+      "zh": "遇到了一些很好的人。",
+      "start": 183.48,
+      "end": 184.5
+    },
+    {
+      "speaker": "",
+      "en": "They put me onto the local sort of roads WhatsApp group.",
+      "zh": "他们把我拉进了本地街道的 WhatsApp 群。",
+      "start": 184.54,
+      "end": 188.25
+    },
+    {
+      "speaker": "",
+      "en": "I put a picture of her and said, lost.",
+      "zh": "我发了她的照片，说猫丢了。",
+      "start": 188.97,
+      "end": 190.98
+    },
+    {
+      "speaker": "",
+      "en": "And then I went left and I knocked on all the doors and I spoke to three or four people and I got to the end.",
+      "zh": "然后我往左边走，敲了所有的门，和三四个人说了话，一直走到尽头。",
+      "start": 190.98,
+      "end": 196.57
+    },
+    {
+      "speaker": "",
+      "en": "And then I'm like well, I've knocked on every door.",
+      "zh": "然后我想，好吧，每扇门我都敲过了。",
+      "start": 196.75,
+      "end": 198.86
+    },
+    {
+      "speaker": "",
+      "en": "I've looked under every car.",
+      "zh": "每辆车底下我也都看过了。",
+      "start": 199.16,
+      "end": 200.6
+    },
+    {
+      "speaker": "",
+      "en": "And as I was walking back to my house, one of the neighbours, this lovely older lady called Jackie, just came out of her garden holding her.",
+      "zh": "就在我往家走的时候，一位邻居——一位可爱的年长女士 Jackie——抱着她从自家花园里走了出来。",
+      "start": 201.14,
+      "end": 209.56
+    },
+    {
+      "speaker": "",
+      "en": "Oh dear.",
+      "zh": "哎呀。",
+      "start": 209.58,
+      "end": 209.9
+    },
+    {
+      "speaker": "",
+      "en": "And she'd been in the back in her garden shed.",
+      "zh": "她一直躲在后花园的棚屋里。",
+      "start": 210.12,
+      "end": 213.06
+    },
+    {
+      "speaker": "",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 213.77,
+      "end": 214.03
+    },
+    {
+      "speaker": "",
+      "en": "And she'd only spotted her because her cat had like, all its hair had gone up and her cat had started hissing.",
+      "zh": "邻居能发现她，只是因为她自己的猫毛都竖了起来，还开始哈气。",
+      "start": 214.05,
+      "end": 220.81
+    },
+    {
+      "speaker": "",
+      "en": "Oh dear.",
+      "zh": "哎呀。",
+      "start": 221.09,
+      "end": 221.26
+    },
+    {
+      "speaker": "",
+      "en": "So she thought there must be something in there.",
+      "zh": "所以她想，里面肯定有什么东西。",
+      "start": 221.28,
+      "end": 223.14
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 223.59,
+      "end": 223.97
+    },
+    {
+      "speaker": "",
+      "en": "So I still don't understand how she got out of the apartment, because I've been keeping all the doors and windows closed, except for the en suite.",
+      "zh": "我还是不明白她是怎么从公寓里跑出去的，因为我一直把所有门窗都关着，只有套间浴室除外。",
+      "start": 223.99,
+      "end": 233.63
+    },
+    {
+      "speaker": "",
+      "en": "So she must have seen this chance for freedom and...",
+      "zh": "所以她一定是抓住了这个获得自由的机会……",
+      "start": 233.89,
+      "end": 237.52
+    },
+    {
+      "speaker": "",
+      "en": "Bid for freedom.",
+      "zh": "冲向自由。",
+      "start": 237.78,
+      "end": 238.71
+    },
+    {
+      "speaker": "",
+      "en": "She struck out for gold.",
+      "zh": "她奋力一搏。",
+      "start": 238.75,
+      "end": 240.03
+    },
+    {
+      "speaker": "",
+      "en": "She was very, very unrepentant.",
+      "zh": "她一点悔意都没有。",
+      "start": 240.09,
+      "end": 242.19
+    },
+    {
+      "speaker": "",
+      "en": "She did not care about the stress that she caused me.",
+      "zh": "她根本不在乎给我造成了多大的压力。",
+      "start": 242.21,
+      "end": 244.88
+    },
+    {
+      "speaker": "",
+      "en": "She just came in and started meowing for some food.",
+      "zh": "她一进门就开始喵喵叫着要吃的。",
+      "start": 245.22,
+      "end": 247.28
+    },
+    {
+      "speaker": "",
+      "en": "And that is why you should get a dog.",
+      "zh": "所以说，你应该养狗。",
+      "start": 247.52,
+      "end": 249.91
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 250.37,
+      "end": 251.19
+    },
+    {
+      "speaker": "",
+      "en": "So there we go.",
+      "zh": "就是这样。",
+      "start": 251.21,
+      "end": 251.91
+    },
+    {
+      "speaker": "",
+      "en": "So honestly, then my headache came back and it lasted another two days.",
+      "zh": "说真的，然后我的头痛又回来了，又持续了两天。",
+      "start": 251.97,
+      "end": 257.13
+    },
+    {
+      "speaker": "",
+      "en": "I blame Mal.",
+      "zh": "我怪 Mal。",
+      "start": 257.13,
+      "end": 258.59
+    },
+    {
+      "speaker": "",
+      "en": "Blame Mal.",
+      "zh": "都怪 Mal。",
+      "start": 259.79,
+      "end": 260.41
+    },
+    {
+      "speaker": "",
+      "en": "Blame Mal, exactly.",
+      "zh": "都怪 Mal，没错。",
+      "start": 260.97,
+      "end": 261.94
+    },
+    {
+      "speaker": "",
+      "en": "So that was my week.",
+      "zh": "这就是我这一周的经历。",
+      "start": 261.98,
+      "end": 264.9
+    },
+    {
+      "speaker": "",
+      "en": "What we are doing today, we are not a cat podcast, ladies and gentlemen.",
+      "zh": "女士们先生们，我们今天要做的事——我们不是一档聊猫的播客。",
+      "start": 264.93,
+      "end": 268.54
+    },
+    {
+      "speaker": "",
+      "en": "We are an IELTS podcast.",
+      "zh": "我们是一档雅思播客。",
+      "start": 268.82,
+      "end": 270.63
+    },
+    {
+      "speaker": "",
+      "en": "And today, in response to one of our students, right?",
+      "zh": "今天这期是应一位学生的要求，对吧？",
+      "start": 270.63,
+      "end": 274.87
+    },
+    {
+      "speaker": "",
+      "en": "So I always like these episodes.",
+      "zh": "我一直很喜欢这样的节目。",
+      "start": 274.89,
+      "end": 276.24
+    },
+    {
+      "speaker": "",
+      "en": "One of our students has asked if we could possibly do a review of bar charts.",
+      "zh": "我们的一位学生问，能不能讲一讲柱状图。",
+      "start": 276.39,
+      "end": 283.96
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to be honest, Nick.",
+      "zh": "Nick，我得说实话。",
+      "start": 283.96,
+      "end": 285.27
+    },
+    {
+      "speaker": "",
+      "en": "I was a little bit reluctant to make this episode because of all of the charts, or the possible types of charts you can get in the exam.",
+      "zh": "我有点不愿意做这一期，因为在考试可能出现的各种图表中，",
+      "start": 285.3,
+      "end": 292.69
+    },
+    {
+      "speaker": "",
+      "en": "Bar charts offer the widest range, I guess, of types of description.",
+      "zh": "柱状图所涉及的描述类型范围最广，我觉得。",
+      "start": 293.97,
+      "end": 300.68
+    },
+    {
+      "speaker": "",
+      "en": "It's the selfridges of IELTS questions.",
+      "zh": "它是雅思题目中的 Selfridges 百货。",
+      "start": 301.04,
+      "end": 303.99
+    },
+    {
+      "speaker": "",
+      "en": "It is.",
+      "zh": "没错。",
+      "start": 303.99,
+      "end": 304.6
+    },
+    {
+      "speaker": "",
+      "en": "It is the department store of IELTS questions.",
+      "zh": "它是雅思题目中的百货商店。",
+      "start": 304.79,
+      "end": 308.39
+    },
+    {
+      "speaker": "",
+      "en": "But I've tried to do this.",
+      "zh": "但我还是试着做了。",
+      "start": 308.99,
+      "end": 310.78
+    },
+    {
+      "speaker": "",
+      "en": "So what I would say is if you are new to IELTS, this is probably not the best episode to begin with.",
+      "zh": "所以我想说，如果你是雅思新手，这一期可能不是最适合入门的一期。",
+      "start": 310.8,
+      "end": 317.73
+    },
+    {
+      "speaker": "",
+      "en": "Okay, I would go back and maybe have a look. We have a general Task 1 episode, don't we? Exactly. So either go to our main website, www.myieltsclassroom.com, and watch the first three episodes of our Academic Task 1 course.",
+      "zh": "好的。我会先回去看看——我们有一期讲 Task 1 总体方法的节目，对吧？没错。所以，如果你是新手，先去我们的主网站 www.myieltsclassroom.com，看看我们 Academic Task 1 课程的前三集。",
+      "start": 318.63,
+      "end": 340.18
+    },
+    {
+      "speaker": "",
+      "en": "They are free and they will give you the basics.",
+      "zh": "它们是免费的，会给你打下基础。",
+      "start": 340.2,
+      "end": 344.76
+    },
+    {
+      "speaker": "",
+      "en": "I think you really need that.",
+      "zh": "我觉得你真的需要这些基础。",
+      "start": 344.79,
+      "end": 345.83
+    },
+    {
+      "speaker": "",
+      "en": "Then, I agree Nick, go back and have a listen to the podcast Nick and I did about finding key features for change charts.",
+      "zh": "然后，我同意 Nick 的说法，回去听听 Nick 和我讲如何为变化型图表找关键特征的那期播客。",
+      "start": 346.45,
+      "end": 353.4
+    },
+    {
+      "speaker": "",
+      "en": "That would be really good, and you know, the next level up.",
+      "zh": "那会是很好的下一步，再上一个台阶。",
+      "start": 354.5,
+      "end": 357.17
+    },
+    {
+      "speaker": "",
+      "en": "Once you've done that, you might even want to listen to our first line graph episode, and then come to this one.",
+      "zh": "做完这些之后，你甚至可以听听我们讲折线图的第一期节目，然后再来听这一期。",
+      "start": 358.01,
+      "end": 366.1
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, obviously you're welcome to stay, but if you start finding yourself feeling a bit confused, that's only because you might be missing some sort of foundational information, right?",
+      "zh": "当然，你完全可以留下来听，但如果你开始觉得有点糊涂，那只是因为你可能缺少一些基础知识，对吧？",
+      "start": 366.6,
+      "end": 378.16
+    },
+    {
+      "speaker": "",
+      "en": "So it's nice to jump in at the deep end sometimes, but it's easier to go step by step.",
+      "zh": "有时直接跳进深水区也挺好，但一步一步来更容易。",
+      "start": 378.2,
+      "end": 383.77
+    },
+    {
+      "speaker": "",
+      "en": "So maybe pause the lesson now and go and do that.",
+      "zh": "所以你也许可以先暂停这一课，去做那些准备。",
+      "start": 384.25,
+      "end": 387.98
+    },
+    {
+      "speaker": "",
+      "en": "But I know we've got a lot of long-term listeners.",
+      "zh": "但我知道我们有很多长期听众。",
+      "start": 388.19,
+      "end": 390.48
+    },
+    {
+      "speaker": "",
+      "en": "I know we've got a lot of teachers who listen to this.",
+      "zh": "我知道有很多老师在听这个节目。",
+      "start": 390.86,
+      "end": 392.6
+    },
+    {
+      "speaker": "",
+      "en": "So-",
+      "zh": "所以——",
+      "start": 393.5,
+      "end": 394.49
+    },
+    {
+      "speaker": "",
+      "en": "This is for you.",
+      "zh": "这一期是为你们做的。",
+      "start": 394.6,
+      "end": 396.62
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, I think the way we'll do this today is I will be asking you to play the role of student, right.",
+      "zh": "Nick，我想我们今天这样来：我会请你扮演学生的角色，好吗？",
+      "start": 396.67,
+      "end": 405.16
+    },
+    {
+      "speaker": "",
+      "en": "So you are the voice of our listeners, okay?",
+      "zh": "你就是我们听众的声音，可以吗？",
+      "start": 405.2,
+      "end": 407.58
+    },
+    {
+      "speaker": "",
+      "en": "So every time I ask Nick a question at home, you should hopefully be answering that question too.",
+      "zh": "所以每当我在节目里问 Nick 一个问题，你们在家也应该试着回答。",
+      "start": 407.6,
+      "end": 414.27
+    },
+    {
+      "speaker": "",
+      "en": "All right?",
+      "zh": "好吗？",
+      "start": 414.67,
+      "end": 414.97
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "好的。",
+      "start": 415.3,
+      "end": 415.4
+    },
+    {
+      "speaker": "",
+      "en": "Also, like any of the podcasts we have done for Academic Writing, Task 1, where we're talking about maps, we've done a maps one as well, haven't we?",
+      "zh": "另外，就像我们做过的其他 Academic Writing Task 1 节目一样——我们讲过地图，也做过一期地图题，对吧？",
+      "start": 415.38,
+      "end": 424.1
+    },
+    {
+      "speaker": "",
+      "en": "And charts.",
+      "zh": "还有图表。",
+      "start": 424.6,
+      "end": 425.26
+    },
+    {
+      "speaker": "",
+      "en": "It is very, very difficult to follow these episodes unless you can actually see the chart in question.",
+      "zh": "除非你能真正看到所讲的那张图表，否则这些节目非常、非常难跟上。",
+      "start": 425.88,
+      "end": 432.73
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 433.24,
+      "end": 433.85
+    },
+    {
+      "speaker": "",
+      "en": "Just like last week, I managed to produce a blog post for our listening matching questions, because the students needed to see that.",
+      "zh": "就像上周一样，我为听力配对题写了一篇博客文章，因为学生需要看到题目。",
+      "start": 433.85,
+      "end": 443.25
+    },
+    {
+      "speaker": "",
+      "en": "I will, 100%, by tomorrow morning, or while you're listening to this, have a blog post which, at the very least, just has the images of these charts on it.",
+      "zh": "我保证最迟明天早上，或者等你听到这一期时，会有一篇博客文章，至少上面有这些图表的图片。",
+      "start": 443.79,
+      "end": 455.59
+    },
+    {
+      "speaker": "",
+      "en": "There probably won't be much text because I won't have much time, but you're going to have to have that open.",
+      "zh": "可能不会有很多文字，因为我没多少时间，但你得把那篇文章打开。",
+      "start": 455.61,
+      "end": 461.2
+    },
+    {
+      "speaker": "",
+      "en": "So go to blog.myieltsclassroom.com.",
+      "zh": "去 blog.myieltsclassroom.com。",
+      "start": 461.25,
+      "end": 465.64
+    },
+    {
+      "speaker": "",
+      "en": "Now open it up.",
+      "zh": "现在打开它。",
+      "start": 465.74,
+      "end": 467.28
+    },
+    {
+      "speaker": "",
+      "en": "Look, click on bar charts.",
+      "zh": "点击柱状图那篇。",
+      "start": 467.48,
+      "end": 468.94
+    },
+    {
+      "speaker": "",
+      "en": "If you're listening in the week of, what's it tomorrow, the 25th of April, that was my mum's birthday.",
+      "zh": "如果你是在这一周听的——明天是几号，4 月 25 日，那是我妈妈的生日。",
+      "start": 469.08,
+      "end": 475.32
+    },
+    {
+      "speaker": "",
+      "en": "If you're listening on the 25th of April this week, it'll be the newest podcast or the latest blog post.",
+      "zh": "如果你是在 4 月 25 日这一周听的，它会是最新的一期播客或最新的一篇博客文章。",
+      "start": 475.34,
+      "end": 480.85
+    },
+    {
+      "speaker": "",
+      "en": "If you're listening in the future, scroll down and find the 25th of April.",
+      "zh": "如果你以后才听，就往下翻，找到 4 月 25 日那篇。",
+      "start": 480.87,
+      "end": 484.34
+    },
+    {
+      "speaker": "",
+      "en": "But you're definitely going to need that for today.",
+      "zh": "但今天你肯定需要它。",
+      "start": 485.32,
+      "end": 486.99
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 487.05,
+      "end": 487.63
+    },
+    {
+      "speaker": "",
+      "en": "So we're going to start with the sort of advanced basics.",
+      "zh": "我们先从进阶基础讲起。",
+      "start": 488.15,
+      "end": 492.3
+    },
+    {
+      "speaker": "",
+      "en": "All right, Nick.",
+      "zh": "好的，Nick。",
+      "start": 492.34,
+      "end": 492.86
+    },
+    {
+      "speaker": "",
+      "en": "So, in general, like many different charts actually, bar charts can either be used to show comparisons or they can be used to show change.",
+      "zh": "总的来说，和许多其他图表一样，柱状图既可以用来展示比较，也可以用来展示变化。",
+      "start": 492.92,
+      "end": 504.98
+    },
+    {
+      "speaker": "",
+      "en": "So my...",
+      "zh": "所以我的……",
+      "start": 505.46,
+      "end": 506.27
+    },
+    {
+      "speaker": "",
+      "en": "First, a quite simple question to you listeners at home and Nick, is, you know, if you go into the exam and you open up your writing paper and you can see a bar chart, how will you know if your bar chart is showing you changes or if it's asking you just to make comparisons?",
+      "zh": "先问一个很简单的问题，问家里的听众，也问 Nick：如果你走进考场，打开写作试卷，看到一张柱状图，你怎么知道它展示的是变化，还是只是要求你作比较？",
+      "start": 506.27,
+      "end": 524.53
+    },
+    {
+      "speaker": "",
+      "en": "Well, I guess if it's changed, it's going to be showing you the same thing from different years.",
+      "zh": "嗯，我想如果是变化型，它会展示同一事物在不同年份的情况。",
+      "start": 524.89,
+      "end": 528.26
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 529.25,
+      "end": 529.81
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 530.11,
+      "end": 530.29
+    },
+    {
+      "speaker": "",
+      "en": "It is as simple as that, right?",
+      "zh": "就是这么简单，对吧？",
+      "start": 530.35,
+      "end": 532.44
+    },
+    {
+      "speaker": "",
+      "en": "Obviously, for there to be change, we need the same information in different years, don't we?",
+      "zh": "显然，要有变化，我们就需要在不同年份看到同一信息，对不对？",
+      "start": 532.98,
+      "end": 538.95
+    },
+    {
+      "speaker": "",
+      "en": "So the first thing i would do is just have a look at your bar chart.",
+      "zh": "所以我首先会做的，就是看一看你的柱状图。",
+      "start": 539.5,
+      "end": 543.26
+    },
+    {
+      "speaker": "",
+      "en": "Is it showing you different years or is it all one thing in the same year?",
+      "zh": "它展示的是不同年份，还是同一年的同一件事？",
+      "start": 543.72,
+      "end": 549.03
+    },
+    {
+      "speaker": "",
+      "en": "I mean, essentially, if there are no years, you know that it's a compare chart, okay, so always have a look first of all.",
+      "zh": "基本上，如果没有年份，你就知道它是比较型图表。所以一定要先看一看。",
+      "start": 549.19,
+      "end": 558.54
+    },
+    {
+      "speaker": "",
+      "en": "Is this a change chart or is this a compare chart?",
+      "zh": "这是变化型图表，还是比较型图表？",
+      "start": 558.64,
+      "end": 561.97
+    },
+    {
+      "speaker": "",
+      "en": "That is an extremely important question because it's going to completely change the type of language that you use.",
+      "zh": "这是极其重要的问题，因为它会完全改变你使用的语言类型。",
+      "start": 561.99,
+      "end": 568.19
+    },
+    {
+      "speaker": "",
+      "en": "Yep.",
+      "zh": "对。",
+      "start": 568.57,
+      "end": 568.67
+    },
+    {
+      "speaker": "",
+      "en": "So if it's a change chart, we're going to be talking about increases.",
+      "zh": "如果是变化型图表，我们要谈上升。",
+      "start": 568.72,
+      "end": 571.6
+    },
+    {
+      "speaker": "",
+      "en": "Decreases, you know, remain stable, things stayed the same.",
+      "zh": "下降、保持稳定、保持不变，等等。",
+      "start": 571.71,
+      "end": 575.53
+    },
+    {
+      "speaker": "",
+      "en": "If it's a compare chart, we can't use any of the language for increase or decrease.",
+      "zh": "如果是比较型图表，我们不能用任何表示上升或下降的语言。",
+      "start": 575.99,
+      "end": 580.48
+    },
+    {
+      "speaker": "",
+      "en": "We can just talk about things being higher, lower, more or less or equal.",
+      "zh": "我们只能说某物更高、更低、更多、更少或相等。",
+      "start": 580.87,
+      "end": 585.88
+    },
+    {
+      "speaker": "",
+      "en": "Huge difference.",
+      "zh": "差别巨大。",
+      "start": 586.4,
+      "end": 587.48
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 587.5,
+      "end": 587.83
+    },
+    {
+      "speaker": "",
+      "en": "You're going to definitely check if it's a change chart or if it's a compare chart.",
+      "zh": "你一定要确认它是变化型还是比较型图表。",
+      "start": 587.83,
+      "end": 592.59
+    },
+    {
+      "speaker": "",
+      "en": "However, that's only the first step in understanding the type of chart you've got.",
+      "zh": "然而，这只是理解你拿到的图表类型的第一步。",
+      "start": 593.09,
+      "end": 601.61
+    },
+    {
+      "speaker": "",
+      "en": "There are actually a couple of different types of charts.",
+      "zh": "实际上还有几种不同类型的图表。",
+      "start": 601.96,
+      "end": 604.73
+    },
+    {
+      "speaker": "",
+      "en": "So that's actually what I want us to talk about and look at today, Nick.",
+      "zh": "这正是今天我想和你聊聊、一起看看的，Nick。",
+      "start": 605.43,
+      "end": 609.36
+    },
+    {
+      "speaker": "",
+      "en": "So we're going to start with change and we're going to start with what I would consider a really classic change.",
+      "zh": "我们先从变化型开始，先看我认为非常经典的变化型。",
+      "start": 609.38,
+      "end": 615.97
+    },
+    {
+      "speaker": "",
+      "en": "Change chart.",
+      "zh": "变化型图表。",
+      "start": 616.24,
+      "end": 617.68
+    },
+    {
+      "speaker": "",
+      "en": "So, even though I've just told everybody to go to the blog and open it up to look at the chart, which I hope everybody's done, Nick, very briefly, could you just describe what you can see here for this particular change chart that we're going to look at first?",
+      "zh": "虽然我刚让大家去博客打开图表，我希望大家都照做了，Nick，但你能不能非常简要地描述一下我们先要看的这张变化型图表？",
+      "start": 617.7,
+      "end": 634.11
+    },
+    {
+      "speaker": "",
+      "en": "So the title is: the chart below shows the percentage of adults who received qualifications from a range of education providers in three years, and the three years that we've got are 1981,",
+      "zh": "标题是：下图显示了三个年份中，从各类教育机构获得资格证书的成年人所占百分比，这三个年份是 1981 年、",
+      "start": 634.26,
+      "end": 646.45
+    },
+    {
+      "speaker": "",
+      "en": "1991 and 2001, and it's education providers in Canada. We've got high school, which is showing growth over the three different time periods, trades, which has stayed exactly the same, college, which has also grown, and then university, which has also grown as well. Fantastic.",
+      "zh": "1991 年和 2001 年，讲的是加拿大的教育机构：高中，在这三个时期里有所增长；技工类，保持完全不变；学院，也有所增长；大学，同样有所增长。太棒了。",
+      "start": 646.46,
+      "end": 666.51
+    },
+    {
+      "speaker": "",
+      "en": "You did that wonderfully.",
+      "zh": "你描述得非常好。",
+      "start": 666.6,
+      "end": 667.52
+    },
+    {
+      "speaker": "",
+      "en": "So I guess the key thing here is, you know, for this type of chart, we've got the four items, as you just described: high school, trades, college, university, and for each of those items — so it doesn't have to be those, it could be other things as well.",
+      "zh": "我想这里的关键是，这类图表有你刚描述的四个项目：高中、技工、学院、大学，当然不一定是这些，也可以是其他项目。",
+      "start": 667.94,
+      "end": 682.13
+    },
+    {
+      "speaker": "",
+      "en": "But the key thing is, for each of those items, we've been given three pieces of information, each one for a different year, haven't we?",
+      "zh": "但关键是，每个项目都给出了三条信息，每条对应一个不同年份，对吧？",
+      "start": 682.23,
+      "end": 689.98
+    },
+    {
+      "speaker": "",
+      "en": "Usually for this type of chart, you've got four, five, six items at the bottom.",
+      "zh": "这类图表通常底部有四、五、六个项目。",
+      "start": 691.62,
+      "end": 695.57
+    },
+    {
+      "speaker": "",
+      "en": "I'm thinking, for example, there's a Cambridge chart which talks about export earnings, different sectors that earn different amounts of money.",
+      "zh": "比如我想到一张剑桥的图表，讲出口收入，不同行业赚取不同金额。",
+      "start": 696.11,
+      "end": 704.42
+    },
+    {
+      "speaker": "",
+      "en": "And then you're either usually given two years.",
+      "zh": "然后通常会给出两个年份。",
+      "start": 704.92,
+      "end": 708.31
+    },
+    {
+      "speaker": "",
+      "en": "Or three years.",
+      "zh": "或者三个年份。",
+      "start": 708.65,
+      "end": 709.43
+    },
+    {
+      "speaker": "",
+      "en": "That tends to be.",
+      "zh": "通常是这样。",
+      "start": 710.25,
+      "end": 711.01
+    },
+    {
+      "speaker": "",
+      "en": "So here we've got three periods.",
+      "zh": "这里我们有三个时期。",
+      "start": 711.03,
+      "end": 712.51
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes it's only two.",
+      "zh": "有时只有两个。",
+      "start": 712.96,
+      "end": 713.96
+    },
+    {
+      "speaker": "",
+      "en": "If you've only got two periods, you'll probably have more items at the bottom.",
+      "zh": "如果只有两个时期，底部很可能有更多项目。",
+      "start": 714.3,
+      "end": 717.44
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, for the export ones, there is only two years.",
+      "zh": "比如出口那张图，只有两个年份。",
+      "start": 717.46,
+      "end": 722.23
+    },
+    {
+      "speaker": "",
+      "en": "So for that one, like I said, there's five or six categories of exports, not four.",
+      "zh": "所以那张图里，正如我说的，有五六类出口，而不是四类。",
+      "start": 722.43,
+      "end": 727.08
+    },
+    {
+      "speaker": "",
+      "en": "But this is what I would call your bog-standard average change chart, right?",
+      "zh": "但这就是我所说的最普通、最典型的变化型图表，对吧？",
+      "start": 727.88,
+      "end": 732.69
+    },
+    {
+      "speaker": "",
+      "en": "So you've got the four or five items and then you've got two or three data points giving us different years.",
+      "zh": "你有四五个项目，然后有两三个数据点，分别对应不同年份。",
+      "start": 732.71,
+      "end": 738.89
+    },
+    {
+      "speaker": "",
+      "en": "As you've said, Nick.",
+      "zh": "正如你所说的，Nick。",
+      "start": 738.9,
+      "end": 740.09
+    },
+    {
+      "speaker": "",
+      "en": "So the first thing you did which was great is because this is a change chart, the first thing you're going to want to do.",
+      "zh": "你做的第一件事非常好，因为这是变化型图表，你首先要做的就是……",
+      "start": 740.11,
+      "end": 747.1
+    },
+    {
+      "speaker": "",
+      "en": "You know, everyone who's listening to this should know what an overview is.",
+      "zh": "所有听众都应该知道什么是 overview（概述）。",
+      "start": 747.44,
+      "end": 751.87
+    },
+    {
+      "speaker": "",
+      "en": "For your overview.",
+      "zh": "对于你的 overview，",
+      "start": 752.37,
+      "end": 754.01
+    },
+    {
+      "speaker": "",
+      "en": "For any change chart, it doesn't matter if you've got a bar chart that shows different years, pie charts that show different years, line graphs.",
+      "zh": "对于任何变化型图表，不管是显示不同年份的柱状图、饼图，还是折线图，",
+      "start": 754.03,
+      "end": 761.28
+    },
+    {
+      "speaker": "",
+      "en": "You definitely want to always start by looking for one sentence that can summarise the change that happened in all of the items.",
+      "zh": "你一定要先找出一句话，概括所有项目发生的变化。",
+      "start": 761.72,
+      "end": 772.35
+    },
+    {
+      "speaker": "",
+      "en": "OK, so I think that's the mistake students make when they look at a bar chart.",
+      "zh": "好的，我觉得这正是学生看柱状图时常犯的错误。",
+      "start": 772.67,
+      "end": 776.56
+    },
+    {
+      "speaker": "",
+      "en": "The first thing they often do is students will look at highest and lowest.",
+      "zh": "他们首先做的，往往是看最高值和最低值。",
+      "start": 776.62,
+      "end": 781.41
+    },
+    {
+      "speaker": "",
+      "en": "That's great.",
+      "zh": "这很好。",
+      "start": 781.95,
+      "end": 782.55
+    },
+    {
+      "speaker": "",
+      "en": "And we are going to use that information.",
+      "zh": "我们会用到这些信息。",
+      "start": 782.87,
+      "end": 784.61
+    },
+    {
+      "speaker": "",
+      "en": "But that should not be the first thing you look for.",
+      "zh": "但这不应该是你首先寻找的东西。",
+      "start": 784.65,
+      "end": 786.76
+    },
+    {
+      "speaker": "",
+      "en": "The first thing you want to do is to see what is happening to everything in terms of increases and decreases.",
+      "zh": "你首先要看的是，就上升和下降而言，整体发生了什么。",
+      "start": 787.04,
+      "end": 793.62
+    },
+    {
+      "speaker": "",
+      "en": "Based on what you said a moment ago Nick, if you look at this chart, what would your key feature for change be?",
+      "zh": "根据你刚才说的，Nick，如果你看这张图，你认为变化方面的关键特征是什么？",
+      "start": 793.62,
+      "end": 802.12
+    },
+    {
+      "speaker": "",
+      "en": "For this chart, do you think?",
+      "zh": "对这张图来说，你觉得呢？",
+      "start": 802.18,
+      "end": 803.3
+    },
+    {
+      "speaker": "",
+      "en": "That three of them have grown and one of them hasn't.",
+      "zh": "其中三项增长了，一项没有。",
+      "start": 805.99,
+      "end": 807.99
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 808.53,
+      "end": 809.19
+    },
+    {
+      "speaker": "",
+      "en": "So in one sentence, we'd probably want to say something like, it's the trend, isn't it, from all education providers?",
+      "zh": "所以用一句话，我们大概会说，嗯，这是所有教育机构的总体趋势，对吧？",
+      "start": 809.61,
+      "end": 827.2
+    },
+    {
+      "speaker": "",
+      "en": "Increased, with the exception of trades.",
+      "zh": "都上升了，技工类除外。",
+      "start": 827.24,
+      "end": 830.24
+    },
+    {
+      "speaker": "",
+      "en": "So it's one sentence that is summarizing all of the change that we see.",
+      "zh": "这就是一句话，概括了我们看到的全部变化。",
+      "start": 831.21,
+      "end": 835.27
+    },
+    {
+      "speaker": "",
+      "en": "We're not talking individually about the different education providers.",
+      "zh": "我们不是逐个谈不同的教育机构。",
+      "start": 835.38,
+      "end": 839.77
+    },
+    {
+      "speaker": "",
+      "en": "No, we're not saying you know, high schools increase, college increase, university increase.",
+      "zh": "不，我们不是说高中上升、学院上升、大学上升。",
+      "start": 839.77,
+      "end": 844.25
+    },
+    {
+      "speaker": "",
+      "en": "No, we're saying they all increased, with the exception of trades, which remained the same.",
+      "zh": "不，我们说的是它们都上升了，只有技工类除外，它保持不变。",
+      "start": 844.61,
+      "end": 849.22
+    },
+    {
+      "speaker": "",
+      "en": "So for any bar chart that's showing years, you know if you've got two or three years, first thing you want to do.",
+      "zh": "所以对于任何显示年份的柱状图，如果有两三个年份，你首先要做的就是……",
+      "start": 849.8,
+      "end": 856.62
+    },
+    {
+      "speaker": "",
+      "en": "If you're on the paper-based test, you can do this with your pencil, just mark.",
+      "zh": "如果你参加的是纸笔考试，可以用铅笔标记。",
+      "start": 857.2,
+      "end": 861.05
+    },
+    {
+      "speaker": "",
+      "en": "Which ones increase?",
+      "zh": "哪些上升了？",
+      "start": 861.05,
+      "end": 862.25
+    },
+    {
+      "speaker": "",
+      "en": "Which ones decrease?",
+      "zh": "哪些下降了？",
+      "start": 862.33,
+      "end": 863.27
+    },
+    {
+      "speaker": "",
+      "en": "What pattern can you see?",
+      "zh": "你能看到什么模式？",
+      "start": 863.78,
+      "end": 865.16
+    },
+    {
+      "speaker": "",
+      "en": "What is the general trend that's happening?",
+      "zh": "正在发生的总体趋势是什么？",
+      "start": 865.28,
+      "end": 867.8
+    },
+    {
+      "speaker": "",
+      "en": "Once you've done that, then for your second key feature, because we always really want a minimum of two key features, a maximum of three, then we can just — you've done the hard thing, once you've done the change, right.",
+      "zh": "做完这些之后，再看第二个关键特征——因为我们总希望至少有两个关键特征，最多三个——等你完成了变化这部分难事之后，",
+      "start": 868.1,
+      "end": 881.36
+    },
+    {
+      "speaker": "",
+      "en": "Then we can just look at highest, lowest.",
+      "zh": "就可以看最高值和最低值了。",
+      "start": 881.38,
+      "end": 884.1
+    },
+    {
+      "speaker": "",
+      "en": "So for this chart, Nick, I mean, what would we say in terms of who gave the most qualifications?",
+      "zh": "那么 Nick，对于这张图，就谁颁发的证书最多而言，我们会怎么说？",
+      "start": 884.42,
+      "end": 888.8
+    },
+    {
+      "speaker": "",
+      "en": "Well, we'd have to mention high school because even in all three years, it was the highest.",
+      "zh": "嗯，我们得提到高中，因为它在三个年份里都是最高的。",
+      "start": 888.8,
+      "end": 893.32
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 893.96,
+      "end": 894.4
+    },
+    {
+      "speaker": "",
+      "en": "So definitely we're going to lock in high schools, right?",
+      "zh": "所以我们肯定要锁定高中，对吧？",
+      "start": 894.5,
+      "end": 897.7
+    },
+    {
+      "speaker": "",
+      "en": "Of the two, highest and lowest, which is the most important trend to give?",
+      "zh": "最高和最低这两者中，哪个趋势更重要？",
+      "start": 898.4,
+      "end": 901.95
+    },
+    {
+      "speaker": "",
+      "en": "Highest for sure.",
+      "zh": "当然是最高。",
+      "start": 901.97,
+      "end": 902.81
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "绝对是。",
+      "start": 903.13,
+      "end": 903.83
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 903.89,
+      "end": 904.13
+    },
+    {
+      "speaker": "",
+      "en": "I mean, the lowest you can mention, but you know, the lowest is probably not very significant.",
+      "zh": "最低的你可以提，但最低值可能没什么意义。",
+      "start": 904.15,
+      "end": 908.88
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 909.02,
+      "end": 909.28
+    },
+    {
+      "speaker": "",
+      "en": "If you do want to mention the lowest, you can.",
+      "zh": "如果你想提最低值，也可以。",
+      "start": 909.32,
+      "end": 911.75
+    },
+    {
+      "speaker": "",
+      "en": "Why have we got a small problem for this particular chart, Nick?",
+      "zh": "Nick，这张图有个小问题，是什么？",
+      "start": 911.81,
+      "end": 915.67
+    },
+    {
+      "speaker": "",
+      "en": "Because in 1981, it was college and in 2001, it was trades.",
+      "zh": "因为 1981 年最低的是学院，2001 年最低的是技工类。",
+      "start": 915.71,
+      "end": 920.9
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 921.81,
+      "end": 922.47
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 922.97,
+      "end": 923.19
+    },
+    {
+      "speaker": "",
+      "en": "So in that first year, college gave the fewest qualifications.",
+      "zh": "所以第一年，学院颁发的资格证书最少。",
+      "start": 923.49,
+      "end": 928.12
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 928.28,
+      "end": 929.02
+    },
+    {
+      "speaker": "",
+      "en": "But then in the next two years, trades gave the fewest.",
+      "zh": "但随后两年，技工类颁发的最少。",
+      "start": 929.04,
+      "end": 932.11
+    },
+    {
+      "speaker": "",
+      "en": "Now, it is possible to describe that.",
+      "zh": "当然，描述这一点是可能的。",
+      "start": 932.13,
+      "end": 934.43
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, sure.",
+      "zh": "对，当然可以。",
+      "start": 934.67,
+      "end": 935.94
+    },
+    {
+      "speaker": "",
+      "en": "But would we really want to get into that level of complexity to tell us the lowest something?",
+      "zh": "但我们真的想为了说明最低值而陷入那种复杂程度吗？",
+      "start": 935.96,
+      "end": 943.75
+    },
+    {
+      "speaker": "",
+      "en": "Not really.",
+      "zh": "不太想。",
+      "start": 943.85,
+      "end": 944.39
+    },
+    {
+      "speaker": "",
+      "en": "I think a simpler thing here would be to say that the biggest increase was seen in colleges.",
+      "zh": "我觉得这里更简单的说法是，增幅最大的是学院。",
+      "start": 944.41,
+      "end": 949.89
+    },
+    {
+      "speaker": "",
+      "en": "Right, okay, because it did a 9% increase.",
+      "zh": "对，好的，因为它增长了 9%。",
+      "start": 950.95,
+      "end": 953.8
+    },
+    {
+      "speaker": "",
+      "en": "Right, brilliant.",
+      "zh": "对，太棒了。",
+      "start": 953.98,
+      "end": 955.32
+    },
+    {
+      "speaker": "",
+      "en": "So you could totally do that.",
+      "zh": "你完全可以这样写。",
+      "start": 955.34,
+      "end": 957.11
+    },
+    {
+      "speaker": "",
+      "en": "So I would say for these change charts, right, it's the same changes we're looking for in any change chart.",
+      "zh": "所以我想说，对于这些变化型图表，我们寻找的和任何变化型图表一样。",
+      "start": 957.41,
+      "end": 965.36
+    },
+    {
+      "speaker": "",
+      "en": "Overall change, definitely, highest in number.",
+      "zh": "总体变化，肯定要写，最高值也要写。",
+      "start": 965.38,
+      "end": 968.45
+    },
+    {
+      "speaker": "",
+      "en": "Yep.",
+      "zh": "对。",
+      "start": 968.65,
+      "end": 968.92
+    },
+    {
+      "speaker": "",
+      "en": "And then, as Nick has just done, you could look for the item that saw the most change.",
+      "zh": "然后，正如 Nick 刚做的，你可以找变化最大的项目。",
+      "start": 968.92,
+      "end": 973.64
+    },
+    {
+      "speaker": "",
+      "en": "You could also look for things which are similar.",
+      "zh": "你也可以找相似之处。",
+      "start": 974.02,
+      "end": 977.59
+    },
+    {
+      "speaker": "",
+      "en": "And we'll talk about that in a moment.",
+      "zh": "我们一会儿会谈到这一点。",
+      "start": 977.61,
+      "end": 978.95
+    },
+    {
+      "speaker": "",
+      "en": "Because I think, on this chart, the other striking thing is that two of these educational providers are almost identical, aren't they?",
+      "zh": "因为我觉得，这张图另一个引人注目的地方是，其中两类教育机构几乎一模一样，对吧？",
+      "start": 978.97,
+      "end": 988.08
+    },
+    {
+      "speaker": "",
+      "en": "So we've got college and university.",
+      "zh": "学院和大学。",
+      "start": 988.82,
+      "end": 990.39
+    },
+    {
+      "speaker": "",
+      "en": "You could mention that in the overview, but I would say probably it'd be much better to do the overall change.",
+      "zh": "你可以在 overview 中提这一点，但我觉得做总体变化可能会好得多。",
+      "start": 990.73,
+      "end": 998.59
+    },
+    {
+      "speaker": "",
+      "en": "High school is the highest, college with the biggest increase, boom.",
+      "zh": "高中最高，学院增幅最大，搞定。",
+      "start": 998.93,
+      "end": 1003.56
+    },
+    {
+      "speaker": "",
+      "en": "Put all of that into two sentences.",
+      "zh": "把这些放进两句话里。",
+      "start": 1004.02,
+      "end": 1005.63
+    },
+    {
+      "speaker": "",
+      "en": "You're already storming your Task Achievement",
+      "zh": "你在 Task Achievement（任务完成）方面就已经表现得很强了。",
+      "start": 1005.69,
+      "end": 1008.21
+    },
+    {
+      "speaker": "",
+      "en": "score, okay.",
+      "zh": "好的。",
+      "start": 1008.25,
+      "end": 1009.92
+    },
+    {
+      "speaker": "",
+      "en": "So always for any chart, first thing you do find those key features so you know what's going to go into your overview.",
+      "zh": "所以对于任何图表，你首先要做的都是找出关键特征，这样你就知道 overview 里要写什么。",
+      "start": 1010.3,
+      "end": 1016.93
+    },
+    {
+      "speaker": "",
+      "en": "Then all you need to do is work out how you're going to organize the two paragraphs with the specific details.",
+      "zh": "然后你只需想好如何组织两个具体细节段落。",
+      "start": 1017.45,
+      "end": 1025.52
+    },
+    {
+      "speaker": "",
+      "en": "Now for any chart, you're always going to start those specific detail paragraphs first.",
+      "zh": "对于任何图表，你总是先从最显著的项目开始写具体细节段。",
+      "start": 1026.42,
+      "end": 1032.31
+    },
+    {
+      "speaker": "",
+      "en": "With the item which is most significant.",
+      "zh": "也就是最重要的项目。",
+      "start": 1032.81,
+      "end": 1035.9
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1036.3,
+      "end": 1037.35
+    },
+    {
+      "speaker": "",
+      "en": "So 99% of the time, that is going to mean the item which has got the highest figures, basically.",
+      "zh": "99% 的情况下，这意味着数值最高的项目。",
+      "start": 1037.37,
+      "end": 1045.46
+    },
+    {
+      "speaker": "",
+      "en": "So for this chart, that is obviously high school, isn't it?",
+      "zh": "所以对于这张图，那显然是高中，对吧？",
+      "start": 1045.98,
+      "end": 1048.93
+    },
+    {
+      "speaker": "",
+      "en": "It is, yeah.",
+      "zh": "对，是的。",
+      "start": 1048.95,
+      "end": 1049.89
+    },
+    {
+      "speaker": "",
+      "en": "So we're going to put high school.",
+      "zh": "所以我们要写高中。",
+      "start": 1050.1,
+      "end": 1052.24
+    },
+    {
+      "speaker": "",
+      "en": "Definitely, that is going to be the first item we describe after the overview.",
+      "zh": "它肯定是 overview 之后我们描述的第一个项目。",
+      "start": 1052.86,
+      "end": 1057.45
+    },
+    {
+      "speaker": "",
+      "en": "So your job then is to think you've got three other items here in this chart.",
+      "zh": "然后你的任务是思考：这张图里还有另外三个项目。",
+      "start": 1057.47,
+      "end": 1062.68
+    },
+    {
+      "speaker": "",
+      "en": "You might have four, you might have five.",
+      "zh": "可能有四个，也可能有五个。",
+      "start": 1062.72,
+      "end": 1064.24
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't matter.",
+      "zh": "没关系。",
+      "start": 1064.28,
+      "end": 1065.14
+    },
+    {
+      "speaker": "",
+      "en": "Then your job is basically to try and think OK, how can I group these items together so that I've got a chance to summarize or make comparisons?",
+      "zh": "然后你的任务基本上是思考：我怎样把这些项目分组，才能有机会概括或作比较？",
+      "start": 1065.18,
+      "end": 1079.65
+    },
+    {
+      "speaker": "",
+      "en": "And I would say to do that, you want to do two things.",
+      "zh": "我想说，要做到这一点，你可以做两件事。",
+      "start": 1080.35,
+      "end": 1084.11
+    },
+    {
+      "speaker": "",
+      "en": "You either want to put things together which are the same, or you want to put things together which are the opposite.",
+      "zh": "要么把相同的放在一起，要么把相反的放在一起。",
+      "start": 1084.45,
+      "end": 1090.51
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 1090.55,
+      "end": 1090.99
+    },
+    {
+      "speaker": "",
+      "en": "So if we know, because we have to start with the item that's most important, if we know that high school is locked into that first specific details paragraph and we've got three more, I guess we're going to want to put one more item with high school.",
+      "zh": "既然我们必须从最重要的项目开始，而高中已经锁定在第一个具体细节段里，我们还有三个项目，我猜我们会想再把一个项目和高中放在一起。",
+      "start": 1091.84,
+      "end": 1105.41
+    },
+    {
+      "speaker": "",
+      "en": "In the same paragraph, yeah.",
+      "zh": "放在同一段，对。",
+      "start": 1105.49,
+      "end": 1106.7
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1106.76,
+      "end": 1107.26
+    },
+    {
+      "speaker": "",
+      "en": "So looking at these Nick, how would you sort of organize or how would you shuffle the other three into those paragraphs to make them as logical as possible?",
+      "zh": "那么 Nick，看着这些项目，你会如何组织，或者如何把另外三个分配到段落中，使其尽可能合乎逻辑？",
+      "start": 1107.3,
+      "end": 1115.39
+    },
+    {
+      "speaker": "",
+      "en": "So in paragraph one, I'd have high schools first, obviously, as you said.",
+      "zh": "在第一段，我当然先写高中，正如你所说的。",
+      "start": 1115.54,
+      "end": 1118.14
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1118.18,
+      "end": 1118.36
+    },
+    {
+      "speaker": "",
+      "en": "Then I would contrast that with trades.",
+      "zh": "然后我会用技工类与之对比。",
+      "start": 1118.6,
+      "end": 1120.56
+    },
+    {
+      "speaker": "",
+      "en": "Beautiful.",
+      "zh": "太好了。",
+      "start": 1121.36,
+      "end": 1121.98
+    },
+    {
+      "speaker": "",
+      "en": "Which didn't change at all.",
+      "zh": "它完全没有变化。",
+      "start": 1122.01,
+      "end": 1123.48
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 1123.48,
+      "end": 1123.95
+    },
+    {
+      "speaker": "",
+      "en": "So we've got high schools, which are the highest and trades brilliantly.",
+      "zh": "我们有最高的和技工类，太妙了。",
+      "start": 1123.97,
+      "end": 1127.65
+    },
+    {
+      "speaker": "",
+      "en": "They're the lowest, aren't they?",
+      "zh": "它们是最低的，对吧？",
+      "start": 1127.68,
+      "end": 1128.88
+    },
+    {
+      "speaker": "",
+      "en": "So you've kind of got that contrast.",
+      "zh": "这样就形成了对比。",
+      "start": 1128.9,
+      "end": 1130.38
+    },
+    {
+      "speaker": "",
+      "en": "And then why would — what's so great about college and university in the second paragraph?",
+      "zh": "那么学院和大学放在第二段有什么好处呢？",
+      "start": 1130.92,
+      "end": 1134.71
+    },
+    {
+      "speaker": "",
+      "en": "Because in the second paragraph, we can talk about maybe college first because it grew by the most.",
+      "zh": "因为在第二段，我们可以先谈学院，因为它增长得最多。",
+      "start": 1134.73,
+      "end": 1140.25
+    },
+    {
+      "speaker": "",
+      "en": "And then we could say a similar pattern was seen.",
+      "zh": "然后我们可以说，出现了相似的模式。",
+      "start": 1140.25,
+      "end": 1143.29
+    },
+    {
+      "speaker": "",
+      "en": "Or similarly, the percentage of students getting a university education showed a similar pattern, or something like that.",
+      "zh": "或者说，同样，获得大学教育的学生百分比也呈现出相似的模式，诸如此类。",
+      "start": 1143.31,
+      "end": 1153.41
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I mean, you almost could describe both of them almost literally together, couldn't you?",
+      "zh": "对，我的意思是，你几乎可以把两者一起描述，对吧？",
+      "start": 1153.41,
+      "end": 1158.15
+    },
+    {
+      "speaker": "",
+      "en": "Because, you know, college is nine, university is 10, then it's 12 and 13, and then they're both 18.",
+      "zh": "因为学院是 9，大学是 10，然后是 12 和 13，最后两者都是 18。",
+      "start": 1158.51,
+      "end": 1164.4
+    },
+    {
+      "speaker": "",
+      "en": "It's pretty much identical.",
+      "zh": "几乎完全相同。",
+      "start": 1164.82,
+      "end": 1166.28
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1166.86,
+      "end": 1167.34
+    },
+    {
+      "speaker": "",
+      "en": "College and universities work beautifully together in the final specific details paragraph.",
+      "zh": "学院和大学放在最后一个具体细节段里非常合适。",
+      "start": 1167.64,
+      "end": 1172.23
+    },
+    {
+      "speaker": "",
+      "en": "You might want to actually start with a sentence that says:",
+      "zh": "你甚至可以以这样一句话开头……",
+      "start": 1172.67,
+      "end": 1175.4
+    },
+    {
+      "speaker": "",
+      "en": "In contrast, college and university qualifications showed almost the same trend.",
+      "zh": "相比之下，学院和大学的资格证书呈现出几乎相同的趋势。",
+      "start": 1175.4,
+      "end": 1184.58
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1184.6,
+      "end": 1184.96
+    },
+    {
+      "speaker": "",
+      "en": "In contrast to the previous paragraph where we had opposite trends, right?",
+      "zh": "与上一段我们有相反趋势相比，对吧？",
+      "start": 1184.98,
+      "end": 1188.55
+    },
+    {
+      "speaker": "",
+      "en": "Make sure you say the same or a similar, okay?",
+      "zh": "确保你说的是 same（相同）或 similar（相似），好吗？",
+      "start": 1188.95,
+      "end": 1193.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1193.87,
+      "end": 1193.97
+    },
+    {
+      "speaker": "",
+      "en": "You can't have, what's this sometimes?",
+      "zh": "你不能说——有时是什么来着？",
+      "start": 1193.99,
+      "end": 1197.2
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes students want to say 'not almost the same', because you can say 'almost the same', but they want to say 'a something same'.",
+      "zh": "有时学生想说 not almost the same，因为你可以说 almost the same，但他们想说 a something same。",
+      "start": 1198.36,
+      "end": 1207.72
+    },
+    {
+      "speaker": "",
+      "en": "Basically, things are the same or they're not.",
+      "zh": "基本上，事物要么相同，要么不同。",
+      "start": 1208.02,
+      "end": 1209.94
+    },
+    {
+      "speaker": "",
+      "en": "They can't be quite the same.",
+      "zh": "它们不能是 quite the same。",
+      "start": 1210.0,
+      "end": 1211.87
+    },
+    {
+      "speaker": "",
+      "en": "Almost the same, yeah.",
+      "zh": "Almost the same，对。",
+      "start": 1211.89,
+      "end": 1212.77
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, something like that.",
+      "zh": "对，类似这样。",
+      "start": 1212.79,
+      "end": 1213.45
+    },
+    {
+      "speaker": "",
+      "en": "But it would have to be a word like similar or something like that, wouldn't it?",
+      "zh": "但得用 similar 之类的词，对吧？",
+      "start": 1213.73,
+      "end": 1216.86
+    },
+    {
+      "speaker": "",
+      "en": "Yes, exactly.",
+      "zh": "对，没错。",
+      "start": 1217.11,
+      "end": 1218.15
+    },
+    {
+      "speaker": "",
+      "en": "So they were almost — and that's what they say, 'almost the same', or 'quite similar', or something like that.",
+      "zh": "所以它们几乎相同，正如人们说的 almost the same，或者 quite similar，诸如此类。",
+      "start": 1218.17,
+      "end": 1224.8
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1225.04,
+      "end": 1225.66
+    },
+    {
+      "speaker": "",
+      "en": "So, once you've got those key features, once you know how you're going to organise it, the next bit, if you've studied well and practised, should be really easy, because all you have to do now is actually give me the facts and the figures.",
+      "zh": "所以，一旦你有了关键特征，知道如何组织，下一部分——如果你学得好、练得多——应该非常容易，因为你只需给出事实和数字。",
+      "start": 1225.72,
+      "end": 1238.41
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1238.89,
+      "end": 1239.02
+    },
+    {
+      "speaker": "",
+      "en": "However, you know, one of the reasons I'm doing this is maybe it's not as obvious for students as it would be to me.",
+      "zh": "然而，我做这一期的原因之一是，这对学生来说可能不像对我那样显而易见。",
+      "start": 1239.02,
+      "end": 1245.35
+    },
+    {
+      "speaker": "",
+      "en": "But if we've got a change chart, which year, Nick, would you start your description from?",
+      "zh": "但如果我们有一张变化型图表，Nick，你会从哪一年开始描述？",
+      "start": 1245.41,
+      "end": 1253.9
+    },
+    {
+      "speaker": "",
+      "en": "So let's imagine you're starting your first specific details paragraph.",
+      "zh": "假设你开始写第一个具体细节段。",
+      "start": 1253.9,
+      "end": 1257.59
+    },
+    {
+      "speaker": "",
+      "en": "You're going to describe high schools.",
+      "zh": "你要描述高中。",
+      "start": 1257.62,
+      "end": 1259.67
+    },
+    {
+      "speaker": "",
+      "en": "Would you start with 2001?",
+      "zh": "你会从 2001 年开始吗？",
+      "start": 1259.69,
+      "end": 1261.34
+    },
+    {
+      "speaker": "",
+      "en": "Because that's when it gave the most certificates.",
+      "zh": "因为那是它颁发证书最多的一年。",
+      "start": 1261.84,
+      "end": 1264.14
+    },
+    {
+      "speaker": "",
+      "en": "Would that be a logical thing to do?",
+      "zh": "这样做合乎逻辑吗？",
+      "start": 1264.87,
+      "end": 1266.37
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不会。",
+      "start": 1266.75,
+      "end": 1267.2
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1267.2,
+      "end": 1268.27
+    },
+    {
+      "speaker": "",
+      "en": "I agree.",
+      "zh": "我同意。",
+      "start": 1268.49,
+      "end": 1268.93
+    },
+    {
+      "speaker": "",
+      "en": "Why not?",
+      "zh": "为什么不？",
+      "start": 1269.02,
+      "end": 1269.5
+    },
+    {
+      "speaker": "",
+      "en": "You should always start with the earliest year or the earliest period of time and build up to the end.",
+      "zh": "你应该总是从最早的年份或最早的时期开始，逐步写到最后。",
+      "start": 1269.92,
+      "end": 1274.81
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1275.71,
+      "end": 1276.19
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1276.39,
+      "end": 1276.61
+    },
+    {
+      "speaker": "",
+      "en": "Now, I thought that would be quite obvious, but maybe that's just an English logic.",
+      "zh": "我以为这很显而易见，但也许这只是英语的逻辑。",
+      "start": 1276.65,
+      "end": 1280.86
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1281.22,
+      "end": 1281.46
+    },
+    {
+      "speaker": "",
+      "en": "So even though...",
+      "zh": "所以，即使……",
+      "start": 1281.82,
+      "end": 1283.67
+    },
+    {
+      "speaker": "",
+      "en": "High schools gave the most certificates in 2001.",
+      "zh": "高中在 2001 年颁发的证书最多，",
+      "start": 1283.67,
+      "end": 1286.67
+    },
+    {
+      "speaker": "",
+      "en": "If you start with 2001 in my English brain it's already finished then, because that's the final year.",
+      "zh": "如果你从 2001 年开始，在我的英语思维里，它已经结束了，因为那是最后一年。",
+      "start": 1286.85,
+      "end": 1292.48
+    },
+    {
+      "speaker": "",
+      "en": "You don't want to go back.",
+      "zh": "你不想再往回写。",
+      "start": 1292.54,
+      "end": 1293.94
+    },
+    {
+      "speaker": "",
+      "en": "So you want to always start with the earliest year.",
+      "zh": "所以你总是想从最早的年份开始。",
+      "start": 1293.98,
+      "end": 1296.05
+    },
+    {
+      "speaker": "",
+      "en": "So you know something like.",
+      "zh": "比如这样说。",
+      "start": 1296.17,
+      "end": 1297.29
+    },
+    {
+      "speaker": "",
+      "en": "In 1981, the percentage of adults who received a qualification from high schools stood at 23%.",
+      "zh": "1981 年，从高中获得资格证书的成年人百分比为 23%。",
+      "start": 1297.93,
+      "end": 1303.91
+    },
+    {
+      "speaker": "",
+      "en": "Why are we starting with that earliest one?",
+      "zh": "我们为什么从最早的开始？",
+      "start": 1305.5,
+      "end": 1307.21
+    },
+    {
+      "speaker": "",
+      "en": "Because it gives us the opportunity to use the language that we need to — change language, right?",
+      "zh": "因为这给了我们使用变化语言的机会，对吧？",
+      "start": 1308.15,
+      "end": 1314.81
+    },
+    {
+      "speaker": "",
+      "en": "It then increased slightly to just over 26% before rising again to finish at 28%.",
+      "zh": "然后它略微上升到 26% 多一点，随后再次上升，最终达到 28%。",
+      "start": 1314.83,
+      "end": 1323.64
+    },
+    {
+      "speaker": "",
+      "en": "So because we started with the first year, we can use 'increased', 'rose', et cetera, 'goes up'.",
+      "zh": "因为我们从第一年开始，我们就可以用 increased、rose 等等，表示上升。",
+      "start": 1324.16,
+      "end": 1331.6
+    },
+    {
+      "speaker": "",
+      "en": "If you start with the last year, you can't use any of the change.",
+      "zh": "如果你从最后一年开始，你就用不了任何变化语言。",
+      "start": 1331.63,
+      "end": 1336.74
+    },
+    {
+      "speaker": "",
+      "en": "And that's just it.",
+      "zh": "就是这样。",
+      "start": 1336.76,
+      "end": 1337.64
+    },
+    {
+      "speaker": "",
+      "en": "We're going to describe high school from start to finish.",
+      "zh": "我们要从头到尾描述高中。",
+      "start": 1337.66,
+      "end": 1339.71
+    },
+    {
+      "speaker": "",
+      "en": "We're going to do trades.",
+      "zh": "然后描述技工类。",
+      "start": 1339.75,
+      "end": 1340.65
+    },
+    {
+      "speaker": "",
+      "en": "We're going to hopefully compare them.",
+      "zh": "希望能把它们作比较。",
+      "start": 1340.67,
+      "end": 1342.09
+    },
+    {
+      "speaker": "",
+      "en": "We're done.",
+      "zh": "然后就完成了。",
+      "start": 1342.55,
+      "end": 1343.01
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 1343.88,
+      "end": 1344.26
+    },
+    {
+      "speaker": "",
+      "en": "So I would say in terms of difficulty.",
+      "zh": "就难度而言，我想说……",
+      "start": 1344.68,
+      "end": 1347.61
+    },
+    {
+      "speaker": "",
+      "en": "Once you know the system, you can apply that system to any chart like this.",
+      "zh": "一旦你懂了这套方法，你就可以把它应用到任何这类图表上。",
+      "start": 1347.61,
+      "end": 1352.32
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1352.6,
+      "end": 1352.82
+    },
+    {
+      "speaker": "",
+      "en": "The level of difficulty, I mean, how difficult would you say that chart is, Nick?",
+      "zh": "难度方面，Nick，你觉得这张图有多难？",
+      "start": 1353.72,
+      "end": 1357.26
+    },
+    {
+      "speaker": "",
+      "en": "I really think the difficulty in these change charts is the language and the structure.",
+      "zh": "我真觉得这些变化型图表的难点在于语言和结构。",
+      "start": 1358.08,
+      "end": 1363.23
+    },
+    {
+      "speaker": "",
+      "en": "And I think once you understand how to do a good overview, what to look for in the overview and how to describe the different changes, then a typical change chart like this becomes very, very easy.",
+      "zh": "一旦你理解了如何写好 overview、在 overview 中找什么，以及如何描述不同的变化，那么像这样典型的变化型图表就会变得非常、非常容易。",
+      "start": 1363.49,
+      "end": 1376.65
+    },
+    {
+      "speaker": "",
+      "en": "That's what I think.",
+      "zh": "我是这么认为的。",
+      "start": 1376.96,
+      "end": 1377.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah exactly, and that's why I get a little bit upset when students aren't able to do it, because I just think actually, for me, it's all about good teaching.",
+      "zh": "对，没错，这也是为什么学生做不到时我会有点生气，因为我觉得对我来说，这完全取决于教得好不好。",
+      "start": 1377.81,
+      "end": 1386.8
+    },
+    {
+      "speaker": "",
+      "en": "Really, if you've been taught well, You should be able to do it.",
+      "zh": "真的，如果你被教得好，你就应该能做到。",
+      "start": 1386.86,
+      "end": 1390.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah,",
+      "zh": "对，",
+      "start": 1390.86,
+      "end": 1391.06
+    },
+    {
+      "speaker": "",
+      "en": "I think you should, because you could have a little checklist of the different key features to look for.",
+      "zh": "我觉得你应该能做到，因为你可以有一张小清单，列出要寻找的不同关键特征。",
+      "start": 1391.34,
+      "end": 1395.02
+    },
+    {
+      "speaker": "",
+      "en": "You know how to organize it.",
+      "zh": "你知道如何组织。",
+      "start": 1395.42,
+      "end": 1396.83
+    },
+    {
+      "speaker": "",
+      "en": "You know the logic.",
+      "zh": "你知道其中的逻辑。",
+      "start": 1396.85,
+      "end": 1397.67
+    },
+    {
+      "speaker": "",
+      "en": "It's very, very procedural, right?",
+      "zh": "它非常、非常程序化，对吧？",
+      "start": 1397.69,
+      "end": 1400.71
+    },
+    {
+      "speaker": "",
+      "en": "Which is why I sometimes get a little bit angry when IELTS give a change chart like this.",
+      "zh": "这也是为什么雅思给出这样一张变化型图表时，我有时会有点生气。",
+      "start": 1401.23,
+      "end": 1407.87
+    },
+    {
+      "speaker": "",
+      "en": "So I just want to say...",
+      "zh": "所以我想说……",
+      "start": 1407.89,
+      "end": 1409.66
+    },
+    {
+      "speaker": "",
+      "en": "The way that Nick and I just described for 99% of bar charts that show change, that simple process we use, is going to work for all of them.",
+      "zh": "Nick 和我刚才描述的方法，适用于 99% 展示变化的柱状图，我们用的那个简单流程对它们全都管用。",
+      "start": 1409.66,
+      "end": 1420.16
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1420.62,
+      "end": 1420.88
+    },
+    {
+      "speaker": "",
+      "en": "I'm only going to talk about this one because I think it's a bit strange.",
+      "zh": "我接下来要讲的这一张，是因为我觉得它有点奇怪。",
+      "start": 1421.63,
+      "end": 1424.59
+    },
+    {
+      "speaker": "",
+      "en": "So this one is, well, Nick, why don't you describe what we can see here?",
+      "zh": "这一张是——Nick，你来描述一下我们在这里看到什么，好吗？",
+      "start": 1424.63,
+      "end": 1428.03
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, we can see already that this one's a bit crazier, isn't it?",
+      "zh": "对，我们已经能看出这一张更疯狂了，对吧？",
+      "start": 1428.09,
+      "end": 1430.47
+    },
+    {
+      "speaker": "",
+      "en": "So we've got a bar chart that shows how frequently people in the USA ate fast food in restaurants between 2003 and 2013.",
+      "zh": "这是一张柱状图，显示 2003 年至 2013 年间美国人在餐厅吃快餐的频率。",
+      "start": 1430.47,
+      "end": 1439.31
+    },
+    {
+      "speaker": "",
+      "en": "And then we've got six different categories.",
+      "zh": "然后我们有六个不同类别。",
+      "start": 1439.35,
+      "end": 1446.83
+    },
+    {
+      "speaker": "",
+      "en": "We've got every day, which decreased slightly.",
+      "zh": "每天吃，略有下降。",
+      "start": 1447.07,
+      "end": 1450.8
+    },
+    {
+      "speaker": "",
+      "en": "We've got several times a week, which also decreased slightly overall.",
+      "zh": "每周几次，总体也略有下降。",
+      "start": 1450.8,
+      "end": 1455.88
+    },
+    {
+      "speaker": "",
+      "en": "Once a week, which also decreased slightly overall.",
+      "zh": "每周一次，总体也略有下降。",
+      "start": 1455.92,
+      "end": 1460.15
+    },
+    {
+      "speaker": "",
+      "en": "Once or twice a month, which increased slightly overall.",
+      "zh": "每月一两次，总体略有上升。",
+      "start": 1460.17,
+      "end": 1464.33
+    },
+    {
+      "speaker": "",
+      "en": "A few times a year, which also increased slightly overall, and then never, which is almost identical to every day, decreased slightly, but for three of them it goes up before it goes down or it goes down before it goes up.",
+      "zh": "每年几次，总体也略有上升，然后是从不吃，它和每天吃几乎一样，略有下降，但其中三类是先上升后下降，或者先下降后上升。",
+      "start": 1464.35,
+      "end": 1477.56
+    },
+    {
+      "speaker": "",
+      "en": "So it's just a mess, basically.",
+      "zh": "所以它基本上就是一团乱。",
+      "start": 1477.88,
+      "end": 1479.58
+    },
+    {
+      "speaker": "",
+      "en": "It's a total mess.",
+      "zh": "完全是一团乱。",
+      "start": 1480.05,
+      "end": 1481.59
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I would say for students for a line graph.",
+      "zh": "我的意思是，对于折线图，我会对学生说，",
+      "start": 1481.61,
+      "end": 1484.69
+    },
+    {
+      "speaker": "",
+      "en": "I would always look at the start and the end.",
+      "zh": "我总是看起点和终点。",
+      "start": 1484.69,
+      "end": 1486.62
+    },
+    {
+      "speaker": "",
+      "en": "So there might be fluctuations in the middle, but you can look at sort of.",
+      "zh": "中间可能有波动，但你可以看大致情况。",
+      "start": 1487.08,
+      "end": 1491.03
+    },
+    {
+      "speaker": "",
+      "en": "You know, overall are things increasing or things decreasing.",
+      "zh": "总体上，事物是在上升还是下降。",
+      "start": 1491.05,
+      "end": 1493.84
+    },
+    {
+      "speaker": "",
+      "en": "Problem we've got here is it's given us a 10 year period, but we've only got three data points.",
+      "zh": "我们这里的问题是，它给出了一个 10 年的时期，但我们只有三个数据点。",
+      "start": 1494.22,
+      "end": 1498.31
+    },
+    {
+      "speaker": "",
+      "en": "And we've got one point after three years and then the next one after seven.",
+      "zh": "一个数据点在三年后，下一个在七年后。",
+      "start": 1498.37,
+      "end": 1503.89
+    },
+    {
+      "speaker": "",
+      "en": "Right, it's just bizarre.",
+      "zh": "对，这太怪异了。",
+      "start": 1503.89,
+      "end": 1505.42
+    },
+    {
+      "speaker": "",
+      "en": "Everything about this chart is bizarre.",
+      "zh": "这张图的方方面面都很怪异。",
+      "start": 1506.14,
+      "end": 1507.61
+    },
+    {
+      "speaker": "",
+      "en": "So, with only three data points for each of our six frequencies, yeah, if you do what we — you know, the good practice, the good training is:",
+      "zh": "六个频率各自只有三个数据点，如果你按我们所说的良好做法、良好训练去做，",
+      "start": 1508.09,
+      "end": 1516.3
+    },
+    {
+      "speaker": "",
+      "en": "Look at the increases, look at the decreases.",
+      "zh": "看上升，看下降。",
+      "start": 1516.34,
+      "end": 1518.61
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, It is a complete mess.",
+      "zh": "对，这完全是一团乱。",
+      "start": 1519.13,
+      "end": 1520.21
+    },
+    {
+      "speaker": "",
+      "en": "You've got, like you said, Nick, things going just down.",
+      "zh": "正如你所说，Nick，有些东西在下降。",
+      "start": 1520.23,
+      "end": 1522.73
+    },
+    {
+      "speaker": "",
+      "en": "Some things are going up, then down.",
+      "zh": "有些先上升后下降。",
+      "start": 1522.92,
+      "end": 1524.46
+    },
+    {
+      "speaker": "",
+      "en": "Some things are going down, then up.",
+      "zh": "有些先下降后上升。",
+      "start": 1524.6,
+      "end": 1526.89
+    },
+    {
+      "speaker": "",
+      "en": "You know, I've got a nosebleed just looking at this.",
+      "zh": "光是看着它，我就流鼻血了。",
+      "start": 1526.91,
+      "end": 1530.15
+    },
+    {
+      "speaker": "",
+      "en": "So what I would say is...",
+      "zh": "所以我想说的是……",
+      "start": 1530.62,
+      "end": 1532.2
+    },
+    {
+      "speaker": "",
+      "en": "For any really good student who's able to be flexible, and actually, you know, band seven, eight, nine students are able to be flexible,",
+      "zh": "对于任何真正优秀、能够灵活应变的学生——7 分、8 分、9 分的学生确实能够灵活应变——",
+      "start": 1532.75,
+      "end": 1540.86
+    },
+    {
+      "speaker": "",
+      "en": "I would say if you're doing what you know is good practice and it doesn't work.",
+      "zh": "我想说，如果你在做你所知道的良好做法，却不起作用，",
+      "start": 1541.78,
+      "end": 1546.46
+    },
+    {
+      "speaker": "",
+      "en": "A bit like how we discussed in one of the most recent line graph episodes we did with the strange line graphs, right.",
+      "zh": "有点像我们在最近一期讲奇怪折线图的节目里讨论过的那样。",
+      "start": 1546.47,
+      "end": 1553.91
+    },
+    {
+      "speaker": "",
+      "en": "If you're doing what you usually do and it's not giving you any result, you need to step back.",
+      "zh": "如果你在做你通常做的事，却没有任何结果，你就需要退后一步。",
+      "start": 1554.35,
+      "end": 1560.87
+    },
+    {
+      "speaker": "",
+      "en": "You need to think, okay, well, clearly...",
+      "zh": "你需要想，好吧，显然……",
+      "start": 1560.89,
+      "end": 1562.81
+    },
+    {
+      "speaker": "",
+      "en": "I can't really talk here about increases or decreases, because there are so many different types of increases and decreases.",
+      "zh": "我在这里真的没法谈上升或下降，因为上升和下降的类型太多了。",
+      "start": 1564.06,
+      "end": 1569.25
+    },
+    {
+      "speaker": "",
+      "en": "It's all just a bit crazy.",
+      "zh": "这一切有点疯狂。",
+      "start": 1569.93,
+      "end": 1571.42
+    },
+    {
+      "speaker": "",
+      "en": "So I would then say for this chart, if we do take a step back and I just imagine we don't even know what these lines represent.",
+      "zh": "所以对于这张图，我会说，如果我们退后一步，想象我们甚至不知道这些线代表什么，",
+      "start": 1571.88,
+      "end": 1581.7
+    },
+    {
+      "speaker": "",
+      "en": "I guess what we could say is that, although there are sort of small fluctuations here, the general pattern of these bars is pretty much the same in each year, isn't it?",
+      "zh": "我想我们可以说，尽管这里有一些小波动，但这些线的总体模式在每一年都基本相同，对吧？",
+      "start": 1583.16,
+      "end": 1598.63
+    },
+    {
+      "speaker": "",
+      "en": "Like the once a week, And the once a month.",
+      "zh": "比如每周一次和每月一次，",
+      "start": 1598.65,
+      "end": 1601.77
+    },
+    {
+      "speaker": "",
+      "en": "They are higher in every year.",
+      "zh": "它们在每一年都更高。",
+      "start": 1603.29,
+      "end": 1605.84
+    },
+    {
+      "speaker": "",
+      "en": "And they fluctuate slightly, but not that much.",
+      "zh": "它们略有波动，但幅度不大。",
+      "start": 1605.9,
+      "end": 1610.22
+    },
+    {
+      "speaker": "",
+      "en": "Several times and a few times a year, they're at the same level.",
+      "zh": "每周几次和每年几次，它们处于同一水平。",
+      "start": 1611.13,
+      "end": 1613.75
+    },
+    {
+      "speaker": "",
+      "en": "And every day and never, they're also at the same level.",
+      "zh": "每天吃和从不吃，它们也处于同一水平。",
+      "start": 1613.81,
+      "end": 1615.82
+    },
+    {
+      "speaker": "",
+      "en": "So I think it would be much better for this chart.",
+      "zh": "所以我觉得对于这张图，这样写会好得多。",
+      "start": 1616.26,
+      "end": 1619.24
+    },
+    {
+      "speaker": "",
+      "en": "For our overall change to have a sentence like that.",
+      "zh": "对于我们的总体变化，用这样一句话。",
+      "start": 1620.0,
+      "end": 1622.9
+    },
+    {
+      "speaker": "",
+      "en": "You know, despite some minor fluctuations, the frequency with which people ate fast food stayed more or less the same in all three periods.",
+      "zh": "尽管有一些小波动，人们吃快餐的频率在三个时期里基本保持不变。",
+      "start": 1622.96,
+      "end": 1633.25
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1633.45,
+      "end": 1633.81
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I see what you mean.",
+      "zh": "对，我明白你的意思。",
+      "start": 1634.01,
+      "end": 1635.11
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1635.13,
+      "end": 1635.27
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1635.3,
+      "end": 1635.84
+    },
+    {
+      "speaker": "",
+      "en": "Now, then you could, and then, you know, so that would give us an idea of change.",
+      "zh": "然后你可以——这样我们就对变化有了概念。",
+      "start": 1635.86,
+      "end": 1639.75
+    },
+    {
+      "speaker": "",
+      "en": "Then we can obviously talk about the highest.",
+      "zh": "然后我们显然可以谈最高值。",
+      "start": 1640.39,
+      "end": 1642.1
+    },
+    {
+      "speaker": "",
+      "en": "Now, the interesting thing about the highest is, I think, who ate the most in the first period?",
+      "zh": "关于最高值，有意思的是，我想，谁在第一个时期吃得最多？",
+      "start": 1642.12,
+      "end": 1647.75
+    },
+    {
+      "speaker": "",
+      "en": "2003 was once a week was the highest.",
+      "zh": "2003 年，每周一次是最高的。",
+      "start": 1647.77,
+      "end": 1650.11
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1650.15,
+      "end": 1650.53
+    },
+    {
+      "speaker": "",
+      "en": "Just slightly.",
+      "zh": "只是略高一点。",
+      "start": 1650.55,
+      "end": 1651.82
+    },
+    {
+      "speaker": "",
+      "en": "Just.",
+      "zh": "只是略高。",
+      "start": 1651.84,
+      "end": 1652.14
+    },
+    {
+      "speaker": "",
+      "en": "And then same in 2006.",
+      "zh": "2006 年也一样。",
+      "start": 1652.9,
+      "end": 1655.1
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1656.34,
+      "end": 1656.47
+    },
+    {
+      "speaker": "",
+      "en": "But in 2013... It was once a month.",
+      "zh": "但在 2013 年……是每月一次。",
+      "start": 1656.47,
+      "end": 1659.39
+    },
+    {
+      "speaker": "",
+      "en": "Once a month.",
+      "zh": "每月一次。",
+      "start": 1659.95,
+      "end": 1660.45
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, we could talk about the highest.",
+      "zh": "所以我们可以谈最高值。",
+      "start": 1660.87,
+      "end": 1663.22
+    },
+    {
+      "speaker": "",
+      "en": "We could make that a simple sentence and just say, while most people ate once a week in 2003...",
+      "zh": "我们可以把它写成一句简单的话，就说，尽管 2003 年大多数人每周吃一次……",
+      "start": 1663.4,
+      "end": 1670.36
+    },
+    {
+      "speaker": "",
+      "en": "And 2006 in the final period, it was once or twice a month.",
+      "zh": "以及 2006 年，在最后一个时期，则是每月一两次。",
+      "start": 1670.64,
+      "end": 1674.06
+    },
+    {
+      "speaker": "",
+      "en": "That'd be fine.",
+      "zh": "这样就可以。",
+      "start": 1674.86,
+      "end": 1675.48
+    },
+    {
+      "speaker": "",
+      "en": "If you were a bit higher level, you might want to say, you know, in general.",
+      "zh": "如果你水平更高一点，你可能会想说，总的来说，",
+      "start": 1675.98,
+      "end": 1679.4
+    },
+    {
+      "speaker": "",
+      "en": "The two most common, what would you call it?",
+      "zh": "两个最常见的——你会怎么称呼它？",
+      "start": 1679.95,
+      "end": 1683.18
+    },
+    {
+      "speaker": "",
+      "en": "Frequencies, I guess, were once a week and once or twice a month.",
+      "zh": "频率，我猜，是每周一次和每月一两次。",
+      "start": 1683.34,
+      "end": 1688.64
+    },
+    {
+      "speaker": "",
+      "en": "Although the former, do you know what I mean?",
+      "zh": "尽管前者——你明白我的意思吗？",
+      "start": 1689.66,
+      "end": 1692.03
+    },
+    {
+      "speaker": "",
+      "en": "Although most people ate with the former frequency",
+      "zh": "尽管在前两个时期大多数人是前者那种频率，",
+      "start": 1692.05,
+      "end": 1693.7
+    },
+    {
+      "speaker": "",
+      "en": "for the first two periods, in the latter, most people ate once or twice a month.",
+      "zh": "在最后一个时期，大多数人每月吃一两次。",
+      "start": 1693.7,
+      "end": 1698.06
+    },
+    {
+      "speaker": "",
+      "en": "So you could play with that a little bit and sort of say, you know, those were the two most popular — not most popular, most common — frequencies in all the periods, although they changed.",
+      "zh": "所以你可以稍微玩一下这种表达，说那是所有时期里两个最受欢迎的——不是最受欢迎，是最常见的频率，尽管它们发生了变化。",
+      "start": 1698.1,
+      "end": 1709.04
+    },
+    {
+      "speaker": "",
+      "en": "Because otherwise, Nick, I don't know what else you could do with this really.",
+      "zh": "因为除此之外，Nick，我真不知道还能拿这张图怎么办。",
+      "start": 1710.28,
+      "end": 1713.07
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1713.17,
+      "end": 1713.27
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it is pretty horrible, isn't it?",
+      "zh": "对，它确实挺可怕的，对吧？",
+      "start": 1713.28,
+      "end": 1717.23
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1717.85,
+      "end": 1718.15
+    },
+    {
+      "speaker": "",
+      "en": "I'm just trying to think that I maybe would group every day and never together and discuss them as basically the same.",
+      "zh": "我只是在想，我可能会把每天吃和从不吃放在一起，把它们当作基本相同来讨论。",
+      "start": 1718.87,
+      "end": 1726.77
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's the other thing with this chart is, when we think about grouping, usually we end up with two specific details paragraphs, don't we?",
+      "zh": "这张图的另一点是，当我们考虑分组时，我们通常最后会有两个具体细节段，对吧？",
+      "start": 1727.39,
+      "end": 1736.51
+    },
+    {
+      "speaker": "",
+      "en": "We do, yeah.",
+      "zh": "对，是的。",
+      "start": 1736.53,
+      "end": 1737.47
+    },
+    {
+      "speaker": "",
+      "en": "However, I think you're totally right.",
+      "zh": "然而，我觉得你说得完全对。",
+      "start": 1737.49,
+      "end": 1739.52
+    },
+    {
+      "speaker": "",
+      "en": "For this one, it's almost a bit like a mirror, isn't it?",
+      "zh": "对于这一张，它几乎有点像镜像，对吧？",
+      "start": 1739.9,
+      "end": 1743.39
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1743.41,
+      "end": 1744.44
+    },
+    {
+      "speaker": "",
+      "en": "I think we definitely want to talk about once a week and once or twice a month in the first paragraph.",
+      "zh": "我觉得我们肯定想在第一段谈每周一次和每月一两次。",
+      "start": 1744.44,
+      "end": 1750.17
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, for sure, because they're the highest, definitely.",
+      "zh": "对，当然，因为它们是最高的，肯定是。",
+      "start": 1750.19,
+      "end": 1751.8
+    },
+    {
+      "speaker": "",
+      "en": "Because they're the highest.",
+      "zh": "因为它们是最高的。",
+      "start": 1751.82,
+      "end": 1752.74
+    },
+    {
+      "speaker": "",
+      "en": "And they're kind of, actually, once you're grouping together...",
+      "zh": "而且，当你把它们分组时，它们其实……",
+      "start": 1752.84,
+      "end": 1755.9
+    },
+    {
+      "speaker": "",
+      "en": "They are quite cool because one increases then decreases.",
+      "zh": "它们挺有意思的，因为一个先上升后下降，",
+      "start": 1755.9,
+      "end": 1759.22
+    },
+    {
+      "speaker": "",
+      "en": "And the other one decreases then increases.",
+      "zh": "另一个先下降后上升。",
+      "start": 1759.38,
+      "end": 1760.93
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1761.33,
+      "end": 1761.95
+    },
+    {
+      "speaker": "",
+      "en": "So that's going to be quite... That's a contrast you could play on, isn't it?",
+      "zh": "所以那会是一个你可以利用的对比，对吧？",
+      "start": 1761.97,
+      "end": 1764.7
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1765.04,
+      "end": 1765.44
+    },
+    {
+      "speaker": "",
+      "en": "Then as we move down to the next paragraph...",
+      "zh": "然后当我们转到下一段时……",
+      "start": 1765.86,
+      "end": 1769.07
+    },
+    {
+      "speaker": "",
+      "en": "I would say, you know, I might put the next two down several times a week and a few times a year.",
+      "zh": "我想说，我可能会把接下来两个——每周几次和每年几次——放进去。",
+      "start": 1769.17,
+      "end": 1775.87
+    },
+    {
+      "speaker": "",
+      "en": "They're also fairly similar, aren't they?",
+      "zh": "它们也相当相似，对吧？",
+      "start": 1775.93,
+      "end": 1778.27
+    },
+    {
+      "speaker": "",
+      "en": "They're sort of above and below 15%.",
+      "zh": "它们大约在 15% 上下。",
+      "start": 1778.29,
+      "end": 1781.0
+    },
+    {
+      "speaker": "",
+      "en": "And then, as you said, every day and never together, because they are almost...",
+      "zh": "然后，正如你所说，把每天吃和从不吃放在一起，因为它们几乎……",
+      "start": 1781.14,
+      "end": 1786.37
+    },
+    {
+      "speaker": "",
+      "en": "And they're the least frequent.",
+      "zh": "而且它们是最不频繁的。",
+      "start": 1786.82,
+      "end": 1789.08
+    },
+    {
+      "speaker": "",
+      "en": "The least frequent.",
+      "zh": "最不频繁的。",
+      "start": 1790.01,
+      "end": 1790.91
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's every day or never.",
+      "zh": "对，要么每天吃，要么从不吃。",
+      "start": 1790.93,
+      "end": 1792.55
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1792.55,
+      "end": 1793.11
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I don't know about this.",
+      "zh": "我不知道这个怎么样。",
+      "start": 1793.29,
+      "end": 1794.29
+    },
+    {
+      "speaker": "",
+      "en": "What would you say?",
+      "zh": "你会怎么说？",
+      "start": 1794.33,
+      "end": 1794.83
+    },
+    {
+      "speaker": "",
+      "en": "Because I've often wondered, could you have as the main key feature, instead of saying, you know, in the first two periods most people ate fast food once a week, but in the next period it was once or twice a month,",
+      "zh": "因为我常常想，你能不能把主要关键特征写成这样，而不是说在前两个时期大多数人每周吃一次快餐，但在下一个时期是每月一两次。",
+      "start": 1794.85,
+      "end": 1806.88
+    },
+    {
+      "speaker": "",
+      "en": "In the final period.",
+      "zh": "在最后一个时期。",
+      "start": 1806.9,
+      "end": 1807.89
+    },
+    {
+      "speaker": "",
+      "en": "Could you say, in all years, the majority of people ate a moderate amount of fast food?",
+      "zh": "你能不能说，在所有年份里，大多数人吃的快餐量适中。",
+      "start": 1808.31,
+      "end": 1816.13
+    },
+    {
+      "speaker": "",
+      "en": "So then you're basically saying it's not the edges, it's not the never and it's not the every day, yeah, because I would say once a week or once or twice a month is quite moderate, isn't it?",
+      "zh": "这样你基本上是在说，它不是两端，不是“从不”，也不是“每天一次”，对对，因为我想说每周一次或每月一两次是相当适中的，对吧？",
+      "start": 1816.17,
+      "end": 1824.9
+    },
+    {
+      "speaker": "",
+      "en": "It's not an excessive amount.",
+      "zh": "这不是过量的。",
+      "start": 1824.96,
+      "end": 1826.87
+    },
+    {
+      "speaker": "",
+      "en": "And then maybe, you know, in that last specific details paragraph you could say, as for the more extreme frequencies, because every day is pretty extreme, to eat fast food every day.",
+      "zh": "然后也许在最后一个具体细节段里，你可以说，至于更极端的频率——因为每天吃快餐是相当极端的。",
+      "start": 1827.33,
+      "end": 1837.43
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it is.",
+      "zh": "对，是的。",
+      "start": 1837.59,
+      "end": 1838.59
+    },
+    {
+      "speaker": "",
+      "en": "But I also think it's extreme to never eat fast food.",
+      "zh": "但我也觉得从不吃快餐很极端。",
+      "start": 1838.61,
+      "end": 1841.7
+    },
+    {
+      "speaker": "",
+      "en": "There's going to be situations where you're going to.",
+      "zh": "总会有一些情况，你会……",
+      "start": 1842.08,
+      "end": 1845.8
+    },
+    {
+      "speaker": "",
+      "en": "If you're driving a long distance, you're going to stop.",
+      "zh": "如果你开长途，你会停下来。",
+      "start": 1846.64,
+      "end": 1848.59
+    },
+    {
+      "speaker": "",
+      "en": "That's what I was thinking.",
+      "zh": "我当时就是这么想的。",
+      "start": 1848.61,
+      "end": 1849.23
+    },
+    {
+      "speaker": "",
+      "en": "But this is the thing, maybe like these people are extremely principled.",
+      "zh": "但问题是，也许这些人极有原则。",
+      "start": 1849.25,
+      "end": 1852.34
+    },
+    {
+      "speaker": "",
+      "en": "And they just prepare a sandwich at home before they go.",
+      "zh": "他们出发前就在家准备好三明治。",
+      "start": 1853.01,
+      "end": 1857.21
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1858.12,
+      "end": 1858.76
+    },
+    {
+      "speaker": "",
+      "en": "So I think you could talk about a moderate amount of fast food and an extreme amount.",
+      "zh": "所以我觉得你可以谈适量的快餐和极端的量。",
+      "start": 1859.14,
+      "end": 1864.67
+    },
+    {
+      "speaker": "",
+      "en": "And then, I don't know, several times a week and a few times a year.",
+      "zh": "然后，我不知道，每周几次和每年几次。",
+      "start": 1864.77,
+      "end": 1867.88
+    },
+    {
+      "speaker": "",
+      "en": "I don't have a category for that.",
+      "zh": "我没有给它们归类的名称。",
+      "start": 1867.92,
+      "end": 1869.24
+    },
+    {
+      "speaker": "",
+      "en": "But so I think here you could definitely have three specific details, paragraphs.",
+      "zh": "但我觉得在这里，你完全可以写三个具体细节段。",
+      "start": 1870.44,
+      "end": 1874.33
+    },
+    {
+      "speaker": "",
+      "en": "Sure.",
+      "zh": "当然。",
+      "start": 1874.53,
+      "end": 1875.34
+    },
+    {
+      "speaker": "",
+      "en": "Or you could, you know, spend a bit more detail on once a week or once or twice a month, and then put the other four, but grouped, as we said, so several times and a few times together.",
+      "zh": "或者，你可以多花些笔墨写每周一次或每月一两次，然后把其他四个分组，正如我们所说，把每周几次和每年几次放在一起。",
+      "start": 1875.34,
+      "end": 1886.39
+    },
+    {
+      "speaker": "",
+      "en": "And then every day and never, because maybe every day and never you could describe both of those in just one sentence.",
+      "zh": "然后把每天吃和从不吃放在一起，因为也许每天吃和从不吃你用一句话就能描述完。",
+      "start": 1886.4,
+      "end": 1892.22
+    },
+    {
+      "speaker": "",
+      "en": "I've got another way of doing it in two paragraphs.",
+      "zh": "我还有另一种用两段来写的方法。",
+      "start": 1892.24,
+      "end": 1894.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1895.21,
+      "end": 1895.57
+    },
+    {
+      "speaker": "",
+      "en": "So if you have a look at several times a week and once a week, they're almost identical in terms of how, like the change.",
+      "zh": "如果你看每周几次和每周一次，就变化而言它们几乎一模一样。",
+      "start": 1895.73,
+      "end": 1902.81
+    },
+    {
+      "speaker": "",
+      "en": "You could say that once a week and several times a week are very similar, but once a week is overall more popular.",
+      "zh": "你可以说每周一次和每周几次非常相似，但每周一次总体上更受欢迎。",
+      "start": 1902.82,
+      "end": 1908.77
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1909.6,
+      "end": 1909.94
+    },
+    {
+      "speaker": "",
+      "en": "And like, yeah, several times a week is much lower.",
+      "zh": "而且，每周几次的数值要低得多。",
+      "start": 1909.96,
+      "end": 1911.92
+    },
+    {
+      "speaker": "",
+      "en": "And then you could contrast that with once or twice a month.",
+      "zh": "然后你可以把这与每月一两次作对比。",
+      "start": 1912.1,
+      "end": 1915.44
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1916.23,
+      "end": 1916.67
+    },
+    {
+      "speaker": "",
+      "en": "Because it's the inverse of what we've just discussed.",
+      "zh": "因为它与我们刚讨论的正好相反。",
+      "start": 1916.69,
+      "end": 1920.67
+    },
+    {
+      "speaker": "",
+      "en": "And then you could have a few times a year, never and every day in the second paragraph, yeah, like something like that, and just between them contrast and compare and say it's similar and stuff like that.",
+      "zh": "然后你可以在第二段写每年几次、从不吃和每天吃，像这样，在它们之间作对比和比较，说它们相似等等，就是……",
+      "start": 1920.69,
+      "end": 1931.48
+    },
+    {
+      "speaker": "",
+      "en": "It's one that you've got a lot of flexibility with.",
+      "zh": "这是一张你有很多灵活性的图。",
+      "start": 1931.92,
+      "end": 1933.86
+    },
+    {
+      "speaker": "",
+      "en": "Actually, this one, I think there's definitely more than one way to do it well.",
+      "zh": "实际上我觉得这一张肯定不止一种写好的方法。",
+      "start": 1933.92,
+      "end": 1937.13
+    },
+    {
+      "speaker": "",
+      "en": "Well, and I would say that is the great thing about most of these charts is there is more than one way.",
+      "zh": "我想说，这正是大多数这类图表的好处：不止一种方法。",
+      "start": 1938.17,
+      "end": 1943.05
+    },
+    {
+      "speaker": "",
+      "en": "But I would say probably the better your language is, the more flexibility you've got.",
+      "zh": "但我想说，你的语言越好，你的灵活性就越大。",
+      "start": 1943.79,
+      "end": 1949.63
+    },
+    {
+      "speaker": "",
+      "en": "True, 100%.",
+      "zh": "对，百分之百。",
+      "start": 1949.65,
+      "end": 1950.08
+    },
+    {
+      "speaker": "",
+      "en": "To be able to make those more complex comparisons.",
+      "zh": "能够作那些更复杂的比较。",
+      "start": 1950.08,
+      "end": 1952.82
+    },
+    {
+      "speaker": "",
+      "en": "But so I would say, you know, the simple way here is, and I guess all I'm trying to say is, don't be afraid if you want three specific details",
+      "zh": "但我想说，这里的简单方法是——我猜我想说的就是，如果你想写三个具体细节段，不要害怕。",
+      "start": 1952.84,
+      "end": 1959.91
+    },
+    {
+      "speaker": "",
+      "en": "Body paragraphs",
+      "zh": "主体段。",
+      "start": 1959.95,
+      "end": 1960.64
+    },
+    {
+      "speaker": "",
+      "en": "That is fine.",
+      "zh": "那完全没问题。",
+      "start": 1961.0,
+      "end": 1961.7
+    },
+    {
+      "speaker": "",
+      "en": "If that makes it easier and clearer and less confused, do it.",
+      "zh": "如果这样更容易、更清晰、更不混乱，那就这样做。",
+      "start": 1961.72,
+      "end": 1966.09
+    },
+    {
+      "speaker": "",
+      "en": "But again, once you start that description, we're still going to start with the earliest year 2003, then 2006 and then 2013.",
+      "zh": "但同样，一旦你开始描述，我们仍然从最早的年份 2003 年开始，然后是 2006 年，再然后是 2013 年。",
+      "start": 1966.74,
+      "end": 1975.47
+    },
+    {
+      "speaker": "",
+      "en": "I've never noticed that, Nick.",
+      "zh": "Nick，我从没注意到这一点。",
+      "start": 1975.87,
+      "end": 1977.13
+    },
+    {
+      "speaker": "",
+      "en": "Why have they done that?",
+      "zh": "他们为什么这样做？",
+      "start": 1977.25,
+      "end": 1978.32
+    },
+    {
+      "speaker": "",
+      "en": "I have no idea. Anyway, but yeah, so I'm just pointing to that chart because I think it causes good students headaches because it doesn't follow...",
+      "zh": "我完全不知道。不管怎样，我指出这张图，是因为我觉得它让好学生头疼，因为它不遵循……",
+      "start": 1978.4,
+      "end": 1987.74
+    },
+    {
+      "speaker": "",
+      "en": "It just doesn't follow the way it should really.",
+      "zh": "它就是不遵循它本应遵循的方式。",
+      "start": 1987.76,
+      "end": 1991.89
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 1992.53,
+      "end": 1993.47
+    },
+    {
+      "speaker": "",
+      "en": "So then let's have a look at another change chart.",
+      "zh": "接下来我们看另一张变化型图表。",
+      "start": 1993.51,
+      "end": 1996.89
+    },
+    {
+      "speaker": "",
+      "en": "Now, this time.",
+      "zh": "这一次，",
+      "start": 1997.36,
+      "end": 2000.16
+    },
+    {
+      "speaker": "",
+      "en": "So in the first one, we had four items, right?",
+      "zh": "第一张图里我们有四个项目，对吧？",
+      "start": 2000.95,
+      "end": 2003.13
+    },
+    {
+      "speaker": "",
+      "en": "High school, trades, college and university, four.",
+      "zh": "高中、技工、学院和大学，四个。",
+      "start": 2003.17,
+      "end": 2005.2
+    },
+    {
+      "speaker": "",
+      "en": "In the second one, we had six items.",
+      "zh": "第二张图里我们有六个项目。",
+      "start": 2005.82,
+      "end": 2007.94
+    },
+    {
+      "speaker": "",
+      "en": "So they were the different frequencies every day, several times a week, once a week.",
+      "zh": "它们是不同的频率：每天、每周几次、每周一次。",
+      "start": 2008.5,
+      "end": 2011.79
+    },
+    {
+      "speaker": "",
+      "en": "Blah blah, blah.",
+      "zh": "等等等等。",
+      "start": 2011.83,
+      "end": 2012.51
+    },
+    {
+      "speaker": "",
+      "en": "And we had three time periods for each, okay?",
+      "zh": "每个项目有三个时期，好吗？",
+      "start": 2013.13,
+      "end": 2016.81
+    },
+    {
+      "speaker": "",
+      "en": "In this next line graph, we don't have four items or six items.",
+      "zh": "在下一张折线图里，我们没有四个或六个项目。",
+      "start": 2016.81,
+      "end": 2021.98
+    },
+    {
+      "speaker": "",
+      "en": "We only have three items.",
+      "zh": "我们只有三个项目。",
+      "start": 2022.04,
+      "end": 2023.4
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2024.63,
+      "end": 2024.73
+    },
+    {
+      "speaker": "",
+      "en": "So they are... this is the bar chart which talks about UK telephone calls by category.",
+      "zh": "它们是——这是一张讲英国按类别划分的电话通话的柱状图。",
+      "start": 2024.75,
+      "end": 2031.03
+    },
+    {
+      "speaker": "",
+      "en": "So we've got local calls, national and international calls, and mobile calls.",
+      "zh": "我们有本地通话、国内和国际通话，以及移动电话通话。",
+      "start": 2031.73,
+      "end": 2037.04
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 2037.06,
+      "end": 2037.26
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 2038.0,
+      "end": 2038.79
+    },
+    {
+      "speaker": "",
+      "en": "Do we just have three time periods here for each item?",
+      "zh": "这里每个项目只有三个时期吗？",
+      "start": 2038.79,
+      "end": 2043.43
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 2044.62,
+      "end": 2045.02
+    },
+    {
+      "speaker": "",
+      "en": "This time we've got three different categories.",
+      "zh": "这一次我们有三个不同类别。",
+      "start": 2045.28,
+      "end": 2049.71
+    },
+    {
+      "speaker": "",
+      "en": "But we've got... How many is that?",
+      "zh": "但我们有——那是多少？",
+      "start": 2050.51,
+      "end": 2051.73
+    },
+    {
+      "speaker": "",
+      "en": "One, two, three, four, eight different years.",
+      "zh": "一、二、三、四，八个不同年份。",
+      "start": 2051.79,
+      "end": 2053.51
+    },
+    {
+      "speaker": "",
+      "en": "So actually, this one I think is kind of similar to a line graph, isn't it?",
+      "zh": "所以实际上，我觉得这一张有点像折线图，对吧？",
+      "start": 2053.57,
+      "end": 2056.92
+    },
+    {
+      "speaker": "",
+      "en": "Exactly, right?",
+      "zh": "没错，对吧？",
+      "start": 2057.56,
+      "end": 2058.85
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 2058.87,
+      "end": 2059.52
+    },
+    {
+      "speaker": "",
+      "en": "In the other ones we looked at, all three years for each one were together, weren't they?",
+      "zh": "在我们看过的其他图表里，每个项目的三年都挨在一起，对吧？",
+      "start": 2059.52,
+      "end": 2063.38
+    },
+    {
+      "speaker": "",
+      "en": "So all of the high school certificates, the three years were together.",
+      "zh": "高中的所有证书，三年都挨在一起。",
+      "start": 2063.42,
+      "end": 2066.89
+    },
+    {
+      "speaker": "",
+      "en": "So you could see what happened to them.",
+      "zh": "所以你能看到它们发生了什么变化。",
+      "start": 2066.91,
+      "end": 2068.31
+    },
+    {
+      "speaker": "",
+      "en": "This is completely different.",
+      "zh": "这一张完全不同。",
+      "start": 2068.71,
+      "end": 2069.89
+    },
+    {
+      "speaker": "",
+      "en": "In this bar chart, we've got years at the bottom.",
+      "zh": "在这张柱状图里，底部是年份。",
+      "start": 2069.93,
+      "end": 2074.02
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2074.62,
+      "end": 2074.75
+    },
+    {
+      "speaker": "",
+      "en": "And then we just see what happens to each one by year.",
+      "zh": "然后我们按年份看每个类别发生了什么。",
+      "start": 2074.76,
+      "end": 2077.49
+    },
+    {
+      "speaker": "",
+      "en": "So if ever you've got a bar chart like this, where you're going to have loads and loads and loads of bars, right,",
+      "zh": "所以如果你有一张这样的柱状图，有很多很多条线，对吧。",
+      "start": 2077.85,
+      "end": 2084.0
+    },
+    {
+      "speaker": "",
+      "en": "Six, seven, eight, nine different lines.",
+      "zh": "六、七、八、九条不同的线。",
+      "start": 2084.3,
+      "end": 2086.23
+    },
+    {
+      "speaker": "",
+      "en": "There's one, and there's another one in the Cambridge books like this, which talks about home ownership, the percentage of people who owned,",
+      "zh": "剑桥书里还有另一张这样的图，讲住房自有情况，人们拥有住房的百分比，",
+      "start": 2087.65,
+      "end": 2095.9
+    },
+    {
+      "speaker": "",
+      "en": "yeah, who owned or rented a house in a different period.",
+      "zh": "对，拥有或租住房屋的人，在不同时期。",
+      "start": 2095.9,
+      "end": 2098.52
+    },
+    {
+      "speaker": "",
+      "en": "Just by looking at it, it's completely different.",
+      "zh": "光看它，它就完全不同。",
+      "start": 2099.36,
+      "end": 2101.43
+    },
+    {
+      "speaker": "",
+      "en": "And as you said, Nick, although it is given to us as a bar chart, this is essentially a line graph.",
+      "zh": "正如你所说，Nick，尽管它以柱状图的形式给出，但它本质上是一张折线图。",
+      "start": 2101.45,
+      "end": 2107.78
+    },
+    {
+      "speaker": "",
+      "en": "It is, isn't it?",
+      "zh": "对吧？",
+      "start": 2107.8,
+      "end": 2108.34
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2108.36,
+      "end": 2108.57
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2108.82,
+      "end": 2109.56
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, what does that mean?",
+      "zh": "那意味着什么呢？",
+      "start": 2109.58,
+      "end": 2111.56
+    },
+    {
+      "speaker": "",
+      "en": "Well, that means that we can now use language like hit a peak.",
+      "zh": "那意味着我们现在可以用 hit a peak（达到峰值）这样的语言。",
+      "start": 2111.58,
+      "end": 2116.39
+    },
+    {
+      "speaker": "",
+      "en": "Hit a peak.",
+      "zh": "达到峰值。",
+      "start": 2116.41,
+      "end": 2116.97
+    },
+    {
+      "speaker": "",
+      "en": "Hit a trough.",
+      "zh": "达到低谷。",
+      "start": 2117.89,
+      "end": 2118.35
+    },
+    {
+      "speaker": "",
+      "en": "A trough, exactly.",
+      "zh": "低谷，没错。",
+      "start": 2118.43,
+      "end": 2120.33
+    },
+    {
+      "speaker": "",
+      "en": "Or something could overtake something else, right?",
+      "zh": "或者某物可以超过另一物，对吧？",
+      "start": 2120.35,
+      "end": 2123.99
+    },
+    {
+      "speaker": "",
+      "en": "You can't use that.",
+      "zh": "你不能用那种语言。",
+      "start": 2124.38,
+      "end": 2125.28
+    },
+    {
+      "speaker": "",
+      "en": "Could you use that language in the previous one?",
+      "zh": "你能在上一张图里用那种语言吗？",
+      "start": 2125.4,
+      "end": 2127.7
+    },
+    {
+      "speaker": "",
+      "en": "No, not really.",
+      "zh": "不，不太能。",
+      "start": 2127.96,
+      "end": 2128.68
+    },
+    {
+      "speaker": "",
+      "en": "We don't have enough opportunity here to do that.",
+      "zh": "我们在这里没有足够的机会这样做。",
+      "start": 2129.02,
+      "end": 2130.82
+    },
+    {
+      "speaker": "",
+      "en": "We don't have enough data points, do we?",
+      "zh": "我们没有足够的数据点，对吧？",
+      "start": 2131.34,
+      "end": 2133.25
+    },
+    {
+      "speaker": "",
+      "en": "So I would just say, if you've got a bar chart like this, where you've got years at the bottom, that's how you're going to know what it is, right.",
+      "zh": "所以我想说，如果你有一张这样的柱状图，底部是年份，你就这样判断它是什么类型，对吧。",
+      "start": 2134.31,
+      "end": 2140.8
+    },
+    {
+      "speaker": "",
+      "en": "Because at the bottom, it's just years.",
+      "zh": "因为底部只有年份。",
+      "start": 2140.82,
+      "end": 2142.16
+    },
+    {
+      "speaker": "",
+      "en": "And you've got loads and loads of data points.",
+      "zh": "而且你有很多很多数据点。",
+      "start": 2142.59,
+      "end": 2144.11
+    },
+    {
+      "speaker": "",
+      "en": "You can just imagine drawing a line at the top of the bars.",
+      "zh": "你可以想象在柱状图的顶部画一条线。",
+      "start": 2144.43,
+      "end": 2148.45
+    },
+    {
+      "speaker": "",
+      "en": "And that is really creating your line for the line graph.",
+      "zh": "那实际上就形成了折线图的那条线。",
+      "start": 2148.45,
+      "end": 2151.87
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2154.77,
+      "end": 2165.3
+    },
+    {
+      "speaker": "",
+      "en": "We're going to look for the highest, the lowest, things like that.",
+      "zh": "我们要找最高值、最低值之类的东西。",
+      "start": 2165.47,
+      "end": 2168.77
+    },
+    {
+      "speaker": "",
+      "en": "This is one of those bar charts, Nick, which we've discussed before, where I think it's about the reduction in the gap, actually, right.",
+      "zh": "Nick，这是我们以前讨论过的那种柱状图，我觉得它讲的其实是差距缩小，对吧，",
+      "start": 2170.7,
+      "end": 2177.29
+    },
+    {
+      "speaker": "",
+      "en": "So all types of calls increase.",
+      "zh": "所有类型的通话都增加了。",
+      "start": 2177.33,
+      "end": 2179.86
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2180.5,
+      "end": 2180.63
+    },
+    {
+      "speaker": "",
+      "en": "With the exception of local fixed lines, which decreases after 1999.",
+      "zh": "本地固定电话除外，它在 1999 年后下降。",
+      "start": 2180.63,
+      "end": 2185.78
+    },
+    {
+      "speaker": "",
+      "en": "And then as a result, although it remains the most common type of call.",
+      "zh": "结果，尽管它仍然是最常见的通话类型，",
+      "start": 2187.32,
+      "end": 2191.66
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2191.86,
+      "end": 2191.96
+    },
+    {
+      "speaker": "",
+      "en": "The gap between it and the other types of call was narrower at the end than at the beginning.",
+      "zh": "它与其他通话类型之间的差距在结束时比开始时更窄。",
+      "start": 2192.51,
+      "end": 2198.37
+    },
+    {
+      "speaker": "",
+      "en": "If that means nothing to you, go back and find our line graph episode, because we look at a line graph very similar to this.",
+      "zh": "如果这对你来说毫无意义，回去找我们的折线图节目，因为我们在那里看过一张与此非常相似的折线图。",
+      "start": 2198.97,
+      "end": 2205.26
+    },
+    {
+      "speaker": "",
+      "en": "But I just wanted to point this out because I don't think we need to discuss it too much, because it's just a line graph and we've done line graph episodes.",
+      "zh": "但我只是想指出这一点，因为我觉得我们不需要过多讨论它，因为它就是一张折线图，而我们已经做过折线图节目了。",
+      "start": 2205.64,
+      "end": 2212.17
+    },
+    {
+      "speaker": "",
+      "en": "But that is the other type of change bar chart.",
+      "zh": "但那是另一种变化型柱状图。",
+      "start": 2212.17,
+      "end": 2217.52
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so I think...",
+      "zh": "好的，我觉得……",
+      "start": 2217.56,
+      "end": 2219.23
+    },
+    {
+      "speaker": "",
+      "en": "That is just our overview of bar charts that show change.",
+      "zh": "这就是我们对展示变化的柱状图的概述。",
+      "start": 2220.07,
+      "end": 2225.5
+    },
+    {
+      "speaker": "",
+      "en": "Most of the time, it's going to be like the first one we did, the educational providers.",
+      "zh": "大多数时候，它会像我们做的第一张那样，讲教育机构。",
+      "start": 2225.9,
+      "end": 2229.97
+    },
+    {
+      "speaker": "",
+      "en": "But just be aware, you might get the hidden line graph in a bar chart.",
+      "zh": "但要意识到，你可能会遇到藏在柱状图里的折线图。",
+      "start": 2231.01,
+      "end": 2236.38
+    },
+    {
+      "speaker": "",
+      "en": "All right, so let's then move to compare charts, Nick.",
+      "zh": "好的，接下来我们转到比较型图表，Nick。",
+      "start": 2237.0,
+      "end": 2241.75
+    },
+    {
+      "speaker": "",
+      "en": "So as we said before, in a compare chart, we don't have any years, all right?",
+      "zh": "正如我们之前所说，在比较型图表中，我们没有任何年份，好吗？",
+      "start": 2241.91,
+      "end": 2248.07
+    },
+    {
+      "speaker": "",
+      "en": "So, because we don't have any years, all of that lovely increase-decrease language that we're going to use, it's gone, it's in the rubbish bin, dead.",
+      "zh": "因为没有年份，所有那些美好的上升、下降语言都没了，进了垃圾桶，死了。",
+      "start": 2248.57,
+      "end": 2258.49
+    },
+    {
+      "speaker": "",
+      "en": "So that means that all we're going to be able to really do is, like I said before, consider things which are higher and lower, or things which are more or less.",
+      "zh": "这意味着我们真正能做的，正如我之前所说，就是考虑哪些更高、更低，或者哪些更多、更少。",
+      "start": 2258.99,
+      "end": 2270.78
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, essentially.",
+      "zh": "对，基本上是这样。",
+      "start": 2270.96,
+      "end": 2271.72
+    },
+    {
+      "speaker": "",
+      "en": "Now, they can look very similar to the bar charts we've just looked at.",
+      "zh": "现在，它们看起来可能与我们刚看过的柱状图非常相似。",
+      "start": 2272.43,
+      "end": 2277.73
+    },
+    {
+      "speaker": "",
+      "en": "I'm thinking of there's, I think it's Cambridge 15, Nick.",
+      "zh": "我想到了——我觉得是剑桥 15，Nick。",
+      "start": 2277.81,
+      "end": 2281.26
+    },
+    {
+      "speaker": "",
+      "en": "There's a bar chart which talks about there are five cities in Australia and it's about how people in those cities consume coffee.",
+      "zh": "有一张柱状图，讲澳大利亚的五个城市，关于这些城市的人如何喝咖啡。",
+      "start": 2281.28,
+      "end": 2291.46
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2291.9,
+      "end": 2292.0
+    },
+    {
+      "speaker": "",
+      "en": "So there's like drinking instant coffee, drinking fresh coffee and going to a cafe.",
+      "zh": "比如喝速溶咖啡、喝现磨咖啡和去咖啡馆。",
+      "start": 2292.53,
+      "end": 2298.4
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2298.64,
+      "end": 2298.76
+    },
+    {
+      "speaker": "",
+      "en": "So it's kind of similar.",
+      "zh": "所以有点相似。",
+      "start": 2299.28,
+      "end": 2300.24
+    },
+    {
+      "speaker": "",
+      "en": "You've got those five items and three bits of information.",
+      "zh": "你有那五个项目和三条信息。",
+      "start": 2300.26,
+      "end": 2302.93
+    },
+    {
+      "speaker": "",
+      "en": "But the difference now is for each city.",
+      "zh": "但现在的区别是，对于每个城市，",
+      "start": 2303.39,
+      "end": 2305.09
+    },
+    {
+      "speaker": "",
+      "en": "We don't have the same information in different years, right?",
+      "zh": "我们没有不同年份的同一信息，对吧？",
+      "start": 2305.21,
+      "end": 2308.22
+    },
+    {
+      "speaker": "",
+      "en": "We've got different information.",
+      "zh": "我们有不同的信息。",
+      "start": 2308.24,
+      "end": 2310.04
+    },
+    {
+      "speaker": "",
+      "en": "Just general information for one time period.",
+      "zh": "只是某一个时期的总体信息。",
+      "start": 2310.06,
+      "end": 2312.72
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 2312.74,
+      "end": 2313.28
+    },
+    {
+      "speaker": "",
+      "en": "So usually what we've got then is we've got the items, which there would be the cities.",
+      "zh": "通常我们有项目，这里是城市。",
+      "start": 2313.36,
+      "end": 2318.39
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2318.55,
+      "end": 2318.69
+    },
+    {
+      "speaker": "",
+      "en": "And then we've got the things which we're comparing, and they'll be the things which are given to us in the box.",
+      "zh": "然后我们有要比较的东西，它们就是方框里给出的内容。",
+      "start": 2319.13,
+      "end": 2324.84
+    },
+    {
+      "speaker": "",
+      "en": "So for that one, that was the different types of coffee.",
+      "zh": "对于那张图，那就是不同种类的咖啡。",
+      "start": 2324.94,
+      "end": 2327.33
+    },
+    {
+      "speaker": "",
+      "en": "Most of the time though, Well, a lot of the time you might be comparing men and women, okay?",
+      "zh": "不过大多数时候——嗯，很多时候你可能是在比较男性和女性，好吗？",
+      "start": 2328.7,
+      "end": 2334.73
+    },
+    {
+      "speaker": "",
+      "en": "But if we look at this chart, and I've chosen this one for us to do, what is immediately completely different about this bar chart?",
+      "zh": "但如果我们看这张图——我选了这一张让我们来做——这张柱状图立刻显得完全不同的是什么？",
+      "start": 2334.77,
+      "end": 2341.98
+    },
+    {
+      "speaker": "",
+      "en": "Forget about change and compare.",
+      "zh": "先不管变化和比较。",
+      "start": 2342.52,
+      "end": 2344.16
+    },
+    {
+      "speaker": "",
+      "en": "But what's very different about this bar chart to the other ones that we looked at?",
+      "zh": "这张柱状图与我们看过的其他柱状图有什么非常不同之处？",
+      "start": 2344.51,
+      "end": 2347.75
+    },
+    {
+      "speaker": "",
+      "en": "So we've got 10 different countries, yes, which is quite a lot, and it seems, just quickly glancing at it, that it's about electricity consumption and production in 2014, and a lot of the countries have very, very — well, almost all the countries have extremely similar levels of production and consumption, and China and the United States are miles ahead of everybody else, who are all basically on the same level.",
+      "zh": "我们有 10 个不同的国家，对，这相当多，快速扫一眼，它讲的是 2014 年的电力消费和生产，很多国家——嗯，几乎所有国家的生产和消费水平都极其相似，而中国和美国远远领先于其他所有国家，其他国家基本处于同一水平。",
+      "start": 2348.13,
+      "end": 2374.71
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 2375.47,
+      "end": 2375.71
+    },
+    {
+      "speaker": "",
+      "en": "Well, exactly.",
+      "zh": "嗯，完全正确。",
+      "start": 2376.59,
+      "end": 2377.29
+    },
+    {
+      "speaker": "",
+      "en": "So you've gone way more advanced.",
+      "zh": "你已经讲得深入得多了。",
+      "start": 2377.69,
+      "end": 2380.24
+    },
+    {
+      "speaker": "",
+      "en": "All I was going to say was this bar chart.",
+      "zh": "我本来只想说这张柱状图……",
+      "start": 2380.32,
+      "end": 2382.8
+    },
+    {
+      "speaker": "",
+      "en": "No, it's brilliant.",
+      "zh": "不，你讲得非常好。",
+      "start": 2382.86,
+      "end": 2383.4
+    },
+    {
+      "speaker": "",
+      "en": "We'll come back to everything you've just said.",
+      "zh": "我们会回到你刚说的所有内容。",
+      "start": 2383.46,
+      "end": 2384.95
+    },
+    {
+      "speaker": "",
+      "en": "Is that this bar chart is kind of on its side compared to the other bar charts, isn't it?",
+      "zh": "这张柱状图与我们看过的其他柱状图相比，是横过来的，对吧？",
+      "start": 2385.27,
+      "end": 2389.03
+    },
+    {
+      "speaker": "",
+      "en": "It's that simple one you wanted, yeah.",
+      "zh": "你想要的就这么简单，对。",
+      "start": 2389.05,
+      "end": 2390.38
+    },
+    {
+      "speaker": "",
+      "en": "So all the other bar charts went up and this one goes from left to right.",
+      "zh": "其他所有柱状图都是向上的，而这一张是从左到右的。",
+      "start": 2391.25,
+      "end": 2396.1
+    },
+    {
+      "speaker": "",
+      "en": "So that's why I've chosen this one just to show you that there actually are some bar charts that look like this, but it is still a bar chart.",
+      "zh": "这就是我选它的原因，只是想向你们展示，确实有一些柱状图长这样，但它仍然是柱状图。",
+      "start": 2396.8,
+      "end": 2403.59
+    },
+    {
+      "speaker": "",
+      "en": "So, as Nick has just done brilliantly, I would say, for any compare bar chart, when you're looking for your key features, as I said, we want to be looking for higher and lower, or highest and lowest.",
+      "zh": "正如 Nick 刚才精彩地演示的，我想说，对于任何比较型柱状图，当你寻找关键特征时，正如我所说，我们要找更高和更低，或者最高和最低。",
+      "start": 2404.17,
+      "end": 2416.59
+    },
+    {
+      "speaker": "",
+      "en": "And simple things to do is just for this particular bar chart.",
+      "zh": "简单的做法是，就这张特定的柱状图而言……",
+      "start": 2417.21,
+      "end": 2422.02
+    },
+    {
+      "speaker": "",
+      "en": "So for any bar chart, you've got the items which we're considering and then the things in the box, which is what we're comparing.",
+      "zh": "对于任何柱状图，你有我们要考察的项目，然后有方框里的东西，那就是我们要比较的内容。",
+      "start": 2422.06,
+      "end": 2429.01
+    },
+    {
+      "speaker": "",
+      "en": "So I would try to have at least one key feature for each thing.",
+      "zh": "所以我会尽量为每一样东西至少找一个关键特征。",
+      "start": 2429.65,
+      "end": 2433.49
+    },
+    {
+      "speaker": "",
+      "en": "So for this chart we probably want one key feature which compares the countries and one key feature which compares production and consumption.",
+      "zh": "对于这张图，我们大概需要一个谈国家的特征、一个比较国家的特征，以及一个比较生产和消费的特征。",
+      "start": 2434.28,
+      "end": 2445.18
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2445.72,
+      "end": 2445.85
+    },
+    {
+      "speaker": "",
+      "en": "So, based on what you just observed, what would be the key feature for the production and the consumption?",
+      "zh": "根据你刚才的观察，生产和消费的关键特征会是什么？",
+      "start": 2445.85,
+      "end": 2450.91
+    },
+    {
+      "speaker": "",
+      "en": "So every country produced more energy than it consumed, except for the black sheep of the family, which is Germany.",
+      "zh": "每个国家生产的能源都比消费的多，只有那个害群之马——德国除外。",
+      "start": 2451.27,
+      "end": 2462.09
+    },
+    {
+      "speaker": "",
+      "en": "What a surprise.",
+      "zh": "真意外啊。",
+      "start": 2462.51,
+      "end": 2463.37
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 2463.87,
+      "end": 2463.97
+    },
+    {
+      "speaker": "",
+      "en": "Telling the rest of the world what to do.",
+      "zh": "总对世界其他地方指手画脚。",
+      "start": 2465.35,
+      "end": 2467.35
+    },
+    {
+      "speaker": "",
+      "en": "Right, exactly.",
+      "zh": "对，没错。",
+      "start": 2467.39,
+      "end": 2470.1
+    },
+    {
+      "speaker": "",
+      "en": "So if we've got one that compares whatever is in the box, right?",
+      "zh": "如果我们有一个比较方框里内容的关键特征，对吧？",
+      "start": 2470.18,
+      "end": 2474.27
+    },
+    {
+      "speaker": "",
+      "en": "So for the coffee one.",
+      "zh": "对于咖啡那张图，",
+      "start": 2474.31,
+      "end": 2475.75
+    },
+    {
+      "speaker": "",
+      "en": "If you look at the coffee one Nick, it's exactly the same key feature, right?",
+      "zh": "Nick，如果你看咖啡那张图，关键特征完全一样，对吧？",
+      "start": 2476.15,
+      "end": 2480.62
+    },
+    {
+      "speaker": "",
+      "en": "In every city.",
+      "zh": "在每个城市，",
+      "start": 2480.7,
+      "end": 2482.37
+    },
+    {
+      "speaker": "",
+      "en": "Most people drink coffee in a cafe with the exception of, I think it's Adelaide, right?",
+      "zh": "大多数人都在咖啡馆喝咖啡，只有——我觉得是阿德莱德——除外，对吧？",
+      "start": 2482.37,
+      "end": 2488.53
+    },
+    {
+      "speaker": "",
+      "en": "But it's the same thing, right?",
+      "zh": "但道理一样，对吧？",
+      "start": 2489.0,
+      "end": 2490.22
+    },
+    {
+      "speaker": "",
+      "en": "We're just comparing what's in the box, the things which are shown.",
+      "zh": "我们只是在比较方框里的东西，也就是展示的内容。",
+      "start": 2490.24,
+      "end": 2493.18
+    },
+    {
+      "speaker": "",
+      "en": "And then the second one, which should be easier is just the highest and lowest.",
+      "zh": "然后第二个，应该更容易，就是最高和最低。",
+      "start": 2493.89,
+      "end": 2497.78
+    },
+    {
+      "speaker": "",
+      "en": "Let's focus now on the countries.",
+      "zh": "现在让我们聚焦于国家。",
+      "start": 2497.82,
+      "end": 2499.2
+    },
+    {
+      "speaker": "",
+      "en": "What could we say about the countries?",
+      "zh": "关于国家，我们可以说什么？",
+      "start": 2499.28,
+      "end": 2500.72
+    },
+    {
+      "speaker": "",
+      "en": "China and the United States produced way more than everybody else.",
+      "zh": "中国和美国的生产量远远超过其他所有国家。",
+      "start": 2502.09,
+      "end": 2506.6
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2506.62,
+      "end": 2507.26
+    },
+    {
+      "speaker": "",
+      "en": "Produced and consumed way more than everyone else.",
+      "zh": "生产和消费都远远超过其他所有国家。",
+      "start": 2507.28,
+      "end": 2510.23
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2510.25,
+      "end": 2510.35
+    },
+    {
+      "speaker": "",
+      "en": "So this is another good example.",
+      "zh": "这是另一个很好的例子。",
+      "start": 2510.37,
+      "end": 2512.17
+    },
+    {
+      "speaker": "",
+      "en": "When you've got 10 cities, 10 countries, and two of them, you know, have got figures which are much, much bigger than the rest,",
+      "zh": "当你有 10 个城市、10 个国家，其中两个的数字比其余的大得多时，",
+      "start": 2512.19,
+      "end": 2523.73
+    },
+    {
+      "speaker": "",
+      "en": "I wouldn't just mention China for the highest, I would definitely mention China and the US, yeah, as you said.",
+      "zh": "我不会只提中国是最高的，我肯定会提中国和美国，正如你所说的。",
+      "start": 2524.43,
+      "end": 2530.8
+    },
+    {
+      "speaker": "",
+      "en": "So that's how we're going to get now our key features.",
+      "zh": "这就是我们现在得出关键特征的方式。",
+      "start": 2530.82,
+      "end": 2535.08
+    },
+    {
+      "speaker": "",
+      "en": "We can't be looking at what increased and decreased.",
+      "zh": "我们不能看什么上升、什么下降。",
+      "start": 2535.12,
+      "end": 2537.43
+    },
+    {
+      "speaker": "",
+      "en": "We can still look at highest, but you know, if you only told me China produced and consumed the most electricity, is that going to be enough, Nick?",
+      "zh": "我们仍然可以看最高值，但如果你只告诉我中国生产和消费的电力最多，Nick，这够吗？",
+      "start": 2537.97,
+      "end": 2546.53
+    },
+    {
+      "speaker": "",
+      "en": "No, because we're not making comparisons then, and part of the task is to make comparisons where relevant.",
+      "zh": "不够，因为那样我们就没有作比较，而任务的一部分就是在相关之处作比较。",
+      "start": 2547.19,
+      "end": 2552.53
+    },
+    {
+      "speaker": "",
+      "en": "Yeah,",
+      "zh": "对，",
+      "start": 2553.18,
+      "end": 2553.49
+    },
+    {
+      "speaker": "",
+      "en": "So I think you've got to be also looking at, well, how does production compare to consumption?",
+      "zh": "所以我觉得你还得看，生产与消费相比如何。",
+      "start": 2553.77,
+      "end": 2559.3
+    },
+    {
+      "speaker": "",
+      "en": "Just telling me that China is the highest is fine for a band six, but most of us want more than a band six, don't we?",
+      "zh": "只告诉我中国最高，对 6 分来说可以，但我们大多数人想要的不止 6 分，对吧？",
+      "start": 2559.36,
+      "end": 2566.97
+    },
+    {
+      "speaker": "",
+      "en": "Once we've done that, again...",
+      "zh": "做完这些之后，再次……",
+      "start": 2567.65,
+      "end": 2570.96
+    },
+    {
+      "speaker": "",
+      "en": "Slightly different this time, but the same principles, isn't it?",
+      "zh": "这一次略有不同，但原则相同，对吧？",
+      "start": 2570.96,
+      "end": 2573.88
+    },
+    {
+      "speaker": "",
+      "en": "We're going to always start with the item or the items which are most important.",
+      "zh": "我们总是从最重要的一项或几项开始。",
+      "start": 2573.9,
+      "end": 2577.71
+    },
+    {
+      "speaker": "",
+      "en": "So obviously here, China and the United States, because they're by far the highest.",
+      "zh": "显然这里是中国和美国，因为它们远远是最高的。",
+      "start": 2577.73,
+      "end": 2583.18
+    },
+    {
+      "speaker": "",
+      "en": "Then again, we either want to put opposites or things which are similar.",
+      "zh": "然后我们要么放相反的，要么放相似的。",
+      "start": 2583.84,
+      "end": 2588.07
+    },
+    {
+      "speaker": "",
+      "en": "A bit like the fast food one we just looked at, Nick, with 10 countries.",
+      "zh": "有点像我们刚看过的快餐图，Nick，有 10 个国家。",
+      "start": 2588.45,
+      "end": 2593.12
+    },
+    {
+      "speaker": "",
+      "en": "I mean, how would you organize this?",
+      "zh": "你会如何组织这张图？",
+      "start": 2593.96,
+      "end": 2596.01
+    },
+    {
+      "speaker": "",
+      "en": "It's a bit tricky to see, really.",
+      "zh": "这确实有点难看出来。",
+      "start": 2596.07,
+      "end": 2597.51
+    },
+    {
+      "speaker": "",
+      "en": "I think what I would probably do is now this one is a little bit tricky, and I don't have much experience with this type of chart.",
+      "zh": "我觉得我大概会这样做——这一张有点棘手，我对这类图表经验不多。",
+      "start": 2598.19,
+      "end": 2605.57
+    },
+    {
+      "speaker": "",
+      "en": "But I would probably talk about obviously, China and United States.",
+      "zh": "但我大概会先谈中国和美国，显然。",
+      "start": 2605.57,
+      "end": 2609.03
+    },
+    {
+      "speaker": "",
+      "en": "Group them together.",
+      "zh": "把它们分组。",
+      "start": 2609.07,
+      "end": 2609.69
+    },
+    {
+      "speaker": "",
+      "en": "Talk about them first.",
+      "zh": "先谈它们。",
+      "start": 2609.73,
+      "end": 2610.9
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2611.54,
+      "end": 2611.94
+    },
+    {
+      "speaker": "",
+      "en": "And then I would probably do Russia, Japan and India in the second part of that paragraph as a group also.",
+      "zh": "然后我大概会在那一段的第二部分，把俄罗斯、日本和印度作为一组来谈。",
+      "start": 2611.96,
+      "end": 2621.16
+    },
+    {
+      "speaker": "",
+      "en": "And then in the next paragraph, I would start it with Germany.",
+      "zh": "然后在下一段，我会以德国开头。",
+      "start": 2621.7,
+      "end": 2624.7
+    },
+    {
+      "speaker": "",
+      "en": "By saying that it was the exception.",
+      "zh": "说明它是例外。",
+      "start": 2625.97,
+      "end": 2627.73
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2628.55,
+      "end": 2628.91
+    },
+    {
+      "speaker": "",
+      "en": "In contrast to Canada, France, Brazil and Korea, which all produced a similar amount and consumed a similar amount of energy, which was lower than the rest of the world, or the other countries mentioned.",
+      "zh": "与加拿大、法国、巴西和韩国相比，它们生产的能源量相似，消费的能源量也相似，都低于世界其他地方，或者说低于提到的其他国家。",
+      "start": 2628.93,
+      "end": 2640.87
+    },
+    {
+      "speaker": "",
+      "en": "I would paragraph in exactly the same way.",
+      "zh": "我分段的方式会完全一样。",
+      "start": 2641.98,
+      "end": 2643.92
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2643.94,
+      "end": 2644.38
+    },
+    {
+      "speaker": "",
+      "en": "And I think I would do exactly the same thing, which you've got to mention Germany specifically.",
+      "zh": "我觉得我会做完全一样的事，你必须专门提到德国。",
+      "start": 2644.85,
+      "end": 2649.94
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 2649.98,
+      "end": 2650.18
+    },
+    {
+      "speaker": "",
+      "en": "As it is the exception.",
+      "zh": "因为它是例外。",
+      "start": 2650.66,
+      "end": 2651.73
+    },
+    {
+      "speaker": "",
+      "en": "I might put that exception at the end.",
+      "zh": "我可能会把那个例外放在最后。",
+      "start": 2652.25,
+      "end": 2653.93
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2654.07,
+      "end": 2654.41
+    },
+    {
+      "speaker": "",
+      "en": "Right at the end of the report.",
+      "zh": "就在报告的最后。",
+      "start": 2654.43,
+      "end": 2655.47
+    },
+    {
+      "speaker": "",
+      "en": "At the end.",
+      "zh": "在最后。",
+      "start": 2655.59,
+      "end": 2656.04
+    },
+    {
+      "speaker": "",
+      "en": "Because I usually think exceptions you can stick at the end because you can just say in contrast.",
+      "zh": "因为我通常认为例外可以放在最后，因为你可以就说“相比之下”。",
+      "start": 2656.06,
+      "end": 2659.86
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2660.09,
+      "end": 2660.22
+    },
+    {
+      "speaker": "",
+      "en": "And then it's done.",
+      "zh": "然后就完成了。",
+      "start": 2660.22,
+      "end": 2661.05
+    },
+    {
+      "speaker": "",
+      "en": "It's an easier transition.",
+      "zh": "这样过渡更容易。",
+      "start": 2661.09,
+      "end": 2662.25
+    },
+    {
+      "speaker": "",
+      "en": "But I totally agree.",
+      "zh": "但我完全同意。",
+      "start": 2662.89,
+      "end": 2664.01
+    },
+    {
+      "speaker": "",
+      "en": "And you've done something, well, two things there, which are really important.",
+      "zh": "你做了——嗯，两件非常重要的事。",
+      "start": 2664.09,
+      "end": 2667.56
+    },
+    {
+      "speaker": "",
+      "en": "The first thing is, you said we want to group these items, right?",
+      "zh": "第一件是，你说我们要把这些项目分组，对吧？",
+      "start": 2667.98,
+      "end": 2671.17
+    },
+    {
+      "speaker": "",
+      "en": "We don't want to give every single statistic for each.",
+      "zh": "我们不想给出每一项的每一个统计数字。",
+      "start": 2671.25,
+      "end": 2673.75
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be boring, isn't it?",
+      "zh": "那会很无聊，对吧？",
+      "start": 2673.77,
+      "end": 2675.01
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be boring.",
+      "zh": "那会很无聊。",
+      "start": 2675.03,
+      "end": 2676.04
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be a list.",
+      "zh": "那会变成一份清单。",
+      "start": 2676.16,
+      "end": 2676.84
+    },
+    {
+      "speaker": "",
+      "en": "So we spoke about this in a previous podcast.",
+      "zh": "我们在之前的播客里谈过这一点。",
+      "start": 2677.22,
+      "end": 2679.87
+    },
+    {
+      "speaker": "",
+      "en": "The magic phrase here is 'ranging from X to Y'.",
+      "zh": "这里的魔法短语是 ranging from X to Y（从 X 到 Y 不等）。",
+      "start": 2679.88,
+      "end": 2686.58
+    },
+    {
+      "speaker": "",
+      "en": "So, as you said, for those, you know, Canada, France, Brazil and Korea all had very similar rates, with production ranging from, lowest production, 485.1 to highest production,",
+      "zh": "正如你所说，对于那些——你知道，加拿大、法国、巴西和韩国的数值都非常相似，生产量从最低的 485.1 到最高的，",
+      "start": 2686.88,
+      "end": 2701.36
+    },
+    {
+      "speaker": "",
+      "en": "618.9, and consumption ranging from 449.5 to 499.5.",
+      "zh": "618.9，消费量从 449.5 到 499.5 不等。",
+      "start": 2701.36,
+      "end": 2712.96
+    },
+    {
+      "speaker": "",
+      "en": "So just put 'ranging from X to Y'; that has covered everything.",
+      "zh": "就写 ranging from X to……，这样就涵盖了一切。",
+      "start": 2714.5,
+      "end": 2718.57
+    },
+    {
+      "speaker": "",
+      "en": "But the other clever thing you did, Nick, is you didn't just say the other five countries.",
+      "zh": "但 Nick，你做的另一件聪明事是，你没有只说“其他五个国家”。",
+      "start": 2718.99,
+      "end": 2723.26
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2724.92,
+      "end": 2725.91
+    },
+    {
+      "speaker": "",
+      "en": "Canada, France, Brazil and Korea.",
+      "zh": "加拿大、法国、巴西和韩国。",
+      "start": 2725.91,
+      "end": 2728.65
+    },
+    {
+      "speaker": "",
+      "en": "They're the four that we're linking together, aren't they?",
+      "zh": "它们是我们要联系在一起的四个，对吧？",
+      "start": 2728.73,
+      "end": 2731.59
+    },
+    {
+      "speaker": "",
+      "en": "That's really important because...",
+      "zh": "这非常重要，因为……",
+      "start": 2731.61,
+      "end": 2733.31
+    },
+    {
+      "speaker": "",
+      "en": "Part of the band descriptors, they very, very clearly say you must describe each item.",
+      "zh": "评分标准的一部分非常、非常明确地说，你必须描述每一个项目。",
+      "start": 2734.24,
+      "end": 2739.55
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 2739.57,
+      "end": 2739.89
+    },
+    {
+      "speaker": "",
+      "en": "So I would always make sure you always get the name of each item down, even if you're not going to give the specific statistics.",
+      "zh": "所以我总是确保你写下每个项目的名称，即使你不打算给出具体的统计数字。",
+      "start": 2739.91,
+      "end": 2748.76
+    },
+    {
+      "speaker": "",
+      "en": "For each of those items.",
+      "zh": "对于每一个项目都是如此。",
+      "start": 2748.76,
+      "end": 2749.69
+    },
+    {
+      "speaker": "",
+      "en": "You could group them together, say, you know, they were similar, ranging from X to Y, but definitely just give me their names so that the examiner can say, yes, everything was included.",
+      "zh": "你可以把它们分组，说它们相似，范围从……到……，但一定要给出它们的名字，这样考官就能说，对，所有内容都包括了。",
+      "start": 2749.71,
+      "end": 2760.93
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2761.27,
+      "end": 2761.41
+    },
+    {
+      "speaker": "",
+      "en": "But the key thing here, again, I'm going to repeat it.",
+      "zh": "但关键是，我再重复一遍。",
+      "start": 2762.15,
+      "end": 2765.42
+    },
+    {
+      "speaker": "",
+      "en": "When you've got a compare chart, for your key features, have one thing that compares the items.",
+      "zh": "当你有一张比较型图表时，对于关键特征，要有一项比较项目本身。",
+      "start": 2765.88,
+      "end": 2773.26
+    },
+    {
+      "speaker": "",
+      "en": "So here we've got countries and one key feature that compares the things in the box.",
+      "zh": "这里我们有国家，还要有一个关键特征比较方框里的东西。",
+      "start": 2773.32,
+      "end": 2778.3
+    },
+    {
+      "speaker": "",
+      "en": "So here we're.",
+      "zh": "这里我们……",
+      "start": 2778.34,
+      "end": 2778.78
+    },
+    {
+      "speaker": "",
+      "en": "You know, comparing production and consumption.",
+      "zh": "你知道，比较生产和消费。",
+      "start": 2779.11,
+      "end": 2780.79
+    },
+    {
+      "speaker": "",
+      "en": "It might be different coffee, whatever it is.",
+      "zh": "可能是不同的咖啡，不管是什么。",
+      "start": 2780.81,
+      "end": 2783.24
+    },
+    {
+      "speaker": "",
+      "en": "If you do those two things, you're gonna have decent overview.",
+      "zh": "如果你做到这两点，你的 overview 就会不错。",
+      "start": 2783.3,
+      "end": 2789.24
+    },
+    {
+      "speaker": "",
+      "en": "You know you might miss something.",
+      "zh": "你可能会漏掉一些东西。",
+      "start": 2789.3,
+      "end": 2790.68
+    },
+    {
+      "speaker": "",
+      "en": "There might be a brilliant clever band nine overview or key feature, but you are going to be doing good enough to definitely get a seven.",
+      "zh": "可能会有一个精彩巧妙的 9 分 overview 或关键特征，但你做得已经足够好，肯定能拿到 7 分。",
+      "start": 2790.72,
+      "end": 2800.36
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, yeah, so they are our compare bar charts.",
+      "zh": "对对，这就是我们的比较型柱状图。",
+      "start": 2800.38,
+      "end": 2804.69
+    },
+    {
+      "speaker": "",
+      "en": "We've got loads of those.",
+      "zh": "我们有很多这样的图。",
+      "start": 2804.83,
+      "end": 2805.91
+    },
+    {
+      "speaker": "",
+      "en": "We're just going to have a look, though, at one more.",
+      "zh": "不过我们还要再看一张。",
+      "start": 2805.95,
+      "end": 2810.42
+    },
+    {
+      "speaker": "",
+      "en": "So this bar chart looks very, very similar.",
+      "zh": "这张柱状图看起来非常、非常相似。",
+      "start": 2811.02,
+      "end": 2814.79
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2815.27,
+      "end": 2815.57
+    },
+    {
+      "speaker": "",
+      "en": "It's also comparing two things.",
+      "zh": "它也在比较两样东西。",
+      "start": 2816.21,
+      "end": 2817.93
+    },
+    {
+      "speaker": "",
+      "en": "So it's not production and consumption of energy.",
+      "zh": "不是能源的生产和消费。",
+      "start": 2818.92,
+      "end": 2821.18
+    },
+    {
+      "speaker": "",
+      "en": "This time we're comparing men who did physical activity in one year with women who did physical activity in one year.",
+      "zh": "这一次我们比较一年中进行体育活动的男性和一年中进行体育活动的女性。",
+      "start": 2821.22,
+      "end": 2831.64
+    },
+    {
+      "speaker": "",
+      "en": "So we're comparing two things men and women, but this time obviously, we're not actually looking at men and women in different countries.",
+      "zh": "我们在比较男性和女性这两样东西，但这一次显然，我们不是在看不同国家的男性和女性。",
+      "start": 2832.89,
+      "end": 2841.21
+    },
+    {
+      "speaker": "",
+      "en": "It's just one, isn't it?",
+      "zh": "只有一个国家，对吧？",
+      "start": 2841.61,
+      "end": 2842.59
+    },
+    {
+      "speaker": "",
+      "en": "It's Australia.",
+      "zh": "是澳大利亚。",
+      "start": 2842.61,
+      "end": 2843.15
+    },
+    {
+      "speaker": "",
+      "en": "It's just one country.",
+      "zh": "只有一个国家。",
+      "start": 2843.17,
+      "end": 2844.82
+    },
+    {
+      "speaker": "",
+      "en": "It's Australia.",
+      "zh": "是澳大利亚。",
+      "start": 2844.84,
+      "end": 2845.8
+    },
+    {
+      "speaker": "",
+      "en": "And because it's just one country, obviously, we can't just have two bits of information, right?",
+      "zh": "因为只有一个国家，显然我们不能只有两条信息，对吧？",
+      "start": 2845.84,
+      "end": 2852.31
+    },
+    {
+      "speaker": "",
+      "en": "It can't be like 52% of men and 48% of women finished.",
+      "zh": "不能是 52% 的男性和 48% 的女性完成了之类的。",
+      "start": 2852.63,
+      "end": 2856.59
+    },
+    {
+      "speaker": "",
+      "en": "They've divided the gender not into countries but into age groups.",
+      "zh": "他们把性别不是按国家划分，而是按年龄组划分。",
+      "start": 2856.93,
+      "end": 2861.52
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2861.56,
+      "end": 2861.88
+    },
+    {
+      "speaker": "",
+      "en": "Now, this is huge, okay, because we've got how many age groups?",
+      "zh": "这非常重要，好吗，因为我们有多少个年龄组？",
+      "start": 2862.96,
+      "end": 2869.89
+    },
+    {
+      "speaker": "",
+      "en": "Six.",
+      "zh": "六个。",
+      "start": 2870.07,
+      "end": 2870.47
+    },
+    {
+      "speaker": "",
+      "en": "Six.",
+      "zh": "六个。",
+      "start": 2870.61,
+      "end": 2870.71
+    },
+    {
+      "speaker": "",
+      "en": "15 to 24, 25 to 34, 35 to 44, 45 to 54, 55 to 64, and 65 and over.",
+      "zh": "15 到 24 岁、25 到 34 岁、35 到 44 岁、45 到 54 岁、55 到 64 岁，以及 65 岁及以上。",
+      "start": 2871.51,
+      "end": 2879.33
+    },
+    {
+      "speaker": "",
+      "en": "If you have age groups, the first thing I want to say is please be careful.",
+      "zh": "如果有年龄组，我首先想说的是，请小心。",
+      "start": 2880.11,
+      "end": 2883.38
+    },
+    {
+      "speaker": "",
+      "en": "You can talk about the youngest group.",
+      "zh": "你可以说最年轻的组。",
+      "start": 2884.14,
+      "end": 2885.96
+    },
+    {
+      "speaker": "",
+      "en": "Here is 15 to 24.",
+      "zh": "这里是 15 到 24 岁。",
+      "start": 2887.82,
+      "end": 2889.0
+    },
+    {
+      "speaker": "",
+      "en": "That is, in fact, the youngest.",
+      "zh": "那确实是最年轻的。",
+      "start": 2889.4,
+      "end": 2890.88
+    },
+    {
+      "speaker": "",
+      "en": "You can talk about the oldest group.",
+      "zh": "你可以说最年长的组。",
+      "start": 2891.22,
+      "end": 2892.77
+    },
+    {
+      "speaker": "",
+      "en": "Of 65 and over.",
+      "zh": "65 岁及以上的。",
+      "start": 2892.83,
+      "end": 2893.91
+    },
+    {
+      "speaker": "",
+      "en": "That is over.",
+      "zh": "那是“及以上”。",
+      "start": 2894.49,
+      "end": 2894.97
+    },
+    {
+      "speaker": "",
+      "en": "Could you talk about the middle-aged group, Nick?",
+      "zh": "Nick，你能说“中年组”吗？",
+      "start": 2895.38,
+      "end": 2897.56
+    },
+    {
+      "speaker": "",
+      "en": "No, because we don't know what that means.",
+      "zh": "不能，因为我们不知道那是什么意思。",
+      "start": 2897.58,
+      "end": 2899.76
+    },
+    {
+      "speaker": "",
+      "en": "I've got no idea what middle age means.",
+      "zh": "我完全不知道中年是什么意思。",
+      "start": 2899.76,
+      "end": 2901.91
+    },
+    {
+      "speaker": "",
+      "en": "Your middle age, I bet, is very different to my middle age, because I am 46, right?",
+      "zh": "我敢打赌，你的中年和我的中年非常不同，因为我 46 岁，对吧？",
+      "start": 2901.95,
+      "end": 2906.16
+    },
+    {
+      "speaker": "",
+      "en": "So I'm, oh my God, I'm in the third oldest category.",
+      "zh": "天哪，我属于第三年长的类别。",
+      "start": 2906.18,
+      "end": 2909.53
+    },
+    {
+      "speaker": "",
+      "en": "Anyway.",
+      "zh": "不管怎样。",
+      "start": 2909.7,
+      "end": 2910.08
+    },
+    {
+      "speaker": "",
+      "en": "That's not the point.",
+      "zh": "那不是重点。",
+      "start": 2910.36,
+      "end": 2911.16
+    },
+    {
+      "speaker": "",
+      "en": "So talk about the youngest, the oldest; the rest of them, you're going to have to name them.",
+      "zh": "所以说最年轻的、最年长的，其余的你就得逐个点名。",
+      "start": 2911.5,
+      "end": 2916.56
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2916.94,
+      "end": 2917.26
+    },
+    {
+      "speaker": "",
+      "en": "So you're going to have to say, you know, those aged 25 to 34, or people in the 25 to 34 age bracket, blah, blah, blah.",
+      "zh": "你得说 25 到 34 岁的人，或者 25 到 34 岁年龄段的人，等等等等。",
+      "start": 2917.58,
+      "end": 2926.42
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2926.44,
+      "end": 2926.8
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2926.9,
+      "end": 2927.0
+    },
+    {
+      "speaker": "",
+      "en": "So if we, Nick, let's do our best practice.",
+      "zh": "Nick，我们来做最佳做法。",
+      "start": 2926.99,
+      "end": 2929.79
+    },
+    {
+      "speaker": "",
+      "en": "Let's have, so we've got here the items.",
+      "zh": "我们有项目。",
+      "start": 2929.87,
+      "end": 2932.14
+    },
+    {
+      "speaker": "",
+      "en": "They're not countries, they're age groups.",
+      "zh": "它们不是国家，而是年龄组。",
+      "start": 2932.16,
+      "end": 2933.74
+    },
+    {
+      "speaker": "",
+      "en": "And the box is men and women.",
+      "zh": "方框里是男性和女性。",
+      "start": 2934.38,
+      "end": 2935.74
+    },
+    {
+      "speaker": "",
+      "en": "So what can you tell me here if we compare?",
+      "zh": "如果你作比较，你能告诉我什么？",
+      "start": 2935.84,
+      "end": 2938.27
+    },
+    {
+      "speaker": "",
+      "en": "Compare men and women, Nick.",
+      "zh": "比较男性和女性，Nick。",
+      "start": 2938.77,
+      "end": 2940.74
+    },
+    {
+      "speaker": "",
+      "en": "Guess what you're going to find?",
+      "zh": "猜猜你会发现什么？",
+      "start": 2940.88,
+      "end": 2942.14
+    },
+    {
+      "speaker": "",
+      "en": "So that women in all age groups except 15 to 24 did more physical activity.",
+      "zh": "除 15 到 24 岁外，所有年龄组的女性都进行了更多体育活动。",
+      "start": 2944.99,
+      "end": 2953.43
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2953.55,
+      "end": 2953.65
+    },
+    {
+      "speaker": "",
+      "en": "It's exactly the same again, isn't it?",
+      "zh": "又完全一样了，对吧？",
+      "start": 2954.05,
+      "end": 2956.35
+    },
+    {
+      "speaker": "",
+      "en": "In every age group, yeah, women exercise more than men with the exception of the youngest.",
+      "zh": "在每个年龄组，女性锻炼都比男性多，只有最年轻的组除外。",
+      "start": 2956.37,
+      "end": 2961.9
+    },
+    {
+      "speaker": "",
+      "en": "Boom.",
+      "zh": "搞定。",
+      "start": 2961.92,
+      "end": 2962.24
+    },
+    {
+      "speaker": "",
+      "en": "If we're then looking at the items of the individual age groups, I mean and again we're just going to do the easiest thing highest and lowest.",
+      "zh": "如果我们再看各个年龄组本身——我们还是做最简单的事，看最高和最低。",
+      "start": 2962.83,
+      "end": 2970.6
+    },
+    {
+      "speaker": "",
+      "en": "What could we say then for highest and lowest or just highest?",
+      "zh": "关于最高和最低，或者只看最高，我们可以说什么？",
+      "start": 2970.64,
+      "end": 2974.7
+    },
+    {
+      "speaker": "",
+      "en": "Well, the highest for women is 45 to 54.",
+      "zh": "女性最高的是 45 到 54 岁组。",
+      "start": 2974.7,
+      "end": 2980.19
+    },
+    {
+      "speaker": "",
+      "en": "That's me.",
+      "zh": "那就是我。",
+      "start": 2980.78,
+      "end": 2981.32
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2981.48,
+      "end": 2981.86
+    },
+    {
+      "speaker": "",
+      "en": "And the lowest — the highest for men, sorry, is 52.8 in 15 to 24.",
+      "zh": "最低的——抱歉，男性最高的是 15 到 24 岁组的 52.8。",
+      "start": 2981.88,
+      "end": 2987.86
+    },
+    {
+      "speaker": "",
+      "en": "So in the youngest age group.",
+      "zh": "也就是最年轻的年龄组。",
+      "start": 2987.93,
+      "end": 2989.56
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2990.36,
+      "end": 2990.46
+    },
+    {
+      "speaker": "",
+      "en": "So you could literally say, in terms of individual age groups, women exercise most between the ages of 45 and 54, but men exercise most between 15 and 24.",
+      "zh": "所以你可以直截了当地说，就各个年龄组而言，女性在 45 到 54 岁之间锻炼最多，而男性在 15 到 24 岁之间锻炼最多。",
+      "start": 2990.48,
+      "end": 3000.3
+    },
+    {
+      "speaker": "",
+      "en": "Done.",
+      "zh": "完成了。",
+      "start": 3000.4,
+      "end": 3000.88
+    },
+    {
+      "speaker": "",
+      "en": "Done.",
+      "zh": "完成了。",
+      "start": 3000.9,
+      "end": 3001.2
+    },
+    {
+      "speaker": "",
+      "en": "So we might want to come back to that overview later, okay?",
+      "zh": "我们之后可能还会回到那个 overview，好吗？",
+      "start": 3001.77,
+      "end": 3005.82
+    },
+    {
+      "speaker": "",
+      "en": "But the thing is, then, what we would usually do when we were grouping our items is we would group things which are similar or which are opposite, and we would start with the highest.",
+      "zh": "但问题是，通常当我们对项目分组时，我们会把相似的或相反的放在一起，并从最高的开始。",
+      "start": 3006.2,
+      "end": 3016.1
+    },
+    {
+      "speaker": "",
+      "en": "So if we did what we usually do, we'd want to start probably with...",
+      "zh": "如果我们按通常的做法，我们大概会想从……",
+      "start": 3016.5,
+      "end": 3021.47
+    },
+    {
+      "speaker": "",
+      "en": "45 to 54,",
+      "zh": "54 到——45 到 54 岁开始。",
+      "start": 3021.65,
+      "end": 3023.24
+    },
+    {
+      "speaker": "",
+      "en": "To 45 to 54.",
+      "zh": "45 到 54 岁。",
+      "start": 3023.26,
+      "end": 3025.36
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 3025.56,
+      "end": 3026.2
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's all great.",
+      "zh": "那都很好。",
+      "start": 3026.28,
+      "end": 3027.64
+    },
+    {
+      "speaker": "",
+      "en": "And we could maybe put with that age group the one below and the one after, because they're very similar, aren't they?",
+      "zh": "我们可以把那个年龄组与它下面和后面的组放在一起，因为它们非常相似，对吧？",
+      "start": 3027.66,
+      "end": 3033.7
+    },
+    {
+      "speaker": "",
+      "en": "But the problem is, is that we're just jumping from age to age to age.",
+      "zh": "但问题是，我们只是在年龄之间跳来跳去。",
+      "start": 3033.74,
+      "end": 3038.64
+    },
+    {
+      "speaker": "",
+      "en": "It's not very well formatted, is it?",
+      "zh": "这样格式不太好，对吧？",
+      "start": 3038.64,
+      "end": 3042.21
+    },
+    {
+      "speaker": "",
+      "en": "I guess in that way.",
+      "zh": "我想是这样。",
+      "start": 3042.23,
+      "end": 3043.09
+    },
+    {
+      "speaker": "",
+      "en": "It's not very easy to follow.",
+      "zh": "这不太容易跟上。",
+      "start": 3043.11,
+      "end": 3044.7
+    },
+    {
+      "speaker": "",
+      "en": "I think when you're jumping between countries, you can kind of understand, well, here's China.",
+      "zh": "我觉得当你在国家之间跳跃时，你多少能理解，嗯，这是中国。",
+      "start": 3044.76,
+      "end": 3048.38
+    },
+    {
+      "speaker": "",
+      "en": "But if you're like people who are 20, people who are 50, people who are 30, it all gets a bit confusing.",
+      "zh": "但如果你说 20 岁的人、50 岁的人、30 岁的人，一切就变得有点混乱。",
+      "start": 3048.68,
+      "end": 3054.59
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 3054.88,
+      "end": 3055.16
+    },
+    {
+      "speaker": "",
+      "en": "So again, if any time you're following best practice and things aren't great, it probably means there's a different way.",
+      "zh": "所以同样，如果你遵循最佳做法却效果不好，那可能意味着有另一种方法。",
+      "start": 3055.66,
+      "end": 3063.27
+    },
+    {
+      "speaker": "",
+      "en": "So what's interesting if we have ages is that this is a compare chart.",
+      "zh": "有年龄组时有趣的是，这是一张比较型图表。",
+      "start": 3063.75,
+      "end": 3068.96
+    },
+    {
+      "speaker": "",
+      "en": "There is only one year, 2010.",
+      "zh": "只有一个年份，2010 年。",
+      "start": 3069.86,
+      "end": 3071.12
+    },
+    {
+      "speaker": "",
+      "en": "However, if you think about it, there is a way we can describe this chart.",
+      "zh": "然而，如果你想一想，有一种方法可以描述这张图。",
+      "start": 3071.18,
+      "end": 3078.51
+    },
+    {
+      "speaker": "",
+      "en": "If we start always when we've got ages at the bottom with the youngest group.",
+      "zh": "如果底部有年龄，我们总是从最年轻的组开始。",
+      "start": 3078.53,
+      "end": 3083.78
+    },
+    {
+      "speaker": "",
+      "en": "And work our way up to the oldest.",
+      "zh": "然后逐步写到最年长的组。",
+      "start": 3083.82,
+      "end": 3085.42
+    },
+    {
+      "speaker": "",
+      "en": "And work our way up to the oldest.",
+      "zh": "然后逐步写到最年长的组。",
+      "start": 3086.16,
+      "end": 3088.08
+    },
+    {
+      "speaker": "",
+      "en": "What door does that now open, Nick?",
+      "zh": "Nick，这打开了哪扇门？",
+      "start": 3088.18,
+      "end": 3090.85
+    },
+    {
+      "speaker": "",
+      "en": "It's the...",
+      "zh": "是那个……",
+      "start": 3092.93,
+      "end": 3093.91
+    },
+    {
+      "speaker": "",
+      "en": "I can't remember the word.",
+      "zh": "我想不起那个词了。",
+      "start": 3095.01,
+      "end": 3095.83
+    },
+    {
+      "speaker": "",
+      "en": "We can use change language.",
+      "zh": "我们可以使用变化语言。",
+      "start": 3096.97,
+      "end": 3099.04
+    },
+    {
+      "speaker": "",
+      "en": "We can use change language, because what we can talk about now — we're not talking about increases with time, but we're talking about increases with age.",
+      "zh": "我们可以使用变化语言，因为我们现在谈的不是随时间上升，而是随年龄上升。",
+      "start": 3099.06,
+      "end": 3108.04
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 3109.33,
+      "end": 3110.12
+    },
+    {
+      "speaker": "",
+      "en": "So I would say, if you ever have these age groups, we're not going to do",
+      "zh": "所以我想说，如果你遇到这些年龄组，我们不会做……",
+      "start": 3110.12,
+      "end": 3114.44
+    },
+    {
+      "speaker": "",
+      "en": "what we usually do; we're not going to start with,",
+      "zh": "我们通常做的——我们不会从……",
+      "start": 3114.5,
+      "end": 3116.48
+    },
+    {
+      "speaker": "",
+      "en": "you know, the one which was highest.",
+      "zh": "你知道，最高的那个开始。",
+      "start": 3117.14,
+      "end": 3118.7
+    },
+    {
+      "speaker": "",
+      "en": "No, we'll start with the youngest group.",
+      "zh": "不，我们会从最年轻的组开始。",
+      "start": 3118.74,
+      "end": 3121.16
+    },
+    {
+      "speaker": "",
+      "en": "And actually, if you think about it, if we just do, you know, if we're going to divide this into two paragraphs, we're probably going to do the first three age groups in the first and then the three oldest in the next.",
+      "zh": "实际上，如果你想一想，如果我们把它分成两段，我们大概会在第一段写前三个年龄组，在下一段写三个最年长的组。",
+      "start": 3121.61,
+      "end": 3132.11
+    },
+    {
+      "speaker": "",
+      "en": "What happens to men with age in these first three groups?",
+      "zh": "在这前三个组中，男性随年龄增长会怎样？",
+      "start": 3132.11,
+      "end": 3135.52
+    },
+    {
+      "speaker": "",
+      "en": "It goes down.",
+      "zh": "下降。",
+      "start": 3135.66,
+      "end": 3136.11
+    },
+    {
+      "speaker": "",
+      "en": "It goes down, doesn't it?",
+      "zh": "下降，对吧？",
+      "start": 3136.17,
+      "end": 3138.05
+    },
+    {
+      "speaker": "",
+      "en": "It drops.",
+      "zh": "下降。",
+      "start": 3138.53,
+      "end": 3139.11
+    },
+    {
+      "speaker": "",
+      "en": "Quite significantly, actually, as well.",
+      "zh": "其实下降得相当明显。",
+      "start": 3139.31,
+      "end": 3140.87
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3141.24,
+      "end": 3141.56
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, you've got really high in the first one, then it goes lower and lower.",
+      "zh": "第一组很高，然后越来越低。",
+      "start": 3141.84,
+      "end": 3145.18
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 3146.02,
+      "end": 3146.53
+    },
+    {
+      "speaker": "",
+      "en": "What happens to the women in those first three age groups?",
+      "zh": "在这前三个年龄组中，女性会怎样？",
+      "start": 3146.57,
+      "end": 3149.35
+    },
+    {
+      "speaker": "",
+      "en": "Well, it's low and it rises as they get older.",
+      "zh": "嗯，数值较低，并随着年龄增长而上升。",
+      "start": 3150.31,
+      "end": 3154.03
+    },
+    {
+      "speaker": "",
+      "en": "It's the opposite, isn't it?",
+      "zh": "正好相反，对吧？",
+      "start": 3154.03,
+      "end": 3155.54
+    },
+    {
+      "speaker": "",
+      "en": "It's the opposite, yeah.",
+      "zh": "正好相反，对。",
+      "start": 3155.56,
+      "end": 3156.92
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 3156.96,
+      "end": 3157.06
+    },
+    {
+      "speaker": "",
+      "en": "So what I would do for this is, as you said, start with men.",
+      "zh": "所以我会这样做，正如你所说，从男性开始。",
+      "start": 3157.16,
+      "end": 3161.09
+    },
+    {
+      "speaker": "",
+      "en": "In the youngest age group, men exercise the most, at 52%, and women exercise 5% less.",
+      "zh": "在最年轻的年龄组，男性锻炼最多，为 52%，女性比男性少 5%。",
+      "start": 3161.11,
+      "end": 3171.99
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 3172.29,
+      "end": 3172.42
+    },
+    {
+      "speaker": "",
+      "en": "However, while the percentage of men then falls over the next two age groups, to 42 and 39.5, women show the opposite trend and grow to 49.",
+      "zh": "然而，男性的百分比随后在接下来两个年龄组中下降到 42 和 39.5，女性则呈现相反的趋势，增长到 49。",
+      "start": 3172.42,
+      "end": 3187.89
+    },
+    {
+      "speaker": "",
+      "en": "Boom.",
+      "zh": "搞定。",
+      "start": 3188.49,
+      "end": 3189.15
+    },
+    {
+      "speaker": "",
+      "en": "So we can use, even though this is a compare chart, we can now use increase and decrease language, and it's much easier.",
+      "zh": "所以即使这是比较型图表，我们现在也可以使用上升、下降的语言，而且容易得多。",
+      "start": 3189.17,
+      "end": 3197.23
+    },
+    {
+      "speaker": "",
+      "en": "It's much easier to follow, isn't it?",
+      "zh": "这样更容易跟上，对吧？",
+      "start": 3197.25,
+      "end": 3198.93
+    },
+    {
+      "speaker": "",
+      "en": "Is that true?",
+      "zh": "是吗？",
+      "start": 3198.99,
+      "end": 3199.45
+    },
+    {
+      "speaker": "",
+      "en": "Yeah it's, it would be.",
+      "zh": "对，会的。",
+      "start": 3199.47,
+      "end": 3201.16
+    },
+    {
+      "speaker": "",
+      "en": "It would read much more logically than if you described the random age groups.",
+      "zh": "这样读起来比你描述随机跳跃的年龄组要合乎逻辑得多。",
+      "start": 3201.3,
+      "end": 3206.37
+    },
+    {
+      "speaker": "",
+      "en": "Yes, whenever students are jumping between ages, again my nose is bleeding, because I can kind of follow it, but it doesn't mean anything.",
+      "zh": "对，每当学生在年龄之间跳来跳去，我又流鼻血了，因为我多少能跟上，但那毫无意义。",
+      "start": 3206.91,
+      "end": 3216.35
+    },
+    {
+      "speaker": "",
+      "en": "It's just numbers, numbers, numbers.",
+      "zh": "只是数字、数字、数字。",
+      "start": 3216.37,
+      "end": 3217.87
+    },
+    {
+      "speaker": "",
+      "en": "But if we talk about, you know, it decreased, it increased.",
+      "zh": "但如果我们说，它下降了，它上升了，",
+      "start": 3218.38,
+      "end": 3221.2
+    },
+    {
+      "speaker": "",
+      "en": "Then it kind of stays the same for women for the middle ages before falling, and they finish at almost the same level.",
+      "zh": "然后女性在中年阶段基本保持不变，随后下降，最后两者几乎处于同一水平，",
+      "start": 3221.55,
+      "end": 3227.16
+    },
+    {
+      "speaker": "",
+      "en": "The door is open for us to use much, much richer language.",
+      "zh": "这就为我们使用丰富得多的语言打开了大门。",
+      "start": 3227.64,
+      "end": 3230.61
+    },
+    {
+      "speaker": "",
+      "en": "So I would say a bit like our bar charts, which are hidden line graphs.",
+      "zh": "所以我想说，有点像我们的柱状图是隐藏的折线图。",
+      "start": 3231.03,
+      "end": 3237.08
+    },
+    {
+      "speaker": "",
+      "en": "This is a...",
+      "zh": "这是一张……",
+      "start": 3237.97,
+      "end": 3240.59
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, a bit like our change bar charts, which are hidden line graphs.",
+      "zh": "对，有点像我们的变化型柱状图是隐藏的折线图。",
+      "start": 3240.88,
+      "end": 3246.09
+    },
+    {
+      "speaker": "",
+      "en": "This is a compare chart.",
+      "zh": "这是一张比较型图表。",
+      "start": 3246.11,
+      "end": 3247.67
+    },
+    {
+      "speaker": "",
+      "en": "Which is a hidden line graph as well.",
+      "zh": "它也是一张隐藏的折线图。",
+      "start": 3247.77,
+      "end": 3249.6
+    },
+    {
+      "speaker": "",
+      "en": "A hidden change chart, really.",
+      "zh": "其实是一张隐藏的变化型图表。",
+      "start": 3249.62,
+      "end": 3251.44
+    },
+    {
+      "speaker": "",
+      "en": "Because we're not talking about increasing with time, we're talking about increasing with age, and IELTS love these age-group bar charts, and once you realise that you can use, you know, 'increase with age', that is the phrase, or 'decrease with age', I think everything becomes a lot easier.",
+      "zh": "因为我们谈的不是随时间上升，而是随年龄上升，雅思很喜欢这些年龄组柱状图，一旦你意识到你可以用 increase with age（随年龄上升）这个短语，或者 decrease with age（随年龄下降），我觉得一切都会容易得多。",
+      "start": 3251.74,
+      "end": 3268.96
+    },
+    {
+      "speaker": "",
+      "en": "It does, Yeah.",
+      "zh": "确实，对。",
+      "start": 3269.22,
+      "end": 3270.52
+    },
+    {
+      "speaker": "",
+      "en": "So you know some of the times students.",
+      "zh": "所以，有时学生……",
+      "start": 3270.54,
+      "end": 3272.1
+    },
+    {
+      "speaker": "",
+      "en": "Some students might say God, do I have to know all these things?",
+      "zh": "有些学生可能会说，天哪，我必须知道所有这些吗？",
+      "start": 3272.32,
+      "end": 3274.51
+    },
+    {
+      "speaker": "",
+      "en": "No, you don't.",
+      "zh": "不，你不必。",
+      "start": 3274.61,
+      "end": 3275.23
+    },
+    {
+      "speaker": "",
+      "en": "But actually, if you learn the basic principles, all it's doing is making it easier in the long run, because otherwise you've got so much data there.",
+      "zh": "但实际上，如果你学会了基本原则，从长远来看它只会让事情更容易，因为否则你那里有那么多数据。",
+      "start": 3275.39,
+      "end": 3285.39
+    },
+    {
+      "speaker": "",
+      "en": "It's all kind of similar.",
+      "zh": "它们都有点相似。",
+      "start": 3285.79,
+      "end": 3287.01
+    },
+    {
+      "speaker": "",
+      "en": "You're jumping around.",
+      "zh": "你在跳来跳去。",
+      "start": 3287.07,
+      "end": 3288.09
+    },
+    {
+      "speaker": "",
+      "en": "It's confusing.",
+      "zh": "这很令人困惑。",
+      "start": 3288.11,
+      "end": 3288.99
+    },
+    {
+      "speaker": "",
+      "en": "Mm hmm.",
+      "zh": "嗯哼。",
+      "start": 3289.36,
+      "end": 3289.49
+    },
+    {
+      "speaker": "",
+      "en": "I feel like I learned something today.",
+      "zh": "我觉得我今天学到了一些东西。",
+      "start": 3292.34,
+      "end": 3294.17
+    },
+    {
+      "speaker": "",
+      "en": "Well, very nice.",
+      "zh": "嗯，太好了。",
+      "start": 3294.23,
+      "end": 3295.34
+    },
+    {
+      "speaker": "",
+      "en": "Did you?",
+      "zh": "是吗？",
+      "start": 3295.36,
+      "end": 3295.52
+    },
+    {
+      "speaker": "",
+      "en": "Oh, that's good.",
+      "zh": "哦，那很好。",
+      "start": 3296.34,
+      "end": 3296.98
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I felt like also we did that much more quickly.",
+      "zh": "我的意思是，我也觉得我们做得快得多了。",
+      "start": 3297.04,
+      "end": 3299.99
+    },
+    {
+      "speaker": "",
+      "en": "Than you were expecting.",
+      "zh": "比你预期的快。",
+      "start": 3300.03,
+      "end": 3301.16
+    },
+    {
+      "speaker": "",
+      "en": "That...",
+      "zh": "那……",
+      "start": 3301.18,
+      "end": 3301.56
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I thought this is going to take two hours.",
+      "zh": "对，我以为这要花两个小时。",
+      "start": 3301.76,
+      "end": 3303.99
+    },
+    {
+      "speaker": "",
+      "en": "And also, I think we managed to do it quite clearly.",
+      "zh": "而且我觉得我们讲得相当清楚。",
+      "start": 3304.11,
+      "end": 3306.79
+    },
+    {
+      "speaker": "",
+      "en": "I hope so.",
+      "zh": "我希望如此。",
+      "start": 3306.87,
+      "end": 3307.37
+    },
+    {
+      "speaker": "",
+      "en": "It was very clear to me.",
+      "zh": "对我来说非常清楚。",
+      "start": 3307.57,
+      "end": 3308.49
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's all that matters, ladies and gentlemen.",
+      "zh": "嗯，女士们先生们，这才是最重要的。",
+      "start": 3309.44,
+      "end": 3311.72
+    },
+    {
+      "speaker": "",
+      "en": "So if there's a problem, go to Nick.",
+      "zh": "所以如果有问题，去找 Nick。",
+      "start": 3311.74,
+      "end": 3314.32
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I mean, obviously, I think you needed to be looking at the charts.",
+      "zh": "对，我的意思是，显然，我觉得你需要看着图表。",
+      "start": 3315.69,
+      "end": 3319.58
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's going to help you massively.",
+      "zh": "对，这会对你有巨大帮助。",
+      "start": 3319.62,
+      "end": 3321.53
+    },
+    {
+      "speaker": "",
+      "en": "It's going to help massively.",
+      "zh": "会有巨大帮助。",
+      "start": 3321.53,
+      "end": 3322.62
+    },
+    {
+      "speaker": "",
+      "en": "But I do think that was a good kind of summary of the different bar charts.",
+      "zh": "但我确实觉得那是对不同柱状图的一个很好的总结。",
+      "start": 3322.64,
+      "end": 3327.73
+    },
+    {
+      "speaker": "",
+      "en": "You might need to go and listen to this again, right?",
+      "zh": "你可能需要再听一遍，对吧？",
+      "start": 3327.75,
+      "end": 3329.96
+    },
+    {
+      "speaker": "",
+      "en": "Probably it's the type of episode where the first time you listen, you're following and you're kind of going, uh-huh, uh-huh, uh-huh.",
+      "zh": "这大概是那种节目：第一次听时，你跟着听，嗯哼、嗯哼、嗯哼。",
+      "start": 3330.36,
+      "end": 3336.49
+    },
+    {
+      "speaker": "",
+      "en": "But then you get to the end and you've forgotten.",
+      "zh": "但听到最后，你已经忘了。",
+      "start": 3336.51,
+      "end": 3338.19
+    },
+    {
+      "speaker": "",
+      "en": "I do this when I watch how-to videos.",
+      "zh": "我看操作视频时就会这样。",
+      "start": 3338.37,
+      "end": 3340.32
+    },
+    {
+      "speaker": "",
+      "en": "Wait a minute.",
+      "zh": "等一下。",
+      "start": 3340.64,
+      "end": 3341.14
+    },
+    {
+      "speaker": "",
+      "en": "What was that one at the beginning?",
+      "zh": "开头那个是什么来着？",
+      "start": 3341.16,
+      "end": 3342.38
+    },
+    {
+      "speaker": "",
+      "en": "But if you listen a couple of times and you do some practice following those basic principles, it's going to give you a great framework.",
+      "zh": "但如果你听几遍，并遵循那些基本原则做一些练习，它会给你一个很好的框架。",
+      "start": 3342.77,
+      "end": 3349.93
+    },
+    {
+      "speaker": "",
+      "en": "And as I said before, if you're following those principles and it's not working...",
+      "zh": "正如我之前所说，如果你遵循那些原则却不起作用……",
+      "start": 3349.97,
+      "end": 3353.95
+    },
+    {
+      "speaker": "",
+      "en": "Something different is happening.",
+      "zh": "那就是有不同的事情在发生。",
+      "start": 3353.95,
+      "end": 3356.54
+    },
+    {
+      "speaker": "",
+      "en": "Definitely come back to this episode after a while and see if you remember everything.",
+      "zh": "过一段时间一定要回到这一期，看看你是否还记得所有内容。",
+      "start": 3356.56,
+      "end": 3363.06
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3363.99,
+      "end": 3364.15
+    },
+    {
+      "speaker": "",
+      "en": "And that could be like the little thing that rejigs it in your mind.",
+      "zh": "那可能就是让你的思路重新理顺的小契机。",
+      "start": 3364.17,
+      "end": 3366.63
+    },
+    {
+      "speaker": "",
+      "en": "You're like, oh, now I get it.",
+      "zh": "你会想，哦，现在我明白了。",
+      "start": 3367.26,
+      "end": 3368.72
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3368.76,
+      "end": 3369.38
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 3369.97,
+      "end": 3370.57
+    },
+    {
+      "speaker": "",
+      "en": "Or go and have a look at the actual bar charts, the ones that show the different types and, you know, go through them again.",
+      "zh": "或者去看看实际的柱状图，那些展示不同类型的图，再把它们过一遍。",
+      "start": 3370.63,
+      "end": 3377.72
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 3378.08,
+      "end": 3378.24
+    },
+    {
+      "speaker": "",
+      "en": "That one's that one.",
+      "zh": "那张是那种。",
+      "start": 3378.28,
+      "end": 3379.14
+    },
+    {
+      "speaker": "",
+      "en": "This one's different because of this.",
+      "zh": "这张因为这个原因而不同。",
+      "start": 3379.2,
+      "end": 3380.56
+    },
+    {
+      "speaker": "",
+      "en": "This one's this one.",
+      "zh": "这张是这种。",
+      "start": 3380.64,
+      "end": 3381.44
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3382.14,
+      "end": 3382.37
+    },
+    {
+      "speaker": "",
+      "en": "Repeat, review.",
+      "zh": "重复复习。",
+      "start": 3382.99,
+      "end": 3384.11
+    },
+    {
+      "speaker": "",
+      "en": "That is the key, I think.",
+      "zh": "我觉得这就是关键。",
+      "start": 3384.15,
+      "end": 3386.17
+    },
+    {
+      "speaker": "",
+      "en": "So.",
+      "zh": "所以，",
+      "start": 3387.31,
+      "end": 3387.67
+    },
+    {
+      "speaker": "",
+      "en": "I hope you found this podcast useful.",
+      "zh": "我希望你觉得这期播客有用。",
+      "start": 3388.87,
+      "end": 3390.82
+    },
+    {
+      "speaker": "",
+      "en": "There will actually not be a podcast next.",
+      "zh": "下周实际上不会有播客。",
+      "start": 3391.08,
+      "end": 3393.7
+    },
+    {
+      "speaker": "",
+      "en": "Tuesday because we have a long weekend here in the UK.",
+      "zh": "周二不会有，因为我们在英国有一个长周末。",
+      "start": 3394.2,
+      "end": 3400.71
+    },
+    {
+      "speaker": "",
+      "en": "And actually, I'm doing something rather nice, Nick.",
+      "zh": "Nick，我要做一件相当美好的事。",
+      "start": 3400.73,
+      "end": 3402.82
+    },
+    {
+      "speaker": "",
+      "en": "I am holding a celebration of my mum's life.",
+      "zh": "我要举办一场纪念我妈妈一生的庆祝活动。",
+      "start": 3402.9,
+      "end": 3405.22
+    },
+    {
+      "speaker": "",
+      "en": "It's been 10 years since she died, but I've gathered all of her friends into my godmother's garden.",
+      "zh": "她去世已经 10 年了，我把她所有的朋友都聚到了我教母的花园里。",
+      "start": 3405.26,
+      "end": 3411.99
+    },
+    {
+      "speaker": "",
+      "en": "There's going to be about 20 of us.",
+      "zh": "我们大约有 20 个人。",
+      "start": 3412.07,
+      "end": 3413.67
+    },
+    {
+      "speaker": "",
+      "en": "And we're going to have...",
+      "zh": "我们要举行……",
+      "start": 3414.05,
+      "end": 3415.51
+    },
+    {
+      "speaker": "",
+      "en": "Very English.",
+      "zh": "非常英式。",
+      "start": 3415.51,
+      "end": 3416.62
+    },
+    {
+      "speaker": "",
+      "en": "I've ordered, I've genuinely ordered sandwiches and cakes and maybe a little bit of bubbly.",
+      "zh": "我订了——我真的订了三明治和蛋糕，也许还有一点起泡酒。",
+      "start": 3416.84,
+      "end": 3422.85
+    },
+    {
+      "speaker": "",
+      "en": "We're going to have a nice celebration.",
+      "zh": "我们要好好庆祝一番。",
+      "start": 3423.07,
+      "end": 3424.49
+    },
+    {
+      "speaker": "",
+      "en": "So pray for good weather.",
+      "zh": "所以请祈祷天气好。",
+      "start": 3424.55,
+      "end": 3426.03
+    },
+    {
+      "speaker": "",
+      "en": "That's the only thing that will disappoint me if it's not good weather.",
+      "zh": "如果天气不好，那将是唯一让我失望的事。",
+      "start": 3426.05,
+      "end": 3429.3
+    },
+    {
+      "speaker": "",
+      "en": "So I'm going to be away and I'm not back until Tuesday.",
+      "zh": "我要外出，周二才回来。",
+      "start": 3429.66,
+      "end": 3432.12
+    },
+    {
+      "speaker": "",
+      "en": "So I think next week we will play a rerun.",
+      "zh": "所以我觉得下周我们会重播一期。",
+      "start": 3432.14,
+      "end": 3434.87
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3437.27,
+      "end": 3437.37
+    },
+    {
+      "speaker": "",
+      "en": "So if you've got one, you know, something you'd like to listen again.",
+      "zh": "所以如果你有一期想再听的，",
+      "start": 3437.36,
+      "end": 3440.26
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, send a request.",
+      "zh": "对，发送请求吧。",
+      "start": 3440.28,
+      "end": 3440.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, maybe, particularly if it's one of the ones which is a patron-only one, we could do that as a rerun.",
+      "zh": "对，也许特别是如果是仅限赞助人收听的那种，我们可以把它作为重播。",
+      "start": 3441.66,
+      "end": 3447.11
+    },
+    {
+      "speaker": "",
+      "en": "So if there is something you would like us to play again, let us know.",
+      "zh": "所以如果你有什么想让我们再播的，告诉我们。",
+      "start": 3447.13,
+      "end": 3449.69
+    },
+    {
+      "speaker": "",
+      "en": "But then we'll be back the following week, which I know, Nick, is another public holiday.",
+      "zh": "但再下一周我们会回来，Nick，我知道那又是另一个公共假日。",
+      "start": 3449.71,
+      "end": 3455.39
+    },
+    {
+      "speaker": "",
+      "en": "Do you know why?",
+      "zh": "你知道为什么吗？",
+      "start": 3455.41,
+      "end": 3456.09
+    },
+    {
+      "speaker": "",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 3457.07,
+      "end": 3457.17
+    },
+    {
+      "speaker": "",
+      "en": "It's the King's coronation.",
+      "zh": "是国王的加冕礼。",
+      "start": 3457.16,
+      "end": 3458.76
+    },
+    {
+      "speaker": "",
+      "en": "Oh, is it?",
+      "zh": "哦，是吗？",
+      "start": 3458.78,
+      "end": 3459.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3459.84,
+      "end": 3460.11
+    },
+    {
+      "speaker": "",
+      "en": "He's been crowned King Charles.",
+      "zh": "查尔斯国王已经加冕了。",
+      "start": 3460.67,
+      "end": 3463.49
+    },
+    {
+      "speaker": "",
+      "en": "I think.",
+      "zh": "我想是。",
+      "start": 3463.99,
+      "end": 3464.33
+    },
+    {
+      "speaker": "",
+      "en": "No, I think it's happening on the Saturday, but we still get a bonus, a completely bonus public holiday, because I think he's trying to win over the public.",
+      "zh": "不，我觉得加冕在周六举行，但我们仍然得到一个额外的、完全额外的公共假日，因为我觉得他想赢得公众的好感。",
+      "start": 3464.41,
+      "end": 3473.4
+    },
+    {
+      "speaker": "",
+      "en": "He's won me over anyway.",
+      "zh": "反正他已经赢得我了。",
+      "start": 3473.44,
+      "end": 3475.32
+    },
+    {
+      "speaker": "",
+      "en": "But in any case, we will have an episode that day.",
+      "zh": "但不管怎样，那天我们会有一期节目。",
+      "start": 3475.73,
+      "end": 3479.05
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 3479.07,
+      "end": 3479.17
+    },
+    {
+      "speaker": "",
+      "en": "But anyway, until then, take care.",
+      "zh": "但不管怎样，在那之前，保重。",
+      "start": 3496.08,
+      "end": 3497.72
+    },
+    {
+      "speaker": "",
+      "en": "Well done if you've listened this far and we'll see you in a couple of weeks.",
+      "zh": "如果你听到了这里，做得很好，我们几周后见。",
+      "start": 3497.76,
+      "end": 3500.84
+    },
+    {
+      "speaker": "",
+      "en": "Take care.",
+      "zh": "保重。",
+      "start": 3500.9,
+      "end": 3501.4
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 3501.86,
+      "end": 3512.38
+    },
+    {
+      "speaker": "",
+      "en": "Nick and I do not represent IELTS, and everything you heard in this episode is our own personal opinion.",
+      "zh": "Nick 和我不代表雅思官方，你在这一期听到的一切都是我们个人的观点。",
+      "start": 3512.51,
+      "end": 3520.41
+    },
+    {
+      "speaker": "",
+      "en": "Our theme music is by Heartbeat and our artwork is produced by David Brown.",
+      "zh": "我们的主题音乐由 Heartbeat 创作，美工由 David Brown 制作。",
+      "start": 3549.96,
+      "end": 3555.21
+    },
+    {
+      "speaker": "",
+      "en": "Have a great week.",
+      "zh": "祝你度过愉快的一周。",
+      "start": 3555.73,
+      "end": 3556.79
+    },
+    {
+      "speaker": "",
+      "en": "Study hard.",
+      "zh": "努力学习。",
+      "start": 3557.19,
+      "end": 3557.98
+    },
+    {
+      "speaker": "",
+      "en": "And remember, this is my IELTS classroom.",
+      "zh": "记住，这是 My IELTS Classroom。",
+      "start": 3558.4,
+      "end": 3561.85
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 3562.53,
+      "end": 3563.23
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you next week.",
+      "zh": "我们下周见。",
+      "start": 3563.72,
+      "end": 3564.66
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "les-p0j6kxd1",
+  "pid": "p0j6kxd1",
+  "title": "Classic Stories: The Hound of the Baskervilles",
+  "date": "2024-06-28",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0j6kwnj.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0j6kxd1",
+  "vocab": [
+    {
+      "term": "sleuth",
+      "definition": "a detective",
+      "zh": "侦探"
+    },
+    {
+      "term": "haunt",
+      "definition": "to appear repeatedly in a place, like a ghost",
+      "zh": "纠缠；出没"
+    },
+    {
+      "term": "heir",
+      "definition": "a person who will inherit money or property",
+      "zh": "继承人"
+    },
+    {
+      "term": "convict",
+      "definition": "a person found guilty of a crime and sent to prison",
+      "zh": "囚犯；罪犯"
+    },
+    {
+      "term": "moor",
+      "definition": "open, wild land covered with grass and low plants",
+      "zh": "荒原"
+    },
+    {
+      "term": "blood-curdling",
+      "definition": "extremely frightening",
+      "zh": "令人毛骨悚然的"
+    },
+    {
+      "term": "undercover",
+      "definition": "working secretly to gather information",
+      "zh": "乔装潜伏的；卧底的"
+    },
+    {
+      "term": "dead ringer",
+      "definition": "a person who looks exactly like someone else",
+      "zh": "长得一模一样的人"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello and welcome to this podcast from the BBC World Service.",
+      "zh": "大家好，欢迎收听 BBC 世界服务带来的这档播客。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Hello, I'm Moriam.",
+      "zh": "大家好，我是莫里亚姆。",
+      "start": 66.0,
+      "end": 67.0
+    },
+    {
+      "speaker": "",
+      "en": "I'm sure you've heard of Sherlock Holmes, Britain's most famous sleuth.",
+      "zh": "你一定听说过夏洛克·福尔摩斯，英国最著名的侦探。",
+      "start": 67.0,
+      "end": 71.0
+    },
+    {
+      "speaker": "",
+      "en": "Well, I'm going to tell you about The Hound of the Baskervilles,",
+      "zh": "我要给你们讲讲《巴斯克维尔的猎犬》，",
+      "start": 72.0,
+      "end": 75.0
+    },
+    {
+      "speaker": "",
+      "en": "perhaps one of his strangest cases.",
+      "zh": "这也许是他最离奇的案件之一。",
+      "start": 76.0,
+      "end": 78.0
+    },
+    {
+      "speaker": "",
+      "en": "One day, Holmes and Dr Watson are visited in London by Dr Mortimer,",
+      "zh": "一天，福尔摩斯和华生医生在伦敦接待了莫蒂默医生，",
+      "start": 79.0,
+      "end": 84.0
+    },
+    {
+      "speaker": "",
+      "en": "whose friend, Sir Charles Baskerville, has been found dead in mysterious circumstances.",
+      "zh": "他的朋友查尔斯·巴斯克维尔爵士被发现离奇死亡。",
+      "start": 84.0,
+      "end": 91.0
+    },
+    {
+      "speaker": "",
+      "en": "Close to his body was a gigantic paw print.",
+      "zh": "尸体旁有一个巨大的爪印。",
+      "start": 91.0,
+      "end": 95.0
+    },
+    {
+      "speaker": "",
+      "en": "Mortimer is dead certain that a huge dog is responsible for the death.",
+      "zh": "莫蒂默坚信，一只巨犬是致死的原因。",
+      "start": 96.0,
+      "end": 102.0
+    },
+    {
+      "speaker": "",
+      "en": "According to legend, an enormous black hound has haunted the Baskerville family for",
+      "zh": "据传说，一只巨大的黑猎犬已经纠缠巴斯克维尔家族",
+      "start": 102.0,
+      "end": 108.0
+    },
+    {
+      "speaker": "",
+      "en": "centuries. Intrigued, Holmes agrees to help protect the new heir to the estate,",
+      "zh": "好几个世纪了。福尔摩斯被勾起了兴趣，答应保护庄园的新继承人，",
+      "start": 108.0,
+      "end": 115.0
+    },
+    {
+      "speaker": "",
+      "en": "Sir Henry Baskerville, whom Mortimer believes is in deadly danger.",
+      "zh": "亨利·巴斯克维尔爵士，莫蒂默认为他正面临致命危险。",
+      "start": 115.0,
+      "end": 120.0
+    },
+    {
+      "speaker": "",
+      "en": "Sir Henry has been warned in a note to stay away from Baskerville Hall,",
+      "zh": "亨利爵士收到一张字条警告他远离巴斯克维尔庄园，",
+      "start": 121.0,
+      "end": 125.0
+    },
+    {
+      "speaker": "",
+      "en": "And bizarrely, two of his shoes have gone missing.",
+      "zh": "而且奇怪的是，他的两只鞋不见了。",
+      "start": 126.0,
+      "end": 130.0
+    },
+    {
+      "speaker": "",
+      "en": "Watson is sent on ahead to Baskerville Hall. On arriving in deepest",
+      "zh": "华生被先派往巴斯克维尔庄园。抵达幽深的",
+      "start": 130.0,
+      "end": 137.0
+    },
+    {
+      "speaker": "",
+      "en": "Dartmoor, Watson's suspicions are raised by the strange behaviour of the butler and his wife.",
+      "zh": "达特穆尔后，管家夫妇的怪异举动引起了华生的怀疑。",
+      "start": 137.0,
+      "end": 143.0
+    },
+    {
+      "speaker": "",
+      "en": "He also learns that a convict, Selden, has escaped from a nearby prison.",
+      "zh": "他还得知，一名叫塞尔登的囚犯从附近的监狱逃走了。",
+      "start": 143.0,
+      "end": 149.0
+    },
+    {
+      "speaker": "",
+      "en": "Watson sees Barrymore the butler signalling to someone on the moor in the dead of night.",
+      "zh": "华生看到管家巴里摩尔在深夜向荒原上的某个人发信号。",
+      "start": 150.0,
+      "end": 156.0
+    },
+    {
+      "speaker": "",
+      "en": "Watson also meets the Stapletons, a brother and sister who are neighbours.",
+      "zh": "华生还遇到了斯台普顿兄妹，他们是邻居。",
+      "start": 158.0,
+      "end": 162.0
+    },
+    {
+      "speaker": "",
+      "en": "Beryl Stapleton, thinking he is actually Sir Henry, warns Watson to leave the area immediately.",
+      "zh": "贝丽尔·斯台普顿以为华生就是亨利爵士，警告他立即离开这一带。",
+      "start": 162.0,
+      "end": 169.0
+    },
+    {
+      "speaker": "",
+      "en": "The plot thickens.",
+      "zh": "情节变得扑朔迷离。",
+      "start": 169.0,
+      "end": 171.0
+    },
+    {
+      "speaker": "",
+      "en": "Walking outside one night, Watson stops dead in his tracks.",
+      "zh": "一天夜里在外面散步时，华生突然停住了脚步。",
+      "start": 179.0,
+      "end": 183.0
+    },
+    {
+      "speaker": "",
+      "en": "A blood-curdling howl comes from the moor. The hound.",
+      "zh": "荒原上传来一声令人毛骨悚然的嚎叫。是那只猎犬。",
+      "start": 183.0,
+      "end": 188.0
+    },
+    {
+      "speaker": "",
+      "en": "Then Watson spies a strange figure standing on a hilltop.",
+      "zh": "随后华生瞥见一个奇怪的人影站在山顶上。",
+      "start": 189.0,
+      "end": 193.0
+    },
+    {
+      "speaker": "",
+      "en": "Doctor Watson has gone on ahead and has encountered strange goings on.",
+      "zh": "华生医生先行一步，遇到了种种怪事。",
+      "start": 194.0,
+      "end": 198.0
+    },
+    {
+      "speaker": "",
+      "en": "It turns out that the Barrymores have been signalling to Selden, the escaped convict,",
+      "zh": "原来巴里摩尔夫妇一直在给逃犯塞尔登发信号，",
+      "start": 199.0,
+      "end": 204.0
+    },
+    {
+      "speaker": "",
+      "en": "who is Mrs Barrymore's brother.",
+      "zh": "他是巴里摩尔太太的弟弟。",
+      "start": 204.0,
+      "end": 206.0
+    },
+    {
+      "speaker": "",
+      "en": "Watson and Sir Henry set off in search of the mysterious figure on the moor,",
+      "zh": "华生和亨利爵士出发去寻找荒原上那个神秘的人影，",
+      "start": 207.0,
+      "end": 212.0
+    },
+    {
+      "speaker": "",
+      "en": "Only to discover that it's Holmes, gone undercover to gather clues more easily.",
+      "zh": "结果发现那是福尔摩斯，他乔装潜伏，以便更容易收集线索。",
+      "start": 213.0,
+      "end": 219.0
+    },
+    {
+      "speaker": "",
+      "en": "Holmes knows that Beryl is in fact Stapleton's wife, not sister,",
+      "zh": "福尔摩斯知道贝丽尔其实是斯台普顿的妻子，而不是妹妹，",
+      "start": 220.0,
+      "end": 224.0
+    },
+    {
+      "speaker": "",
+      "en": "And believes Stapleton is responsible for Sir Charles's death. Suddenly, there is a spine-chilling howl",
+      "zh": "并认为斯台普顿对查尔斯爵士的死负有责任。突然，传来一声令人脊背发凉的嚎叫，",
+      "start": 225.0,
+      "end": 233.0
+    },
+    {
+      "speaker": "",
+      "en": "then dead silence. They rush to find a man at the bottom of a cliff, stone dead.",
+      "zh": "接着是死一般的寂静。他们赶过去，发现悬崖底部躺着一个男人，已经断了气。",
+      "start": 233.0,
+      "end": 240.0
+    },
+    {
+      "speaker": "",
+      "en": "He'd clearly been running from someone or something and fallen.",
+      "zh": "他显然一直在逃避某人或某物，结果失足坠落。",
+      "start": 241.0,
+      "end": 244.0
+    },
+    {
+      "speaker": "",
+      "en": "It's Selden, in Henry's clothes supplied by his sister.",
+      "zh": "是塞尔登。他穿着姐姐提供的亨利的衣服。",
+      "start": 245.0,
+      "end": 249.0
+    },
+    {
+      "speaker": "",
+      "en": "But Henry had been the real target. The three men set a trap. Henry goes to dinner with Stapleton",
+      "zh": "但亨利才是真正的目标。三人设下陷阱。亨利去和斯台普顿共进晚餐，",
+      "start": 250.0,
+      "end": 257.0
+    },
+    {
+      "speaker": "",
+      "en": "whilst Holmes and Watson watch from a distance. Suddenly, out leaps an enormous hound and attacks",
+      "zh": "福尔摩斯和华生则在远处监视。突然，一只巨大的猎犬跃出，扑向",
+      "start": 257.0,
+      "end": 265.0
+    },
+    {
+      "speaker": "",
+      "en": "Henry. Holmes shoots it dead. They search for Stapleton on the moor, but on finding his boot,",
+      "zh": "亨利。福尔摩斯开枪打死了它。他们在荒原上搜寻斯台普顿，但找到他的靴子后，",
+      "start": 265.0,
+      "end": 272.0
+    },
+    {
+      "speaker": "",
+      "en": "realise he's drowned in a swamp.",
+      "zh": "意识到他已经溺死在沼泽里了。",
+      "start": 273.0,
+      "end": 274.0
+    },
+    {
+      "speaker": "",
+      "en": "\"How did you know it was Stapleton?\" asked Watson.",
+      "zh": "“你怎么知道是斯台普顿？”华生问道。",
+      "start": 282.0,
+      "end": 285.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Hugo Baskerville's portrait,\" replies Holmes. \"It was a dead giveaway.",
+      "zh": "“雨果·巴斯克维尔的肖像，”福尔摩斯回答，“那是铁证。",
+      "start": 287.0,
+      "end": 291.0
+    },
+    {
+      "speaker": "",
+      "en": "Stapleton was a dead ringer for Hugo, so I knew they were related. He wanted to kill Henry to",
+      "zh": "斯台普顿和雨果长得一模一样，所以我知道他们有血缘关系。他想杀死亨利，好",
+      "start": 293.0,
+      "end": 300.0
+    },
+    {
+      "speaker": "",
+      "en": "inherit the fortune. He unleashed his vicious hound to give Sir Charles a heart attack. He then",
+      "zh": "继承财产。他放出凶猛的猎犬，让查尔斯爵士心脏病发作。随后他又",
+      "start": 300.0,
+      "end": 307.0
+    },
+    {
+      "speaker": "",
+      "en": "trained it to track Henry.\" \"The missing shoes!\" exclaimed Watson. \"Holmes, you're a genius.\"",
+      "zh": "训练它追踪亨利。”“那双丢失的鞋子！”华生惊呼，“福尔摩斯，你真是个天才。”",
+      "start": 307.0,
+      "end": 314.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Elementary, my dear Watson,\" replied Holmes. And that concludes his investigation and this story.",
+      "zh": "“这很简单，我亲爱的华生，”福尔摩斯回答。他的调查和这个故事到此结束。",
+      "start": 315.0,
+      "end": 322.0
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed it and join me again soon. Bye for now.",
+      "zh": "希望你喜欢这个故事，欢迎很快再来。再见。",
+      "start": 322.0,
+      "end": 327.0
+    }
+  ],
+  "duration": 389,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/07/16/389541e5-4257-4df1-8a42-6c6df6bfea98.mp3"
+}

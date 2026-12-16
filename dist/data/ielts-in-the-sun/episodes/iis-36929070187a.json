@@ -1,0 +1,972 @@
+{
+  "id": "iis-36929070187a",
+  "pid": "36929070187a040041e0aea1f264a709",
+  "title": "#4 The IELTS Speaking",
+  "date": "2025-01-03",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/ff54c734/podcast/play/96478220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-1%2F19e48b7c-9dd0-551e-7761-dd1c04144500.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/4685f4f5-01ed-45aa-ac3c-f8672aff86da.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1130,
+  "vocab": [
+    {
+      "term": "housekeeping",
+      "definition": "small administrative matters to deal with first",
+      "zh": "事务处理；杂项说明"
+    },
+    {
+      "term": "criteria",
+      "definition": "standards by which something is judged",
+      "zh": "标准"
+    },
+    {
+      "term": "fluency and coherence",
+      "definition": "speaking smoothly and organising ideas logically",
+      "zh": "流利度和连贯性"
+    },
+    {
+      "term": "lexical resource",
+      "definition": "the range and accuracy of vocabulary used",
+      "zh": "词汇资源"
+    },
+    {
+      "term": "intelligibility",
+      "definition": "how easily speech can be understood",
+      "zh": "可理解性"
+    },
+    {
+      "term": "automaticity",
+      "definition": "ability to respond quickly without conscious effort",
+      "zh": "自动性"
+    },
+    {
+      "term": "discourse markers",
+      "definition": "words organising speech, e.g. well, right, okay",
+      "zh": "话语标记词"
+    },
+    {
+      "term": "plosives",
+      "definition": "consonant sounds like p, b, t, d made by stopping air",
+      "zh": "爆破音"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Episode number four, IELTS speaking.",
+      "zh": "第4集，雅思口语。",
+      "start": 0.39,
+      "end": 3.85
+    },
+    {
+      "speaker": "",
+      "en": "G'day.",
+      "zh": "你好。",
+      "start": 13.74,
+      "end": 14.36
+    },
+    {
+      "speaker": "",
+      "en": "My name is Glenn Spearing and I've been teaching English as a second language and English as a foreign language for nearly 10 years, both in Australia and overseas.",
+      "zh": "我叫 Glenn Spearing，近10年来一直在澳大利亚和海外教授英语作为第二语言和外语。",
+      "start": 14.5,
+      "end": 22.5
+    },
+    {
+      "speaker": "",
+      "en": "I've prepared exam students throughout that time and have taught communication skills at university level to students who have entered through the IELTS and English as a second language pathway.",
+      "zh": "这期间我辅导过备考学生，也在大学层面教过通过雅思和英语作为第二语言途径入学的学生沟通技巧。",
+      "start": 22.86,
+      "end": 31.27
+    },
+    {
+      "speaker": "",
+      "en": "Some of my students have scored extremely highly in their IELTS exams and, as a result, have been able to work for internationally renowned organisations such as the United Nations.",
+      "zh": "我的一些学生在雅思考试中取得了极高分数，因此得以在联合国等国际知名机构工作。",
+      "start": 31.89,
+      "end": 40.39
+    },
+    {
+      "speaker": "",
+      "en": "This podcast is a combination of the strategies, tips and tricks that I've learned over that time to make sure that you have the best chance possible to achieve your maximum score.",
+      "zh": "这个播客汇集了我这些年学到的策略、技巧和窍门，确保你有最大机会取得最高分。",
+      "start": 41.01,
+      "end": 50.22
+    },
+    {
+      "speaker": "",
+      "en": "Are you ready?",
+      "zh": "准备好了吗？",
+      "start": 50.67,
+      "end": 51.33
+    },
+    {
+      "speaker": "",
+      "en": "Let's go.",
+      "zh": "开始吧。",
+      "start": 52.13,
+      "end": 52.8
+    },
+    {
+      "speaker": "",
+      "en": "Before we begin, just a little bit of housekeeping.",
+      "zh": "在我们开始之前，只是一点事务处理。",
+      "start": 57.42,
+      "end": 60.51
+    },
+    {
+      "speaker": "",
+      "en": "In the previous episode, I neglected something pretty important.",
+      "zh": "在上一集中，我忽视了相当重要的事情。",
+      "start": 60.55,
+      "end": 64.61
+    },
+    {
+      "speaker": "",
+      "en": "Booking the test.",
+      "zh": "预订测试。",
+      "start": 65.42,
+      "end": 66.32
+    },
+    {
+      "speaker": "",
+      "en": "Booking your IELTS exam is at the same page.",
+      "zh": "预订你的雅思考试在同一页面。",
+      "start": 66.38,
+      "end": 69.38
+    },
+    {
+      "speaker": "",
+      "en": "ielts.org, that I recommended as your first stop for finding out about the IELTS test.",
+      "zh": "ielts.org，我推荐作为你了解雅思测试的第一站。",
+      "start": 69.91,
+      "end": 76.28
+    },
+    {
+      "speaker": "",
+      "en": "In this episode, I will be talking about the IELTS speaking exam in general.",
+      "zh": "本集我将谈论一般的雅思口语考试。",
+      "start": 95.61,
+      "end": 99.8
+    },
+    {
+      "speaker": "",
+      "en": "The following two and perhaps three episodes will be dedicated to the three parts of the exam, or Part 1, Part 2A and 2B, if you prefer to think of them like that.",
+      "zh": "接下来的两集也许三集将致力于考试的三个部分，或第一部分、第二A和第二B部分，如果你喜欢那样想它们。",
+      "start": 100.52,
+      "end": 113.06
+    },
+    {
+      "speaker": "",
+      "en": "I will try and cover as much ground as I can, because the speaking part of the IELTS exam is the shortest part of the exam and also the one that students are able to improve most quickly on.",
+      "zh": "我将尝试涵盖尽可能多的内容，因为雅思考试的口语部分是考试最短的部分，也是学生能够最快提高的。",
+      "start": 114.1,
+      "end": 125.7
+    },
+    {
+      "speaker": "",
+      "en": "In this episode I will be talking about how it is marked or scored, what that actually means and how it looks.",
+      "zh": "本集我将谈论它如何评分、那实际上意味着什么以及它看起来如何。",
+      "start": 126.69,
+      "end": 133.65
+    },
+    {
+      "speaker": "",
+      "en": "Detailed discussion of pronunciation and grammar for particular parts of the IELTS speaking exam will be in later episodes, although I will be giving examples and demonstrating what will make for good responses throughout this series.",
+      "zh": "雅思口语考试特定部分的发音和语法详细讨论将在后面的集数中，尽管我将在这个系列中给出例子并演示什么将构成好的回应。",
+      "start": 134.39,
+      "end": 152.65
+    },
+    {
+      "speaker": "",
+      "en": "Your listening question for today is, how is your speaking assessed?",
+      "zh": "你今天的听力问题是：你的口语如何评估？",
+      "start": 154.27,
+      "end": 161.12
+    },
+    {
+      "speaker": "",
+      "en": "Your IELTS speaking exam is a little different to the other elements of your exam in the fact that it is most often on a different day altogether.",
+      "zh": "你的雅思口语考试与其他考试元素有点不同，因为它最常常在完全不同的日子。",
+      "start": 173.23,
+      "end": 181.54
+    },
+    {
+      "speaker": "",
+      "en": "It may be on the same day before or after the other three skill assessments.",
+      "zh": "它可能在同一天，在其他三项技能评估之前或之后。",
+      "start": 182.13,
+      "end": 187.03
+    },
+    {
+      "speaker": "",
+      "en": "In fact, most of my students have done their speaking test well after the main tests.",
+      "zh": "事实上，我的大多数学生在主要测试后很久做口语测试。",
+      "start": 187.85,
+      "end": 193.32
+    },
+    {
+      "speaker": "",
+      "en": "When you arrive to your speaking exam, make sure you arrive on time and well rested and as relaxed as you possibly can in exam circumstances.",
+      "zh": "当你到达口语考试时，确保你准时到达、休息好，并在考试环境中尽可能放松。",
+      "start": 194.38,
+      "end": 204.95
+    },
+    {
+      "speaker": "",
+      "en": "You will be taken into a room for a one on one interview with your examiner.",
+      "zh": "你将被带进房间与考官进行一对一访谈。",
+      "start": 206.13,
+      "end": 209.96
+    },
+    {
+      "speaker": "",
+      "en": "Although your interview will be recorded, your band score will usually be assessed immediately afterwards.",
+      "zh": "尽管你的访谈将被录音，你的分数段通常将在之后立即评估。",
+      "start": 210.94,
+      "end": 216.8
+    },
+    {
+      "speaker": "",
+      "en": "The entire interview will last between 11 and 15 minutes, with that time divided into three parts.",
+      "zh": "整个访谈将持续11到15分钟，那时间分成三个部分。",
+      "start": 218.15,
+      "end": 224.35
+    },
+    {
+      "speaker": "",
+      "en": "Speaking part one involves an introduction and a general interview.",
+      "zh": "口语第一部分涉及介绍和一般访谈。",
+      "start": 225.61,
+      "end": 229.98
+    },
+    {
+      "speaker": "",
+      "en": "This can involve parts of your life, such as your family, your home, where you live, what work you do, what you study and what your interests are.",
+      "zh": "这可以涉及你生活的各个部分，如你的家庭、你的家、你住在哪里、你做什么工作、你学习什么和你的兴趣是什么。",
+      "start": 230.78,
+      "end": 242.23
+    },
+    {
+      "speaker": "",
+      "en": "You can think of this as a general discussion, the same as you would when you are meeting someone for the first time.",
+      "zh": "你可以把这想成一般讨论，就像你第一次见某人时一样。",
+      "start": 242.85,
+      "end": 248.84
+    },
+    {
+      "speaker": "",
+      "en": "But the objective here is to make you feel a little bit more relaxed and get a better sense of who you are.",
+      "zh": "但这里的目标是让你感觉更放松一点，更好地感受你是谁。",
+      "start": 249.34,
+      "end": 255.81
+    },
+    {
+      "speaker": "",
+      "en": "This will usually go for between four and five minutes.",
+      "zh": "这通常将持续四到五分钟。",
+      "start": 256.43,
+      "end": 260.61
+    },
+    {
+      "speaker": "",
+      "en": "Speaking Part 2 is known as the long turn.",
+      "zh": "口语第二部分被称为长篇独白。",
+      "start": 261.86,
+      "end": 265.04
+    },
+    {
+      "speaker": "",
+      "en": "The examiner will give you a task card which asks you to talk about a particular topic.",
+      "zh": "考官将给你任务卡，要求你谈论特定话题。",
+      "start": 265.9,
+      "end": 270.58
+    },
+    {
+      "speaker": "",
+      "en": "The card tells you what points you should include in your talk or discussion and instructs you to explain one aspect of the topic.",
+      "zh": "卡片告诉你应该在谈话或讨论中包含什么要点，并指示你解释话题的一个方面。",
+      "start": 271.39,
+      "end": 278.9
+    },
+    {
+      "speaker": "",
+      "en": "You have one minute to prepare your talk, to write notes and to organise the structure of your discussion and speech, and the examiner will give you a pencil and paper to help you do this.",
+      "zh": "你有一分钟准备谈话、写笔记和组织讨论和演讲结构，考官将给你铅笔和纸帮助你做这个。",
+      "start": 279.88,
+      "end": 291.28
+    },
+    {
+      "speaker": "",
+      "en": "It is important that you actually do take notes in this task, because you will be expected to talk for up to two minutes without interruption.",
+      "zh": "重要的是你实际上在这个任务中做笔记，因为你将被期望不间断地谈长达两分钟。",
+      "start": 291.85,
+      "end": 302.14
+    },
+    {
+      "speaker": "",
+      "en": "So it is difficult for anyone at this point to speak for two minutes on a particular topic without having their ideas organized, especially if you are an English learner.",
+      "zh": "所以在这一点上，任何人没有组织想法就谈特定话题两分钟都困难，尤其是如果你是英语学习者。",
+      "start": 303.3,
+      "end": 315.28
+    },
+    {
+      "speaker": "",
+      "en": "So this is a very, very important part of the speaking exam.",
+      "zh": "所以这是口语考试非常非常重要的部分。",
+      "start": 315.43,
+      "end": 320.41
+    },
+    {
+      "speaker": "",
+      "en": "The examiner will ask you to begin talking and will then stop you when the time is up.",
+      "zh": "考官将要求你开始谈话，然后当时间到时停止你。",
+      "start": 321.49,
+      "end": 327.12
+    },
+    {
+      "speaker": "",
+      "en": "They may or may not ask you one or two questions on that particular topic.",
+      "zh": "他们可能或可能不问你关于那个特定话题的一两个问题。",
+      "start": 327.76,
+      "end": 333.09
+    },
+    {
+      "speaker": "",
+      "en": "And this usually lasts for between three and four minutes, including the time that you have to make notes and speak.",
+      "zh": "这通常持续三到四分钟，包括你做笔记和说话的时间。",
+      "start": 333.99,
+      "end": 343.59
+    },
+    {
+      "speaker": "",
+      "en": "Part 3 is known as the discussion, and if you want to think about Part 2 and Part 3 as Part 2A and Part 2B, then that is also what a lot of teachers and a lot of students think of it as as well, because Part 3 is a discussion on what you were talking about in Part 2.",
+      "zh": "第三部分被称为讨论，如果你想把第二和第三部分想成第二A和第二B部分，那么那也是很多老师和很多学生想它的方式，因为第三部分是关于你在第二部分谈论内容的讨论。",
+      "start": 343.65,
+      "end": 365.95
+    },
+    {
+      "speaker": "",
+      "en": "The idea is for you to be able to explain in more detail and perhaps even in a more abstract way, what you were discussing in part two.",
+      "zh": "想法是让你能够更详细、也许甚至以更抽象的方式解释你在第二部分讨论的内容。",
+      "start": 365.97,
+      "end": 378.58
+    },
+    {
+      "speaker": "",
+      "en": "This can also last between four and five minutes.",
+      "zh": "这也可以持续四到五分钟。",
+      "start": 378.6,
+      "end": 382.12
+    },
+    {
+      "speaker": "",
+      "en": "In the IELTS speaking exam, you're marked or assessed on four criteria.",
+      "zh": "在雅思口语考试中，你根据四个标准评分或评估。",
+      "start": 389.57,
+      "end": 394.0
+    },
+    {
+      "speaker": "",
+      "en": "The first one is fluency and coherence.",
+      "zh": "第一个是流利度和连贯性。",
+      "start": 395.16,
+      "end": 398.67
+    },
+    {
+      "speaker": "",
+      "en": "Second is lexical resource.",
+      "zh": "第二个是词汇资源。",
+      "start": 398.69,
+      "end": 400.65
+    },
+    {
+      "speaker": "",
+      "en": "The third is grammatical range and accuracy.",
+      "zh": "第三个是语法范围和准确性。",
+      "start": 401.31,
+      "end": 404.25
+    },
+    {
+      "speaker": "",
+      "en": "And the fourth is pronunciation.",
+      "zh": "第四个是发音。",
+      "start": 404.27,
+      "end": 406.96
+    },
+    {
+      "speaker": "",
+      "en": "Fluency and coherence assess how well you can speak at a normal speed without too much hesitation.",
+      "zh": "流利度和连贯性评估你能以正常速度说话而没有太多犹豫的程度。",
+      "start": 408.38,
+      "end": 413.91
+    },
+    {
+      "speaker": "",
+      "en": "It also includes putting your sentences and ideas in a logical order and using cohesive devices like linking words, pronouns, conjunctions and so on, to say what you want to say and in a way that is easy to follow.",
+      "zh": "它也包括将你的句子和想法按逻辑顺序排列，使用连接词、代词、连词等衔接手段，说你想说的话，以容易跟随的方式。",
+      "start": 414.5,
+      "end": 430.38
+    },
+    {
+      "speaker": "",
+      "en": "Lexical resource assesses the range of vocabulary you use and how accurately and appropriately you use vocabulary to express meaning.",
+      "zh": "词汇资源评估你使用的词汇范围，以及你使用词汇表达意义的准确和恰当程度。",
+      "start": 430.42,
+      "end": 440.39
+    },
+    {
+      "speaker": "",
+      "en": "It also includes the ability to express yourself using words for a topic you may not necessarily know.",
+      "zh": "它也包括使用你可能不一定知道的话题词表达自己的能力。",
+      "start": 440.86,
+      "end": 449.45
+    },
+    {
+      "speaker": "",
+      "en": "And so this is an important part of the assessment.",
+      "zh": "所以这是评估的重要部分。",
+      "start": 449.47,
+      "end": 453.03
+    },
+    {
+      "speaker": "",
+      "en": "I'll speak particularly about this topic in a later episode, when we are talking about how to answer or how to approach topics that you don't necessarily feel comfortable with.",
+      "zh": "我将在后面的集数中特别谈论这个话题，当我们谈论如何回答或如何处理你不一定感到舒适的话题时。",
+      "start": 453.63,
+      "end": 465.9
+    },
+    {
+      "speaker": "",
+      "en": "But basically, the lexical resource assessment assesses your vocabulary range.",
+      "zh": "但基本上，词汇资源评估评估你的词汇范围。",
+      "start": 466.17,
+      "end": 471.96
+    },
+    {
+      "speaker": "",
+      "en": "Grammatical range and accuracy assesses the range of grammar you use and how accurately and appropriately you use it.",
+      "zh": "语法范围和准确性评估你使用的语法范围，以及你使用它的准确和恰当程度。",
+      "start": 473.52,
+      "end": 480.79
+    },
+    {
+      "speaker": "",
+      "en": "So the different band scores that you receive in this part of the assessment are determined by not only the range of grammar that you use or that you are aware of, but how appropriately and how accurately you use it as well.",
+      "zh": "所以你在评估这部分收到的不同分数段不仅由你使用或意识到的语法范围决定，也由你使用它的恰当和准确程度决定。",
+      "start": 481.27,
+      "end": 500.55
+    },
+    {
+      "speaker": "",
+      "en": "Pronunciation is what it sounds like.",
+      "zh": "发音就是它听起来的样子。",
+      "start": 501.61,
+      "end": 504.85
+    },
+    {
+      "speaker": "",
+      "en": "It assesses your ability to speak in a way which can be understood without too much effort.",
+      "zh": "它评估你以不用太多努力就能被理解的方式说话的能力。",
+      "start": 505.56,
+      "end": 510.72
+    },
+    {
+      "speaker": "",
+      "en": "And really the main part of this is what we would call intelligibility.",
+      "zh": "这的主要部分真的是我们所说的可理解性。",
+      "start": 511.66,
+      "end": 517.57
+    },
+    {
+      "speaker": "",
+      "en": "How easy is it to be understood?",
+      "zh": "被理解有多容易？",
+      "start": 518.04,
+      "end": 521.31
+    },
+    {
+      "speaker": "",
+      "en": "How easy is it for someone to understand what you're saying?",
+      "zh": "某人理解你说什么有多容易？",
+      "start": 521.35,
+      "end": 526.05
+    },
+    {
+      "speaker": "",
+      "en": "Are you mixing up words and sounds?",
+      "zh": "你在混淆单词和声音吗？",
+      "start": 526.09,
+      "end": 528.87
+    },
+    {
+      "speaker": "",
+      "en": "Is the intonation and the stress patterns accurate, or are the rhythm and stress patterns accurate?",
+      "zh": "语调和重音模式准确吗，或节奏和重音模式准确吗？",
+      "start": 529.57,
+      "end": 536.58
+    },
+    {
+      "speaker": "",
+      "en": "These sorts of things. It's not...",
+      "zh": "这类事情。它不是……",
+      "start": 536.76,
+      "end": 539.18
+    },
+    {
+      "speaker": "",
+      "en": "Generally, and this is one thing that has been taken out of the test for quite a number of years now.",
+      "zh": "一般来说，这是已经从测试中移除很多年的事情。",
+      "start": 539.46,
+      "end": 545.7
+    },
+    {
+      "speaker": "",
+      "en": "It's not assessing your accent.",
+      "zh": "它不评估你的口音。",
+      "start": 545.74,
+      "end": 547.88
+    },
+    {
+      "speaker": "",
+      "en": "Only in the higher band scores of eight and nine does accent really come into play here.",
+      "zh": "只有在8和9的高分数段，口音真的在这里发挥作用。",
+      "start": 549.02,
+      "end": 555.03
+    },
+    {
+      "speaker": "",
+      "en": "It's only when it has an impact on your intelligibility, but they are not assessing your accent or how you sound.",
+      "zh": "只有当它影响你的可理解性时，但他们不评估你的口音或你听起来如何。",
+      "start": 555.77,
+      "end": 565.41
+    },
+    {
+      "speaker": "",
+      "en": "Your mark for the speaking is determined by your overall performance.",
+      "zh": "你口语的分数由你的整体表现决定。",
+      "start": 577.93,
+      "end": 581.56
+    },
+    {
+      "speaker": "",
+      "en": "It is not broken down into individual sections.",
+      "zh": "它不分解成单独的部分。",
+      "start": 582.1,
+      "end": 584.96
+    },
+    {
+      "speaker": "",
+      "en": "Let's take a closer look at the marking criteria and what it looks like.",
+      "zh": "让我们更仔细地看评分标准以及它看起来如何。",
+      "start": 585.84,
+      "end": 589.92
+    },
+    {
+      "speaker": "",
+      "en": "The first criterion is fluency and coherence.",
+      "zh": "第一个标准是流利度和连贯性。",
+      "start": 590.85,
+      "end": 593.77
+    },
+    {
+      "speaker": "",
+      "en": "Fluency is a debated term, but in the marking rubric it talks about speaking speed, pauses and delays.",
+      "zh": "流利度是有争议的术语，但在评分量规中它谈论说话速度、停顿和延迟。",
+      "start": 594.59,
+      "end": 602.34
+    },
+    {
+      "speaker": "",
+      "en": "In language teaching, we would generally consider this to be automaticity.",
+      "zh": "在语言教学中，我们通常认为这是自动性。",
+      "start": 602.84,
+      "end": 606.88
+    },
+    {
+      "speaker": "",
+      "en": "In other words, how long it takes you to respond and how easily you move from one idea to another.",
+      "zh": "换句话说，你回应需要多长时间，你从一个想法移动到另一个多容易。",
+      "start": 607.57,
+      "end": 613.69
+    },
+    {
+      "speaker": "",
+      "en": "The key takeaways from this is the importance of speaking at a natural rate, not too fast and not too slow, and using linking words and other strategies to move from listening to responding and building an answer.",
+      "zh": "从这得出的关键要点是以自然速度说话的重要性，不要太快也不要太慢，使用连接词和其他策略从听移动到回应和构建答案。",
+      "start": 614.55,
+      "end": 628.41
+    },
+    {
+      "speaker": "",
+      "en": "Coherence will also be judged in a similar manner.",
+      "zh": "连贯性也将以类似方式判断。",
+      "start": 629.3,
+      "end": 632.02
+    },
+    {
+      "speaker": "",
+      "en": "If your ideas flow naturally and you can use linking words to go from one answer to the next, you will score well.",
+      "zh": "如果你的想法自然流动，你可以使用连接词从一个答案到下一个，你将得分好。",
+      "start": 632.87,
+      "end": 639.37
+    },
+    {
+      "speaker": "",
+      "en": "If one idea has nothing to do with the next, then it will appear incoherent and be much more difficult to use linking words and linking language.",
+      "zh": "如果一个想法与下一个无关，那么它将显得不连贯，使用连接词和连接语言将困难得多。",
+      "start": 640.17,
+      "end": 648.97
+    },
+    {
+      "speaker": "",
+      "en": "In any case, one of these important strategies is using what we call discourse markers.",
+      "zh": "无论如何，这些重要策略之一是使用我们所说的话语标记词。",
+      "start": 649.49,
+      "end": 655.39
+    },
+    {
+      "speaker": "",
+      "en": "Words like um, maybe, perhaps, right, okay, and in Australia, most famously, yeah nah. I'll do an episode specifically on these, but a common mistake students make is bringing a discourse marker unintentionally in from their first language into English.",
+      "zh": "像 um、maybe、perhaps、right、okay 这样的词，在澳大利亚最著名的是 yeah nah。我将专门做一集关于这些，但学生常犯的错误是将话语标记词无意中从第一语言带入英语。",
+      "start": 656.1,
+      "end": 675.66
+    },
+    {
+      "speaker": "",
+      "en": "Among Spanish speakers, for example, it's commonly heard as eh.",
+      "zh": "例如，在西班牙语使用者中，它常被听作 eh。",
+      "start": 676.35,
+      "end": 680.23
+    },
+    {
+      "speaker": "",
+      "en": "This is an indication for the examiner that you are processing and thinking in your first language and then reinterpreting and translating in English.",
+      "zh": "这是考官的指示，你在用第一语言处理和思考，然后用英语重新解释和翻译。",
+      "start": 680.83,
+      "end": 690.35
+    },
+    {
+      "speaker": "",
+      "en": "Lexical resource is perhaps the easiest to understand as a learner.",
+      "zh": "词汇资源也许是作为学习者最容易理解的。",
+      "start": 691.53,
+      "end": 695.4
+    },
+    {
+      "speaker": "",
+      "en": "Lexical resource is perhaps the easiest to understand as a learner.",
+      "zh": "词汇资源也许是作为学习者最容易理解的。",
+      "start": 696.04,
+      "end": 699.72
+    },
+    {
+      "speaker": "",
+      "en": "This is the range of vocabulary that you use.",
+      "zh": "这是你使用的词汇范围。",
+      "start": 699.99,
+      "end": 702.71
+    },
+    {
+      "speaker": "",
+      "en": "But it is not so simple.",
+      "zh": "但它不那么简单。",
+      "start": 703.35,
+      "end": 705.33
+    },
+    {
+      "speaker": "",
+      "en": "To get above a band 7, you need to use that vocabulary correctly.",
+      "zh": "要得到7分段以上，你需要正确使用那个词汇。",
+      "start": 705.35,
+      "end": 711.08
+    },
+    {
+      "speaker": "",
+      "en": "You need to be able to use those words with multiple meanings and be able to use the vocabulary most suitable for the topic at hand.",
+      "zh": "你需要能够使用那些有多重意义的词，能够使用最适合当前话题的词汇。",
+      "start": 711.1,
+      "end": 720.55
+    },
+    {
+      "speaker": "",
+      "en": "Grammatical range and accuracy is the criterion that is easiest to self-assess as a learner.",
+      "zh": "语法范围和准确性是作为学习者最容易自我评估的标准。",
+      "start": 721.29,
+      "end": 726.64
+    },
+    {
+      "speaker": "",
+      "en": "There are particular things that will place you above a band 7 or below a band 7.",
+      "zh": "有特定事情将把你放在7分段以上或7分段以下。",
+      "start": 727.43,
+      "end": 732.42
+    },
+    {
+      "speaker": "",
+      "en": "I'll have more to say about this in the next episode, but accuracy and awareness are what will separate a band 6 score from a band 7 score or above.",
+      "zh": "我将在下一集中更多谈论这个，但准确性和意识是将6分段与7分段或以上分开的。",
+      "start": 733.24,
+      "end": 743.49
+    },
+    {
+      "speaker": "",
+      "en": "For example using comparatives and superlatives.",
+      "zh": "例如使用比较级和最高级。",
+      "start": 743.51,
+      "end": 747.22
+    },
+    {
+      "speaker": "",
+      "en": "Perfect tenses, gerunds and the basic tenses will generally score you in the band 6 range.",
+      "zh": "完成时、动名词和基本时态通常将使你在6分段范围得分。",
+      "start": 747.76,
+      "end": 754.01
+    },
+    {
+      "speaker": "",
+      "en": "Using them accurately and correctly will get you above band seven.",
+      "zh": "准确和正确使用它们将使你高于7分段。",
+      "start": 754.66,
+      "end": 759.17
+    },
+    {
+      "speaker": "",
+      "en": "It's perhaps the same level of skill we would use to separate an intermediate learner or an upper intermediate learner from an advanced level student.",
+      "zh": "它也许是我们用来将中级学习者或中高级学习者与高级学生分开的同一技能水平。",
+      "start": 759.73,
+      "end": 768.2
+    },
+    {
+      "speaker": "",
+      "en": "It's also why you will hear the common advice to use the structures you know well rather than overstretching yourself and get almost guaranteeing that you will get below a band seven.",
+      "zh": "这也是为什么你将听到常见建议，使用你熟悉的结构而不是过度伸展自己，几乎保证你将得到低于7分段。",
+      "start": 769.38,
+      "end": 781.26
+    },
+    {
+      "speaker": "",
+      "en": "The next episode will give you tips on how to improve this aspect for your exam.",
+      "zh": "下一集将给你关于如何为考试提高这方面的技巧。",
+      "start": 782.52,
+      "end": 787.79
+    },
+    {
+      "speaker": "",
+      "en": "Pronunciation is just one of the four aspects for the marking criteria, but it occupies the largest space in terms of anxiety and pressure for students.",
+      "zh": "发音只是评分标准四个方面之一，但它在学生焦虑和压力方面占据最大空间。",
+      "start": 788.87,
+      "end": 798.59
+    },
+    {
+      "speaker": "",
+      "en": "Once you look at the marking rubric, you'll notice that most of this is dedicated to word stress and syllable stress and sentence stress, intonation and connected and rapid speech.",
+      "zh": "一旦你看评分量规，你将注意到大多数致力于单词重音、音节重音和句子重音、语调以及连读和快速言语。",
+      "start": 799.83,
+      "end": 812.54
+    },
+    {
+      "speaker": "",
+      "en": "It's one of my personal gripes that what gets most attention on social media in terms of English teaching is to do with accents and how to say things with a particular accent, rather than what will help you say these words, sentences and questions clearly and intelligibly.",
+      "zh": "这是我个人抱怨之一，社交媒体上英语教学最受关注的是口音和如何以特定口音说事情，而不是什么将帮助你清晰可理解地说这些单词、句子和问题。",
+      "start": 813.98,
+      "end": 832.0
+    },
+    {
+      "speaker": "",
+      "en": "In terms of improving your speaking.",
+      "zh": "就提高你的口语而言。",
+      "start": 841.05,
+      "end": 842.87
+    },
+    {
+      "speaker": "",
+      "en": "For each of the criteria, I have spoken in a previous episode about general advice, getting involved in language exchanges and exploring conversation groups in local libraries, and so on.",
+      "zh": "对于每个标准，我在之前的集数中谈论过一般建议，参与语言交换和探索当地图书馆的对话小组等等。",
+      "start": 842.91,
+      "end": 853.16
+    },
+    {
+      "speaker": "",
+      "en": "There are some other things that I would recommend as well.",
+      "zh": "还有一些其他事情我也推荐。",
+      "start": 854.14,
+      "end": 856.33
+    },
+    {
+      "speaker": "",
+      "en": "For fluency and coherence, nothing beats practice, practice and more practice.",
+      "zh": "对于流利度和连贯性，没有什么胜过练习、练习和更多练习。",
+      "start": 857.33,
+      "end": 862.63
+    },
+    {
+      "speaker": "",
+      "en": "Having a good teacher that helps you to develop opinions, arguments and responses with linking words or a study buddy, for that matter, is definitely worthwhile.",
+      "zh": "有好老师帮助你用连接词发展观点、论证和回应，或学习伙伴，就那而言，肯定值得。",
+      "start": 863.66,
+      "end": 873.29
+    },
+    {
+      "speaker": "",
+      "en": "YouTube is a great source for many things, including increasing vocabulary and pronunciation at the same time.",
+      "zh": "YouTube 是许多事情的伟大来源，包括同时增加词汇和发音。",
+      "start": 873.33,
+      "end": 880.6
+    },
+    {
+      "speaker": "",
+      "en": "I will always recommend documentaries for a variety of reasons, and with good subtitles you will get subject appropriate vocabulary as well as some sound letter and sound word correspondence.",
+      "zh": "我将总是出于各种原因推荐纪录片，有好的字幕你将得到适合话题的词汇以及一些音形和音词对应。",
+      "start": 881.52,
+      "end": 892.49
+    },
+    {
+      "speaker": "",
+      "en": "In fact, pronunciation and vocabulary can be developed at the same time in a lot of ways.",
+      "zh": "事实上，发音和词汇可以在很多方面同时发展。",
+      "start": 900.66,
+      "end": 905.79
+    },
+    {
+      "speaker": "",
+      "en": "Methods like the Pimsleur method are a tried and tested method of listen and repeat vocabulary acquisition, and there are many sources for similar things now.",
+      "zh": "Pimsleur 方法等方法是经过尝试和测试的听和重复词汇习得方法，现在有许多类似事情的来源。",
+      "start": 907.05,
+      "end": 916.14
+    },
+    {
+      "speaker": "",
+      "en": "It is boring, but if it is good enough for spy agencies, the CIA and so on, it's good enough for me.",
+      "zh": "它无聊，但如果它对间谍机构、CIA 等足够好，它对我足够好。",
+      "start": 917.03,
+      "end": 924.61
+    },
+    {
+      "speaker": "",
+      "en": "When it comes to pronunciation accuracy for all learners, vowel sounds, and particularly the long vowel sounds, are the key.",
+      "zh": "当谈到所有学习者的发音准确性时，元音，特别是长元音，是关键。",
+      "start": 925.27,
+      "end": 932.49
+    },
+    {
+      "speaker": "",
+      "en": "There are a few good YouTube channels for specific pronunciation practice.",
+      "zh": "有一些好的 YouTube 频道用于特定发音练习。",
+      "start": 945.99,
+      "end": 950.5
+    },
+    {
+      "speaker": "",
+      "en": "The English Language Club is a favourite of mine, and I know other teachers use it as well.",
+      "zh": "《The English Language Club》是我最喜欢的之一，我知道其他老师也使用它。",
+      "start": 950.52,
+      "end": 956.02
+    },
+    {
+      "speaker": "",
+      "en": "So if you haven't already, then that is a good one to check out.",
+      "zh": "所以如果你还没有，那么那是好的查看选择。",
+      "start": 956.92,
+      "end": 959.95
+    },
+    {
+      "speaker": "",
+      "en": "In particular the individual phonemes and the phonetics and the spelling sound correspondences of each phoneme.",
+      "zh": "特别是单个音素以及每个音素的语音和拼写声音对应。",
+      "start": 960.67,
+      "end": 968.37
+    },
+    {
+      "speaker": "",
+      "en": "The other thing to be aware of is the specific challenges of pronunciation you will face depending on your first language.",
+      "zh": "要注意的另一件事是，取决于你的第一语言，你将面临的发音特定挑战。",
+      "start": 969.13,
+      "end": 978.06
+    },
+    {
+      "speaker": "",
+      "en": "For example, those with a European language as their first language may need to work on their ch, sh and j sounds.",
+      "zh": "例如，那些以欧洲语言为第一语言的人可能需要练习 ch、sh 和 j 声音。",
+      "start": 978.08,
+      "end": 985.63
+    },
+    {
+      "speaker": "",
+      "en": "Those from Eastern Europe will need to pay more attention to their intonation and sentence stress.",
+      "zh": "那些来自东欧的人将需要更多注意语调和句子重音。",
+      "start": 986.51,
+      "end": 991.68
+    },
+    {
+      "speaker": "",
+      "en": "African language speakers will have to pay additional attention to their plosives and their blended sounds with vowels.",
+      "zh": "非洲语言使用者将必须额外注意爆破音和与元音的混合声音。",
+      "start": 991.74,
+      "end": 999.49
+    },
+    {
+      "speaker": "",
+      "en": "South Asian language speakers will have to work on their word stress.",
+      "zh": "南亚语言使用者将必须练习单词重音。",
+      "start": 1000.27,
+      "end": 1004.3
+    },
+    {
+      "speaker": "",
+      "en": "And most Asian language speakers will have to think about their R's, their L's, their N's and their M sounds.",
+      "zh": "大多数亚洲语言使用者将必须思考 R、L、N 和 M 声音。",
+      "start": 1005.22,
+      "end": 1012.27
+    },
+    {
+      "speaker": "",
+      "en": "When it comes to improving grammar for your speaking.",
+      "zh": "当谈到为口语提高语法时。",
+      "start": 1013.63,
+      "end": 1015.91
+    },
+    {
+      "speaker": "",
+      "en": "It may seem counterproductive, but getting writing will help you immensely, and this is going to be the topic of the next episode speaking part one and how to use writing to help you in this process.",
+      "zh": "它可能看起来适得其反，但开始写作将极大地帮助你，这将是下一集的主题，口语第一部分和如何使用写作帮助你在这个过程中。",
+      "start": 1016.38,
+      "end": 1030.25
+    },
+    {
+      "speaker": "",
+      "en": "And that's where we will leave it for today.",
+      "zh": "那就是我们今天留下的地方。",
+      "start": 1031.06,
+      "end": 1033.06
+    },
+    {
+      "speaker": "",
+      "en": "A reminder that your listening question for today is how is your speaking exam assessed?",
+      "zh": "提醒你今天的听力问题是：你的口语考试如何评估？",
+      "start": 1033.08,
+      "end": 1040.46
+    },
+    {
+      "speaker": "",
+      "en": "In the next episode, i will be talking about speaking part one and how to improve your grammar at the same time.",
+      "zh": "在下一集中，我将谈论口语第一部分和如何同时提高语法。",
+      "start": 1041.81,
+      "end": 1048.73
+    },
+    {
+      "speaker": "",
+      "en": "So I look forward to having you in attendance when we look at that.",
+      "zh": "所以我期待你参加当我们看那个时。",
+      "start": 1049.6,
+      "end": 1054.81
+    },
+    {
+      "speaker": "",
+      "en": "But it's bye for now.",
+      "zh": "但现在再见。",
+      "start": 1055.37,
+      "end": 1063.85
+    }
+  ]
+}

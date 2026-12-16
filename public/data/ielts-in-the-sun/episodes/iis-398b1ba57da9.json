@@ -1,0 +1,1224 @@
+{
+  "id": "iis-398b1ba57da9",
+  "pid": "398b1ba57da9b77cb948233b599e8726",
+  "title": "#7 The IELTS Listening",
+  "date": "2025-01-24",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/ff54c734/podcast/play/97458288/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-23%2Fa3d02c28-804b-bc48-1e1e-7a469e22b3b1.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/50ba195a-3bdd-4f60-83f8-2ce34cefdb4b.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1617,
+  "vocab": [
+    {
+      "term": "receptive skill",
+      "definition": "a skill involving receiving language, like listening or reading",
+      "zh": "接受性技能"
+    },
+    {
+      "term": "intonation",
+      "definition": "the rise and fall of the voice when speaking",
+      "zh": "语调"
+    },
+    {
+      "term": "comprehensible input",
+      "definition": "language you can mostly understand, aiding learning",
+      "zh": "可理解输入"
+    },
+    {
+      "term": "caveat",
+      "definition": "a warning or condition to consider",
+      "zh": "注意事项；警告"
+    },
+    {
+      "term": "etymology",
+      "definition": "the study of the origin of words",
+      "zh": "词源学"
+    },
+    {
+      "term": "minimal pairs",
+      "definition": "words differing by only one sound, e.g. ship/sheep",
+      "zh": "最小对立对"
+    },
+    {
+      "term": "homophones",
+      "definition": "words that sound the same but differ in meaning or spelling",
+      "zh": "同音异义词"
+    },
+    {
+      "term": "gist",
+      "definition": "the main idea of something",
+      "zh": "大意；主旨"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "IELTS Listening.",
+      "zh": "雅思听力。",
+      "start": 2.43,
+      "end": 3.55
+    },
+    {
+      "speaker": "",
+      "en": "G'day.",
+      "zh": "你好。",
+      "start": 12.88,
+      "end": 13.52
+    },
+    {
+      "speaker": "",
+      "en": "My name is Glenn Spearing and I've been teaching English as a second language and English as a foreign language for nearly 10 years, both in Australia and overseas.",
+      "zh": "我叫 Glenn Spearing，近10年来一直在澳大利亚和海外教授英语作为第二语言和外语。",
+      "start": 13.64,
+      "end": 21.63
+    },
+    {
+      "speaker": "",
+      "en": "I've prepared exam students throughout that time and have taught communication skills at university level to students who have entered through the IELTS and English as a second language pathway.",
+      "zh": "这期间我辅导过备考学生，也在大学层面教过通过雅思和英语作为第二语言途径入学的学生沟通技巧。",
+      "start": 22.0,
+      "end": 30.43
+    },
+    {
+      "speaker": "",
+      "en": "Some of my students have scored extremely highly in their IELTS exams and, as a result, have been able to work for internationally renowned organisations such as the United Nations.",
+      "zh": "我的一些学生在雅思考试中取得了极高分数，因此得以在联合国等国际知名机构工作。",
+      "start": 31.04,
+      "end": 39.53
+    },
+    {
+      "speaker": "",
+      "en": "This podcast is a combination of strategies, tips and tricks that I've learned over that time to make sure that you have the best chance possible to achieve your maximum score.",
+      "zh": "这个播客汇集了我这些年学到的策略、技巧和窍门，确保你有最大机会取得最高分。",
+      "start": 40.15,
+      "end": 49.36
+    },
+    {
+      "speaker": "",
+      "en": "Are you ready?",
+      "zh": "准备好了吗？",
+      "start": 49.8,
+      "end": 50.46
+    },
+    {
+      "speaker": "",
+      "en": "Let's go.",
+      "zh": "开始吧。",
+      "start": 51.28,
+      "end": 51.94
+    },
+    {
+      "speaker": "",
+      "en": "Welcome back to IELTS in the Sun, the podcast to help you prepare for your English exam.",
+      "zh": "欢迎回到《IELTS in the Sun》，这个播客帮助你准备英语考试。",
+      "start": 57.74,
+      "end": 62.15
+    },
+    {
+      "speaker": "",
+      "en": "I'm Glenn Spearing.",
+      "zh": "我是 Glenn Spearing。",
+      "start": 62.77,
+      "end": 63.63
+    },
+    {
+      "speaker": "",
+      "en": "This episode is all about the IELTS listening.",
+      "zh": "本集全是关于雅思听力的。",
+      "start": 64.29,
+      "end": 67.32
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed the series on IELTS speaking and thanks for the positive feedback.",
+      "zh": "我希望你喜欢雅思口语系列，感谢积极的反馈。",
+      "start": 67.7,
+      "end": 72.94
+    },
+    {
+      "speaker": "",
+      "en": "It's much appreciated.",
+      "zh": "非常感激。",
+      "start": 72.96,
+      "end": 74.39
+    },
+    {
+      "speaker": "",
+      "en": "And on the topic of speaking and listening, they are often paired together for language acquisition.",
+      "zh": "说到口语和听力，它们在语言习得中常常配对在一起。",
+      "start": 74.94,
+      "end": 81.27
+    },
+    {
+      "speaker": "",
+      "en": "Listening being the receptive or passive skill and speaking being the productive or active skill out of these two.",
+      "zh": "听力是接受性或被动技能，口语是这两者中的产出性或主动技能。",
+      "start": 81.97,
+      "end": 89.44
+    },
+    {
+      "speaker": "",
+      "en": "Whilst improving any one language skill will improve any of the others.",
+      "zh": "虽然提高任何一种语言技能都会提高其他技能。",
+      "start": 90.24,
+      "end": 95.49
+    },
+    {
+      "speaker": "",
+      "en": "There are some skills that are better promoted through integrating others.",
+      "zh": "有些技能通过整合其他技能能更好地促进。",
+      "start": 95.61,
+      "end": 99.8
+    },
+    {
+      "speaker": "",
+      "en": "And in particular, if you know that pronunciation is a weakness of your speaking.",
+      "zh": "特别是，如果你知道发音是你口语的弱点。",
+      "start": 100.5,
+      "end": 104.79
+    },
+    {
+      "speaker": "",
+      "en": "More listening practice will definitely help that.",
+      "zh": "更多的听力练习肯定会有帮助。",
+      "start": 105.33,
+      "end": 107.74
+    },
+    {
+      "speaker": "",
+      "en": "This is especially so with intonation and sentence and word stress.",
+      "zh": "这在语调以及句子和单词重音方面尤其如此。",
+      "start": 108.62,
+      "end": 113.31
+    },
+    {
+      "speaker": "",
+      "en": "And I'll have more to say about this later in the episode.",
+      "zh": "我在本集后面会更多谈这一点。",
+      "start": 114.31,
+      "end": 118.96
+    },
+    {
+      "speaker": "",
+      "en": "In this episode, I will give an overview of the listening exam, the different sections of the listening exam and strategies for improving your overall listening skills and score.",
+      "zh": "本集我会概述听力考试、听力考试的不同部分，以及提高整体听力技能和分数的策略。",
+      "start": 124.94,
+      "end": 135.49
+    },
+    {
+      "speaker": "",
+      "en": "In following episodes I will go through each section of the exam individually and specific strategies for each part.",
+      "zh": "在接下来的集数中，我会逐一讲解考试的每个部分以及每个部分的具体策略。",
+      "start": 136.55,
+      "end": 143.56
+    },
+    {
+      "speaker": "",
+      "en": "On a personal note, I find listening the most difficult skill to improve.",
+      "zh": "就个人而言，我觉得听力是最难提高的技能。",
+      "start": 144.06,
+      "end": 148.15
+    },
+    {
+      "speaker": "",
+      "en": "Being from Australia, I guess we just don't get to hear other languages very often owing to our isolation.",
+      "zh": "来自澳大利亚，我想由于我们的孤立，我们就是不常听到其他语言。",
+      "start": 148.97,
+      "end": 157.04
+    },
+    {
+      "speaker": "",
+      "en": "Whereas English learners are surrounded by English sounds, music and TV shows, whether they're actively studying English or not.",
+      "zh": "而英语学习者被英语声音、音乐和电视节目包围，无论他们是否在主动学习英语。",
+      "start": 157.76,
+      "end": 166.77
+    },
+    {
+      "speaker": "",
+      "en": "And this is probably why most students appear to generally score better in their listening than other parts of the IELTS exam.",
+      "zh": "这大概就是为什么大多数学生在听力中的得分似乎普遍比雅思考试其他部分好。",
+      "start": 167.27,
+      "end": 174.2
+    },
+    {
+      "speaker": "",
+      "en": "However, I also find that it is specific faults rather than general faults that often limit people's scores in the listening exam.",
+      "zh": "然而，我也发现往往是具体的缺点而非一般的缺点限制了人们在听力考试中的分数。",
+      "start": 175.16,
+      "end": 183.57
+    },
+    {
+      "speaker": "",
+      "en": "So for those looking to improve their listening score specifically, this series will be a good exercise for targeted and detailed listening.",
+      "zh": "所以对于那些想特别提高听力分数的人，这个系列将是针对性、详细听力的好练习。",
+      "start": 184.17,
+      "end": 192.78
+    },
+    {
+      "speaker": "",
+      "en": "Find out what it is that you need to work on.",
+      "zh": "找出你需要练习的是什么。",
+      "start": 193.48,
+      "end": 196.03
+    },
+    {
+      "speaker": "",
+      "en": "Some general notes about the listening exam and for this podcast.",
+      "zh": "关于听力考试和这个播客的一些一般说明。",
+      "start": 197.05,
+      "end": 204.07
+    },
+    {
+      "speaker": "",
+      "en": "The order of the exam as I talk about it in this podcast is true for the paper exam, but the computer-based exam may vary, so check with your exam centre to avoid any surprises.",
+      "zh": "考试顺序，正如我在这个播客中所谈的，对纸质考试是正确的，但机考可能会有所不同，所以向你的考试中心确认，以免意外。",
+      "start": 204.09,
+      "end": 219.65
+    },
+    {
+      "speaker": "",
+      "en": "Although I've never had a student come back to me and say that something was a bit of a surprise or a shock to them in terms of the order in the listening.",
+      "zh": "虽然我从未有学生回来告诉我，听力顺序方面有什么让他们有点意外或震惊的。",
+      "start": 220.05,
+      "end": 230.01
+    },
+    {
+      "speaker": "",
+      "en": "So that may be something that is just a little bit of an oddity.",
+      "zh": "所以那可能只是有点奇特的事情。",
+      "start": 230.09,
+      "end": 235.02
+    },
+    {
+      "speaker": "",
+      "en": "The other thing is that the listening part of the exam and the reading part of the exam are fairly similar in structure.",
+      "zh": "另一件事是，考试的听力部分和阅读部分结构相当相似。",
+      "start": 235.66,
+      "end": 245.07
+    },
+    {
+      "speaker": "",
+      "en": "So a lot of the tips in these episodes for the listening are also practical for the reading part of the exam as well.",
+      "zh": "所以这些集数中很多听力技巧对考试的阅读部分也实用。",
+      "start": 245.15,
+      "end": 254.14
+    },
+    {
+      "speaker": "",
+      "en": "And speaking of which, and I've spoken about this in previous episodes, is the spelling.",
+      "zh": "说到这个，我在之前的集数中谈到过，就是拼写。",
+      "start": 254.54,
+      "end": 259.95
+    },
+    {
+      "speaker": "",
+      "en": "Spelling is important.",
+      "zh": "拼写很重要。",
+      "start": 260.07,
+      "end": 261.85
+    },
+    {
+      "speaker": "",
+      "en": "If you recall back to previous episodes where I've spoken about getting writing to help you improve your spelling.",
+      "zh": "如果你回想之前的集数，我谈到过通过写作来帮助你提高拼写。",
+      "start": 262.91,
+      "end": 269.84
+    },
+    {
+      "speaker": "",
+      "en": "This is also an important point because in the listening part of the exam and in all parts of the exam, incorrect spelling will mean that you lose marks.",
+      "zh": "这也是重要的一点，因为在考试的听力部分和所有部分，拼写错误意味着你会丢分。",
+      "start": 269.86,
+      "end": 281.31
+    },
+    {
+      "speaker": "",
+      "en": "Your answer will be marked wrong if the spelling is incorrect.",
+      "zh": "如果拼写不正确，你的答案将被判错。",
+      "start": 281.52,
+      "end": 285.39
+    },
+    {
+      "speaker": "",
+      "en": "The other important point is that you do not lose marks for an incorrect answer in the listening exam, so make sure you provide a response for each question, even if you do not know the answer to the question you're being asked.",
+      "zh": "另一个重要点是，你在听力考试中答错不扣分，所以确保你回答每个问题，即使你不知道所问问题的答案。",
+      "start": 285.77,
+      "end": 303.82
+    },
+    {
+      "speaker": "",
+      "en": "Your listening task for today is how many conversations will you hear in the listening exam?",
+      "zh": "你今天的听力任务是：你在听力考试中会听到多少段对话？",
+      "start": 305.55,
+      "end": 323.18
+    },
+    {
+      "speaker": "",
+      "en": "And speaking of which, in terms of listening tasks, do use these tasks as practice.",
+      "zh": "说到这个，关于听力任务，确实要把这些任务用作练习。",
+      "start": 323.4,
+      "end": 329.39
+    },
+    {
+      "speaker": "",
+      "en": "I do create them in a similar format to the actual exam, as far as the format in the show notes allows.",
+      "zh": "我确实以与实际考试相似的格式创建它们，在节目说明的格式允许范围内。",
+      "start": 329.73,
+      "end": 337.56
+    },
+    {
+      "speaker": "",
+      "en": "So do get involved on social media or on Spotify in the show notes, in the polls, if you can.",
+      "zh": "所以如果你可以，确实要在社交媒体或 Spotify 的节目说明、投票中参与。",
+      "start": 338.18,
+      "end": 343.19
+    },
+    {
+      "speaker": "",
+      "en": "I guarantee you that it will help with your listening.",
+      "zh": "我保证它会对你的听力有帮助。",
+      "start": 343.25,
+      "end": 345.87
+    },
+    {
+      "speaker": "",
+      "en": "Anyway, on with the episode.",
+      "zh": "无论如何，继续这一集。",
+      "start": 346.51,
+      "end": 348.87
+    },
+    {
+      "speaker": "",
+      "en": "The IELTS listening exam is often the first one that you will have if you haven't already done the speaking exam prior to this.",
+      "zh": "雅思听力考试往往是你将参加的第一个考试，如果你之前还没有参加口语考试的话。",
+      "start": 352.43,
+      "end": 361.2
+    },
+    {
+      "speaker": "",
+      "en": "In a paper-based test you will have your question paper and answer sheet.",
+      "zh": "在纸质考试中，你会有试题册和答题卡。",
+      "start": 362.16,
+      "end": 366.93
+    },
+    {
+      "speaker": "",
+      "en": "It is best to write your answers on the question paper first, because at the end of the recording you will have 10 minutes to check and transfer your answers over to the answer sheet.",
+      "zh": "最好先把答案写在试题册上，因为在录音结束时你将有10分钟检查并将答案誊写到答题卡上。",
+      "start": 367.57,
+      "end": 380.4
+    },
+    {
+      "speaker": "",
+      "en": "Only your answer sheet will be marked.",
+      "zh": "只有你的答题卡会被评分。",
+      "start": 380.75,
+      "end": 383.61
+    },
+    {
+      "speaker": "",
+      "en": "Overall you have 40 minutes for this.",
+      "zh": "总的来说，你有40分钟做这件事。",
+      "start": 384.47,
+      "end": 386.74
+    },
+    {
+      "speaker": "",
+      "en": "The recordings last for 30 minutes.",
+      "zh": "录音持续30分钟。",
+      "start": 387.36,
+      "end": 389.84
+    },
+    {
+      "speaker": "",
+      "en": "There are four recordings and at the end of that 30 minutes with the full recordings you will be asked to transfer and check your answers on the answer sheet.",
+      "zh": "有四段录音，在那30分钟完整录音结束时，你将被要求将答案誊写并检查到答题卡上。",
+      "start": 390.44,
+      "end": 400.08
+    },
+    {
+      "speaker": "",
+      "en": "In a computer-based exam you'll only have two minutes to check your answer.",
+      "zh": "在机考中，你只有两分钟检查答案。",
+      "start": 400.84,
+      "end": 405.83
+    },
+    {
+      "speaker": "",
+      "en": "There are 40 questions in all with 40 possible marks, 40 possible points.",
+      "zh": "总共有40道题，40个可能的分数，40个可能的点。",
+      "start": 406.95,
+      "end": 412.64
+    },
+    {
+      "speaker": "",
+      "en": "30 correct answers will give you a band score of 7.",
+      "zh": "答对30道将给你7分的分数段。",
+      "start": 413.88,
+      "end": 418.05
+    },
+    {
+      "speaker": "",
+      "en": "8 will be 35 and 9 will be 40 correct answers.",
+      "zh": "8分将是35道，9分将是答对40道。",
+      "start": 418.13,
+      "end": 424.37
+    },
+    {
+      "speaker": "",
+      "en": "You will have a short amount of time to read the questions before the recording starts, but you'll have to be quick with this.",
+      "zh": "你将在录音开始前有短暂时间阅读题目，但你必须迅速。",
+      "start": 425.07,
+      "end": 432.2
+    },
+    {
+      "speaker": "",
+      "en": "You'll have to invoke your speed reading skills to be able to identify keywords if you have the time.",
+      "zh": "如果你有时间，你必须运用速读技能来识别关键词。",
+      "start": 432.71,
+      "end": 439.59
+    },
+    {
+      "speaker": "",
+      "en": "You can only listen to the recording once; it's not repeated and you can't pause the recording.",
+      "zh": "你只能听一次录音；它不会重复，你也不能暂停录音。",
+      "start": 439.61,
+      "end": 446.34
+    },
+    {
+      "speaker": "",
+      "en": "You will hear many different accents.",
+      "zh": "你将听到许多不同的口音。",
+      "start": 447.2,
+      "end": 449.32
+    },
+    {
+      "speaker": "",
+      "en": "They will generally be of the neutral variety, but you will notice some slight variations from North American accents, British accents, Irish accents, Australian and New Zealand and possibly even Indian accents as well, but they will be more in the neutral field.",
+      "zh": "它们通常是中性的，但你会注意到北美口音、英国口音、爱尔兰口音、澳大利亚和新西兰口音，甚至可能印度口音的一些轻微变化，但它们会更偏向中性。",
+      "start": 449.93,
+      "end": 467.79
+    },
+    {
+      "speaker": "",
+      "en": "So for a lot of people, they won't necessarily notice any difference.",
+      "zh": "所以对很多人来说，他们不一定会注意到任何区别。",
+      "start": 467.89,
+      "end": 471.68
+    },
+    {
+      "speaker": "",
+      "en": "There are 10 different types of questions that you will get in the listening exam.",
+      "zh": "你在听力考试中将遇到的题型有10种不同类型。",
+      "start": 473.04,
+      "end": 479.73
+    },
+    {
+      "speaker": "",
+      "en": "They could be either sentence completion, summary completion, form completion, note completion, multiple choice, short answer questions, table completion, diagram labelling, map or plan completion, or flow chart or diagram completion.",
+      "zh": "它们可能是句子填空、摘要填空、表格填空、笔记填空、选择题、简答题、表格填空、图表标注、地图或平面图填空，或流程图或图表填空。",
+      "start": 480.39,
+      "end": 498.63
+    },
+    {
+      "speaker": "",
+      "en": "It's often the case that some of the sections will more or less naturally align with these different types of sections and question types.",
+      "zh": "通常情况是，一些部分或多或少会自然地与这些不同类型的部分和题型对齐。",
+      "start": 498.65,
+      "end": 512.39
+    },
+    {
+      "speaker": "",
+      "en": "Over the next couple of episodes we'll go through them and have a look at which ones you're likely to get, or more likely to get, in which part of the listening exam.",
+      "zh": "在接下来的几集中，我们会逐一讲解，看看你在听力考试的哪个部分可能或更可能遇到哪些。",
+      "start": 512.88,
+      "end": 525.05
+    },
+    {
+      "speaker": "",
+      "en": "There are four parts of the listening exam, the listening test, and there may be specific instructions within each of these sections, so follow those instructions closely.",
+      "zh": "听力考试、听力测试有四个部分，这些部分中的每一个可能有具体指令，所以仔细遵循那些指令。",
+      "start": 526.13,
+      "end": 539.87
+    },
+    {
+      "speaker": "",
+      "en": "Sections one and two are based on social situations.",
+      "zh": "第一和第二部分基于社交场景。",
+      "start": 541.14,
+      "end": 545.77
+    },
+    {
+      "speaker": "",
+      "en": "So often you will hear either a meeting between two people where they're arranging to go to an event, or maybe a coffee or anything like this, and also in this part of the exam, you're likely to get something involving directions or maybe even a phone call to a business that's asking about a quote or something like this.",
+      "zh": "所以你常常会听到两个人之间的会面，他们安排去参加活动，或者也许喝咖啡之类的，在考试的这一部分，你也很可能会遇到涉及方向的内容，甚至是打给企业的询问报价之类的电话。",
+      "start": 545.85,
+      "end": 572.69
+    },
+    {
+      "speaker": "",
+      "en": "You're quite likely to get numbers and dates and times in this part of the exam.",
+      "zh": "你在考试的这一部分很可能会遇到数字、日期和时间。",
+      "start": 573.03,
+      "end": 579.24
+    },
+    {
+      "speaker": "",
+      "en": "Sections three and four are much more targeted at an academic setting.",
+      "zh": "第三和第四部分更针对学术场景。",
+      "start": 580.62,
+      "end": 586.31
+    },
+    {
+      "speaker": "",
+      "en": "So you're likely to hear an excerpt from what might be something like a lecture or students discussing a particular academic task at university and how they're going to arrange that.",
+      "zh": "所以你很可能会听到类似讲座的摘录，或学生在大学讨论特定的学术任务以及他们将如何安排。",
+      "start": 586.39,
+      "end": 599.93
+    },
+    {
+      "speaker": "",
+      "en": "So sections one and two are generally non-academic stuff, what you might consider real world examples, and sections three and four are much more aligned to what you might hear in a tertiary education setting.",
+      "zh": "所以第一和第二部分通常是非学术的东西，你可能认为是现实世界的例子，第三和第四部分更与你在高等教育场景中可能听到的东西一致。",
+      "start": 600.65,
+      "end": 615.29
+    },
+    {
+      "speaker": "",
+      "en": "In the exam you are going to have your questions in chronological order, so one will follow the other.",
+      "zh": "在考试中，你的题目将按时间顺序排列，所以一个接一个。",
+      "start": 617.04,
+      "end": 624.9
+    },
+    {
+      "speaker": "",
+      "en": "So if you miss a question or you think you miss a question, don't get stuck on that question.",
+      "zh": "所以如果你错过一道题或认为你错过了一道题，不要卡在那道题上。",
+      "start": 625.47,
+      "end": 632.18
+    },
+    {
+      "speaker": "",
+      "en": "Go on to the next one and see if you get an idea of what the answer might be for that question by listening to the other questions.",
+      "zh": "继续下一道，看看你是否通过听其他题目了解那道题的答案可能是什么。",
+      "start": 632.48,
+      "end": 639.38
+    },
+    {
+      "speaker": "",
+      "en": "Don't get ultra focused on one and lose track of where you are in the recording.",
+      "zh": "不要过度专注于一道题而在录音中迷失位置。",
+      "start": 639.8,
+      "end": 645.31
+    },
+    {
+      "speaker": "",
+      "en": "You are likely to hear two conversations in your listening test.",
+      "zh": "你很可能会在听力测试中听到两段对话。",
+      "start": 647.51,
+      "end": 652.54
+    },
+    {
+      "speaker": "",
+      "en": "One in the first two sections and the second in the second two sections.",
+      "zh": "一段在前两个部分，第二段在后两个部分。",
+      "start": 653.11,
+      "end": 659.02
+    },
+    {
+      "speaker": "",
+      "en": "I've mentioned previously on the podcast about how to improve your general listening skills.",
+      "zh": "我之前在播客中提到过如何提高你的一般听力技能。",
+      "start": 666.57,
+      "end": 673.03
+    },
+    {
+      "speaker": "",
+      "en": "And I'll reiterate those again with some more in-depth examples advice on how to improve your specific listening skills.",
+      "zh": "我会再次重申那些，并提供更多深入的例子，关于如何提高你的具体听力技能的建议。",
+      "start": 673.82,
+      "end": 683.92
+    },
+    {
+      "speaker": "",
+      "en": "Obviously you're listening to this podcast, which is a great way of improving your listening skills, and I'm sure that if you are listening to this podcast, you probably listen to other podcasts as well.",
+      "zh": "显然你在听这个播客，这是提高听力技能的好方法，我确信如果你在听这个播客，你可能也听其他播客。",
+      "start": 684.74,
+      "end": 697.68
+    },
+    {
+      "speaker": "",
+      "en": "So that really is the easiest way that you can improve your listening skills.",
+      "zh": "所以这真的是你提高听力技能最容易的方法。",
+      "start": 698.28,
+      "end": 704.15
+    },
+    {
+      "speaker": "",
+      "en": "There are some caveats to that, as I've mentioned before.",
+      "zh": "正如我之前提到的，这有一些注意事项。",
+      "start": 704.74,
+      "end": 710.09
+    },
+    {
+      "speaker": "",
+      "en": "It really is important that you listen to podcasts with a specific topic.",
+      "zh": "听有特定主题的播客真的很重要。",
+      "start": 710.91,
+      "end": 715.96
+    },
+    {
+      "speaker": "",
+      "en": "And in that way, you are getting what we call comprehensible input.",
+      "zh": "以那种方式，你得到我们所说的可理解输入。",
+      "start": 716.53,
+      "end": 721.1
+    },
+    {
+      "speaker": "",
+      "en": "So you know what the topic is about and therefore the vocabulary and the words and the frames to listen to.",
+      "zh": "所以你知道主题是什么，因此知道要听的词汇、单词和框架。",
+      "start": 721.8,
+      "end": 729.05
+    },
+    {
+      "speaker": "",
+      "en": "And that is the case with the IELTS listening exam is that you will know what the topic is about.",
+      "zh": "雅思听力考试的情况也是如此，你将知道主题是什么。",
+      "start": 729.87,
+      "end": 737.48
+    },
+    {
+      "speaker": "",
+      "en": "So it's not just random chatter.",
+      "zh": "所以它不仅仅是随意的闲聊。",
+      "start": 737.52,
+      "end": 740.73
+    },
+    {
+      "speaker": "",
+      "en": "The other thing is to listen to a balance of different types of podcasts, either a conversational podcast, like my other one, and a monologue podcast, such as this one.",
+      "zh": "另一件事是听平衡的不同类型播客，要么是对话式播客，像我的另一个，要么是独白播客，如这一个。",
+      "start": 742.24,
+      "end": 755.58
+    },
+    {
+      "speaker": "",
+      "en": "But it is definitely important that you listen to a wide variety of different podcasts, not just English learning or language learning podcasts, specifically looking at scientific podcasts and other academic podcasts, because one of the challenges for a lot of students is listening to numbers and measurements, which aren't usually in most podcasts and it's not something that a lot of teachers will generally teach in lessons and certainly I know in my lessons numbers aren't terribly common.",
+      "zh": "但听各种不同的播客肯定很重要，不仅仅是英语学习或语言学习播客，特别要看科学播客和其他学术播客，因为许多学生面临的挑战之一是听数字和度量，这通常不在大多数播客中，也不是很多老师通常会在课堂上教的东西，当然我知道在我的课堂上数字不是特别常见。",
+      "start": 755.88,
+      "end": 798.32
+    },
+    {
+      "speaker": "",
+      "en": "So when we get to an exam situation, this is often a challenge, listening to big numbers or even small numbers or distinguishing between different numbers, for example, 15 and 50.",
+      "zh": "所以当我们到考试情境时，这常常是一个挑战，听大数字甚至小数字，或区分不同的数字，例如15和50。",
+      "start": 799.68,
+      "end": 811.96
+    },
+    {
+      "speaker": "",
+      "en": "So different science podcasts are great for that.",
+      "zh": "所以不同的科学播客对此很好。",
+      "start": 812.58,
+      "end": 815.3
+    },
+    {
+      "speaker": "",
+      "en": "So astronomy podcasts, science podcasts, they will generally have a high proportion of numbers in those podcasts, so that's a great way to start; getting a variety of accents, or exposure to different accents, is also really important.",
+      "zh": "所以天文学播客、科学播客，它们通常在那些播客中有高比例的数字，所以那是开始的好方法；接触各种口音，或接触不同的口音，也真的很重要。",
+      "start": 815.38,
+      "end": 831.62
+    },
+    {
+      "speaker": "",
+      "en": "It's one of the philosophies behind my other podcast, the Australians Teach English podcast, and one of my philosophies is to get as many different accents as possible on the show so that any listeners will get exposure to those different accents.",
+      "zh": "这是我另一个播客《Australians Teach English》背后的理念之一，我的理念之一是让节目中有尽可能多的不同口音，以便任何听众都能接触到那些不同的口音。",
+      "start": 832.4,
+      "end": 848.25
+    },
+    {
+      "speaker": "",
+      "en": "So if you're listening to this podcast and my other podcast, then you're getting a whole variety of different accents, and if you are listening to this podcast and the Australians Teach English podcast, then you're probably getting enough overall conversational exposure.",
+      "zh": "所以如果你在听这个播客和我的另一个播客，那么你接触到各种不同的口音，如果你在听这个播客和《Australians Teach English》播客，那么你可能获得了足够的整体对话接触。",
+      "start": 848.35,
+      "end": 865.89
+    },
+    {
+      "speaker": "",
+      "en": "The trick then, is to find some science-related podcasts specifically that are conversational as well.",
+      "zh": "诀窍在于找到一些特别也是对话式的科学相关播客。",
+      "start": 867.36,
+      "end": 875.47
+    },
+    {
+      "speaker": "",
+      "en": "I have some that I listen to, but it's really up to you as to what you listen to and what you want to listen to and what you enjoy listening to.",
+      "zh": "我有一些我听的，但你听什么、想听什么、享受听什么真的取决于你。",
+      "start": 876.53,
+      "end": 885.54
+    },
+    {
+      "speaker": "",
+      "en": "But it's also important to keep in mind that you're not necessarily going to get a topic that you enjoy listening to in your exam.",
+      "zh": "但也要记住，你不一定会在考试中遇到一个你喜欢听的话题。",
+      "start": 886.36,
+      "end": 894.3
+    },
+    {
+      "speaker": "",
+      "en": "You might get something that you really find quite boring, so this can be another challenge for you as well.",
+      "zh": "你可能会遇到一些你真的觉得相当无聊的东西，所以这对你也可能是另一个挑战。",
+      "start": 894.32,
+      "end": 899.93
+    },
+    {
+      "speaker": "",
+      "en": "In terms of some of my favourite podcasts in English that I think might be beneficial for listeners, my favourite overall podcast is one called The History of English, and this is...",
+      "zh": "就我认为可能对听众有益的一些我最喜欢的英语播客而言，我总体最喜欢的播客叫《The History of English》，这是……",
+      "start": 900.57,
+      "end": 912.39
+    },
+    {
+      "speaker": "",
+      "en": "This is fantastic.",
+      "zh": "这太棒了。",
+      "start": 912.71,
+      "end": 913.75
+    },
+    {
+      "speaker": "",
+      "en": "It will help you think about words differently, as well as give you some understanding of why some words are spelt in crazy ways that don't make sense and all the rest.",
+      "zh": "它将帮助你以不同方式思考单词，也让你理解为什么一些单词拼写得疯狂、不合理等等。",
+      "start": 914.3,
+      "end": 926.1
+    },
+    {
+      "speaker": "",
+      "en": "My other favorite one is one called Lingthusiasm.",
+      "zh": "我另一个最喜欢的叫《Lingthusiasm》。",
+      "start": 927.46,
+      "end": 931.02
+    },
+    {
+      "speaker": "",
+      "en": "That is more about linguistics and probably less beneficial for English learners, but it's great for me as a teacher.",
+      "zh": "那更关于语言学，可能对英语学习者益处较少，但对我作为老师来说很棒。",
+      "start": 931.95,
+      "end": 940.92
+    },
+    {
+      "speaker": "",
+      "en": "Another one is called Lexitecture and this is a little bit more of an etymology type podcast, but when it comes to looking at words, what I would call word study, or what in the literature is called word study — actually breaking down parts of words, thinking about them, making connections — this is also a really important part of language acquisition, and especially with vocabulary and meaning and so on.",
+      "zh": "另一个叫《Lexitecture》，这有点更像词源学类型的播客，但当谈到看单词时，我所说的单词研究，或文献中称为单词研究的东西——实际上分解单词的部分、思考它们、建立联系——这也是语言习得真的很重要的一部分，尤其是在词汇和意义等方面。",
+      "start": 941.54,
+      "end": 972.42
+    },
+    {
+      "speaker": "",
+      "en": "And at the same time.",
+      "zh": "同时。",
+      "start": 973.14,
+      "end": 974.04
+    },
+    {
+      "speaker": "",
+      "en": "So if you listen to my podcast, if you listen to Lingthusiasm, if you listen to The History of English podcast, if you listen to Lexitecture, what you're going to be exposed to is Australian neutral accents.",
+      "zh": "所以如果你听我的播客，如果你听《Lingthusiasm》，如果你听《The History of English》播客，如果你听《Lexitecture》，你将接触到的是澳大利亚中性口音。",
+      "start": 974.3,
+      "end": 987.21
+    },
+    {
+      "speaker": "",
+      "en": "I have a neutral accent.",
+      "zh": "我有中性口音。",
+      "start": 987.35,
+      "end": 988.51
+    },
+    {
+      "speaker": "",
+      "en": "One of the hosts of Lingthusiasm has a neutral accent.",
+      "zh": "《Lingthusiasm》的一位主持人有中性口音。",
+      "start": 988.57,
+      "end": 991.15
+    },
+    {
+      "speaker": "",
+      "en": "The History of English podcast with Kevin Stroud.",
+      "zh": "Kevin Stroud 的《The History of English》播客。",
+      "start": 991.77,
+      "end": 994.76
+    },
+    {
+      "speaker": "",
+      "en": "He has what I would consider a fairly neutral American accent.",
+      "zh": "他有我认为相当中性的美国口音。",
+      "start": 994.82,
+      "end": 998.86
+    },
+    {
+      "speaker": "",
+      "en": "And then also there's a Canadian accent as the co-host of Lingthusiasm.",
+      "zh": "然后还有加拿大口音，作为《Lingthusiasm》的联合主持人。",
+      "start": 999.44,
+      "end": 1004.07
+    },
+    {
+      "speaker": "",
+      "en": "In Lexitecture you're going to get a Canadian or a North American accent and also a Scottish accent.",
+      "zh": "在《Lexitecture》中你会听到加拿大或北美口音，还有苏格兰口音。",
+      "start": 1004.11,
+      "end": 1010.58
+    },
+    {
+      "speaker": "",
+      "en": "So that will cover the vast majority of your accent exposure requirements.",
+      "zh": "所以那将涵盖绝大多数你的口音接触需求。",
+      "start": 1010.6,
+      "end": 1015.94
+    },
+    {
+      "speaker": "",
+      "en": "The other thing that students can do is get the transcripts for particular podcasts.",
+      "zh": "学生能做的另一件事是获取特定播客的文字稿。",
+      "start": 1026.42,
+      "end": 1032.35
+    },
+    {
+      "speaker": "",
+      "en": "Whereas if you get subtitles, for example on YouTube or the automatic ones on Spotify, they're not necessarily correct.",
+      "zh": "而如果你获取字幕，例如在 YouTube 上或 Spotify 上的自动字幕，它们不一定正确。",
+      "start": 1041.12,
+      "end": 1048.79
+    },
+    {
+      "speaker": "",
+      "en": "And so this can present a few challenges with your listening accuracy as well, because one of the big challenges with English generally is that it's not a phonetic language, so things aren't necessarily spelled the way that they sound.",
+      "zh": "所以这也会给你的听力准确性带来一些挑战，因为英语的一大挑战总体是它不是语音语言，所以东西不一定按发音拼写。",
+      "start": 1048.91,
+      "end": 1061.99
+    },
+    {
+      "speaker": "",
+      "en": "And on a similar topic, there often is an issue that I find with students that have generally been self-taught at the B2-C1 type level, either being self-taught or taught by a non-native speaker.",
+      "zh": "在类似话题上，我经常发现一个问题，涉及通常自学达到 B2-C1 水平的学生，要么自学，要么由非母语者教授。",
+      "start": 1062.61,
+      "end": 1078.79
+    },
+    {
+      "speaker": "",
+      "en": "I generally am fully supportive of non-native English teachers, but this is certainly one area that I find is a little bit of a detriment, in that often the sound-letter correspondence is not quite there.",
+      "zh": "我通常完全支持非母语英语教师，但这肯定是我发现有点不利的一个方面，因为音形对应常常不到位。",
+      "start": 1079.2,
+      "end": 1095.19
+    },
+    {
+      "speaker": "",
+      "en": "So often when I have a student at a B2 level that is struggling to get to the next level, particularly with their speaking or their listening, I often have to take them back to fundamentals and have a look at the sounds of the alphabet and how many different sounds particular letters can make.",
+      "zh": "所以当我有一个 B2 水平的学生努力达到下一水平，特别是在口语或听力方面，我常常不得不带他们回到基础，看看字母表的发音以及特定字母能发出多少种不同的音。",
+      "start": 1096.01,
+      "end": 1113.01
+    },
+    {
+      "speaker": "",
+      "en": "So if you know that this is a challenge for you, then there really is no harm in going back and actually looking at the very, very low level, the fundamental sounds, and this will also tune your ear to the particular sounds as well.",
+      "zh": "所以如果你知道这对你是一个挑战，那么回去真正看看非常非常低水平的基础发音真的没有坏处，这也会让你的耳朵适应特定的发音。",
+      "start": 1113.95,
+      "end": 1129.73
+    },
+    {
+      "speaker": "",
+      "en": "For example, and also listening to what we call minimal pairs, which is when sounds or words, sorry, are only one sound away from a different word.",
+      "zh": "例如，还要听我们所说的最小对立对，就是声音或单词，抱歉，只差一个音就成为不同的单词。",
+      "start": 1130.54,
+      "end": 1141.84
+    },
+    {
+      "speaker": "",
+      "en": "So, for example, or even a little bit more than that.",
+      "zh": "所以，例如，或甚至比那多一点。",
+      "start": 1141.94,
+      "end": 1145.16
+    },
+    {
+      "speaker": "",
+      "en": "So, for example, a classic example for students is struggling with the word thorough or through.",
+      "zh": "所以，例如，对学生来说一个经典例子是纠结于 thorough 或 through 这个词。",
+      "start": 1145.24,
+      "end": 1151.21
+    },
+    {
+      "speaker": "",
+      "en": "So getting your ear tuned to hearing these small differences is also quite important, and there are lots of youtube videos on this one as well.",
+      "zh": "所以让你的耳朵适应听这些小差异也相当重要，YouTube 上也有很多关于这个的视频。",
+      "start": 1152.36,
+      "end": 1163.27
+    },
+    {
+      "speaker": "",
+      "en": "So knock yourself out, but it is a really important thing to do, and listening to these small differences in sound will also help your speaking as well.",
+      "zh": "所以随心所欲吧，但这真的是重要事情，听这些声音的小差异也会帮助你的口语。",
+      "start": 1163.35,
+      "end": 1172.7
+    },
+    {
+      "speaker": "",
+      "en": "So when you are doing this listening practice, it is a good idea to recreate those sounds as well.",
+      "zh": "所以当你做这种听力练习时，复现那些声音也是个好主意。",
+      "start": 1172.82,
+      "end": 1179.55
+    },
+    {
+      "speaker": "",
+      "en": "The more you listen to, the more you will be able to replicate.",
+      "zh": "你听得越多，你就越能复制。",
+      "start": 1179.69,
+      "end": 1182.72
+    },
+    {
+      "speaker": "",
+      "en": "And so your pronunciation and your speaking accuracy will also improve at the same time.",
+      "zh": "所以你的发音和口语准确性也会同时提高。",
+      "start": 1183.32,
+      "end": 1188.53
+    },
+    {
+      "speaker": "",
+      "en": "Being aware of what we call homophones.",
+      "zh": "意识到我们所说的同音异义词。",
+      "start": 1189.71,
+      "end": 1192.25
+    },
+    {
+      "speaker": "",
+      "en": "These are words that sound the same, but might be written in a different way or have a different meaning.",
+      "zh": "这些是发音相同，但可能以不同方式书写或有不同意义的词。",
+      "start": 1192.53,
+      "end": 1198.26
+    },
+    {
+      "speaker": "",
+      "en": "For example, rose and rows: rose being the flower, row being what you do in a boat.",
+      "zh": "例如，rose 和 rows：rose 是花，row 是你在船上做的事（划船）。",
+      "start": 1198.3,
+      "end": 1204.35
+    },
+    {
+      "speaker": "",
+      "en": "Having good knowledge of these types of words is also really important in the listening part of the exam, because it's a classic way that they will trip you up in the exam.",
+      "zh": "对这类词有很好的了解在考试的听力部分也真的很重要，因为这是他们在考试中难倒你的经典方式。",
+      "start": 1205.02,
+      "end": 1214.79
+    },
+    {
+      "speaker": "",
+      "en": "So get on top of your homophones, and these will also be readily available on youtube as well.",
+      "zh": "所以掌握你的同音异义词，这些在 YouTube 上也很容易找到。",
+      "start": 1214.81,
+      "end": 1222.32
+    },
+    {
+      "speaker": "",
+      "en": "Generally, improving your vocabulary is going to be important in increasing your mark in all areas of the exam, but if you want to do this through reading or through listening, it doesn't really matter.",
+      "zh": "一般来说，提高词汇量对提高你在考试所有领域的分数很重要，但如果你想通过阅读或听力来做，这并不真的重要。",
+      "start": 1223.62,
+      "end": 1238.98
+    },
+    {
+      "speaker": "",
+      "en": "But if you want to, in particular, improve your listening mark, then I would also recommend exploring things like audiobooks and music.",
+      "zh": "但如果你特别想提高听力分数，那么我也会建议探索有声书和音乐之类的东西。",
+      "start": 1239.18,
+      "end": 1249.05
+    },
+    {
+      "speaker": "",
+      "en": "Although for an exam, I'm not as big a fan of listening to music compared to say, general English.",
+      "zh": "虽然对于考试，与一般英语相比，我不太喜欢听音乐。",
+      "start": 1249.23,
+      "end": 1256.42
+    },
+    {
+      "speaker": "",
+      "en": "Improving your general level, I would say using audio books and these sorts of things are probably actually a better way of going about it.",
+      "zh": "提高你的一般水平，我会说使用有声书和这类东西可能实际上是更好的方法。",
+      "start": 1256.46,
+      "end": 1264.37
+    },
+    {
+      "speaker": "",
+      "en": "At the end of the day, a big part of your general English improvement, your general language acquisition and improvement, is simply a matter of volume and exposure.",
+      "zh": "归根结底，你一般英语提高、一般语言习得和提高的一大部分，仅仅是量和接触的问题。",
+      "start": 1265.32,
+      "end": 1276.69
+    },
+    {
+      "speaker": "",
+      "en": "So the more you can listen to, the more that you can read, the more that you can speak, the more that you can write, the better off you are going to be.",
+      "zh": "所以你听得越多、读得越多、说得越多、写得越多，你就会越好。",
+      "start": 1276.94,
+      "end": 1283.42
+    },
+    {
+      "speaker": "",
+      "en": "So any opportunity that you get to listen to something in English, then do it, whether that's in the shower, whether that's when you're getting ready for bed or when you're cooking or when you're in the car, when you're travelling in the train, it doesn't matter.",
+      "zh": "所以任何你有机会听英语东西的时候，就去做，无论是在淋浴时、准备睡觉时、做饭时、在车里时、乘火车旅行时，都没关系。",
+      "start": 1283.46,
+      "end": 1301.03
+    },
+    {
+      "speaker": "",
+      "en": "Just use any opportunity that you can to get exposure to the language.",
+      "zh": "只要利用你能得到的任何机会接触语言。",
+      "start": 1301.09,
+      "end": 1305.74
+    },
+    {
+      "speaker": "",
+      "en": "When it comes to lessons specifically for listening, they are quite difficult to make.",
+      "zh": "当谈到专门针对听力的课程时，它们相当难制作。",
+      "start": 1316.39,
+      "end": 1323.14
+    },
+    {
+      "speaker": "",
+      "en": "They are much more time consuming than any other type of lesson.",
+      "zh": "它们比任何其他类型的课程都更耗时。",
+      "start": 1323.16,
+      "end": 1328.37
+    },
+    {
+      "speaker": "",
+      "en": "So you will find a lot of English teachers generally don't do a lot of listening lessons unless they are in a group class, unless they are straight from a textbook, for example.",
+      "zh": "所以你会发现很多英语老师通常不做很多听力课，除非是在团体课中，除非它们直接来自教科书，例如。",
+      "start": 1328.41,
+      "end": 1340.47
+    },
+    {
+      "speaker": "",
+      "en": "So this can be a bit of a challenge for students.",
+      "zh": "所以这对学生可能有点挑战。",
+      "start": 1341.25,
+      "end": 1343.7
+    },
+    {
+      "speaker": "",
+      "en": "So if you do know your listening is weak, then make sure you actually let your teacher know that this is what you want to work on and that this is something that is really important to you, and press the point, because otherwise a lot of teachers just won't create the lessons for you.",
+      "zh": "所以如果你确实知道你的听力弱，那么确保你实际上让你的老师知道这是你想练习的，这是对你真的重要的事情，并坚持这一点，因为否则很多老师就是不会为你创建课程。",
+      "start": 1343.78,
+      "end": 1362.76
+    },
+    {
+      "speaker": "",
+      "en": "The other challenge with doing listening practice having listening lessons for the exam is that the way that we often teach listening skills in a lesson setting or in a class setting is quite different to the exam setting.",
+      "zh": "做听力练习、上考试听力课的另一个挑战是，我们在课程环境或课堂环境中教授听力技能的方式与考试环境相当不同。",
+      "start": 1363.8,
+      "end": 1382.16
+    },
+    {
+      "speaker": "",
+      "en": "So often we will get students to listen to gist, get the idea of the concept, scaffold in front of the listening activity with particular vocabulary and then listen for detail.",
+      "zh": "所以我们常常让学生听大意、理解概念、在听力活动前用特定词汇搭建支架，然后听细节。",
+      "start": 1382.26,
+      "end": 1398.95
+    },
+    {
+      "speaker": "",
+      "en": "After we've done this — in the exam, you don't get a chance to do this.",
+      "zh": "在我们做完这个之后——在考试中，你没有机会做这个。",
+      "start": 1399.07,
+      "end": 1403.6
+    },
+    {
+      "speaker": "",
+      "en": "You listen to it once.",
+      "zh": "你听一次。",
+      "start": 1403.64,
+      "end": 1405.08
+    },
+    {
+      "speaker": "",
+      "en": "So this is a big challenge so often.",
+      "zh": "所以这常常是一个大挑战。",
+      "start": 1406.64,
+      "end": 1410.65
+    },
+    {
+      "speaker": "",
+      "en": "Often, what is recommended is doing a lot of dummy tests.",
+      "zh": "通常，推荐的是做很多模拟测试。",
+      "start": 1411.89,
+      "end": 1415.39
+    },
+    {
+      "speaker": "",
+      "en": "This can get you familiar with what is actually required in the exam rather than listening for other particular purposes.",
+      "zh": "这可以让你熟悉考试中实际要求的东西，而不是为其他特定目的听。",
+      "start": 1416.33,
+      "end": 1426.15
+    },
+    {
+      "speaker": "",
+      "en": "So this is one thing that you can definitely do on your own.",
+      "zh": "所以这是你肯定可以自己做的一件事。",
+      "start": 1426.59,
+      "end": 1430.41
+    },
+    {
+      "speaker": "",
+      "en": "There are quite a few good places out there for the listening part of the exam.",
+      "zh": "外面有不少适合考试听力部分的好地方。",
+      "start": 1431.01,
+      "end": 1436.64
+    },
+    {
+      "speaker": "",
+      "en": "You can discover them yourself and see which one works for you.",
+      "zh": "你可以自己发现它们，看看哪个适合你。",
+      "start": 1436.68,
+      "end": 1440.13
+    },
+    {
+      "speaker": "",
+      "en": "But I think getting that side of things down pat in terms of being comfortable with it is important and you can work on the vocabulary and your other listening skills, your targeted listening skills, away from that as a separate thing and in that way you're getting the vocabulary, you're getting the listening to detail, all of these sorts of things before you go into the exam, but you're also trained with your ear for what is going to happen in the exam.",
+      "zh": "但我认为熟练掌握那方面、对其感到舒适很重要，你可以把词汇和其他听力技能、针对性听力技能作为单独的事情来练习，以那种方式你在进入考试前获得词汇、获得听细节、所有这类东西，但你的耳朵也为考试中将发生的事情受到了训练。",
+      "start": 1440.17,
+      "end": 1473.26
+    },
+    {
+      "speaker": "",
+      "en": "I think that's basically it from me here for this particular episode of the IELTS Listening.",
+      "zh": "我想这基本上就是我在这里关于雅思听力这一集要说的全部了。",
+      "start": 1478.1,
+      "end": 1494.16
+    },
+    {
+      "speaker": "",
+      "en": "In the next couple of episodes we're going to be going through the individual parts of the listening exam.",
+      "zh": "在接下来的几集中，我们将逐一讲解听力考试的各个部分。",
+      "start": 1495.12,
+      "end": 1500.71
+    },
+    {
+      "speaker": "",
+      "en": "And then, in the future, what we will do is we will have an individual episode for each particular question type.",
+      "zh": "然后，在未来，我们将为每个特定题型做单独一集。",
+      "start": 1501.3,
+      "end": 1508.91
+    },
+    {
+      "speaker": "",
+      "en": "A reminder that your listening question for this episode is how many conversations are you going to hear in your listening exam?",
+      "zh": "提醒一下，你本集的听力问题是：你在听力考试中将听到多少段对话？",
+      "start": 1529.65,
+      "end": 1538.46
+    },
+    {
+      "speaker": "",
+      "en": "But from me, Glenn Spearing at IELTS in the Sun, it's me saying goodbye.",
+      "zh": "但我是《IELTS in the Sun》的 Glenn Spearing，我说再见。",
+      "start": 1539.3,
+      "end": 1551.52
+    }
+  ]
+}

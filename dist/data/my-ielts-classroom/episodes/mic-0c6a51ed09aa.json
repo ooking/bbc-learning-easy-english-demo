@@ -1,0 +1,6019 @@
+{
+  "id": "mic-0c6a51ed09aa",
+  "pid": "0c6a51ed09aa236e84efebb945362b7c",
+  "title": "Let's do a Cambridge IELTS 18 Reading Test!",
+  "date": "2023-08-22",
+  "status": "ready",
+  "audioUrl": "https://www.buzzsprout.com/1022455/episodes/13446139-let-s-do-a-cambridge-ielts-18-reading-test.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/1d7ea546-3914-45c9-8eff-18f1e8d9ece8.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 3144,
+  "vocab": [
+    {
+      "term": "preview a text",
+      "definition": "to look at the title, subheading and questions before reading in detail",
+      "zh": "预习/预览文章"
+    },
+    {
+      "term": "gap fill",
+      "definition": "a question type where you complete missing words in a summary",
+      "zh": "填空题"
+    },
+    {
+      "term": "scan word",
+      "definition": "a distinctive word, name or number you look for quickly in a passage",
+      "zh": "扫描词；定位词"
+    },
+    {
+      "term": "not given",
+      "definition": "the information is neither confirmed nor contradicted in the text",
+      "zh": "未提及（判断题选项）"
+    },
+    {
+      "term": "summary completion",
+      "definition": "completing a summary of a passage with words from the text",
+      "zh": "摘要填空"
+    },
+    {
+      "term": "reduced relative clause",
+      "definition": "a relative clause shortened by omitting the relative pronoun and verb, e.g. 'a rule still followed'",
+      "zh": "省略关系从句"
+    },
+    {
+      "term": "distractor",
+      "definition": "a wrong answer option designed to look plausible",
+      "zh": "干扰项"
+    },
+    {
+      "term": "compact city",
+      "definition": "a city built densely, upwards rather than outwards",
+      "zh": "紧凑型城市"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Welcome to My IELTS Classroom, the podcast where two English experts talk all things IELTS.",
+      "zh": "欢迎来到《我的雅思课堂》，一档由两位英语专家畅谈雅思方方面面的播客。",
+      "start": 3.76,
+      "end": 9.97
+    },
+    {
+      "speaker": "",
+      "en": "I'm Shelley Cornick.",
+      "zh": "我是 Shelley Cornick。",
+      "start": 10.46,
+      "end": 11.24
+    },
+    {
+      "speaker": "",
+      "en": "And I'm Nick Long.",
+      "zh": "我是 Nick Long。",
+      "start": 11.46,
+      "end": 12.94
+    },
+    {
+      "speaker": "",
+      "en": "And today we are analysing a part three reading from the new IELTS Cambridge 18.",
+      "zh": "今天我们要分析新的《剑桥雅思18》中的一篇第三部分阅读。",
+      "start": 12.96,
+      "end": 19.8
+    },
+    {
+      "speaker": "",
+      "en": "How can you preview a text before you start reading to help you tackle the questions?",
+      "zh": "开始阅读前，你如何预习一篇文章，以帮助你应对题目？",
+      "start": 20.6,
+      "end": 25.77
+    },
+    {
+      "speaker": "",
+      "en": "What should you expect to tackle in a part three reading?",
+      "zh": "在第三部分阅读中，你应该预期应对什么？",
+      "start": 26.33,
+      "end": 29.32
+    },
+    {
+      "speaker": "",
+      "en": "And why did I select passage three from test two, An Ideal City for today's podcast?",
+      "zh": "我为什么选择了第二套测试的第三篇文章《理想之城》作为今天播客的内容？",
+      "start": 29.82,
+      "end": 37.82
+    },
+    {
+      "speaker": "",
+      "en": "Hello Nick.",
+      "zh": "你好，Nick。",
+      "start": 37.82,
+      "end": 40.56
+    },
+    {
+      "speaker": "",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 40.66,
+      "end": 41.14
+    },
+    {
+      "speaker": "",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 41.16,
+      "end": 42.38
+    },
+    {
+      "speaker": "",
+      "en": "Not so bad, just been on a little brief holiday to Estonia this weekend which was very nice.",
+      "zh": "还不错，这个周末刚去爱沙尼亚短暂度假了一下，非常愉快。",
+      "start": 42.4,
+      "end": 48.06
+    },
+    {
+      "speaker": "",
+      "en": "Hopping borders, lovely.",
+      "zh": "跨越边境，真好。",
+      "start": 48.76,
+      "end": 50.58
+    },
+    {
+      "speaker": "",
+      "en": "What was the best part of your trip?",
+      "zh": "你旅途中最棒的部分是什么？",
+      "start": 50.64,
+      "end": 52.89
+    },
+    {
+      "speaker": "",
+      "en": "Probably the food.",
+      "zh": "大概是食物。",
+      "start": 53.07,
+      "end": 55.31
+    },
+    {
+      "speaker": "",
+      "en": "We went to a German restaurant, which was really, really nice.",
+      "zh": "我们去了一家德国餐厅，真的非常非常好。",
+      "start": 55.4,
+      "end": 57.96
+    },
+    {
+      "speaker": "",
+      "en": "And I had a steak for the first time in about four years in a restaurant, and it was absolutely delicious.",
+      "zh": "我大概四年来第一次在餐厅吃了牛排，绝对美味。",
+      "start": 57.98,
+      "end": 62.77
+    },
+    {
+      "speaker": "",
+      "en": "Was it?",
+      "zh": "是吗？",
+      "start": 63.4,
+      "end": 63.78
+    },
+    {
+      "speaker": "",
+      "en": "It was, yes.",
+      "zh": "是的，确实。",
+      "start": 63.92,
+      "end": 65.02
+    },
+    {
+      "speaker": "",
+      "en": "I don't think I've ever been to a German restaurant actually.",
+      "zh": "说实话，我想我从没去过德国餐厅。",
+      "start": 65.5,
+      "end": 67.91
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it was a nice little place called Edelweiss.",
+      "zh": "是的，那是个叫 Edelweiss 的小地方，很不错。",
+      "start": 68.21,
+      "end": 86.91
+    },
+    {
+      "speaker": "",
+      "en": "I have been COVID struck.",
+      "zh": "我被新冠击倒了。",
+      "start": 86.91,
+      "end": 89.39
+    },
+    {
+      "speaker": "",
+      "en": "I don't really know what happened, Nick.",
+      "zh": "我真的不知道发生了什么，Nick。",
+      "start": 90.77,
+      "end": 92.07
+    },
+    {
+      "speaker": "",
+      "en": "I mean, people talk about long COVID.",
+      "zh": "我是说，人们谈论长新冠。",
+      "start": 92.09,
+      "end": 93.91
+    },
+    {
+      "speaker": "",
+      "en": "I really hope that I haven't got long COVID.",
+      "zh": "我真的希望我没有得长新冠。",
+      "start": 94.55,
+      "end": 96.39
+    },
+    {
+      "speaker": "",
+      "en": "What I definitely had was middle-term COVID, which was just, I think, extreme tiredness.",
+      "zh": "我肯定得的是中期新冠，就是，我想，极度疲倦。",
+      "start": 96.42,
+      "end": 102.46
+    },
+    {
+      "speaker": "",
+      "en": "So I took a little bit of time off.",
+      "zh": "所以我休息了一段时间。",
+      "start": 102.84,
+      "end": 104.2
+    },
+    {
+      "speaker": "",
+      "en": "I sat on the sofa.",
+      "zh": "我坐在沙发上。",
+      "start": 104.36,
+      "end": 105.25
+    },
+    {
+      "speaker": "",
+      "en": "I watched a lot of the Women's World Cup football.",
+      "zh": "我看了很多女足世界杯足球赛。",
+      "start": 105.31,
+      "end": 107.41
+    },
+    {
+      "speaker": "",
+      "en": "Well done, Lionesses.",
+      "zh": "干得好，雌狮队。",
+      "start": 108.25,
+      "end": 109.43
+    },
+    {
+      "speaker": "",
+      "en": "Not quite World Cup champions.",
+      "zh": "差一点就是世界杯冠军了。",
+      "start": 109.51,
+      "end": 111.39
+    },
+    {
+      "speaker": "",
+      "en": "Yeah. but pretty good still.",
+      "zh": "是的，但还是相当不错。",
+      "start": 111.71,
+      "end": 114.32
+    },
+    {
+      "speaker": "",
+      "en": "What else I do?",
+      "zh": "我还做了什么？",
+      "start": 115.58,
+      "end": 116.04
+    },
+    {
+      "speaker": "",
+      "en": "I've took a lot of vitamins, taken a lot of vitamins and I'm feeling a bit better now.",
+      "zh": "我吃了，我吃了很多维生素，现在感觉好一点了。",
+      "start": 116.06,
+      "end": 119.75
+    },
+    {
+      "speaker": "",
+      "en": "Not a hundred percent Nick, still need to be careful, but yeah, but good.",
+      "zh": "还没百分百恢复，Nick，还需要小心，但对，很好。",
+      "start": 121.2,
+      "end": 125.01
+    },
+    {
+      "speaker": "",
+      "en": "So sorry if you were looking for us over the last couple of weeks.",
+      "zh": "所以抱歉，如果过去几周你一直在找我们。",
+      "start": 125.29,
+      "end": 127.98
+    },
+    {
+      "speaker": "",
+      "en": "That is what happened.",
+      "zh": "那就是发生的事情。",
+      "start": 128.08,
+      "end": 129.02
+    },
+    {
+      "speaker": "",
+      "en": "But we are back today.",
+      "zh": "但我们今天回来了。",
+      "start": 129.08,
+      "end": 130.4
+    },
+    {
+      "speaker": "",
+      "en": "And what I thought we'd do today Nick, is oh well, first of all, I'm going to put out a call for help.",
+      "zh": "我想到今天我们要做的，Nick，是，哦，首先，我要发出一个求助呼吁。",
+      "start": 130.42,
+      "end": 135.99
+    },
+    {
+      "speaker": "",
+      "en": "I am looking for the new Cambridge IELTS 18 general training.",
+      "zh": "我在寻找新的《剑桥雅思18》培训类。",
+      "start": 136.91,
+      "end": 142.77
+    },
+    {
+      "speaker": "",
+      "en": "Thank you very much.",
+      "zh": "非常感谢。",
+      "start": 142.77,
+      "end": 162.55
+    },
+    {
+      "speaker": "",
+      "en": "So in the absence of the general training books, I thought we could look at their essays.",
+      "zh": "所以在没有培训类书籍的情况下，我想我们可以看看他们的论文。",
+      "start": 162.55,
+      "end": 166.81
+    },
+    {
+      "speaker": "",
+      "en": "I thought what we'd do instead was we'd have a look at one of the reading tests.",
+      "zh": "我想我们不如看看其中一套阅读测试。",
+      "start": 167.97,
+      "end": 172.29
+    },
+    {
+      "speaker": "",
+      "en": "Because we did the listening a couple of weeks ago, didn't we?",
+      "zh": "因为我们几周前做过听力，对吧？",
+      "start": 172.31,
+      "end": 174.32
+    },
+    {
+      "speaker": "",
+      "en": "We did.",
+      "zh": "我们做过。",
+      "start": 174.4,
+      "end": 174.62
+    },
+    {
+      "speaker": "",
+      "en": "So I spent this morning having a look through all of the reading tests in the book.",
+      "zh": "所以我今早花时间翻看了书中所有的阅读测试。",
+      "start": 175.98,
+      "end": 182.29
+    },
+    {
+      "speaker": "",
+      "en": "And I've got to be honest, Nick.",
+      "zh": "我得诚实地说，Nick。",
+      "start": 182.37,
+      "end": 183.52
+    },
+    {
+      "speaker": "",
+      "en": "There was nothing particularly new as I was looking through it, right?",
+      "zh": "我翻看时，没有什么特别新的东西，对吧？",
+      "start": 184.49,
+      "end": 188.7
+    },
+    {
+      "speaker": "",
+      "en": "You know, I'm going from passage to passage, everything looking very normal.",
+      "zh": "你知道，我一篇接一篇地看，一切看起来都很正常。",
+      "start": 188.72,
+      "end": 192.47
+    },
+    {
+      "speaker": "",
+      "en": "There are still lots of multiple choice questions that focus on what the writer is doing.",
+      "zh": "仍然有很多关注作者在做什么的多项选择题。",
+      "start": 192.53,
+      "end": 198.74
+    },
+    {
+      "speaker": "",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 198.84,
+      "end": 199.45
+    },
+    {
+      "speaker": "",
+      "en": "Or what the function is, which is what we looked at.",
+      "zh": "或者功能是什么，这就是我们看过的。",
+      "start": 199.45,
+      "end": 201.89
+    },
+    {
+      "speaker": "",
+      "en": "When was that?",
+      "zh": "那是什么时候？",
+      "start": 201.99,
+      "end": 202.51
+    },
+    {
+      "speaker": "",
+      "en": "Six or seven months ago?",
+      "zh": "六七个月前？",
+      "start": 202.61,
+      "end": 203.81
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, quite a while ago.",
+      "zh": "是的，挺久以前了。",
+      "start": 203.87,
+      "end": 205.25
+    },
+    {
+      "speaker": "",
+      "en": "We went into quite a bit of detail, didn't we, about that?",
+      "zh": "我们对此讲得相当详细，对吧？",
+      "start": 205.27,
+      "end": 207.56
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I think in the, And if anyone sort of listened to that and wants some good practice, I think I would recommend there's a reading passage.",
+      "zh": "是的，我觉得在——如果有人听过那个，想要一些好的练习，我想我会推荐有一篇阅读文章。",
+      "start": 208.16,
+      "end": 216.51
+    },
+    {
+      "speaker": "",
+      "en": "I can't remember which test, but I think it's passage two or three.",
+      "zh": "我记不清是哪套测试，但我觉得是第二篇或第三篇。",
+      "start": 216.69,
+      "end": 220.06
+    },
+    {
+      "speaker": "",
+      "en": "It's about artificial intelligence.",
+      "zh": "是关于人工智能的。",
+      "start": 220.1,
+      "end": 222.08
+    },
+    {
+      "speaker": "",
+      "en": "There's a, there's one passage that's got seven or eight of those questions.",
+      "zh": "有一篇文章有七八道那种题。",
+      "start": 222.12,
+      "end": 227.13
+    },
+    {
+      "speaker": "",
+      "en": "So it's a really cracking practice of trying to understand what the writer is doing.",
+      "zh": "所以那是练习理解作者在做什么的绝佳材料。",
+      "start": 227.17,
+      "end": 231.62
+    },
+    {
+      "speaker": "",
+      "en": "But there are loads and loads of true, false, not given questions, information match, um.",
+      "zh": "但有大量判断题、信息匹配题，嗯。",
+      "start": 232.1,
+      "end": 237.75
+    },
+    {
+      "speaker": "",
+      "en": "There was also a headings match question.",
+      "zh": "还有一道标题匹配题。",
+      "start": 239.15,
+      "end": 241.8
+    },
+    {
+      "speaker": "",
+      "en": "Only one though, so not a massive amount for the whole book.",
+      "zh": "不过只有一道，所以整本书里数量不多。",
+      "start": 241.82,
+      "end": 245.59
+    },
+    {
+      "speaker": "",
+      "en": "Only one in the whole book?",
+      "zh": "整本书里只有一道？",
+      "start": 245.88,
+      "end": 247.04
+    },
+    {
+      "speaker": "",
+      "en": "In the whole book.",
+      "zh": "整本书里。",
+      "start": 247.4,
+      "end": 248.49
+    },
+    {
+      "speaker": "",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 248.5,
+      "end": 248.95
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 248.97,
+      "end": 250.07
+    },
+    {
+      "speaker": "",
+      "en": "But as I was flicking through and it's kind of interesting because I usually just focus on one exam and then another exam",
+      "zh": "但当我翻看时，这有点有意思，因为我通常只关注一套考试，然后再看另一套。",
+      "start": 250.1,
+      "end": 255.29
+    },
+    {
+      "speaker": "",
+      "en": "So today was kind of cool because I was just looking at all, you know, four exams.",
+      "zh": "所以今天有点酷，因为我看了全部，你知道，四套考试。",
+      "start": 255.34,
+      "end": 259.12
+    },
+    {
+      "speaker": "",
+      "en": "So that's 12 passages.",
+      "zh": "所以那是12篇文章。",
+      "start": 259.14,
+      "end": 260.33
+    },
+    {
+      "speaker": "",
+      "en": "What I did sort of notice was that there were a lot of gap fill passages, questions or what I would call cloze, so you know where we've been given a summary of the text and we need to complete the summary now.",
+      "zh": "我确实注意到有很多填空题，或者我称之为完形填空的题，就是我们被给一篇文本的摘要，需要完成摘要。",
+      "start": 260.93,
+      "end": 273.67
+    },
+    {
+      "speaker": "",
+      "en": "As we know, there are two types of gap fills.",
+      "zh": "正如我们所知，填空有两种类型。",
+      "start": 273.95,
+      "end": 277.2
+    },
+    {
+      "speaker": "",
+      "en": "There are ones where we are given a box and there are words in the box which we then fit into the space.",
+      "zh": "一种是我们被给一个框，框里有词，然后我们把词填入空缺。",
+      "start": 277.22,
+      "end": 282.93
+    },
+    {
+      "speaker": "",
+      "en": "And then there are the other type where we're given a box, that's got the summary and With spaces, and our job is to go into the paragraph to find the missing words.",
+      "zh": "另一种是我们被给一个框，里面有摘要和空缺，我们的工作是到段落中去找缺失的词。",
+      "start": 283.43,
+      "end": 291.77
+    },
+    {
+      "speaker": "",
+      "en": "There were lots of these, to you know, to the point where in one exam there were sometimes two, and I think in one exam there might even be three.",
+      "zh": "这种题很多，多到在一套考试中有时有两道，我觉得在一套考试中甚至可能有三道。",
+      "start": 293.26,
+      "end": 300.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I think I saw that as well, actually.",
+      "zh": "是的，我觉得我也看到了，其实。",
+      "start": 301.01,
+      "end": 302.67
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 302.69,
+      "end": 303.13
+    },
+    {
+      "speaker": "",
+      "en": "Now that you say that.",
+      "zh": "现在你这么一说。",
+      "start": 303.15,
+      "end": 304.64
+    },
+    {
+      "speaker": "",
+      "en": "Really?",
+      "zh": "真的吗？",
+      "start": 304.66,
+      "end": 304.79
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, I've always loved these types of questions, right?",
+      "zh": "所以，你知道，我一直很喜欢这类题，对吧？",
+      "start": 304.79,
+      "end": 308.34
+    },
+    {
+      "speaker": "",
+      "en": "Because they're kind of quick and easy, usually.",
+      "zh": "因为它们通常又快又容易。",
+      "start": 308.38,
+      "end": 310.19
+    },
+    {
+      "speaker": "",
+      "en": "What I did notice was and I think I don't know if you can remember this Nick, but I reckon it was over a year ago we did a full reading passage about a chess player.",
+      "zh": "我确实注意到的是，我觉得——我不知道你是否记得，Nick，但我觉得一年多前我们做过一整篇关于一位棋手的阅读文章。",
+      "start": 310.21,
+      "end": 320.83
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I remember.",
+      "zh": "是的，我记得。",
+      "start": 321.09,
+      "end": 321.91
+    },
+    {
+      "speaker": "",
+      "en": "Do you remember?",
+      "zh": "你记得吗？",
+      "start": 322.24,
+      "end": 322.68
+    },
+    {
+      "speaker": "",
+      "en": "I can't remember what his name was.",
+      "zh": "我记不清他的名字了。",
+      "start": 322.7,
+      "end": 323.79
+    },
+    {
+      "speaker": "",
+      "en": "Timor or something.",
+      "zh": "Timor 之类的。",
+      "start": 323.83,
+      "end": 324.97
+    },
+    {
+      "speaker": "",
+      "en": "Anyway, when we did that one together, we noticed that with the gap fill where you've got a box...",
+      "zh": "总之，当我们一起做那篇时，我们注意到那种带框的填空……",
+      "start": 325.68,
+      "end": 333.48
+    },
+    {
+      "speaker": "",
+      "en": "Quite often the words in the box, they weren't direct synonyms of words in the passage.",
+      "zh": "框里的词往往不是文章中词的直接同义词。",
+      "start": 334.06,
+      "end": 338.68
+    },
+    {
+      "speaker": "",
+      "en": "They were kind of summaries of one or two sentences of what we'd read.",
+      "zh": "它们有点像我们所读的一两句话的总结。",
+      "start": 339.4,
+      "end": 343.57
+    },
+    {
+      "speaker": "",
+      "en": "Do you remember?",
+      "zh": "你记得吗？",
+      "start": 343.59,
+      "end": 344.57
+    },
+    {
+      "speaker": "",
+      "en": "I do remember.",
+      "zh": "我记得。",
+      "start": 344.59,
+      "end": 345.13
+    },
+    {
+      "speaker": "",
+      "en": "So it wasn't so much sort of like finding the word.",
+      "zh": "所以它不那么像找词。",
+      "start": 345.15,
+      "end": 347.91
+    },
+    {
+      "speaker": "",
+      "en": "It was understanding, summarizing, and then finding the summarizing word.",
+      "zh": "它是理解、总结，然后找到总结性的词。",
+      "start": 347.95,
+      "end": 353.04
+    },
+    {
+      "speaker": "",
+      "en": "There's a lot of those again.",
+      "zh": "这本书里又有很多这种题。",
+      "start": 353.06,
+      "end": 355.07
+    },
+    {
+      "speaker": "",
+      "en": "In this book.",
+      "zh": "在这本书里。",
+      "start": 355.07,
+      "end": 355.77
+    },
+    {
+      "speaker": "",
+      "en": "So they were kind of new in the last book but they're obviously something which I was like.",
+      "zh": "所以它们在上一本书里有点新，但显然是某种我当时就觉得……",
+      "start": 355.81,
+      "end": 360.5
+    },
+    {
+      "speaker": "",
+      "en": "So that's something you know you need to be careful of.",
+      "zh": "所以这是你知道需要小心的东西。",
+      "start": 360.52,
+      "end": 362.56
+    },
+    {
+      "speaker": "",
+      "en": "But what struck me Nick, was the length of some of the summaries.",
+      "zh": "但让我印象深刻的是，Nick，一些摘要的长度。",
+      "start": 363.26,
+      "end": 371.32
+    },
+    {
+      "speaker": "",
+      "en": "In particular, the summaries that just had missing words that we had to find from the text.",
+      "zh": "特别是那些只是有缺失词、需要我们从文本中找的摘要。",
+      "start": 372.0,
+      "end": 378.13
+    },
+    {
+      "speaker": "",
+      "en": "Now, I guess having a couple of these questions in an exam is not unusual, because they do tend to be I don't know sort of like four or five line summaries sometimes, don't they?",
+      "zh": "现在，我想一套考试中有几道这种题并不罕见，因为它们往往是，我不知道，有时是四五行长的摘要，对吧？",
+      "start": 378.67,
+      "end": 391.29
+    },
+    {
+      "speaker": "",
+      "en": "With maybe two or three questions or three or four questions.",
+      "zh": "有两三道题或三四道题。",
+      "start": 391.77,
+      "end": 396.88
+    },
+    {
+      "speaker": "",
+      "en": "Just, we've got, I think, two episodes about how to complete gap fill questions.",
+      "zh": "我们有，我想，两期节目讲如何完成填空题。",
+      "start": 397.54,
+      "end": 402.56
+    },
+    {
+      "speaker": "",
+      "en": "But as a really quick summary...",
+      "zh": "但作为一个非常简短的总结……",
+      "start": 402.69,
+      "end": 406.47
+    },
+    {
+      "speaker": "",
+      "en": "For our students.",
+      "zh": "给我们的学生。",
+      "start": 407.44,
+      "end": 408.87
+    },
+    {
+      "speaker": "",
+      "en": "When you've got a summary that you need to complete, that is only a few lines long.",
+      "zh": "当你有一个需要完成的摘要，它只有几行长时。",
+      "start": 410.03,
+      "end": 415.46
+    },
+    {
+      "speaker": "",
+      "en": "So it's a single paragraph summary.",
+      "zh": "所以它是单段摘要。",
+      "start": 415.5,
+      "end": 418.28
+    },
+    {
+      "speaker": "",
+      "en": "Why would those questions typically be quick and easy to answer?",
+      "zh": "为什么那些题通常又快又容易回答？",
+      "start": 419.85,
+      "end": 428.12
+    },
+    {
+      "speaker": "",
+      "en": "Because usually, if there's only one paragraph in the summary, you only need to read one paragraph in the text to find all of the answers.",
+      "zh": "因为通常，如果摘要只有一个段落，你只需要在文本中读一个段落就能找到所有答案。",
+      "start": 428.27,
+      "end": 435.41
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 435.81,
+      "end": 436.41
+    },
+    {
+      "speaker": "",
+      "en": "So I like to think of those single paragraph summaries as a little bit like pots of gold, where you can find lots and lots of points in one paragraph.",
+      "zh": "所以我喜欢把那些单段摘要看作有点像金罐，你可以在一个段落中找到很多很多分数。",
+      "start": 436.45,
+      "end": 447.49
+    },
+    {
+      "speaker": "",
+      "en": "Even better, Nick, right?",
+      "zh": "甚至更好，Nick，对吧？",
+      "start": 447.97,
+      "end": 448.98
+    },
+    {
+      "speaker": "",
+      "en": "So we know, if you've got a single paragraph summary, that we're going to find all of the answers in one paragraph.",
+      "zh": "所以我们知道，如果你有单段摘要，我们会在一个段落中找到所有答案。",
+      "start": 449.0,
+      "end": 455.79
+    },
+    {
+      "speaker": "",
+      "en": "Is it usually easy or difficult to find that golden paragraph?",
+      "zh": "找到那个黄金段落通常容易还是困难？",
+      "start": 456.29,
+      "end": 460.08
+    },
+    {
+      "speaker": "",
+      "en": "It's usually pretty easy because they will give you a title which is the same as the topic sentence of that paragraph.",
+      "zh": "通常相当容易，因为他们会给你一个标题，与那个段落的主题句相同。",
+      "start": 460.1,
+      "end": 466.53
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 467.31,
+      "end": 467.95
+    },
+    {
+      "speaker": "",
+      "en": "So essentially...",
+      "zh": "所以本质上……",
+      "start": 468.42,
+      "end": 469.5
+    },
+    {
+      "speaker": "",
+      "en": "Those answers are hiding in plain sight.",
+      "zh": "那些答案就藏在明处。",
+      "start": 469.85,
+      "end": 473.38
+    },
+    {
+      "speaker": "",
+      "en": "They're not really hiding them, are they?",
+      "zh": "他们并没有真的藏它们，对吧？",
+      "start": 473.5,
+      "end": 475.35
+    },
+    {
+      "speaker": "",
+      "en": "They are saying to you.",
+      "zh": "他们在对你说。",
+      "start": 475.38,
+      "end": 477.23
+    },
+    {
+      "speaker": "",
+      "en": "Whatever that heading or the title of the summary is, look for not even synonyms often.",
+      "zh": "无论摘要的标题是什么，寻找的甚至往往不是同义词。",
+      "start": 477.25,
+      "end": 484.62
+    },
+    {
+      "speaker": "",
+      "en": "Just look for those words at the start of a paragraph and that will signal that is your golden paragraph.",
+      "zh": "只需在段落开头寻找那些词，那就会表明这是你的黄金段落。",
+      "start": 484.78,
+      "end": 491.48
+    },
+    {
+      "speaker": "",
+      "en": "That contains all of the answers for that summary.",
+      "zh": "它包含那个摘要的所有答案。",
+      "start": 491.5,
+      "end": 495.47
+    },
+    {
+      "speaker": "",
+      "en": "So I would recommend to any student if you have made a grave error with timing in your exam, if you have reached passage three sorry.",
+      "zh": "所以我会建议任何学生，如果你在考试中在时间上犯了严重错误，如果你已经到了第三篇文章，抱歉。",
+      "start": 495.47,
+      "end": 507.05
+    },
+    {
+      "speaker": "",
+      "en": "And you've only got 15 minutes left and you know that you're not going to be able to read once.",
+      "zh": "你只剩下15分钟，你知道你无法通读一遍。",
+      "start": 507.05,
+      "end": 512.85
+    },
+    {
+      "speaker": "",
+      "en": "Read well, do everything in an emergency.",
+      "zh": "读好，在紧急情况下做一切。",
+      "start": 512.95,
+      "end": 515.84
+    },
+    {
+      "speaker": "",
+      "en": "If you've got a summary question, a single paragraph summary, ding, ding, ding.",
+      "zh": "如果你有一道摘要题，单段摘要，叮叮叮。",
+      "start": 515.88,
+      "end": 521.83
+    },
+    {
+      "speaker": "",
+      "en": "Find that paragraph, answer those questions.",
+      "zh": "找到那个段落，回答那些题。",
+      "start": 522.11,
+      "end": 524.79
+    },
+    {
+      "speaker": "",
+      "en": "You'll probably get four or five quick and easy points, I think, right?",
+      "zh": "你大概会得到四五个又快又容易的分数，我想，对吧？",
+      "start": 524.82,
+      "end": 528.92
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "肯定。",
+      "start": 529.06,
+      "end": 529.7
+    },
+    {
+      "speaker": "",
+      "en": "I mean, we're not advising that you do that.",
+      "zh": "我是说，我们不是建议你这样做。",
+      "start": 529.8,
+      "end": 533.99
+    },
+    {
+      "speaker": "",
+      "en": "It's much better to have 20, 25 minutes and read once and read well.",
+      "zh": "有20、25分钟，通读一遍并读好，要好得多。",
+      "start": 534.05,
+      "end": 538.58
+    },
+    {
+      "speaker": "",
+      "en": "So read from the beginning and understand everything.",
+      "zh": "所以从头读，理解一切。",
+      "start": 538.62,
+      "end": 541.06
+    },
+    {
+      "speaker": "",
+      "en": "In a difficult situation, that is a good thing.",
+      "zh": "在困难情况下，那是件好事。",
+      "start": 542.56,
+      "end": 544.52
+    },
+    {
+      "speaker": "",
+      "en": "So what I noticed Nick, as I was reading through, what was different with these summaries is not that they appeared in many exams, but it was the length of the summaries that appeared.",
+      "zh": "所以我注意到的，Nick，当我读下去时，这些摘要的不同之处不在于它们出现在许多考试中，而在于出现的摘要的长度。",
+      "start": 544.57,
+      "end": 555.44
+    },
+    {
+      "speaker": "",
+      "en": "Most of them are two paragraph summaries.",
+      "zh": "大多数是两段摘要。",
+      "start": 556.22,
+      "end": 560.17
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 560.49,
+      "end": 560.59
+    },
+    {
+      "speaker": "",
+      "en": "So once you get a two-paragraph summary, does that mean we're going to find the answers in two paragraphs now?",
+      "zh": "所以一旦你有两段摘要，那意味着我们现在会在两个段落中找到答案吗？",
+      "start": 560.58,
+      "end": 566.38
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately not.",
+      "zh": "很遗憾，不是。",
+      "start": 566.4,
+      "end": 567.54
+    },
+    {
+      "speaker": "",
+      "en": "All bets are off, aren't they?",
+      "zh": "一切皆有可能，不是吗？",
+      "start": 568.99,
+      "end": 571.63
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately.",
+      "zh": "很遗憾。",
+      "start": 571.65,
+      "end": 572.31
+    },
+    {
+      "speaker": "",
+      "en": "So, as soon as your summary is split... Mm-hmm.",
+      "zh": "所以，一旦你的摘要被拆分……嗯哼。",
+      "start": 573.03,
+      "end": 577.68
+    },
+    {
+      "speaker": "",
+      "en": "You now may need to find words in well, definitely more than one paragraph, but you may need to look in more than two.",
+      "zh": "你现在可能需要在不止一个段落中找词，肯定不止一个，但你可能需要看不止两个。",
+      "start": 577.91,
+      "end": 585.04
+    },
+    {
+      "speaker": "",
+      "en": "And the thing is, is that unfortunately, I can't really advise you now because I've done so many of these tests where it's split into two and the answers are all found in consecutive paragraphs, right?",
+      "zh": "问题是，很遗憾，我现在真的无法给你建议，因为我做过很多这种测试，摘要拆成两段，答案都在连续的段落中找到，对吧？",
+      "start": 585.49,
+      "end": 595.62
+    },
+    {
+      "speaker": "",
+      "en": "So paragraph C and paragraph D, but sometimes you might find a lot of answers in paragraph C and then there might be one answer in F, right at the end.",
+      "zh": "所以是C段和D段，但有时你可能在C段找到很多答案，然后在F段，最后一部分，有一个答案，对吧？",
+      "start": 595.66,
+      "end": 604.43
+    },
+    {
+      "speaker": "",
+      "en": "So it's just all bets are off.",
+      "zh": "所以一切皆有可能。",
+      "start": 604.46,
+      "end": 608.62
+    },
+    {
+      "speaker": "",
+      "en": "Now, essentially, you've got to rely on other things.",
+      "zh": "现在，本质上，你得依赖其他东西。",
+      "start": 608.66,
+      "end": 612.27
+    },
+    {
+      "speaker": "",
+      "en": "Is that title or the heading still going to help you?",
+      "zh": "那个标题还会帮助你吗？",
+      "start": 612.31,
+      "end": 620.85
+    },
+    {
+      "speaker": "",
+      "en": "Not always, no.",
+      "zh": "不总是，不。",
+      "start": 620.87,
+      "end": 622.11
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 622.13,
+      "end": 622.69
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 622.71,
+      "end": 622.91
+    },
+    {
+      "speaker": "",
+      "en": "It's usually a more general heading.",
+      "zh": "它通常是更概括的标题。",
+      "start": 623.41,
+      "end": 626.1
+    },
+    {
+      "speaker": "",
+      "en": "It's usually sort of like a title which is connected to sort of the heading of the whole passage, right?",
+      "zh": "它通常有点像与整篇文章标题相关的标题，对吧？",
+      "start": 626.44,
+      "end": 633.29
+    },
+    {
+      "speaker": "",
+      "en": "So if we can't use the title of the summary anymore, what can we use to locate the answers?",
+      "zh": "所以如果我们不能再用摘要的标题，我们可以用什么来定位答案？",
+      "start": 633.83,
+      "end": 640.36
+    },
+    {
+      "speaker": "",
+      "en": "We can look in the first paragraph and see if there are any good scan words.",
+      "zh": "我们可以看第一段，看看有没有好的扫描词。",
+      "start": 640.4,
+      "end": 644.08
+    },
+    {
+      "speaker": "",
+      "en": "For sure yes, this is exactly it.",
+      "zh": "肯定，是的，正是如此。",
+      "start": 644.4,
+      "end": 647.41
+    },
+    {
+      "speaker": "",
+      "en": "Once your paragraph or your summary is split, forget the title.",
+      "zh": "一旦你的段落或摘要被拆分，就忘掉标题。",
+      "start": 647.71,
+      "end": 652.12
+    },
+    {
+      "speaker": "",
+      "en": "I mean, still look at it, it might help you.",
+      "zh": "我是说，还是看一下，它可能有帮助。",
+      "start": 652.18,
+      "end": 653.87
+    },
+    {
+      "speaker": "",
+      "en": "But you then need to go into the summary and kind of treat every sort of missing word in that summary as a completely new question.",
+      "zh": "但你然后需要进入摘要，把摘要中每个缺失的词当作一道全新的题来对待。",
+      "start": 654.37,
+      "end": 664.24
+    },
+    {
+      "speaker": "",
+      "en": "That will require you to find a key word or a very close paraphrase to be able to answer it.",
+      "zh": "那将要求你找到一个关键词或非常接近的改述来回答它。",
+      "start": 664.66,
+      "end": 673.18
+    },
+    {
+      "speaker": "",
+      "en": "Obviously, that's not always as quick.",
+      "zh": "显然，那并不总是那么快。",
+      "start": 673.6,
+      "end": 675.76
+    },
+    {
+      "speaker": "",
+      "en": "I have noticed a lot of, they do tend to use nice, clear keywords when the paragraphs are split.",
+      "zh": "我注意到很多——当段落被拆分时，他们确实倾向于使用清晰、明确的关键词。",
+      "start": 676.18,
+      "end": 681.88
+    },
+    {
+      "speaker": "",
+      "en": "So you get a lot of names, you get years.",
+      "zh": "所以你会得到很多名字，你会得到年份。",
+      "start": 681.9,
+      "end": 684.79
+    },
+    {
+      "speaker": "",
+      "en": "These are things which are easy to find, but they might be spread throughout the passage.",
+      "zh": "这些是容易找到的东西，但它们可能散布在整篇文章中。",
+      "start": 684.79,
+      "end": 690.15
+    },
+    {
+      "speaker": "",
+      "en": "And, as we know, you don't really want to be jumping around a passage too much, particularly in part three.",
+      "zh": "正如我们所知，你真的不想在文章中跳来跳去太多，尤其是在第三部分。",
+      "start": 690.17,
+      "end": 695.98
+    },
+    {
+      "speaker": "",
+      "en": "So it's going to be.",
+      "zh": "所以将会是。",
+      "start": 696.04,
+      "end": 696.96
+    },
+    {
+      "speaker": "",
+      "en": "You're going to be reading through, answering the other questions at the same time, but looking out for those key words until you reach them.",
+      "zh": "你会通读下去，同时回答其他题，但留意那些关键词，直到你到达它们。",
+      "start": 696.98,
+      "end": 705.38
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 706.16,
+      "end": 706.63
+    },
+    {
+      "speaker": "",
+      "en": "So interestingly then Nick, I'm flicking through the book today loads of two-paragraph summaries, and then suddenly I reach a summary.",
+      "zh": "所以有意思的是，Nick，我今天翻这本书，大量两段摘要，然后突然我看到一个摘要。",
+      "start": 707.17,
+      "end": 716.23
+    },
+    {
+      "speaker": "",
+      "en": "It's reading passage three, and the summary is not two paragraphs, it's three.",
+      "zh": "它是阅读第三篇文章，摘要不是两段，是三段。",
+      "start": 716.26,
+      "end": 722.38
+    },
+    {
+      "speaker": "",
+      "en": "It's a monster.",
+      "zh": "它是个怪物。",
+      "start": 723.02,
+      "end": 723.7
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 723.72,
+      "end": 723.82
+    },
+    {
+      "speaker": "",
+      "en": "It is a monster.",
+      "zh": "它是个怪物。",
+      "start": 724.44,
+      "end": 726.4
+    },
+    {
+      "speaker": "",
+      "en": "It is.",
+      "zh": "确实。",
+      "start": 727.29,
+      "end": 728.23
+    },
+    {
+      "speaker": "",
+      "en": "Secondly, really strangely, if I said to you right, if you were a student in one of my classes and I said okay, we're going to tell you, we're going to do some exam practice, by which I'm not just going to throw you the exam,",
+      "zh": "其次，非常奇怪的是，如果我对你说，好，如果你是我班上的学生，我说好，我们要告诉你，我们要做一些考试练习，我不是说只是把考试扔给你，",
+      "start": 728.25,
+      "end": 739.61
+    },
+    {
+      "speaker": "",
+      "en": "We're actually going to look at exam management, right?",
+      "zh": "我们实际上要看考试管理，对吧？",
+      "start": 739.63,
+      "end": 741.98
+    },
+    {
+      "speaker": "",
+      "en": "How you're going to approach the exam.",
+      "zh": "你将如何应对考试。",
+      "start": 742.01,
+      "end": 743.42
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 743.6,
+      "end": 743.7
+    },
+    {
+      "speaker": "",
+      "en": "If I said we're going to do reading passage three, how many sets of questions would you expect to find?",
+      "zh": "如果我说我们要做阅读第三篇文章，你预期会找到几组题？",
+      "start": 743.69,
+      "end": 748.19
+    },
+    {
+      "speaker": "",
+      "en": "Different types of questions.",
+      "zh": "不同类型的题。",
+      "start": 748.33,
+      "end": 749.15
+    },
+    {
+      "speaker": "",
+      "en": "I would expect there to be, well, three sets of questions.",
+      "zh": "我预期会有，嗯，三组题。",
+      "start": 749.17,
+      "end": 751.68
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 752.46,
+      "end": 753.24
+    },
+    {
+      "speaker": "",
+      "en": "You might have a headings, an information match, and a few yes, no, not given questions.",
+      "zh": "你可能有标题题、信息匹配题，和几道判断题。",
+      "start": 753.84,
+      "end": 758.03
+    },
+    {
+      "speaker": "",
+      "en": "Traditionally, if you are in passage three, there are three sets of questions, which is why we need to read once.",
+      "zh": "传统上，如果你在第三篇文章，有三组题，这就是为什么我们需要通读一遍。",
+      "start": 758.31,
+      "end": 764.66
+    },
+    {
+      "speaker": "",
+      "en": "Read well, because those answers are going to overlap.",
+      "zh": "读好，因为那些答案会重叠。",
+      "start": 764.7,
+      "end": 768.61
+    },
+    {
+      "speaker": "",
+      "en": "So you might find in paragraph A the first multiple choice question, which is question 27, but you might also find the information match question, which is question 37, right?",
+      "zh": "所以你可能在A段找到第一道多项选择题，即第27题，但你也可能找到信息匹配题，即第37题，对吧？",
+      "start": 769.25,
+      "end": 779.38
+    },
+    {
+      "speaker": "",
+      "en": "So they're both in that first paragraph.",
+      "zh": "所以它们都在第一段。",
+      "start": 779.76,
+      "end": 781.84
+    },
+    {
+      "speaker": "",
+      "en": "That's why we read paragraph by paragraph, we don't look for individual questions.",
+      "zh": "这就是为什么我们逐段读，我们不寻找单个题目。",
+      "start": 781.86,
+      "end": 786.58
+    },
+    {
+      "speaker": "",
+      "en": "If you start from question 27 and do 27 28 29, 30 et cetera, you're going to read the text about 14 times and drive yourself crazy.",
+      "zh": "如果你从第27题开始，做27、28、29、30等等，你会把文本读大约14遍，把自己逼疯。",
+      "start": 787.1,
+      "end": 798.05
+    },
+    {
+      "speaker": "",
+      "en": "So we want to usually focus on the paragraph.",
+      "zh": "所以我们通常想关注段落。",
+      "start": 798.38,
+      "end": 800.32
+    },
+    {
+      "speaker": "",
+      "en": "So not only in this reading, passage three, did we have a summary which was broken into three paragraphs?",
+      "zh": "所以不仅在这篇阅读第三篇文章中，我们有一个拆成三段的摘要？",
+      "start": 800.38,
+      "end": 807.99
+    },
+    {
+      "speaker": "",
+      "en": "Nick, there were only two sets of questions.",
+      "zh": "Nick，只有两组题。",
+      "start": 808.03,
+      "end": 811.43
+    },
+    {
+      "speaker": "",
+      "en": "Very unusual.",
+      "zh": "非常不寻常。",
+      "start": 811.47,
+      "end": 812.94
+    },
+    {
+      "speaker": "",
+      "en": "Very unusual.",
+      "zh": "非常不寻常。",
+      "start": 812.94,
+      "end": 814.17
+    },
+    {
+      "speaker": "",
+      "en": "So I really think this is something a lot of students and actually a lot of teachers and I think I do this too",
+      "zh": "所以我真的觉得这是很多学生、实际上很多老师——我觉得我也这样——",
+      "start": 814.72,
+      "end": 822.13
+    },
+    {
+      "speaker": "",
+      "en": "I don't think we help our students enough in terms of just looking at and previewing a reading passage.",
+      "zh": "我觉得我们在只是查看和预习一篇阅读文章方面，对学生的帮助不够。",
+      "start": 822.21,
+      "end": 831.13
+    },
+    {
+      "speaker": "",
+      "en": "And this is something which, if you're a good student, is probably gonna take no more than 30 seconds, but can really cut down our reading time, essentially because we've got an idea of what to expect and we've got a system or some tactics for tackling the questions.",
+      "zh": "这是如果你是好学生，大概不超过30秒就能做到的事，但能真正减少我们的阅读时间，本质上因为我们对预期有概念，并且有应对题目的系统或策略。",
+      "start": 831.19,
+      "end": 850.92
+    },
+    {
+      "speaker": "",
+      "en": "So I would say first thing, any reading passage.",
+      "zh": "所以我会说第一件事，任何阅读文章。",
+      "start": 851.46,
+      "end": 856.59
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't matter what it is.",
+      "zh": "不管它是什么。",
+      "start": 856.61,
+      "end": 857.39
+    },
+    {
+      "speaker": "",
+      "en": "The absolute first thing you want to do is you want to read the title of the passage.",
+      "zh": "你想做的绝对第一件事是读文章的标题。",
+      "start": 857.43,
+      "end": 863.37
+    },
+    {
+      "speaker": "",
+      "en": "So as I said, the title of this passage is just An Ideal City.",
+      "zh": "正如我说的，这篇文章的标题只是《理想之城》。",
+      "start": 863.39,
+      "end": 867.6
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't tell us much, Nick, but what does it tell us?",
+      "zh": "它没告诉我们多少，Nick，但它告诉我们什么？",
+      "start": 868.4,
+      "end": 870.49
+    },
+    {
+      "speaker": "",
+      "en": "It tells us that the text is going to be about a city.",
+      "zh": "它告诉我们文本将是关于一座城市的。",
+      "start": 872.53,
+      "end": 874.46
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 874.94,
+      "end": 875.04
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 875.83,
+      "end": 876.31
+    },
+    {
+      "speaker": "",
+      "en": "I know that sounds silly, but we know it's not a text about the environment.",
+      "zh": "我知道这听起来很傻，但我们知道它不是关于环境的文本。",
+      "start": 876.67,
+      "end": 879.8
+    },
+    {
+      "speaker": "",
+      "en": "It's not the text about history.",
+      "zh": "它不是关于历史的文本。",
+      "start": 879.82,
+      "end": 881.26
+    },
+    {
+      "speaker": "",
+      "en": "It's a text about an ideal city.",
+      "zh": "它是关于一座理想之城的文本。",
+      "start": 881.82,
+      "end": 883.3
+    },
+    {
+      "speaker": "",
+      "en": "There is also a subheading here.",
+      "zh": "这里还有一个副标题。",
+      "start": 883.66,
+      "end": 886.17
+    },
+    {
+      "speaker": "",
+      "en": "Which is helpful.",
+      "zh": "这很有帮助。",
+      "start": 886.31,
+      "end": 886.77
+    },
+    {
+      "speaker": "",
+      "en": "I think a lot of students... ignore subheadings because they just look at them as extra words to read yeah I don't I look at subheadings as why have IELTS given us that it's probably to give you a quick short idea of what the text is about is about here it says Leonardo DiCaprio no Leonardo da Vinci's ideal city was centuries ahead of its time.",
+      "zh": "我觉得很多学生……忽略副标题，因为他们只是把它们看作多余要读的词，是的，我不——我看副标题是：为什么雅思给我们这个？它大概是为了给你一个关于文本内容的简短概念，这里说莱昂纳多·迪卡普里奥——不，莱昂纳多·达·芬奇的理想之城领先其时代几个世纪。",
+      "start": 886.79,
+      "end": 911.72
+    },
+    {
+      "speaker": "",
+      "en": "Now we know which ideal city we're going to read about.",
+      "zh": "现在我们知道我们要读的是哪座理想之城了。",
+      "start": 913.22,
+      "end": 916.85
+    },
+    {
+      "speaker": "",
+      "en": "Leonardo da Vinci, do you think some students will know about him?",
+      "zh": "莱昂纳多·达·芬奇，你觉得一些学生会知道他吗？",
+      "start": 916.87,
+      "end": 919.55
+    },
+    {
+      "speaker": "",
+      "en": "All students?",
+      "zh": "所有学生？",
+      "start": 919.77,
+      "end": 920.57
+    },
+    {
+      "speaker": "",
+      "en": "I would say a good percentage should know who he is.",
+      "zh": "我会说相当比例的学生应该知道他是谁。",
+      "start": 920.71,
+      "end": 923.74
+    },
+    {
+      "speaker": "",
+      "en": "Right, so what do you know off the top of your head about Leonardo da Vinci?",
+      "zh": "对，所以你凭直觉知道莱昂纳多·达·芬奇的什么？",
+      "start": 924.11,
+      "end": 927.75
+    },
+    {
+      "speaker": "",
+      "en": "Italian.",
+      "zh": "意大利人。",
+      "start": 927.81,
+      "end": 928.19
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 929.24,
+      "end": 930.28
+    },
+    {
+      "speaker": "",
+      "en": "Lived in the Middle Ages... Painter.",
+      "zh": "生活在……画家。",
+      "start": 930.76,
+      "end": 932.02
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, lived in the Middle Ages, like 15th century, 16th century, I think.",
+      "zh": "是的，生活在中世纪，比如15世纪、16世纪，我想。",
+      "start": 932.04,
+      "end": 937.43
+    },
+    {
+      "speaker": "",
+      "en": "Something like that, yeah.",
+      "zh": "差不多，是的。",
+      "start": 938.08,
+      "end": 939.12
+    },
+    {
+      "speaker": "",
+      "en": "Did he do the Mona Lisa?",
+      "zh": "他画了《蒙娜丽莎》吗？",
+      "start": 940.26,
+      "end": 941.9
+    },
+    {
+      "speaker": "",
+      "en": "Da Vinci...",
+      "zh": "达·芬奇……",
+      "start": 942.76,
+      "end": 943.57
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 944.15,
+      "end": 944.67
+    },
+    {
+      "speaker": "",
+      "en": "He did the Sistine Chapel, I think, didn't he?",
+      "zh": "他画了西斯廷教堂，我想，对吧？",
+      "start": 944.73,
+      "end": 947.72
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 947.74,
+      "end": 948.1
+    },
+    {
+      "speaker": "",
+      "en": "I see.",
+      "zh": "我明白了。",
+      "start": 948.26,
+      "end": 948.42
+    },
+    {
+      "speaker": "",
+      "en": "I want to know about Da Vinci.",
+      "zh": "我想了解达·芬奇。",
+      "start": 948.44,
+      "end": 949.54
+    },
+    {
+      "speaker": "",
+      "en": "See, this is the thing.",
+      "zh": "看，这就是关键。",
+      "start": 950.0,
+      "end": 950.77
+    },
+    {
+      "speaker": "",
+      "en": "I'm like, maybe a painter, doesn't matter, right?",
+      "zh": "我就像，也许是画家，不重要，对吧？",
+      "start": 950.81,
+      "end": 953.11
+    },
+    {
+      "speaker": "",
+      "en": "But the point is your brain is engaging and bringing up everything it knows.",
+      "zh": "但关键是你的大脑在参与，调动它所知道的一切。",
+      "start": 953.17,
+      "end": 956.6
+    },
+    {
+      "speaker": "",
+      "en": "What I do know about Da Vinci, didn't he do?",
+      "zh": "我确实知道达·芬奇的，他不是做了……？",
+      "start": 957.0,
+      "end": 958.7
+    },
+    {
+      "speaker": "",
+      "en": "There's that picture of a man that drawing with his arms out.",
+      "zh": "有那幅一个男人张开双臂的画。",
+      "start": 958.72,
+      "end": 961.69
+    },
+    {
+      "speaker": "",
+      "en": "That was da Vinci.",
+      "zh": "那是达·芬奇。",
+      "start": 963.09,
+      "end": 964.19
+    },
+    {
+      "speaker": "",
+      "en": "I think he did a lot of inventions.",
+      "zh": "我觉得他做了很多发明。",
+      "start": 964.21,
+      "end": 965.65
+    },
+    {
+      "speaker": "",
+      "en": "Like he invented a helicopter, even though he could never make it.",
+      "zh": "比如他发明了直升机，尽管他永远造不出来。",
+      "start": 965.69,
+      "end": 969.42
+    },
+    {
+      "speaker": "",
+      "en": "I think he was the inventions man, right?",
+      "zh": "我觉得他是发明家，对吧？",
+      "start": 969.44,
+      "end": 971.24
+    },
+    {
+      "speaker": "",
+      "en": "So again, you might be laughing at us because you might actually know who Leonardo da Vinci is.",
+      "zh": "所以同样，你可能在笑我们，因为你可能真的知道莱昂纳多·达·芬奇是谁。",
+      "start": 971.86,
+      "end": 977.62
+    },
+    {
+      "speaker": "",
+      "en": "But the point is, reading that heading just starts your brain understanding or thinking about what you're going to read.",
+      "zh": "但关键是，读那个标题就启动了你的大脑去理解或思考你将要读的内容。",
+      "start": 977.63,
+      "end": 987.01
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes those subheadings actually are important because they define some difficult lexis that you might find in the passage right.",
+      "zh": "有时那些副标题实际上很重要，因为它们定义了你可能在文章中遇到的一些难词，对吧。",
+      "start": 987.55,
+      "end": 996.17
+    },
+    {
+      "speaker": "",
+      "en": "So I would recommend read the heading and read the subheading.",
+      "zh": "所以我建议读标题，读副标题。",
+      "start": 996.23,
+      "end": 1000.2
+    },
+    {
+      "speaker": "",
+      "en": "That's stop number one.",
+      "zh": "那是第一站。",
+      "start": 1000.34,
+      "end": 1001.34
+    },
+    {
+      "speaker": "",
+      "en": "Once you've done that, look to the right if you're doing the computer-based test, or turn the page if you're in the paper-based test.",
+      "zh": "做完之后，如果你做机考就看右边，如果你做纸笔考就翻页。",
+      "start": 1001.92,
+      "end": 1009.07
+    },
+    {
+      "speaker": "",
+      "en": "Have a look at the type of questions you've got.",
+      "zh": "看看你有什么类型的题。",
+      "start": 1009.63,
+      "end": 1011.95
+    },
+    {
+      "speaker": "",
+      "en": "If you've prepared well, you should know how all of the different types of questions work and therefore, which you are going to focus on as you read, etc.",
+      "zh": "如果你准备得好，你应该知道所有不同类型的题如何运作，因此知道阅读时要关注什么等等。",
+      "start": 1012.87,
+      "end": 1023.05
+    },
+    {
+      "speaker": "",
+      "en": "Right, so when we go down, we have got two, four, six.",
+      "zh": "对，所以当我们往下看，我们有二、四、六。",
+      "start": 1023.23,
+      "end": 1026.78
+    },
+    {
+      "speaker": "",
+      "en": "So there are seven true, false, not given questions there.",
+      "zh": "所以那里有七道判断题。",
+      "start": 1026.8,
+      "end": 1029.38
+    },
+    {
+      "speaker": "",
+      "en": "If you've got true, false, not given questions.",
+      "zh": "如果你有判断题。",
+      "start": 1030.72,
+      "end": 1032.37
+    },
+    {
+      "speaker": "",
+      "en": "Nick, do they appear in the same order in the text or do they jump around?",
+      "zh": "Nick，它们在文本中以相同顺序出现，还是跳来跳去？",
+      "start": 1032.44,
+      "end": 1037.45
+    },
+    {
+      "speaker": "",
+      "en": "They do.",
+      "zh": "它们确实。",
+      "start": 1038.78,
+      "end": 1039.06
+    },
+    {
+      "speaker": "",
+      "en": "They appear in the same order as the text.",
+      "zh": "它们以与文本相同的顺序出现。",
+      "start": 1039.1,
+      "end": 1041.56
+    },
+    {
+      "speaker": "",
+      "en": "So we'll find 27 first, then 28, 29, et cetera.",
+      "zh": "所以我们会先找到27，然后28、29等等。",
+      "start": 1041.58,
+      "end": 1044.33
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1044.8,
+      "end": 1045.4
+    },
+    {
+      "speaker": "",
+      "en": "So if we know that the first question to appear is definitely going to be question 27, do we want to spend a minute reading all of the questions now?",
+      "zh": "所以如果我们知道第一个出现的题肯定是第27题，我们想现在花一分钟读所有题吗？",
+      "start": 1045.5,
+      "end": 1056.57
+    },
+    {
+      "speaker": "",
+      "en": "Not necessarily, no.",
+      "zh": "不一定，不。",
+      "start": 1056.95,
+      "end": 1058.01
+    },
+    {
+      "speaker": "",
+      "en": "I don't think so.",
+      "zh": "我不这么认为。",
+      "start": 1058.85,
+      "end": 1059.72
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1059.84,
+      "end": 1060.06
+    },
+    {
+      "speaker": "",
+      "en": "I think, as we know, question you know because you could read all of them now and find the keywords.",
+      "zh": "我觉得，正如我们所知，题——你知道，因为你可以现在读完它们并找到关键词。",
+      "start": 1060.26,
+      "end": 1065.51
+    },
+    {
+      "speaker": "",
+      "en": "But the thing is, you're going to forget what you've read.",
+      "zh": "但问题是，你会忘记你读过的。",
+      "start": 1065.57,
+      "end": 1068.32
+    },
+    {
+      "speaker": "",
+      "en": "I would say, focus only on question 27 and maybe question 28, because why would it be a good idea to maybe look at the first two?",
+      "zh": "我会说，只关注第27题，也许还有第28题，因为为什么看前两道可能是个好主意？",
+      "start": 1068.39,
+      "end": 1078.35
+    },
+    {
+      "speaker": "",
+      "en": "Well, if you start reading and you can't find 27...",
+      "zh": "嗯，如果你开始读，找不到27……",
+      "start": 1078.37,
+      "end": 1082.3
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1082.3,
+      "end": 1082.79
+    },
+    {
+      "speaker": "",
+      "en": "And you find 28, you will know that 27 is above it.",
+      "zh": "而你找到了28，你就会知道27在它上面。",
+      "start": 1082.81,
+      "end": 1085.82
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1086.66,
+      "end": 1086.84
+    },
+    {
+      "speaker": "",
+      "en": "And especially if 27 is going to be not given, for example.",
+      "zh": "尤其是如果27将是未提及的话，比如。",
+      "start": 1086.86,
+      "end": 1090.03
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1090.53,
+      "end": 1090.69
+    },
+    {
+      "speaker": "",
+      "en": "And you don't want to get to paragraph C or paragraph D and be like, well, where's 27?",
+      "zh": "你不想读到C段或D段，然后想，嗯，27在哪？",
+      "start": 1091.39,
+      "end": 1095.56
+    },
+    {
+      "speaker": "",
+      "en": "I can't find it.",
+      "zh": "我找不到它。",
+      "start": 1095.62,
+      "end": 1096.54
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1097.26,
+      "end": 1097.6
+    },
+    {
+      "speaker": "",
+      "en": "And then look at question 28 and go, oh, but I read about that ages ago.",
+      "zh": "然后看第28题，想，哦，但我很久以前就读到那个了。",
+      "start": 1097.62,
+      "end": 1101.79
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1101.83,
+      "end": 1102.49
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 1102.97,
+      "end": 1103.68
+    },
+    {
+      "speaker": "",
+      "en": "Just look for the scan words for 27 and 28, or the first two questions.",
+      "zh": "只寻找27和28的扫描词，或者前两道题的。",
+      "start": 1104.21,
+      "end": 1108.94
+    },
+    {
+      "speaker": "",
+      "en": "Here, people first referred to Leonardo da Vinci as a genius 500 years ago.",
+      "zh": "这里，人们在500年前首次称莱昂纳多·达·芬奇为天才。",
+      "start": 1109.08,
+      "end": 1114.46
+    },
+    {
+      "speaker": "",
+      "en": "Boom.",
+      "zh": "砰。",
+      "start": 1114.48,
+      "end": 1115.26
+    },
+    {
+      "speaker": "",
+      "en": "A nice easy number.",
+      "zh": "一个很好的简单数字。",
+      "start": 1115.52,
+      "end": 1116.98
+    },
+    {
+      "speaker": "",
+      "en": "That's going to be easy to find.",
+      "zh": "那会很容易找到。",
+      "start": 1117.0,
+      "end": 1118.05
+    },
+    {
+      "speaker": "",
+      "en": "What would you um look for?",
+      "zh": "你会，嗯，寻找什么？",
+      "start": 1118.11,
+      "end": 1119.87
+    },
+    {
+      "speaker": "",
+      "en": "For the second question, the current climate crisis.",
+      "zh": "第二道题，当前的气候危机。",
+      "start": 1119.93,
+      "end": 1122.37
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I think I'm going to look for climate crisis.",
+      "zh": "是的，我想我会寻找“气候危机”。",
+      "start": 1122.41,
+      "end": 1124.42
+    },
+    {
+      "speaker": "",
+      "en": "I don't think that's going to be paraphrased too heavily.",
+      "zh": "我不觉得那会被改述得太厉害。",
+      "start": 1124.7,
+      "end": 1128.13
+    },
+    {
+      "speaker": "",
+      "en": "We should be able to find that quite easily.",
+      "zh": "我们应该能相当容易地找到它。",
+      "start": 1128.19,
+      "end": 1129.67
+    },
+    {
+      "speaker": "",
+      "en": "We've also got the word plague as well.",
+      "zh": "我们还有“瘟疫”这个词。",
+      "start": 1129.71,
+      "end": 1131.49
+    },
+    {
+      "speaker": "",
+      "en": "I think that as well.",
+      "zh": "我觉得那个也是。",
+      "start": 1131.75,
+      "end": 1132.6
+    },
+    {
+      "speaker": "",
+      "en": "So the current climate crisis is predicted to cause more deaths than the plague.",
+      "zh": "所以当前的气候危机预计将造成比瘟疫更多的死亡。",
+      "start": 1133.02,
+      "end": 1136.46
+    },
+    {
+      "speaker": "",
+      "en": "Climate crisis, plague, it's — now what we're doing here.",
+      "zh": "气候危机、瘟疫，这是——现在我们在这里做的。",
+      "start": 1136.82,
+      "end": 1140.03
+    },
+    {
+      "speaker": "",
+      "en": "Before we read that should take seconds to find those keywords.",
+      "zh": "在我们阅读之前，那应该只需几秒钟就能找到那些关键词。",
+      "start": 1140.09,
+      "end": 1143.5
+    },
+    {
+      "speaker": "",
+      "en": "They are not going to help us answer true, false, not given.",
+      "zh": "它们不会帮助我们回答判断题。",
+      "start": 1144.78,
+      "end": 1147.57
+    },
+    {
+      "speaker": "",
+      "en": "Once we find those keywords in the text, we will then read those sentences more carefully.",
+      "zh": "一旦我们在文本中找到那些关键词，我们就会更仔细地读那些句子。",
+      "start": 1147.61,
+      "end": 1153.0
+    },
+    {
+      "speaker": "",
+      "en": "And we will identify what we are actually checking.",
+      "zh": "我们会确定我们实际上在核查什么。",
+      "start": 1154.38,
+      "end": 1157.93
+    },
+    {
+      "speaker": "",
+      "en": "So in that first question, for example Nick, although 500 years ago might find us the sentence, when you find the sentence, what information are you probably gonna wanna focus your checking or your close reading on?",
+      "zh": "所以在第一道题中，比如 Nick，虽然“500年前”可能帮我们找到句子，但当你找到句子时，你大概想把核查或精读的重点放在什么信息上？",
+      "start": 1157.97,
+      "end": 1169.31
+    },
+    {
+      "speaker": "",
+      "en": "Well, we've got an order word here, an order of things word, haven't we?",
+      "zh": "嗯，这里有一个顺序词，一个表示事物顺序的词，对吧？",
+      "start": 1169.31,
+      "end": 1174.26
+    },
+    {
+      "speaker": "",
+      "en": "It says people first referred to him as a genius 500 years ago.",
+      "zh": "它说人们在500年前首次称他为天才。",
+      "start": 1174.28,
+      "end": 1179.58
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1180.23,
+      "end": 1180.74
+    },
+    {
+      "speaker": "",
+      "en": "So we need to know even if it says people 500 years ago called him a genius, was that the first time they did it?",
+      "zh": "所以我们需要知道，即使它说500年前人们称他为天才，那是他们第一次这样做吗？",
+      "start": 1180.92,
+      "end": 1189.99
+    },
+    {
+      "speaker": "",
+      "en": "Does it tell us it was the first time?",
+      "zh": "它告诉我们那是第一次吗？",
+      "start": 1190.03,
+      "end": 1192.5
+    },
+    {
+      "speaker": "",
+      "en": "That's what I would focus on.",
+      "zh": "那是我会关注的。",
+      "start": 1192.56,
+      "end": 1193.72
+    },
+    {
+      "speaker": "",
+      "en": "In the second question, it's not an order word.",
+      "zh": "在第二道题中，它不是顺序词。",
+      "start": 1194.14,
+      "end": 1197.55
+    },
+    {
+      "speaker": "",
+      "en": "What are we going to focus on here?",
+      "zh": "我们在这里要关注什么？",
+      "start": 1197.59,
+      "end": 1199.11
+    },
+    {
+      "speaker": "",
+      "en": "It's the comparison, isn't it?",
+      "zh": "是比较，不是吗？",
+      "start": 1199.15,
+      "end": 1202.06
+    },
+    {
+      "speaker": "",
+      "en": "More deaths than the plague, exactly so our current climate crisis are there going to be more deaths than the plague 500 years ago?",
+      "zh": "比瘟疫更多的死亡，没错，所以我们当前的气候危机，死亡人数会比500年前的瘟疫多吗？",
+      "start": 1202.36,
+      "end": 1210.59
+    },
+    {
+      "speaker": "",
+      "en": "Less, or is there no comparison given and it's not given?",
+      "zh": "更少，还是没有给出比较，是未提及？",
+      "start": 1210.63,
+      "end": 1214.56
+    },
+    {
+      "speaker": "",
+      "en": "So, exam management, look at your questions.",
+      "zh": "所以，考试管理，看你的题。",
+      "start": 1214.95,
+      "end": 1218.03
+    },
+    {
+      "speaker": "",
+      "en": "If I was in this exam, I would say, okay, I've got some true, false, not given.",
+      "zh": "如果我在这场考试中，我会说，好，我有一些判断题。",
+      "start": 1218.21,
+      "end": 1221.82
+    },
+    {
+      "speaker": "",
+      "en": "Let's read the first two.",
+      "zh": "我们读前两道。",
+      "start": 1222.22,
+      "end": 1223.4
+    },
+    {
+      "speaker": "",
+      "en": "Then I would scroll down and think, where is the third question?",
+      "zh": "然后我会往下滚动，想，第三组题在哪里？",
+      "start": 1223.84,
+      "end": 1229.09
+    },
+    {
+      "speaker": "",
+      "en": "But we have got...",
+      "zh": "但我们有……",
+      "start": 1229.11,
+      "end": 1230.91
+    },
+    {
+      "speaker": "",
+      "en": "This long summary, Leonardo da Vinci's ideal city.",
+      "zh": "这个长摘要，莱昂纳多·达·芬奇的理想之城。",
+      "start": 1231.67,
+      "end": 1236.22
+    },
+    {
+      "speaker": "",
+      "en": "We probably know that heading is not going to help, right?",
+      "zh": "我们大概知道那个标题不会有帮助，对吧？",
+      "start": 1237.14,
+      "end": 1239.34
+    },
+    {
+      "speaker": "",
+      "en": "That's what the text is about, isn't it?",
+      "zh": "那就是文本的内容，不是吗？",
+      "start": 1239.48,
+      "end": 1240.85
+    },
+    {
+      "speaker": "",
+      "en": "It literally told us in the title, that is the text.",
+      "zh": "它字面在标题中告诉我们了，那就是文本。",
+      "start": 1241.51,
+      "end": 1244.23
+    },
+    {
+      "speaker": "",
+      "en": "So I don't know how many words are here, Nick, in the summary, probably a hundred maybe?",
+      "zh": "所以我不知道这里有多少词，Nick，在摘要中，大概一百个也许？",
+      "start": 1244.67,
+      "end": 1249.98
+    },
+    {
+      "speaker": "",
+      "en": "Maybe even more, to be honest.",
+      "zh": "甚至更多，说实话。",
+      "start": 1250.82,
+      "end": 1252.02
+    },
+    {
+      "speaker": "",
+      "en": "It looks pretty meaty, doesn't it?",
+      "zh": "它看起来相当厚重，不是吗？",
+      "start": 1252.04,
+      "end": 1253.53
+    },
+    {
+      "speaker": "",
+      "en": "120.",
+      "zh": "120个。",
+      "start": 1253.91,
+      "end": 1254.23
+    },
+    {
+      "speaker": "",
+      "en": "Would you recommend that a student reads the whole summary before they start reading?",
+      "zh": "你会建议学生在开始阅读前读完整篇摘要吗？",
+      "start": 1254.39,
+      "end": 1259.06
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely not.",
+      "zh": "绝对不会。",
+      "start": 1259.08,
+      "end": 1260.58
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 1260.6,
+      "end": 1260.76
+    },
+    {
+      "speaker": "",
+      "en": "Waste of time.",
+      "zh": "浪费时间。",
+      "start": 1260.78,
+      "end": 1261.34
+    },
+    {
+      "speaker": "",
+      "en": "Complete waste of time.",
+      "zh": "完全浪费时间。",
+      "start": 1262.12,
+      "end": 1263.11
+    },
+    {
+      "speaker": "",
+      "en": "If this was a single paragraph summary, I would just tell the student just underline the title and find the paragraph with that title before you look inside.",
+      "zh": "如果这是单段摘要，我会告诉学生只需划出标题，在看内部之前找到带那个标题的段落。",
+      "start": 1263.55,
+      "end": 1274.78
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1275.46,
+      "end": 1275.56
+    },
+    {
+      "speaker": "",
+      "en": "As the title's not going to help us, where should we probably look for our first, Or for a word that will show us we're in the right place?",
+      "zh": "既然标题不会帮助我们，我们大概应该在哪里寻找我们的第一个，或者寻找一个能表明我们在正确位置的词？",
+      "start": 1275.56,
+      "end": 1283.7
+    },
+    {
+      "speaker": "",
+      "en": "Well, we're going to have to put on our diving equipment and jump in, aren't we?",
+      "zh": "嗯，我们得穿上潜水装备跳进去，不是吗？",
+      "start": 1283.94,
+      "end": 1289.03
+    },
+    {
+      "speaker": "",
+      "en": "And have a look for some scan words.",
+      "zh": "看看有没有扫描词。",
+      "start": 1289.05,
+      "end": 1290.63
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1291.41,
+      "end": 1291.87
+    },
+    {
+      "speaker": "",
+      "en": "So start at the beginning.",
+      "zh": "所以从头开始。",
+      "start": 1291.97,
+      "end": 1293.3
+    },
+    {
+      "speaker": "",
+      "en": "Start with the first sentence.",
+      "zh": "从第一句开始。",
+      "start": 1293.36,
+      "end": 1294.36
+    },
+    {
+      "speaker": "",
+      "en": "Because even though...",
+      "zh": "因为即使……",
+      "start": 1294.44,
+      "end": 1296.31
+    },
+    {
+      "speaker": "",
+      "en": "This summary is broken into separate paragraphs and the answers will appear in order.",
+      "zh": "这个摘要被拆成独立的段落，答案将按顺序出现。",
+      "start": 1296.31,
+      "end": 1302.76
+    },
+    {
+      "speaker": "",
+      "en": "So you're going to find the 34 first, then 35, then 36, then 37.",
+      "zh": "所以你会先找到34，然后35，然后36，然后37。",
+      "start": 1302.78,
+      "end": 1307.11
+    },
+    {
+      "speaker": "",
+      "en": "So read the first sentence, see if there's a scan word.",
+      "zh": "所以读第一句，看看有没有扫描词。",
+      "start": 1307.55,
+      "end": 1311.1
+    },
+    {
+      "speaker": "",
+      "en": "What have we got here?",
+      "zh": "我们这里有什么？",
+      "start": 1311.12,
+      "end": 1311.8
+    },
+    {
+      "speaker": "",
+      "en": "A collection of Leonardo da Vinci's paperwork.",
+      "zh": "莱昂纳多·达·芬奇的一批文件。",
+      "start": 1311.82,
+      "end": 1314.46
+    },
+    {
+      "speaker": "",
+      "en": "So we're looking for something that talks about his paperwork.",
+      "zh": "所以我们在寻找谈论他的文件的东西。",
+      "start": 1315.06,
+      "end": 1316.87
+    },
+    {
+      "speaker": "",
+      "en": "Reveals his design of a new city beside the...",
+      "zh": "揭示了他在一座新城市旁的设计，那座城市在……旁",
+      "start": 1317.45,
+      "end": 1320.44
+    },
+    {
+      "speaker": "",
+      "en": "I apologize if you're Italian.",
+      "zh": "如果你是意大利人，我道歉。",
+      "start": 1320.44,
+      "end": 1324.13
+    },
+    {
+      "speaker": "",
+      "en": "So quite clearly, IELTS has been quite nice there, haven't they?",
+      "zh": "所以很明显，雅思在那里相当友善，对吧？",
+      "start": 1324.63,
+      "end": 1328.11
+    },
+    {
+      "speaker": "",
+      "en": "Yep.",
+      "zh": "是的。",
+      "start": 1328.17,
+      "end": 1328.47
+    },
+    {
+      "speaker": "",
+      "en": "Because we have got the word Ticino River.",
+      "zh": "因为我们有“提契诺河”这个词。",
+      "start": 1329.22,
+      "end": 1332.39
+    },
+    {
+      "speaker": "",
+      "en": "Now that may again.",
+      "zh": "现在那可能又……",
+      "start": 1332.45,
+      "end": 1334.39
+    },
+    {
+      "speaker": "",
+      "en": "You've got to remember IELTS gives, IELTS takes.",
+      "zh": "你得记住，雅思给予，雅思也收回。",
+      "start": 1334.41,
+      "end": 1337.05
+    },
+    {
+      "speaker": "",
+      "en": "You can never guarantee what's happening.",
+      "zh": "你永远无法保证会发生什么。",
+      "start": 1337.09,
+      "end": 1339.26
+    },
+    {
+      "speaker": "",
+      "en": "So I may, before I start attempt reading these questions, I might just look.",
+      "zh": "所以我可能，在开始尝试读这些题之前，我可能只是看一下。",
+      "start": 1339.86,
+      "end": 1344.66
+    },
+    {
+      "speaker": "",
+      "en": "Is you know?",
+      "zh": "是，你知道？",
+      "start": 1345.46,
+      "end": 1346.09
+    },
+    {
+      "speaker": "",
+      "en": "We know Ideal City is going to be throughout the text because it's the heading of the whole text.",
+      "zh": "我们知道《理想之城》会贯穿全文，因为它是整篇文本的标题。",
+      "start": 1346.15,
+      "end": 1350.99
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1351.13,
+      "end": 1351.23
+    },
+    {
+      "speaker": "",
+      "en": "I might just quickly check, you know, is this Ticino River mentioned right in the first paragraph and all the way through?",
+      "zh": "我可能快速检查一下，你知道，这条提契诺河是在第一段就提到并贯穿始终吗？",
+      "start": 1351.22,
+      "end": 1358.14
+    },
+    {
+      "speaker": "",
+      "en": "Is that really going to help me?",
+      "zh": "那真的会帮助我吗？",
+      "start": 1358.26,
+      "end": 1359.99
+    },
+    {
+      "speaker": "",
+      "en": "Do you know what I mean?",
+      "zh": "你明白我的意思吗？",
+      "start": 1360.51,
+      "end": 1361.21
+    },
+    {
+      "speaker": "",
+      "en": "Because sometimes it might you know, what we're looking for is a word that only appears in the place where the summary begins.",
+      "zh": "因为有时它可能，你知道，我们寻找的是一个只出现在摘要开始之处的词。",
+      "start": 1361.23,
+      "end": 1368.51
+    },
+    {
+      "speaker": "",
+      "en": "So if a word is appearing all the way through, so I would have a quick look and I would skim through.",
+      "zh": "所以如果一个词贯穿始终出现，我会快速看一下，略读过去。",
+      "start": 1368.53,
+      "end": 1375.09
+    },
+    {
+      "speaker": "",
+      "en": "Essentially, look as quickly as I can.",
+      "zh": "本质上，尽可能快地看。",
+      "start": 1376.1,
+      "end": 1378.75
+    },
+    {
+      "speaker": "",
+      "en": "I'm not reading.",
+      "zh": "我不是在读。",
+      "start": 1378.91,
+      "end": 1379.85
+    },
+    {
+      "speaker": "",
+      "en": "My eyes are just glancing through each paragraph and I'm reading forwards and backwards because I'm not reading to understand.",
+      "zh": "我的眼睛只是扫过每一段，我向前向后读，因为我不是为了理解而读。",
+      "start": 1380.25,
+      "end": 1386.81
+    },
+    {
+      "speaker": "",
+      "en": "I'm literally looking at the words.",
+      "zh": "我字面在看那些词。",
+      "start": 1387.29,
+      "end": 1389.69
+    },
+    {
+      "speaker": "",
+      "en": "I'm going through each paragraph.",
+      "zh": "我逐段看过去。",
+      "start": 1389.71,
+      "end": 1391.23
+    },
+    {
+      "speaker": "",
+      "en": "I'm now on the third paragraph.",
+      "zh": "我现在在第三段。",
+      "start": 1391.36,
+      "end": 1393.73
+    },
+    {
+      "speaker": "",
+      "en": "I can see Milan.",
+      "zh": "我能看到米兰。",
+      "start": 1393.73,
+      "end": 1394.8
+    },
+    {
+      "speaker": "",
+      "en": "Can't see that river.",
+      "zh": "看不到那条河。",
+      "start": 1395.64,
+      "end": 1396.75
+    },
+    {
+      "speaker": "",
+      "en": "I can see Renaissance in the fourth paragraph.",
+      "zh": "我能在第四段看到“文艺复兴”。",
+      "start": 1396.95,
+      "end": 1399.35
+    },
+    {
+      "speaker": "",
+      "en": "More Renaissance.",
+      "zh": "更多“文艺复兴”。",
+      "start": 1400.19,
+      "end": 1401.12
+    },
+    {
+      "speaker": "",
+      "en": "Ferrara.",
+      "zh": "费拉拉。",
+      "start": 1401.56,
+      "end": 1402.3
+    },
+    {
+      "speaker": "",
+      "en": "I'm now on the last paragraph of the first page.",
+      "zh": "我现在在第一页的最后一段。",
+      "start": 1402.64,
+      "end": 1404.94
+    },
+    {
+      "speaker": "",
+      "en": "Boom.",
+      "zh": "砰。",
+      "start": 1406.23,
+      "end": 1406.55
+    },
+    {
+      "speaker": "",
+      "en": "There it is.",
+      "zh": "它在那里。",
+      "start": 1406.57,
+      "end": 1407.69
+    },
+    {
+      "speaker": "",
+      "en": "Ticino River.",
+      "zh": "提契诺河。",
+      "start": 1407.71,
+      "end": 1408.63
+    },
+    {
+      "speaker": "",
+      "en": "Based on that, Nick...",
+      "zh": "基于这一点，Nick……",
+      "start": 1409.45,
+      "end": 1410.4
+    },
+    {
+      "speaker": "",
+      "en": "I would say that summary is pretty much going to start in that fifth paragraph.",
+      "zh": "我会说那个摘要差不多将从第五段开始。",
+      "start": 1411.42,
+      "end": 1416.81
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1416.83,
+      "end": 1419.58
+    },
+    {
+      "speaker": "",
+      "en": "So the only question is, where will the true, false, not given questions be?",
+      "zh": "所以唯一的问题是，判断题会在哪里？",
+      "start": 1419.6,
+      "end": 1424.91
+    },
+    {
+      "speaker": "",
+      "en": "Usually in passage three, where would you expect them to be Nick?",
+      "zh": "通常在第三篇文章中，你预期它们会在哪里，Nick？",
+      "start": 1425.99,
+      "end": 1429.28
+    },
+    {
+      "speaker": "",
+      "en": "From the start to the finish.",
+      "zh": "从头到尾。",
+      "start": 1429.32,
+      "end": 1430.32
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1431.16,
+      "end": 1431.36
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1431.66,
+      "end": 1431.76
+    },
+    {
+      "speaker": "",
+      "en": "One or two in the first couple of paragraphs, maybe then a gap while we do some of the summary.",
+      "zh": "前几段有一两道，也许然后有一段间隔，我们做一些摘要。",
+      "start": 1432.01,
+      "end": 1437.6
+    },
+    {
+      "speaker": "",
+      "en": "Then in the last paragraph.",
+      "zh": "然后在最后一段。",
+      "start": 1437.9,
+      "end": 1439.73
+    },
+    {
+      "speaker": "",
+      "en": "So I would be expecting, based on previous exams, to just be looking for these true, false, not givens everywhere.",
+      "zh": "所以基于以往考试，我会预期到处寻找这些判断题。",
+      "start": 1440.05,
+      "end": 1446.68
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1447.2,
+      "end": 1447.46
+    },
+    {
+      "speaker": "",
+      "en": "We are not going to do all of the true, false, not givens.",
+      "zh": "我们不会做所有判断题。",
+      "start": 1448.03,
+      "end": 1450.41
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1450.69,
+      "end": 1451.76
+    },
+    {
+      "speaker": "",
+      "en": "Because we don't have time today.",
+      "zh": "因为我们今天没时间。",
+      "start": 1451.76,
+      "end": 1453.76
+    },
+    {
+      "speaker": "",
+      "en": "But the first one, if you remember, let me just find it.",
+      "zh": "但第一道，如果你记得，让我找一下。",
+      "start": 1454.34,
+      "end": 1458.79
+    },
+    {
+      "speaker": "",
+      "en": "The first question says, people first referred to Leonardo da Vinci as a genius 500 years ago.",
+      "zh": "第一道题说，人们在500年前首次称莱昂纳多·达·芬奇为天才。",
+      "start": 1458.93,
+      "end": 1466.32
+    },
+    {
+      "speaker": "",
+      "en": "What does the first line say, Nick?",
+      "zh": "第一行说什么，Nick？",
+      "start": 1466.36,
+      "end": 1468.99
+    },
+    {
+      "speaker": "",
+      "en": "The word genius is universally associated with the name of Leonardo da Vinci.",
+      "zh": "“天才”一词普遍与莱昂纳多·达·芬奇的名字联系在一起。",
+      "start": 1469.08,
+      "end": 1474.4
+    },
+    {
+      "speaker": "",
+      "en": "So in the first sentence of that paragraph, boom...",
+      "zh": "所以在那段的第一句，砰……",
+      "start": 1475.29,
+      "end": 1478.94
+    },
+    {
+      "speaker": "",
+      "en": "They've got the word genius.",
+      "zh": "他们有“天才”这个词。",
+      "start": 1479.43,
+      "end": 1480.91
+    },
+    {
+      "speaker": "",
+      "en": "From that sentence, Nick, would we say that that answer was true, false or not given?",
+      "zh": "从那句话，Nick，我们会说答案是正确、错误还是未提及？",
+      "start": 1481.69,
+      "end": 1485.68
+    },
+    {
+      "speaker": "",
+      "en": "From that sentence, it's not given.",
+      "zh": "从那句话看，是未提及。",
+      "start": 1486.34,
+      "end": 1487.77
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, right.",
+      "zh": "是的，对。",
+      "start": 1487.79,
+      "end": 1488.87
+    },
+    {
+      "speaker": "",
+      "en": "Should we stop reading there?",
+      "zh": "我们应该停在那里吗？",
+      "start": 1489.13,
+      "end": 1490.27
+    },
+    {
+      "speaker": "",
+      "en": "Because that's the sentence that uses genius.",
+      "zh": "因为那是使用“天才”的句子。",
+      "start": 1490.29,
+      "end": 1492.1
+    },
+    {
+      "speaker": "",
+      "en": "No, because we've got 500 mentioned a little bit further down in it.",
+      "zh": "不，因为我们在下面一点提到了500。",
+      "start": 1492.12,
+      "end": 1495.35
+    },
+    {
+      "speaker": "",
+      "en": "I would say in any case no, because very often IELTS splits information for true, false or not given.",
+      "zh": "我会说无论如何都不，因为雅思经常把判断题的信息拆分。",
+      "start": 1496.17,
+      "end": 1502.33
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes half the information you need is at the beginning of the paragraph.",
+      "zh": "有时你需要的一半信息在段落开头。",
+      "start": 1502.79,
+      "end": 1505.82
+    },
+    {
+      "speaker": "",
+      "en": "Half is at the end.",
+      "zh": "一半在结尾。",
+      "start": 1506.02,
+      "end": 1507.17
+    },
+    {
+      "speaker": "",
+      "en": "The main problem with true, false, not given, is students stop reading before they have got to the bit with the answer.",
+      "zh": "判断题的主要问题是，学生在读到有答案的部分之前就停下来了。",
+      "start": 1507.21,
+      "end": 1513.82
+    },
+    {
+      "speaker": "",
+      "en": "So let's keep reading.",
+      "zh": "所以我们继续读。",
+      "start": 1513.88,
+      "end": 1516.89
+    },
+    {
+      "speaker": "",
+      "en": "Do you want to read the next couple of sentences?",
+      "zh": "你想读接下来几句吗？",
+      "start": 1516.91,
+      "end": 1518.81
+    },
+    {
+      "speaker": "",
+      "en": "A true Renaissance man.",
+      "zh": "一位真正的文艺复兴人。",
+      "start": 1518.81,
+      "end": 1521.68
+    },
+    {
+      "speaker": "",
+      "en": "He embodied scientific spirit, artistic talent and humanist sensibilities.",
+      "zh": "他体现了科学精神、艺术才华和人文情怀。",
+      "start": 1522.59,
+      "end": 1527.55
+    },
+    {
+      "speaker": "",
+      "en": "500 years have passed since Leonardo died in his home at Château de Clos Lucé.",
+      "zh": "自莱昂纳多在他位于克洛吕塞城堡的家中去世以来，已经过去了500年。",
+      "start": 1527.57,
+      "end": 1536.23
+    },
+    {
+      "speaker": "",
+      "en": "I don't know if I'm saying that right.",
+      "zh": "我不知道我念得对不对。",
+      "start": 1536.39,
+      "end": 1537.41
+    },
+    {
+      "speaker": "",
+      "en": "That's very good.",
+      "zh": "念得非常好。",
+      "start": 1537.57,
+      "end": 1538.27
+    },
+    {
+      "speaker": "",
+      "en": "Outside Tours in France.",
+      "zh": "在法国图尔城外。",
+      "start": 1538.29,
+      "end": 1539.78
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 1541.55,
+      "end": 1541.83
+    },
+    {
+      "speaker": "",
+      "en": "And then I just keep reading.",
+      "zh": "然后我继续读。",
+      "start": 1541.91,
+      "end": 1542.85
+    },
+    {
+      "speaker": "",
+      "en": "Yet, far from fading into insignificance, his thinking has carried down the centuries and still surprises today.",
+      "zh": "然而，他的思想远没有变得无关紧要，而是穿越了几个世纪，至今仍令人惊讶。",
+      "start": 1542.87,
+      "end": 1550.51
+    },
+    {
+      "speaker": "",
+      "en": "The answer then to the first question is a big fat NG.",
+      "zh": "所以第一道题的答案是一个大大的“未提及”。",
+      "start": 1550.53,
+      "end": 1555.2
+    },
+    {
+      "speaker": "",
+      "en": "It is a huge not given, isn't it?",
+      "zh": "它是一个巨大的未提及，不是吗？",
+      "start": 1555.69,
+      "end": 1557.25
+    },
+    {
+      "speaker": "",
+      "en": "Because we know that he died 500 years ago.",
+      "zh": "因为我们知道他500年前去世了。",
+      "start": 1557.29,
+      "end": 1560.62
+    },
+    {
+      "speaker": "",
+      "en": "We know that the word genius is associated with him.",
+      "zh": "我们知道“天才”这个词与他联系在一起。",
+      "start": 1560.64,
+      "end": 1564.77
+    },
+    {
+      "speaker": "",
+      "en": "Does it say anything that it was first given that name 500 years ago?",
+      "zh": "它有说他是在500年前首次被冠以那个名字吗？",
+      "start": 1564.81,
+      "end": 1568.71
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 1568.77,
+      "end": 1568.99
+    },
+    {
+      "speaker": "",
+      "en": "Nothing.",
+      "zh": "什么都没说。",
+      "start": 1569.07,
+      "end": 1569.81
+    },
+    {
+      "speaker": "",
+      "en": "No, exactly.",
+      "zh": "没有，没错。",
+      "start": 1569.83,
+      "end": 1571.51
+    },
+    {
+      "speaker": "",
+      "en": "So we're straight away in that first paragraph, a true, false, not given question.",
+      "zh": "所以我们马上在第一段就有一道判断题。",
+      "start": 1572.05,
+      "end": 1579.07
+    },
+    {
+      "speaker": "",
+      "en": "If you then look at the second paragraph, which so the now the next question is the current climate crisis is predicted to cause more deaths than the plague.",
+      "zh": "如果你然后看第二段，现在下一道题是当前的气候危机预计将造成比瘟疫更多的死亡。",
+      "start": 1579.09,
+      "end": 1586.94
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1587.14,
+      "end": 1587.28
+    },
+    {
+      "speaker": "",
+      "en": "Read the first sentence of the second paragraph, Nick, the short paragraph.",
+      "zh": "读第二段的第一句，Nick，那个短段落。",
+      "start": 1588.58,
+      "end": 1593.28
+    },
+    {
+      "speaker": "",
+      "en": "The Renaissance marked the transition from the 15th century to modernity and took place after the spread of the plague in the 14th century, which caused a global crisis resulting in some 200 million deaths across Europe and Asia.",
+      "zh": "文艺复兴标志着从15世纪向现代的过渡，发生在14世纪瘟疫蔓延之后，那场瘟疫造成了全球危机，导致欧洲和亚洲约2亿人死亡。",
+      "start": 1593.48,
+      "end": 1607.43
+    },
+    {
+      "speaker": "",
+      "en": "So again, straight away, I mean, with almost no time to gather your breath, we've got the plague.",
+      "zh": "所以同样，马上，我是说，几乎没时间喘口气，我们就有了瘟疫。",
+      "start": 1608.4,
+      "end": 1614.88
+    },
+    {
+      "speaker": "",
+      "en": "We've got the second question.",
+      "zh": "我们有了第二道题。",
+      "start": 1615.86,
+      "end": 1617.06
+    },
+    {
+      "speaker": "",
+      "en": "So here in that first sentence, they've mentioned the number of deaths from the plague.",
+      "zh": "所以在这里第一句中，他们提到了瘟疫的死亡人数。",
+      "start": 1617.46,
+      "end": 1624.07
+    },
+    {
+      "speaker": "",
+      "en": "200 million.",
+      "zh": "2亿。",
+      "start": 1624.09,
+      "end": 1625.11
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1625.8,
+      "end": 1626.16
+    },
+    {
+      "speaker": "",
+      "en": "So we haven't yet heard about the climate crisis.",
+      "zh": "所以我们还没有听到关于气候危机的内容。",
+      "start": 1626.6,
+      "end": 1629.87
+    },
+    {
+      "speaker": "",
+      "en": "So why don't we read the next paragraph?",
+      "zh": "所以我们为什么不读下一段？",
+      "start": 1629.95,
+      "end": 1631.31
+    },
+    {
+      "speaker": "",
+      "en": "Because we obviously don't have enough information yet to make a decision.",
+      "zh": "因为显然我们还没有足够的信息来做决定。",
+      "start": 1631.33,
+      "end": 1634.4
+    },
+    {
+      "speaker": "",
+      "en": "Today, the world is on the cusp of a climate crisis which is predicted to cause widespread displacement, extinctions and death if left unaddressed.",
+      "zh": "今天，世界正处于气候危机的临界点，如果不加以解决，预计将造成广泛的流离失所、物种灭绝和死亡。",
+      "start": 1634.56,
+      "end": 1646.36
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 1647.25,
+      "end": 1647.57
+    },
+    {
+      "speaker": "",
+      "en": "Is there any number of deaths or anything saying more death?",
+      "zh": "有死亡人数或任何说更多死亡的内容吗？",
+      "start": 1647.65,
+      "end": 1650.26
+    },
+    {
+      "speaker": "",
+      "en": "Nope.",
+      "zh": "没有。",
+      "start": 1650.28,
+      "end": 1650.52
+    },
+    {
+      "speaker": "",
+      "en": "There's no comparison yet.",
+      "zh": "还没有比较。",
+      "start": 1650.54,
+      "end": 1651.66
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 1652.48,
+      "end": 1652.7
+    },
+    {
+      "speaker": "",
+      "en": "So there's one sentence left in the paragraph.",
+      "zh": "所以段落中还剩一句。",
+      "start": 1653.29,
+      "end": 1655.57
+    },
+    {
+      "speaker": "",
+      "en": "We've got to keep going because you never know what they're going to add there.",
+      "zh": "我们得继续，因为你永远不知道他们会在那里加什么。",
+      "start": 1655.61,
+      "end": 1658.97
+    },
+    {
+      "speaker": "",
+      "en": "Then, as now, radical solutions were called for to revolutionize the way people lived and safeguard humanity against catastrophe.",
+      "zh": "当时和现在一样，人们呼吁激进的解决方案，以彻底改变人们的生活方式，保护人类免遭灾难。",
+      "start": 1658.97,
+      "end": 1666.68
+    },
+    {
+      "speaker": "",
+      "en": "Nothing.",
+      "zh": "什么都没有。",
+      "start": 1667.84,
+      "end": 1668.14
+    },
+    {
+      "speaker": "",
+      "en": "Again, not given.",
+      "zh": "同样，未提及。",
+      "start": 1668.3,
+      "end": 1669.22
+    },
+    {
+      "speaker": "",
+      "en": "Nothing.",
+      "zh": "什么都没有。",
+      "start": 1669.54,
+      "end": 1669.96
+    },
+    {
+      "speaker": "",
+      "en": "So that's pretty harsh, isn't it?",
+      "zh": "所以那相当苛刻，不是吗？",
+      "start": 1670.44,
+      "end": 1672.65
+    },
+    {
+      "speaker": "",
+      "en": "Two not givens in two paragraphs.",
+      "zh": "两段中有两道未提及。",
+      "start": 1672.77,
+      "end": 1675.29
+    },
+    {
+      "speaker": "",
+      "en": "The thing I would be noticing at this point is...",
+      "zh": "我此时会注意到的是……",
+      "start": 1675.71,
+      "end": 1678.11
+    },
+    {
+      "speaker": "",
+      "en": "These true, false, not given questions are coming quite quickly.",
+      "zh": "这些判断题来得相当快。",
+      "start": 1678.11,
+      "end": 1680.83
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1680.88,
+      "end": 1681.97
+    },
+    {
+      "speaker": "",
+      "en": "Right?",
+      "zh": "对吧？",
+      "start": 1681.99,
+      "end": 1682.23
+    },
+    {
+      "speaker": "",
+      "en": "There's nothing here about what's the river that we're looking for.",
+      "zh": "这里没有任何关于我们寻找的那条河的内容。",
+      "start": 1682.73,
+      "end": 1686.32
+    },
+    {
+      "speaker": "",
+      "en": "There's still nothing about the Ticino River.",
+      "zh": "仍然没有任何关于提契诺河的内容。",
+      "start": 1686.34,
+      "end": 1688.3
+    },
+    {
+      "speaker": "",
+      "en": "And there's nothing about his paperwork, right?",
+      "zh": "没有任何关于他的文件的内容，对吧？",
+      "start": 1688.77,
+      "end": 1690.85
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1691.29,
+      "end": 1691.43
+    },
+    {
+      "speaker": "",
+      "en": "So at this point I'm starting to think.",
+      "zh": "所以此时我开始想。",
+      "start": 1691.85,
+      "end": 1694.96
+    },
+    {
+      "speaker": "",
+      "en": "I have a feeling there's going to be a lot of true, false, not given questions in this first part of the text.",
+      "zh": "我有一种感觉，在文本的第一部分会有很多判断题。",
+      "start": 1695.7,
+      "end": 1702.11
+    },
+    {
+      "speaker": "",
+      "en": "And actually if you go through and complete them, you will have finished all of the true false, not given questions by the time you read the fifth paragraph on that page, which has got the Ticino River.",
+      "zh": "实际上如果你做完它们，到你读到那页有提契诺河的第五段时，你将已经完成所有判断题。",
+      "start": 1702.13,
+      "end": 1715.58
+    },
+    {
+      "speaker": "",
+      "en": "So this is all very strange, right?",
+      "zh": "所以这一切都非常奇怪，对吧？",
+      "start": 1715.94,
+      "end": 1718.27
+    },
+    {
+      "speaker": "",
+      "en": "Normally we have half the true, false, not givens before the summary.",
+      "zh": "通常我们在摘要之前有一半判断题。",
+      "start": 1718.97,
+      "end": 1722.78
+    },
+    {
+      "speaker": "",
+      "en": "We have a break for the summary and then the true, false, not givens will return.",
+      "zh": "我们为摘要停顿一下，然后判断题会回来。",
+      "start": 1722.92,
+      "end": 1726.67
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1726.95,
+      "end": 1727.09
+    },
+    {
+      "speaker": "",
+      "en": "That is not the case.",
+      "zh": "情况并非如此。",
+      "start": 1727.27,
+      "end": 1728.67
+    },
+    {
+      "speaker": "",
+      "en": "So I guess I'm saying this because really good students should think like Nick and I.",
+      "zh": "所以我想我说这个是因为真正优秀的学生应该像 Nick 和我一样思考。",
+      "start": 1729.26,
+      "end": 1734.7
+    },
+    {
+      "speaker": "",
+      "en": "Really good students should be thinking oh, this is a bit strange.",
+      "zh": "真正优秀的学生应该想，哦，这有点奇怪。",
+      "start": 1734.79,
+      "end": 1737.43
+    },
+    {
+      "speaker": "",
+      "en": "There's only two questions.",
+      "zh": "只有两组题。",
+      "start": 1737.51,
+      "end": 1738.49
+    },
+    {
+      "speaker": "",
+      "en": "Oh, this is a bit strange.",
+      "zh": "哦，这有点奇怪。",
+      "start": 1738.81,
+      "end": 1739.67
+    },
+    {
+      "speaker": "",
+      "en": "Boom.",
+      "zh": "砰。",
+      "start": 1739.77,
+      "end": 1740.07
+    },
+    {
+      "speaker": "",
+      "en": "They're throwing me the true, false, not given questions.",
+      "zh": "他们在向我扔判断题。",
+      "start": 1740.09,
+      "end": 1742.69
+    },
+    {
+      "speaker": "",
+      "en": "All of those things, they're good thoughts, right?",
+      "zh": "所有那些想法，都是好的想法，对吧？",
+      "start": 1742.69,
+      "end": 1746.72
+    },
+    {
+      "speaker": "",
+      "en": "It's because you're engaging with the text and engaging with the text and the questions is what really helps you find the answers?",
+      "zh": "因为你在与文本互动，与文本和题目互动正是真正帮助你找到答案的东西？",
+      "start": 1747.11,
+      "end": 1753.21
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 1753.32,
+      "end": 1753.7
+    },
+    {
+      "speaker": "",
+      "en": "So let's then now, let's just move to the paragraph, which is about the river.",
+      "zh": "所以我们现在，移动到关于那条河的段落。",
+      "start": 1754.3,
+      "end": 1761.67
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1761.71,
+      "end": 1761.97
+    },
+    {
+      "speaker": "",
+      "en": "From which point we can start to focus on this long summary.",
+      "zh": "从那一点起，我们可以开始关注这个长摘要。",
+      "start": 1763.79,
+      "end": 1769.02
+    },
+    {
+      "speaker": "",
+      "en": "So we already know step number one is we want to find that keyword.",
+      "zh": "所以我们已经知道第一步是我们想找到那个关键词。",
+      "start": 1769.38,
+      "end": 1773.13
+    },
+    {
+      "speaker": "",
+      "en": "I mean really, before we look for the keyword, what would be the first thing you would advise a student to do?",
+      "zh": "我是说真的，在我们寻找关键词之前，你会建议学生做的第一件事是什么？",
+      "start": 1773.15,
+      "end": 1779.69
+    },
+    {
+      "speaker": "",
+      "en": "If they are answering a summary completion activity.",
+      "zh": "如果他们在回答摘要完成活动。",
+      "start": 1779.69,
+      "end": 1783.74
+    },
+    {
+      "speaker": "",
+      "en": "Definitely look at the instructions.",
+      "zh": "肯定是看说明。",
+      "start": 1783.76,
+      "end": 1784.91
+    },
+    {
+      "speaker": "",
+      "en": "We want to know how many words we can use in the gaps.",
+      "zh": "我们想知道空缺中可以使用多少词。",
+      "start": 1784.95,
+      "end": 1787.17
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1788.26,
+      "end": 1788.8
+    },
+    {
+      "speaker": "",
+      "en": "So this one, you know, quite common.",
+      "zh": "所以这个，你知道，相当常见。",
+      "start": 1789.07,
+      "end": 1790.93
+    },
+    {
+      "speaker": "",
+      "en": "It says one word only.",
+      "zh": "它说只能用一个词。",
+      "start": 1790.95,
+      "end": 1792.05
+    },
+    {
+      "speaker": "",
+      "en": "Not always.",
+      "zh": "不总是。",
+      "start": 1792.07,
+      "end": 1793.02
+    },
+    {
+      "speaker": "",
+      "en": "I saw a couple of two words, actually, in the one that I was looking at.",
+      "zh": "我看到几个用两个词的，其实，在我看的那个里。",
+      "start": 1793.08,
+      "end": 1795.84
+    },
+    {
+      "speaker": "",
+      "en": "So we can only use one word.",
+      "zh": "所以我们只能用一个词。",
+      "start": 1796.28,
+      "end": 1797.56
+    },
+    {
+      "speaker": "",
+      "en": "What is the important thing about the words that we use, Nick?",
+      "zh": "我们使用的词的重要之处是什么，Nick？",
+      "start": 1798.55,
+      "end": 1801.09
+    },
+    {
+      "speaker": "",
+      "en": "We will take the word from the text and we will not change the form of the word whatsoever.",
+      "zh": "我们将从文本中取词，绝不改变词的形式。",
+      "start": 1801.11,
+      "end": 1806.76
+    },
+    {
+      "speaker": "",
+      "en": "So if we are looking for a singular noun, if we know it's a singular noun and we find a plural noun that looks like it could be correct, we're not allowed to change that into a singular.",
+      "zh": "所以如果我们在寻找单数名词，如果我们知道它是单数名词，而我们找到一个看起来可能正确的复数名词，我们不允许把它改成单数。",
+      "start": 1806.8,
+      "end": 1818.33
+    },
+    {
+      "speaker": "",
+      "en": "It's the wrong word, essentially.",
+      "zh": "本质上那是错误的词。",
+      "start": 1818.73,
+      "end": 1820.52
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, if it doesn't fit the space, if you need to change it, it's not the answer.",
+      "zh": "是的，如果它不适合空缺，如果你需要改变它，它就不是答案。",
+      "start": 1821.38,
+      "end": 1824.87
+    },
+    {
+      "speaker": "",
+      "en": "That's the key thing.",
+      "zh": "那是关键。",
+      "start": 1824.89,
+      "end": 1825.61
+    },
+    {
+      "speaker": "",
+      "en": "So I would say that first sentence.",
+      "zh": "所以我会说那第一句。",
+      "start": 1826.25,
+      "end": 1828.41
+    },
+    {
+      "speaker": "",
+      "en": "A collection of Leonardo da Vinci's paperwork reveals his design of a new city beside the Ticino River is just to help us find where this summary begins.",
+      "zh": "莱昂纳多·达·芬奇的一批文件揭示了他设计的一座位于提契诺河旁的新城市，这只是帮助我们找到摘要从哪里开始。",
+      "start": 1828.49,
+      "end": 1838.15
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1838.71,
+      "end": 1838.85
+    },
+    {
+      "speaker": "",
+      "en": "Now we found that paragraph, Nick, what would you probably recommend that the students do?",
+      "zh": "现在我们找到了那个段落，Nick，你大概会建议学生做什么？",
+      "start": 1839.17,
+      "end": 1843.95
+    },
+    {
+      "speaker": "",
+      "en": "Well, I think the first thing that they can do is probably just have a quick prediction of the type of word that's missing.",
+      "zh": "嗯，我觉得他们能做的第一件事大概是快速预测缺失词的类型。",
+      "start": 1843.99,
+      "end": 1849.87
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, from 34.",
+      "zh": "是的，从34开始。",
+      "start": 1850.63,
+      "end": 1852.03
+    },
+    {
+      "speaker": "",
+      "en": "I can see here we've got the word trade and less polluted environment as well, so maybe they would be good words to highlight or underline, because we should find trade and polluted environment and pollution.",
+      "zh": "我在这里看到我们有“贸易”和“污染较少的环境”等词，所以也许那些是值得突出或划线的词，因为我们应该找到贸易和污染的环境和污染。",
+      "start": 1852.84,
+      "end": 1863.79
+    },
+    {
+      "speaker": "",
+      "en": "No, we're not.",
+      "zh": "不，我们不会。",
+      "start": 1863.83,
+      "end": 1864.79
+    },
+    {
+      "speaker": "",
+      "en": "We maybe won't read those words exactly, but they will be paraphrased at least and the idea will be the same. Exactly.",
+      "zh": "我们也许不会确切读到那些词，但它们至少会被改述，意思将相同，没错。",
+      "start": 1864.87,
+      "end": 1872.7
+    },
+    {
+      "speaker": "",
+      "en": "So I think you've summed it up perfectly.",
+      "zh": "所以我觉得你总结得完美。",
+      "start": 1872.78,
+      "end": 1874.6
+    },
+    {
+      "speaker": "",
+      "en": "We want to sort of read the sentence and understand it.",
+      "zh": "我们想读句子并理解它。",
+      "start": 1874.62,
+      "end": 1876.72
+    },
+    {
+      "speaker": "",
+      "en": "We want to try and see if we could think of a word that would logically fit the space.",
+      "zh": "我们想试着看看是否能想到一个逻辑上适合空缺的词。",
+      "start": 1877.13,
+      "end": 1880.95
+    },
+    {
+      "speaker": "",
+      "en": "What could we do here?",
+      "zh": "我们在这里能做什么？",
+      "start": 1881.35,
+      "end": 1882.05
+    },
+    {
+      "speaker": "",
+      "en": "This was to provide better something for trade and a less polluted environment.",
+      "zh": "这是为了为贸易提供更好的某种东西和污染较少的环境。",
+      "start": 1882.07,
+      "end": 1886.54
+    },
+    {
+      "speaker": "",
+      "en": "So what could be better for trade in terms of a design of a city?",
+      "zh": "所以就城市设计而言，什么能对贸易更好？",
+      "start": 1886.56,
+      "end": 1890.51
+    },
+    {
+      "speaker": "",
+      "en": "Well, we can definitely predict the type of word that's missing.",
+      "zh": "嗯，我们肯定能预测缺失词的类型。",
+      "start": 1891.38,
+      "end": 1894.67
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1894.69,
+      "end": 1894.89
+    },
+    {
+      "speaker": "",
+      "en": "It looks like it's going to be a noun.",
+      "zh": "它看起来将是一个名词。",
+      "start": 1894.91,
+      "end": 1896.05
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1897.54,
+      "end": 1898.08
+    },
+    {
+      "speaker": "",
+      "en": "We could maybe try and guess what the actual word is going to be as well.",
+      "zh": "我们也许还能试着猜实际的词会是什么。",
+      "start": 1898.12,
+      "end": 1901.53
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so I'm sort of thinking what would make trade better?",
+      "zh": "是的，所以我在想什么会让贸易更好？",
+      "start": 1901.55,
+      "end": 1904.48
+    },
+    {
+      "speaker": "",
+      "en": "Roads, roads, um, yeah, uh, I can only think of two words, like financial conditions.",
+      "zh": "道路，道路，嗯，是的，呃，我只能想到两个词，比如金融条件。",
+      "start": 1905.14,
+      "end": 1914.09
+    },
+    {
+      "speaker": "",
+      "en": "But no yeah, it's got to be a city, hasn't it?",
+      "zh": "但不，是的，它得是一座城市，不是吗？",
+      "start": 1914.17,
+      "end": 1917.52
+    },
+    {
+      "speaker": "",
+      "en": "So better yeah well no environment, environments it should be.",
+      "zh": "所以更好的，是的，嗯不，环境，应该是环境。",
+      "start": 1918.02,
+      "end": 1922.66
+    },
+    {
+      "speaker": "",
+      "en": "I guess because it's — because after better environment, we would need the article.",
+      "zh": "我想因为它是——因为在“更好的环境”之前，我们需要冠词。",
+      "start": 1922.74,
+      "end": 1927.97
+    },
+    {
+      "speaker": "",
+      "en": "We would need an article and there's no article.",
+      "zh": "我们需要一个冠词，而那里没有冠词。",
+      "start": 1927.99,
+      "end": 1930.38
+    },
+    {
+      "speaker": "",
+      "en": "So better something.",
+      "zh": "所以更好的某种东西。",
+      "start": 1930.8,
+      "end": 1931.58
+    },
+    {
+      "speaker": "",
+      "en": "So it's probably going to be an uncountable noun.",
+      "zh": "所以它大概将是一个不可数名词。",
+      "start": 1931.6,
+      "end": 1933.89
+    },
+    {
+      "speaker": "",
+      "en": "So I think this is it.",
+      "zh": "所以我觉得就是这样。",
+      "start": 1934.65,
+      "end": 1935.59
+    },
+    {
+      "speaker": "",
+      "en": "So I'd be looking now both for the keywords.",
+      "zh": "所以我现在会寻找关键词。",
+      "start": 1935.63,
+      "end": 1938.88
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1939.12,
+      "end": 1939.26
+    },
+    {
+      "speaker": "",
+      "en": "But not, as you said, exactly the keywords, but some sort of paraphrase and a word which logically fits.",
+      "zh": "但不是，正如你说的，确切的关键词，而是某种改述和一个逻辑上适合的词",
+      "start": 1940.44,
+      "end": 1947.93
+    },
+    {
+      "speaker": "",
+      "en": "And it's probably going to be similar to something that I predicted.",
+      "zh": "它大概会与我预测的东西类似。",
+      "start": 1948.03,
+      "end": 1950.26
+    },
+    {
+      "speaker": "",
+      "en": "So, Nick, why don't you read for us?",
+      "zh": "所以，Nick，你为什么不为我们读？",
+      "start": 1950.78,
+      "end": 1953.47
+    },
+    {
+      "speaker": "",
+      "en": "Why don't you just read the whole of the fifth paragraph?",
+      "zh": "你为什么不读完整第五段？",
+      "start": 1953.47,
+      "end": 1957.29
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look then.",
+      "zh": "我们看看吧。",
+      "start": 1957.39,
+      "end": 1958.09
+    },
+    {
+      "speaker": "",
+      "en": "So it says.",
+      "zh": "它说。",
+      "start": 1958.13,
+      "end": 1958.59
+    },
+    {
+      "speaker": "",
+      "en": "It's not easy to identify a coordinated vision of Leonardo's ideal city because of his disordered way of working with notes and sketches.",
+      "zh": "由于他用笔记和草图工作的无序方式，很难确定莱昂纳多理想之城的协调愿景。",
+      "start": 1958.67,
+      "end": 1968.59
+    },
+    {
+      "speaker": "",
+      "en": "So there's a little reference to paperwork, isn't there?",
+      "zh": "所以那里有一点对文件的提及，不是吗？",
+      "start": 1969.15,
+      "end": 1973.62
+    },
+    {
+      "speaker": "",
+      "en": "The paperwork.",
+      "zh": "文件。",
+      "start": 1973.66,
+      "end": 1974.36
+    },
+    {
+      "speaker": "",
+      "en": "The paperwork.",
+      "zh": "文件。",
+      "start": 1974.38,
+      "end": 1974.66
+    },
+    {
+      "speaker": "",
+      "en": "But from the largest collection of Leonardo's papers ever assembled.",
+      "zh": "但从有史以来汇集的莱昂纳多文件的最大收藏中。",
+      "start": 1975.15,
+      "end": 1978.99
+    },
+    {
+      "speaker": "",
+      "en": "A series of innovative thoughts can be reconstructed regarding the foundation of a new city along the Ticino River, which runs from Switzerland to Italy sorry, from Switzerland into Italy and is 248 kilometers long.",
+      "zh": "可以重构一系列创新思想，关于在提契诺河畔建立一座新城市，那条河从瑞士流向意大利，抱歉，从瑞士流入意大利，长248公里。",
+      "start": 1979.04,
+      "end": 1993.56
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1994.81,
+      "end": 1994.95
+    },
+    {
+      "speaker": "",
+      "en": "He designed the city for the easy transport of goods and clean urban spaces, and he wanted a comfortable and spacious city with well-ordered streets and architecture.",
+      "zh": "他设计这座城市是为了货物的便捷运输和清洁的城市空间，他想要一座舒适宽敞、街道和建筑井然有序的城市。",
+      "start": 1995.74,
+      "end": 2008.18
+    },
+    {
+      "speaker": "",
+      "en": "He recommended high, strong walls with towers and battlements of all necessary and pleasant beauty.",
+      "zh": "他推荐高大坚固的城墙，带有塔楼和垛口，具备一切必要和令人愉悦的美感。",
+      "start": 2010.11,
+      "end": 2018.0
+    },
+    {
+      "speaker": "",
+      "en": "Wonderful.",
+      "zh": "太好了。",
+      "start": 2019.29,
+      "end": 2019.79
+    },
+    {
+      "speaker": "",
+      "en": "Now, Nick, you read the whole paragraph there very kindly because I asked you to, right?",
+      "zh": "现在，Nick，你很友善地读了整段，因为我让你读，对吧？",
+      "start": 2020.17,
+      "end": 2024.25
+    },
+    {
+      "speaker": "",
+      "en": "However, if you had been in the exam, would you have actually reached the end of the paragraph before you stopped reading and wrote down the answer?",
+      "zh": "然而，如果你在考试中，你真的会在停下来写下答案之前读到段落结尾吗？",
+      "start": 2024.27,
+      "end": 2031.12
+    },
+    {
+      "speaker": "",
+      "en": "Probably not.",
+      "zh": "大概不会。",
+      "start": 2031.14,
+      "end": 2031.9
+    },
+    {
+      "speaker": "",
+      "en": "No, because what did you recognize as you were reading?",
+      "zh": "不，因为你阅读时认出了什么？",
+      "start": 2032.46,
+      "end": 2036.26
+    },
+    {
+      "speaker": "",
+      "en": "So we had to provide better something for trade and a less polluted environment.",
+      "zh": "所以我们必须为贸易提供更好的某种东西和污染较少的环境。",
+      "start": 2036.32,
+      "end": 2041.45
+    },
+    {
+      "speaker": "",
+      "en": "What paraphrase did we find in that paragraph for that?",
+      "zh": "我们在那段中找到了什么改述？",
+      "start": 2041.99,
+      "end": 2044.97
+    },
+    {
+      "speaker": "",
+      "en": "Well, we've got goods, I guess, which is kind of a synonym for trade in that context.",
+      "zh": "嗯，我们有货物，我想，在那个语境中它有点像贸易的同义词。",
+      "start": 2045.13,
+      "end": 2050.66
+    },
+    {
+      "speaker": "",
+      "en": "And we've got clean urban spaces, which is less polluted environments.",
+      "zh": "我们有清洁的城市空间，那就是污染较少的环境。",
+      "start": 2050.76,
+      "end": 2054.35
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 2054.83,
+      "end": 2055.51
+    },
+    {
+      "speaker": "",
+      "en": "So if we're going to write a word here after better, what was to provide?",
+      "zh": "所以如果我们要在这里在“更好的”之后写一个词，它是为了提供什么？",
+      "start": 2055.62,
+      "end": 2060.24
+    },
+    {
+      "speaker": "",
+      "en": "Better what for trade?",
+      "zh": "为贸易提供更好的什么？",
+      "start": 2060.32,
+      "end": 2061.68
+    },
+    {
+      "speaker": "",
+      "en": "Better transport?",
+      "zh": "更好的运输？",
+      "start": 2061.82,
+      "end": 2063.07
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, because easy means better when we're talking about transport.",
+      "zh": "是的，因为当我们谈运输时，便捷意味着更好。",
+      "start": 2063.93,
+      "end": 2069.44
+    },
+    {
+      "speaker": "",
+      "en": "So boom, that's our first answer.",
+      "zh": "所以砰，那就是我们的第一个答案。",
+      "start": 2069.46,
+      "end": 2071.68
+    },
+    {
+      "speaker": "",
+      "en": "So I'd be feeling quite good now because, although we've got this long summary, that first one wasn't too difficult, I don't think, to find.",
+      "zh": "所以我现在感觉相当好，因为，尽管我们有这个长摘要，第一个答案我觉得并不太难找到。",
+      "start": 2072.16,
+      "end": 2078.72
+    },
+    {
+      "speaker": "",
+      "en": "The summary then continues and there's quite a lot of words between...",
+      "zh": "摘要然后继续，在……之间有相当多的词",
+      "start": 2081.04,
+      "end": 2085.65
+    },
+    {
+      "speaker": "",
+      "en": "That answer question 34 and the next question 35.",
+      "zh": "那个答案第34题和下一道第35题。",
+      "start": 2086.98,
+      "end": 2091.01
+    },
+    {
+      "speaker": "",
+      "en": "Should we just skip those words because there's nothing missing?",
+      "zh": "我们应该跳过那些词吗，因为没有缺失？",
+      "start": 2091.99,
+      "end": 2094.78
+    },
+    {
+      "speaker": "",
+      "en": "Or do you think it would be a good idea to read them?",
+      "zh": "还是你觉得读它们是个好主意？",
+      "start": 2094.84,
+      "end": 2096.5
+    },
+    {
+      "speaker": "",
+      "en": "No, we should understand what's written there.",
+      "zh": "不，我们应该理解那里写的内容。",
+      "start": 2096.52,
+      "end": 2098.99
+    },
+    {
+      "speaker": "",
+      "en": "We need to understand.",
+      "zh": "我们需要理解。",
+      "start": 2099.01,
+      "end": 2100.32
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2100.32,
+      "end": 2100.79
+    },
+    {
+      "speaker": "",
+      "en": "So, and we'll talk about something even more important.",
+      "zh": "所以，我们将谈论一些甚至更重要的东西。",
+      "start": 2101.17,
+      "end": 2104.22
+    },
+    {
+      "speaker": "",
+      "en": "Well, there's nothing more important than understanding.",
+      "zh": "嗯，没有什么比理解更重要。",
+      "start": 2104.24,
+      "end": 2106.2
+    },
+    {
+      "speaker": "",
+      "en": "We'll talk about one more thing in a minute.",
+      "zh": "我们一分钟后谈另一件事。",
+      "start": 2106.22,
+      "end": 2107.42
+    },
+    {
+      "speaker": "",
+      "en": "So can you read the next sentence then in the summary?",
+      "zh": "所以你能读摘要中的下一句吗？",
+      "start": 2107.44,
+      "end": 2111.23
+    },
+    {
+      "speaker": "",
+      "en": "So, although Leonardo da Vinci's city shared many of the ideals of his time, some of his innovations were considered unconventional in their design.",
+      "zh": "所以，尽管莱昂纳多·达·芬奇的城市与他那个时代的许多理想相同，他的一些创新在设计上被认为是非传统的。",
+      "start": 2111.25,
+      "end": 2120.2
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2121.52,
+      "end": 2121.64
+    },
+    {
+      "speaker": "",
+      "en": "So just like we do when we listen, you know, we've got note completion for listening.",
+      "zh": "所以就像我们听力时一样，你知道，我们有听力笔记完成。",
+      "start": 2121.96,
+      "end": 2127.23
+    },
+    {
+      "speaker": "",
+      "en": "There'll be notes which are completed.",
+      "zh": "会有被完成的笔记。",
+      "start": 2127.77,
+      "end": 2129.54
+    },
+    {
+      "speaker": "",
+      "en": "We don't ignore those.",
+      "zh": "我们不忽略那些。",
+      "start": 2129.86,
+      "end": 2130.76
+    },
+    {
+      "speaker": "",
+      "en": "As we're listening, we listen for those because they guide us.",
+      "zh": "当我们听时，我们听那些，因为它们引导我们。",
+      "start": 2131.16,
+      "end": 2135.03
+    },
+    {
+      "speaker": "",
+      "en": "That sentence is going to be here soon, right in the actual passage, so I would be looking for that as I continue reading.",
+      "zh": "那句话很快就会出现，就在实际文章中，所以我继续读时会寻找它。",
+      "start": 2135.79,
+      "end": 2144.73
+    },
+    {
+      "speaker": "",
+      "en": "So we've got um the city shared ideal.",
+      "zh": "所以我们有，嗯，城市共享理想。",
+      "start": 2144.79,
+      "end": 2147.72
+    },
+    {
+      "speaker": "",
+      "en": "Some of his innovations were considered unconventional in their design.",
+      "zh": "他的一些创新在设计上被认为是非传统的。",
+      "start": 2147.78,
+      "end": 2152.43
+    },
+    {
+      "speaker": "",
+      "en": "So that sentence is important because it's going to guide us, show us what bit we can ignore in the text.",
+      "zh": "所以那句话很重要，因为它将引导我们，告诉我们文本中哪部分可以忽略。",
+      "start": 2152.47,
+      "end": 2158.44
+    },
+    {
+      "speaker": "",
+      "en": "Also, the sentence that includes the answer starts with they.",
+      "zh": "另外，包含答案的句子以“它们”开头。",
+      "start": 2158.9,
+      "end": 2163.68
+    },
+    {
+      "speaker": "",
+      "en": "They included features that can be seen in some tower blocks today.",
+      "zh": "它们包括今天在一些塔楼中可以看到的特征。",
+      "start": 2164.14,
+      "end": 2167.77
+    },
+    {
+      "speaker": "",
+      "en": "So we're looking for these tower blocks.",
+      "zh": "所以我们在寻找这些塔楼。",
+      "start": 2167.83,
+      "end": 2169.39
+    },
+    {
+      "speaker": "",
+      "en": "That they, what does that refer to, Nick?",
+      "zh": "那个“它们”，它指什么，Nick？",
+      "start": 2170.07,
+      "end": 2173.04
+    },
+    {
+      "speaker": "",
+      "en": "Innovations.",
+      "zh": "创新。",
+      "start": 2173.06,
+      "end": 2173.8
+    },
+    {
+      "speaker": "",
+      "en": "Innovations, unconventional innovations.",
+      "zh": "创新，非传统的创新。",
+      "start": 2175.03,
+      "end": 2177.54
+    },
+    {
+      "speaker": "",
+      "en": "If you just skipped that sentence, you wouldn't know... What they is referring to, yeah.",
+      "zh": "如果你跳过那句话，你就不会知道……“它们”指什么，是的。",
+      "start": 2177.58,
+      "end": 2183.09
+    },
+    {
+      "speaker": "",
+      "en": "No, and therefore you're not going to understand the text.",
+      "zh": "不，因此你不会理解文本。",
+      "start": 2183.35,
+      "end": 2186.3
+    },
+    {
+      "speaker": "",
+      "en": "So what we're looking for now is some...",
+      "zh": "所以我们现在寻找的是一些……",
+      "start": 2186.74,
+      "end": 2189.57
+    },
+    {
+      "speaker": "",
+      "en": "Unconventional innovations that can be seen in tower blocks today.",
+      "zh": "今天在塔楼中可以看到的非传统创新。",
+      "start": 2189.57,
+      "end": 2193.25
+    },
+    {
+      "speaker": "",
+      "en": "So I think that tower blocks is probably a good word, isn't it?",
+      "zh": "所以我觉得塔楼大概是个好词，不是吗？",
+      "start": 2193.31,
+      "end": 2197.28
+    },
+    {
+      "speaker": "",
+      "en": "And then such as something on the exterior of a building.",
+      "zh": "然后比如建筑物外部的某种东西。",
+      "start": 2197.97,
+      "end": 2201.59
+    },
+    {
+      "speaker": "",
+      "en": "Where is the exterior of a building?",
+      "zh": "建筑物的外部在哪里？",
+      "start": 2202.04,
+      "end": 2203.48
+    },
+    {
+      "speaker": "",
+      "en": "It's the outside, isn't it?",
+      "zh": "是外面，不是吗？",
+      "start": 2203.5,
+      "end": 2204.48
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2205.04,
+      "end": 2205.54
+    },
+    {
+      "speaker": "",
+      "en": "So, at this point... Now, did we read anything about exteriors of buildings?",
+      "zh": "所以，此时……现在，我们读到关于建筑物外部的任何内容了吗？",
+      "start": 2206.06,
+      "end": 2210.69
+    },
+    {
+      "speaker": "",
+      "en": "Not in the previous paragraph, no.",
+      "zh": "在前一段没有，不。",
+      "start": 2210.83,
+      "end": 2212.16
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 2212.42,
+      "end": 2212.66
+    },
+    {
+      "speaker": "",
+      "en": "So really we can just let's keep going then, with paragraph six.",
+      "zh": "所以真的我们可以——我们继续第六段吧。",
+      "start": 2213.04,
+      "end": 2217.19
+    },
+    {
+      "speaker": "",
+      "en": "Six: his plans for a modern and rational city were consistent with Renaissance ideals but, in keeping with his personality, Leonardo included several innovations in his urban design, right?",
+      "zh": "六，他对现代理性城市的计划与文艺复兴理想一致，但与他的个性相符，莱昂纳多在他的城市设计中包括了几项创新，对吧？",
+      "start": 2217.39,
+      "end": 2231.3
+    },
+    {
+      "speaker": "",
+      "en": "So why did you stress innovations then?",
+      "zh": "所以你为什么强调创新？",
+      "start": 2231.5,
+      "end": 2233.11
+    },
+    {
+      "speaker": "",
+      "en": "What have you just seen?",
+      "zh": "你刚看到了什么？",
+      "start": 2233.17,
+      "end": 2234.19
+    },
+    {
+      "speaker": "",
+      "en": "Keywords that we're looking for, isn't it?",
+      "zh": "我们在寻找的关键词，不是吗？",
+      "start": 2234.27,
+      "end": 2235.85
+    },
+    {
+      "speaker": "",
+      "en": "Yes, that was.",
+      "zh": "是的，那是。",
+      "start": 2236.32,
+      "end": 2237.47
+    },
+    {
+      "speaker": "",
+      "en": "Basically, that sentence is almost identical to the next sentence in the summary, isn't it?",
+      "zh": "基本上，那句话与摘要中的下一句几乎相同，不是吗？",
+      "start": 2238.35,
+      "end": 2243.28
+    },
+    {
+      "speaker": "",
+      "en": "So this should be giving us confidence that the answer is coming.",
+      "zh": "所以这应该给我们信心，答案即将到来。",
+      "start": 2243.3,
+      "end": 2246.3
+    },
+    {
+      "speaker": "",
+      "en": "We haven't heard anything about unconventional though yet.",
+      "zh": "但我们还没有听到关于非传统的任何内容。",
+      "start": 2246.32,
+      "end": 2248.67
+    },
+    {
+      "speaker": "",
+      "en": "I suppose that's the only word that's really missing.",
+      "zh": "我想那是唯一真正缺失的词。",
+      "start": 2249.31,
+      "end": 2251.81
+    },
+    {
+      "speaker": "",
+      "en": "And it says next then, second sentence Leonardo wanted the city to be built on several levels, linked with vertical outdoor staircases.",
+      "zh": "它接下来，第二句说莱昂纳多想让城市建在几个层面上，用垂直的户外楼梯连接。",
+      "start": 2251.81,
+      "end": 2260.01
+    },
+    {
+      "speaker": "",
+      "en": "This design can be seen in some of today's high-rise buildings.",
+      "zh": "这种设计可以在今天的一些高层建筑中看到。",
+      "start": 2261.21,
+      "end": 2264.03
+    },
+    {
+      "speaker": "",
+      "en": "So there's your synonym for tower blocks, but was unconventional at the time.",
+      "zh": "所以那是你塔楼的同义词，但在当时是非传统的。",
+      "start": 2264.05,
+      "end": 2270.13
+    },
+    {
+      "speaker": "",
+      "en": "So we've got like a perfect storm of all the key words there, haven't we?",
+      "zh": "所以我们那里有所有关键词的完美风暴，对吧？",
+      "start": 2270.13,
+      "end": 2276.72
+    },
+    {
+      "speaker": "",
+      "en": "Unconventional, high-rise building.",
+      "zh": "非传统的高层建筑。",
+      "start": 2277.48,
+      "end": 2279.52
+    },
+    {
+      "speaker": "",
+      "en": "So once you get to that point where you're seeing all of the words, you really want to just go back again, read the sentence and start thinking have I read something that can fit?",
+      "zh": "所以一旦你到达看到所有词的那一点，你真的想回去再读句子，开始想我读过什么能适合？",
+      "start": 2279.9,
+      "end": 2288.41
+    },
+    {
+      "speaker": "",
+      "en": "So they included features that can be seen in some tower blocks today, such as something on the exterior of buildings.",
+      "zh": "所以它们包括今天在一些塔楼中可以看到的特征，比如建筑物外部的某种东西。",
+      "start": 2288.41,
+      "end": 2296.36
+    },
+    {
+      "speaker": "",
+      "en": "Have we read anything about exterior there?",
+      "zh": "我们读过关于外部的任何内容吗？",
+      "start": 2297.82,
+      "end": 2300.17
+    },
+    {
+      "speaker": "",
+      "en": "We did.",
+      "zh": "我们读过。",
+      "start": 2300.19,
+      "end": 2300.47
+    },
+    {
+      "speaker": "",
+      "en": "We read the word outdoor.",
+      "zh": "我们读到了“户外”这个词。",
+      "start": 2300.53,
+      "end": 2301.94
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2302.61,
+      "end": 2303.11
+    },
+    {
+      "speaker": "",
+      "en": "So here they wanted linked with vertical outdoor.",
+      "zh": "所以在这里他们想用垂直的户外……连接。",
+      "start": 2303.71,
+      "end": 2307.13
+    },
+    {
+      "speaker": "",
+      "en": "And what are they outdoors?",
+      "zh": "户外的是什么？",
+      "start": 2307.15,
+      "end": 2308.37
+    },
+    {
+      "speaker": "",
+      "en": "Staircases.",
+      "zh": "楼梯。",
+      "start": 2308.41,
+      "end": 2309.13
+    },
+    {
+      "speaker": "",
+      "en": "Staircases.",
+      "zh": "楼梯。",
+      "start": 2309.92,
+      "end": 2311.34
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2311.36,
+      "end": 2311.7
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2311.72,
+      "end": 2311.82
+    },
+    {
+      "speaker": "",
+      "en": "So this design, i.e. the outdoor staircases, can be seen in today's high-rise buildings.",
+      "zh": "所以这种设计，即户外楼梯，可以在今天的高层建筑中看到。",
+      "start": 2312.21,
+      "end": 2318.32
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, this is why you've got to read the whole thing.",
+      "zh": "所以，你知道，这就是为什么你必须读完整内容。",
+      "start": 2319.15,
+      "end": 2321.19
+    },
+    {
+      "speaker": "",
+      "en": "If you're just scanning for high-rise buildings...",
+      "zh": "如果你只是扫描寻找高层建筑……",
+      "start": 2321.25,
+      "end": 2325.24
+    },
+    {
+      "speaker": "",
+      "en": "You're going to start with the sentence, this design can be seen in today's high-rise building.",
+      "zh": "你会从这句话开始，这种设计可以在今天的高层建筑中看到。",
+      "start": 2325.86,
+      "end": 2331.93
+    },
+    {
+      "speaker": "",
+      "en": "But the answer.",
+      "zh": "但答案。",
+      "start": 2332.39,
+      "end": 2333.13
+    },
+    {
+      "speaker": "",
+      "en": "The answer sentence before, they kind of reversed it, haven't they?",
+      "zh": "前一句，他们有点把它颠倒了，对吧？",
+      "start": 2333.19,
+      "end": 2335.7
+    },
+    {
+      "speaker": "",
+      "en": "They've reversed it.",
+      "zh": "他们把它颠倒了。",
+      "start": 2336.42,
+      "end": 2337.22
+    },
+    {
+      "speaker": "",
+      "en": "This is why you know, if you read and understand and then try and put the answer in, it is a lot better.",
+      "zh": "这就是为什么你知道，如果你读并理解，然后试着填入答案，会好得多。",
+      "start": 2337.62,
+      "end": 2343.74
+    },
+    {
+      "speaker": "",
+      "en": "However, if you are scanning and you do find high-rise buildings and you see that the sentence begins with referencing this, it's always a good idea to go back and read the previous sentence so you can understand what this is, absolutely.",
+      "zh": "然而，如果你在扫描，你找到了高层建筑，你看到句子以指代“这”开头，回去读前一句总是个好主意，这样你就能理解“这”是什么，绝对。",
+      "start": 2343.74,
+      "end": 2358.36
+    },
+    {
+      "speaker": "",
+      "en": "And, to be honest, you know if you got really really good.",
+      "zh": "说实话，你知道如果你真的真的很厉害。",
+      "start": 2358.49,
+      "end": 2361.06
+    },
+    {
+      "speaker": "",
+      "en": "You can start using these things to very, very quickly, almost pinball to the right word.",
+      "zh": "你可以开始使用这些东西非常非常快地，几乎像弹球一样跳到正确的词。",
+      "start": 2361.14,
+      "end": 2367.49
+    },
+    {
+      "speaker": "",
+      "en": "You know well, it's not here, it's got to be before and it's got to be before and after this.",
+      "zh": "你知道，嗯，它不在这里，它必须在之前，它必须在之前和之后。",
+      "start": 2367.55,
+      "end": 2371.36
+    },
+    {
+      "speaker": "",
+      "en": "So you know if you're really really good, like Nick and I.",
+      "zh": "所以你知道如果你真的真的很厉害，像 Nick 和我一样。",
+      "start": 2371.38,
+      "end": 2375.82
+    },
+    {
+      "speaker": "",
+      "en": "You know you might not need for these questions to read everything through, but I think it is so much easier if you do.",
+      "zh": "你知道你可能不需要为这些题读完一切，但我觉得如果你读，会容易得多。",
+      "start": 2376.1,
+      "end": 2381.41
+    },
+    {
+      "speaker": "",
+      "en": "You know, unless you're going for world record IELTS and need to do the whole test in like 20 minutes just read.",
+      "zh": "你知道，除非你追求世界纪录雅思，需要在20分钟内做完整套测试，否则就读吧。",
+      "start": 2382.29,
+      "end": 2389.19
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2389.21,
+      "end": 2389.35
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so what have we got now?",
+      "zh": "好，所以我们现在有什么？",
+      "start": 2389.45,
+      "end": 2390.79
+    },
+    {
+      "speaker": "",
+      "en": "It says I like.",
+      "zh": "它说，我喜欢。",
+      "start": 2390.91,
+      "end": 2391.65
+    },
+    {
+      "speaker": "",
+      "en": "So the next paragraph starts with the sentence in the summary says Leonardo da Vinci wasn't only an architect.",
+      "zh": "所以下一段以摘要中的句子开始，说莱昂纳多·达·芬奇不仅仅是一位建筑师。",
+      "start": 2391.91,
+      "end": 2399.12
+    },
+    {
+      "speaker": "",
+      "en": "I have a feeling that's a guiding sentence as well, that's probably you know once you read architect or not just an architect that's going to tell us the next answer is coming so what's the next sentence Nick with a space: his expertise in something was evident in his plans for artificial canals within his ideal city, right?",
+      "zh": "我有一种感觉那也是引导句，那大概是你知道，一旦你读到建筑师或不仅仅是建筑师，那会告诉我们下一个答案即将到来，所以下一句是什么，Nick，带空缺的：他在某种东西方面的专长在他的理想之城内人工运河的计划中显而易见，对吧。",
+      "start": 2399.4,
+      "end": 2424.99
+    },
+    {
+      "speaker": "",
+      "en": "So if you're going to make a plan for an artificial canal, what would you need to be an expert in?",
+      "zh": "所以如果你要为人工运河做计划，你需要在哪方面是专家？",
+      "start": 2425.04,
+      "end": 2429.59
+    },
+    {
+      "speaker": "",
+      "en": "Probably physics or something like that.",
+      "zh": "大概是物理或类似的东西。",
+      "start": 2432.69,
+      "end": 2434.57
+    },
+    {
+      "speaker": "",
+      "en": "I'm like, water?",
+      "zh": "我就像，水？",
+      "start": 2434.74,
+      "end": 2435.82
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 2437.16,
+      "end": 2437.52
+    },
+    {
+      "speaker": "",
+      "en": "Well, because an architect, if you want to build a canal, you need to be more than just an architect.",
+      "zh": "嗯，因为建筑师，如果你想建运河，你需要不只是建筑师。",
+      "start": 2437.54,
+      "end": 2442.37
+    },
+    {
+      "speaker": "",
+      "en": "You need to understand how wide it needs to be, like how much water it can hold, etc, etc.",
+      "zh": "你需要理解它需要多宽，比如它能容纳多少水，等等等等。",
+      "start": 2442.39,
+      "end": 2447.5
+    },
+    {
+      "speaker": "",
+      "en": "So it's not just, you know, designing the facade of a building or...",
+      "zh": "所以它不只是，你知道，设计建筑物的立面或……",
+      "start": 2448.18,
+      "end": 2451.11
+    },
+    {
+      "speaker": "",
+      "en": "Or the shape.",
+      "zh": "或形状。",
+      "start": 2452.56,
+      "end": 2453.14
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2453.28,
+      "end": 2453.57
+    },
+    {
+      "speaker": "",
+      "en": "So there's going to be some other skill that he's blessed with.",
+      "zh": "所以会有他被赋予的某种其他技能。",
+      "start": 2453.87,
+      "end": 2458.3
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2458.42,
+      "end": 2458.52
+    },
+    {
+      "speaker": "",
+      "en": "I agree.",
+      "zh": "我同意。",
+      "start": 2459.49,
+      "end": 2460.04
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 2460.1,
+      "end": 2460.42
+    },
+    {
+      "speaker": "",
+      "en": "So why don't you start with this next paragraph then?",
+      "zh": "所以你为什么不从这下一段开始？",
+      "start": 2460.44,
+      "end": 2462.46
+    },
+    {
+      "speaker": "",
+      "en": "While in the upper layers of the city, people could walk undisturbed between elegant palaces and streets, the lower layer was the place for services, trade, transport and industry.",
+      "zh": "在城市的上层，人们可以在优雅的宫殿和街道之间不受打扰地行走，下层是服务、贸易、运输和工业的地方。",
+      "start": 2462.62,
+      "end": 2471.99
+    },
+    {
+      "speaker": "",
+      "en": "Nothing yet.",
+      "zh": "还没有。",
+      "start": 2472.17,
+      "end": 2472.75
+    },
+    {
+      "speaker": "",
+      "en": "But the true originality of Leonardo's vision was its fusion of architecture and engineering.",
+      "zh": "但莱昂纳多愿景的真正独创性在于建筑与工程的融合。",
+      "start": 2473.59,
+      "end": 2479.24
+    },
+    {
+      "speaker": "",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 2480.36,
+      "end": 2481.49
+    },
+    {
+      "speaker": "",
+      "en": "So we've got there, he wasn't only an architect.",
+      "zh": "所以我们那里有，他不仅仅是建筑师。",
+      "start": 2481.49,
+      "end": 2485.53
+    },
+    {
+      "speaker": "",
+      "en": "So we've got architecture.",
+      "zh": "所以我们有建筑。",
+      "start": 2486.23,
+      "end": 2490.48
+    },
+    {
+      "speaker": "",
+      "en": "So what is he saying?",
+      "zh": "所以他在说什么？",
+      "start": 2490.5,
+      "end": 2491.3
+    },
+    {
+      "speaker": "",
+      "en": "He's not just an architect, he's also... An engineer, clearly.",
+      "zh": "他不只是建筑师，他还是……工程师，显然。",
+      "start": 2491.34,
+      "end": 2493.99
+    },
+    {
+      "speaker": "",
+      "en": "An engineer.",
+      "zh": "工程师。",
+      "start": 2494.37,
+      "end": 2495.11
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2495.17,
+      "end": 2495.37
+    },
+    {
+      "speaker": "",
+      "en": "Well, let's keep going.",
+      "zh": "嗯，我们继续。",
+      "start": 2497.13,
+      "end": 2498.77
+    },
+    {
+      "speaker": "",
+      "en": "Leonardo designed extensive hydraulic.",
+      "zh": "莱昂纳多设计了广泛的水力……",
+      "start": 2498.79,
+      "end": 2501.32
+    },
+    {
+      "speaker": "",
+      "en": "There's a word which means water hydraulic plants to create artificial canals.",
+      "zh": "有一个词意思是水，水力设施，以创造人工运河。",
+      "start": 2501.34,
+      "end": 2506.31
+    },
+    {
+      "speaker": "",
+      "en": "Hello, throughout the city.",
+      "zh": "你好，遍布城市。",
+      "start": 2506.35,
+      "end": 2508.09
+    },
+    {
+      "speaker": "",
+      "en": "So I think that's going to be our answer there, isn't it?",
+      "zh": "所以我觉得那将是我们的答案，不是吗？",
+      "start": 2509.03,
+      "end": 2511.02
+    },
+    {
+      "speaker": "",
+      "en": "And does the word engineering fit?",
+      "zh": "“工程”这个词适合吗？",
+      "start": 2512.84,
+      "end": 2514.63
+    },
+    {
+      "speaker": "",
+      "en": "It does.",
+      "zh": "适合。",
+      "start": 2515.96,
+      "end": 2516.7
+    },
+    {
+      "speaker": "",
+      "en": "It does.",
+      "zh": "适合。",
+      "start": 2516.72,
+      "end": 2517.14
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2517.16,
+      "end": 2517.46
+    },
+    {
+      "speaker": "",
+      "en": "So the canal is regulated by locks and basins.",
+      "zh": "所以运河由船闸和水池调节。",
+      "start": 2517.72,
+      "end": 2519.89
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, I kept reading that thinking, is there another specific word exactly for water?",
+      "zh": "所以，你知道，我一直读那个，想，有没有另一个专门指水的词？",
+      "start": 2519.93,
+      "end": 2525.05
+    },
+    {
+      "speaker": "",
+      "en": "But actually...",
+      "zh": "但实际上……",
+      "start": 2525.09,
+      "end": 2526.46
+    },
+    {
+      "speaker": "",
+      "en": "He was an expert in architecture and engineering.",
+      "zh": "他是建筑和工程方面的专家。",
+      "start": 2526.72,
+      "end": 2530.47
+    },
+    {
+      "speaker": "",
+      "en": "So they've done that in a really clever way, I think, actually.",
+      "zh": "所以他们以一种非常聪明的方式做了那件事，我觉得，其实。",
+      "start": 2530.55,
+      "end": 2534.1
+    },
+    {
+      "speaker": "",
+      "en": "Okay, good.",
+      "zh": "好的，很好。",
+      "start": 2535.12,
+      "end": 2536.32
+    },
+    {
+      "speaker": "",
+      "en": "So we've then got an extra sentence again which says in the summary he also believed that the height of houses could relate to the width of streets in case earthquakes occurred.",
+      "zh": "所以我们然后又有一句额外的句子，摘要中说他还相信房屋的高度可以与街道的宽度相关，以防地震发生。",
+      "start": 2536.54,
+      "end": 2549.29
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that's pretty incredible.",
+      "zh": "我是说，那相当不可思议。",
+      "start": 2549.49,
+      "end": 2550.62
+    },
+    {
+      "speaker": "",
+      "en": "We've got a nice earthquakes word there, yes, so there's no space there.",
+      "zh": "我们那里有很好的“地震”词，是的，所以那里没有空缺。",
+      "start": 2550.68,
+      "end": 2555.95
+    },
+    {
+      "speaker": "",
+      "en": "I'm still reading it because I want to know what I'm going to read next and I can forget.",
+      "zh": "我仍然在读它，因为我想知道我接下来要读什么，我可以忘记。",
+      "start": 2556.11,
+      "end": 2559.66
+    },
+    {
+      "speaker": "",
+      "en": "The design of many cities in Italy today follows this something.",
+      "zh": "今天意大利许多城市的设计遵循这个某种东西。",
+      "start": 2559.7,
+      "end": 2565.75
+    },
+    {
+      "speaker": "",
+      "en": "So when we're talking about this, what is that referring to in general there then, Nick?",
+      "zh": "所以当我们谈论这个时，那一般指什么，Nick？",
+      "start": 2566.25,
+      "end": 2569.96
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be an example of something, isn't it?",
+      "zh": "它将是某种东西的例子，不是吗？",
+      "start": 2571.06,
+      "end": 2573.1
+    },
+    {
+      "speaker": "",
+      "en": "Or something mentioned from the previous sentence.",
+      "zh": "或前一句提到的某种东西。",
+      "start": 2573.78,
+      "end": 2575.87
+    },
+    {
+      "speaker": "",
+      "en": "I think something about, to summarize this design with the earthquakes, right?",
+      "zh": "我觉得是关于总结这个带地震的设计，对吧？",
+      "start": 2576.2,
+      "end": 2581.53
+    },
+    {
+      "speaker": "",
+      "en": "So let's keep reading.",
+      "zh": "所以我们继续读。",
+      "start": 2581.59,
+      "end": 2585.58
+    },
+    {
+      "speaker": "",
+      "en": "So it's the bottom of that paragraph.",
+      "zh": "所以那是那段的底部。",
+      "start": 2586.56,
+      "end": 2587.79
+    },
+    {
+      "speaker": "",
+      "en": "Leonardo also thought...",
+      "zh": "莱昂纳多还认为……",
+      "start": 2587.85,
+      "end": 2589.57
+    },
+    {
+      "speaker": "",
+      "en": "Leonardo also thought that the width of the streets ought to match the average height of the adjacent houses.",
+      "zh": "莱昂纳多还认为街道的宽度应该与相邻房屋的平均高度相匹配。",
+      "start": 2589.94,
+      "end": 2594.77
+    },
+    {
+      "speaker": "",
+      "en": "So that's kind of what we read there.",
+      "zh": "所以那有点像我们那里读到的。",
+      "start": 2594.93,
+      "end": 2596.39
+    },
+    {
+      "speaker": "",
+      "en": "A rule still followed in many contemporary cities across Italy to allow access to sun and reduce the risk of damage from earthquakes.",
+      "zh": "一条仍被意大利许多当代城市遵循的规则，以允许阳光进入并减少地震损坏的风险。",
+      "start": 2597.17,
+      "end": 2604.85
+    },
+    {
+      "speaker": "",
+      "en": "We've got our key word at the end.",
+      "zh": "我们在结尾有关键词。",
+      "start": 2604.91,
+      "end": 2606.47
+    },
+    {
+      "speaker": "",
+      "en": "They've done the same thing here as in the previous paragraph, so they've given us the second sentence at the end of this paragraph and the third sentence is hiding in the middle, and I think I found the word which would fit Mm-hmm.",
+      "zh": "他们在这里做了与前一段相同的事情，所以他们给了我们这段结尾的第二句，第三句藏在中间，我觉得我找到了适合的词，嗯哼。",
+      "start": 2606.83,
+      "end": 2623.23
+    },
+    {
+      "speaker": "",
+      "en": "Design of many cities in Italy today follows this what?",
+      "zh": "今天意大利许多城市的设计遵循这个什么？",
+      "start": 2623.29,
+      "end": 2627.04
+    },
+    {
+      "speaker": "",
+      "en": "And in the text it says a rule still followed in many contemporary cities across Italy.",
+      "zh": "文本中说一条仍被意大利许多当代城市遵循的规则。",
+      "start": 2627.62,
+      "end": 2633.45
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2634.58,
+      "end": 2634.76
+    },
+    {
+      "speaker": "",
+      "en": "So it's a rule.",
+      "zh": "所以它是一条规则。",
+      "start": 2634.78,
+      "end": 2635.5
+    },
+    {
+      "speaker": "",
+      "en": "Follows this rule.",
+      "zh": "遵循这条规则。",
+      "start": 2635.52,
+      "end": 2636.28
+    },
+    {
+      "speaker": "",
+      "en": "It's a rule.",
+      "zh": "它是一条规则。",
+      "start": 2636.3,
+      "end": 2636.74
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2636.88,
+      "end": 2637.01
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, a rule still followed.",
+      "zh": "是的，一条仍被遵循的规则。",
+      "start": 2637.01,
+      "end": 2639.35
+    },
+    {
+      "speaker": "",
+      "en": "That's tricky because that's actually a reduced relative clause.",
+      "zh": "那很棘手，因为那实际上是一个省略的关系从句。",
+      "start": 2639.39,
+      "end": 2643.38
+    },
+    {
+      "speaker": "",
+      "en": "It should be a rule which is still followed.",
+      "zh": "它应该是“一条仍被遵循的规则”。",
+      "start": 2643.42,
+      "end": 2645.96
+    },
+    {
+      "speaker": "",
+      "en": "So it's passive, right.",
+      "zh": "所以它是被动的，对。",
+      "start": 2646.0,
+      "end": 2647.65
+    },
+    {
+      "speaker": "",
+      "en": "So Italy follows the rule.",
+      "zh": "所以意大利遵循规则。",
+      "start": 2648.07,
+      "end": 2649.75
+    },
+    {
+      "speaker": "",
+      "en": "So it's a rule that is still followed.",
+      "zh": "所以它是一条仍被遵循的规则。",
+      "start": 2649.89,
+      "end": 2652.02
+    },
+    {
+      "speaker": "",
+      "en": "So exactly that is a rule.",
+      "zh": "所以正是那是一条规则。",
+      "start": 2652.36,
+      "end": 2653.65
+    },
+    {
+      "speaker": "",
+      "en": "But again, all of this summary, it's just playing, isn't it, with the organization of information.",
+      "zh": "但同样，所有这个摘要，它只是在玩弄，不是吗，信息的组织。",
+      "start": 2653.65,
+      "end": 2658.76
+    },
+    {
+      "speaker": "",
+      "en": "Everything's there.",
+      "zh": "一切都在那里。",
+      "start": 2658.9,
+      "end": 2659.48
+    },
+    {
+      "speaker": "",
+      "en": "We're just moving sentences, as you said.",
+      "zh": "我们只是移动句子，正如你说的。",
+      "start": 2659.56,
+      "end": 2661.96
+    },
+    {
+      "speaker": "",
+      "en": "We're using passive.",
+      "zh": "我们在用被动语态。",
+      "start": 2662.24,
+      "end": 2663.13
+    },
+    {
+      "speaker": "",
+      "en": "We're using active.",
+      "zh": "我们在用主动语态。",
+      "start": 2663.15,
+      "end": 2664.05
+    },
+    {
+      "speaker": "",
+      "en": "That's why you've got to read it all.",
+      "zh": "这就是为什么你必须读完它。",
+      "start": 2664.43,
+      "end": 2666.34
+    },
+    {
+      "speaker": "",
+      "en": "And then go back and sort of your brain will probably organize it all for you, to be honest.",
+      "zh": "然后回去，你的大脑大概会为你组织好一切，说实话。",
+      "start": 2666.53,
+      "end": 2671.76
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2672.52,
+      "end": 2672.82
+    },
+    {
+      "speaker": "",
+      "en": "We've only got a couple of paragraphs left, but we've got three answers.",
+      "zh": "我们只剩下几段了，但我们有三个答案。",
+      "start": 2673.56,
+      "end": 2677.25
+    },
+    {
+      "speaker": "",
+      "en": "So the next sentence with the missing word says while some cities from something times have aspects that can also be found in Leonardo's designs,",
+      "zh": "所以下一句带缺失词的说，虽然来自某种时代的一些城市有也可以在莱昂纳多设计中找到的方面，",
+      "start": 2677.29,
+      "end": 2688.53
+    },
+    {
+      "speaker": "",
+      "en": "his ideas weren't put into practice until long after his death.",
+      "zh": "他的想法直到他去世后很久才付诸实践。",
+      "start": 2688.53,
+      "end": 2692.43
+    },
+    {
+      "speaker": "",
+      "en": "What type of word are we going to look for in that question?",
+      "zh": "我们将在那道题中寻找什么类型的词？",
+      "start": 2693.57,
+      "end": 2696.3
+    },
+    {
+      "speaker": "",
+      "en": "Well, cities from something times.",
+      "zh": "嗯，来自某种时代的城市。",
+      "start": 2696.38,
+      "end": 2698.24
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2698.62,
+      "end": 2698.86
+    },
+    {
+      "speaker": "",
+      "en": "And what would be like if you throw out some words that could go in there from what sort of times?",
+      "zh": "如果你抛出一些可以填进去的词，来自什么时代？",
+      "start": 2698.88,
+      "end": 2703.21
+    },
+    {
+      "speaker": "",
+      "en": "Ancient times.",
+      "zh": "古代。",
+      "start": 2703.27,
+      "end": 2704.49
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2705.01,
+      "end": 2705.85
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be a summary of a time period, isn't it?",
+      "zh": "它将是一个时间段的总结，不是吗？",
+      "start": 2705.87,
+      "end": 2708.11
+    },
+    {
+      "speaker": "",
+      "en": "From ancient times, from, I don't know, Victorian times.",
+      "zh": "来自古代，来自，我不知道，维多利亚时代。",
+      "start": 2708.23,
+      "end": 2714.0
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 2714.02,
+      "end": 2714.56
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2714.6,
+      "end": 2714.84
+    },
+    {
+      "speaker": "",
+      "en": "So while some cities from some times have aspects that can also be found in Leonardo's designs.",
+      "zh": "所以虽然来自某些时代的一些城市有也可以在莱昂纳多设计中找到的方面。",
+      "start": 2715.36,
+      "end": 2720.63
+    },
+    {
+      "speaker": "",
+      "en": "So we're looking for some sort of time period.",
+      "zh": "所以我们在寻找某种时间段。",
+      "start": 2721.09,
+      "end": 2723.21
+    },
+    {
+      "speaker": "",
+      "en": "So let's read the next paragraph, Nick.",
+      "zh": "所以我们读下一段，Nick。",
+      "start": 2723.27,
+      "end": 2725.5
+    },
+    {
+      "speaker": "",
+      "en": "Although some of these features existed in Roman cities before Leonardo's drawings, there had never been a multi-level, compact city which was thoroughly technically conceived.",
+      "zh": "尽管这些特征中的一些在莱昂纳多图纸之前就存在于罗马城市中，但从未有过一座多层、紧凑、在技术上彻底构思的城市。",
+      "start": 2725.51,
+      "end": 2736.26
+    },
+    {
+      "speaker": "",
+      "en": "It's just there, isn't it?",
+      "zh": "它就在那里，不是吗？",
+      "start": 2737.76,
+      "end": 2738.85
+    },
+    {
+      "speaker": "",
+      "en": "Roman.",
+      "zh": "罗马。",
+      "start": 2738.89,
+      "end": 2739.21
+    },
+    {
+      "speaker": "",
+      "en": "There we go.",
+      "zh": "我们找到了。",
+      "start": 2739.81,
+      "end": 2740.23
+    },
+    {
+      "speaker": "",
+      "en": "Roman times.",
+      "zh": "罗马时代。",
+      "start": 2740.49,
+      "end": 2741.27
+    },
+    {
+      "speaker": "",
+      "en": "So they've kind of changed it.",
+      "zh": "所以他们有点改变了它。",
+      "start": 2741.55,
+      "end": 2742.47
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't say the Roman period.",
+      "zh": "它没说罗马时期。",
+      "start": 2742.88,
+      "end": 2744.94
+    },
+    {
+      "speaker": "",
+      "en": "It says in Roman cities, but that means in Roman times.",
+      "zh": "它说在罗马城市中，但那意味着在罗马时代。",
+      "start": 2744.96,
+      "end": 2749.71
+    },
+    {
+      "speaker": "",
+      "en": "Okay, what's the next one with a gap?",
+      "zh": "好，下一道带空缺的是什么？",
+      "start": 2749.76,
+      "end": 2752.17
+    },
+    {
+      "speaker": "",
+      "en": "Beep is one example of a city that was redesigned in the 19th century in the way that Leonardo had envisioned.",
+      "zh": "哔——是一个城市的例子，它在19世纪以莱昂纳多设想的方式被重新设计。",
+      "start": 2752.37,
+      "end": 2762.01
+    },
+    {
+      "speaker": "",
+      "en": "So we're looking now for the name of the city, aren't we?",
+      "zh": "所以我们现在在寻找城市的名字，不是吗？",
+      "start": 2762.03,
+      "end": 2764.37
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it must be.",
+      "zh": "是的，肯定是。",
+      "start": 2764.39,
+      "end": 2765.16
+    },
+    {
+      "speaker": "",
+      "en": "Now just out of interest though Nick, if you've got the 19th century, what years are the 19th century?",
+      "zh": "现在只是出于兴趣，Nick，如果你有19世纪，19世纪是哪些年份？",
+      "start": 2765.79,
+      "end": 2770.98
+    },
+    {
+      "speaker": "",
+      "en": "The 1800s.",
+      "zh": "1800年代。",
+      "start": 2771.0,
+      "end": 2771.84
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2773.2,
+      "end": 2773.48
+    },
+    {
+      "speaker": "",
+      "en": "So it's like 1801 or 1802.",
+      "zh": "所以它像1801或1802年。",
+      "start": 2773.5,
+      "end": 2774.86
+    },
+    {
+      "speaker": "",
+      "en": "To 1899.",
+      "zh": "到1899年。",
+      "start": 2775.39,
+      "end": 2777.29
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2778.15,
+      "end": 2778.51
+    },
+    {
+      "speaker": "",
+      "en": "So if you've ever with centuries, you need to go back in terms of the year.",
+      "zh": "所以如果你对世纪有困惑，你需要就年份往回推。",
+      "start": 2778.67,
+      "end": 2781.89
+    },
+    {
+      "speaker": "",
+      "en": "So the 19th century is actually 1800 to 1899.",
+      "zh": "所以19世纪实际上是1800到1899年。",
+      "start": 2781.93,
+      "end": 2785.38
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2785.44,
+      "end": 2786.72
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2787.86,
+      "end": 2788.33
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look.",
+      "zh": "我们看看。",
+      "start": 2789.45,
+      "end": 2789.85
+    },
+    {
+      "speaker": "",
+      "en": "So... Let's start then with Indeed.",
+      "zh": "所以……我们从“确实”开始。",
+      "start": 2789.87,
+      "end": 2791.56
+    },
+    {
+      "speaker": "",
+      "en": "Indeed.",
+      "zh": "确实。",
+      "start": 2791.6,
+      "end": 2791.98
+    },
+    {
+      "speaker": "",
+      "en": "Indeed.",
+      "zh": "确实。",
+      "start": 2792.98,
+      "end": 2793.22
+    },
+    {
+      "speaker": "",
+      "en": "It wasn't until the 19th century that some of his ideas were applied.",
+      "zh": "直到19世纪，他的一些想法才被应用。",
+      "start": 2793.56,
+      "end": 2797.55
+    },
+    {
+      "speaker": "",
+      "en": "For example, the subdivision of the city by function, with services and infrastructures located in the lower levels and wide and well-ventilated boulevards and walkways above for residents, is an idea that can be found in Georges-Eugène Haussmann's renovation of Paris under Emperor Napoleon III between 1853 and 1870.",
+      "zh": "例如，按功能划分城市，服务和基础设施位于较低层，宽阔通风良好的林荫大道和步道在上方供居民使用，这个想法可以在乔治-欧仁·奥斯曼在拿破仑三世皇帝统治下于1853至1870年间对巴黎的改造中找到。",
+      "start": 2797.59,
+      "end": 2822.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2822.65,
+      "end": 2826.02
+    },
+    {
+      "speaker": "",
+      "en": "I have a feeling.",
+      "zh": "我有一种感觉。",
+      "start": 2827.57,
+      "end": 2828.47
+    },
+    {
+      "speaker": "",
+      "en": "I mean, what's the answer?",
+      "zh": "我是说，答案是什么？",
+      "start": 2828.49,
+      "end": 2829.45
+    },
+    {
+      "speaker": "",
+      "en": "It's Paris, of course.",
+      "zh": "当然是巴黎。",
+      "start": 2829.47,
+      "end": 2830.46
+    },
+    {
+      "speaker": "",
+      "en": "It's Paris.",
+      "zh": "是巴黎。",
+      "start": 2830.78,
+      "end": 2831.34
+    },
+    {
+      "speaker": "",
+      "en": "I don't really know.",
+      "zh": "我真的不知道。",
+      "start": 2832.06,
+      "end": 2832.96
+    },
+    {
+      "speaker": "",
+      "en": "There's no kind of distractor for this question.",
+      "zh": "这道题没有干扰项。",
+      "start": 2832.98,
+      "end": 2837.13
+    },
+    {
+      "speaker": "",
+      "en": "I don't know why a student would write anything other than Paris, because there is no other city there.",
+      "zh": "我不知道为什么学生会写巴黎以外的任何东西，因为那里没有其他城市。",
+      "start": 2837.41,
+      "end": 2843.38
+    },
+    {
+      "speaker": "",
+      "en": "Unless someone might write Roman.",
+      "zh": "除非有人可能写罗马。",
+      "start": 2843.78,
+      "end": 2846.66
+    },
+    {
+      "speaker": "",
+      "en": "Potentially, I guess.",
+      "zh": "可能，我想。",
+      "start": 2846.68,
+      "end": 2847.74
+    },
+    {
+      "speaker": "",
+      "en": "Because it says Roman cities, they might have got confused.",
+      "zh": "因为它说罗马城市，他们可能混淆了。",
+      "start": 2848.11,
+      "end": 2852.34
+    },
+    {
+      "speaker": "",
+      "en": "But anyway, I mean so far Nick, although it's a really long summary, how difficult would you say it is at this point?",
+      "zh": "但无论如何，我是说到目前为止，Nick，尽管它是一个很长的摘要，你会说此时它有多难？",
+      "start": 2852.36,
+      "end": 2859.08
+    },
+    {
+      "speaker": "",
+      "en": "Not too difficult, to be honest, is it?",
+      "zh": "不太难，说实话，不是吗？",
+      "start": 2859.1,
+      "end": 2861.12
+    },
+    {
+      "speaker": "",
+      "en": "I think if you're reading, you're understanding, you're carefully going through.",
+      "zh": "我觉得如果你在读，你在理解，你仔细地过一遍。",
+      "start": 2861.68,
+      "end": 2865.59
+    },
+    {
+      "speaker": "",
+      "en": "I would be quite happy at this point.",
+      "zh": "我此时会相当开心。",
+      "start": 2865.61,
+      "end": 2868.23
+    },
+    {
+      "speaker": "",
+      "en": "We've only got one question left.",
+      "zh": "我们只剩一道题了。",
+      "start": 2869.79,
+      "end": 2871.94
+    },
+    {
+      "speaker": "",
+      "en": "So in the summary, the final sentence says his ideas are also relevant to today's world, where building something no longer seems to be the best thing.",
+      "zh": "所以在摘要中，最后一句说他的想法也与今天的世界相关，在今天，建造某种东西似乎不再是最好的事情。",
+      "start": 2872.06,
+      "end": 2882.86
+    },
+    {
+      "speaker": "",
+      "en": "So we're looking for building something is not good.",
+      "zh": "所以我们在寻找建造某种东西不好。",
+      "start": 2883.29,
+      "end": 2887.94
+    },
+    {
+      "speaker": "",
+      "en": "So that's going to be a noun again, isn't it?",
+      "zh": "所以那又将是一个名词，不是吗？",
+      "start": 2887.96,
+      "end": 2890.64
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2891.85,
+      "end": 2892.01
+    },
+    {
+      "speaker": "",
+      "en": "Let's see.",
+      "zh": "我们看看。",
+      "start": 2892.43,
+      "end": 2892.81
+    },
+    {
+      "speaker": "",
+      "en": "Or should we predict the missing word, do you think?",
+      "zh": "还是我们应该预测缺失的词，你觉得？",
+      "start": 2893.85,
+      "end": 2895.63
+    },
+    {
+      "speaker": "",
+      "en": "I'll be honest, Nick, I've done it.",
+      "zh": "说实话，Nick，我已经做过了。",
+      "start": 2897.29,
+      "end": 2898.47
+    },
+    {
+      "speaker": "",
+      "en": "So you predict.",
+      "zh": "所以你来预测。",
+      "start": 2898.51,
+      "end": 2899.28
+    },
+    {
+      "speaker": "",
+      "en": "Because I was thinking, what could we be building?",
+      "zh": "因为我在想，我们可能在建造什么？",
+      "start": 2899.44,
+      "end": 2901.78
+    },
+    {
+      "speaker": "",
+      "en": "Building... skyscrapers, building.",
+      "zh": "建造……摩天大楼，建造。",
+      "start": 2901.86,
+      "end": 2905.34
+    },
+    {
+      "speaker": "",
+      "en": "I was thinking of a type of house, right?",
+      "zh": "我在想一种房子，对吧？",
+      "start": 2905.44,
+      "end": 2907.62
+    },
+    {
+      "speaker": "",
+      "en": "Maybe it's about the amount of space that's used up.",
+      "zh": "也许它关乎被占用的空间量。",
+      "start": 2910.31,
+      "end": 2912.78
+    },
+    {
+      "speaker": "",
+      "en": "Because this type of design obviously takes up a lot of space.",
+      "zh": "因为这种设计显然占用很多空间。",
+      "start": 2914.28,
+      "end": 2917.7
+    },
+    {
+      "speaker": "",
+      "en": "So maybe it's something to do with that.",
+      "zh": "所以也许它与那有关。",
+      "start": 2919.16,
+      "end": 2920.53
+    },
+    {
+      "speaker": "",
+      "en": "Maybe it's an adverb, like building widely or something.",
+      "zh": "也许它是一个副词，比如广泛建造之类的。",
+      "start": 2923.11,
+      "end": 2925.71
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 2925.73,
+      "end": 2926.07
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look what they say.",
+      "zh": "我们看看他们说什么。",
+      "start": 2926.11,
+      "end": 2927.02
+    },
+    {
+      "speaker": "",
+      "en": "Today, Leonardo's ideas are not simply valid.",
+      "zh": "今天，莱昂纳多的想法不仅仅是有效的。",
+      "start": 2928.06,
+      "end": 2931.28
+    },
+    {
+      "speaker": "",
+      "en": "They actually suggest a way forward for urban planning.",
+      "zh": "它们实际上为城市规划提出了一条前进的道路。",
+      "start": 2931.32,
+      "end": 2933.67
+    },
+    {
+      "speaker": "",
+      "en": "Many scholars think that the compact city built upwards instead of outwards, integrated with nature, especially water systems.",
+      "zh": "许多学者认为，向上而非向外建造的紧凑城市，与自然尤其是水系统融合。",
+      "start": 2934.21,
+      "end": 2941.54
+    },
+    {
+      "speaker": "",
+      "en": "So we've got two.",
+      "zh": "所以我们有两个。",
+      "start": 2941.54,
+      "end": 2948.41
+    },
+    {
+      "speaker": "",
+      "en": "We've got upwards and outwards, haven't we?",
+      "zh": "我们有向上和向外，对吧？",
+      "start": 2949.13,
+      "end": 2959.47
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2960.24,
+      "end": 2960.84
+    },
+    {
+      "speaker": "",
+      "en": "And they want to build upwards.",
+      "zh": "他们想向上建造。",
+      "start": 2960.97,
+      "end": 2961.89
+    },
+    {
+      "speaker": "",
+      "en": "They're the only nouns that fit.",
+      "zh": "它们是唯一适合的名词。",
+      "start": 2961.91,
+      "end": 2963.39
+    },
+    {
+      "speaker": "",
+      "en": "So we're building no longer seems to be the best.",
+      "zh": "所以我们建造——似乎不再是最好的。",
+      "start": 2964.14,
+      "end": 2968.01
+    },
+    {
+      "speaker": "",
+      "en": "Outwards.",
+      "zh": "向外。",
+      "start": 2968.16,
+      "end": 2969.44
+    },
+    {
+      "speaker": "",
+      "en": "I was right.",
+      "zh": "我是对的。",
+      "start": 2969.56,
+      "end": 2970.06
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2970.2,
+      "end": 2970.52
+    },
+    {
+      "speaker": "",
+      "en": "Because I said building widely, didn't I?",
+      "zh": "因为我说广泛建造，对吧？",
+      "start": 2970.58,
+      "end": 2972.22
+    },
+    {
+      "speaker": "",
+      "en": "You were right.",
+      "zh": "你是对的。",
+      "start": 2972.24,
+      "end": 2973.21
+    },
+    {
+      "speaker": "",
+      "en": "You did.",
+      "zh": "你确实说了。",
+      "start": 2973.23,
+      "end": 2973.67
+    },
+    {
+      "speaker": "",
+      "en": "So it says built upwards instead of outwards.",
+      "zh": "所以它说向上而非向外建造。",
+      "start": 2973.71,
+      "end": 2976.63
+    },
+    {
+      "speaker": "",
+      "en": "So upwards is the new approach.",
+      "zh": "所以向上是新方法。",
+      "start": 2976.65,
+      "end": 2978.34
+    },
+    {
+      "speaker": "",
+      "en": "Outwards.",
+      "zh": "向外。",
+      "start": 2978.6,
+      "end": 2978.92
+    },
+    {
+      "speaker": "",
+      "en": "Instead of outwards, which is the old approach.",
+      "zh": "而非向外，那是旧方法。",
+      "start": 2979.1,
+      "end": 2981.38
+    },
+    {
+      "speaker": "",
+      "en": "That one I think is quite tricky.",
+      "zh": "那道我觉得相当棘手。",
+      "start": 2981.88,
+      "end": 2983.32
+    },
+    {
+      "speaker": "",
+      "en": "It is.",
+      "zh": "确实。",
+      "start": 2983.34,
+      "end": 2983.47
+    },
+    {
+      "speaker": "",
+      "en": "I think a lot of students might not recognize outwards as a noun.",
+      "zh": "我觉得很多学生可能认不出“向外”是名词。",
+      "start": 2983.49,
+      "end": 2987.29
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2987.93,
+      "end": 2988.06
+    },
+    {
+      "speaker": "",
+      "en": "There's words like efficient and sustainable, but they don't fit the space because they're adjectives and we need a noun.",
+      "zh": "有高效和可持续之类的词，但它们不适合空缺，因为它们是形容词，我们需要名词。",
+      "start": 2988.06,
+      "end": 2994.8
+    },
+    {
+      "speaker": "",
+      "en": "That's difficult.",
+      "zh": "那很难。",
+      "start": 2996.24,
+      "end": 2997.01
+    },
+    {
+      "speaker": "",
+      "en": "But by this point, it won't matter because the reading exam will be finished.",
+      "zh": "但到那时，它将无关紧要，因为阅读考试将结束。",
+      "start": 2997.51,
+      "end": 3001.89
+    },
+    {
+      "speaker": "",
+      "en": "You'll put your pen down.",
+      "zh": "你将放下笔。",
+      "start": 3002.37,
+      "end": 3003.46
+    },
+    {
+      "speaker": "",
+      "en": "You will have already forgotten it because you will be waiting now to start writing.",
+      "zh": "你将已经忘记它，因为你现在将等待开始写作。",
+      "start": 3003.48,
+      "end": 3007.82
+    },
+    {
+      "speaker": "",
+      "en": "You poor things.",
+      "zh": "你们这些可怜的人。",
+      "start": 3008.46,
+      "end": 3009.28
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 3009.41,
+      "end": 3009.51
+    },
+    {
+      "speaker": "",
+      "en": "So I did that today.",
+      "zh": "所以我今天做了那个。",
+      "start": 3009.49,
+      "end": 3011.61
+    },
+    {
+      "speaker": "",
+      "en": "I thought it was kind of interesting because it's such an unusual part three, Nick, right?",
+      "zh": "我觉得它有点有意思，因为它是一个如此不寻常的第三部分，Nick，对吧？",
+      "start": 3011.63,
+      "end": 3015.54
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I agree 100%.",
+      "zh": "是的，我100%同意。",
+      "start": 3015.56,
+      "end": 3016.32
+    },
+    {
+      "speaker": "",
+      "en": "It's very unusual.",
+      "zh": "它非常不寻常。",
+      "start": 3016.52,
+      "end": 3017.47
+    },
+    {
+      "speaker": "",
+      "en": "But previewing the text, understanding how the questions work, how you're going to approach it, all of that saves time and confusion in the exam.",
+      "zh": "但预习文本，理解题目如何运作、你将如何应对它，所有这些都节省考试中的时间和困惑。",
+      "start": 3018.99,
+      "end": 3028.11
+    },
+    {
+      "speaker": "",
+      "en": "I think that's what, you know, if you're a good student, you should be practicing.",
+      "zh": "我觉得那是，你知道，如果你是好学生，你应该练习的。",
+      "start": 3028.15,
+      "end": 3031.53
+    },
+    {
+      "speaker": "",
+      "en": "You know, every time you look at a passage, what are the questions?",
+      "zh": "你知道，每次你看一篇文章，题目是什么？",
+      "start": 3031.57,
+      "end": 3034.58
+    },
+    {
+      "speaker": "",
+      "en": "How am I going to tackle them?",
+      "zh": "我将如何应对它们？",
+      "start": 3034.6,
+      "end": 3035.82
+    },
+    {
+      "speaker": "",
+      "en": "I'm not going to waste time reading all the questions first.",
+      "zh": "我不会浪费时间先读所有题目。",
+      "start": 3035.84,
+      "end": 3038.17
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to know what's going to appear when, and I'm going to target everything, each question, in each paragraph.",
+      "zh": "我将知道什么何时出现，我将针对每一段中的一切、每道题。",
+      "start": 3038.51,
+      "end": 3044.88
+    },
+    {
+      "speaker": "",
+      "en": "That's how you save time, right.",
+      "zh": "那就是你节省时间的方式，对吧。",
+      "start": 3045.34,
+      "end": 3047.64
+    },
+    {
+      "speaker": "",
+      "en": "Not by scanning and jumping back and forth between the questions because you just miss answers.",
+      "zh": "不是通过扫描并在题目之间来回跳，因为你只会错过答案。",
+      "start": 3047.79,
+      "end": 3053.24
+    },
+    {
+      "speaker": "",
+      "en": "Okay, Nick, so that's our lesson today.",
+      "zh": "好，Nick，所以那是我们今天的课。",
+      "start": 3054.78,
+      "end": 3056.7
+    },
+    {
+      "speaker": "",
+      "en": "Next week, I'm actually ahead of the game thanks to my rest, my COVID-enforced rest.",
+      "zh": "下周，我实际上领先了，多亏我的休息，我被新冠强制的休息。",
+      "start": 3056.76,
+      "end": 3061.67
+    },
+    {
+      "speaker": "",
+      "en": "I think next week we might have a look at some current speaking topics.",
+      "zh": "我觉得下周我们可能看看一些当前口语话题。",
+      "start": 3061.69,
+      "end": 3065.26
+    },
+    {
+      "speaker": "",
+      "en": "More importantly, we might do a little bit of teaching, a bit of teaching of vocabulary.",
+      "zh": "更重要的是，我们可能做一点教学，一点词汇教学。",
+      "start": 3065.68,
+      "end": 3070.09
+    },
+    {
+      "speaker": "",
+      "en": "That might be useful.",
+      "zh": "那可能有用。",
+      "start": 3070.15,
+      "end": 3071.47
+    },
+    {
+      "speaker": "",
+      "en": "For the current question.",
+      "zh": "针对当前的问题。",
+      "start": 3072.19,
+      "end": 3073.35
+    },
+    {
+      "speaker": "",
+      "en": "So if you're interested in a bit of vocabulary, come back next week.",
+      "zh": "所以如果你对一点词汇感兴趣，下周回来。",
+      "start": 3073.49,
+      "end": 3077.04
+    },
+    {
+      "speaker": "",
+      "en": "Until then, have a good one.",
+      "zh": "在那之前，祝你愉快。",
+      "start": 3077.84,
+      "end": 3079.44
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you soon.",
+      "zh": "我们很快见。",
+      "start": 3079.58,
+      "end": 3080.33
+    },
+    {
+      "speaker": "",
+      "en": "Bye-bye.",
+      "zh": "拜拜。",
+      "start": 3080.67,
+      "end": 3081.43
+    },
+    {
+      "speaker": "",
+      "en": "Ciao, ciao.",
+      "zh": "再见，再见。",
+      "start": 3081.45,
+      "end": 3086.86
+    },
+    {
+      "speaker": "",
+      "en": "My IELTS Classroom Podcast is a production of My IELTS Classroom Limited.",
+      "zh": "《我的雅思课堂》播客由 My IELTS Classroom Limited 制作。",
+      "start": 3086.88,
+      "end": 3091.91
+    },
+    {
+      "speaker": "",
+      "en": "Nick and I do not represent IELTS, and everything you heard in this episode is our own personal opinion.",
+      "zh": "Nick 和我不代表雅思，你在本期听到的所有内容都是我们个人的观点。",
+      "start": 3092.22,
+      "end": 3100.01
+    },
+    {
+      "speaker": "",
+      "en": "Our theme music is by Heartbeat and our artwork is produced by David Brown.",
+      "zh": "我们的主题音乐由 Heartbeat 制作，美术作品由 David Brown 制作。",
+      "start": 3129.67,
+      "end": 3134.72
+    },
+    {
+      "speaker": "",
+      "en": "Have a great week.",
+      "zh": "祝你一周愉快。",
+      "start": 3135.52,
+      "end": 3136.41
+    },
+    {
+      "speaker": "",
+      "en": "Study hard.",
+      "zh": "努力学习。",
+      "start": 3136.81,
+      "end": 3137.59
+    },
+    {
+      "speaker": "",
+      "en": "And remember, this is my IELTS classroom.",
+      "zh": "记住，这里是我的雅思课堂。",
+      "start": 3138.01,
+      "end": 3141.51
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 3142.15,
+      "end": 3142.86
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you next week.",
+      "zh": "我们下周见。",
+      "start": 3143.36,
+      "end": 3144.3
+    }
+  ]
+}

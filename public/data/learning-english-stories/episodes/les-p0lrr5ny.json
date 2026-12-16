@@ -1,0 +1,377 @@
+{
+  "id": "les-p0lrr5ny",
+  "pid": "p0lrr5ny",
+  "title": "Classic Stories: David Copperfield",
+  "date": "2025-07-23",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0lrr4qj.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0lrr5ny",
+  "vocab": [
+    {
+      "term": "stepfather",
+      "definition": "the man who marries your mother but is not your father",
+      "zh": "继父"
+    },
+    {
+      "term": "devoted",
+      "definition": "very loving and loyal",
+      "zh": "忠诚的"
+    },
+    {
+      "term": "orphan",
+      "definition": "a child whose parents have died",
+      "zh": "孤儿"
+    },
+    {
+      "term": "fortnight",
+      "definition": "two weeks",
+      "zh": "两周"
+    },
+    {
+      "term": "boarding school",
+      "definition": "a school where students live during term time",
+      "zh": "寄宿学校"
+    },
+    {
+      "term": "formidable",
+      "definition": "impressive and a little frightening",
+      "zh": "威严的；令人敬畏的"
+    },
+    {
+      "term": "scheming",
+      "definition": "making secret plans to get what you want",
+      "zh": "阴险的；耍阴谋的"
+    },
+    {
+      "term": "elope",
+      "definition": "to run away secretly to get married",
+      "zh": "私奔"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, I'm Tim, and today I'm going to tell you one of Charles Dickens' favourite novels.",
+      "zh": "你好，我是 Tim，今天我要讲 Charles Dickens 最喜爱的小说之一。",
+      "start": 9.02,
+      "end": 15.22
+    },
+    {
+      "speaker": "",
+      "en": "It's the story of a boy called David Copperfield, who survived the cruel treatment of his stepfather, but grew up to find true love and success.",
+      "zh": "这是男孩 David Copperfield 的故事：他熬过了继父的残酷对待，长大后找到了真爱与成功。",
+      "start": 15.86,
+      "end": 26.44
+    },
+    {
+      "speaker": "",
+      "en": "David spends his first happy years with his loving mother, a widow, and Peggotty, their devoted housekeeper.",
+      "zh": "David 最初的快乐岁月与慈爱的母亲——一位寡妇——以及忠诚的管家 Peggotty 一起度过。",
+      "start": 28.28,
+      "end": 36.18
+    },
+    {
+      "speaker": "",
+      "en": "Everything changes when Clara Copperfield meets the handsome but cruel Mr Murdstone, who treats David badly.",
+      "zh": "Clara Copperfield 遇见英俊却残酷的 Murdstone 先生后，一切都变了，他对 David 很不好。",
+      "start": 36.88,
+      "end": 45.18
+    },
+    {
+      "speaker": "",
+      "en": "Peggotty takes David to Yarmouth to visit her brother, a fisherman, who has taken two orphans, Ham and Emily, into his care.",
+      "zh": "Peggotty 带 David 去 Yarmouth 看望她当渔民的哥哥，他收养了两个孤儿 Ham 和 Emily。",
+      "start": 46.12,
+      "end": 54.8
+    },
+    {
+      "speaker": "",
+      "en": "After a wonderful fortnight, David returns to find his mother has married Mr Murdstone.",
+      "zh": "愉快的两周后，David 回家发现母亲已嫁给 Murdstone 先生。",
+      "start": 55.88,
+      "end": 61.92
+    },
+    {
+      "speaker": "",
+      "en": "David's stepfather continues to mistreat him, and one day David bites him.",
+      "zh": "David 的继父继续虐待他，一天 David 咬了他。",
+      "start": 63.34,
+      "end": 69.42
+    },
+    {
+      "speaker": "",
+      "en": "Furious, Mr Murdstone takes the opportunity to persuade Clara to send David to boarding school.",
+      "zh": "怒不可遏的 Murdstone 先生趁机说服 Clara，把 David 送去寄宿学校。",
+      "start": 69.42,
+      "end": 83.52
+    },
+    {
+      "speaker": "",
+      "en": "It's a grim place, but David meets the dashing Steerforth, the school's head boy.",
+      "zh": "那是个阴森的地方，但 David 认识了风度翩翩的 Steerforth，学校的首席学生。",
+      "start": 84.22,
+      "end": 90.84
+    },
+    {
+      "speaker": "",
+      "en": "Tragedy strikes when David learns his mother and baby brother have died.",
+      "zh": "悲剧降临：David 得知母亲和弟弟去世了。",
+      "start": 91.98,
+      "end": 96.8
+    },
+    {
+      "speaker": "",
+      "en": "He is sent by Mr Murdstone to work in his London wine factory.",
+      "zh": "Murdstone 先生把他送去伦敦的葡萄酒厂工作。",
+      "start": 97.24,
+      "end": 101.94
+    },
+    {
+      "speaker": "",
+      "en": "He lodges with the happy-go-lucky Micawber family, who are always in debt.",
+      "zh": "他寄住在乐天派的 Micawber 一家，他们总是负债累累。",
+      "start": 102.36,
+      "end": 107.74
+    },
+    {
+      "speaker": "",
+      "en": "When the authorities take Mr Micawber off to prison, David runs away to Dover to take refuge with his aunt.",
+      "zh": "当局把 Micawber 先生抓进监狱后，David 逃到 Dover，投奔姨妈。",
+      "start": 108.22,
+      "end": 116.46
+    },
+    {
+      "speaker": "",
+      "en": "Miss Betsey is quite formidable, but she takes pity on her nephew and sends him to a good school in Canterbury.",
+      "zh": "Betsey 小姐相当威严，但她同情外甥，把他送去 Canterbury 的一所好学校。",
+      "start": 118.0,
+      "end": 125.62
+    },
+    {
+      "speaker": "",
+      "en": "He lives with Mr. Wickfield, her business manager, and his daughter.",
+      "zh": "他住在她的业务经理 Wickfield 先生和其女儿家里。",
+      "start": 126.38,
+      "end": 130.8
+    },
+    {
+      "speaker": "",
+      "en": "Agnes is David's good angel.",
+      "zh": "Agnes 是 David 的善良天使。",
+      "start": 131.38,
+      "end": 134.1
+    },
+    {
+      "speaker": "",
+      "en": "David also encounters the scheming Uriah Heep, Mr. Wickfield's clerk.",
+      "zh": "David 还遇到了阴险的 Uriah Heep，Wickfield 先生的职员。",
+      "start": 135.04,
+      "end": 140.56
+    },
+    {
+      "speaker": "",
+      "en": "Such a creep and hypocrite.",
+      "zh": "真是个讨厌的伪君子。",
+      "start": 140.94,
+      "end": 143.38
+    },
+    {
+      "speaker": "",
+      "en": "David takes an instant dislike to him, and indeed, Uriah will bring ruin to the Wickfields and Aunt Betsey.",
+      "zh": "David 立刻对他产生厌恶，确实，Uriah 后来让 Wickfield 一家和 Betsey 姨妈倾家荡产。",
+      "start": 143.7,
+      "end": 151.22
+    },
+    {
+      "speaker": "",
+      "en": "David, now seventeen, leaves school.",
+      "zh": "David 十七岁了，离开学校。",
+      "start": 152.94,
+      "end": 155.9
+    },
+    {
+      "speaker": "",
+      "en": "En route to Yarmouth, he bumps into Steerforth, who travels with him to Yarmouth.",
+      "zh": "去 Yarmouth 的路上，他偶遇 Steerforth，两人同行。",
+      "start": 156.52,
+      "end": 161.8
+    },
+    {
+      "speaker": "",
+      "en": "There they find Emily and Ham are engaged, though Steerforth seems quite taken with Emily.",
+      "zh": "他们发现 Emily 和 Ham 已订婚，但 Steerforth 似乎对 Emily 颇有好感。",
+      "start": 162.41,
+      "end": 169.16
+    },
+    {
+      "speaker": "",
+      "en": "This doesn't bode well.",
+      "zh": "这预示着不祥。",
+      "start": 169.85,
+      "end": 171.24
+    },
+    {
+      "speaker": "",
+      "en": "Agnes, David's friend, warns him about his handsome friend Steerforth, David's bad angel.",
+      "zh": "Agnes，David 的朋友，警告他提防英俊的朋友 Steerforth——David 的邪恶天使。",
+      "start": 171.24,
+      "end": 179.58
+    },
+    {
+      "speaker": "",
+      "en": "She also tells him that Uriah Heep, her father's clerk, has taken advantage of his position to become her father's business partner.",
+      "zh": "她还告诉他，父亲的职员 Uriah Heep 利用职位之便，成了父亲的生意合伙人。",
+      "start": 180.4,
+      "end": 189.2
+    },
+    {
+      "speaker": "",
+      "en": "David takes up an apprenticeship with a law firm in London, where he meets and falls in love with Dora, the enchanting daughter of his employer.",
+      "zh": "David 在伦敦一家律师事务所当学徒，在那里遇见并爱上了雇主迷人的女儿 Dora。",
+      "start": 190.98,
+      "end": 200.2
+    },
+    {
+      "speaker": "",
+      "en": "Dora's father forbids marriage, but lo and behold, he dies suddenly in an accident.",
+      "zh": "Dora 的父亲禁止他们结婚，但说来也巧，他突然死于意外。",
+      "start": 201.92,
+      "end": 207.9
+    },
+    {
+      "speaker": "",
+      "en": "David's writing begins to take off and he marries Dora.",
+      "zh": "David 的写作开始走红，他与 Dora 结了婚。",
+      "start": 208.92,
+      "end": 212.42
+    },
+    {
+      "speaker": "",
+      "en": "They live quite happily, despite her childishness and incompetent housekeeping.",
+      "zh": "他们过得相当幸福，尽管她孩子气、不会持家。",
+      "start": 213.16,
+      "end": 218.28
+    },
+    {
+      "speaker": "",
+      "en": "Things take a turn for the worse.",
+      "zh": "事情急转直下。",
+      "start": 219.72,
+      "end": 221.78
+    },
+    {
+      "speaker": "",
+      "en": "David learns that Emily has eloped with Steerforth.",
+      "zh": "David 得知 Emily 与 Steerforth 私奔了。",
+      "start": 222.24,
+      "end": 225.56
+    },
+    {
+      "speaker": "",
+      "en": "Aunt Betsey turns up financially ruined due to Uriah Heep's scheming.",
+      "zh": "Betsey 姨妈因 Uriah Heep 的阴谋而破产，找上门来。",
+      "start": 226.08,
+      "end": 231.08
+    },
+    {
+      "speaker": "",
+      "en": "Dora becomes very ill and Agnes helps David to nurse her.",
+      "zh": "Dora 病得很重，Agnes 帮 David 照顾她。",
+      "start": 231.92,
+      "end": 235.96
+    },
+    {
+      "speaker": "",
+      "en": "Before she dies, Dora secretly tells Agnes something.",
+      "zh": "去世前，Dora 悄悄告诉 Agnes 一件事。",
+      "start": 236.8,
+      "end": 241.02
+    },
+    {
+      "speaker": "",
+      "en": "Meanwhile, Mr Micawber, who has been working for Uriah Heep, exposes him as a fraud.",
+      "zh": "与此同时，一直为 Uriah Heep 工作的 Micawber 先生揭露他是个骗子。",
+      "start": 248.84,
+      "end": 255.36
+    },
+    {
+      "speaker": "",
+      "en": "Emily is eventually tracked down and Mr Peggotty decides to start a new life with her in Australia.",
+      "zh": "Emily 最终被找到，Peggotty 先生决定带她去澳大利亚开始新生活。",
+      "start": 256.18,
+      "end": 262.62
+    },
+    {
+      "speaker": "",
+      "en": "Back in Yarmouth, David witnesses a powerful storm.",
+      "zh": "回到 Yarmouth，David 目睹了一场猛烈的风暴。",
+      "start": 264.02,
+      "end": 267.9
+    },
+    {
+      "speaker": "",
+      "en": "Ham tries heroically to save the owner of a boat crashing on rocks, Steerforth no less.",
+      "zh": "Ham 英勇地试图救一艘撞上礁石的船的主人——正是 Steerforth。",
+      "start": 268.62,
+      "end": 274.8
+    },
+    {
+      "speaker": "",
+      "en": "Tragically, both men drown.",
+      "zh": "悲惨的是，两人都溺亡了。",
+      "start": 276.16,
+      "end": 278.0
+    },
+    {
+      "speaker": "",
+      "en": "David travels abroad to get over Dora's death.",
+      "zh": "David 出国旅行，以走出 Dora 去世的阴影。",
+      "start": 279.2,
+      "end": 281.88
+    },
+    {
+      "speaker": "",
+      "en": "Eventually, he realises that he has loved Agnes all along.",
+      "zh": "最终他意识到，自己一直爱着 Agnes。",
+      "start": 281.88,
+      "end": 286.56
+    },
+    {
+      "speaker": "",
+      "en": "When dying, Dora had asked Agnes to take care of David.",
+      "zh": "Dora 临终时曾请 Agnes 照顾 David。",
+      "start": 287.38,
+      "end": 291.7
+    },
+    {
+      "speaker": "",
+      "en": "David and Agnes marry, and he becomes a successful writer.",
+      "zh": "David 与 Agnes 结了婚，成为一名成功的作家。",
+      "start": 292.74,
+      "end": 296.74
+    },
+    {
+      "speaker": "",
+      "en": "And that's the end of the story.",
+      "zh": "故事到此结束。",
+      "start": 298.12,
+      "end": 299.46
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed it, and join me for another one soon.",
+      "zh": "希望你喜欢，希望很快再来听另一个。",
+      "start": 300.12,
+      "end": 303.34
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "下次见。",
+      "start": 303.7,
+      "end": 304.48
+    }
+  ],
+  "duration": 304,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/07/24/4d005ac3-ca5e-490a-9501-ad2d5e8edf61.mp3"
+}

@@ -1,0 +1,426 @@
+{
+  "id": "les-p0j9pmxh",
+  "pid": "p0j9pmxh",
+  "title": "Classic Stories: Orpheus and Eurydice",
+  "date": "2024-08-23",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0j9pl5y.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0j9pmxh",
+  "vocab": [
+    {
+      "term": "tragically",
+      "definition": "in a very sad way",
+      "zh": "悲惨地"
+    },
+    {
+      "term": "lyre",
+      "definition": "an ancient musical instrument with strings",
+      "zh": "里拉琴"
+    },
+    {
+      "term": "spellbound",
+      "definition": "so interested that you cannot move or look away",
+      "zh": "如痴如醉的"
+    },
+    {
+      "term": "nymph",
+      "definition": "a female spirit of nature in Greek stories",
+      "zh": "仙女"
+    },
+    {
+      "term": "inseparable",
+      "definition": "always together and very close",
+      "zh": "形影不离的"
+    },
+    {
+      "term": "underworld",
+      "definition": "the place where dead people go in Greek stories",
+      "zh": "冥界"
+    },
+    {
+      "term": "ferryman",
+      "definition": "a man who carries people across a river by boat",
+      "zh": "摆渡人"
+    },
+    {
+      "term": "panic",
+      "definition": "a sudden strong feeling of fear",
+      "zh": "恐慌"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello and welcome to this podcast from the BBC World Service.",
+      "zh": "大家好，欢迎收听 BBC 世界服务播客。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Hello, I'm Mariam. Today, I'm going to tell you a story about Orpheus and Eurydice.",
+      "zh": "大家好，我是玛丽亚姆。今天，我要讲俄耳甫斯和欧律狄刻的故事。",
+      "start": 85.0,
+      "end": 91.0
+    },
+    {
+      "speaker": "",
+      "en": "Greek lovers who were tragically lost to each other because of a terrible mistake.",
+      "zh": "希腊恋人因一个可怕的错误悲惨地失去了彼此。",
+      "start": 92.0,
+      "end": 96.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus was the son of Apollo, Greek god of the sun.",
+      "zh": "俄耳甫斯是太阳神阿波罗的儿子。",
+      "start": 97.0,
+      "end": 103.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus had a wonderful gift.",
+      "zh": "俄耳甫斯有非凡的天赋。",
+      "start": 104.0,
+      "end": 106.0
+    },
+    {
+      "speaker": "",
+      "en": "Whenever he played the lyre, any animal or bird nearby would stop and listen, spellbound.",
+      "zh": "每当他弹奏里拉琴时，附近的任何动物或鸟都会停下来听，如痴如醉。",
+      "start": 106.0,
+      "end": 114.0
+    },
+    {
+      "speaker": "",
+      "en": "All day long, Orpheus would play, enchanting all the creatures around him, including the woodland nymphs in the tree above.",
+      "zh": "俄耳甫斯整天弹奏，迷住周围所有生物，包括上面树上的林地仙女。",
+      "start": 115.0,
+      "end": 124.0
+    },
+    {
+      "speaker": "",
+      "en": "One day, Orpheus was playing when he glanced upwards.",
+      "zh": "一天，俄耳甫斯正在弹奏，他向上瞥了一眼。",
+      "start": 125.0,
+      "end": 129.0
+    },
+    {
+      "speaker": "",
+      "en": "There in the branches was a beautiful woodland nymph with dazzling long hair, looking down at him with dark dreamy eyes.",
+      "zh": "在树枝上有一位美丽的林地仙女，有耀眼的长发，用深邃梦幻的眼睛看着他。",
+      "start": 130.0,
+      "end": 138.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus was in love. Before long, Eurydice, the nymph, was in love too.",
+      "zh": "俄耳甫斯恋爱了。不久，仙女欧律狄刻也恋爱了。",
+      "start": 139.0,
+      "end": 146.0
+    },
+    {
+      "speaker": "",
+      "en": "The pair became inseparable and soon they were married.",
+      "zh": "两人变得形影不离，很快结婚了。",
+      "start": 146.0,
+      "end": 150.0
+    },
+    {
+      "speaker": "",
+      "en": "They were blissfully happy, but their happiness didn't last long.",
+      "zh": "他们幸福极了，但幸福没有持续多久。",
+      "start": 151.0,
+      "end": 155.0
+    },
+    {
+      "speaker": "",
+      "en": "It came to an abrupt and cruel end one summer's day.",
+      "zh": "在一个夏日，它突然残酷地结束了。",
+      "start": 164.0,
+      "end": 167.0
+    },
+    {
+      "speaker": "",
+      "en": "It was unbearably hot, so Eurydice went to the river to cool down.",
+      "zh": "天气热得难以忍受，所以欧律狄刻去河边凉快。",
+      "start": 168.0,
+      "end": 174.0
+    },
+    {
+      "speaker": "",
+      "en": "Suddenly, out of nowhere, a swarm of bees came and attacked her.",
+      "zh": "突然，不知从哪里来，一群蜜蜂来袭击她。",
+      "start": 174.0,
+      "end": 179.0
+    },
+    {
+      "speaker": "",
+      "en": "She clambered out of the water to escape, but the bees followed.",
+      "zh": "她爬出水面逃跑，但蜜蜂跟随。",
+      "start": 180.0,
+      "end": 184.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Orpheus, help!\" she screamed, but Orpheus was a long way off, playing his lyre.",
+      "zh": "“俄耳甫斯，救命！”她尖叫，但俄耳甫斯在很远的地方弹奏里拉琴。",
+      "start": 184.0,
+      "end": 191.0
+    },
+    {
+      "speaker": "",
+      "en": "Eurydice ran quickly. Suddenly, a sharp pain pierced her foot and she fell.",
+      "zh": "欧律狄刻快速奔跑。突然，一阵剧痛刺穿她的脚，她倒下了。",
+      "start": 192.0,
+      "end": 198.0
+    },
+    {
+      "speaker": "",
+      "en": "A deadly snake had bitten her.",
+      "zh": "一条致命的蛇咬了她。",
+      "start": 199.0,
+      "end": 201.0
+    },
+    {
+      "speaker": "",
+      "en": "It didn't take long for the poison to take its fatal effect.",
+      "zh": "毒药很快发挥致命作用。",
+      "start": 202.0,
+      "end": 206.0
+    },
+    {
+      "speaker": "",
+      "en": "When Orpheus finally arrived, the snake had long gone, and Eurydice was lifeless.",
+      "zh": "当俄耳甫斯最终到达时，蛇早已不见，欧律狄刻没有了生命。",
+      "start": 207.0,
+      "end": 214.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus was heartbroken.",
+      "zh": "俄耳甫斯心碎了。",
+      "start": 215.0,
+      "end": 217.0
+    },
+    {
+      "speaker": "",
+      "en": "As long as I live, he swore, I'll never play music again.",
+      "zh": "“只要我活着，”他发誓，“我再也不弹音乐了。”",
+      "start": 217.0,
+      "end": 223.0
+    },
+    {
+      "speaker": "",
+      "en": "But he was wrong. Orpheus, a remarkable musician, could no longer bear to play his lyre.",
+      "zh": "但他错了。俄耳甫斯，一位杰出的音乐家，再也无法忍受弹奏里拉琴。",
+      "start": 224.0,
+      "end": 232.0
+    },
+    {
+      "speaker": "",
+      "en": "Then his father, Apollo, god of the sun, told him, \"Orpheus, go to the underworld, ask Hades, who is ruler there, to let Eurydice return to Earth.\"",
+      "zh": "然后他的父亲太阳神阿波罗告诉他：“俄耳甫斯，去冥界，请那里的统治者哈迪斯让欧律狄刻回到地球。”",
+      "start": 233.0,
+      "end": 245.0
+    },
+    {
+      "speaker": "",
+      "en": "But how will I persuade him, said Orpheus.",
+      "zh": "“但我如何说服他？”俄耳甫斯说。",
+      "start": 245.0,
+      "end": 249.0
+    },
+    {
+      "speaker": "",
+      "en": "No one returns from the underworld.",
+      "zh": "“没有人从冥界回来。”",
+      "start": 250.0,
+      "end": 252.0
+    },
+    {
+      "speaker": "",
+      "en": "Your music will speak for you, said Apollo.",
+      "zh": "“你的音乐会为你说话，”阿波罗说。",
+      "start": 254.0,
+      "end": 257.0
+    },
+    {
+      "speaker": "",
+      "en": "He knew the mission would be a long shot.",
+      "zh": "他知道任务希望渺茫。",
+      "start": 257.0,
+      "end": 260.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus's journey was treacherous.",
+      "zh": "俄耳甫斯的旅程危险重重。",
+      "start": 261.0,
+      "end": 263.0
+    },
+    {
+      "speaker": "",
+      "en": "He hypnotised Charon the ferryman with his playing to get across the River Styx, which separated Earth and the underworld.",
+      "zh": "他用演奏催眠了摆渡人卡戎，渡过分隔地球和冥界的斯提克斯河。",
+      "start": 264.0,
+      "end": 272.0
+    },
+    {
+      "speaker": "",
+      "en": "Then he had to charm Cerberus, the three-headed dog that guarded the gates of the underworld.",
+      "zh": "然后他不得不迷住刻耳柏洛斯，守卫冥界大门的三头犬。",
+      "start": 273.0,
+      "end": 278.0
+    },
+    {
+      "speaker": "",
+      "en": "At long last, he arrived in the dark underworld and found Hades on his throne with Eurydice at his side.",
+      "zh": "最后，他到达黑暗的冥界，发现哈迪斯坐在王座上，欧律狄刻在他身边。",
+      "start": 279.0,
+      "end": 288.0
+    },
+    {
+      "speaker": "",
+      "en": "Why should Eurydice be allowed back to Earth?",
+      "zh": "“为什么欧律狄刻应该被允许回到地球？”",
+      "start": 289.0,
+      "end": 300.0
+    },
+    {
+      "speaker": "",
+      "en": "asked Hades. But Orpheus just played his lyre again and Hades' gloomy face softened.",
+      "zh": "哈迪斯问。但俄耳甫斯只是再次弹奏里拉琴，哈迪斯阴沉的脸柔和了。",
+      "start": 300.0,
+      "end": 308.0
+    },
+    {
+      "speaker": "",
+      "en": "Go Orpheus, take Eurydice.",
+      "zh": "“去吧，俄耳甫斯，带走欧律狄刻。”",
+      "start": 309.0,
+      "end": 313.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus stepped forward, but Hades stopped him.",
+      "zh": "俄耳甫斯走上前，但哈迪斯阻止了他。",
+      "start": 313.0,
+      "end": 318.0
+    },
+    {
+      "speaker": "",
+      "en": "Just one condition. Eurydice must follow you.",
+      "zh": "“只有一个条件。欧律狄刻必须跟随你。",
+      "start": 319.0,
+      "end": 323.0
+    },
+    {
+      "speaker": "",
+      "en": "You must not look back until you have both reached Earth's light.",
+      "zh": "在你们都到达地球的光明之前，你绝不能回头。",
+      "start": 323.0,
+      "end": 327.0
+    },
+    {
+      "speaker": "",
+      "en": "So long as you don't look, Eurydice will return.",
+      "zh": "只要你不看，欧律狄刻就会回来。”",
+      "start": 328.0,
+      "end": 333.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus set off with Eurydice following.",
+      "zh": "俄耳甫斯出发，欧律狄刻跟随。",
+      "start": 334.0,
+      "end": 337.0
+    },
+    {
+      "speaker": "",
+      "en": "He longed to turn round, but remembered Hades' words.",
+      "zh": "他渴望转身，但记住了哈迪斯的话。",
+      "start": 337.0,
+      "end": 341.0
+    },
+    {
+      "speaker": "",
+      "en": "As he stepped into Earth's light, panic came over him.",
+      "zh": "当他踏入地球的光明时，恐慌笼罩了他。",
+      "start": 342.0,
+      "end": 346.0
+    },
+    {
+      "speaker": "",
+      "en": "What if Hades was lying?",
+      "zh": "如果哈迪斯在撒谎呢？",
+      "start": 347.0,
+      "end": 348.0
+    },
+    {
+      "speaker": "",
+      "en": "He quickly turned his head.",
+      "zh": "他快速转头。",
+      "start": 349.0,
+      "end": 350.0
+    },
+    {
+      "speaker": "",
+      "en": "Eurydice was on the point of stepping into the land of the living.",
+      "zh": "欧律狄刻正要踏入活人的土地。",
+      "start": 351.0,
+      "end": 354.0
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus, what have you done?",
+      "zh": "“俄耳甫斯，你做了什么？”",
+      "start": 355.0,
+      "end": 357.0
+    },
+    {
+      "speaker": "",
+      "en": "She cried. She reached out her hand, but quickly faded back into the underworld.",
+      "zh": "她哭喊。她伸出手，但迅速消失回冥界。",
+      "start": 358.0,
+      "end": 363.0
+    },
+    {
+      "speaker": "",
+      "en": "Gone forever. Oh, what a sad ending.",
+      "zh": "永远消失了。哦，多么悲伤的结局。",
+      "start": 363.0,
+      "end": 369.0
+    },
+    {
+      "speaker": "",
+      "en": "But I suppose Orpheus didn't do what he was told.",
+      "zh": "但我想俄耳甫斯没有照吩咐做。",
+      "start": 370.0,
+      "end": 372.0
+    },
+    {
+      "speaker": "",
+      "en": "I'm sure there's a message in there somewhere.",
+      "zh": "我确信其中有某种信息。",
+      "start": 373.0,
+      "end": 375.0
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's all for now.",
+      "zh": "嗯，今天就到这里。",
+      "start": 375.0,
+      "end": 378.0
+    },
+    {
+      "speaker": "",
+      "en": "Join me again soon.",
+      "zh": "很快再来听我讲。",
+      "start": 379.0,
+      "end": 394.0
+    }
+  ],
+  "duration": 455,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/08/26/a45a71f7-7880-4472-92e1-0a3009f133a8_20240826120654A061.mp3"
+}

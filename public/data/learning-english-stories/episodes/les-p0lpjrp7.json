@@ -1,0 +1,286 @@
+{
+  "id": "les-p0lpjrp7",
+  "pid": "p0lpjrp7",
+  "title": "Classic Stories: Oliver Twist",
+  "date": "2025-07-11",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0lpjqgf.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0lpjrp7",
+  "vocab": [
+    {
+      "term": "orphan",
+      "definition": "a child whose parents have died",
+      "zh": "孤儿"
+    },
+    {
+      "term": "workhouse",
+      "definition": "a place in the past where poor people lived and worked",
+      "zh": "济贫院"
+    },
+    {
+      "term": "insolence",
+      "definition": "rude behaviour towards someone in authority",
+      "zh": "无礼；傲慢"
+    },
+    {
+      "term": "pickpocket",
+      "definition": "a person who steals from people's pockets",
+      "zh": "扒手"
+    },
+    {
+      "term": "shed light on",
+      "definition": "to make something clearer or easier to understand",
+      "zh": "澄清；阐明"
+    },
+    {
+      "term": "out like a light",
+      "definition": "asleep very quickly and deeply",
+      "zh": "倒头就睡；睡得很沉"
+    },
+    {
+      "term": "errand",
+      "definition": "a short trip to do a small job",
+      "zh": "跑腿的差事"
+    },
+    {
+      "term": "inheritance",
+      "definition": "money or property received from someone who has died",
+      "zh": "遗产"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, I'm Tim and today I've got a story about a young orphan.",
+      "zh": "你好，我是 Tim，今天我讲一个小孤儿的故事。",
+      "start": 8.82,
+      "end": 14.18
+    },
+    {
+      "speaker": "",
+      "en": "He has a tough life but with hope, spirit and a little bit of luck, all that could change.",
+      "zh": "他生活艰辛，但凭着希望、勇气和一点运气，一切都可能改变。",
+      "start": 14.54,
+      "end": 21.36
+    },
+    {
+      "speaker": "",
+      "en": "This young orphan is called Oliver.",
+      "zh": "这个小孤儿叫 Oliver。",
+      "start": 22.6,
+      "end": 25.34
+    },
+    {
+      "speaker": "",
+      "en": "At the age of nine, he ends up in a miserable, grim workhouse.",
+      "zh": "九岁时，他进了阴森悲惨的济贫院。",
+      "start": 25.72,
+      "end": 31.04
+    },
+    {
+      "speaker": "",
+      "en": "All the children who work there are always cold and light fires to keep warm.",
+      "zh": "在那里干活的孩子们总是很冷，要生火取暖。",
+      "start": 31.58,
+      "end": 36.98
+    },
+    {
+      "speaker": "",
+      "en": "They are also badly treated and are always so hungry.",
+      "zh": "他们还遭受虐待，总是饿着肚子。",
+      "start": 37.56,
+      "end": 41.84
+    },
+    {
+      "speaker": "",
+      "en": "One day, Oliver bravely goes up to the manager to ask him for more food, but he is thrown out because of his insolence, and so begins Oliver's new life.",
+      "zh": "一天，Oliver 勇敢地走到管事面前要求多给点食物，却因‘无礼’被赶了出去，Oliver 的新生活就此开始。",
+      "start": 42.62,
+      "end": 53.88
+    },
+    {
+      "speaker": "",
+      "en": "I'll jump on a bit in the story.",
+      "zh": "我跳过一部分情节。",
+      "start": 61.68,
+      "end": 63.66
+    },
+    {
+      "speaker": "",
+      "en": "He's in London and he gets in with the wrong crowd.",
+      "zh": "他在伦敦，混进了坏人圈子。",
+      "start": 64.52,
+      "end": 68.22
+    },
+    {
+      "speaker": "",
+      "en": "A friendly young beggar invites him to shelter in a run-down, damp building with very little light, so it is dark too.",
+      "zh": "一个友善的小乞丐邀请他住进一栋破旧潮湿、几乎没有光线的建筑，所以里面也很黑。",
+      "start": 68.78,
+      "end": 78.14
+    },
+    {
+      "speaker": "",
+      "en": "It is run by a scruffy old man called Fagin.",
+      "zh": "那里由一个邋遢的老头 Fagin 管着。",
+      "start": 79.5,
+      "end": 83.4
+    },
+    {
+      "speaker": "",
+      "en": "Oliver doesn't have to pay anything to stay there, but in order to earn his keep, he has to work as a pickpocket, carefully and secretly stealing money and valuable possessions from people's pockets.",
+      "zh": "Oliver 住在那里不用付钱，但为了挣口饭吃，他得当扒手，小心翼翼、神不知鬼不觉地从人口袋里偷钱和贵重物品。",
+      "start": 84.24,
+      "end": 98.0
+    },
+    {
+      "speaker": "",
+      "en": "He knows it's wrong, but what else can he do?",
+      "zh": "他知道这是错的，但他还能怎么办？",
+      "start": 98.86,
+      "end": 101.92
+    },
+    {
+      "speaker": "",
+      "en": "When he sees the other children pickpocketing, Oliver isn't happy and runs away, but the police catch him, thinking he is the thief.",
+      "zh": "看到其他孩子行窃，Oliver 很不高兴，逃跑了，但警察抓住了他，以为他是小偷。",
+      "start": 102.18,
+      "end": 111.12
+    },
+    {
+      "speaker": "",
+      "en": "Luckily, a kind gentleman called Mr Brownlow sees what is going on and is able to shed light on what happened to the police.",
+      "zh": "幸好一位叫 Brownlow 先生的善良绅士看见了经过，向警察澄清了真相。",
+      "start": 112.1,
+      "end": 120.32
+    },
+    {
+      "speaker": "",
+      "en": "He then agrees to look after poor Oliver.",
+      "zh": "然后他同意照顾可怜的 Oliver。",
+      "start": 121.3,
+      "end": 123.68
+    },
+    {
+      "speaker": "",
+      "en": "All seems well. Oliver has his own big spacious room with windows and it's painted in a light blue colour.",
+      "zh": "一切似乎都好。Oliver 有自己宽敞的大房间，有窗户，墙刷成浅蓝色。",
+      "start": 124.72,
+      "end": 132.72
+    },
+    {
+      "speaker": "",
+      "en": "For the first time, he even has his own big comfy bed, and it's not long before he's out like a light.",
+      "zh": "他第一次有了自己舒适的大床，很快就睡得像死猪一样。",
+      "start": 133.1,
+      "end": 141.02
+    },
+    {
+      "speaker": "",
+      "en": "Next day, when Oliver runs an errand for Mr Brownlow, he is caught by Fagin and a man called Bill Sikes.",
+      "zh": "第二天，Oliver 替 Brownlow 先生跑腿时，被 Fagin 和一个叫 Bill Sikes 的男人抓住了。",
+      "start": 142.4,
+      "end": 150.96
+    },
+    {
+      "speaker": "",
+      "en": "They make him break into a house.",
+      "zh": "他们逼他闯进一栋房子。",
+      "start": 151.34,
+      "end": 153.7
+    },
+    {
+      "speaker": "",
+      "en": "This he does, but as he enters the house, he is shot by one of the servants.",
+      "zh": "他照做了，但进屋时被一名仆人开枪打中。",
+      "start": 154.36,
+      "end": 159.64
+    },
+    {
+      "speaker": "",
+      "en": "The others flee, but, in the light of how young and innocent he seems, the family take pity on him and decide to let him stay where he is and nurse him back to health.",
+      "zh": "其他人逃走了，但看他年纪小又无辜，那家人同情他，决定让他留下，照料他康复。",
+      "start": 160.14,
+      "end": 172.2
+    },
+    {
+      "speaker": "",
+      "en": "Fagin, Sikes, and another man called Monks are still keen to find and steal back Oliver.",
+      "zh": "Fagin、Sikes 和另一个叫 Monks 的男人仍想找到并抢回 Oliver。",
+      "start": 173.52,
+      "end": 180.52
+    },
+    {
+      "speaker": "",
+      "en": "However, Sykes' girlfriend Nancy wants to help him, so she goes to the family.",
+      "zh": "然而 Sikes 的女友 Nancy 想帮助他，便去找那家人。",
+      "start": 181.2,
+      "end": 187.74
+    },
+    {
+      "speaker": "",
+      "en": "Nancy brings to light the fact that Monks is Oliver's half-brother and wants to kill Oliver in order to keep the whole inheritance.",
+      "zh": "Nancy 揭露，Monks 是 Oliver 同父异母的哥哥，想杀掉 Oliver 以独占遗产。",
+      "start": 188.5,
+      "end": 198.44
+    },
+    {
+      "speaker": "",
+      "en": "After this, Sykes is suspicious about what Nancy's up to and murders her.",
+      "zh": "此后 Sikes 怀疑 Nancy 在搞什么名堂，谋杀了她。",
+      "start": 206.16,
+      "end": 212.88
+    },
+    {
+      "speaker": "",
+      "en": "The evil Sykes then goes on the run but is chased and accidentally hangs himself.",
+      "zh": "邪恶的 Sikes 逃亡，却被追捕，意外上吊自尽。",
+      "start": 213.61,
+      "end": 219.62
+    },
+    {
+      "speaker": "",
+      "en": "However, the family does track down Monks, who is persuaded to tell them everything about the real story behind Oliver's birth.",
+      "zh": "然而那家人追踪到了 Monks，说服他坦白 Oliver 出生背后的真实故事。",
+      "start": 219.62,
+      "end": 229.28
+    },
+    {
+      "speaker": "",
+      "en": "Monks is forced to sign over Oliver's share of his inheritance to Oliver.",
+      "zh": "Monks 被迫签字，把 Oliver 应得的遗产份额转给 Oliver。",
+      "start": 230.76,
+      "end": 236.1
+    },
+    {
+      "speaker": "",
+      "en": "After that, Fagin is found and executed for his crimes.",
+      "zh": "之后 Fagin 被找到，因罪行被处决。",
+      "start": 236.72,
+      "end": 241.62
+    },
+    {
+      "speaker": "",
+      "en": "Happily for Oliver, he goes to live peacefully in a cottage in the countryside with the family and Mr Brownlow, far away from the crime and the danger that he had once faced.",
+      "zh": "Oliver 很幸运，他与那家人和 Brownlow 先生一起，平静地住在乡间小屋里，远离曾经面对的犯罪与危险。",
+      "start": 242.8,
+      "end": 255.26
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's the end of my story.",
+      "zh": "好了，我的故事到此结束。",
+      "start": 256.78,
+      "end": 258.64
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed it, and I hope you'll join me again soon.",
+      "zh": "希望你喜欢，希望很快再见。",
+      "start": 258.84,
+      "end": 262.38
+    }
+  ],
+  "duration": 273,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/07/12/4e8223e4-a941-4d3c-aead-dbd40e451e31.mp3"
+}

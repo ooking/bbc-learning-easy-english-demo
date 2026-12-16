@@ -1,0 +1,300 @@
+{
+  "id": "les-p0l6fghb",
+  "pid": "p0l6fghb",
+  "title": "Classic Stories: The 39 Steps",
+  "date": "2025-04-25",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0l6f7mw.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0l6fghb",
+  "vocab": [
+    {
+      "term": "bare-faced lies",
+      "definition": "obvious lies told without shame",
+      "zh": "明目张胆的谎言"
+    },
+    {
+      "term": "deception",
+      "definition": "tricking someone by hiding the truth",
+      "zh": "欺骗"
+    },
+    {
+      "term": "assassinate",
+      "definition": "to murder an important person for political reasons",
+      "zh": "刺杀"
+    },
+    {
+      "term": "let sleeping dogs lie",
+      "definition": "to leave a problem alone rather than make it worse",
+      "zh": "别自找麻烦；坐视不管"
+    },
+    {
+      "term": "lie low",
+      "definition": "to hide and avoid attention",
+      "zh": "躲藏；低调行事"
+    },
+    {
+      "term": "cryptic",
+      "definition": "mysterious and difficult to understand",
+      "zh": "神秘难懂的"
+    },
+    {
+      "term": "lies through his teeth",
+      "definition": "tells complete lies without shame",
+      "zh": "信口雌黄"
+    },
+    {
+      "term": "intercepted",
+      "definition": "stopped before reaching its destination",
+      "zh": "被拦截"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, my name's Tim.",
+      "zh": "你好，我叫 Tim。",
+      "start": 6.66,
+      "end": 11.9
+    },
+    {
+      "speaker": "",
+      "en": "Today's story is a classic novel about spies, disguise and bare -faced lies.",
+      "zh": "今天的故事是一部经典小说，关于间谍、伪装和明目张胆的谎言。",
+      "start": 12.32,
+      "end": 19.0
+    },
+    {
+      "speaker": "",
+      "en": "Are you prepared for the deception that lies ahead?",
+      "zh": "你准备好迎接接下来的欺骗了吗？",
+      "start": 19.52,
+      "end": 22.4
+    },
+    {
+      "speaker": "",
+      "en": "Let's find out. Our story begins with Richard Hannay, a Scottish engineer who has made his fortune in Africa and now returns to London, which he finds very dull, until one night he is visited by a neighbour.",
+      "zh": "我们来看看。故事开始于 Richard Hannay，一位在非洲发了财的苏格兰工程师，现在回到伦敦，觉得非常无聊，直到一天夜里一位邻居来访。",
+      "start": 23.02,
+      "end": 39.26
+    },
+    {
+      "speaker": "",
+      "en": "The man claims to be an American journalist called Franklin Scudder and tells Hannay, 'I happen, at this moment, to be dead.'",
+      "zh": "那人自称美国记者 Franklin Scudder，告诉 Hannay：‘此时此刻，我已经死了。’",
+      "start": 40.24,
+      "end": 49.34
+    },
+    {
+      "speaker": "",
+      "en": "It turns out that Scudder is actually a British officer who's being chased by spies because he has uncovered a plot to assassinate the Greek prime minister and launch Europe into war. The story sounds unlikely, but Hannay doesn't think Scudder is a liar.",
+      "zh": "原来 Scudder 其实是一名英国军官，正被间谍追杀，因为他揭露了刺杀希腊首相、让欧洲陷入战争的阴谋。故事听起来不太可信，但 Hannay 不认为 Scudder 在撒谎。",
+      "start": 50.46,
+      "end": 69.3
+    },
+    {
+      "speaker": "",
+      "en": "He lets him hide in his flat.",
+      "zh": "他让 Scudder 躲在自己公寓里。",
+      "start": 69.6,
+      "end": 71.7
+    },
+    {
+      "speaker": "",
+      "en": "Scudder spends the mornings lying in and the afternoons writing in his notebook.",
+      "zh": "Scudder 上午睡懒觉，下午在笔记本上写东西。",
+      "start": 72.68,
+      "end": 77.92
+    },
+    {
+      "speaker": "",
+      "en": "One night, Hannay returns to find Scudder lying on his floor, dead, with a knife through his heart.",
+      "zh": "一天夜里，Hannay 回家发现 Scudder 躺在地板上死了，心脏插着一把刀。",
+      "start": 77.92,
+      "end": 86.68
+    },
+    {
+      "speaker": "",
+      "en": "Hannay realises that he is in great danger from the murderers themselves, and from the police, who will suspect him.",
+      "zh": "Hannay 意识到自己处境危险，既来自凶手，也来自会怀疑他的警察。",
+      "start": 87.04,
+      "end": 95.14
+    },
+    {
+      "speaker": "",
+      "en": "Scudder's mission is not Hannay's responsibility, but he cannot let sleeping dogs lie, so he takes the notebook, which is written in code, and heads to Scotland to lie low.",
+      "zh": "Scudder 的使命不是 Hannay 的责任，但他不能坐视不管，于是拿起用密码写的笔记本，前往苏格兰躲藏。",
+      "start": 95.68,
+      "end": 107.18
+    },
+    {
+      "speaker": "",
+      "en": "He finds a local inn where he can have a lie -down, but two mysterious men arrive, asking questions about him.",
+      "zh": "他找到一家当地旅馆可以休息，但两个神秘男人到来，打听他的消息。",
+      "start": 117.52,
+      "end": 125.4
+    },
+    {
+      "speaker": "",
+      "en": "Soon after, two policemen do the same.",
+      "zh": "不久，两名警察也来了。",
+      "start": 126.16,
+      "end": 128.68
+    },
+    {
+      "speaker": "",
+      "en": "Hannay steals the policeman's car and heads for the hills to get the lie of the land.",
+      "zh": "Hannay 偷了警察的车，前往山丘了解地形。",
+      "start": 129.52,
+      "end": 134.0
+    },
+    {
+      "speaker": "",
+      "en": "He manages to break Scudder's code and reads the secrets that lie within the notebook. He discovers that his pursuers are part of a German spy ring called the Black Stone, who planned to steal top-secret British defence plans and start a war.",
+      "zh": "他破解了 Scudder 的密码，读到笔记本里的秘密，发现追捕者是德国间谍网‘黑石’的成员，他们计划窃取英国绝密防御计划并挑起战争。",
+      "start": 134.52,
+      "end": 152.92
+    },
+    {
+      "speaker": "",
+      "en": "There are also cryptic references to 39 steps which Hannay can't understand.",
+      "zh": "还有关于‘39 级台阶’的神秘提及，Hannay 不理解。",
+      "start": 153.8,
+      "end": 160.58
+    },
+    {
+      "speaker": "",
+      "en": "He meets a young landowner called Sir Harry, who believes his story and writes a letter of introduction to his uncle, Sir Walter Bullivant, a senior politician.",
+      "zh": "他遇见一位年轻地主 Sir Harry，他相信他的故事，写了介绍信给叔叔 Walter Bullivant 爵士，一位高级政治家。",
+      "start": 161.38,
+      "end": 171.92
+    },
+    {
+      "speaker": "",
+      "en": "But his enemies are closing in, this time chasing him in a plane.",
+      "zh": "但敌人逼近，这次用飞机追赶他。",
+      "start": 172.86,
+      "end": 177.46
+    },
+    {
+      "speaker": "",
+      "en": "By relying on helpful strangers and sheer luck, he manages to stay one step ahead.",
+      "zh": "凭借乐于助人的陌生人和纯粹的运气，他设法保持领先一步。",
+      "start": 178.14,
+      "end": 184.2
+    },
+    {
+      "speaker": "",
+      "en": "Stumbling across a house which lies at the foot of a remote moor, he meets an elderly man who initially seems to help, but turns out to be suspiciously well -informed about Hannay.",
+      "zh": "他偶然来到一栋位于偏远荒原脚下的房子，遇见一位老人，起初似乎帮忙，却对 Hannay 的情况了解得可疑地详细。",
+      "start": 184.86,
+      "end": 197.58
+    },
+    {
+      "speaker": "",
+      "en": "Unbelievably, Hannay has walked right into the house of one of the Black Stone's leaders.",
+      "zh": "难以置信，Hannay 径直走进了‘黑石’一位领导人的家。",
+      "start": 198.88,
+      "end": 204.3
+    },
+    {
+      "speaker": "",
+      "en": "Hannay lies through his teeth to try to escape, but the old man does not believe him and locks him in a store cupboard. Hannay notices explosives lying around on the shelves and uses them to blow himself free.",
+      "zh": "Hannay 信口雌黄试图逃脱，但老人不相信他，把他锁进储藏柜。Hannay 注意到架子上的炸药，用它们炸开逃脱。",
+      "start": 205.16,
+      "end": 218.46
+    },
+    {
+      "speaker": "",
+      "en": "He heads for England to find the politician Sir Walter.",
+      "zh": "他前往英格兰寻找政治家 Walter 爵士。",
+      "start": 218.82,
+      "end": 221.82
+    },
+    {
+      "speaker": "",
+      "en": "At first, Sir Walter thinks Hannay is telling him a pack of lies, but then the phone rings and he is informed that the Greek prime minister has been assassinated, exactly as Scudder predicted.",
+      "zh": "起初 Walter 爵士认为 Hannay 在胡说八道，但电话响起，他得知希腊首相已被刺杀，正如 Scudder 预言。",
+      "start": 231.94,
+      "end": 245.78
+    },
+    {
+      "speaker": "",
+      "en": "Hannay witnesses Sir Walter having a meeting with someone claiming to be the head of the Royal Navy, but whom Hannay recognises as a Black Stone spy.",
+      "zh": "Hannay 目睹 Walter 爵士与一个自称海军首长的人会面，但他认出那是‘黑石’间谍。",
+      "start": 246.5,
+      "end": 256.6
+    },
+    {
+      "speaker": "",
+      "en": "He warns Sir Walter, but it is too late.",
+      "zh": "他警告 Walter 爵士，但太晚了。",
+      "start": 257.4,
+      "end": 259.94
+    },
+    {
+      "speaker": "",
+      "en": "The man has escaped with crucial secrets about British defence.",
+      "zh": "那人带着英国防御的关键秘密逃走了。",
+      "start": 260.22,
+      "end": 264.2
+    },
+    {
+      "speaker": "",
+      "en": "They know the spy must leave the country by sea, and suddenly Hannay remembers Scudder's cryptic message.",
+      "zh": "他们知道间谍必须乘船离境，Hannay 突然想起 Scudder 的神秘信息。",
+      "start": 265.36,
+      "end": 273.12
+    },
+    {
+      "speaker": "",
+      "en": "'39 steps, high tide 10.17.'",
+      "zh": "‘39 级台阶，涨潮 10 点 17 分。’",
+      "start": 274.02,
+      "end": 278.7
+    },
+    {
+      "speaker": "",
+      "en": "He realises it must refer to a location on the coast. They locate a house with 39 steps down from the cliff to the sea, and there they find a boat crewed by German sailors.",
+      "zh": "他意识到这指海岸某处。他们找到一栋房子，有 39 级台阶从悬崖通向大海，在那里发现一艘由德国水手驾驶的船。",
+      "start": 279.58,
+      "end": 294.12
+    },
+    {
+      "speaker": "",
+      "en": "Hannay manages to capture two spies while the boat is intercepted by the police.",
+      "zh": "Hannay 抓获两名间谍，船被警察拦截。",
+      "start": 295.22,
+      "end": 300.64
+    },
+    {
+      "speaker": "",
+      "en": "The secret documents are returned and when World War 1 breaks out, Britain's defence plans are safe.",
+      "zh": "秘密文件被追回，一战爆发时，英国的防御计划安然无恙。",
+      "start": 300.64,
+      "end": 308.26
+    },
+    {
+      "speaker": "",
+      "en": "Gosh what a thrilling tale.",
+      "zh": "天哪，多么惊险的故事。",
+      "start": 308.86,
+      "end": 310.2
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed it and don't forget to join us next time for another classic story.",
+      "zh": "希望你喜欢，别忘了下次再来听另一个经典故事。",
+      "start": 310.62,
+      "end": 315.68
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 316.12,
+      "end": 316.28
+    }
+  ],
+  "duration": 327,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/04/25/fc9c57d6-11f6-4776-bc10-f08d81b41ba0.mp3"
+}

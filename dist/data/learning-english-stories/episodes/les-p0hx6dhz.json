@@ -1,0 +1,293 @@
+{
+  "id": "les-p0hx6dhz",
+  "pid": "p0hx6dhz",
+  "title": "Alice in Wonderland: Part 7: A mad tea-party",
+  "date": "2024-05-10",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0hx6chk.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0hx6dhz",
+  "vocab": [
+    {
+      "term": "hare",
+      "definition": "an animal like a large rabbit with long ears",
+      "zh": "野兔"
+    },
+    {
+      "term": "hatter",
+      "definition": "a person who makes hats",
+      "zh": "帽匠"
+    },
+    {
+      "term": "riddle",
+      "definition": "a puzzling question asked as a game",
+      "zh": "谜语"
+    },
+    {
+      "term": "raven",
+      "definition": "a large black bird",
+      "zh": "渡鸦；乌鸦"
+    },
+    {
+      "term": "guest",
+      "definition": "a person invited to visit or take part in something",
+      "zh": "客人"
+    },
+    {
+      "term": "teapot",
+      "definition": "a pot used for making and pouring tea",
+      "zh": "茶壶"
+    },
+    {
+      "term": "shrink",
+      "definition": "to become smaller",
+      "zh": "变小；缩小"
+    },
+    {
+      "term": "mushroom",
+      "definition": "a fungus with a stem and cap, some kinds eaten as food",
+      "zh": "蘑菇"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello and welcome to this podcast from the BBC World Service.",
+      "zh": "大家好，欢迎收听 BBC 世界服务带来的这档播客。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Hello. Alice is trying to find her way back to the beautiful garden she saw when she first arrived",
+      "zh": "你好。爱丽丝正试图找回她刚到仙境时看到的那座美丽花园。",
+      "start": 101.0,
+      "end": 109.0
+    },
+    {
+      "speaker": "",
+      "en": "in Wonderland. On her way, she met the Cheshire Cat in the woods, who told Alice about the",
+      "zh": "在仙境里。途中，她在树林里遇到了柴郡猫，它告诉爱丽丝关于",
+      "start": 109.0,
+      "end": 116.0
+    },
+    {
+      "speaker": "",
+      "en": "March Hare and the Hatter. Alice found the March Hare and the Hatter having a tea party.",
+      "zh": "三月兔和帽匠的事。爱丽丝发现三月兔和帽匠正在开茶会。",
+      "start": 116.0,
+      "end": 123.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Would you like some tea?\" \"Yes, please. And cake.\" \"Oh, one cake, two cakes.",
+      "zh": "“你想喝点茶吗？”“好的，谢谢。还有蛋糕。”“哦，一块蛋糕，两块蛋糕。",
+      "start": 123.0,
+      "end": 132.0
+    },
+    {
+      "speaker": "",
+      "en": "Two cakes. Oh, one, number two.\" \"Curiouser and curiouser. They're having a tea party.",
+      "zh": "两块蛋糕。哦，一号还是二号。”“越来越奇怪了。他们在开茶会。",
+      "start": 133.0,
+      "end": 140.0
+    },
+    {
+      "speaker": "",
+      "en": "I guess. But where are all the guests?\" The Hatter and the March Hare were sitting at one end",
+      "zh": "我想是吧。但客人们都去哪了？”帽匠和三月兔坐在",
+      "start": 141.0,
+      "end": 148.0
+    },
+    {
+      "speaker": "",
+      "en": "of a very long table, which had empty cups and plates all the way along it.",
+      "zh": "一张很长的桌子的一端，桌上沿途摆满了空杯子和空盘子。",
+      "start": 149.0,
+      "end": 154.0
+    },
+    {
+      "speaker": "",
+      "en": "But the only other guest was a mouse, who was sound asleep. Alice decided to join them.",
+      "zh": "但唯一的另一位客人是一只老鼠，它睡得正香。爱丽丝决定加入他们。",
+      "start": 155.0,
+      "end": 161.0
+    },
+    {
+      "speaker": "",
+      "en": "\"No room here.\" \"I'm sorry.\" \"No room!\" \"There's plenty of room.\" Alice sat down. The Hatter opened his eyes",
+      "zh": "“这里没位置了。”“对不起。”“没位置！”“位置多的是。”爱丽丝坐了下来。帽匠睁大了",
+      "start": 162.0,
+      "end": 173.0
+    },
+    {
+      "speaker": "",
+      "en": "very wide. \"Why is a raven like a writing desk?\" \"Oh, good, riddles. I love riddles.\" The March Hare looked",
+      "zh": "眼睛。“乌鸦为什么像写字台？”“哦，好谜语。我喜欢猜谜。”三月兔看着",
+      "start": 173.0,
+      "end": 183.0
+    },
+    {
+      "speaker": "",
+      "en": "at Alice. \"You mean you know the answer, don't you?\" \"Yes, I do.\" \"Well, you should say what you mean.\"",
+      "zh": "爱丽丝。“你的意思是你知道答案，对吗？”“是的，我知道。”“嗯，你应该说出你的意思。”",
+      "start": 183.0,
+      "end": 194.0
+    },
+    {
+      "speaker": "",
+      "en": "\"I do. At least I mean what I say. That's the same thing, isn't it?\"",
+      "zh": "“我说了。至少我的意思就是我说的。这是一回事，不是吗？”",
+      "start": 194.0,
+      "end": 200.0
+    },
+    {
+      "speaker": "",
+      "en": "\"But why is a raven like a writing desk? Have you guessed the answer yet?\" \"No, I give up. What's the answer?\"",
+      "zh": "“但乌鸦为什么像写字台？你猜到答案了吗？”“没有，我放弃。答案是什么？”",
+      "start": 201.0,
+      "end": 208.0
+    },
+    {
+      "speaker": "",
+      "en": "\"I don't know. Do you know?\" \"I don't know either.\" \"I think you should only ask riddles if you know the answer.\"",
+      "zh": "“我不知道。你知道吗？”“我也不知道。”“我觉得你只应该问你知道答案的谜语。”",
+      "start": 209.0,
+      "end": 221.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Oh, have some more tea.\" \"I haven't had any tea, have I? So I can't take more.\"",
+      "zh": "“哦，再喝点茶吧。”“我还没喝过茶，不是吗？所以我不能再喝了。”",
+      "start": 221.0,
+      "end": 228.0
+    },
+    {
+      "speaker": "",
+      "en": "\"You mean you can't take less? It's very easy to take more than nothing.\"",
+      "zh": "“你的意思是你不能少喝？喝得比没有多是很容易的。”",
+      "start": 229.0,
+      "end": 233.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice got up and walked off without saying goodbye. \"No more tea, Hatter.\"",
+      "zh": "爱丽丝站起来，没说再见就走开了。“没茶了，帽匠。”",
+      "start": 234.0,
+      "end": 240.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Don't mind if I do. Let's have a wee cup, shall we?\"",
+      "zh": "“不介意的话我来点。让我们喝一小杯，好吗？”",
+      "start": 240.0,
+      "end": 243.0
+    },
+    {
+      "speaker": "",
+      "en": "The Hatter and the March Hare didn't seem to notice her leaving. Alice went back into the woods.",
+      "zh": "帽匠和三月兔似乎没有注意到她离开。爱丽丝回到了树林里。",
+      "start": 246.0,
+      "end": 251.0
+    },
+    {
+      "speaker": "",
+      "en": "She looked back as she walked away. The Hatter and the March Hare were trying to put the mouse",
+      "zh": "她边走边回头看。帽匠和三月兔正试图把老鼠",
+      "start": 252.0,
+      "end": 257.0
+    },
+    {
+      "speaker": "",
+      "en": "into the teapot. \"In you go!\" Plop.",
+      "zh": "塞进茶壶里。“进去吧！”扑通一声。",
+      "start": 257.0,
+      "end": 264.0
+    },
+    {
+      "speaker": "",
+      "en": "\"I'll never go there again. That was the stupidest tea party I've ever been to in all my life.\"",
+      "zh": "“我再也不去那里了。那是我这辈子参加过的最愚蠢的茶会。”",
+      "start": 266.0,
+      "end": 273.0
+    },
+    {
+      "speaker": "",
+      "en": "Back in the woods, Alice saw a tree with a door in it. \"That's very curious. I wonder what could be",
+      "zh": "回到树林里，爱丽丝看到一棵树上有一扇门。“真奇怪。不知道",
+      "start": 275.0,
+      "end": 284.0
+    },
+    {
+      "speaker": "",
+      "en": "behind a door in a tree.\" In Wonderland, anything can be behind any door.",
+      "zh": "树上的门后面会有什么。”在仙境里，任何门后面都可能有任何东西。",
+      "start": 284.0,
+      "end": 291.0
+    },
+    {
+      "speaker": "",
+      "en": "Alice opened the door and there she was at the beginning of her adventures again,",
+      "zh": "爱丽丝打开门，发现自己又回到了冒险开始的地方，",
+      "start": 292.0,
+      "end": 297.0
+    },
+    {
+      "speaker": "",
+      "en": "In the hall with the locked doors and the table with the little key on it.",
+      "zh": "在大厅里，那里有锁着的门和放着小钥匙的桌子。",
+      "start": 298.0,
+      "end": 301.0
+    },
+    {
+      "speaker": "",
+      "en": "\"I remember that little door and the key. This time I know what to do.",
+      "zh": "“我记得那扇小门和钥匙。这次我知道该怎么做了。",
+      "start": 303.0,
+      "end": 309.0
+    },
+    {
+      "speaker": "",
+      "en": "I'm finally going to get into the garden.\" Alice had learned a lot about growing and shrinking in Wonderland.",
+      "zh": "我终于要进入花园了。”爱丽丝在仙境里学到了很多关于变大变小的知识。",
+      "start": 309.0,
+      "end": 318.0
+    },
+    {
+      "speaker": "",
+      "en": "She took the key off the table first and then ate some of the mushrooms she had taken from the caterpillar and put in her pocket.",
+      "zh": "她先从桌上拿起钥匙，然后吃了一些她从毛毛虫那里拿来放在口袋里的蘑菇。",
+      "start": 318.0,
+      "end": 326.0
+    },
+    {
+      "speaker": "",
+      "en": "Soon she was small enough to unlock the door and go through it.",
+      "zh": "很快，她就小到可以打开门锁并穿过门了。",
+      "start": 331.0,
+      "end": 335.0
+    },
+    {
+      "speaker": "",
+      "en": "\"Oh, it's so pretty here.\"",
+      "zh": "“哦，这里真漂亮。”",
+      "start": 344.0,
+      "end": 347.0
+    },
+    {
+      "speaker": "",
+      "en": "We'll leave Alice here for now, happy in the garden at last. Soon she's going to meet the Queen and play croquet.",
+      "zh": "我们暂时把爱丽丝留在这里。她终于在花园里开心了。很快她就要遇见王后并打槌球了。",
+      "start": 351.0,
+      "end": 361.0
+    },
+    {
+      "speaker": "",
+      "en": "Will she still be happy then? I'll tell you next time.",
+      "zh": "到那时她还会开心吗？下次我再告诉你们。",
+      "start": 361.0,
+      "end": 368.0
+    }
+  ],
+  "duration": 455,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/07/16/44b73ff8-dc2e-4f35-9161-953a006844e6.mp3"
+}

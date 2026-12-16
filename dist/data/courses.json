@@ -54,7 +54,7 @@
     },
     {
       "cover": "covers/learning-english-stories.jpg",
-      "description": "Classic Stories 子系列：用简单英语讲经典名著故事，每集约 5 分钟。",
+      "description": "经典名著、真实故事与圣诞故事全集 92 集，用简单英语讲故事，每集约 5 分钟。",
       "hue": "#6a8c63",
       "id": "learning-english-stories",
       "level": "A2",
@@ -233,6 +233,84 @@
       "cover": "covers/us-elementary-english-2b.jpg",
       "catalogUrl": "data/us-elementary-english-2b/episodes.json",
       "episodesDir": "data/us-elementary-english-2b/episodes"
+    },
+    {
+      "id": "ielts-with-fiona",
+      "title": "IELTS with Fiona",
+      "provider": "Fiona Wattam",
+      "level": "B1",
+      "topic": "雅思全科",
+      "description": "逐题拆解雅思听说读写真题，写作范文与阅读定位讲得很细。",
+      "status": "live",
+      "hue": "#7a5c9e",
+      "cover": "covers/ielts-with-fiona.jpg",
+      "catalogUrl": "data/ielts-with-fiona/episodes.json",
+      "episodesDir": "data/ielts-with-fiona/episodes"
+    },
+    {
+      "id": "ielts-speaking-for-success",
+      "title": "IELTS Speaking for Success",
+      "provider": "Podcourses",
+      "level": "B1",
+      "topic": "雅思口语",
+      "description": "两位主持人按口语 Part 1–3 话题示范高分回答，边听边学表达。",
+      "status": "live",
+      "hue": "#b3542e",
+      "cover": "covers/ielts-speaking-for-success.jpg",
+      "catalogUrl": "data/ielts-speaking-for-success/episodes.json",
+      "episodesDir": "data/ielts-speaking-for-success/episodes"
+    },
+    {
+      "id": "ielts-in-the-sun",
+      "title": "IELTS in the Sun",
+      "provider": "Glenn Spearing",
+      "level": "B1",
+      "topic": "雅思入门",
+      "description": "轻松讲清雅思考试结构与听说技巧，适合刚开始备考的人。",
+      "status": "live",
+      "hue": "#cb922c",
+      "cover": "covers/ielts-in-the-sun.jpg",
+      "catalogUrl": "data/ielts-in-the-sun/episodes.json",
+      "episodesDir": "data/ielts-in-the-sun/episodes"
+    },
+    {
+      "id": "ielts-energy-english",
+      "title": "IELTS Energy English 7+",
+      "provider": "All Ears English",
+      "level": "B2",
+      "topic": "雅思技巧",
+      "description": "冲 7 分的听说读写策略与地道表达，每集一个提分点。",
+      "status": "live",
+      "hue": "#3f7d74",
+      "cover": "covers/ielts-energy-english.jpg",
+      "catalogUrl": "data/ielts-energy-english/episodes.json",
+      "episodesDir": "data/ielts-energy-english/episodes"
+    },
+    {
+      "id": "ielts-podcast",
+      "title": "IELTS Podcast",
+      "provider": "Ben Worthington",
+      "level": "B2",
+      "topic": "雅思技巧",
+      "description": "考官视角拆词汇、连接词与作文结构，直击评分标准。",
+      "status": "live",
+      "hue": "#5f88a8",
+      "cover": "covers/ielts-podcast.jpg",
+      "catalogUrl": "data/ielts-podcast/episodes.json",
+      "episodesDir": "data/ielts-podcast/episodes"
+    },
+    {
+      "id": "my-ielts-classroom",
+      "title": "My IELTS Classroom",
+      "provider": "Nick & Shelly",
+      "level": "B2",
+      "topic": "雅思课堂",
+      "description": "两位前考官的长谈课堂，真题范文逐篇分析，信息量大。",
+      "status": "live",
+      "hue": "#6a8c63",
+      "cover": "covers/my-ielts-classroom.jpg",
+      "catalogUrl": "data/my-ielts-classroom/episodes.json",
+      "episodesDir": "data/my-ielts-classroom/episodes"
     }
   ]
 }

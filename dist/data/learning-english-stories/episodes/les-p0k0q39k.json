@@ -1,0 +1,286 @@
+{
+  "id": "les-p0k0q39k",
+  "pid": "p0k0q39k",
+  "title": "Classic Stories: Moby Dick",
+  "date": "2024-11-15",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0k0q2kb.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0k0q39k",
+  "vocab": [
+    {
+      "term": "epic",
+      "definition": "very long and full of adventure",
+      "zh": "史诗般的"
+    },
+    {
+      "term": "revenge",
+      "definition": "harming someone who has harmed you",
+      "zh": "复仇"
+    },
+    {
+      "term": "harpooner",
+      "definition": "a person who hunts whales with a harpoon, a spear-like weapon",
+      "zh": "鱼叉手"
+    },
+    {
+      "term": "scar",
+      "definition": "a mark left on the skin after a wound heals",
+      "zh": "伤疤"
+    },
+    {
+      "term": "typhoon",
+      "definition": "a very strong tropical storm",
+      "zh": "台风"
+    },
+    {
+      "term": "coffin",
+      "definition": "a box in which a dead body is buried",
+      "zh": "棺材"
+    },
+    {
+      "term": "quest",
+      "definition": "a long search for something",
+      "zh": "追求；探寻"
+    },
+    {
+      "term": "survivor",
+      "definition": "a person who lives through a dangerous event",
+      "zh": "幸存者"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, I'm Mariam. Today's story is about the experiences of a man who goes on an epic adventure.",
+      "zh": "大家好，我是玛丽亚姆。今天的故事讲的是一个男人经历史诗般冒险的经历。",
+      "start": 9.0,
+      "end": 17.0
+    },
+    {
+      "speaker": "",
+      "en": "He sails on a ship whose captain is determined to get revenge on a whale called Moby Dick.",
+      "zh": "他在一艘船上航行，船长决心向一头名叫莫比·迪克的鲸鱼复仇。",
+      "start": 18.0,
+      "end": 24.0
+    },
+    {
+      "speaker": "",
+      "en": "The man is called Ishmael.",
+      "zh": "这个男人名叫以实玛利。",
+      "start": 25.0,
+      "end": 27.0
+    },
+    {
+      "speaker": "",
+      "en": "He's heading to Nantucket to see if he can find work on a whaling ship.",
+      "zh": "他前往南塔克特，看看能否在捕鲸船上找到工作。",
+      "start": 27.0,
+      "end": 32.0
+    },
+    {
+      "speaker": "",
+      "en": "On the way he meets Queequeg, a rough and dangerous-looking man who works as a harpooner.",
+      "zh": "途中他遇到了魁魁格，一个面相粗犷危险的男人，他是鱼叉手。",
+      "start": 32.0,
+      "end": 39.0
+    },
+    {
+      "speaker": "",
+      "en": "They become friends and together they find work on a whaling ship called the Pequod.",
+      "zh": "他们成为朋友，一起在一艘名叫“裴廓德号”的捕鲸船上找到工作。",
+      "start": 39.0,
+      "end": 44.0
+    },
+    {
+      "speaker": "",
+      "en": "It sets sail, but it's not until a few days into the journey that they first see the ship's captain, Ahab.",
+      "zh": "船启航了，但直到旅程几天后，他们才第一次见到船长亚哈。",
+      "start": 45.0,
+      "end": 52.0
+    },
+    {
+      "speaker": "",
+      "en": "He is a bitter and twisted old man with a long white scar down his face.",
+      "zh": "他是一个苦涩扭曲的老人，脸上有一道长长的白色伤疤。",
+      "start": 53.0,
+      "end": 57.0
+    },
+    {
+      "speaker": "",
+      "en": "He also has a false leg, made from a whale's jaw.",
+      "zh": "他还有一条假腿，是用鲸鱼的下颌骨做的。",
+      "start": 58.0,
+      "end": 62.0
+    },
+    {
+      "speaker": "",
+      "en": "You see his real leg had been bitten off by a whale on a previous voyage.",
+      "zh": "你看，他的真腿在之前的航行中被鲸鱼咬掉了。",
+      "start": 63.0,
+      "end": 67.0
+    },
+    {
+      "speaker": "",
+      "en": "He tells the crew this whale was the famous Moby Dick, and he makes them all promise to help him hunt the whale down and kill it.",
+      "zh": "他告诉船员，这头鲸鱼就是著名的莫比·迪克，他让他们都承诺帮助他猎杀这头鲸鱼。",
+      "start": 75.0,
+      "end": 86.0
+    },
+    {
+      "speaker": "",
+      "en": "It's a long and hard voyage.",
+      "zh": "这是一次漫长艰难的航行。",
+      "start": 87.0,
+      "end": 89.0
+    },
+    {
+      "speaker": "",
+      "en": "They sail across the Atlantic and the Indian Ocean.",
+      "zh": "他们航行穿过大西洋和印度洋。",
+      "start": 89.0,
+      "end": 92.0
+    },
+    {
+      "speaker": "",
+      "en": "They encounter a huge typhoon and the navigational instruments break.",
+      "zh": "他们遭遇了巨大的台风，导航仪器损坏了。",
+      "start": 93.0,
+      "end": 98.0
+    },
+    {
+      "speaker": "",
+      "en": "Ishmael could not see how they would ever find Moby Dick in such a massive ocean.",
+      "zh": "以实玛利看不出他们如何能在如此巨大的海洋中找到莫比·迪克。",
+      "start": 99.0,
+      "end": 104.0
+    },
+    {
+      "speaker": "",
+      "en": "Then Queequeg the harpooner gets a bad fever and a coffin is made for him in anticipation of his death.",
+      "zh": "然后鱼叉手魁魁格发高烧，人们为他做了一口棺材，预料他会死。",
+      "start": 105.0,
+      "end": 112.0
+    },
+    {
+      "speaker": "",
+      "en": "But he recovers and the ship sails on into the Pacific Ocean.",
+      "zh": "但他康复了，船继续航行进入太平洋。",
+      "start": 113.0,
+      "end": 117.0
+    },
+    {
+      "speaker": "",
+      "en": "Although they catch and kill other whales on the way, there is no sign of Moby.",
+      "zh": "尽管他们途中捕获并杀死了其他鲸鱼，但没有莫比的踪迹。",
+      "start": 118.0,
+      "end": 123.0
+    },
+    {
+      "speaker": "",
+      "en": "Where can he be? Some of the crew fear bad things are going to happen, but they can't make Captain Ahab see sense and consider killing him to end his mad quest.",
+      "zh": "他会在哪里？一些船员担心坏事会发生，但他们无法让亚哈船长理智，考虑杀死他以结束他疯狂的追求。",
+      "start": 123.0,
+      "end": 135.0
+    },
+    {
+      "speaker": "",
+      "en": "But finally Ahab spots Moby Dick and sees red.",
+      "zh": "但最终亚哈发现了莫比·迪克，怒火中烧。",
+      "start": 144.0,
+      "end": 149.0
+    },
+    {
+      "speaker": "",
+      "en": "A chase begins. Ishmael and the rest of the crew spend three days trying to catch the whale.",
+      "zh": "追逐开始了。以实玛利和其余船员花了三天试图抓住鲸鱼。",
+      "start": 149.0,
+      "end": 156.0
+    },
+    {
+      "speaker": "",
+      "en": "They can see that this is going to be a difficult job but nevertheless they go out in small boats to try and harpoon the creature.",
+      "zh": "他们能看出这将是一项艰难的工作，但尽管如此，他们还是乘小船出去试图用鱼叉刺这生物。",
+      "start": 157.0,
+      "end": 165.0
+    },
+    {
+      "speaker": "",
+      "en": "But each one is wrecked and the men are thrown into the water.",
+      "zh": "但每艘船都被毁了，人们被抛入水中。",
+      "start": 165.0,
+      "end": 169.0
+    },
+    {
+      "speaker": "",
+      "en": "The remaining crew desperately want to return home but they can't see eye to eye with the captain and then it's too late.",
+      "zh": "剩下的船员拼命想回家，但他们无法与船长达成一致，然后太晚了。",
+      "start": 170.0,
+      "end": 178.0
+    },
+    {
+      "speaker": "",
+      "en": "On the third day the whale attacks the Pequod.",
+      "zh": "第三天，鲸鱼袭击了“裴廓德号”。",
+      "start": 179.0,
+      "end": 182.0
+    },
+    {
+      "speaker": "",
+      "en": "He hits the ship full on smashing it to pieces and it sinks taking everyone on board with it down into the deep waters of the ocean.",
+      "zh": "它正面撞击船只，把它撞得粉碎，船沉没了，带着船上所有人沉入海洋深处。",
+      "start": 182.0,
+      "end": 191.0
+    },
+    {
+      "speaker": "",
+      "en": "There is just one survivor: Ishmael.",
+      "zh": "只有一个幸存者：以实玛利。",
+      "start": 192.0,
+      "end": 195.0
+    },
+    {
+      "speaker": "",
+      "en": "Amazingly he survives by clinging to the wooden coffin that was made for Queequeg, an object made for death, saving his life.",
+      "zh": "令人惊讶的是，他靠抓住为魁魁格做的木棺材活了下来，一个为死亡而造的物体救了他的命。",
+      "start": 196.0,
+      "end": 204.0
+    },
+    {
+      "speaker": "",
+      "en": "He sits alone on the floating coffin waiting to see if he'll be rescued.",
+      "zh": "他独自坐在漂浮的棺材上，等待看是否会被救援。",
+      "start": 205.0,
+      "end": 209.0
+    },
+    {
+      "speaker": "",
+      "en": "What a mad adventure.",
+      "zh": "多么疯狂的冒险。",
+      "start": 210.0,
+      "end": 212.0
+    },
+    {
+      "speaker": "",
+      "en": "But not a very happy one except for Moby Dick who managed to escape being caught.",
+      "zh": "但不是很幸福的冒险，除了莫比·迪克，它成功逃脱了被捕获。",
+      "start": 212.0,
+      "end": 217.0
+    },
+    {
+      "speaker": "",
+      "en": "Well I hope you enjoyed that story and I hope you'll join me again for another one very soon.",
+      "zh": "嗯，希望你喜欢那个故事，希望你很快再来听我讲另一个。",
+      "start": 219.0,
+      "end": 224.0
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "再见。",
+      "start": 224.0,
+      "end": 225.0
+    }
+  ],
+  "duration": 236,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2024/11/18/b1c5610b-75cb-4b85-9d04-116ba35c39b6.mp3"
+}

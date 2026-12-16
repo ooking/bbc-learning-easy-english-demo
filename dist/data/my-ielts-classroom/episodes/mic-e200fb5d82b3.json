@@ -1,0 +1,5823 @@
+{
+  "id": "mic-e200fb5d82b3",
+  "pid": "e200fb5d82b3d4c8443a88636008f2b6",
+  "title": "What is the CEFR and why should you care?",
+  "date": "2025-01-06",
+  "status": "ready",
+  "audioUrl": "https://www.buzzsprout.com/1022455/episodes/16323145-what-is-the-cefr-and-why-should-you-care.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/97eadcca-2453-436f-9f75-398b90da8734.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 3680,
+  "vocab": [
+    {
+      "term": "can-do descriptor",
+      "definition": "A statement describing what a language user at a given level can do.",
+      "zh": "能力描述语：描述某级别语言使用者能做什么的陈述"
+    },
+    {
+      "term": "sociolinguistic competence",
+      "definition": "Knowing how to use language appropriately for the social situation, e.g. formal or informal.",
+      "zh": "社会语言能力：知道如何根据社交情境得体地使用语言，如正式或非正式"
+    },
+    {
+      "term": "pragmatic competence",
+      "definition": "The ability to use language flexibly in interaction, such as taking turns and developing a topic.",
+      "zh": "语用能力：在互动中灵活使用语言的能力，如轮流发言、展开话题"
+    },
+    {
+      "term": "mediation",
+      "definition": "Turning one kind of input into a different output, e.g. translating or writing about a chart.",
+      "zh": "中介转化：把一种输入转化成另一种输出，如翻译或描述图表"
+    },
+    {
+      "term": "band descriptor",
+      "definition": "A statement in the IELTS marking criteria describing performance at a particular band score.",
+      "zh": "评分标准描述：雅思评分标准中描述某个分数段表现的陈述"
+    },
+    {
+      "term": "validity",
+      "definition": "The degree to which a test actually measures what it claims to measure.",
+      "zh": "效度：考试真正测到其声称要测内容的程度"
+    },
+    {
+      "term": "discourse marker",
+      "definition": "A word or phrase such as 'therefore' that links ideas in speech or writing.",
+      "zh": "话语标记语：连接观点的词语，如 therefore"
+    },
+    {
+      "term": "idiomatic language",
+      "definition": "Natural expressions whose meaning is not always literal, used appropriately in context.",
+      "zh": "习语性语言：自然的表达，意义不总是字面意思，需在语境中得体使用"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Welcome to My IELTS Classroom, the podcast where two English experts talk all things IELTS.",
+      "zh": "欢迎来到“我的雅思课堂”（My IELTS Classroom），这是一档由两位英语专家共同探讨雅思相关话题的播客节目。",
+      "start": 0.54,
+      "end": 9.77
+    },
+    {
+      "speaker": "",
+      "en": "I'm Shelley Cornick.",
+      "zh": "我是雪莉·科尼克。",
+      "start": 10.35,
+      "end": 11.13
+    },
+    {
+      "speaker": "",
+      "en": "And I'm Nick Long.",
+      "zh": "我是尼克·朗。",
+      "start": 11.37,
+      "end": 12.23
+    },
+    {
+      "speaker": "",
+      "en": "And today we are going to be talking about the CEFR.",
+      "zh": "今天我们要聊的话题是 CEFR（欧洲语言共同参考框架）。",
+      "start": 12.45,
+      "end": 17.64
+    },
+    {
+      "speaker": "",
+      "en": "What is the CEFR?",
+      "zh": "什么是CEFR？",
+      "start": 17.66,
+      "end": 19.52
+    },
+    {
+      "speaker": "",
+      "en": "Why is it important for IELTS test takers to understand it?",
+      "zh": "为什么雅思考生理解它很重要？",
+      "start": 20.1,
+      "end": 23.71
+    },
+    {
+      "speaker": "",
+      "en": "And what can go wrong when they don't?",
+      "zh": "如果他们不理解，又会出什么问题？",
+      "start": 23.75,
+      "end": 26.51
+    },
+    {
+      "speaker": "",
+      "en": "Good afternoon, Nick.",
+      "zh": "下午好，尼克。",
+      "start": 31.76,
+      "end": 32.62
+    },
+    {
+      "speaker": "",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 32.7,
+      "end": 33.7
+    },
+    {
+      "speaker": "",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 34.02,
+      "end": 34.71
+    },
+    {
+      "speaker": "",
+      "en": "Feeling very good today.",
+      "zh": "今天感觉非常好。",
+      "start": 35.05,
+      "end": 35.92
+    },
+    {
+      "speaker": "",
+      "en": "Friday.",
+      "zh": "周五。",
+      "start": 35.98,
+      "end": 36.85
+    },
+    {
+      "speaker": "",
+      "en": "It's Friday.",
+      "zh": "今天是周五。",
+      "start": 37.61,
+      "end": 38.47
+    },
+    {
+      "speaker": "",
+      "en": "This is our third podcast in just as many days.",
+      "zh": "这是我们三天里的第三期播客了。",
+      "start": 38.51,
+      "end": 41.42
+    },
+    {
+      "speaker": "",
+      "en": "So we are on a roll, as they say.",
+      "zh": "正如人们所说，我们现在势头正猛。",
+      "start": 41.5,
+      "end": 45.12
+    },
+    {
+      "speaker": "",
+      "en": "Okay, I think today we're doing something slightly different.",
+      "zh": "好的，我想今天我们要来点不一样的。",
+      "start": 45.14,
+      "end": 50.09
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so today we're not just recording this as a podcast, but we're actually going to record this as a YouTube video, I guess.",
+      "zh": "今天我们不仅会以播客的形式进行录制，我想我们实际上还会把它录制成 YouTube 视频。",
+      "start": 50.19,
+      "end": 58.46
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 58.96,
+      "end": 59.09
+    },
+    {
+      "speaker": "",
+      "en": "Because I've got some slides.",
+      "zh": "因为我准备了一些幻灯片。",
+      "start": 59.09,
+      "end": 61.88
+    },
+    {
+      "speaker": "",
+      "en": "So if you are listening to this as a podcast, don't worry.",
+      "zh": "所以，如果你正在收听这期播客，不必担心。",
+      "start": 62.06,
+      "end": 65.01
+    },
+    {
+      "speaker": "",
+      "en": "You'll be able to understand everything as normal.",
+      "zh": "你将能够像往常一样理解一切。",
+      "start": 65.39,
+      "end": 67.66
+    },
+    {
+      "speaker": "",
+      "en": "But if you would like to see Nick and me in bright Technicolor—",
+      "zh": "但如果你想以鲜艳的彩色画面看到尼克和我——",
+      "start": 68.02,
+      "end": 71.86
+    },
+    {
+      "speaker": "",
+      "en": "Not too close.",
+      "zh": "别靠得太近。",
+      "start": 71.86,
+      "end": 72.89
+    },
+    {
+      "speaker": "",
+      "en": "You will also find this episode up on our YouTube channel, and there you'll be able to see the slides and maybe get a more Technicolor version of what we're doing.",
+      "zh": "这一集也会放在我们的 YouTube 频道上，在那里你能看到幻灯片，也许还能看到更生动多彩的版本。",
+      "start": 74.16,
+      "end": 84.45
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, are you ready?",
+      "zh": "那么尼克，你准备好了吗？",
+      "start": 84.89,
+      "end": 86.01
+    },
+    {
+      "speaker": "",
+      "en": "I'm ready. I just hope your biggest challenge today will be staying awake as we go through the slides.",
+      "zh": "我准备好了。我只希望你今天最大的挑战，是在我们讲幻灯片时保持清醒。",
+      "start": 86.21,
+      "end": 93.47
+    },
+    {
+      "speaker": "",
+      "en": "You're not going to have to do much, but that's okay, because the next podcast we do, we're going to do, I think, a—what's the word?",
+      "zh": "你不用做太多，不过没关系，因为下一期播客我们要做一个——那个词怎么说来着？",
+      "start": 93.49,
+      "end": 102.7
+    },
+    {
+      "speaker": "",
+      "en": "Listening, listening test, yes, so we'll do lots and lots and lots of work there.",
+      "zh": "听力，听力测试，对，所以那一期我们要做很多很多工作。",
+      "start": 102.74,
+      "end": 108.6
+    },
+    {
+      "speaker": "",
+      "en": "So I have called this episode, right—",
+      "zh": "所以我给这一集取的标题是——",
+      "start": 108.6,
+      "end": 111.44
+    },
+    {
+      "speaker": "",
+      "en": "The relationship between language teaching and testing.",
+      "zh": "语言教学与语言测试之间的关系。",
+      "start": 111.48,
+      "end": 114.55
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 114.75,
+      "end": 115.09
+    },
+    {
+      "speaker": "",
+      "en": "And so what can go wrong and how the CEFR can save the day.",
+      "zh": "可能会出什么问题，以及 CEFR 如何力挽狂澜。",
+      "start": 115.11,
+      "end": 121.32
+    },
+    {
+      "speaker": "",
+      "en": "I guess the reason I want to talk about this on the podcast.",
+      "zh": "我想在播客里聊这个，大概是因为……",
+      "start": 121.32,
+      "end": 125.0
+    },
+    {
+      "speaker": "",
+      "en": "I actually first gave a version of this presentation at a conference for test writers.",
+      "zh": "事实上，我最初是在一个针对试题编写人员的会议上做过这个演讲的。",
+      "start": 125.04,
+      "end": 131.04
+    },
+    {
+      "speaker": "",
+      "en": "But I guess the reason I want to talk about it today is...",
+      "zh": "但我之所以想在今天谈论这件事，大概是因为……",
+      "start": 131.82,
+      "end": 135.14
+    },
+    {
+      "speaker": "",
+      "en": "Last week we spoke about, or a couple of episodes ago.",
+      "zh": "上周我们提到过，或者是在前几期节目里聊到过。",
+      "start": 135.14,
+      "end": 138.36
+    },
+    {
+      "speaker": "",
+      "en": "You know we had a long break between recording.",
+      "zh": "你知道我们录制中间隔了很长一段时间。",
+      "start": 138.38,
+      "end": 141.34
+    },
+    {
+      "speaker": "",
+      "en": "Why did we have a long break between recording?",
+      "zh": "我们为什么隔了这么久才录？",
+      "start": 141.43,
+      "end": 143.07
+    },
+    {
+      "speaker": "",
+      "en": "Definitely because I got a new job.",
+      "zh": "绝对是因为我换了份新工作。",
+      "start": 143.43,
+      "end": 145.39
+    },
+    {
+      "speaker": "",
+      "en": "You're super busy.",
+      "zh": "你真是忙得不可开交。",
+      "start": 145.69,
+      "end": 146.58
+    },
+    {
+      "speaker": "",
+      "en": "We had recorded maybe everything there was that we possibly could connected to IELTS.",
+      "zh": "我们几乎把所有能录的、与雅思有关的内容都录完了。",
+      "start": 146.96,
+      "end": 151.57
+    },
+    {
+      "speaker": "",
+      "en": "But maybe one of the biggest reasons and maybe the reason why.",
+      "zh": "但或许其中最重要的原因，也可能是根本原因所在。",
+      "start": 152.17,
+      "end": 155.44
+    },
+    {
+      "speaker": "",
+      "en": "I took the job back at the university was that after—I don't know how long was I doing IELTS full-time for?",
+      "zh": "我回到大学工作，是因为在做了全职雅思——我都不知道做了多久——之后，",
+      "start": 156.33,
+      "end": 162.62
+    },
+    {
+      "speaker": "",
+      "en": "Four years, five years?",
+      "zh": "四年，还是五年？",
+      "start": 162.66,
+      "end": 163.64
+    },
+    {
+      "speaker": "",
+      "en": "Something like that, yeah.",
+      "zh": "差不多就是那样，没错。",
+      "start": 163.68,
+      "end": 164.86
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I was finding swimming in the IELTS pool, particularly online, very, very tiring and difficult because, for every good teacher who is actually out there helping students—as we've talked about a lot before—there are lots of people who see IELTS as essentially just a way of making money.",
+      "zh": "是的，我发现泡在雅思这个圈子里，尤其是线上，非常非常累，也很难。因为正如我们以前多次谈到的，每有一位真正在帮助学生的好老师，就有很多人把雅思基本上只看作赚钱的门路。",
+      "start": 165.51,
+      "end": 188.01
+    },
+    {
+      "speaker": "",
+      "en": "So you've got a lot of people who pass the exam and immediately step—",
+      "zh": "所以很多人刚通过考试，就立刻转身——",
+      "start": 188.96,
+      "end": 192.59
+    },
+    {
+      "speaker": "",
+      "en": "It's a bit like people who pass a driving test and step out of the car and then re-enter as the instructor, right?",
+      "zh": "有点像刚考过驾照的人下车后，又坐回去当起了教练，对吧？",
+      "start": 192.71,
+      "end": 200.46
+    },
+    {
+      "speaker": "",
+      "en": "So we've got a lot of people who just have taken the test and think that qualifies them to teach.",
+      "zh": "所以现在有很多人，仅仅因为通过了考试，就认为自己有资格去教书了。",
+      "start": 200.48,
+      "end": 205.07
+    },
+    {
+      "speaker": "",
+      "en": "We have a lot of people who are teaching IELTS but don't really understand anything about the underlying principles and, quite honestly Nick, I found it exhausting.",
+      "zh": "有很多人在教雅思，却完全不懂背后的原理。说实话，尼克，这让我精疲力竭。",
+      "start": 205.47,
+      "end": 213.49
+    },
+    {
+      "speaker": "",
+      "en": "Mmm, I don't know, do you find that?",
+      "zh": "嗯，我也不确定，你也有这种感觉吗？",
+      "start": 214.02,
+      "end": 216.48
+    },
+    {
+      "speaker": "",
+      "en": "Like having to kind of like talk to students all the time about the myths of IELTS and what is true and what's not true.",
+      "zh": "就像不得不一直跟学生们讲关于雅思的那些误区，告诉他们哪些是真的，哪些是假的。",
+      "start": 216.5,
+      "end": 222.21
+    },
+    {
+      "speaker": "",
+      "en": "I mean, yes, I do mention it, of course.",
+      "zh": "我是说，是的，我当然会提到这一点。",
+      "start": 222.23,
+      "end": 224.27
+    },
+    {
+      "speaker": "",
+      "en": "And I also have some experience of teachers who've given really bad advice to students, which has caused them to get a lower than expected score.",
+      "zh": "我也有过一些经历，看到过老师给学生提供非常糟糕的建议，导致他们最终的得分低于预期。",
+      "start": 224.63,
+      "end": 232.45
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "那么……",
+      "start": 232.49,
+      "end": 233.32
+    },
+    {
+      "speaker": "",
+      "en": "And it becomes very difficult because, on the one hand, it's not just that you need to spend time teaching IELTS, it's you spend a lot of time having to un-teach bad advice.",
+      "zh": "这变得非常难，因为一方面，你不仅要花时间教雅思，还要花很多时间纠正学生学到的错误建议。",
+      "start": 233.32,
+      "end": 242.75
+    },
+    {
+      "speaker": "",
+      "en": "And I found after a while, it just became exhausting.",
+      "zh": "过了一段时间我发现，这真的让人精疲力竭。",
+      "start": 242.9,
+      "end": 246.97
+    },
+    {
+      "speaker": "",
+      "en": "Particularly when I would look a lot online on Facebook or Instagram and see the types of advice that was being offered to students and understanding that is only damaging their score.",
+      "zh": "尤其是我经常在 Facebook 或 Instagram 上看到给学生的那些建议，并意识到它们只会损害学生的分数。",
+      "start": 247.22,
+      "end": 257.22
+    },
+    {
+      "speaker": "",
+      "en": "And I just thought, I don't want to spend the rest of my life being like the IELTS policeman.",
+      "zh": "我就想，我不想余生都当雅思警察。",
+      "start": 257.96,
+      "end": 263.24
+    },
+    {
+      "speaker": "",
+      "en": "Patrolling the internet.",
+      "zh": "在网上巡逻。",
+      "start": 263.24,
+      "end": 264.61
+    },
+    {
+      "speaker": "",
+      "en": "That's not my job.",
+      "zh": "那不是我的工作职责。",
+      "start": 265.0,
+      "end": 265.8
+    },
+    {
+      "speaker": "",
+      "en": "All I want to be able to do is just teach English.",
+      "zh": "我只想能教教英语。",
+      "start": 265.94,
+      "end": 268.43
+    },
+    {
+      "speaker": "",
+      "en": "So I'm kind of hoping that this sort of episode is gonna help people understand why it can sometimes feel quite frustrating.",
+      "zh": "所以我希望这一集能帮助大家理解，为什么有时候这件事会让人感到很沮丧。",
+      "start": 268.83,
+      "end": 277.04
+    },
+    {
+      "speaker": "",
+      "en": "As a good teacher, I'm not saying we're the only good teachers.",
+      "zh": "作为好老师——我不是说我们是唯一的好老师。",
+      "start": 277.04,
+      "end": 280.24
+    },
+    {
+      "speaker": "",
+      "en": "There are many other good teachers out there, but it can start to feel a little bit lonely.",
+      "zh": "外面还有很多优秀的老师，但有时难免会感到一丝孤独。",
+      "start": 280.26,
+      "end": 283.57
+    },
+    {
+      "speaker": "",
+      "en": "OK, so we will have a look today at basically—",
+      "zh": "好的，今天我们主要来看——",
+      "start": 284.07,
+      "end": 288.25
+    },
+    {
+      "speaker": "",
+      "en": "What is the CEFR and what it's designed to do?",
+      "zh": "CEFR 是什么，它的设计初衷是什么？",
+      "start": 288.25,
+      "end": 291.04
+    },
+    {
+      "speaker": "",
+      "en": "We'll have a look at what we call some of the can-do scales.",
+      "zh": "我们会看所谓的 can-do 量表（能力量表）。",
+      "start": 291.08,
+      "end": 295.27
+    },
+    {
+      "speaker": "",
+      "en": "That's going to mean nothing at the moment until we actually say what they are.",
+      "zh": "在我们真正说明它们是什么之前，这个说法暂时没有任何意义。",
+      "start": 295.75,
+      "end": 299.1
+    },
+    {
+      "speaker": "",
+      "en": "We'll look at the connection between IELTS and the CEFR.",
+      "zh": "我们将探讨雅思（IELTS）与欧洲语言共同参考框架（CEFR）之间的联系。",
+      "start": 299.5,
+      "end": 301.98
+    },
+    {
+      "speaker": "",
+      "en": "And then we'll look at where IELTS students and teachers can go wrong.",
+      "zh": "然后我们会看雅思学生和老师容易在哪里出错。",
+      "start": 302.43,
+      "end": 306.96
+    },
+    {
+      "speaker": "",
+      "en": "OK, so to begin with now.",
+      "zh": "好的，那么我们现在开始吧。",
+      "start": 306.96,
+      "end": 310.4
+    },
+    {
+      "speaker": "",
+      "en": "You're not going to be able to see this at home, but I've just put up a very, very short summary of my CV.",
+      "zh": "你在家里看不到，不过我刚放上了一份非常简短的个人简历摘要。",
+      "start": 310.48,
+      "end": 318.62
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "好的。",
+      "start": 319.0,
+      "end": 319.2
+    },
+    {
+      "speaker": "",
+      "en": "Nick and I were talking about CVs earlier.",
+      "zh": "刚才我和尼克聊了聊简历的事。",
+      "start": 319.22,
+      "end": 320.84
+    },
+    {
+      "speaker": "",
+      "en": "And if you look at what I have done since I graduated with my philosophy degree in 1999.",
+      "zh": "如果你看我自 1999 年哲学专业毕业以来做过的事——",
+      "start": 320.86,
+      "end": 327.16
+    },
+    {
+      "speaker": "",
+      "en": "Essentially, I retrained.",
+      "zh": "基本上，我重新接受了培训。",
+      "start": 327.51,
+      "end": 329.87
+    },
+    {
+      "speaker": "",
+      "en": "I did a CELTA in 2001.",
+      "zh": "我在 2001 年考了 CELTA。",
+      "start": 330.15,
+      "end": 331.48
+    },
+    {
+      "speaker": "",
+      "en": "And since then, God, that's what, 24 years now?",
+      "zh": "从那以后——天哪，那是 24 年前了？",
+      "start": 331.5,
+      "end": 334.77
+    },
+    {
+      "speaker": "",
+      "en": "23 years?",
+      "zh": "23年？",
+      "start": 334.79,
+      "end": 335.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, 23 years ago.",
+      "zh": "没错，那是23年前的事了。",
+      "start": 335.65,
+      "end": 336.35
+    },
+    {
+      "speaker": "",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 337.26,
+      "end": 337.64
+    },
+    {
+      "speaker": "",
+      "en": "I have pretty much done two things.",
+      "zh": "我基本上只做过两件事。",
+      "start": 337.94,
+      "end": 339.73
+    },
+    {
+      "speaker": "",
+      "en": "I've either prepared students to take some type of English for academic purposes exam—",
+      "zh": "要么辅导学生参加某种学术英语考试——",
+      "start": 339.89,
+      "end": 345.98
+    },
+    {
+      "speaker": "",
+      "en": "So that's either been in a university or IELTS, or I have been actually creating exams myself, writing exams for students to take.",
+      "zh": "也就是在大学里，或雅思；要么亲自编写考试，让学生来考。",
+      "start": 346.46,
+      "end": 355.86
+    },
+    {
+      "speaker": "",
+      "en": "So my whole career has centred around exams, really.",
+      "zh": "所以说真的，我整个职业生涯都围绕着考试。",
+      "start": 355.92,
+      "end": 359.49
+    },
+    {
+      "speaker": "",
+      "en": "And if we think about it, there is definitely a relationship between teaching and testing.",
+      "zh": "仔细想想，教学与考试之间绝对存在着某种联系。",
+      "start": 360.17,
+      "end": 367.37
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 368.19,
+      "end": 368.43
+    },
+    {
+      "speaker": "",
+      "en": "I would say that it's a bit like the chicken and the egg.",
+      "zh": "我觉得这有点像先有鸡还是先有蛋的问题。",
+      "start": 368.61,
+      "end": 371.32
+    },
+    {
+      "speaker": "",
+      "en": "So if you think about it Nick, if you think like which came first, if you think about what you do in your lessons with students, do you think that you focus on teaching first and then test what you teach, or do you focus on the test first and then teach to the test, if that makes sense?",
+      "zh": "尼克，你想一想：哪个在先？想想你在课堂上和学生做什么——你是先教学、再测试所教内容，还是先看考试、再围绕考试教学？你明白我的意思吗？",
+      "start": 371.52,
+      "end": 386.75
+    },
+    {
+      "speaker": "",
+      "en": "What would be your sort of way that you would usually teach?",
+      "zh": "你通常会采用什么样的教学方式？",
+      "start": 386.83,
+      "end": 389.46
+    },
+    {
+      "speaker": "",
+      "en": "Well, considering that a lot of my students are going to take the IELTS exam, and that's specifically IELTS preparation—",
+      "zh": "嗯，考虑到我的很多学生要考雅思，而这就是专门的雅思备考——",
+      "start": 389.52,
+      "end": 397.94
+    },
+    {
+      "speaker": "",
+      "en": "It's the latter option for me usually.",
+      "zh": "对我来说，通常是后者。",
+      "start": 398.19,
+      "end": 400.19
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "确实如此。",
+      "start": 401.03,
+      "end": 401.67
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "好的。",
+      "start": 401.81,
+      "end": 402.01
+    },
+    {
+      "speaker": "",
+      "en": "So I would say if you are a teacher who's teaching in class and you've spent all week teaching your students how to use the passive voice, at the end of the week you might do a test to check they've understood it.",
+      "zh": "所以我想说，如果你是课堂老师，花了一整周教学生被动语态，周末你可能会做个测试，检查他们是否理解了。",
+      "start": 402.31,
+      "end": 414.21
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "好的。",
+      "start": 414.71,
+      "end": 414.95
+    },
+    {
+      "speaker": "",
+      "en": "So in that kind of circumstance everything is about the teaching, and the testing just serves the teaching, I guess.",
+      "zh": "在那种情况下，一切以教学为中心，测试只是为教学服务，我想是这样。",
+      "start": 415.03,
+      "end": 421.9
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 422.14,
+      "end": 422.27
+    },
+    {
+      "speaker": "",
+      "en": "But as soon as you start doing exam preparation courses, as we do, of course, we need to focus a bit more on what's inside the test.",
+      "zh": "但一旦开始上我们这样的备考课程，我们当然需要更多关注考试里有什么。",
+      "start": 422.27,
+      "end": 430.49
+    },
+    {
+      "speaker": "",
+      "en": "But there still has to be sort of some relationship.",
+      "zh": "但两者之间总归还是得存在某种联系。",
+      "start": 431.92,
+      "end": 434.14
+    },
+    {
+      "speaker": "",
+      "en": "We can't focus only on the test.",
+      "zh": "我们不能只盯着考试。",
+      "start": 434.16,
+      "end": 435.9
+    },
+    {
+      "speaker": "",
+      "en": "Like the worst thing we can do, as we've discussed multiple times is just get students to do the test again and again, and again.",
+      "zh": "正如我们多次讨论的，我们能做的最糟糕的事，就是让学生一遍又一遍地做考试题。",
+      "start": 435.96,
+      "end": 443.44
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 443.5,
+      "end": 444.21
+    },
+    {
+      "speaker": "",
+      "en": "Because without the teaching, nothing happens.",
+      "zh": "因为没有教学，什么都不会发生。",
+      "start": 444.21,
+      "end": 446.3
+    },
+    {
+      "speaker": "",
+      "en": "So there is definitely a relationship between teaching and testing.",
+      "zh": "所以，教学与测试之间绝对存在着某种联系。",
+      "start": 446.78,
+      "end": 450.39
+    },
+    {
+      "speaker": "",
+      "en": "But sometimes I think, what happens is that the testing part becomes far bigger than the teaching part.",
+      "zh": "但有时我觉得，测试部分变得比教学部分大得多。",
+      "start": 450.49,
+      "end": 458.74
+    },
+    {
+      "speaker": "",
+      "en": "And this is really if we go back to my CV.",
+      "zh": "如果我们回顾一下我的简历，情况确实如此。",
+      "start": 458.74,
+      "end": 462.38
+    },
+    {
+      "speaker": "",
+      "en": "If you're listening, you won't have noticed, but what's missing from that CV is my experience running My IELTS Classroom.",
+      "zh": "如果你在听，你不会注意到，但那份简历里缺了我运营 My IELTS Classroom 的经历。",
+      "start": 462.42,
+      "end": 470.95
+    },
+    {
+      "speaker": "",
+      "en": "So we've got a really successful—",
+      "zh": "我们有一所非常成功的——",
+      "start": 470.95,
+      "end": 472.83
+    },
+    {
+      "speaker": "",
+      "en": "You know, Nick and I work really hard to have a really successful preparation school.",
+      "zh": "你知道，尼克和我非常努力，办了一所很成功的备考学校。",
+      "start": 473.23,
+      "end": 477.58
+    },
+    {
+      "speaker": "",
+      "en": "I think now Nick, we've like personally helped more than 10,000 students prepare.",
+      "zh": "尼克，我想我们现在已经亲自帮助了超过一万名学生备考。",
+      "start": 477.6,
+      "end": 482.1
+    },
+    {
+      "speaker": "",
+      "en": "That's not the millions—the thousands, hundreds of thousands of students who watch our YouTube channel and blogs and podcasts.",
+      "zh": "这还不算看我们 YouTube 频道、博客和播客的成千上万、几十万学生。",
+      "start": 482.14,
+      "end": 488.92
+    },
+    {
+      "speaker": "",
+      "en": "This is just actually who have subscribed to our course.",
+      "zh": "这只是实际订阅了我们课程的人。",
+      "start": 488.94,
+      "end": 491.93
+    },
+    {
+      "speaker": "",
+      "en": "And so we are really successful.",
+      "zh": "所以我们确实成功了。",
+      "start": 491.93,
+      "end": 495.59
+    },
+    {
+      "speaker": "",
+      "en": "But as I just said, my problem became that I feel like IELTS became the big egg.",
+      "zh": "但正如我刚说的，我的问题是，我觉得雅思变成了那个大鸡蛋。",
+      "start": 495.95,
+      "end": 501.3
+    },
+    {
+      "speaker": "",
+      "en": "It became that the test overtook anything about teaching.",
+      "zh": "变成了考试压过教学的一切。",
+      "start": 502.29,
+      "end": 507.49
+    },
+    {
+      "speaker": "",
+      "en": "Not for us, but for most test takers, okay?",
+      "zh": "不是对我们，而是对大多数考生而言，明白吗？",
+      "start": 507.49,
+      "end": 512.39
+    },
+    {
+      "speaker": "",
+      "en": "So what I think is, if we only think about teaching and testing that relationship, I think that there is something missing.",
+      "zh": "所以我觉得，如果我们只看教学与测试的关系，似乎还缺了点什么。",
+      "start": 512.87,
+      "end": 519.64
+    },
+    {
+      "speaker": "",
+      "en": "So, if you think about us preparing students for IELTS, very simply we're teaching them things, We're looking at the test, but what is missing from this equation?",
+      "zh": "想想我们为学生备考雅思：简单说，我们在教他们东西，也在研究考试，但这个等式里缺了什么？",
+      "start": 520.0,
+      "end": 529.64
+    },
+    {
+      "speaker": "",
+      "en": "What is it we're actually teaching, Nick?",
+      "zh": "尼克，我们到底在教些什么？",
+      "start": 529.7,
+      "end": 531.4
+    },
+    {
+      "speaker": "",
+      "en": "We're teaching them how to get a high score in the test.",
+      "zh": "我们在教他们如何在考试中拿高分。",
+      "start": 532.33,
+      "end": 534.92
+    },
+    {
+      "speaker": "",
+      "en": "How do I score on the test?",
+      "zh": "我怎样才能在考试中得分？",
+      "start": 535.39,
+      "end": 536.85
+    },
+    {
+      "speaker": "",
+      "en": "By using the English language, right?",
+      "zh": "是使用英语，对吧？",
+      "start": 537.05,
+      "end": 540.3
+    },
+    {
+      "speaker": "",
+      "en": "So the thing that's missing if we only think about teaching and testing.",
+      "zh": "所以，如果我们只想教学和测试，缺失的就是——",
+      "start": 540.68,
+      "end": 543.52
+    },
+    {
+      "speaker": "",
+      "en": "If you remove language, I think you've removed the main subject of our teaching right.",
+      "zh": "如果去掉语言，我觉得就去掉了我们教学的核心，对吧？",
+      "start": 543.62,
+      "end": 550.43
+    },
+    {
+      "speaker": "",
+      "en": "Everything we do—and Nick and I, we come, don't we, from a language teaching background, right?",
+      "zh": "我们做的一切——尼克和我，我们都是语言教学出身，对吧？",
+      "start": 550.81,
+      "end": 556.83
+    },
+    {
+      "speaker": "",
+      "en": "So we've both got a CELTA.",
+      "zh": "所以我们俩都有 CELTA 证书。",
+      "start": 556.83,
+      "end": 558.67
+    },
+    {
+      "speaker": "",
+      "en": "We both have spent hours and hours teaching general English courses.",
+      "zh": "我们都花了无数小时教通用英语课程。",
+      "start": 558.79,
+      "end": 562.96
+    },
+    {
+      "speaker": "",
+      "en": "So we have a very good knowledge of the language.",
+      "zh": "所以我们对这门语言有非常深入的了解。",
+      "start": 563.79,
+      "end": 566.8
+    },
+    {
+      "speaker": "",
+      "en": "That is needed to do well in the IELTS test or any test, right?",
+      "zh": "这正是雅思或任何考试考好所需要的，对吧？",
+      "start": 566.88,
+      "end": 572.5
+    },
+    {
+      "speaker": "",
+      "en": "But I think, for many students who are preparing for IELTS, they completely forget that it's a language test, don't they?",
+      "zh": "但我认为，对于许多准备雅思考试的学生来说，他们完全忘了这其实是一场语言考试，不是吗？",
+      "start": 572.84,
+      "end": 579.25
+    },
+    {
+      "speaker": "",
+      "en": "And it just becomes a—",
+      "zh": "它就变成了一个——",
+      "start": 579.37,
+      "end": 580.43
+    },
+    {
+      "speaker": "",
+      "en": "You know how can I complete these particular activities?",
+      "zh": "“我怎样完成这些具体的活动？”",
+      "start": 580.73,
+      "end": 583.96
+    },
+    {
+      "speaker": "",
+      "en": "Well, yeah, and forgetting about the language.",
+      "zh": "嗯，是的，还把语言忘了。",
+      "start": 584.04,
+      "end": 586.68
+    },
+    {
+      "speaker": "",
+      "en": "So the reason I want to talk about the CEFR is that the CEFR is basically the common factor in all of these areas.",
+      "zh": "我想谈 CEFR，是因为 CEFR 基本上是所有这些领域的共同因素。",
+      "start": 587.07,
+      "end": 596.77
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "好的。",
+      "start": 597.07,
+      "end": 597.35
+    },
+    {
+      "speaker": "",
+      "en": "And it's something which I don't think enough teachers really understand.",
+      "zh": "而且我觉得，真正理解它的老师还不够多。",
+      "start": 597.45,
+      "end": 601.13
+    },
+    {
+      "speaker": "",
+      "en": "And once you understand it, I think it begins to—well.",
+      "zh": "一旦你理解了它，我觉得一切就开始——嗯。",
+      "start": 601.13,
+      "end": 605.99
+    },
+    {
+      "speaker": "",
+      "en": "Number one if you're a test taker, it can help you understand what you're good at and what you need to improve.",
+      "zh": "第一，如果你是考生，它能帮你了解自己擅长什么、需要改进什么。",
+      "start": 606.21,
+      "end": 610.71
+    },
+    {
+      "speaker": "",
+      "en": "If you're a teacher, it actually helps you to understand what all of the different tests we teach are testing.",
+      "zh": "如果你是老师，它能帮你理解我们教的各种考试到底在考什么。",
+      "start": 611.05,
+      "end": 616.52
+    },
+    {
+      "speaker": "",
+      "en": "Because it's not just IELTS.",
+      "zh": "因为这不仅仅是雅思考试。",
+      "start": 616.56,
+      "end": 617.58
+    },
+    {
+      "speaker": "",
+      "en": "There are dozens of English tests.",
+      "zh": "英语考试有几十种之多。",
+      "start": 617.64,
+      "end": 618.88
+    },
+    {
+      "speaker": "",
+      "en": "What is it they are actually testing?",
+      "zh": "它们到底在考什么？",
+      "start": 619.65,
+      "end": 622.02
+    },
+    {
+      "speaker": "",
+      "en": "We know it's language, but what does that really mean?",
+      "zh": "我们都知道这是语言，但它真正的含义究竟是什么？",
+      "start": 622.02,
+      "end": 625.54
+    },
+    {
+      "speaker": "",
+      "en": "So, before we start talking about the CEFR, Nick, how much—",
+      "zh": "那么，在开始谈 CEFR 之前，尼克，你对它了解多少——",
+      "start": 625.56,
+      "end": 629.53
+    },
+    {
+      "speaker": "",
+      "en": "if anything, and it's okay if you know nothing—do you know about the CEFR at the moment?",
+      "zh": "哪怕一点点也行，什么都不知道也没关系——你目前了解 CEFR 吗？",
+      "start": 629.71,
+      "end": 634.8
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to probably put myself at a one or a two, to be honest.",
+      "zh": "老实说，我大概会给自己打一分或两分。",
+      "start": 635.58,
+      "end": 638.25
+    },
+    {
+      "speaker": "",
+      "en": "Okay, cool.",
+      "zh": "好的，太棒了。",
+      "start": 638.93,
+      "end": 639.68
+    },
+    {
+      "speaker": "",
+      "en": "So zero is nothing.",
+      "zh": "所以零分是什么都不知道。",
+      "start": 639.94,
+      "end": 640.96
+    },
+    {
+      "speaker": "",
+      "en": "It's four letters.",
+      "zh": "它就是四个字母。",
+      "start": 641.02,
+      "end": 641.74
+    },
+    {
+      "speaker": "",
+      "en": "Everything is five.",
+      "zh": "满分是五分。",
+      "start": 641.8,
+      "end": 643.13
+    },
+    {
+      "speaker": "",
+      "en": "Hand me the microphone.",
+      "zh": "把麦克风给我。",
+      "start": 643.19,
+      "end": 644.43
+    },
+    {
+      "speaker": "",
+      "en": "What I mean is, I will ask you: what do you kind of know about the CEFR at the moment?",
+      "zh": "我的意思是，我问你：你目前对 CEFR 大概了解什么？",
+      "start": 645.05,
+      "end": 649.82
+    },
+    {
+      "speaker": "",
+      "en": "Well, it's kind of an assessment of somebody's ability to communicate in a language, isn't it?",
+      "zh": "嗯，它是对一个人用某种语言沟通能力的一种评估，不是吗？",
+      "start": 649.87,
+      "end": 654.33
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 655.07,
+      "end": 655.39
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 655.41,
+      "end": 655.61
+    },
+    {
+      "speaker": "",
+      "en": "So it's going to be connected to vocabulary, grammar things like that, like the sort of the number of words that they know and things like that.",
+      "zh": "所以它与词汇、语法之类有关，比如他们知道多少词等等。",
+      "start": 655.63,
+      "end": 663.15
+    },
+    {
+      "speaker": "",
+      "en": "OK, I think you've done well to even get some kind of description for me.",
+      "zh": "好吧，你能给我这样一个描述，已经很不错了。",
+      "start": 663.81,
+      "end": 668.14
+    },
+    {
+      "speaker": "",
+      "en": "Now, Nick, I remember when I first started teaching, I was using the very, very first edition of English File.",
+      "zh": "尼克，我记得我刚开始教书时，用的是《English File》的第一版，真的是最早的那一版。",
+      "start": 668.18,
+      "end": 675.27
+    },
+    {
+      "speaker": "",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 675.29,
+      "end": 675.47
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "好的。",
+      "start": 675.95,
+      "end": 676.25
+    },
+    {
+      "speaker": "",
+      "en": "It's a blast from the past, isn't it?",
+      "zh": "真是勾起回忆，不是吗？",
+      "start": 676.27,
+      "end": 677.79
+    },
+    {
+      "speaker": "",
+      "en": "The second edition.",
+      "zh": "第二版。",
+      "start": 677.81,
+      "end": 678.85
+    },
+    {
+      "speaker": "",
+      "en": "I think these were published in like the late 90s.",
+      "zh": "我想这些大概是 90 年代末出版的。",
+      "start": 678.91,
+      "end": 680.88
+    },
+    {
+      "speaker": "",
+      "en": "When I was teaching from those books—",
+      "zh": "当我用那些书教学时——",
+      "start": 682.06,
+      "end": 684.15
+    },
+    {
+      "speaker": "",
+      "en": "If you look at the first books, you can see that, you know, English File was red.",
+      "zh": "如果你看最初的那些书，你会发现《English File》是红色的。",
+      "start": 684.15,
+      "end": 688.48
+    },
+    {
+      "speaker": "",
+      "en": "It's just got number one on it and number two.",
+      "zh": "上面只有数字 1 和 2。",
+      "start": 688.5,
+      "end": 690.72
+    },
+    {
+      "speaker": "",
+      "en": "So we used to have levels by numbers, one, two, three, four.",
+      "zh": "所以我们以前用数字划分级别：1、2、3、4。",
+      "start": 691.09,
+      "end": 693.79
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 694.05,
+      "end": 694.36
+    },
+    {
+      "speaker": "",
+      "en": "Then later, these words appeared like elementary, pre-intermediate, upper-intermediate.",
+      "zh": "后来出现了 elementary、pre-intermediate、upper-intermediate 这样的词。",
+      "start": 694.89,
+      "end": 700.2
+    },
+    {
+      "speaker": "",
+      "en": "I still use those words, do you?",
+      "zh": "我至今仍在使用那些词汇，你呢？",
+      "start": 700.3,
+      "end": 701.93
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, of course, yeah.",
+      "zh": "对，当然，没错。",
+      "start": 702.07,
+      "end": 702.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 703.17,
+      "end": 703.37
+    },
+    {
+      "speaker": "",
+      "en": "So these were just another way for me of saying the same thing in a different way, right?",
+      "zh": "所以对我来说，这些只是换一种方式说同一件事，对吧？",
+      "start": 703.77,
+      "end": 708.72
+    },
+    {
+      "speaker": "",
+      "en": "This just felt like we're now describing number one students as elementary, number two as pre-intermediate.",
+      "zh": "感觉就像我们现在把 1 级学生叫 elementary，把 2 级学生叫 pre-intermediate。",
+      "start": 708.86,
+      "end": 713.81
+    },
+    {
+      "speaker": "",
+      "en": "The name wasn't so important.",
+      "zh": "名字其实没那么重要。",
+      "start": 714.45,
+      "end": 716.5
+    },
+    {
+      "speaker": "",
+      "en": "As we got to later editions of English File, I noticed on the back they started using these codes.",
+      "zh": "到了《English File》后面的版本，我注意到封底开始使用这些代号了。",
+      "start": 716.5,
+      "end": 722.98
+    },
+    {
+      "speaker": "",
+      "en": "Like, for intermediate, it suddenly was B1.",
+      "zh": "比如 intermediate 突然变成了 B1。",
+      "start": 723.06,
+      "end": 726.61
+    },
+    {
+      "speaker": "",
+      "en": "Yep.",
+      "zh": "是的。",
+      "start": 726.91,
+      "end": 727.01
+    },
+    {
+      "speaker": "",
+      "en": "Upper-intermediate, B2.",
+      "zh": "Upper-intermediate 是 B2。",
+      "start": 727.65,
+      "end": 729.33
+    },
+    {
+      "speaker": "",
+      "en": "Again, I saw those numbers.",
+      "zh": "我又看到了那些代号。",
+      "start": 730.33,
+      "end": 732.1
+    },
+    {
+      "speaker": "",
+      "en": "I read that it was the CEFR.",
+      "zh": "我读到那是 CEFR。",
+      "start": 732.28,
+      "end": 734.85
+    },
+    {
+      "speaker": "",
+      "en": "I just assumed that these codes were just another way—like another rebranding of levels.",
+      "zh": "我以为这些代号只是另一种说法，就像给级别换了个新包装。",
+      "start": 735.14,
+      "end": 740.64
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 741.3,
+      "end": 741.58
+    },
+    {
+      "speaker": "",
+      "en": "However, actually, the CEFR is much, much more than just a label for different levels.",
+      "zh": "然而实际上，CEFR 远不止是不同级别的标签。",
+      "start": 743.0,
+      "end": 750.45
+    },
+    {
+      "speaker": "",
+      "en": "And this is something I kind of—",
+      "zh": "这也是我有点——",
+      "start": 750.47,
+      "end": 751.84
+    },
+    {
+      "speaker": "",
+      "en": "Although I've been using the CEFR to create exams for a long time, I don't think I really realised quite how revolutionary it was until a couple of months ago.",
+      "zh": "虽然我用 CEFR 出题已经很久了，但直到几个月前，我才真正意识到它有多革命性。",
+      "start": 752.06,
+      "end": 761.42
+    },
+    {
+      "speaker": "",
+      "en": "So, essentially, in 2001, language teachers—not just of English, Nick, but of any language—sat down and said, look, we all understand that our students have different levels, right?",
+      "zh": "所以基本上在 2001 年，语言老师——尼克，不只是英语老师，而是任何语言的老师——坐下来谈：我们都明白学生水平不同，对吧？",
+      "start": 761.88,
+      "end": 774.28
+    },
+    {
+      "speaker": "",
+      "en": "But we do not have a commonly agreed system to be able to say what level students are.",
+      "zh": "但我们没有一套共同认可的体系，来说明学生处于什么水平。",
+      "start": 774.72,
+      "end": 784.25
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, we can think about—",
+      "zh": "所以你知道，我们可以想想——",
+      "start": 784.33,
+      "end": 785.75
+    },
+    {
+      "speaker": "",
+      "en": "In English we were using terms like elementary, upper intermediate.",
+      "zh": "英语里我们用 elementary、upper-intermediate 这样的词。",
+      "start": 785.81,
+      "end": 788.43
+    },
+    {
+      "speaker": "",
+      "en": "French speakers had their own terms.",
+      "zh": "讲法语的人有他们自己的表达方式。",
+      "start": 788.57,
+      "end": 790.32
+    },
+    {
+      "speaker": "",
+      "en": "Spanish, something different.",
+      "zh": "西班牙语又是另一套。",
+      "start": 790.36,
+      "end": 791.98
+    },
+    {
+      "speaker": "",
+      "en": "So basically, a group came together and said, we need something.",
+      "zh": "所以基本上，一群人聚在一起说：我们需要某种东西。",
+      "start": 792.0,
+      "end": 796.47
+    },
+    {
+      "speaker": "",
+      "en": "So you know if you're applying for a job or a visa, something which can help us correlate different levels together.",
+      "zh": "这样，无论申请工作还是签证，都有某种东西能帮助我们把不同级别对应起来。",
+      "start": 796.51,
+      "end": 802.01
+    },
+    {
+      "speaker": "",
+      "en": "And they came up with this system of the letters and the numbers.",
+      "zh": "于是他们想出了这套字母加数字的系统。",
+      "start": 802.01,
+      "end": 805.46
+    },
+    {
+      "speaker": "",
+      "en": "So there are six different levels.",
+      "zh": "所以一共有六个不同的等级。",
+      "start": 805.5,
+      "end": 806.81
+    },
+    {
+      "speaker": "",
+      "en": "It starts at A1, that would be basic user, and then it's A2, B1, B2, C1, C2.",
+      "zh": "从 A1 开始，也就是基础使用者，然后是 A2、B1、B2、C1、C2。",
+      "start": 807.03,
+      "end": 813.52
+    },
+    {
+      "speaker": "",
+      "en": "Just because C2 is the highest level of the CEFR doesn't actually mean that is the highest level of proficiency you can have.",
+      "zh": "C2 是 CEFR 的最高级别，并不意味着那是你能达到的最高语言水平。",
+      "start": 814.28,
+      "end": 823.7
+    },
+    {
+      "speaker": "",
+      "en": "If you think about I mean when I think of the absolute best second language speakers, I would think of simultaneous translators.",
+      "zh": "我想想——当我想到最顶尖的外语使用者，我会想到同声传译员。",
+      "start": 824.7,
+      "end": 833.4
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm, those incredible people who were able to listen to one language and then speak it into their own language.",
+      "zh": "嗯哼，那些了不起的人，能听一种语言，再用自己的语言说出来。",
+      "start": 833.82,
+      "end": 840.2
+    },
+    {
+      "speaker": "",
+      "en": "Those people are probably C4, right?",
+      "zh": "那些人大概是 C4 水平吧？",
+      "start": 840.54,
+      "end": 842.75
+    },
+    {
+      "speaker": "",
+      "en": "But we didn't need to go up to C4.",
+      "zh": "但我们不需要上到 C4。",
+      "start": 843.15,
+      "end": 844.87
+    },
+    {
+      "speaker": "",
+      "en": "They—the people who wrote the CEFR—talk a lot about a rainbow, right?",
+      "zh": "他们——编写 CEFR 的人——经常谈到彩虹，对吧？",
+      "start": 845.2,
+      "end": 848.89
+    },
+    {
+      "speaker": "",
+      "en": "It's like if you look at a rainbow.",
+      "zh": "这就好比你在看一道彩虹。",
+      "start": 848.91,
+      "end": 850.21
+    },
+    {
+      "speaker": "",
+      "en": "There are six or seven colours in a rainbow, but there are also spaces between the colours which are mixed.",
+      "zh": "彩虹有六七种颜色，但颜色之间也有相互交融的过渡地带。",
+      "start": 850.91,
+      "end": 856.79
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 857.33,
+      "end": 857.46
+    },
+    {
+      "speaker": "",
+      "en": "So we can't just think that there is A1 and then A2.",
+      "zh": "所以不能简单地认为只有 A1、然后就是 A2。",
+      "start": 857.46,
+      "end": 860.65
+    },
+    {
+      "speaker": "",
+      "en": "There will be some students who are somewhere between.",
+      "zh": "有些学生介于两者之间。",
+      "start": 860.74,
+      "end": 869.05
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 869.25,
+      "end": 876.63
+    },
+    {
+      "speaker": "",
+      "en": "And the key thing they did was that they basically changed the way that we thought about how to attribute or how to say if somebody is a good speaker or not a good speaker.",
+      "zh": "他们做的关键一件事，是从根本上改变了我们判断一个人语言好不好的思维方式。",
+      "start": 876.63,
+      "end": 890.88
+    },
+    {
+      "speaker": "",
+      "en": "Because, rather than using things like grammar and vocabulary, they invented these things called these can-do descriptors.",
+      "zh": "因为他们不用语法和词汇之类，而是发明了所谓的 can-do descriptors（能力描述语）。",
+      "start": 890.94,
+      "end": 900.39
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "好的。",
+      "start": 900.39,
+      "end": 900.88
+    },
+    {
+      "speaker": "",
+      "en": "So these are not specific to English.",
+      "zh": "所以这些并不局限于英语。",
+      "start": 900.9,
+      "end": 902.76
+    },
+    {
+      "speaker": "",
+      "en": "It's basically they looked at language and they said somebody of any of these levels, what is it that they can do?",
+      "zh": "他们基本上审视语言，然后问：处于任何一个级别的人，具体能做什么？",
+      "start": 903.14,
+      "end": 908.99
+    },
+    {
+      "speaker": "",
+      "en": "And that then became how we determined their level.",
+      "zh": "那就成了我们确定他们水平的方式。",
+      "start": 910.01,
+      "end": 913.1
+    },
+    {
+      "speaker": "",
+      "en": "Now, that may sound really simple.",
+      "zh": "这听起来可能真的很简单。",
+      "start": 913.4,
+      "end": 914.62
+    },
+    {
+      "speaker": "",
+      "en": "But before this.",
+      "zh": "但在此之前。",
+      "start": 914.7,
+      "end": 916.23
+    },
+    {
+      "speaker": "",
+      "en": "When we were sort of thinking, how good is a student?",
+      "zh": "当我们在想一个学生有多好时——",
+      "start": 916.24,
+      "end": 919.35
+    },
+    {
+      "speaker": "",
+      "en": "We would either look at the skills.",
+      "zh": "我们要么看技能。",
+      "start": 919.89,
+      "end": 922.62
+    },
+    {
+      "speaker": "",
+      "en": "So we'd look at reading listening, writing and speaking as separate, completely separate things, right?",
+      "zh": "我们把阅读、听力、写作和口语看作完全分开的东西，对吧？",
+      "start": 922.64,
+      "end": 929.47
+    },
+    {
+      "speaker": "",
+      "en": "However, if I'm speaking to you, Nick, then what are you doing right now?",
+      "zh": "可是如果我在跟你说话，尼克，你现在在做什么？",
+      "start": 930.03,
+      "end": 934.86
+    },
+    {
+      "speaker": "",
+      "en": "Listening. You're listening.",
+      "zh": "听。你在听。",
+      "start": 934.88,
+      "end": 936.6
+    },
+    {
+      "speaker": "",
+      "en": "So we can't actually say that language is just, you're never really just doing one skill.",
+      "zh": "所以其实不能那样看语言——你几乎从不只用一项技能。",
+      "start": 936.64,
+      "end": 942.5
+    },
+    {
+      "speaker": "",
+      "en": "I mean, you might be, if you're sat reading a book, you are definitely only reading.",
+      "zh": "我的意思是，如果你坐着看书，你确实只是在阅读。",
+      "start": 943.34,
+      "end": 947.16
+    },
+    {
+      "speaker": "",
+      "en": "But if you are reading, I don't know, a map and then telling your friend about it, you're reading and speaking.",
+      "zh": "但如果你在看地图，然后告诉朋友，你就是在既读又说。",
+      "start": 947.57,
+      "end": 953.24
+    },
+    {
+      "speaker": "",
+      "en": "So they wanted to recognize that we rarely just do one skill on its own.",
+      "zh": "所以他们想指出，我们很少只单独用一项技能。",
+      "start": 953.28,
+      "end": 958.6
+    },
+    {
+      "speaker": "",
+      "en": "And also, before the CEFR, we used to look at what they called the three elements of language: the grammar of a language, the vocabulary, and also the pronunciation or the writing.",
+      "zh": "而且在 CEFR 之前，我们看的是所谓的语言三要素：语法、词汇，以及发音或书写。",
+      "start": 959.58,
+      "end": 969.79
+    },
+    {
+      "speaker": "",
+      "en": "But if you think about, you know, what does it mean for a student to be upper intermediate?",
+      "zh": "但你想想，一个学生达到 upper-intermediate 到底意味着什么？",
+      "start": 970.23,
+      "end": 974.98
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't feel quite right just to say they are upper intermediate because they know the third conditional.",
+      "zh": "仅仅因为他们知道第三条件句就说他们是 upper-intermediate，感觉不太对。",
+      "start": 975.76,
+      "end": 980.81
+    },
+    {
+      "speaker": "",
+      "en": "Because language isn't like that, is it?",
+      "zh": "因为语言并不是那样的，对吧？",
+      "start": 982.03,
+      "end": 984.38
+    },
+    {
+      "speaker": "",
+      "en": "It's something which we use.",
+      "zh": "语言是我们使用的东西。",
+      "start": 984.4,
+      "end": 986.03
+    },
+    {
+      "speaker": "",
+      "en": "So the CEFR went, okay, we're going to think about language in a completely different way.",
+      "zh": "所以 CEFR 说：好，我们要用完全不同的方式思考语言。",
+      "start": 986.03,
+      "end": 990.79
+    },
+    {
+      "speaker": "",
+      "en": "And unfortunately, if you're listening to the podcast, I'm not going to read out everything on this next slide.",
+      "zh": "很遗憾，如果你在听播客，我不会把下一张幻灯片上的所有内容都读出来。",
+      "start": 991.29,
+      "end": 996.1
+    },
+    {
+      "speaker": "",
+      "en": "Okay,",
+      "zh": "好的",
+      "start": 996.26,
+      "end": 996.48
+    },
+    {
+      "speaker": "",
+      "en": "But they basically looked at it and said, okay, well, to begin with, language—",
+      "zh": "但他们基本上审视了一番，说：好，首先，语言——",
+      "start": 996.5,
+      "end": 1001.76
+    },
+    {
+      "speaker": "",
+      "en": "We can talk about, they call it linguistic competence.",
+      "zh": "我们可以谈他们所说的 linguistic competence（语言能力）。",
+      "start": 1001.76,
+      "end": 1004.51
+    },
+    {
+      "speaker": "",
+      "en": "So that includes your vocabulary, your grammar.",
+      "zh": "这包括了你的词汇量和语法。",
+      "start": 1004.53,
+      "end": 1007.76
+    },
+    {
+      "speaker": "",
+      "en": "But there are also sociolinguistic things.",
+      "zh": "但还有社会语言方面的东西。",
+      "start": 1008.5,
+      "end": 1011.57
+    },
+    {
+      "speaker": "",
+      "en": "So can you sort of guess what sociolinguistic means, about how we use language?",
+      "zh": "你能大致猜出 sociolinguistic 在我们如何使用语言方面是什么意思吗？",
+      "start": 1011.71,
+      "end": 1016.07
+    },
+    {
+      "speaker": "",
+      "en": "I guess that's things like formal and informal, I suppose, isn't it?",
+      "zh": "我想是正式和非正式之类吧，不是吗？",
+      "start": 1016.23,
+      "end": 1018.78
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "确实如此。",
+      "start": 1019.21,
+      "end": 1019.84
+    },
+    {
+      "speaker": "",
+      "en": "It's about how appropriate is the language that you are using for the situation.",
+      "zh": "它关乎你使用的语言对情境有多得体。",
+      "start": 1020.16,
+      "end": 1024.31
+    },
+    {
+      "speaker": "",
+      "en": "So are you talking in a way that's too formal?",
+      "zh": "所以你说话的方式是不是太正式了？",
+      "start": 1025.03,
+      "end": 1027.26
+    },
+    {
+      "speaker": "",
+      "en": "Because that's going to stop you communicating naturally, isn't it?",
+      "zh": "因为那会妨碍你自然地交流，不是吗？",
+      "start": 1027.72,
+      "end": 1030.68
+    },
+    {
+      "speaker": "",
+      "en": "Right?",
+      "zh": "对吧？",
+      "start": 1031.15,
+      "end": 1031.37
+    },
+    {
+      "speaker": "",
+      "en": "Or are you too informal?",
+      "zh": "还是说你太随意了？",
+      "start": 1031.47,
+      "end": 1032.63
+    },
+    {
+      "speaker": "",
+      "en": "Or...",
+      "zh": "或者……",
+      "start": 1032.85,
+      "end": 1033.16
+    },
+    {
+      "speaker": "",
+      "en": "Do you know how to take turns?",
+      "zh": "你知道如何轮流发言吗？",
+      "start": 1033.16,
+      "end": 1035.23
+    },
+    {
+      "speaker": "",
+      "en": "Do you know how to listen?",
+      "zh": "你知道怎么倾听吗？",
+      "start": 1035.26,
+      "end": 1036.08
+    },
+    {
+      "speaker": "",
+      "en": "Well, that comes more into the pragmatic use, but it's about how we use language.",
+      "zh": "嗯，那更多属于语用层面，但核心是我们如何使用语言。",
+      "start": 1036.18,
+      "end": 1040.33
+    },
+    {
+      "speaker": "",
+      "en": "And then we've also got this pragmatic competence.",
+      "zh": "然后我们还有 pragmatic competence（语用能力）。",
+      "start": 1040.39,
+      "end": 1042.67
+    },
+    {
+      "speaker": "",
+      "en": "So a lot of linguistic competence is what I would say—",
+      "zh": "语言能力的很大一部分，我会说——",
+      "start": 1043.11,
+      "end": 1047.4
+    },
+    {
+      "speaker": "",
+      "en": "If we're talking about someone's grammar or vocabulary, that's like their sort of scientific knowledge of a language.",
+      "zh": "如果谈某人的语法或词汇，那像是他们对语言的科学知识。",
+      "start": 1047.48,
+      "end": 1052.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah technical, isn't it?",
+      "zh": "对，技术性的，不是吗？",
+      "start": 1053.37,
+      "end": 1054.34
+    },
+    {
+      "speaker": "",
+      "en": "It's like if anyone's ever used—and I love these books—",
+      "zh": "就像有人用过——我很喜欢这些书——",
+      "start": 1054.6,
+      "end": 1057.38
+    },
+    {
+      "speaker": "",
+      "en": "there are those Murphy grammar books which go through all of the language points in English, and they've got great examples and great activities where you might, I don't know, read how to use the present simple and then complete 30 grammar activities, putting verbs in the correct form.",
+      "zh": "那些 Murphy 语法书，涵盖英语的各个语言点，有很好的例句和练习：比如你先读一般现在时怎么用，然后做 30 道语法练习，把动词填成正确形式。",
+      "start": 1057.42,
+      "end": 1073.97
+    },
+    {
+      "speaker": "",
+      "en": "Does that really help you use the language though?",
+      "zh": "但这真的能帮你使用语言吗？",
+      "start": 1074.58,
+      "end": 1076.75
+    },
+    {
+      "speaker": "",
+      "en": "Not really, no.",
+      "zh": "并不是，没有。",
+      "start": 1076.81,
+      "end": 1077.47
+    },
+    {
+      "speaker": "",
+      "en": "Not really.",
+      "zh": "并不完全是这样。",
+      "start": 1077.94,
+      "end": 1078.48
+    },
+    {
+      "speaker": "",
+      "en": "So pragmatic competence is all about flexibility.",
+      "zh": "所以语用能力的核心是灵活性。",
+      "start": 1078.62,
+      "end": 1082.49
+    },
+    {
+      "speaker": "",
+      "en": "Do you know when language is used in different ways sometimes?",
+      "zh": "你知道语言有时会以不同方式使用吗？",
+      "start": 1082.55,
+      "end": 1085.84
+    },
+    {
+      "speaker": "",
+      "en": "Do you know how to take turns?",
+      "zh": "你知道如何轮流发言吗？",
+      "start": 1085.89,
+      "end": 1087.26
+    },
+    {
+      "speaker": "",
+      "en": "Do you know how to speak for a little bit in a conversation and then wait for somebody to speak back to you rather than just talking?",
+      "zh": "你知道在对话中如何说一会儿、然后等对方回应，而不是一直说吗？",
+      "start": 1087.3,
+      "end": 1094.13
+    },
+    {
+      "speaker": "",
+      "en": "Do you know how to develop a story or a topic so that it's interesting and clear?",
+      "zh": "你知道如何展开一个故事或话题，让它既有趣又清楚吗？",
+      "start": 1094.39,
+      "end": 1099.83
+    },
+    {
+      "speaker": "",
+      "en": "So they kind of They sort of decided to look at language in these different ways, which actually reflect much more how we use language.",
+      "zh": "所以他们决定从这些不同角度看语言，而这些角度更真实地反映了我们使用语言的方式。",
+      "start": 1100.31,
+      "end": 1107.84
+    },
+    {
+      "speaker": "",
+      "en": "And also, and I think this is important they stopped thinking about writing reading, listening and speaking.",
+      "zh": "还有，我觉得这很重要：他们不再只想着写作、阅读、听力和口语。",
+      "start": 1108.9,
+      "end": 1114.3
+    },
+    {
+      "speaker": "",
+      "en": "And they sort of said, okay, well—",
+      "zh": "他们说：好，那么——",
+      "start": 1114.78,
+      "end": 1116.82
+    },
+    {
+      "speaker": "",
+      "en": "Let's think more about reception.",
+      "zh": "让我们更多地想想 reception（接收理解）。",
+      "start": 1117.06,
+      "end": 1119.11
+    },
+    {
+      "speaker": "",
+      "en": "So what does reception mean, do you think, in terms of language?",
+      "zh": "那么你觉得，就语言而言，reception 是什么意思？",
+      "start": 1119.14,
+      "end": 1122.02
+    },
+    {
+      "speaker": "",
+      "en": "Reception is going to be things like reading and listening, isn't it?",
+      "zh": "Reception 是阅读和听力之类吧？",
+      "start": 1122.06,
+      "end": 1125.07
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1125.69,
+      "end": 1126.12
+    },
+    {
+      "speaker": "",
+      "en": "Reception is: are you able to interpret or understand the language that you hear or read?",
+      "zh": "Reception 是：你能理解你听到或读到的语言吗？",
+      "start": 1126.14,
+      "end": 1131.81
+    },
+    {
+      "speaker": "",
+      "en": "Production is going to be speaking and writing.",
+      "zh": "Production（产出）是口语和写作。",
+      "start": 1132.33,
+      "end": 1134.53
+    },
+    {
+      "speaker": "",
+      "en": "Can you produce language?",
+      "zh": "你能产出语言吗？",
+      "start": 1135.26,
+      "end": 1136.16
+    },
+    {
+      "speaker": "",
+      "en": "And then, and this is key, they look at the interaction between these things.",
+      "zh": "然后，关键是，他们看这些之间的 interaction（互动）。",
+      "start": 1136.38,
+      "end": 1140.55
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1141.05,
+      "end": 1141.18
+    },
+    {
+      "speaker": "",
+      "en": "So if you are listening to somebody speaking, are you able to put those two things together?",
+      "zh": "如果你在听别人说话，你能把这两件事结合起来吗？",
+      "start": 1141.18,
+      "end": 1146.78
+    },
+    {
+      "speaker": "",
+      "en": "That would be interaction.",
+      "zh": "那就是互动。",
+      "start": 1146.82,
+      "end": 1147.88
+    },
+    {
+      "speaker": "",
+      "en": "And then they also added a final category, which is what they call mediation.",
+      "zh": "他们还加了最后一个类别，叫 mediation（中介转化）。",
+      "start": 1148.46,
+      "end": 1153.15
+    },
+    {
+      "speaker": "",
+      "en": "So mediation is where you look at one input and you change it into a different output.",
+      "zh": "Mediation 是你拿到一种输入，把它转化成另一种输出。",
+      "start": 1153.17,
+      "end": 1161.54
+    },
+    {
+      "speaker": "",
+      "en": "So the clearest example of mediation would be somebody who's translating.",
+      "zh": "Mediation 最清楚的例子是翻译。",
+      "start": 1161.67,
+      "end": 1165.3
+    },
+    {
+      "speaker": "",
+      "en": "They listen to one language and then they change it into another language.",
+      "zh": "他们先听一种语言，然后再将其转换成另一种语言。",
+      "start": 1166.32,
+      "end": 1170.89
+    },
+    {
+      "speaker": "",
+      "en": "But if you think about IELTS Academic Writing Task 1, you're looking at a chart.",
+      "zh": "但想想雅思学术类写作 Task 1，你在看一张图表。",
+      "start": 1170.91,
+      "end": 1176.9
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1177.02,
+      "end": 1177.62
+    },
+    {
+      "speaker": "",
+      "en": "So that's a visual input, but then you're writing about that chart.",
+      "zh": "那是视觉输入，但你随后要写那张图表。",
+      "start": 1178.01,
+      "end": 1181.98
+    },
+    {
+      "speaker": "",
+      "en": "So you are mediating that chart.",
+      "zh": "所以你在对那张图表做 mediation（转化）。",
+      "start": 1182.0,
+      "end": 1183.82
+    },
+    {
+      "speaker": "",
+      "en": "You're kind of translating that chart.",
+      "zh": "你像是在翻译那张图表。",
+      "start": 1183.84,
+      "end": 1186.95
+    },
+    {
+      "speaker": "",
+      "en": "So this sort of new model of language—",
+      "zh": "所以这种新的语言模型——",
+      "start": 1187.57,
+      "end": 1191.87
+    },
+    {
+      "speaker": "",
+      "en": "It feels kind of incredible, really.",
+      "zh": "说真的，这感觉简直不可思议。",
+      "start": 1192.89,
+      "end": 1194.75
+    },
+    {
+      "speaker": "",
+      "en": "It feels kind of obvious, maybe for us now as teachers, but I do see how it took studying English from something that was like studying maths or geography on the page and it became something that's much more dynamic and much more active.",
+      "zh": "对我们现在的老师来说这似乎显而易见，但我确实明白，它把语言学习从像在纸上学数学或地理，变成更动态、更主动的东西。",
+      "start": 1194.77,
+      "end": 1208.96
+    },
+    {
+      "speaker": "",
+      "en": "Um, so I like this.",
+      "zh": "嗯，我挺喜欢这个的。",
+      "start": 1208.97,
+      "end": 1211.84
+    },
+    {
+      "speaker": "",
+      "en": "As I just said, it reflects the fact that English is a tool to communicate, right.",
+      "zh": "正如我刚才所说，这反映出一个事实：英语本质上就是一种交流工具，对吧。",
+      "start": 1211.9,
+      "end": 1215.67
+    },
+    {
+      "speaker": "",
+      "en": "It's not just a scientific study.",
+      "zh": "这不仅仅是一项科学研究。",
+      "start": 1215.73,
+      "end": 1217.67
+    },
+    {
+      "speaker": "",
+      "en": "So if we think about how incredible the CEFR is, it can be a little bit disappointing when we then look at, okay, so it's based—",
+      "zh": "所以，当我们想到 CEFR 多么了不起，再看它建立在什么基础上，可能会有点失望——",
+      "start": 1218.23,
+      "end": 1227.15
+    },
+    {
+      "speaker": "",
+      "en": "The CEFR is based on these incredible things.",
+      "zh": "CEFR 正是建立在这些了不起的东西之上。",
+      "start": 1227.17,
+      "end": 1229.51
+    },
+    {
+      "speaker": "",
+      "en": "What are the can-do descriptors that it created?",
+      "zh": "它创造的 can-do 描述语是什么样的？",
+      "start": 1230.2,
+      "end": 1233.47
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so we're looking now at—if you think about it, I feel like sometimes they send things up into space, Nick, sort of incredible inventions or things which represent humanity.",
+      "zh": "好，我们现在看的是——你想想，尼克，有时他们把东西送上太空，那些了不起的发明，或代表人类的东西。",
+      "start": 1233.81,
+      "end": 1246.93
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1247.33,
+      "end": 1247.47
+    },
+    {
+      "speaker": "",
+      "en": "What I love about what I'm now showing on the screen is one piece of paper, and it's got each of the levels.",
+      "zh": "我喜欢我现在在屏幕上展示的这个东西：一张纸，上面有每个级别。",
+      "start": 1248.17,
+      "end": 1253.89
+    },
+    {
+      "speaker": "",
+      "en": "And for each level, it's got, I mean, how many words for each level?",
+      "zh": "每个级别——我是说，每个级别有多少个词？",
+      "start": 1255.01,
+      "end": 1257.84
+    },
+    {
+      "speaker": "",
+      "en": "50?",
+      "zh": "50吗？",
+      "start": 1257.86,
+      "end": 1258.38
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's a short paragraph for each one, isn't it?",
+      "zh": "对，每个级别都是一段短文字，不是吗？",
+      "start": 1258.68,
+      "end": 1260.95
+    },
+    {
+      "speaker": "",
+      "en": "A very short paragraph.",
+      "zh": "一段非常简短的文字。",
+      "start": 1261.45,
+      "end": 1262.76
+    },
+    {
+      "speaker": "",
+      "en": "And that short paragraph describes what a speaker at that level, in any language, should be able to do.",
+      "zh": "那段短文字描述了该级别的使用者——无论哪种语言——应该能做什么。",
+      "start": 1262.86,
+      "end": 1270.65
+    },
+    {
+      "speaker": "",
+      "en": "Which is kind of incredible, really.",
+      "zh": "这确实令人难以置信。",
+      "start": 1271.59,
+      "end": 1273.21
+    },
+    {
+      "speaker": "",
+      "en": "It's like, you know, when you cook a really incredible pasta sauce, or you like pizza, Nick, right?",
+      "zh": "就像你做一份非常棒的意面酱，或者——尼克，你喜欢披萨，对吧？",
+      "start": 1273.29,
+      "end": 1279.82
+    },
+    {
+      "speaker": "",
+      "en": "And you cook the pasta sauce down for like a whole day.",
+      "zh": "你把意面酱熬一整天。",
+      "start": 1280.48,
+      "end": 1284.56
+    },
+    {
+      "speaker": "",
+      "en": "What you are left with is this really concentrated delicious juice.",
+      "zh": "最后剩下的是浓缩的美味精华。",
+      "start": 1284.58,
+      "end": 1289.21
+    },
+    {
+      "speaker": "",
+      "en": "This is what I feel like the CEFR is. But if we read one, I don't know—what level do you think most of our students are?",
+      "zh": "我觉得 CEFR 就是这样。但如果我们读一个——我不知道——你觉得我们大多数学生是什么水平？",
+      "start": 1289.27,
+      "end": 1296.94
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be B1, B2 or C1, yeah. So why don't we read B2?",
+      "zh": "应该是 B1、B2 或 C1。那我们读 B2 怎么样？",
+      "start": 1296.96,
+      "end": 1300.69
+    },
+    {
+      "speaker": "",
+      "en": "Can you just read it for me, Nick?",
+      "zh": "尼克，你能帮我读一下吗？",
+      "start": 1300.77,
+      "end": 1302.36
+    },
+    {
+      "speaker": "",
+      "en": "So a B2 independent user of a language can understand the main ideas of complex text on both concrete and abstract topics, including technical discussions in his or her field of specialization.",
+      "zh": "B2 独立语言使用者能理解具体和抽象话题复杂文本的主要思想，包括其专业领域的技术讨论。",
+      "start": 1302.38,
+      "end": 1318.32
+    },
+    {
+      "speaker": "",
+      "en": "They can interact with a degree of fluency and spontaneity that makes regular interaction with native speakers quite possible without strain for either party.",
+      "zh": "他们能以一定的流利度和自然度互动，使与母语者的日常互动相当可行，双方都不吃力。",
+      "start": 1318.32,
+      "end": 1328.0
+    },
+    {
+      "speaker": "",
+      "en": "They can produce clear, detailed text on a wide range of subjects and explain a viewpoint on a topical issue, giving the advantages and disadvantages of various options.",
+      "zh": "他们能就广泛主题写出清晰、详细的文本，并就时事议题阐述观点，给出各种选择的利弊。",
+      "start": 1328.44,
+      "end": 1339.61
+    },
+    {
+      "speaker": "",
+      "en": "So I do think when you read that, it does make you sort of think well, that is what a B2 user can do, isn't it?",
+      "zh": "所以我觉得，读到这段，你会想：这不正是 B2 使用者能做的吗？",
+      "start": 1341.22,
+      "end": 1347.29
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely, yeah.",
+      "zh": "没错，确实是这样。",
+      "start": 1347.31,
+      "end": 1347.91
+    },
+    {
+      "speaker": "",
+      "en": "It's a really great description.",
+      "zh": "这个描述真的很棒。",
+      "start": 1348.61,
+      "end": 1350.72
+    },
+    {
+      "speaker": "",
+      "en": "However, I can understand if you were a student who was say B1, the level below, and you were trying to move to B2.",
+      "zh": "不过，如果你是低一级的 B1 学生，正想升到 B2，我能理解——",
+      "start": 1350.8,
+      "end": 1357.75
+    },
+    {
+      "speaker": "",
+      "en": "You may think well, all this is very good, but it is also quite vague.",
+      "zh": "你可能会想：这都很好，但也太笼统了。",
+      "start": 1358.49,
+      "end": 1363.62
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it is, definitely.",
+      "zh": "是的，确实如此。",
+      "start": 1363.68,
+      "end": 1364.9
+    },
+    {
+      "speaker": "",
+      "en": "And so how am I going to move from a B1 student who can understand the main points of clear, standard input on familiar matters, to B2: can understand the main ideas of complex text on concrete and abstract topics?",
+      "zh": "那么，我怎样从能理解熟悉话题清晰标准输入要点的 B1，升到能理解具体和抽象话题复杂文本主要思想的 B2？",
+      "start": 1365.4,
+      "end": 1379.63
+    },
+    {
+      "speaker": "",
+      "en": "It can be a little bit confusing.",
+      "zh": "这可能会让人有点困惑。",
+      "start": 1380.76,
+      "end": 1382.35
+    },
+    {
+      "speaker": "",
+      "en": "Now already, Nick, when you read these CEFR descriptors, is there anything that comes to your mind?",
+      "zh": "尼克，你读这些 CEFR 描述语时，有什么想法吗？",
+      "start": 1382.43,
+      "end": 1387.76
+    },
+    {
+      "speaker": "",
+      "en": "Do they remind you of anything?",
+      "zh": "它们让你想起了什么吗？",
+      "start": 1388.05,
+      "end": 1389.69
+    },
+    {
+      "speaker": "",
+      "en": "The first thing that came into my head is that they remind me of sort of the topics that are talked about in the different levels of English books that we use to teach.",
+      "zh": "我脑海中第一个念头是，它们让我想起我们教学用的各级别英语教材里谈的话题。",
+      "start": 1390.41,
+      "end": 1399.01
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "确实如此。",
+      "start": 1399.91,
+      "end": 1400.37
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1400.69,
+      "end": 1400.95
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "当然。",
+      "start": 1401.27,
+      "end": 1401.85
+    },
+    {
+      "speaker": "",
+      "en": "And also there's a lot of stuff here, which is very, very similar to the IELTS band descriptors.",
+      "zh": "而且这里有很多内容与雅思评分标准非常非常相似。",
+      "start": 1401.97,
+      "end": 1409.04
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1409.06,
+      "end": 1409.24
+    },
+    {
+      "speaker": "",
+      "en": "The things we are looking for.",
+      "zh": "我们要找的东西。",
+      "start": 1409.26,
+      "end": 1410.8
+    },
+    {
+      "speaker": "",
+      "en": "Of course.",
+      "zh": "当然。",
+      "start": 1410.86,
+      "end": 1411.24
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm. In IELTS in particular, we have a lot of problems, I think, when students look at the band descriptors and go, what does this actually mean?",
+      "zh": "嗯哼。尤其在雅思中，我觉得学生看评分标准时会遇到很多问题，他们会想：这到底是什么意思？",
+      "start": 1411.94,
+      "end": 1420.27
+    },
+    {
+      "speaker": "",
+      "en": "To be able to use vocabulary flexibly, right?",
+      "zh": "“能灵活使用词汇”，对吧？",
+      "start": 1420.37,
+      "end": 1423.8
+    },
+    {
+      "speaker": "",
+      "en": "We've done lots of episodes on that, So we're not going to go through each point.",
+      "zh": "我们做过很多期讲这个，所以不再逐点讲了。",
+      "start": 1423.84,
+      "end": 1426.85
+    },
+    {
+      "speaker": "",
+      "en": "But I can understand why, if you only look at this, it may not actually help you improve your language.",
+      "zh": "但我能理解，如果只看这个，它可能并不能帮你提高语言。",
+      "start": 1427.15,
+      "end": 1432.35
+    },
+    {
+      "speaker": "",
+      "en": "It's just describing what you should be able to do, but not how you can do it.",
+      "zh": "它只是描述你应该能做什么，而不是怎样做到。",
+      "start": 1432.37,
+      "end": 1436.48
+    },
+    {
+      "speaker": "",
+      "en": "I think it's very oriented towards teachers of languages.",
+      "zh": "我觉得它非常面向语言老师。",
+      "start": 1436.48,
+      "end": 1440.59
+    },
+    {
+      "speaker": "",
+      "en": "It should be.",
+      "zh": "应该是这样。",
+      "start": 1440.75,
+      "end": 1441.65
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "确实如此。",
+      "start": 1442.13,
+      "end": 1442.59
+    },
+    {
+      "speaker": "",
+      "en": "And that's why you know, when a student says they don't understand the band descriptors, my answer would be they're not really written for you to understand.",
+      "zh": "所以当学生说看不懂评分标准时，我的回答是：它们本来就不是写给你们看懂的。",
+      "start": 1442.67,
+      "end": 1449.69
+    },
+    {
+      "speaker": "",
+      "en": "However...",
+      "zh": "然而……",
+      "start": 1449.75,
+      "end": 1452.84
+    },
+    {
+      "speaker": "",
+      "en": "What I will say is that there is not just one CEFR scale.",
+      "zh": "我想说的是，CEFR 量表不止一张。",
+      "start": 1452.84,
+      "end": 1457.45
+    },
+    {
+      "speaker": "",
+      "en": "Quite often, when students are given their results—",
+      "zh": "通常当学生拿到成绩时——",
+      "start": 1457.91,
+      "end": 1460.54
+    },
+    {
+      "speaker": "",
+      "en": "Nick, I don't know if you know this, but if you're given, say, a Band 6 overall, you will just get a copy-and-pasted set of can-do statements of the things you can do.",
+      "zh": "尼克，不知道你知不知道，如果你总分是 6 分，你拿到的只是一份复制粘贴的 can-do 清单，列出你能做的事。",
+      "start": 1460.6,
+      "end": 1470.12
+    },
+    {
+      "speaker": "",
+      "en": "Lots of students think they are tailored or they are created based on their particular exams.",
+      "zh": "很多学生以为这些是为他们量身定制的，或根据他们具体的考试生成的。",
+      "start": 1470.68,
+      "end": 1475.51
+    },
+    {
+      "speaker": "",
+      "en": "They are not.",
+      "zh": "并不是。",
+      "start": 1475.95,
+      "end": 1476.47
+    },
+    {
+      "speaker": "",
+      "en": "They are just the CEFR descriptors for any student at that level.",
+      "zh": "它们只是适用于该级别任何学生的 CEFR 描述语。",
+      "start": 1476.55,
+      "end": 1481.18
+    },
+    {
+      "speaker": "",
+      "en": "Now, as we know, somebody who is a 6.5 can be a 6.5 for dozens of reasons, but essentially it just means they can do the same things in different ways.",
+      "zh": "我们知道，一个人考 6.5 分可以有几十种原因，但本质上只是说他们能以不同方式做同样的事。",
+      "start": 1481.84,
+      "end": 1493.11
+    },
+    {
+      "speaker": "",
+      "en": "But what actually happens is that that final sheet that I just showed you is a bit like the tip of the iceberg.",
+      "zh": "但实际上，我刚展示的那张最终量表只是冰山一角。",
+      "start": 1493.59,
+      "end": 1501.06
+    },
+    {
+      "speaker": "",
+      "en": "It is like the final can-do sheet or scale.",
+      "zh": "它像是最终的 can-do 表格或量表。",
+      "start": 1501.46,
+      "end": 1507.41
+    },
+    {
+      "speaker": "",
+      "en": "And actually underneath that, there are dozens and dozens of other can-do scales.",
+      "zh": "在它之下，还有几十张其他 can-do 量表。",
+      "start": 1507.8,
+      "end": 1512.94
+    },
+    {
+      "speaker": "",
+      "en": "So, to begin with, there are can-do summary scales, not just for each—",
+      "zh": "首先，有 can-do 总结量表，不只是针对每一项——",
+      "start": 1512.96,
+      "end": 1518.73
+    },
+    {
+      "speaker": "",
+      "en": "As we said before, it's not just for each skill.",
+      "zh": "正如我们之前说的，不只是针对每项技能。",
+      "start": 1519.31,
+      "end": 1520.85
+    },
+    {
+      "speaker": "",
+      "en": "It's not just for reading, listening.",
+      "zh": "不只是阅读、听力。",
+      "start": 1520.87,
+      "end": 1522.93
+    },
+    {
+      "speaker": "",
+      "en": "But it's for, like you know, reading and listening and then speaking production and speaking interaction, because they are different skills, or writing production or writing interaction.",
+      "zh": "还有阅读、听力，以及口语产出和口语互动——因为它们是不同的技能——或写作产出、写作互动。",
+      "start": 1522.98,
+      "end": 1532.98
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, if we look at the written ones—",
+      "zh": "如果你看书面的那些——",
+      "start": 1533.42,
+      "end": 1537.99
+    },
+    {
+      "speaker": "",
+      "en": "We're now going into more detail about what students can do in writing in particular.",
+      "zh": "我们现在更详细地看学生在写作方面具体能做什么。",
+      "start": 1538.26,
+      "end": 1542.61
+    },
+    {
+      "speaker": "",
+      "en": "So what does B2 say for the writing, Nick?",
+      "zh": "那么尼克，B2 对写作是怎么说的？",
+      "start": 1543.29,
+      "end": 1545.9
+    },
+    {
+      "speaker": "",
+      "en": "This one says, can read with a large degree—",
+      "zh": "这一条说，能在很大程度上阅读——",
+      "start": 1546.52,
+      "end": 1548.77
+    },
+    {
+      "speaker": "",
+      "en": "Sorry, sorry.",
+      "zh": "抱歉，抱歉。",
+      "start": 1548.83,
+      "end": 1549.85
+    },
+    {
+      "speaker": "",
+      "en": "It's reading, isn't it?",
+      "zh": "是在阅读，对吧？",
+      "start": 1550.69,
+      "end": 1551.81
+    },
+    {
+      "speaker": "",
+      "en": "It's the written reception, which means what can you actually do when you're reading from a book—because there are also things about reading from a screen and stuff—but from a book, what is B2 for a reader?",
+      "zh": "这是书面接收，也就是你读书时实际能做什么——因为还有看屏幕阅读之类的——就读书而言，B2 读者是什么样的？",
+      "start": 1551.87,
+      "end": 1563.1
+    },
+    {
+      "speaker": "",
+      "en": "B1, B2, B2.",
+      "zh": "B1, B2, B2。",
+      "start": 1563.11,
+      "end": 1564.44
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1564.7,
+      "end": 1564.86
+    },
+    {
+      "speaker": "",
+      "en": "So B2 says can read with a large degree of independence, adapting style and speed of reading to different texts and purposes and using appropriate reference sources selectively.",
+      "zh": "B2 说：能相当独立地阅读，根据不同文本和目的调整阅读方式和速度，并有选择地使用合适的参考资料。",
+      "start": 1564.92,
+      "end": 1576.79
+    },
+    {
+      "speaker": "",
+      "en": "Has a broad, active reading vocabulary, but may experience some difficulty with low-frequency idioms.",
+      "zh": "拥有广泛、积极的阅读词汇，但在低频习语上可能有些困难。",
+      "start": 1576.81,
+      "end": 1583.16
+    },
+    {
+      "speaker": "",
+      "en": "So now we're not just looking at sort of the general competency but we're thinking what does it mean to be able to read at a particular level?",
+      "zh": "所以现在我们不只是看总体能力，而是在想：达到某个阅读水平意味着什么？",
+      "start": 1584.47,
+      "end": 1593.0
+    },
+    {
+      "speaker": "",
+      "en": "You know, I would encourage everybody—I'll put a link to the book where you can read these scales.",
+      "zh": "我鼓励大家看看——我会放上这本书的链接，你们可以在里面读这些量表。",
+      "start": 1593.74,
+      "end": 1599.81
+    },
+    {
+      "speaker": "",
+      "en": "But it's really interesting because if you actually start to think about it, you know B1 here is again can read straightforward factual texts on subjects which are familiar.",
+      "zh": "这真的很有意思，因为你仔细想想，这里的 B1 是能阅读熟悉主题的直白事实性文本。",
+      "start": 1599.81,
+      "end": 1608.45
+    },
+    {
+      "speaker": "",
+      "en": "So a lot of the B1 band descriptors say that.",
+      "zh": "很多 B1 评分描述都是这样说的。",
+      "start": 1608.52,
+      "end": 1610.38
+    },
+    {
+      "speaker": "",
+      "en": "Our students are really good at reading things which they are familiar with.",
+      "zh": "我们的学生很擅长读他们熟悉的东西。",
+      "start": 1610.82,
+      "end": 1614.33
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1614.47,
+      "end": 1614.57
+    },
+    {
+      "speaker": "",
+      "en": "Particularly people who maybe have trained in a particular area, right?",
+      "zh": "尤其是那些在某个领域受过训练的人，对吧？",
+      "start": 1615.39,
+      "end": 1619.06
+    },
+    {
+      "speaker": "",
+      "en": "And then they're able to understand those topics.",
+      "zh": "然后他们就能够理解那些主题了。",
+      "start": 1619.1,
+      "end": 1622.12
+    },
+    {
+      "speaker": "",
+      "en": "Students who are B2 are a bit more flexible.",
+      "zh": "B2 学生更灵活一点。",
+      "start": 1622.14,
+      "end": 1625.61
+    },
+    {
+      "speaker": "",
+      "en": "They're able to understand known and unknown topics.",
+      "zh": "他们能理解已知和未知的话题。",
+      "start": 1625.63,
+      "end": 1627.87
+    },
+    {
+      "speaker": "",
+      "en": "They're starting to understand idiomatic language.",
+      "zh": "他们开始理解习语性语言。",
+      "start": 1627.89,
+      "end": 1631.07
+    },
+    {
+      "speaker": "",
+      "en": "So it's not all direct communication.",
+      "zh": "所以不全是直截了当的表达。",
+      "start": 1631.11,
+      "end": 1632.88
+    },
+    {
+      "speaker": "",
+      "en": "It's all about meaning.",
+      "zh": "关键在于意义。",
+      "start": 1632.92,
+      "end": 1633.82
+    },
+    {
+      "speaker": "",
+      "en": "When you move up to C1...",
+      "zh": "当你达到 C1 水平后……",
+      "start": 1634.14,
+      "end": 1636.07
+    },
+    {
+      "speaker": "",
+      "en": "A lot more of the C1 descriptors for all things are about understanding opinion, attitude, mood.",
+      "zh": "C1 的很多描述语是关于理解观点、态度、情绪。",
+      "start": 1636.07,
+      "end": 1643.9
+    },
+    {
+      "speaker": "",
+      "en": "Those more difficult IELTS questions, right?",
+      "zh": "那些比较难的雅思题目，对吧？",
+      "start": 1644.8,
+      "end": 1646.87
+    },
+    {
+      "speaker": "",
+      "en": "If we think about IELTS Listening Part 3, where it's all about the speaker's attitude, that's when we're getting up to the C1 questions.",
+      "zh": "想想雅思听力 Part 3，全是关于说话者的态度，那正是 C1 难度的问题。",
+      "start": 1646.88,
+      "end": 1655.29
+    },
+    {
+      "speaker": "",
+      "en": "So each of the skills or proficiencies has got its own individual summary.",
+      "zh": "所以每项技能或能力都有自己的总结。",
+      "start": 1655.29,
+      "end": 1663.92
+    },
+    {
+      "speaker": "",
+      "en": "But then what is fascinating, Nick, is that...",
+      "zh": "但最令人着迷的是，尼克，那就是……",
+      "start": 1664.48,
+      "end": 1666.71
+    },
+    {
+      "speaker": "",
+      "en": "For each of them, there are dozens of can-do statements which make them up.",
+      "zh": "每一项都由几十条 can-do 描述语构成。",
+      "start": 1667.15,
+      "end": 1672.86
+    },
+    {
+      "speaker": "",
+      "en": "And this is where, for me, it gets super, super, super interesting.",
+      "zh": "而这正是我觉得超级、超级、超级有意思的地方。",
+      "start": 1672.88,
+      "end": 1676.29
+    },
+    {
+      "speaker": "",
+      "en": "So if we're talking about reading, we've just looked at the general one. They have somebody—",
+      "zh": "说到阅读，我们刚看的是总体的那张。他们有人——",
+      "start": 1676.31,
+      "end": 1681.1
+    },
+    {
+      "speaker": "",
+      "en": "I mean it must have been the most incredible job in the world.",
+      "zh": "我的意思是，那一定曾是世界上最了不起的工作。",
+      "start": 1681.2,
+      "end": 1683.71
+    },
+    {
+      "speaker": "",
+      "en": "They actually sat down and they thought, okay, we use this word reading, right?",
+      "zh": "他们真的坐下来思考过，好吧，我们用“阅读”这个词，对吧？",
+      "start": 1683.83,
+      "end": 1688.56
+    },
+    {
+      "speaker": "",
+      "en": "But what do we actually mean when we say we read?",
+      "zh": "但当我们说“阅读”时，我们指的究竟是什么呢？",
+      "start": 1688.8,
+      "end": 1691.1
+    },
+    {
+      "speaker": "",
+      "en": "There are many, many different ways that we read.",
+      "zh": "我们阅读的方式多种多样，不胜枚举。",
+      "start": 1691.14,
+      "end": 1692.88
+    },
+    {
+      "speaker": "",
+      "en": "It's different, reading a novel compared to looking at a website to get information, compared to reading instructions.",
+      "zh": "读小说、浏览网站获取信息、读说明书，是不同的阅读。",
+      "start": 1693.01,
+      "end": 1699.39
+    },
+    {
+      "speaker": "",
+      "en": "So they separated reading into all these different types.",
+      "zh": "所以他们把阅读划分成了这么多不同的类型。",
+      "start": 1699.39,
+      "end": 1702.47
+    },
+    {
+      "speaker": "",
+      "en": "So what I've got on the screen at the minute is one of these tables for reading: reading for information and argument.",
+      "zh": "我现在屏幕上的是其中一张阅读量表：为获取信息和论证而读。",
+      "start": 1703.71,
+      "end": 1710.52
+    },
+    {
+      "speaker": "",
+      "en": "So B2 can understand articles and reports concerned with contemporary problems in which the writers adopt particular stances or viewpoints.",
+      "zh": "B2 能理解涉及当代问题的文章和报告，作者在其中采取特定立场或观点。",
+      "start": 1710.99,
+      "end": 1718.7
+    },
+    {
+      "speaker": "",
+      "en": "Can recognize when a text provides factual information and when it seeks to convince readers of something.",
+      "zh": "能辨别文本何时提供事实信息、何时试图说服读者。",
+      "start": 1719.42,
+      "end": 1725.22
+    },
+    {
+      "speaker": "",
+      "en": "So that's the different way that the writer is using language, right?",
+      "zh": "所以这就是作者使用语言的不同方式，对吧？",
+      "start": 1725.22,
+      "end": 1728.64
+    },
+    {
+      "speaker": "",
+      "en": "Can recognize different structures in discursive texts, contrasting arguments, problem-solution presentation, cause-and-effect relationships.",
+      "zh": "能识别论述性文本中的不同结构：对比论证、问题—解决呈现、因果关系。",
+      "start": 1729.17,
+      "end": 1737.42
+    },
+    {
+      "speaker": "",
+      "en": "A lot of this is what we see IELTS testing, isn't it?",
+      "zh": "这其中很多正是雅思在考的，不是吗？",
+      "start": 1737.42,
+      "end": 1754.65
+    },
+    {
+      "speaker": "",
+      "en": "What am I creating this exam for?",
+      "zh": "我创建这次考试的目的是什么？",
+      "start": 1754.65,
+      "end": 1756.45
+    },
+    {
+      "speaker": "",
+      "en": "Remember, IELTS is for academic English mostly.",
+      "zh": "请记住，雅思考试主要侧重于学术英语。",
+      "start": 1756.97,
+      "end": 1759.91
+    },
+    {
+      "speaker": "",
+      "en": "So if you're reading academic texts, you need to know the difference between information and argument.",
+      "zh": "如果你读学术文本，你需要知道信息与论证的区别。",
+      "start": 1760.47,
+      "end": 1764.1
+    },
+    {
+      "speaker": "",
+      "en": "So I'm going to base my exams on these can-do scales and, you know, make the questions easier or harder depending on what the different levels can do.",
+      "zh": "所以我会以这些 can-do 量表为基础出题，根据不同级别能做什么来调整题目难易。",
+      "start": 1764.62,
+      "end": 1774.97
+    },
+    {
+      "speaker": "",
+      "en": "So reading for information and argument is definitely part of, I think, IELTS reading.",
+      "zh": "我认为，为获取信息和论证而读，绝对是雅思阅读的一部分。",
+      "start": 1774.97,
+      "end": 1780.81
+    },
+    {
+      "speaker": "",
+      "en": "Sure.",
+      "zh": "没问题。",
+      "start": 1780.91,
+      "end": 1781.37
+    },
+    {
+      "speaker": "",
+      "en": "Reading for orientation.",
+      "zh": "为定位而读。",
+      "start": 1781.39,
+      "end": 1782.75
+    },
+    {
+      "speaker": "",
+      "en": "What do you think that might mean, Nick?",
+      "zh": "尼克，你觉得那可能是什么意思？",
+      "start": 1782.79,
+      "end": 1784.1
+    },
+    {
+      "speaker": "",
+      "en": "I guess orientation, that's going to be stuff like understanding what to do, maybe.",
+      "zh": "我猜 orientation 是弄清该做什么之类吧。",
+      "start": 1785.36,
+      "end": 1790.72
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's what we do.",
+      "zh": "没错，这就是我们的本职工作。",
+      "start": 1791.13,
+      "end": 1793.33
+    },
+    {
+      "speaker": "",
+      "en": "It's essentially like the scanning or searching for specific information.",
+      "zh": "本质上就像扫读或查找具体信息。",
+      "start": 1793.43,
+      "end": 1797.16
+    },
+    {
+      "speaker": "",
+      "en": "So you know, when you're given a newspaper article are you able to just quickly move through that very quickly to find the section that you're most interested in.",
+      "zh": "当你拿到一篇报纸文章，你能快速浏览，找到你最感兴趣的部分吗？",
+      "start": 1797.24,
+      "end": 1806.14
+    },
+    {
+      "speaker": "",
+      "en": "This is the type of thing I guess we're doing in General Training reading Part 1, isn't it?",
+      "zh": "这大概就是我们在 G 类阅读第一部分做的事，不是吗？",
+      "start": 1806.14,
+      "end": 1821.56
+    },
+    {
+      "speaker": "",
+      "en": "If you go down to A1, they can find specific information in practical, concrete, predictable texts, for example travel guides.",
+      "zh": "往下到 A1，他们能在实用的、具体的、可预测的文本中找到具体信息，例如旅行指南。",
+      "start": 1821.56,
+      "end": 1829.17
+    },
+    {
+      "speaker": "",
+      "en": "Well, recipes—that is kind of what we're doing in General Training reading Part 1, isn't it?",
+      "zh": "嗯，食谱——这大概就是 G 类阅读第一部分在做的，不是吗？",
+      "start": 1830.29,
+      "end": 1836.1
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, sure.",
+      "zh": "好的，没问题。",
+      "start": 1836.3,
+      "end": 1836.96
+    },
+    {
+      "speaker": "",
+      "en": "So that's why, you know, that's way down there at A2, B1.",
+      "zh": "所以那在很低的 A2、B1 水平。",
+      "start": 1837.06,
+      "end": 1840.51
+    },
+    {
+      "speaker": "",
+      "en": "So that's why really good students should be able to very quickly move through the first section of the general training reading exam, because it's testing a kind of easier variant of reading at a lower level.",
+      "zh": "所以优秀的学生应该能很快做完 G 类阅读考试的第一部分，因为它考的是较低级别、较简单的阅读。",
+      "start": 1840.73,
+      "end": 1852.26
+    },
+    {
+      "speaker": "",
+      "en": "You know, I can't tell you how many of these there are, right?",
+      "zh": "你知道吗，我根本数不清这到底有多少个，对吧？",
+      "start": 1852.94,
+      "end": 1855.23
+    },
+    {
+      "speaker": "",
+      "en": "There's also like reading instructions.",
+      "zh": "还有阅读说明之类的东西。",
+      "start": 1855.25,
+      "end": 1857.11
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1857.83,
+      "end": 1857.96
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, B1s can follow simple instructions on packaging, for example cooking instructions.",
+      "zh": "B1 能看懂包装上的简单说明，比如烹饪说明。",
+      "start": 1857.96,
+      "end": 1863.54
+    },
+    {
+      "speaker": "",
+      "en": "Can understand most short safety instructions on public transport or in manuals.",
+      "zh": "能理解公共交通上或手册中大多数简短的安全说明。",
+      "start": 1864.74,
+      "end": 1869.15
+    },
+    {
+      "speaker": "",
+      "en": "Again, it's IELTS General Training reading, isn't it?",
+      "zh": "这又是雅思 G 类阅读，不是吗？",
+      "start": 1869.78,
+      "end": 1873.4
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1873.96,
+      "end": 1874.09
+    },
+    {
+      "speaker": "",
+      "en": "These are the skills that they are testing.",
+      "zh": "这些是他们在考查的技能。",
+      "start": 1874.09,
+      "end": 1876.09
+    },
+    {
+      "speaker": "",
+      "en": "So that is just a few of the reading scales.",
+      "zh": "这只是阅读量表中的一小部分。",
+      "start": 1876.17,
+      "end": 1879.02
+    },
+    {
+      "speaker": "",
+      "en": "There are many, many, many, many, right?",
+      "zh": "有很多，很多，很多，很多，对吧？",
+      "start": 1879.06,
+      "end": 1880.64
+    },
+    {
+      "speaker": "",
+      "en": "There are also not just reading, listening, speaking and writing.",
+      "zh": "不只有阅读、听力、口语和写作。",
+      "start": 1880.98,
+      "end": 1884.17
+    },
+    {
+      "speaker": "",
+      "en": "There are also scales for all of the other competencies.",
+      "zh": "所有其他能力也都有量表。",
+      "start": 1884.55,
+      "end": 1887.47
+    },
+    {
+      "speaker": "",
+      "en": "So there's a vocabulary scale which, Nick, is more or less exactly the same as the band descriptors for speaking and writing, right?",
+      "zh": "有一个词汇量表，尼克，它和口语、写作的评分标准几乎完全一样，对吧？",
+      "start": 1887.49,
+      "end": 1895.01
+    },
+    {
+      "speaker": "",
+      "en": "So that's where they come from.",
+      "zh": "原来它们是从那儿来的。",
+      "start": 1895.65,
+      "end": 1897.71
+    },
+    {
+      "speaker": "",
+      "en": "Some of them are incredible.",
+      "zh": "其中一些令人难以置信。",
+      "start": 1898.36,
+      "end": 1899.3
+    },
+    {
+      "speaker": "",
+      "en": "So there's a scale, as we said before, for sociolinguistic competence.",
+      "zh": "正如之前说的，有一张社会语言能力的量表。",
+      "start": 1899.4,
+      "end": 1904.2
+    },
+    {
+      "speaker": "",
+      "en": "Some of these descriptors are absolutely brilliant.",
+      "zh": "其中一些描述简直太精彩了。",
+      "start": 1904.2,
+      "end": 1907.88
+    },
+    {
+      "speaker": "",
+      "en": "If you want to spend a really fun afternoon looking through some of these scales—",
+      "zh": "如果你想度过一个真正有趣的下午，翻翻这些量表——",
+      "start": 1908.44,
+      "end": 1911.54
+    },
+    {
+      "speaker": "",
+      "en": "So where's my favorite one?",
+      "zh": "我最喜欢的那一个在哪儿？",
+      "start": 1912.03,
+      "end": 1915.75
+    },
+    {
+      "speaker": "",
+      "en": "So if you're B2, you can, with some effort, keep up and contribute to a group discussion.",
+      "zh": "如果你是 B2，你能稍加努力跟上小组讨论并参与其中。",
+      "start": 1915.93,
+      "end": 1920.97
+    },
+    {
+      "speaker": "",
+      "en": "Even when the speech is fast, you can recognize and interpret social, cultural or sociolinguistic cues and modify your language to express yourself appropriately.",
+      "zh": "即使语速很快，你也能识别和解读社交、文化或社会语言线索，并调整语言，得体地表达自己。",
+      "start": 1920.97,
+      "end": 1933.2
+    },
+    {
+      "speaker": "",
+      "en": "So if you realize everyone's talking in a formal way, you can start talking formally.",
+      "zh": "所以，如果你发现大家都在用正式的语气交谈，你也可以开始用正式的语气说话。",
+      "start": 1933.96,
+      "end": 1937.62
+    },
+    {
+      "speaker": "",
+      "en": "But if we go down a level—",
+      "zh": "但如果往下看一级——",
+      "start": 1938.21,
+      "end": 1940.38
+    },
+    {
+      "speaker": "",
+      "en": "A B2, as well, can sustain relationships with speakers of the target language without unintentionally amusing or irritating them.",
+      "zh": "B2 还能与目标语言使用者维持关系，而不会无意中逗笑或惹恼他们。",
+      "start": 1940.38,
+      "end": 1950.31
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that's a great way of describing when you think somebody is good at a language, isn't it?",
+      "zh": "我的意思是，这是描述一个人语言好很好的方式，不是吗？",
+      "start": 1950.33,
+      "end": 1955.6
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it is.",
+      "zh": "是的，确实如此。",
+      "start": 1955.62,
+      "end": 1955.86
+    },
+    {
+      "speaker": "",
+      "en": "Because when someone's got a very low level, it is amusing.",
+      "zh": "因为当一个人水平很低时，确实会惹人发笑。",
+      "start": 1955.88,
+      "end": 1958.78
+    },
+    {
+      "speaker": "",
+      "en": "Or it can be irritating if you're trying to have a conversation and they don't understand you.",
+      "zh": "或者当你想交谈而对方听不懂你时，会让人恼火。",
+      "start": 1959.79,
+      "end": 1964.06
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, absolutely.",
+      "zh": "没错，完全同意。",
+      "start": 1964.08,
+      "end": 1965.26
+    },
+    {
+      "speaker": "",
+      "en": "So, like I said, we've also got, you know, some of them seem kind of crazy.",
+      "zh": "就像我说的，有些量表看起来有点疯狂。",
+      "start": 1965.48,
+      "end": 1971.67
+    },
+    {
+      "speaker": "",
+      "en": "There's a whole scale for goal-oriented cooperation.",
+      "zh": "有一整张量表讲目标导向的合作。",
+      "start": 1971.69,
+      "end": 1974.67
+    },
+    {
+      "speaker": "",
+      "en": "So, for example, when you're assembling furniture or discussing a document.",
+      "zh": "比如组装家具时，或讨论一份文件时。",
+      "start": 1974.93,
+      "end": 1980.88
+    },
+    {
+      "speaker": "",
+      "en": "So I think some of this is used in the listening exam.",
+      "zh": "所以我认为其中一些内容会出现在听力考试中。",
+      "start": 1980.9,
+      "end": 1983.34
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1983.36,
+      "end": 1983.52
+    },
+    {
+      "speaker": "",
+      "en": "In part three, right?",
+      "zh": "是在第三部分，对吧？",
+      "start": 1984.32,
+      "end": 1985.48
+    },
+    {
+      "speaker": "",
+      "en": "Mm hmm.",
+      "zh": "嗯哼。",
+      "start": 1986.07,
+      "end": 1986.19
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1986.19,
+      "end": 1986.59
+    },
+    {
+      "speaker": "",
+      "en": "So when you can follow what is said, can explain why something is a problem, or can discuss what to do next.",
+      "zh": "当你能跟上所说的内容、能解释为什么某事是问题、或能讨论下一步做什么时。",
+      "start": 1986.93,
+      "end": 1993.32
+    },
+    {
+      "speaker": "",
+      "en": "That is what we are listening to in IELTS Part 3.",
+      "zh": "这正是我们在雅思 Part 3 听到的。",
+      "start": 1993.38,
+      "end": 1996.77
+    },
+    {
+      "speaker": "",
+      "en": "One of my favourites is facilitating communication in delicate situations and disagreement.",
+      "zh": "我最喜欢的一个是：在棘手情况和分歧中促进沟通。",
+      "start": 1996.81,
+      "end": 2003.14
+    },
+    {
+      "speaker": "",
+      "en": "Some of my friends cannot do this, right?",
+      "zh": "我有些朋友做不到这一点，对吧？",
+      "start": 2003.14,
+      "end": 2005.35
+    },
+    {
+      "speaker": "",
+      "en": "So C1 can formulate a diplomatic request to each side in a disagreement.",
+      "zh": "C1 能向分歧的每一方提出得体的请求。",
+      "start": 2006.36,
+      "end": 2014.64
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes I can't do this, Nick.",
+      "zh": "有时候我做不到这一点，尼克。",
+      "start": 2014.66,
+      "end": 2016.28
+    },
+    {
+      "speaker": "",
+      "en": "So these scales really do just break down every single aspect of what it means to communicate and sort of gives you a really good indication of what students at these different levels can do.",
+      "zh": "这些量表把沟通的每个方面都拆解开来，让你清楚了解不同水平的学生能做什么。",
+      "start": 2016.76,
+      "end": 2030.76
+    },
+    {
+      "speaker": "",
+      "en": "And I think once you get into this level of the can-do descriptors, I think it can really really help you as a student and as a teacher to kind of understand why.",
+      "zh": "一旦你深入到 can-do 描述语的这一层，无论对学生还是老师，它都能真正帮你理解原因。",
+      "start": 2031.24,
+      "end": 2041.34
+    },
+    {
+      "speaker": "",
+      "en": "What is it you need to be able to do to move up through the bands?",
+      "zh": "你需要能做什么，才能升到更高的分数段？",
+      "start": 2041.34,
+      "end": 2045.88
+    },
+    {
+      "speaker": "",
+      "en": "Nick, I'll send you this afterwards so that you can have a look.",
+      "zh": "尼克，我之后把这个发给你，你可以看看。",
+      "start": 2048.19,
+      "end": 2050.54
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I'm very interested in having a look through it.",
+      "zh": "好啊，我非常有兴趣看一看。",
+      "start": 2050.7,
+      "end": 2052.42
+    },
+    {
+      "speaker": "",
+      "en": "Because it is really incredible, particularly, as I said, once we get down to detail.",
+      "zh": "因为它真的很了不起，尤其是正如我说的，一旦深入到细节。",
+      "start": 2053.01,
+      "end": 2056.6
+    },
+    {
+      "speaker": "",
+      "en": "So, although it's very vague at the very top, that vague one is kind of like I said is built on these other much more detailed and descriptive kind of things.",
+      "zh": "所以，尽管最顶层很笼统，那个笼统的描述是建立在其他更详细、更具体的描述之上的。",
+      "start": 2056.62,
+      "end": 2068.68
+    },
+    {
+      "speaker": "",
+      "en": "Very specific.",
+      "zh": "非常具体。",
+      "start": 2068.7,
+      "end": 2069.69
+    },
+    {
+      "speaker": "",
+      "en": "So I would say that, you know, what does this mean?",
+      "zh": "所以我得说，你知道，这到底意味着什么呢？",
+      "start": 2069.69,
+      "end": 2072.47
+    },
+    {
+      "speaker": "",
+      "en": "Well, as I said before, these can-do tables—",
+      "zh": "嗯，就像我之前说的，这些 can-do 表格——",
+      "start": 2072.49,
+      "end": 2075.31
+    },
+    {
+      "speaker": "",
+      "en": "They just provide you a framework, for you as a student and for us as teachers, to understand what are we trying to help you to do?",
+      "zh": "它们为你——学生——和我们——老师——提供了一个框架，让我们理解我们究竟在帮你达成什么。",
+      "start": 2075.35,
+      "end": 2084.86
+    },
+    {
+      "speaker": "",
+      "en": "To know a language, right?",
+      "zh": "要掌握一门语言，对吧？",
+      "start": 2084.86,
+      "end": 2087.6
+    },
+    {
+      "speaker": "",
+      "en": "I also think, if we're thinking about describing students, Nick, I think sometimes I'm guilty of this.",
+      "zh": "尼克，我还觉得，在描述学生时，我有时也会犯这个毛病。",
+      "start": 2088.24,
+      "end": 2095.39
+    },
+    {
+      "speaker": "",
+      "en": "I might say, oh, they're B1 or they're A2.",
+      "zh": "我可能会说，哦，他们的水平是 B1 或者 A2。",
+      "start": 2095.51,
+      "end": 2099.32
+    },
+    {
+      "speaker": "",
+      "en": "But actually, I don't know.",
+      "zh": "但其实，我也不知道。",
+      "start": 2099.47,
+      "end": 2100.81
+    },
+    {
+      "speaker": "",
+      "en": "I think most of the time, like if I was teaching a class and you were going to come and cover for me for that class, I would probably actually naturally say they're quite good at this.",
+      "zh": "大多数时候，比如我要上课、你来替我上那节课，我自然会说：他们在这方面挺擅长的。",
+      "start": 2100.85,
+      "end": 2110.43
+    },
+    {
+      "speaker": "",
+      "en": "They can talk in pairs.",
+      "zh": "他们能两人一组交谈。",
+      "start": 2111.72,
+      "end": 2112.86
+    },
+    {
+      "speaker": "",
+      "en": "They can ask each other questions, but they struggle when the topic becomes abstract, for example.",
+      "zh": "他们能互相提问，但话题一变抽象，他们就吃力了。",
+      "start": 2113.14,
+      "end": 2118.25
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2118.37,
+      "end": 2118.47
+    },
+    {
+      "speaker": "",
+      "en": "Would that be how you would describe your students or the way that you would describe your students?",
+      "zh": "你会这样描述你的学生吗？",
+      "start": 2119.68,
+      "end": 2124.37
+    },
+    {
+      "speaker": "",
+      "en": "Well, I mean, I would do the same thing as you.",
+      "zh": "嗯，我是说，如果是我，我也会和你做同样的事。",
+      "start": 2124.45,
+      "end": 2125.78
+    },
+    {
+      "speaker": "",
+      "en": "I would say, oh, this group, they're basically all B1s.",
+      "zh": "我会说：这一组基本上都是 B1。",
+      "start": 2125.82,
+      "end": 2128.48
+    },
+    {
+      "speaker": "",
+      "en": "And then if someone asked for more information, then yes, that's what I would do.",
+      "zh": "如果有人问更多信息，我就会那样描述。",
+      "start": 2128.64,
+      "end": 2133.44
+    },
+    {
+      "speaker": "",
+      "en": "They're pretty good at this.",
+      "zh": "他们在这方面挺不错。",
+      "start": 2133.46,
+      "end": 2134.3
+    },
+    {
+      "speaker": "",
+      "en": "They can do this without any issues, but they really struggle with X, Y, and Z.",
+      "zh": "他们做这个没问题，但在 X、Y、Z 上真的很吃力。",
+      "start": 2134.76,
+      "end": 2137.83
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2138.38,
+      "end": 2139.1
+    },
+    {
+      "speaker": "",
+      "en": "Now, we might talk about grammar and vocabulary as part of that, because that is still a competence.",
+      "zh": "我们可能会把语法和词汇作为其中一部分来谈，因为那仍是一种能力。",
+      "start": 2139.12,
+      "end": 2144.07
+    },
+    {
+      "speaker": "",
+      "en": "But I think, if you're talking about them struggling with listening—",
+      "zh": "但如果你说他们听力吃力——",
+      "start": 2144.51,
+      "end": 2148.23
+    },
+    {
+      "speaker": "",
+      "en": "We're rarely going to say they're struggling because their use of participle clauses is not as strong as it could be.",
+      "zh": "我们几乎不会说他们吃力是因为分词从句用得不够好。",
+      "start": 2148.53,
+      "end": 2155.94
+    },
+    {
+      "speaker": "",
+      "en": "The problem is they just don't understand what they hear, right?",
+      "zh": "问题是他们根本听不懂听到的内容，对吧？",
+      "start": 2156.32,
+      "end": 2158.59
+    },
+    {
+      "speaker": "",
+      "en": "So is it because it's unfamiliar?",
+      "zh": "是因为不熟悉吗？",
+      "start": 2158.67,
+      "end": 2160.38
+    },
+    {
+      "speaker": "",
+      "en": "Is it because it's a task, which is people talking about a problem or giving an opinion and not describing something concrete?",
+      "zh": "是因为任务是讨论问题或发表观点，而不是描述具体事物吗？",
+      "start": 2160.38,
+      "end": 2168.8
+    },
+    {
+      "speaker": "",
+      "en": "So I think, once you start to think about these can-do descriptors, I think it can help us break down, particularly for students, you know.",
+      "zh": "一旦你开始想这些 can-do 描述语，它就能帮我们把问题拆解开，尤其是对学生。",
+      "start": 2169.28,
+      "end": 2177.94
+    },
+    {
+      "speaker": "",
+      "en": "Every time I get an email from a student who's interested in joining us to study, it usually says something like, I'm not good at something, or I'm struggling with writing, listening, speaking.",
+      "zh": "每当我收到想跟我们学习的学生邮件，他们通常会说：我某方面不好，或我在写作、听力、口语上吃力。",
+      "start": 2177.95,
+      "end": 2188.84
+    },
+    {
+      "speaker": "",
+      "en": "But once you look at these can-do descriptors you realize that just saying I'm struggling with reading It doesn't really help us know what the student is struggling with.",
+      "zh": "但一旦你看这些 can-do 描述语，你就会意识到，只说“我在阅读上吃力”并不能让我们知道学生具体在什么上吃力。",
+      "start": 2189.42,
+      "end": 2199.92
+    },
+    {
+      "speaker": "",
+      "en": "Does that mean if you're struggling with reading, you can't read instructions?",
+      "zh": "那是说，你阅读吃力，就看不懂说明书吗？",
+      "start": 2200.08,
+      "end": 2203.59
+    },
+    {
+      "speaker": "",
+      "en": "You don't know how to identify cues and infer.",
+      "zh": "你不知道如何识别线索并推断。",
+      "start": 2204.05,
+      "end": 2206.15
+    },
+    {
+      "speaker": "",
+      "en": "You can't find information in a text.",
+      "zh": "你在文本中找不到信息吗？",
+      "start": 2206.25,
+      "end": 2208.3
+    },
+    {
+      "speaker": "",
+      "en": "You don't know how to orientate yourself in a text.",
+      "zh": "你不知道如何在文本中定位。",
+      "start": 2208.8,
+      "end": 2210.64
+    },
+    {
+      "speaker": "",
+      "en": "You don't know how to read as a leisure activity.",
+      "zh": "你不知道如何把阅读当作休闲活动吗？",
+      "start": 2210.68,
+      "end": 2212.34
+    },
+    {
+      "speaker": "",
+      "en": "There are dozens of ways that you cannot be very good at reading.",
+      "zh": "阅读不好可以有几十种方式。",
+      "start": 2212.39,
+      "end": 2216.95
+    },
+    {
+      "speaker": "",
+      "en": "And step number one to help anybody improve is kind of diagnosing.",
+      "zh": "帮助任何人进步的第一步，是诊断。",
+      "start": 2217.84,
+      "end": 2221.35
+    },
+    {
+      "speaker": "",
+      "en": "Specifically, what the issue is.",
+      "zh": "具体问题是什么。",
+      "start": 2222.74,
+      "end": 2224.4
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2224.94,
+      "end": 2225.2
+    },
+    {
+      "speaker": "",
+      "en": "So the first thing that I do, or we do, with our students when they sign up with us, particularly for writing or speaking, is say, let's see what you're currently doing.",
+      "zh": "所以学生报名跟我们学时，尤其是写作或口语，我们做的第一件事是：看看你目前在做什么。",
+      "start": 2225.72,
+      "end": 2234.09
+    },
+    {
+      "speaker": "",
+      "en": "So let's see what you can do.",
+      "zh": "看看你能做到什么。",
+      "start": 2234.09,
+      "end": 2235.6
+    },
+    {
+      "speaker": "",
+      "en": "And let's see what you currently can't do.",
+      "zh": "再看看你目前做不到什么。",
+      "start": 2235.66,
+      "end": 2237.91
+    },
+    {
+      "speaker": "",
+      "en": "And then we can help you work to move the can'ts into cans, essentially.",
+      "zh": "然后我们能帮你把“做不到”变成“做得到”，基本上就是这样。",
+      "start": 2237.97,
+      "end": 2245.64
+    },
+    {
+      "speaker": "",
+      "en": "I strongly recommend that you spend an afternoon—and I say this to students as well—with this Companion Volume.",
+      "zh": "我强烈建议你花一个下午——我也这样对学生说——看看这本《Companion Volume》（配套卷）。",
+      "start": 2246.4,
+      "end": 2252.47
+    },
+    {
+      "speaker": "",
+      "en": "There's lots and lots of words in there you don't need to read.",
+      "zh": "里面有很多文字你不必读。",
+      "start": 2252.49,
+      "end": 2254.73
+    },
+    {
+      "speaker": "",
+      "en": "Just find the nice colourful tables and have a look at what they are saying.",
+      "zh": "找到那些漂亮的彩色表格，看看它们在说什么。",
+      "start": 2255.15,
+      "end": 2259.25
+    },
+    {
+      "speaker": "",
+      "en": "If you are currently getting a 6.5, you are probably around a B2.",
+      "zh": "如果你目前考 6.5 分，你大概在 B2 左右。",
+      "start": 2259.73,
+      "end": 2264.6
+    },
+    {
+      "speaker": "",
+      "en": "If you need a 7, you're going to be a C1.",
+      "zh": "如果你需要 7 分，你要达到 C1。",
+      "start": 2265.26,
+      "end": 2267.75
+    },
+    {
+      "speaker": "",
+      "en": "Have a look at the difference between the B2 descriptors and the C1 descriptors, and start thinking—in particular, it might be that you're not all B2, do you know?",
+      "zh": "看看 B2 描述语和 C1 描述语的区别，开始思考——尤其是，你可能并非全是 B2，你知道吗？",
+      "start": 2267.75,
+      "end": 2279.88
+    },
+    {
+      "speaker": "",
+      "en": "I mean, there might be somewhere you're already C1.",
+      "zh": "我的意思是，有些方面你可能已经是 C1 了。",
+      "start": 2279.9,
+      "end": 2281.59
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, but start to get—",
+      "zh": "对，但开始——",
+      "start": 2281.79,
+      "end": 2285.43
+    },
+    {
+      "speaker": "",
+      "en": "What was the—we did an incredible episode on metacognition, about taking control of your own learning.",
+      "zh": "我们做过一期很棒的元认知节目，讲掌控自己的学习。",
+      "start": 2286.01,
+      "end": 2290.34
+    },
+    {
+      "speaker": "",
+      "en": "Start to get an understanding about what is comfortable for you and what you struggle with.",
+      "zh": "开始了解什么对你来说舒服、什么让你吃力。",
+      "start": 2290.8,
+      "end": 2295.76
+    },
+    {
+      "speaker": "",
+      "en": "In terms of these can-do descriptors.",
+      "zh": "就这些 can-do 描述语而言。",
+      "start": 2296.18,
+      "end": 2298.91
+    },
+    {
+      "speaker": "",
+      "en": "So.",
+      "zh": "那么。",
+      "start": 2299.59,
+      "end": 2299.91
+    },
+    {
+      "speaker": "",
+      "en": "This is what I think is really important.",
+      "zh": "我认为这才是真正重要的。",
+      "start": 2301.31,
+      "end": 2303.13
+    },
+    {
+      "speaker": "",
+      "en": "Now I've already given you the answer to this, but really you know.",
+      "zh": "我已经告诉你答案了，但你其实心里有数。",
+      "start": 2303.27,
+      "end": 2306.8
+    },
+    {
+      "speaker": "",
+      "en": "The reason we're talking about this is if you start looking at the can-do descriptors, you will see particularly the vocabulary descriptors, the grammar descriptors.",
+      "zh": "我们谈这个，是因为如果你开始看 can-do 描述语，尤其是词汇和语法描述语，你会发现——",
+      "start": 2307.06,
+      "end": 2315.73
+    },
+    {
+      "speaker": "",
+      "en": "They look almost identical to the IELTS speaking band descriptors and the writing band descriptors.",
+      "zh": "它们看起来几乎与雅思口语和写作评分标准一模一样。",
+      "start": 2315.73,
+      "end": 2322.39
+    },
+    {
+      "speaker": "",
+      "en": "And once you start understanding how they correlate to the can-dos, I think it gives you a much better understanding of what you need to do to be able to improve, even if you don't have a teacher like me who's able to interpret them relatively easily.",
+      "zh": "一旦你理解它们与 can-do 的对应关系，你就能更清楚地知道如何提升，即使你身边没有像我这样能相对容易解读它们的老师。",
+      "start": 2322.41,
+      "end": 2335.29
+    },
+    {
+      "speaker": "",
+      "en": "So, yes, they are definitely very similar.",
+      "zh": "所以，没错，它们确实非常相似。",
+      "start": 2335.29,
+      "end": 2338.39
+    },
+    {
+      "speaker": "",
+      "en": "And this is where I think it's important to come back to IELTS and testing, to understand that the CEFR didn't just provide this framework for us to understand language.",
+      "zh": "我认为这里重要的是回到雅思和考试，理解 CEFR 不只是为我们提供理解语言的框架。",
+      "start": 2338.45,
+      "end": 2349.31
+    },
+    {
+      "speaker": "",
+      "en": "It actually provided the framework for all good tests.",
+      "zh": "它实际上为所有优秀的测试提供了框架。",
+      "start": 2349.77,
+      "end": 2352.95
+    },
+    {
+      "speaker": "",
+      "en": "Any good English test, not just IELTS—all of the Cambridge exams, if you're doing First Certificate, if you're doing a Pearson exam, if you're doing Duolingo—they all have to show how their tests map or connect to the CEFR, because that is what gives a test—",
+      "zh": "任何好的英语考试，不只是雅思——所有剑桥考试，无论你考 First Certificate、Pearson 还是 Duolingo——都必须展示其考试如何对应或连接到 CEFR，因为那正是赋予考试——",
+      "start": 2354.31,
+      "end": 2371.8
+    },
+    {
+      "speaker": "",
+      "en": "what we call validity, what makes it reliable.",
+      "zh": "我们所说的效度（validity），让它可信的东西。",
+      "start": 2371.86,
+      "end": 2375.83
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, everyone's probably seen—I'm showing it on the screen—Nick, how would you describe this image on the right there?",
+      "zh": "大家可能都看到了——我正把它展示在屏幕上——尼克，你会怎么描述右边这张图？",
+      "start": 2376.31,
+      "end": 2383.54
+    },
+    {
+      "speaker": "",
+      "en": "Well, it just shows how IELTS band scores correlate to the CEFR.",
+      "zh": "它展示雅思分数如何与 CEFR 对应。",
+      "start": 2383.59,
+      "end": 2390.01
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "确实如此。",
+      "start": 2390.54,
+      "end": 2391.12
+    },
+    {
+      "speaker": "",
+      "en": "So you know what is kind of interesting is.",
+      "zh": "你知道什么挺有意思的吗？",
+      "start": 2391.47,
+      "end": 2393.41
+    },
+    {
+      "speaker": "",
+      "en": "You know, we often talk about students who are 6 being B2.",
+      "zh": "我们经常说 6 分学生是 B2。",
+      "start": 2393.57,
+      "end": 2396.52
+    },
+    {
+      "speaker": "",
+      "en": "Students who are 5.5 are also B2.",
+      "zh": "5.5 分学生也是 B2。",
+      "start": 2396.94,
+      "end": 2399.59
+    },
+    {
+      "speaker": "",
+      "en": "Sorry, 5.5 are also B2.",
+      "zh": "抱歉，5.5 分也属于 B2。",
+      "start": 2400.35,
+      "end": 2402.31
+    },
+    {
+      "speaker": "",
+      "en": "Students who are 5 are B1.",
+      "zh": "5 分学生是 B1。",
+      "start": 2402.75,
+      "end": 2403.98
+    },
+    {
+      "speaker": "",
+      "en": "Like, in each CEFR level, there's not just one IELTS score.",
+      "zh": "每个 CEFR 级别里，不只有一个雅思分数。",
+      "start": 2404.3,
+      "end": 2407.82
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, B1 goes from 4 to 5, so 4.5 and 5.",
+      "zh": "B1 从 4 分到 5 分，也就是 4.5 和 5。",
+      "start": 2407.82,
+      "end": 2412.06
+    },
+    {
+      "speaker": "",
+      "en": "B2 goes 5.5, 6, 6.5.",
+      "zh": "B2 对应 5.5、6 和 6.5 分。",
+      "start": 2412.16,
+      "end": 2413.56
+    },
+    {
+      "speaker": "",
+      "en": "7 is very close to the edge of C1, the border between C1 and B2, really.",
+      "zh": "7 分非常接近 C1 的边缘，实际上在 C1 和 B2 的交界处。",
+      "start": 2413.58,
+      "end": 2422.54
+    },
+    {
+      "speaker": "",
+      "en": "So…",
+      "zh": "那么……",
+      "start": 2423.1,
+      "end": 2423.52
+    },
+    {
+      "speaker": "",
+      "en": "It's really important that any exam proves how their exam maps onto the CEFR.",
+      "zh": "任何考试证明其如何对应 CEFR，都非常重要。",
+      "start": 2425.1,
+      "end": 2431.06
+    },
+    {
+      "speaker": "",
+      "en": "Now that, Nick, is a whole other podcast.",
+      "zh": "尼克，那又是另一期播客的话题了。",
+      "start": 2431.16,
+      "end": 2433.2
+    },
+    {
+      "speaker": "",
+      "en": "There is a book called the Manual.",
+      "zh": "有一本书叫《Manual》（手册）。",
+      "start": 2433.22,
+      "end": 2434.89
+    },
+    {
+      "speaker": "",
+      "en": "I have to say, the Manual—",
+      "zh": "说到这本《Manual》——",
+      "start": 2435.87,
+      "end": 2437.47
+    },
+    {
+      "speaker": "",
+      "en": "It needs a PR team because it looks like the most boring text you've ever read.",
+      "zh": "它需要一个公关团队，因为它看起来像你读过最无聊的文本。",
+      "start": 2437.47,
+      "end": 2442.33
+    },
+    {
+      "speaker": "",
+      "en": "It's just a black and white book of instructions, right?",
+      "zh": "那只是一本黑白说明书，对吧？",
+      "start": 2442.45,
+      "end": 2445.58
+    },
+    {
+      "speaker": "",
+      "en": "But if you are, as I am often doing, developing a test, it gives you a set of stages, things you have to do, processes you have to follow to make sure that your test is sufficiently linked to the CEFR.",
+      "zh": "但如果你像我经常做的那样在开发考试，它会给你一系列阶段、要做的事、要遵循的流程，确保你的考试与 CEFR 充分关联。",
+      "start": 2446.07,
+      "end": 2460.77
+    },
+    {
+      "speaker": "",
+      "en": "So that is the word: we link it.",
+      "zh": "就是这个词：我们把它关联起来。",
+      "start": 2461.09,
+      "end": 2462.43
+    },
+    {
+      "speaker": "",
+      "en": "So it's not just about creating the test.",
+      "zh": "所以这不仅仅是关于创建测试本身。",
+      "start": 2462.91,
+      "end": 2464.88
+    },
+    {
+      "speaker": "",
+      "en": "It's about how you train your examiners.",
+      "zh": "这关乎你如何培训你的考官。",
+      "start": 2464.94,
+      "end": 2467.2
+    },
+    {
+      "speaker": "",
+      "en": "It's about how you review the tests when they're done.",
+      "zh": "它关乎考试完成后你如何复核。",
+      "start": 2467.26,
+      "end": 2470.49
+    },
+    {
+      "speaker": "",
+      "en": "It's about how you decide, in an exam—",
+      "zh": "它关乎你如何在考试中决定——",
+      "start": 2470.55,
+      "end": 2473.75
+    },
+    {
+      "speaker": "",
+      "en": "How many points do you need on the reading exam?",
+      "zh": "阅读考试你需要多少分？",
+      "start": 2474.11,
+      "end": 2477.04
+    },
+    {
+      "speaker": "",
+      "en": "We've got reading, 40 points.",
+      "zh": "阅读共 40 分。",
+      "start": 2477.08,
+      "end": 2479.08
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, who decided that in the academic exam, 30 correct answers is a 7 or a C1?",
+      "zh": "谁决定学术类考试答对 30 道就是 7 分或 C1？",
+      "start": 2479.24,
+      "end": 2486.65
+    },
+    {
+      "speaker": "",
+      "en": "But I think in the General Training exam, it's 35.",
+      "zh": "但我觉得 G 类考试是 35 道。",
+      "start": 2487.73,
+      "end": 2490.23
+    },
+    {
+      "speaker": "",
+      "en": "General Training is higher, yeah, much higher.",
+      "zh": "G 类更高，对，高很多。",
+      "start": 2490.25,
+      "end": 2491.64
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, who came up with those specific scores?",
+      "zh": "是啊，到底是谁想出那些具体分数的？",
+      "start": 2491.66,
+      "end": 2494.04
+    },
+    {
+      "speaker": "",
+      "en": "There is a process for doing that so that you know that those are the scores that differentiate.",
+      "zh": "有一个流程来做这件事，这样你就知道那些分数能区分级别。",
+      "start": 2494.1,
+      "end": 2499.21
+    },
+    {
+      "speaker": "",
+      "en": "So it's a whole world, okay?",
+      "zh": "所以这是一个完整的世界，对吧？",
+      "start": 2499.25,
+      "end": 2501.36
+    },
+    {
+      "speaker": "",
+      "en": "We don't need to think about that.",
+      "zh": "我们不必考虑那个。",
+      "start": 2501.42,
+      "end": 2503.12
+    },
+    {
+      "speaker": "",
+      "en": "But it is really important to remember that IELTS is directly connected to these can-do descriptors.",
+      "zh": "但必须牢记的是，雅思考试与这些“能力描述语”有着直接的关联。",
+      "start": 2503.2,
+      "end": 2509.54
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2510.3,
+      "end": 2510.64
+    },
+    {
+      "speaker": "",
+      "en": "And any exam should be.",
+      "zh": "任何考试都理应如此。",
+      "start": 2510.66,
+      "end": 2511.79
+    },
+    {
+      "speaker": "",
+      "en": "And I think when you remember that, that's when IELTS stops becoming the big egg, right?",
+      "zh": "当你记住这一点，雅思就不再是那个大鸡蛋了，对吧？",
+      "start": 2512.23,
+      "end": 2519.85
+    },
+    {
+      "speaker": "",
+      "en": "Where everything is around IELTS test and we get more balance between teaching, testing and language, which is what we want, which is forgotten.",
+      "zh": "一切不再都围绕雅思考试，我们在教学、测试和语言之间取得更好的平衡——这正是我们想要的，却被遗忘的。",
+      "start": 2519.87,
+      "end": 2529.39
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "那么……",
+      "start": 2529.41,
+      "end": 2530.77
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to just go through, just before we finish, just a few of the problems that occur when the test becomes too big.",
+      "zh": "结束之前，我简单讲讲当考试变得太大时出现的几个问题。",
+      "start": 2530.77,
+      "end": 2539.04
+    },
+    {
+      "speaker": "",
+      "en": "When people focus so much on the mechanics of the test and forget about the language that underpins it, or is the foundation of the test, what can happen?",
+      "zh": "当人们过度关注考试技巧、忘记作为考试基础的语言时，会发生什么？",
+      "start": 2539.08,
+      "end": 2549.52
+    },
+    {
+      "speaker": "",
+      "en": "So now again I'm going to go through some things which I see as kind of negative or bad, right, so I'm not suggesting—",
+      "zh": "现在我又要讲一些我认为负面或不好的事，我不是在暗示——",
+      "start": 2549.9,
+      "end": 2558.65
+    },
+    {
+      "speaker": "",
+      "en": "If you are a teacher and you are doing this—I don't think every teacher does this, OK.",
+      "zh": "如果你是老师并且在做这个——我不认为每个老师都这样，好吗。",
+      "start": 2558.69,
+      "end": 2563.34
+    },
+    {
+      "speaker": "",
+      "en": "I also don't think every student does this.",
+      "zh": "我也不认为每个学生都会这样做。",
+      "start": 2563.8,
+      "end": 2565.5
+    },
+    {
+      "speaker": "",
+      "en": "OK, so it's not an accusation.",
+      "zh": "好吧，这不是指责。",
+      "start": 2565.76,
+      "end": 2566.44
+    },
+    {
+      "speaker": "",
+      "en": "I'm not accusing anybody, but I'm just saying these are common problems that I saw before I left.",
+      "zh": "我不是在指责任何人，我只是说，这些是我离开之前看到的常见问题。",
+      "start": 2566.78,
+      "end": 2572.37
+    },
+    {
+      "speaker": "",
+      "en": "So if we focus too much on the test, this is a huge problem.",
+      "zh": "如果我们过度关注考试，这是一个大问题。",
+      "start": 2572.99,
+      "end": 2577.54
+    },
+    {
+      "speaker": "",
+      "en": "I think we tend to focus too much on the mechanics of the particular test questions rather than thinking about what they are testing, right?",
+      "zh": "我们往往过度纠结具体考题的技巧，而不思考它们在考什么，对吧？",
+      "start": 2577.58,
+      "end": 2589.24
+    },
+    {
+      "speaker": "",
+      "en": "So on the screen at the moment, I've got all of the types of reading question, OK?",
+      "zh": "现在屏幕上有所有类型的阅读题，好吗？",
+      "start": 2589.58,
+      "end": 2594.97
+    },
+    {
+      "speaker": "",
+      "en": "So it's really common, isn't it?",
+      "zh": "所以这真的很常见，对吧？",
+      "start": 2595.01,
+      "end": 2596.25
+    },
+    {
+      "speaker": "",
+      "en": "Students will come and say, oh, I hate True/False/Not Given, or I'm really bad at matching headings questions, or I can't get the right answer in multiple choice.",
+      "zh": "学生会说：噢，我讨厌 True/False/Not Given，或我很不擅长标题匹配题，或我选择题总选不对。",
+      "start": 2596.59,
+      "end": 2605.7
+    },
+    {
+      "speaker": "",
+      "en": "Well, lots and lots and lots of teachers focus then, on the mechanics of how those questions work, which is important.",
+      "zh": "很多很多老师于是专注于这些题型的运作机制，这很重要。",
+      "start": 2606.86,
+      "end": 2617.24
+    },
+    {
+      "speaker": "",
+      "en": "If you don't know how to decide between False and Not Given, you are not going to get the correct answer, right?",
+      "zh": "如果你不知道如何在 False 和 Not Given 之间判断，你就得不到正确答案，对吧？",
+      "start": 2617.26,
+      "end": 2622.36
+    },
+    {
+      "speaker": "",
+      "en": "But if you just constantly practice headings and headings and headings and headings, without thinking what is it that headings are actually testing, your students are not really going to improve.",
+      "zh": "但如果你只是没完没了地练标题题、标题题、标题题、标题题，而不思考标题题到底在考什么，你的学生不会真正进步。",
+      "start": 2622.36,
+      "end": 2634.5
+    },
+    {
+      "speaker": "",
+      "en": "So I would say now, if we think about this—I think I had a slide, but I took it out—if we think about headings, Nick, what is a headings question actually checking?",
+      "zh": "我想说，如果我们想想这个——我本来有一张幻灯片，但删了——想想标题题，尼克，标题题到底在考什么？",
+      "start": 2634.98,
+      "end": 2644.43
+    },
+    {
+      "speaker": "",
+      "en": "It's testing to see if they can find the main idea or the main argument in a paragraph. Exactly.",
+      "zh": "它在测试他们能否找到段落的主旨或核心论点。没错。",
+      "start": 2644.59,
+      "end": 2652.0
+    },
+    {
+      "speaker": "",
+      "en": "And that is one of our can-do descriptors.",
+      "zh": "这正是我们的 can-do 描述语之一。",
+      "start": 2652.22,
+      "end": 2653.92
+    },
+    {
+      "speaker": "",
+      "en": "So if you don't know that matching headings is actually seeing if you can identify a main idea, and you're just looking and trying to match keywords, you're not going to improve.",
+      "zh": "如果你不知道标题匹配其实是看你能否识别主旨，而只是寻找、匹配关键词，你不会进步。",
+      "start": 2654.32,
+      "end": 2665.96
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2667.25,
+      "end": 2667.35
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, lots and lots of questions.",
+      "zh": "问题真的很多。",
+      "start": 2667.34,
+      "end": 2670.43
+    },
+    {
+      "speaker": "",
+      "en": "Short answer questions are usually checking if you can find specific information.",
+      "zh": "简答题通常考你能否找到具体信息。",
+      "start": 2670.63,
+      "end": 2675.06
+    },
+    {
+      "speaker": "",
+      "en": "Students tend to find that easier because that is something which is lower down.",
+      "zh": "学生往往觉得那更容易，因为那在较低的级别。",
+      "start": 2676.28,
+      "end": 2679.39
+    },
+    {
+      "speaker": "",
+      "en": "Like, you know, that's something that's A1, maybe not A1, but A2, B1 students are already comfortable with.",
+      "zh": "那大概是 A1 的东西，就算不到 A1，A2、B1 学生也已经很熟练了。",
+      "start": 2679.47,
+      "end": 2685.59
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "好的。",
+      "start": 2686.12,
+      "end": 2686.38
+    },
+    {
+      "speaker": "",
+      "en": "So.",
+      "zh": "那么。",
+      "start": 2687.54,
+      "end": 2688.66
+    },
+    {
+      "speaker": "",
+      "en": "You don't want to—",
+      "zh": "你不想——",
+      "start": 2689.08,
+      "end": 2690.06
+    },
+    {
+      "speaker": "",
+      "en": "If you're practising, don't just practise the same type of question again and again without understanding what it is actually testing.",
+      "zh": "如果你在练习，不要只是一遍又一遍做同类题，而不理解它到底在考什么。",
+      "start": 2690.12,
+      "end": 2696.63
+    },
+    {
+      "speaker": "",
+      "en": "You can do.",
+      "zh": "你可以这样做。",
+      "start": 2696.67,
+      "end": 2697.97
+    },
+    {
+      "speaker": "",
+      "en": "I would say matching headings is great because headings usually test just one thing.",
+      "zh": "我觉得标题匹配很好，因为标题题通常只考一件事。",
+      "start": 2698.82,
+      "end": 2702.9
+    },
+    {
+      "speaker": "",
+      "en": "Can you find the main idea in the paragraph?",
+      "zh": "你能找到段落的主旨吗？",
+      "start": 2703.02,
+      "end": 2705.16
+    },
+    {
+      "speaker": "",
+      "en": "You've also got to understand that some of these question types—and my favourite is multiple choice—can test a range of different things.",
+      "zh": "你还要明白，有些题型——我最喜欢的是选择题——能考各种不同的东西。",
+      "start": 2705.72,
+      "end": 2713.72
+    },
+    {
+      "speaker": "",
+      "en": "It's true.",
+      "zh": "确实如此。",
+      "start": 2713.88,
+      "end": 2714.18
+    },
+    {
+      "speaker": "",
+      "en": "That a student can do.",
+      "zh": "学生能做的事。",
+      "start": 2714.8,
+      "end": 2715.62
+    },
+    {
+      "speaker": "",
+      "en": "So I've got—now this was an old favourite.",
+      "zh": "我这里有一个——这是以前的最爱。",
+      "start": 2716.02,
+      "end": 2718.62
+    },
+    {
+      "speaker": "",
+      "en": "I think we—oh, we talked about this in an old podcast.",
+      "zh": "我想我们——噢，我们在以前一期播客里聊过这个。",
+      "start": 2718.72,
+      "end": 2722.78
+    },
+    {
+      "speaker": "",
+      "en": "I don't know if we actually did this reading, Nick.",
+      "zh": "尼克，我不确定我们到底有没有做过这篇阅读。",
+      "start": 2722.82,
+      "end": 2724.76
+    },
+    {
+      "speaker": "",
+      "en": "It's the 'What is exploration?' reading from Cambridge, or did we do this as actually a separate multiple-choice question?",
+      "zh": "这是剑桥的《What is exploration?》阅读，还是我们把它当作单独的选择题做了？",
+      "start": 2724.78,
+      "end": 2733.1
+    },
+    {
+      "speaker": "",
+      "en": "But now I'm putting you on the spot.",
+      "zh": "但我现在让你难办了。",
+      "start": 2733.66,
+      "end": 2735.22
+    },
+    {
+      "speaker": "",
+      "en": "But this question asked a student to understand why, when the writer refers to visitors to New York, they are trying to illustrate a point.",
+      "zh": "但这个问题要求学生理解：作者提到纽约游客时，为什么要说明一个观点。",
+      "start": 2735.56,
+      "end": 2746.62
+    },
+    {
+      "speaker": "",
+      "en": "So we need to understand, why is the example given, author?",
+      "zh": "所以我们需要弄清：作者，为什么要举这个例子？",
+      "start": 2746.64,
+      "end": 2751.8
+    },
+    {
+      "speaker": "",
+      "en": "No, why is the author giving this particular example?",
+      "zh": "不对，作者为什么要举这个特定的例子？",
+      "start": 2752.12,
+      "end": 2756.09
+    },
+    {
+      "speaker": "",
+      "en": "So that question, can you remember, Nick, what it might be?",
+      "zh": "尼克，你还记得那个问题可能是什么吗？",
+      "start": 2756.89,
+      "end": 2761.47
+    },
+    {
+      "speaker": "",
+      "en": "Testing, because the answer 'New York' is the last word of the paragraph, but the answer is right at the beginning of the paragraph.",
+      "zh": "它在考查，因为“New York”是段落的最后一个词，但答案就在段落开头。",
+      "start": 2761.47,
+      "end": 2772.15
+    },
+    {
+      "speaker": "",
+      "en": "So can you guess what this is sort of testing, what the student can do?",
+      "zh": "你能猜到这在考什么、学生需要能做什么吗？",
+      "start": 2772.19,
+      "end": 2775.78
+    },
+    {
+      "speaker": "",
+      "en": "Is this one not sort of—it's like a simile, kind of, isn't it?",
+      "zh": "这个难道不是某种——有点像明喻，不是吗？",
+      "start": 2775.9,
+      "end": 2781.83
+    },
+    {
+      "speaker": "",
+      "en": "It is kind of like a simile, yes.",
+      "zh": "确实有点像明喻。",
+      "start": 2783.24,
+      "end": 2784.87
+    },
+    {
+      "speaker": "",
+      "en": "So it's partly idiomatic.",
+      "zh": "所以它部分是习语性的。",
+      "start": 2784.93,
+      "end": 2786.87
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, idiomatic.",
+      "zh": "对，习语性的。",
+      "start": 2787.21,
+      "end": 2787.88
+    },
+    {
+      "speaker": "",
+      "en": "So it makes a statement about one thing and then compares it kind of to New York and you have to interpret that.",
+      "zh": "它先陈述一件事，然后把它比作纽约，你需要解读这一点。",
+      "start": 2787.89,
+      "end": 2792.93
+    },
+    {
+      "speaker": "",
+      "en": "It's...",
+      "zh": "是……",
+      "start": 2793.75,
+      "end": 2794.32
+    },
+    {
+      "speaker": "",
+      "en": "Perfect.",
+      "zh": "完美。",
+      "start": 2794.32,
+      "end": 2794.83
+    },
+    {
+      "speaker": "",
+      "en": "So it's checking, do you understand it?",
+      "zh": "所以它在考：你理解吗？",
+      "start": 2794.85,
+      "end": 2796.38
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, no, it is.",
+      "zh": "对，确实是。",
+      "start": 2796.48,
+      "end": 2797.3
+    },
+    {
+      "speaker": "",
+      "en": "It's checking, do you understand language being used in comparisons idiomatically?",
+      "zh": "它在考：你理解习语性比较中使用的语言吗？",
+      "start": 2797.36,
+      "end": 2802.61
+    },
+    {
+      "speaker": "",
+      "en": "It's also checking if you can follow an argument throughout the text.",
+      "zh": "它还考你能否贯穿全文跟上论证。",
+      "start": 2802.79,
+      "end": 2807.8
+    },
+    {
+      "speaker": "",
+      "en": "So the answer is at the beginning, but you've got to understand that that first sentence is connected to the final word.",
+      "zh": "答案在开头，但你要明白第一句与最后一个词相连。",
+      "start": 2807.82,
+      "end": 2814.82
+    },
+    {
+      "speaker": "",
+      "en": "So this is testing more than one thing, right?",
+      "zh": "所以这不只是在测试单一内容，对吧？",
+      "start": 2814.82,
+      "end": 2818.66
+    },
+    {
+      "speaker": "",
+      "en": "So when a student says, I'm not very good at multiple-choice questions—",
+      "zh": "当学生说“我不擅长选择题”时——",
+      "start": 2818.94,
+      "end": 2821.87
+    },
+    {
+      "speaker": "",
+      "en": "It could be a number of different reasons why.",
+      "zh": "可能有很多不同的原因。",
+      "start": 2822.03,
+      "end": 2823.51
+    },
+    {
+      "speaker": "",
+      "en": "What does that mean?",
+      "zh": "那是什么意思？",
+      "start": 2824.43,
+      "end": 2825.23
+    },
+    {
+      "speaker": "",
+      "en": "The second question.",
+      "zh": "第二个问题。",
+      "start": 2825.68,
+      "end": 2826.52
+    },
+    {
+      "speaker": "",
+      "en": "In this one, you know, according to the second paragraph, what is the writer's view?",
+      "zh": "这一题，根据第二段，作者的观点是什么？",
+      "start": 2826.54,
+      "end": 2829.94
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2830.95,
+      "end": 2831.09
+    },
+    {
+      "speaker": "",
+      "en": "Now we're not checking comparisons.",
+      "zh": "我们现在不考比较了。",
+      "start": 2831.57,
+      "end": 2833.48
+    },
+    {
+      "speaker": "",
+      "en": "We're checking, can you understand opinion?",
+      "zh": "我们在考：你能理解观点吗？",
+      "start": 2833.5,
+      "end": 2835.72
+    },
+    {
+      "speaker": "",
+      "en": "Can you interpret somebody's opinion?",
+      "zh": "你能解读他人的观点吗？",
+      "start": 2836.83,
+      "end": 2838.57
+    },
+    {
+      "speaker": "",
+      "en": "Same type of question, totally different skill.",
+      "zh": "同样类型的问题，却需要完全不同的技能。",
+      "start": 2839.55,
+      "end": 2842.66
+    },
+    {
+      "speaker": "",
+      "en": "Oh yeah, again, we've then got, you know, what is the writer suggesting?",
+      "zh": "噢对，还有：作者在暗示什么？",
+      "start": 2843.23,
+      "end": 2848.14
+    },
+    {
+      "speaker": "",
+      "en": "So there's, you know, do you understand—can you understand suggestions?",
+      "zh": "你能理解暗示吗？",
+      "start": 2848.16,
+      "end": 2851.75
+    },
+    {
+      "speaker": "",
+      "en": "There's the final one of that reading, literally, is testing—",
+      "zh": "那篇阅读的最后一题，真的在考——",
+      "start": 2852.21,
+      "end": 2856.68
+    },
+    {
+      "speaker": "",
+      "en": "Do you understand what this vocabulary means?",
+      "zh": "你明白这些词汇的意思吗？",
+      "start": 2856.76,
+      "end": 2858.84
+    },
+    {
+      "speaker": "",
+      "en": "Because it says, what does the writer mean when they say—?",
+      "zh": "因为题目问：作者说这句话时是什么意思？",
+      "start": 2859.39,
+      "end": 2862.04
+    },
+    {
+      "speaker": "",
+      "en": "And that's testing if you can understand vocabulary for meaning.",
+      "zh": "那在考你能否理解词汇的意义。",
+      "start": 2862.04,
+      "end": 2866.78
+    },
+    {
+      "speaker": "",
+      "en": "So I really think it's really important.",
+      "zh": "所以我真的觉得这非常重要。",
+      "start": 2867.96,
+      "end": 2869.64
+    },
+    {
+      "speaker": "",
+      "en": "And this is what we try and do in our lessons.",
+      "zh": "这正是我们在课堂上努力做的。",
+      "start": 2869.66,
+      "end": 2871.87
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "当然。",
+      "start": 2872.97,
+      "end": 2873.55
+    },
+    {
+      "speaker": "",
+      "en": "And actually, if you've been listening to our podcast, this is what we try and teach you in our podcast.",
+      "zh": "如果你一直听我们的播客，这正是我们在播客里努力教你的。",
+      "start": 2873.67,
+      "end": 2877.94
+    },
+    {
+      "speaker": "",
+      "en": "Is that right?",
+      "zh": "是这样吗？",
+      "start": 2878.04,
+      "end": 2879.05
+    },
+    {
+      "speaker": "",
+      "en": "Move away from thinking 'multiple choice, True/False/Not Given' towards—",
+      "zh": "从想着“选择题、True/False/Not Given”转向——",
+      "start": 2879.05,
+      "end": 2884.69
+    },
+    {
+      "speaker": "",
+      "en": "I'm not good at recognizing idiomatic language.",
+      "zh": "“我不擅长识别习语性语言。”",
+      "start": 2885.33,
+      "end": 2888.11
+    },
+    {
+      "speaker": "",
+      "en": "I find it difficult to follow arguments from the beginning to the end of a passage when they're not explicitly presented together.",
+      "zh": "“当论点没有明确并列呈现时，我很难从头到尾跟上文章的论证。”",
+      "start": 2888.14,
+      "end": 2895.93
+    },
+    {
+      "speaker": "",
+      "en": "Understanding that.",
+      "zh": "理解这一点。",
+      "start": 2896.49,
+      "end": 2897.13
+    },
+    {
+      "speaker": "",
+      "en": "That is going to help you improve your language.",
+      "zh": "那会帮你提高语言。",
+      "start": 2897.21,
+      "end": 2902.14
+    },
+    {
+      "speaker": "",
+      "en": "And I think the main problem that we see, Nick, with reading—",
+      "zh": "尼克，我觉得我们在阅读上看到的主要问题是——",
+      "start": 2902.22,
+      "end": 2905.01
+    },
+    {
+      "speaker": "",
+      "en": "I think reading is almost entirely misunderstood in the IELTS community and the one thing everybody likes to teach is scanning.",
+      "zh": "我觉得雅思界几乎完全误解了阅读，而大家最喜欢教的一件事是扫读（scanning）。",
+      "start": 2905.39,
+      "end": 2914.48
+    },
+    {
+      "speaker": "",
+      "en": "Yeah unfortunately, unfortunately.",
+      "zh": "是啊，真是不凑巧，太遗憾了。",
+      "start": 2914.66,
+      "end": 2917.09
+    },
+    {
+      "speaker": "",
+      "en": "And why do you say unfortunately?",
+      "zh": "那你为什么说“可惜”呢？",
+      "start": 2917.15,
+      "end": 2918.35
+    },
+    {
+      "speaker": "",
+      "en": "Because it is unfortunate?",
+      "zh": "是因为这很不幸吗？",
+      "start": 2918.37,
+      "end": 2919.49
+    },
+    {
+      "speaker": "",
+      "en": "Well, I mean, for some questions, sure, scanning can definitely work, can help you answer questions very, very quickly.",
+      "zh": "嗯，对某些题，扫读确实有用，能帮你非常快地答题。",
+      "start": 2919.63,
+      "end": 2924.36
+    },
+    {
+      "speaker": "",
+      "en": "But if you do have a matching headings question or a multiple-choice question which is based much more on meaning than paraphrasing, it's not going to work at all for those questions.",
+      "zh": "但如果是标题匹配题或选择题，更多考意义而非同义替换，扫读对那些题完全行不通。",
+      "start": 2924.42,
+      "end": 2935.03
+    },
+    {
+      "speaker": "",
+      "en": "No, scanning is just locating relevant information.",
+      "zh": "不，扫读只是定位相关信息。",
+      "start": 2935.54,
+      "end": 2939.25
+    },
+    {
+      "speaker": "",
+      "en": "So it's, you know, maybe for General Training reading Part 1, finding the price of something, understanding when a shop is open.",
+      "zh": "比如 G 类阅读第一部分，找某样东西的价格、了解商店何时开门。",
+      "start": 2939.65,
+      "end": 2946.79
+    },
+    {
+      "speaker": "",
+      "en": "That will help you.",
+      "zh": "那会对你有帮助的。",
+      "start": 2947.13,
+      "end": 2947.95
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2948.66,
+      "end": 2948.76
+    },
+    {
+      "speaker": "",
+      "en": "But if that is the only skill you are using for all of these questions, you're using, you know, a pair of scissors to hammer a nail right.",
+      "zh": "但如果回答所有题都只用这一种技能，那就像用剪刀去钉钉子，对吧？",
+      "start": 2948.74,
+      "end": 2959.19
+    },
+    {
+      "speaker": "",
+      "en": "You've got the wrong tool for the wrong job.",
+      "zh": "你用错了工具，做错了活。",
+      "start": 2959.21,
+      "end": 2960.87
+    },
+    {
+      "speaker": "",
+      "en": "So understanding these can-do descriptors will maybe help you understand the types of things we are testing.",
+      "zh": "理解这些 can-do 描述语，或许能帮你理解我们在考什么类型的内容。",
+      "start": 2961.29,
+      "end": 2968.04
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2968.54,
+      "end": 2968.9
+    },
+    {
+      "speaker": "",
+      "en": "And also, again, if you're only focusing on the types of question—we mentioned this before—the biggest problem we have is students who just do headings, headings, headings, headings, still only reading the first line and the last line, or still only scanning.",
+      "zh": "还有，如果只关注题型——我们之前提过——我们最大的问题是学生只做标题题、标题题、标题题、标题题，依然只读首句和末句，或依然只扫读。",
+      "start": 2969.59,
+      "end": 2983.2
+    },
+    {
+      "speaker": "",
+      "en": "Mm hmm.",
+      "zh": "嗯哼。",
+      "start": 2984.2,
+      "end": 2984.33
+    },
+    {
+      "speaker": "",
+      "en": "And then don't understand why they're not able to find the answers.",
+      "zh": "然后不明白为什么找不到答案。",
+      "start": 2984.33,
+      "end": 2989.0
+    },
+    {
+      "speaker": "",
+      "en": "Well, it's because headings are main ideas and you're not looking for the main idea.",
+      "zh": "因为标题题是主旨，而你没有在找主旨。",
+      "start": 2989.08,
+      "end": 2993.71
+    },
+    {
+      "speaker": "",
+      "en": "So if you start to understand how the question types are mapped onto the can-do statements, you can start understanding what to improve and how to approach these questions, which is what I think we're very good at helping our students do in our lessons.",
+      "zh": "一旦你理解题型如何对应 can-do 描述语，你就能明白该改进什么、如何应对这些题——这正是我们认为在课堂上很擅长帮学生做的。",
+      "start": 2993.76,
+      "end": 3008.79
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "那么……",
+      "start": 3009.49,
+      "end": 3010.42
+    },
+    {
+      "speaker": "",
+      "en": "That's the first problem, right?",
+      "zh": "那是第一个问题，对吧？",
+      "start": 3011.12,
+      "end": 3012.35
+    },
+    {
+      "speaker": "",
+      "en": "We focus too much on the types of questions and not on the can-do descriptors.",
+      "zh": "我们太关注题型，而不关注 can-do 描述语。",
+      "start": 3012.39,
+      "end": 3016.78
+    },
+    {
+      "speaker": "",
+      "en": "The other main problem that I see is that because students and teachers don't really understand that the band descriptors are kind of based on the CEFR, and therefore they are vague, because they are just supposed to show what a student can do in general.",
+      "zh": "我看到的另一个主要问题是，学生和老师不真正理解评分标准在某种程度上基于 CEFR，因此它们笼统，因为它们本意只是概括展示学生能做什么。",
+      "start": 3017.35,
+      "end": 3036.0
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 3036.26,
+      "end": 3036.4
+    },
+    {
+      "speaker": "",
+      "en": "Everybody becomes obsessed with small details which really really will not affect your IELTS score, right?",
+      "zh": "每个人都纠结于根本不会影响雅思分数的细枝末节，对吧？",
+      "start": 3037.84,
+      "end": 3046.4
+    },
+    {
+      "speaker": "",
+      "en": "So, I mean, Nick, we've done a couple of episodes on, you know, IELTS truth or myth, really.",
+      "zh": "尼克，我们做过几期关于雅思真相还是误区的节目。",
+      "start": 3046.48,
+      "end": 3053.73
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 3053.91,
+      "end": 3054.04
+    },
+    {
+      "speaker": "",
+      "en": "But these are, you know, I'll get students who are like, oh, I'm stuck at a 6.5.",
+      "zh": "我会遇到学生说：噢，我卡在 6.5 分了。",
+      "start": 3054.05,
+      "end": 3057.18
+    },
+    {
+      "speaker": "",
+      "en": "You know, do I need to put an example in every body paragraph of my essay?",
+      "zh": "我需要在作文每个主体段都举例吗？",
+      "start": 3058.0,
+      "end": 3062.13
+    },
+    {
+      "speaker": "",
+      "en": "Do students need a separate paragraph to discuss the opposite view in an agree/disagree essay?",
+      "zh": "在同意/不同意作文中，学生需要单独一段讨论反方观点吗？",
+      "start": 3062.85,
+      "end": 3066.97
+    },
+    {
+      "speaker": "",
+      "en": "Do students need to put an example?",
+      "zh": "学生需要举例吗？",
+      "start": 3067.37,
+      "end": 3068.72
+    },
+    {
+      "speaker": "",
+      "en": "I've put that in twice.",
+      "zh": "我把这个问题列了两次。",
+      "start": 3068.78,
+      "end": 3070.18
+    },
+    {
+      "speaker": "",
+      "en": "Should students include the specific arguments in the introduction?",
+      "zh": "学生应该在引言中包含具体论点吗？",
+      "start": 3070.54,
+      "end": 3073.77
+    },
+    {
+      "speaker": "",
+      "en": "How many sentences should students use in Speaking Part 1?",
+      "zh": "学生在口语 Part 1 应该说几句？",
+      "start": 3073.77,
+      "end": 3076.81
+    },
+    {
+      "speaker": "",
+      "en": "Can you see how, once you start to understand the CEFR—",
+      "zh": "你明白了吗？一旦你开始理解 CEFR——",
+      "start": 3078.1,
+      "end": 3080.95
+    },
+    {
+      "speaker": "",
+      "en": "None of that is relevant at all. It all just seems faintly ridiculous, right?",
+      "zh": "那些根本无关。这一切显得有点荒谬，对吧？",
+      "start": 3081.35,
+      "end": 3087.11
+    },
+    {
+      "speaker": "",
+      "en": "Because these types of questions, when a student comes to me—and again, I am not blaming the students—",
+      "zh": "当学生带着这类问题来找我时——我再次强调，我不是在责怪学生——",
+      "start": 3087.14,
+      "end": 3091.77
+    },
+    {
+      "speaker": "",
+      "en": "This is the way everything works in the IELTS world.",
+      "zh": "这就是雅思世界运作的方式。",
+      "start": 3091.81,
+      "end": 3095.66
+    },
+    {
+      "speaker": "",
+      "en": "You can become obsessed with a small detail which is going to make no difference at all to your score.",
+      "zh": "你会纠结于某个细枝末节，而它对你的分数毫无影响。",
+      "start": 3096.2,
+      "end": 3102.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, right, we tend to get most of these questions for writing.",
+      "zh": "对，我们收到的大多是写作问题。",
+      "start": 3103.35,
+      "end": 3106.25
+    },
+    {
+      "speaker": "",
+      "en": "I'm always really clear, whenever we teach or talk about writing, to say I have a way that I teach writing.",
+      "zh": "每当我们教写作或谈写作，我总会明确说：我有一套教写作的方法。",
+      "start": 3107.21,
+      "end": 3113.2
+    },
+    {
+      "speaker": "",
+      "en": "I teach it in this way because it's the way I believe is the clearest and easiest for students to understand, and it gives me the most confidence that I can take money from a student and guarantee that I'm giving them advice that is accurate.",
+      "zh": "我这样教，是因为我相信这是最清晰、最易于学生理解的方法，也让我最有信心在收学生钱时保证我给的建议准确。",
+      "start": 3113.24,
+      "end": 3128.09
+    },
+    {
+      "speaker": "",
+      "en": "Is it the only way that you have to write?",
+      "zh": "这是你唯一必须用的写作方式吗？",
+      "start": 3129.14,
+      "end": 3132.07
+    },
+    {
+      "speaker": "",
+      "en": "No, there are many, many different ways.",
+      "zh": "不，有很多很多种不同的方法。",
+      "start": 3132.07,
+      "end": 3134.51
+    },
+    {
+      "speaker": "",
+      "en": "You know, we did the episode last week talking about Cambridge General Training—",
+      "zh": "我们上周那期聊的是剑桥 G 类——",
+      "start": 3134.55,
+      "end": 3140.13
+    },
+    {
+      "speaker": "",
+      "en": "18.",
+      "zh": "18。",
+      "start": 3140.29,
+      "end": 3140.61
+    },
+    {
+      "speaker": "",
+      "en": "Book 18 questions.",
+      "zh": "《剑桥雅思 18》的题目。",
+      "start": 3140.85,
+      "end": 3141.91
+    },
+    {
+      "speaker": "",
+      "en": "There were different ways, different answers, different ways of organising.",
+      "zh": "有不同的方法、不同的答案、不同的组织方式。",
+      "start": 3142.25,
+      "end": 3145.16
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't matter, as long as you can do the things we're asking you to do.",
+      "zh": "没关系，只要你能做我们要求你做的事。",
+      "start": 3145.84,
+      "end": 3151.76
+    },
+    {
+      "speaker": "",
+      "en": "So you can organise your text, you can develop an argument, you can sufficiently introduce it—do you know what I mean?",
+      "zh": "你能组织文本、展开论点、充分引出它——你明白我的意思吗？",
+      "start": 3151.84,
+      "end": 3159.41
+    },
+    {
+      "speaker": "",
+      "en": "And conclude, you can give a clear opinion.",
+      "zh": "还能结尾、给出清晰观点。",
+      "start": 3159.47,
+      "end": 3161.73
+    },
+    {
+      "speaker": "",
+      "en": "As long as you can do those things, none of this matters.",
+      "zh": "只要你能做这些，那些都不重要。",
+      "start": 3161.77,
+      "end": 3165.0
+    },
+    {
+      "speaker": "",
+      "en": "Can you put an example in every paragraph?",
+      "zh": "你可以在每段举例吗？",
+      "start": 3165.42,
+      "end": 3167.18
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 3167.5,
+      "end": 3167.76
+    },
+    {
+      "speaker": "",
+      "en": "Do you have to?",
+      "zh": "非得这样吗？",
+      "start": 3168.1,
+      "end": 3168.66
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 3168.7,
+      "end": 3170.41
+    },
+    {
+      "speaker": "",
+      "en": "Do you need a separate paragraph to discuss the opposite view?",
+      "zh": "你需要单独一段讨论反方观点吗？",
+      "start": 3170.41,
+      "end": 3173.87
+    },
+    {
+      "speaker": "",
+      "en": "Maybe you could.",
+      "zh": "或许你可以。",
+      "start": 3174.35,
+      "end": 3175.13
+    },
+    {
+      "speaker": "",
+      "en": "I don't think that's a good idea because most of the time that makes students' opinion confused.",
+      "zh": "我觉得那不是好主意，因为大多数时候那会让学生的观点变得混乱。",
+      "start": 3175.51,
+      "end": 3180.46
+    },
+    {
+      "speaker": "",
+      "en": "Could you?",
+      "zh": "可以吗？",
+      "start": 3181.54,
+      "end": 3181.96
+    },
+    {
+      "speaker": "",
+      "en": "Possibly.",
+      "zh": "有可能。",
+      "start": 3182.04,
+      "end": 3183.09
+    },
+    {
+      "speaker": "",
+      "en": "Like, nothing is illegal, but—",
+      "zh": "没什么被禁止，但是——",
+      "start": 3183.11,
+      "end": 3187.55
+    },
+    {
+      "speaker": "",
+      "en": "You know, there are definite things.",
+      "zh": "有些事情是确定的。",
+      "start": 3188.56,
+      "end": 3190.61
+    },
+    {
+      "speaker": "",
+      "en": "So I would say that what you can do is more important than how you do it.",
+      "zh": "我会说，你能做什么比你如何做更重要。",
+      "start": 3191.21,
+      "end": 3198.36
+    },
+    {
+      "speaker": "",
+      "en": "I think that's the way that I would sum that up.",
+      "zh": "我想我会这样总结。",
+      "start": 3198.38,
+      "end": 3200.56
+    },
+    {
+      "speaker": "",
+      "en": "Also for IELTS and this is the thing that we haven't discussed is that students forget it is an exam that tests English for academic purposes.",
+      "zh": "关于雅思，还有一点我们没讨论：学生忘记这是考学术英语的考试。",
+      "start": 3200.58,
+      "end": 3208.7
+    },
+    {
+      "speaker": "",
+      "en": "So there are also things that we expect to see because they are academic conventions.",
+      "zh": "所以有些东西我们预期会看到，因为它们是学术惯例。",
+      "start": 3208.7,
+      "end": 3214.09
+    },
+    {
+      "speaker": "",
+      "en": "Things like topic sentences.",
+      "zh": "比如主题句。",
+      "start": 3214.47,
+      "end": 3215.91
+    },
+    {
+      "speaker": "",
+      "en": "You know, clear structure of certain types of essays, because those are how they are traditionally written.",
+      "zh": "某些类型作文的清晰结构，因为它们传统上就是那样写的。",
+      "start": 3216.55,
+      "end": 3222.11
+    },
+    {
+      "speaker": "",
+      "en": "So that's another thing students—",
+      "zh": "这是学生——",
+      "start": 3222.17,
+      "end": 3224.06
+    },
+    {
+      "speaker": "",
+      "en": "Focus too little on, really.",
+      "zh": "真正关注得太少的另一件事。",
+      "start": 3224.06,
+      "end": 3225.75
+    },
+    {
+      "speaker": "",
+      "en": "So, rather than focus on these small details, focus on the can-dos and improving your academic skills.",
+      "zh": "与其纠结细枝末节，不如关注 can-do 和提升学术技能。",
+      "start": 3226.14,
+      "end": 3233.69
+    },
+    {
+      "speaker": "",
+      "en": "The last problem we've got is because students don't realise that the exam is based on the CEFR and these can-do descriptors, everybody wants a hack, don't they? Yeah, everyone wants a fast way, a cheat, to get a score. Now you're laughing—what are you laughing at on the screen? Can you describe it for our listeners? It's one of my favourite memes that you've got up there. I've seen that one before.",
+      "zh": "我们最后一个问题是，学生没意识到考试基于 CEFR 和这些 can-do 描述语。每个人都想找捷径，不是吗？对，大家都想找快速通关的作弊方法。你在笑——你在笑屏幕上什么？能为听众描述一下吗？那是你放的表情包里我最喜欢的一个，我以前见过。",
+      "start": 3234.15,
+      "end": 3257.44
+    },
+    {
+      "speaker": "",
+      "en": "It's a very beautiful drawing of the back of a horse, and the front of the horse looks like it was drawn by a three or four year old child.",
+      "zh": "这幅画里马的后半部分画得非常漂亮，前半部分看起来像三四岁小孩画的。",
+      "start": 3257.46,
+      "end": 3266.9
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "确实如此。",
+      "start": 3267.45,
+      "end": 3268.07
+    },
+    {
+      "speaker": "",
+      "en": "So everybody wants a hack, particularly for writing, right?",
+      "zh": "所以大家都想要捷径，尤其在写作上，对吧？",
+      "start": 3268.52,
+      "end": 3272.15
+    },
+    {
+      "speaker": "",
+      "en": "Everyone's like, they want a hack.",
+      "zh": "大家都想找捷径。",
+      "start": 3272.27,
+      "end": 3274.02
+    },
+    {
+      "speaker": "",
+      "en": "But, you know, there is no can-do descriptor for 'can—'",
+      "zh": "但没有一条 can-do 描述语是“能——”",
+      "start": 3274.7,
+      "end": 3278.46
+    },
+    {
+      "speaker": "",
+      "en": "I use the very, very superficial structure of an essay to write a terrible essay, right?",
+      "zh": "用非常非常肤浅的作文结构写一篇糟糕的作文，对吧？",
+      "start": 3278.47,
+      "end": 3284.3
+    },
+    {
+      "speaker": "",
+      "en": "That is not a can-do.",
+      "zh": "那不是一项 can-do 能力。",
+      "start": 3284.34,
+      "end": 3285.43
+    },
+    {
+      "speaker": "",
+      "en": "I get so many emails from people, can you help me move from a 6.5 to a 7 in writing?",
+      "zh": "我收到很多邮件：你能帮我把写作从 6.5 分升到 7 分吗？",
+      "start": 3286.03,
+      "end": 3290.76
+    },
+    {
+      "speaker": "",
+      "en": "I say, sure, do you have an exam date this Saturday?",
+      "zh": "我说：当然，你这周六有考试吗？",
+      "start": 3291.5,
+      "end": 3294.84
+    },
+    {
+      "speaker": "",
+      "en": "These can-do descriptors show that you need to develop quite a lot of skills to move up the CEFR levels.",
+      "zh": "这些 can-do 描述语表明，要升 CEFR 级别，你需要培养很多技能。",
+      "start": 3295.57,
+      "end": 3303.36
+    },
+    {
+      "speaker": "",
+      "en": "You do.",
+      "zh": "你确实如此。",
+      "start": 3303.38,
+      "end": 3303.52
+    },
+    {
+      "speaker": "",
+      "en": "You cannot do that in a week.",
+      "zh": "你不可能在一周内做到。",
+      "start": 3303.54,
+      "end": 3305.08
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 3306.18,
+      "end": 3306.28
+    },
+    {
+      "speaker": "",
+      "en": "Or a couple of weeks.",
+      "zh": "或者几周内。",
+      "start": 3306.26,
+      "end": 3307.0
+    },
+    {
+      "speaker": "",
+      "en": "It is a long-term committed effort, essentially, right?",
+      "zh": "这本质上是长期投入的努力，对吧？",
+      "start": 3307.36,
+      "end": 3311.13
+    },
+    {
+      "speaker": "",
+      "en": "So you can't hack the CEFR.",
+      "zh": "所以你没法在 CEFR 上投机取巧。",
+      "start": 3311.47,
+      "end": 3314.07
+    },
+    {
+      "speaker": "",
+      "en": "You can't hack these things.",
+      "zh": "这些东西绕不过去。",
+      "start": 3314.09,
+      "end": 3315.35
+    },
+    {
+      "speaker": "",
+      "en": "We can help you or speed up the process that you move through the stages, but you still have to be able to do the things that the exam tests.",
+      "zh": "我们可以帮你、加快你通过各阶段的进程，但你仍必须能做考试考查的事。",
+      "start": 3315.77,
+      "end": 3326.08
+    },
+    {
+      "speaker": "",
+      "en": "And if you can't, there's no way of pretending that you can.",
+      "zh": "如果你做不到，就没法假装能做到。",
+      "start": 3327.04,
+      "end": 3332.39
+    },
+    {
+      "speaker": "",
+      "en": "So all of that, Nick—I love this last one—is basically—",
+      "zh": "所以这一切，尼克——我特别喜欢最后这个——基本上是——",
+      "start": 3332.41,
+      "end": 3336.23
+    },
+    {
+      "speaker": "",
+      "en": "I've got a little image on the screen.",
+      "zh": "我屏幕上有一张小图。",
+      "start": 3336.23,
+      "end": 3337.7
+    },
+    {
+      "speaker": "",
+      "en": "There is one little fish swimming to the left.",
+      "zh": "有一条小鱼向左游。",
+      "start": 3337.72,
+      "end": 3339.74
+    },
+    {
+      "speaker": "",
+      "en": "That is me, who is trying to swim and teach through language teaching.",
+      "zh": "那是我，试图坚持语言教学方向、这样教下去。",
+      "start": 3339.86,
+      "end": 3345.39
+    },
+    {
+      "speaker": "",
+      "en": "So thinking about the language that we teach and the skills that we teach, and the CEFR, and then everybody else in the IELTS world—",
+      "zh": "想着我们教的语言和技能、CEFR，然后雅思界的其他所有人——",
+      "start": 3345.41,
+      "end": 3352.53
+    },
+    {
+      "speaker": "",
+      "en": "Apart from you, Nick—I should have put you as a little companion swimming with me—everybody else is swimming towards IELTS tips, tricks and hacks.",
+      "zh": "除了你，尼克——我真该把你画成和我一起游的小伙伴——其他所有人都在游向雅思技巧、窍门和捷径。",
+      "start": 3352.63,
+      "end": 3360.1
+    },
+    {
+      "speaker": "",
+      "en": "And the problem is is that, as we've just seen, you can't do that.",
+      "zh": "问题是，正如我们刚看到的，你做不到那样。",
+      "start": 3360.12,
+      "end": 3365.17
+    },
+    {
+      "speaker": "",
+      "en": "No, it doesn't work, unfortunately.",
+      "zh": "不，很遗憾，这行不通。",
+      "start": 3365.77,
+      "end": 3367.17
+    },
+    {
+      "speaker": "",
+      "en": "If we could, you and I would be millionaires and we wouldn't just be having two weeks off at Christmas.",
+      "zh": "如果能做到，你我早就成百万富翁了，圣诞节也不会只休两周。",
+      "start": 3367.21,
+      "end": 3372.06
+    },
+    {
+      "speaker": "",
+      "en": "At Christmas we'd be on a Caribbean island somewhere.",
+      "zh": "圣诞节我们会在加勒比海某个岛上。",
+      "start": 3372.08,
+      "end": 3374.97
+    },
+    {
+      "speaker": "",
+      "en": "So I hope after today there are a few more fish, Nick, swimming in our direction.",
+      "zh": "所以我希望今天之后，尼克，有更多“鱼”游向我们这边。",
+      "start": 3375.47,
+      "end": 3380.88
+    },
+    {
+      "speaker": "",
+      "en": "OK, do you think what I'm saying is kind of true?",
+      "zh": "好，你觉得我说的有一定道理吗？",
+      "start": 3380.92,
+      "end": 3384.48
+    },
+    {
+      "speaker": "",
+      "en": "I do.",
+      "zh": "我觉得是。",
+      "start": 3384.84,
+      "end": 3385.2
+    },
+    {
+      "speaker": "",
+      "en": "I agree completely.",
+      "zh": "我完全同意。",
+      "start": 3385.24,
+      "end": 3386.14
+    },
+    {
+      "speaker": "",
+      "en": "And I have noticed that a lot of people who are preparing for IELTS—",
+      "zh": "我注意到很多备考雅思的人——",
+      "start": 3386.78,
+      "end": 3392.13
+    },
+    {
+      "speaker": "",
+      "en": "They are just learning the tips and tricks.",
+      "zh": "他们只是在学习一些技巧和窍门。",
+      "start": 3392.79,
+      "end": 3394.87
+    },
+    {
+      "speaker": "",
+      "en": "I've had students who have just tried to use as much idiomatic language as possible.",
+      "zh": "我教过的学生里，有些人刻意想用尽可能多的习语性语言。",
+      "start": 3395.05,
+      "end": 3401.44
+    },
+    {
+      "speaker": "",
+      "en": "Well, no, that's not true.",
+      "zh": "嗯，不对，事实并非如此。",
+      "start": 3401.54,
+      "end": 3402.49
+    },
+    {
+      "speaker": "",
+      "en": "It's not idiomatic language.",
+      "zh": "那不是习语性语言。",
+      "start": 3402.53,
+      "end": 3403.59
+    },
+    {
+      "speaker": "",
+      "en": "It's idioms.",
+      "zh": "那是习语。",
+      "start": 3403.67,
+      "end": 3404.97
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 3405.3,
+      "end": 3405.75
+    },
+    {
+      "speaker": "",
+      "en": "And they sound completely inappropriate, or, you know, they'll use things like 'therefore' in Part 1 of speaking.",
+      "zh": "它们听起来完全不恰当，或者他们会在口语 Part 1 用 therefore 这类词。",
+      "start": 3406.57,
+      "end": 3413.83
+    },
+    {
+      "speaker": "",
+      "en": "I live in a big flat.",
+      "zh": "我住在一套大公寓里。",
+      "start": 3413.99,
+      "end": 3414.93
+    },
+    {
+      "speaker": "",
+      "en": "It has two rooms and it's big enough for me.",
+      "zh": "它有两间房，对我来说足够大了。",
+      "start": 3414.95,
+      "end": 3417.52
+    },
+    {
+      "speaker": "",
+      "en": "Therefore, I really like it.",
+      "zh": "所以我真的很喜欢它。",
+      "start": 3417.58,
+      "end": 3419.59
+    },
+    {
+      "speaker": "",
+      "en": "Because the teacher told them, discourse markers—you need to use these kinds of words.",
+      "zh": "因为老师告诉他们：话语标记语——你们需要用这类词。",
+      "start": 3419.59,
+      "end": 3424.47
+    },
+    {
+      "speaker": "",
+      "en": "But that shows no sociolinguistic competence, does it?",
+      "zh": "但那显示不出社会语言能力，不是吗？",
+      "start": 3425.43,
+      "end": 3428.4
+    },
+    {
+      "speaker": "",
+      "en": "Because that's not how we speak in those situations, right?",
+      "zh": "因为在那种情境下我们不是那样说话的，对吧？",
+      "start": 3428.54,
+      "end": 3432.09
+    },
+    {
+      "speaker": "",
+      "en": "And it's the same for anything like...",
+      "zh": "其他类似事情也一样……",
+      "start": 3432.11,
+      "end": 3434.2
+    },
+    {
+      "speaker": "",
+      "en": "There is no, like I say, one organisation of an essay.",
+      "zh": "就像我说的，作文没有唯一的结构。",
+      "start": 3434.2,
+      "end": 3437.96
+    },
+    {
+      "speaker": "",
+      "en": "Your job in the exam is to show that you're able to organize your ideas.",
+      "zh": "你在考试中的任务是展示你能组织观点。",
+      "start": 3438.22,
+      "end": 3441.77
+    },
+    {
+      "speaker": "",
+      "en": "Now, there are conventions that you can use to do that.",
+      "zh": "现在，有一些惯例你可以用。",
+      "start": 3441.91,
+      "end": 3444.28
+    },
+    {
+      "speaker": "",
+      "en": "But if you're using the same paragraph structure for every single essay that you write—you know, those people who say topic sentence, example, explanation, result—that doesn't work, because that's not showing that you can be flexible in the way that you write your paragraphs.",
+      "zh": "但如果你每篇作文都用同样的段落结构——就是主题句、例子、解释、结果那套——那行不通，因为那显示不出你写段落的灵活性。",
+      "start": 3444.64,
+      "end": 3463.69
+    },
+    {
+      "speaker": "",
+      "en": "Not every essay or every paragraph can be written using that structure.",
+      "zh": "并非每篇作文或每段都能用那种结构写。",
+      "start": 3463.75,
+      "end": 3467.64
+    },
+    {
+      "speaker": "",
+      "en": "So that is my little lecture there, I guess, on the CEFR.",
+      "zh": "嗯，关于 CEFR，我的小讲座大概就是这些。",
+      "start": 3468.64,
+      "end": 3475.37
+    },
+    {
+      "speaker": "",
+      "en": "What I want to say, Nick, is that our lessons, although they definitely look towards the exam and are definitely focused on exam tips and preparation, the basis of all of the lessons—and that's the video lessons, but also the live lessons that Nick teaches, that I sometimes teach as well—they're basically based on language and skills teaching.",
+      "zh": "尼克，我想说的是，虽然我们的课程确实面向考试、侧重考试技巧和备考，但所有课程的基础——视频课，以及尼克教的、有时我也教的直播课——基本上都是语言和技能教学。",
+      "start": 3475.43,
+      "end": 3497.48
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm. Right, we're not just practising things again and again, we are teaching you the skills so that you are able to do more and move up those can-do descriptors. So there we go, Nick.",
+      "zh": "嗯哼。对，我们不只是让你一遍又一遍练习，我们在教你技能，让你能做更多、升到更高的 can-do 描述语。好了，尼克。",
+      "start": 3497.88,
+      "end": 3510.1
+    },
+    {
+      "speaker": "",
+      "en": "If I'm going to do a little bit of review:",
+      "zh": "我来简单回顾一下：",
+      "start": 3510.12,
+      "end": 3511.54
+    },
+    {
+      "speaker": "",
+      "en": "Testing is part of a triangle with teaching and language.",
+      "zh": "测试与教学、语言构成三角关系。",
+      "start": 3511.84,
+      "end": 3517.45
+    },
+    {
+      "speaker": "",
+      "en": "Language is the one that is often forgotten.",
+      "zh": "语言往往是最容易被遗忘的那个。",
+      "start": 3518.94,
+      "end": 3521.26
+    },
+    {
+      "speaker": "",
+      "en": "And I feel that if students just spent an afternoon with the CEFR and got to understand the types of things we're looking for them to be able to do in the exam, they would be able to focus their learning in the right direction.",
+      "zh": "我觉得如果学生花一个下午看看 CEFR，弄清我们在考试中希望他们能做什么，他们就能把学习聚焦到正确方向。",
+      "start": 3522.4,
+      "end": 3533.92
+    },
+    {
+      "speaker": "",
+      "en": "And as I said before, IELTS is based on the CEFR.",
+      "zh": "正如我之前说的，雅思基于 CEFR。",
+      "start": 3534.88,
+      "end": 3537.43
+    },
+    {
+      "speaker": "",
+      "en": "So, rather than just thinking, IELTS task, IELTS task, IELTS task, I'm going to practise reading, I'm going to practise listening—",
+      "zh": "与其满脑子想“雅思任务、雅思任务、雅思任务，我要练阅读、我要练听力”——",
+      "start": 3537.51,
+      "end": 3544.62
+    },
+    {
+      "speaker": "",
+      "en": "Think about what type of reading are you going to practise?",
+      "zh": "想想你要练什么类型的阅读？",
+      "start": 3545.06,
+      "end": 3547.21
+    },
+    {
+      "speaker": "",
+      "en": "What type of listening?",
+      "zh": "什么类型的听力？",
+      "start": 3547.23,
+      "end": 3548.23
+    },
+    {
+      "speaker": "",
+      "en": "What is the can-do that you can't do? That can help you then improve, move up.",
+      "zh": "你还做不到的 can-do 是什么？弄清它能帮你进步、升级。",
+      "start": 3548.29,
+      "end": 3553.36
+    },
+    {
+      "speaker": "",
+      "en": "So there we go, Nick, that is my little lecture there on the CEFR.",
+      "zh": "好了尼克，这就是我关于 CEFR 的小讲座。",
+      "start": 3554.58,
+      "end": 3560.78
+    },
+    {
+      "speaker": "",
+      "en": "Lovely stuff. Was there some new stuff in there for you, actually?",
+      "zh": "太好了。里面其实有些对你来说是新内容吧？",
+      "start": 3560.86,
+      "end": 3563.67
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, very informative. Good.",
+      "zh": "对，信息量很大。很好。",
+      "start": 3563.71,
+      "end": 3566.96
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, very, very good.",
+      "zh": "是的，非常好，真的非常好。",
+      "start": 3567.22,
+      "end": 3568.57
+    },
+    {
+      "speaker": "",
+      "en": "Well, I will send you for Christmas a book, a copy of the European framework.",
+      "zh": "圣诞节我会送你一本书，一本《欧洲语言共同参考框架》。",
+      "start": 3568.59,
+      "end": 3573.83
+    },
+    {
+      "speaker": "",
+      "en": "Thank you very much.",
+      "zh": "非常感谢。",
+      "start": 3573.85,
+      "end": 3574.88
+    },
+    {
+      "speaker": "",
+      "en": "And you can have a cup of cocoa and a mince pie and you can have a read of it.",
+      "zh": "你可以喝杯可可、吃块百果馅饼，然后读读它。",
+      "start": 3575.26,
+      "end": 3579.44
+    },
+    {
+      "speaker": "",
+      "en": "But yeah, thank you, mate.",
+      "zh": "不过还是谢谢你，伙计。",
+      "start": 3579.48,
+      "end": 3581.67
+    },
+    {
+      "speaker": "",
+      "en": "I could feel that you were kind of interested. It was interesting.",
+      "zh": "我能感觉到你挺感兴趣的。很有意思。",
+      "start": 3581.71,
+      "end": 3583.95
+    },
+    {
+      "speaker": "",
+      "en": "It was.",
+      "zh": "确实如此。",
+      "start": 3584.31,
+      "end": 3584.63
+    },
+    {
+      "speaker": "",
+      "en": "That is good.",
+      "zh": "那很好。",
+      "start": 3584.65,
+      "end": 3585.09
+    },
+    {
+      "speaker": "",
+      "en": "Very good stuff.",
+      "zh": "非常好。",
+      "start": 3585.11,
+      "end": 3585.59
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 3585.61,
+      "end": 3586.16
+    },
+    {
+      "speaker": "",
+      "en": "So that is it for us for this week.",
+      "zh": "这就是我们本周的全部内容。",
+      "start": 3586.16,
+      "end": 3588.3
+    },
+    {
+      "speaker": "",
+      "en": "We probably won't be back with another episode now until the new year.",
+      "zh": "我们大概要到新年后才会回来做下一期。",
+      "start": 3588.9,
+      "end": 3592.05
+    },
+    {
+      "speaker": "",
+      "en": "But in the new year, we will be back.",
+      "zh": "但新的一年，我们会回归。",
+      "start": 3592.23,
+      "end": 3593.59
+    },
+    {
+      "speaker": "",
+      "en": "I think we will do a reading or a listening from Cambridge 18 before we start looking at the joys of Cambridge 19 and their essay topics, reading topics and report topics.",
+      "zh": "我想在开始看《剑桥雅思 19》有趣的作文、阅读和报告题目之前，先做一篇《剑桥雅思 18》的阅读或听力。",
+      "start": 3593.67,
+      "end": 3610.52
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, have an incredible Christmas and a wonderful new year.",
+      "zh": "尼克，祝你圣诞快乐、新年万事如意。",
+      "start": 3610.54,
+      "end": 3612.87
+    },
+    {
+      "speaker": "",
+      "en": "You too.",
+      "zh": "你也是。",
+      "start": 3612.97,
+      "end": 3613.37
+    },
+    {
+      "speaker": "",
+      "en": "Same for everybody at home and we will see you next time.",
+      "zh": "也祝家里所有人同样快乐，我们下次见。",
+      "start": 3614.03,
+      "end": 3616.5
+    },
+    {
+      "speaker": "",
+      "en": "Bye-bye.",
+      "zh": "再见。",
+      "start": 3616.92,
+      "end": 3617.68
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 3617.7,
+      "end": 3618.0
+    },
+    {
+      "speaker": "",
+      "en": "My IELTS Classroom podcast is a production of My IELTS Classroom Limited.",
+      "zh": "My IELTS Classroom 播客由 My IELTS Classroom Limited 制作。",
+      "start": 3622.64,
+      "end": 3627.39
+    },
+    {
+      "speaker": "",
+      "en": "Nick and I do not represent IELTS, and everything you heard in this episode is our own personal opinion.",
+      "zh": "尼克和我不代表雅思官方，本期你听到的一切都是我们个人观点。",
+      "start": 3628.27,
+      "end": 3636.01
+    },
+    {
+      "speaker": "",
+      "en": "Have a great week, study hard and remember, this is My IELTS Classroom.",
+      "zh": "祝你度过愉快的一周，努力学习，记住，这里是 My IELTS Classroom。",
+      "start": 3671.34,
+      "end": 3677.39
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢您的聆听。",
+      "start": 3678.03,
+      "end": 3678.73
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you next week.",
+      "zh": "下周见。",
+      "start": 3679.23,
+      "end": 3680.34
+    }
+  ]
+}

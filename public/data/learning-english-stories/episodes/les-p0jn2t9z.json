@@ -1,0 +1,321 @@
+{
+  "id": "les-p0jn2t9z",
+  "pid": "p0jn2t9z",
+  "title": "Classic Stories: Pride and Prejudice",
+  "date": "2024-09-06",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0jn2t0p.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0jn2t9z",
+  "vocab": [
+    {
+      "term": "unspoken",
+      "definition": "felt but not said in words",
+      "zh": "未说出口的"
+    },
+    {
+      "term": "wealthy",
+      "definition": "having a lot of money; rich",
+      "zh": "富有的"
+    },
+    {
+      "term": "proud",
+      "definition": "thinking you are better than others",
+      "zh": "骄傲的"
+    },
+    {
+      "term": "contempt",
+      "definition": "a feeling that someone is worthless or beneath you",
+      "zh": "轻蔑"
+    },
+    {
+      "term": "rumour",
+      "definition": "a story people tell that may not be true",
+      "zh": "谣言"
+    },
+    {
+      "term": "steer clear of",
+      "definition": "to avoid someone or something",
+      "zh": "避开"
+    },
+    {
+      "term": "stubbornness",
+      "definition": "refusing to change your mind",
+      "zh": "固执"
+    },
+    {
+      "term": "propose",
+      "definition": "to ask someone to marry you",
+      "zh": "求婚"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello and welcome to this podcast from the BBC World Service.",
+      "zh": "大家好，欢迎收听 BBC 世界服务播客。",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Hello, I'm Mariam. Today I've got a story about unspoken love, romance and missed opportunities.",
+      "zh": "大家好，我是玛丽亚姆。今天我有一个关于未说出口的爱、浪漫和错失机会的故事。",
+      "start": 21.0,
+      "end": 30.0
+    },
+    {
+      "speaker": "",
+      "en": "It's about a young girl called Elizabeth whose mother is looking for a good man to marry her.",
+      "zh": "它讲的是一个名叫伊丽莎白的年轻女孩，她的母亲正在为她寻找一个好男人嫁给她。",
+      "start": 32.0,
+      "end": 38.0
+    },
+    {
+      "speaker": "",
+      "en": "Elizabeth would love to meet the man of her dreams too and thinks she has when she attends a very smart party.",
+      "zh": "伊丽莎白也想遇见她梦中的男人，当她参加一个非常豪华的派对时，她认为她遇到了。",
+      "start": 39.0,
+      "end": 46.0
+    },
+    {
+      "speaker": "",
+      "en": "He's called Fitzwilliam Darcy, a wealthy man who has the looks.",
+      "zh": "他名叫菲茨威廉·达西，一个富有且英俊的男人。",
+      "start": 48.0,
+      "end": 53.0
+    },
+    {
+      "speaker": "",
+      "en": "Rather handsome, shiny thick black hair, dark brown eyes, smartly dressed, very tall.",
+      "zh": "相当英俊，有光泽的浓密黑发，深棕色眼睛，穿着讲究，非常高。",
+      "start": 54.0,
+      "end": 61.0
+    },
+    {
+      "speaker": "",
+      "en": "Not only that, he has the look of someone who's very important.",
+      "zh": "不仅如此，他看起来像一个非常重要的人。",
+      "start": 62.0,
+      "end": 67.0
+    },
+    {
+      "speaker": "",
+      "en": "Oh, and did I mention he's single?",
+      "zh": "哦，我提到他是单身了吗？",
+      "start": 68.0,
+      "end": 71.0
+    },
+    {
+      "speaker": "",
+      "en": "But there's a problem.",
+      "zh": "但有一个问题。",
+      "start": 72.0,
+      "end": 73.0
+    },
+    {
+      "speaker": "",
+      "en": "Mr. Darcy is very proud and isn't big on talking and being a wealthy and important man, he looks on someone from a lower status in society such as Elizabeth's family with contempt.",
+      "zh": "达西先生非常骄傲，不太爱说话，作为一个富有重要的人，他轻蔑地看待社会地位较低的人，比如伊丽莎白的家人。",
+      "start": 74.0,
+      "end": 88.0
+    },
+    {
+      "speaker": "",
+      "en": "Oh, but there's something about Elizabeth that interests him.",
+      "zh": "哦，但伊丽莎白身上有什么东西让他感兴趣。",
+      "start": 90.0,
+      "end": 94.0
+    },
+    {
+      "speaker": "",
+      "en": "However, she hears about some bad things he's done and it looks like he's someone best to avoid, so she decides to steer clear of him.",
+      "zh": "然而，她听到了一些他做过的坏事，看起来他是最好避开的人，所以她决定避开他。",
+      "start": 103.0,
+      "end": 114.0
+    },
+    {
+      "speaker": "",
+      "en": "Then she gets some more bad news.",
+      "zh": "然后她得到了更多坏消息。",
+      "start": 115.0,
+      "end": 117.0
+    },
+    {
+      "speaker": "",
+      "en": "One of Mr. Darcy's friends, who at one stage had been looking to marry her sister, Jane, moves away.",
+      "zh": "达西先生的一位朋友，曾经想娶她的姐姐简，搬走了。",
+      "start": 118.0,
+      "end": 125.0
+    },
+    {
+      "speaker": "",
+      "en": "Elizabeth is angry and annoyed for her sister and decides to travel to see him and his family to discover the real reason for his sudden departure and change of mind.",
+      "zh": "伊丽莎白为姐姐感到愤怒和恼火，决定去看他和他的家人，发现他突然离开和改变主意的真正原因。",
+      "start": 127.0,
+      "end": 138.0
+    },
+    {
+      "speaker": "",
+      "en": "By chance, she bumps into Mr",
+      "zh": "偶然间，她撞见了……先生",
+      "start": 140.0,
+      "end": 143.0
+    },
+    {
+      "speaker": "",
+      "en": "Darcy again. And it looks as if he still has the hots for Elizabeth, because he asks her to marry him.",
+      "zh": "达西再次。看起来他仍然对伊丽莎白有好感，因为他向她求婚。",
+      "start": 143.0,
+      "end": 150.0
+    },
+    {
+      "speaker": "",
+      "en": "Ah, how romantic. But believing all the rumours, she thinks of him as someone not to be trusted.",
+      "zh": "啊，多么浪漫。但相信所有谣言，她认为他是不可信任的人。",
+      "start": 151.0,
+      "end": 158.0
+    },
+    {
+      "speaker": "",
+      "en": "So she politely says no and returns home.",
+      "zh": "所以她礼貌地拒绝了，回到家。",
+      "start": 159.0,
+      "end": 163.0
+    },
+    {
+      "speaker": "",
+      "en": "He's surprised by her decision and writes to her explaining why all the bad things she's heard about him are untrue.",
+      "zh": "他对她的决定感到惊讶，写信给她解释为什么她听到的关于他的所有坏事都是不真实的。",
+      "start": 164.0,
+      "end": 171.0
+    },
+    {
+      "speaker": "",
+      "en": "She looks over his letter and realises how stupid she has been to have judged him so badly.",
+      "zh": "她看了他的信，意识到她如此严厉地评判他是多么愚蠢。",
+      "start": 173.0,
+      "end": 179.0
+    },
+    {
+      "speaker": "",
+      "en": "Awkward. Some time later, on another trip with her aunt and uncle, she bumps into Mr",
+      "zh": "尴尬。过了一段时间，在另一次与姑姑姑父的旅行中，她撞见了……先生",
+      "start": 181.0,
+      "end": 189.0
+    },
+    {
+      "speaker": "",
+      "en": "Darcy again. He is very polite and charming this time.",
+      "zh": "达西再次。这次他非常礼貌迷人。",
+      "start": 190.0,
+      "end": 194.0
+    },
+    {
+      "speaker": "",
+      "en": "And he doesn't appear to look down on her.",
+      "zh": "他似乎没有看不起她。",
+      "start": 195.0,
+      "end": 197.0
+    },
+    {
+      "speaker": "",
+      "en": "She now realises she has feelings for him, but doubts he is interested in her.",
+      "zh": "她现在意识到她对他有感情，但怀疑他对她感兴趣。",
+      "start": 198.0,
+      "end": 204.0
+    },
+    {
+      "speaker": "",
+      "en": "How wrong she is. But a little later, things start to look up.",
+      "zh": "她大错特错了。但稍后，事情开始好转。",
+      "start": 205.0,
+      "end": 210.0
+    },
+    {
+      "speaker": "",
+      "en": "A rumour spreads that Elizabeth and Mr",
+      "zh": "谣言传开伊丽莎白和……先生",
+      "start": 211.0,
+      "end": 213.0
+    },
+    {
+      "speaker": "",
+      "en": "Darcy are to be engaged.",
+      "zh": "达西将订婚。",
+      "start": 214.0,
+      "end": 215.0
+    },
+    {
+      "speaker": "",
+      "en": "This causes Mr. Darcy's aunt to visit Elizabeth to order her not to marry him because she's not good enough for him.",
+      "zh": "这导致达西先生的姑姑拜访伊丽莎白，命令她不要嫁给他，因为她配不上他。",
+      "start": 216.0,
+      "end": 223.0
+    },
+    {
+      "speaker": "",
+      "en": "Elizabeth won't promise not to marry Mr",
+      "zh": "伊丽莎白不会承诺不嫁给……先生",
+      "start": 224.0,
+      "end": 227.0
+    },
+    {
+      "speaker": "",
+      "en": "Darcy. The aunt tells Mr",
+      "zh": "达西。姑姑告诉……先生",
+      "start": 228.0,
+      "end": 238.0
+    },
+    {
+      "speaker": "",
+      "en": "Darcy about Elizabeth's stubbornness.",
+      "zh": "达西关于伊丽莎白的固执。",
+      "start": 238.0,
+      "end": 240.0
+    },
+    {
+      "speaker": "",
+      "en": "Although the engagement rumour isn't true, it makes Mr",
+      "zh": "尽管订婚谣言不真实，它使……先生",
+      "start": 241.0,
+      "end": 245.0
+    },
+    {
+      "speaker": "",
+      "en": "Darcy realise that Elizabeth might still marry him, so he proposes once again, and Elizabeth, delighted by the proposal, happily accepts.",
+      "zh": "达西意识到伊丽莎白可能仍然会嫁给他，所以他再次求婚，伊丽莎白对求婚感到高兴，幸福地接受了。",
+      "start": 245.0,
+      "end": 256.0
+    },
+    {
+      "speaker": "",
+      "en": "They have a wonderful wedding and look forward to a happy life together.",
+      "zh": "他们举行了美好的婚礼，期待幸福的生活。",
+      "start": 257.0,
+      "end": 262.0
+    },
+    {
+      "speaker": "",
+      "en": "Ah, how I do love a happy ending.",
+      "zh": "啊，我多么喜欢幸福的结局。",
+      "start": 263.0,
+      "end": 266.0
+    },
+    {
+      "speaker": "",
+      "en": "So that's my story for today.",
+      "zh": "这就是我今天的故事。",
+      "start": 267.0,
+      "end": 268.0
+    },
+    {
+      "speaker": "",
+      "en": "Join me again soon.",
+      "zh": "很快再来听我讲。",
+      "start": 270.0,
+      "end": 271.0
+    }
+  ],
+  "duration": 282,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2024/09/13/4293864b-1b32-42e4-8906-2e44f2a8fff7.mp3"
+}

@@ -1,0 +1,1938 @@
+{
+  "id": "iee-bf4f4acfc06a",
+  "pid": "bf4f4acfc06a2dad9b849544a4e5a005",
+  "title": "IELTS Energy 1648: Understanding the Scoring System Part 1: How Are Exams Scored?",
+  "date": "2026-12-04",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/ALLE3313715133.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/05/0b7dfafe-2eb7-431c-9378-4a4e5ba059cf.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1135,
+  "vocab": [
+    {
+      "term": "nerve-wracking",
+      "definition": "making you feel very nervous or worried",
+      "zh": "令人紧张的"
+    },
+    {
+      "term": "behind the scenes",
+      "definition": "in private, where the public cannot see",
+      "zh": "在幕后"
+    },
+    {
+      "term": "nebulous",
+      "definition": "unclear or vague",
+      "zh": "模糊的；不明确的"
+    },
+    {
+      "term": "in isolation",
+      "definition": "separately, not connected to others",
+      "zh": "独立地；单独地"
+    },
+    {
+      "term": "bias",
+      "definition": "unfair preference for or against something",
+      "zh": "偏见"
+    },
+    {
+      "term": "valid",
+      "definition": "fair and based on sound principles",
+      "zh": "有效的；合理的"
+    },
+    {
+      "term": "flagged",
+      "definition": "marked for special attention or checking",
+      "zh": "被标记（待检查）"
+    },
+    {
+      "term": "inquiry",
+      "definition": "an official request to check or review something",
+      "zh": "查询；复核申请"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "This is the IELTS Energy Podcast, Episode 1648, Understanding the Scoring System, Part 1.",
+      "zh": "这里是《IELTS Energy》播客第1648期，《理解评分系统》第一部分。",
+      "start": 0.15,
+      "end": 6.65
+    },
+    {
+      "speaker": "",
+      "en": "How are exams scored?",
+      "zh": "考试是如何评分的？",
+      "start": 6.79,
+      "end": 8.87
+    },
+    {
+      "speaker": "",
+      "en": "Welcome to the IELTS Energy Podcast from All Ears English, downloaded more than 35 million times with examiner-trained IELTS whiz Aubrey Carter and Lindsay McMahon, the English adventurer.",
+      "zh": "欢迎收听 All Ears English 的《IELTS Energy》播客，下载量超过3500万次，由受过考官培训的雅思高手 Aubrey Carter 和“英语冒险家”Lindsay McMahon 主持。",
+      "start": 11.33,
+      "end": 27.42
+    },
+    {
+      "speaker": "",
+      "en": "What happens after you turn in your IELTS exam?",
+      "zh": "你交上雅思考试后会发生什么？",
+      "start": 49.47,
+      "end": 52.65
+    },
+    {
+      "speaker": "",
+      "en": "Today, you'll get an inside look into how examiners handle your test and how the scoring process works behind the scenes.",
+      "zh": "今天，你将深入了解考官如何处理你的考试，以及评分过程在幕后如何运作。",
+      "start": 53.01,
+      "end": 60.28
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好啦。",
+      "start": 63.94,
+      "end": 64.3
+    },
+    {
+      "speaker": "",
+      "en": "Hello, Aubrey.",
+      "zh": "你好，Aubrey。",
+      "start": 64.33,
+      "end": 65.12
+    },
+    {
+      "speaker": "",
+      "en": "How's it going today?",
+      "zh": "今天怎么样？",
+      "start": 65.14,
+      "end": 66.04
+    },
+    {
+      "speaker": "",
+      "en": "I'm great, Lindsay.",
+      "zh": "我很好，Lindsay。",
+      "start": 66.44,
+      "end": 67.24
+    },
+    {
+      "speaker": "",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 67.28,
+      "end": 67.88
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "很好。",
+      "start": 68.36,
+      "end": 68.6
+    },
+    {
+      "speaker": "",
+      "en": "I'm excited to be on IELTS Energy today, but I do have a question.",
+      "zh": "我很兴奋今天能上《IELTS Energy》，但我确实有一个问题。",
+      "start": 68.62,
+      "end": 71.92
+    },
+    {
+      "speaker": "",
+      "en": "You ready?",
+      "zh": "你准备好了吗？",
+      "start": 72.02,
+      "end": 72.4
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好啦。",
+      "start": 72.42,
+      "end": 72.86
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 72.9,
+      "end": 73.16
+    },
+    {
+      "speaker": "",
+      "en": "So what is the longest that you have ever had to wait for any kind of test result?",
+      "zh": "你曾经等待任何考试结果的最长时间是多久？",
+      "start": 73.68,
+      "end": 78.32
+    },
+    {
+      "speaker": "",
+      "en": "Oh, when I took the AP English exam in high school, it was two months.",
+      "zh": "哦，当我在高中参加 AP 英语考试时，是两个月。",
+      "start": 79.68,
+      "end": 84.78
+    },
+    {
+      "speaker": "",
+      "en": "You take the exam in May and then the results aren't out until July.",
+      "zh": "你在五月参加考试，然后结果要到七月才出来。",
+      "start": 84.82,
+      "end": 89.08
+    },
+    {
+      "speaker": "",
+      "en": "And my teacher actually called because we were on summer break.",
+      "zh": "我的老师实际上打了电话，因为我们在暑假。",
+      "start": 89.48,
+      "end": 91.91
+    },
+    {
+      "speaker": "",
+      "en": "So my teacher called me at home to tell me my score.",
+      "zh": "所以我的老师打电话到我家告诉我我的分数。",
+      "start": 91.97,
+      "end": 94.75
+    },
+    {
+      "speaker": "",
+      "en": "That was a long time to wait.",
+      "zh": "那是漫长的等待。",
+      "start": 95.33,
+      "end": 96.91
+    },
+    {
+      "speaker": "",
+      "en": "I almost had forgotten that I had taken the exam by the time I got the results.",
+      "zh": "当我拿到结果时，我几乎已经忘了我参加过考试。",
+      "start": 97.27,
+      "end": 100.39
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 101.03,
+      "end": 101.67
+    },
+    {
+      "speaker": "",
+      "en": "Was that nerve-wracking, knowing your teacher was going to call, or did it just...?",
+      "zh": "知道你的老师会打电话，你紧张吗，还是你只是……摆脱了它？",
+      "start": 101.69,
+      "end": 105.67
+    },
+    {
+      "speaker": "",
+      "en": "It was strange to get a call from a teacher on summer break.",
+      "zh": "在暑假接到老师的电话很奇怪。",
+      "start": 105.71,
+      "end": 108.52
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, for sure.",
+      "zh": "对，肯定。",
+      "start": 108.53,
+      "end": 110.16
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 110.2,
+      "end": 110.42
+    },
+    {
+      "speaker": "",
+      "en": "Well, luckily it's not quite that long for IELTS, right Aubrey?",
+      "zh": "幸运的是，雅思不用等那么久，对吧，Aubrey？",
+      "start": 110.72,
+      "end": 113.28
+    },
+    {
+      "speaker": "",
+      "en": "Exactly right.",
+      "zh": "完全正确。",
+      "start": 113.88,
+      "end": 114.84
+    },
+    {
+      "speaker": "",
+      "en": "It's one to five days for computer-delivered results, a little bit longer for the paper-based exam, 13 calendar days.",
+      "zh": "机考结果是一到五天，纸笔考试稍长一些，13个日历日。",
+      "start": 114.92,
+      "end": 121.43
+    },
+    {
+      "speaker": "",
+      "en": "That's quite a bit quicker, still probably longer than a lot of you want to have to wait, but at least it's not two months.",
+      "zh": "这快得多，虽然可能还是比你们许多人想等的时间长，但至少不是两个月。",
+      "start": 121.77,
+      "end": 127.49
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so I bet our listeners are wondering what exactly happens during that time.",
+      "zh": "对，所以我猜我们的听众想知道在那段时间里到底发生了什么。",
+      "start": 128.16,
+      "end": 132.12
+    },
+    {
+      "speaker": "",
+      "en": "Yes, exactly.",
+      "zh": "是的，没错。",
+      "start": 133.13,
+      "end": 134.21
+    },
+    {
+      "speaker": "",
+      "en": "Today we are going to share an inside look into how your exam is graded and what might cause a second examiner to need to look at it.",
+      "zh": "今天我们要分享深入了解你的考试如何评分，以及什么可能导致第二位考官需要查看它。",
+      "start": 134.27,
+      "end": 142.84
+    },
+    {
+      "speaker": "",
+      "en": "So I'm excited for you to get this inside information.",
+      "zh": "所以我很兴奋你能得到这些内部信息。",
+      "start": 142.88,
+      "end": 145.44
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, let's go into it.",
+      "zh": "对，让我们进入正题。",
+      "start": 145.89,
+      "end": 146.97
+    },
+    {
+      "speaker": "",
+      "en": "Let's play the episode now.",
+      "zh": "我们现在播放这一期。",
+      "start": 147.03,
+      "end": 148.78
+    },
+    {
+      "speaker": "",
+      "en": "And this is, by the way, part one of a multi-part series, right, Aubrey?",
+      "zh": "顺便说一句，这是多部分系列的第一部分，对吧，Aubrey？",
+      "start": 148.92,
+      "end": 152.92
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 152.94,
+      "end": 154.21
+    },
+    {
+      "speaker": "",
+      "en": "We'll tell you how to get part two at the end.",
+      "zh": "我们会在结尾告诉你如何获取第二部分。",
+      "start": 154.85,
+      "end": 156.57
+    },
+    {
+      "speaker": "",
+      "en": "All right, good stuff.",
+      "zh": "好啦，好东西。",
+      "start": 156.83,
+      "end": 157.55
+    },
+    {
+      "speaker": "",
+      "en": "Let's listen in.",
+      "zh": "让我们听听。",
+      "start": 157.59,
+      "end": 158.23
+    },
+    {
+      "speaker": "",
+      "en": "We are going to explain to you guys exactly how you are awarded your scores.",
+      "zh": "我们要向大家确切解释你们如何被授予分数。",
+      "start": 162.1,
+      "end": 168.25
+    },
+    {
+      "speaker": "",
+      "en": "What is the process?",
+      "zh": "过程是什么？",
+      "start": 168.41,
+      "end": 169.41
+    },
+    {
+      "speaker": "",
+      "en": "Who looks at it?",
+      "zh": "谁查看它？",
+      "start": 169.47,
+      "end": 170.19
+    },
+    {
+      "speaker": "",
+      "en": "Who is grading what?",
+      "zh": "谁在评分什么？",
+      "start": 170.97,
+      "end": 172.86
+    },
+    {
+      "speaker": "",
+      "en": "In your speaking and writing?",
+      "zh": "在你的口语和写作中。",
+      "start": 173.5,
+      "end": 174.76
+    },
+    {
+      "speaker": "",
+      "en": "I've had a couple questions from students in our course regarding speaking.",
+      "zh": "我收到我们课程学生关于口语的几个问题。",
+      "start": 175.16,
+      "end": 178.71
+    },
+    {
+      "speaker": "",
+      "en": "And then Lindsay had, you had a question about who grades the writing.",
+      "zh": "然后 Lindsay，你有一个关于谁评分写作的问题。",
+      "start": 179.37,
+      "end": 183.95
+    },
+    {
+      "speaker": "",
+      "en": "Is that right?",
+      "zh": "是这样吗？",
+      "start": 183.99,
+      "end": 184.53
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I have a question.",
+      "zh": "对，我有一个问题。",
+      "start": 185.01,
+      "end": 186.16
+    },
+    {
+      "speaker": "",
+      "en": "I could actually read this question so that our listeners can start to envision the question.",
+      "zh": "我实际上可以读这个问题，这样我们的听众就可以开始想象这个问题。",
+      "start": 186.18,
+      "end": 190.28
+    },
+    {
+      "speaker": "",
+      "en": "Should we do that?",
+      "zh": "我们应该这样做吗？",
+      "start": 190.32,
+      "end": 190.92
+    },
+    {
+      "speaker": "",
+      "en": "Perfect.",
+      "zh": "完美。",
+      "start": 190.94,
+      "end": 191.36
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 191.54,
+      "end": 191.84
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 191.98,
+      "end": 192.12
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好啦。",
+      "start": 192.14,
+      "end": 192.86
+    },
+    {
+      "speaker": "",
+      "en": "This is a question from Marco from Italy.",
+      "zh": "这是来自意大利 Marco 的问题。",
+      "start": 192.88,
+      "end": 194.62
+    },
+    {
+      "speaker": "",
+      "en": "So he says, I'm a fond follower of your podcast for more than a year.",
+      "zh": "他说，我是你们播客的忠实听众，已经一年多了。",
+      "start": 194.68,
+      "end": 197.92
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 198.14,
+      "end": 198.6
+    },
+    {
+      "speaker": "",
+      "en": "And he says, I can't help but listen to your shows every day.",
+      "zh": "他说，我忍不住每天听你们的节目。",
+      "start": 199.74,
+      "end": 202.28
+    },
+    {
+      "speaker": "",
+      "en": "It's amazing and supernatural.",
+      "zh": "这太棒了，超自然。",
+      "start": 202.3,
+      "end": 203.98
+    },
+    {
+      "speaker": "",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 204.04,
+      "end": 204.48
+    },
+    {
+      "speaker": "",
+      "en": "Supernatural.",
+      "zh": "超自然。",
+      "start": 204.5,
+      "end": 205.88
+    },
+    {
+      "speaker": "",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 205.9,
+      "end": 206.0
+    },
+    {
+      "speaker": "",
+      "en": "Okay, Marco, do you know that is my favorite show of all time?",
+      "zh": "好的，Marco，你知道那是我有史以来最喜欢的节目吗？",
+      "start": 206.7,
+      "end": 211.51
+    },
+    {
+      "speaker": "",
+      "en": "Because you couldn't have nailed that compliment more.",
+      "zh": "因为你不可能把那个赞美说得更准了。",
+      "start": 211.87,
+      "end": 215.24
+    },
+    {
+      "speaker": "",
+      "en": "Okay, continue.",
+      "zh": "好的，继续。",
+      "start": 215.6,
+      "end": 216.46
+    },
+    {
+      "speaker": "",
+      "en": "I've never received that compliment before.",
+      "zh": "我以前从未收到过那样的赞美。",
+      "start": 216.48,
+      "end": 218.4
+    },
+    {
+      "speaker": "",
+      "en": "That is so cool.",
+      "zh": "那太酷了。",
+      "start": 218.44,
+      "end": 219.36
+    },
+    {
+      "speaker": "",
+      "en": "That's awesome.",
+      "zh": "那太棒了。",
+      "start": 219.84,
+      "end": 220.26
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好啦。",
+      "start": 220.6,
+      "end": 220.82
+    },
+    {
+      "speaker": "",
+      "en": "So he says, I'd like to ask a question about the IELTS writing section.",
+      "zh": "他说，我想问一个关于雅思写作部分的问题。",
+      "start": 221.16,
+      "end": 224.99
+    },
+    {
+      "speaker": "",
+      "en": "I'm wondering, if I sometimes use the same vocabulary in the two tasks, can it affect my score?",
+      "zh": "我想知道，如果我有时在两个任务中使用相同的词汇，它会影响我的分数吗？",
+      "start": 225.07,
+      "end": 232.87
+    },
+    {
+      "speaker": "",
+      "en": "The examiner will look at how many times I've used the same word overall in the two tasks or will the examiner look at the two tasks as separate pieces?",
+      "zh": "考官会看我在两个任务中总共使用了多少次同一个词，还是考官会把两个任务看作独立的部分？",
+      "start": 232.91,
+      "end": 242.16
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 242.66,
+      "end": 242.8
+    },
+    {
+      "speaker": "",
+      "en": "I hope that my explanation is clear.",
+      "zh": "我希望我的解释清楚。",
+      "start": 242.82,
+      "end": 244.46
+    },
+    {
+      "speaker": "",
+      "en": "Best wishes, Marco.",
+      "zh": "祝好，Marco。",
+      "start": 244.62,
+      "end": 245.58
+    },
+    {
+      "speaker": "",
+      "en": "Very good question.",
+      "zh": "非常好的问题。",
+      "start": 246.02,
+      "end": 246.88
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 246.9,
+      "end": 247.14
+    },
+    {
+      "speaker": "",
+      "en": "That is an awesome question, guys.",
+      "zh": "这是一个很棒的问题，大家。",
+      "start": 247.48,
+      "end": 249.1
+    },
+    {
+      "speaker": "",
+      "en": "And no, it does not affect your score at all.",
+      "zh": "不，它完全不会影响你的分数。",
+      "start": 249.72,
+      "end": 252.46
+    },
+    {
+      "speaker": "",
+      "en": "So this is really important to know, right?",
+      "zh": "所以知道这一点真的很重要，对吧？",
+      "start": 253.3,
+      "end": 255.16
+    },
+    {
+      "speaker": "",
+      "en": "This is one of those sort of nebulous parts of IELTS where students just...",
+      "zh": "这是雅思中那些模糊的部分之一，学生只是……",
+      "start": 255.18,
+      "end": 260.72
+    },
+    {
+      "speaker": "",
+      "en": "Aren't quite sure what's happening behind the scenes.",
+      "zh": "不太确定幕后发生了什么。",
+      "start": 260.94,
+      "end": 263.62
+    },
+    {
+      "speaker": "",
+      "en": "So, guys, even originally, right, one examiner would look at your task one and your task two, like both of them.",
+      "zh": "所以，大家，即使最初，对吧，一位考官会看你的任务一和任务二，比如两者。",
+      "start": 264.81,
+      "end": 273.6
+    },
+    {
+      "speaker": "",
+      "en": "But even in that case, guys, they are graded in isolation.",
+      "zh": "但即使在那种情况下，大家，它们也是独立评分的。",
+      "start": 273.7,
+      "end": 277.9
+    },
+    {
+      "speaker": "",
+      "en": "I think the...",
+      "zh": "我认为……",
+      "start": 278.04,
+      "end": 278.52
+    },
+    {
+      "speaker": "",
+      "en": "The process of the examiner might vary, but I think the easiest process that most examiners use is they'll grade all the task ones and then go and grade all the task twos.",
+      "zh": "考官的过程可能不同，但我认为大多数考官使用的最简单过程是，他们会评分所有任务一，然后去评分所有任务二。",
+      "start": 278.98,
+      "end": 291.37
+    },
+    {
+      "speaker": "",
+      "en": "So they're not going to compare your essays, right?",
+      "zh": "所以他们不会比较你的作文，对吧？",
+      "start": 291.43,
+      "end": 295.51
+    },
+    {
+      "speaker": "",
+      "en": "They're not going to look and be like, oh, this person just only knows this many amazing words or whatever.",
+      "zh": "他们不会看然后说，哦，这个人只知道这么多很棒的词之类的。",
+      "start": 296.05,
+      "end": 301.98
+    },
+    {
+      "speaker": "",
+      "en": "They do not affect each other at all.",
+      "zh": "它完全不会互相影响。",
+      "start": 302.12,
+      "end": 304.8
+    },
+    {
+      "speaker": "",
+      "en": "In fact, the examiners don't even look at the names at the top.",
+      "zh": "事实上，考官甚至不看顶部的名字。",
+      "start": 305.2,
+      "end": 308.8
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't matter, right?",
+      "zh": "这不重要，对吧？",
+      "start": 308.9,
+      "end": 310.24
+    },
+    {
+      "speaker": "",
+      "en": "They just look at the essay.",
+      "zh": "他们只看作文。",
+      "start": 310.26,
+      "end": 311.64
+    },
+    {
+      "speaker": "",
+      "en": "So there's that.",
+      "zh": "所以就是这样。",
+      "start": 312.59,
+      "end": 313.33
+    },
+    {
+      "speaker": "",
+      "en": "But a sort of recent change is that what most test centers do, guys, is they split it up.",
+      "zh": "但一个最近的变化是，大多数考试中心做的是，大家，他们把它分开。",
+      "start": 313.49,
+      "end": 320.25
+    },
+    {
+      "speaker": "",
+      "en": "So there is no chance of that even anymore.",
+      "zh": "所以甚至不再有那种可能性了。",
+      "start": 320.31,
+      "end": 323.22
+    },
+    {
+      "speaker": "",
+      "en": "One examiner will grade your task one and a different person, a different examiner will grade your task two.",
+      "zh": "一位考官会评分你的任务一，另一个人、另一位考官会评分你的任务二。",
+      "start": 323.8,
+      "end": 330.78
+    },
+    {
+      "speaker": "",
+      "en": "So there is no danger of anyone knowing what you did on both tasks.",
+      "zh": "所以没有人会知道你在两个任务中做了什么的危险。",
+      "start": 330.88,
+      "end": 336.29
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, regardless of which procedure your test center follows, the examiner is not going to look at your test...",
+      "zh": "所以，对，无论你的考试中心遵循哪种程序，考官都不会看你的考试。",
+      "start": 336.45,
+      "end": 344.43
+    },
+    {
+      "speaker": "",
+      "en": "Two essays back to back.",
+      "zh": "两篇作文背靠背。",
+      "start": 344.81,
+      "end": 346.39
+    },
+    {
+      "speaker": "",
+      "en": "That's not going to happen.",
+      "zh": "那不会发生。",
+      "start": 346.43,
+      "end": 347.54
+    },
+    {
+      "speaker": "",
+      "en": "That's probably a good thing.",
+      "zh": "这可能是一件好事。",
+      "start": 348.08,
+      "end": 349.4
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 349.54,
+      "end": 349.82
+    },
+    {
+      "speaker": "",
+      "en": "I think that's probably a good thing that they did that, to avoid bias, right, between moving between task one and task two.",
+      "zh": "我认为他们那样做可能是一件好事，我可以避免偏见，对吧，在任务一和任务二之间转换时。",
+      "start": 350.16,
+      "end": 356.0
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 356.38,
+      "end": 356.92
+    },
+    {
+      "speaker": "",
+      "en": "Well, I think that's why they changed it, right?",
+      "zh": "嗯，我认为这就是他们改变它的原因，对吧？",
+      "start": 357.3,
+      "end": 359.24
+    },
+    {
+      "speaker": "",
+      "en": "Because IELTS is always, you know, I admire the way IELTS is willing to adjust procedures to make it more fair, to make it more valid, right?",
+      "zh": "因为雅思总是，你知道，我钦佩雅思愿意调整程序使其更公平、更有效的方式，对吧？",
+      "start": 359.28,
+      "end": 372.31
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 372.33,
+      "end": 372.67
+    },
+    {
+      "speaker": "",
+      "en": "This test has been around forever.",
+      "zh": "这个考试已经存在很久了。",
+      "start": 373.35,
+      "end": 374.89
+    },
+    {
+      "speaker": "",
+      "en": "It's from two institutions that have been around forever, Cambridge and IDP, but they're still trying to evolve with the times, right?",
+      "zh": "它来自两个存在很久的机构，剑桥和 IDP，但他们仍在努力与时俱进，对吧？",
+      "start": 375.11,
+      "end": 383.71
+    },
+    {
+      "speaker": "",
+      "en": "Question types will become more...",
+      "zh": "题型会变得更……",
+      "start": 383.8,
+      "end": 386.34
+    },
+    {
+      "speaker": "",
+      "en": "We've talked about how the mixed question type in task two is now becoming more common.",
+      "zh": "我们谈过任务二中的混合题型现在变得更常见。",
+      "start": 388.1,
+      "end": 393.18
+    },
+    {
+      "speaker": "",
+      "en": "And I think because everybody figured out, you know, all the candidates knew argument, opinion, problem, solution.",
+      "zh": "我认为因为每个人都弄清楚了，你知道，所有考生都知道议论文、观点、问题、解决方案。",
+      "start": 393.56,
+      "end": 400.4
+    },
+    {
+      "speaker": "",
+      "en": "And so we don't want that to be too easy.",
+      "zh": "所以我们不想让那太容易。",
+      "start": 400.44,
+      "end": 403.5
+    },
+    {
+      "speaker": "",
+      "en": "And so IELTS is changing that a little bit by having more mixed question types.",
+      "zh": "所以雅思正在通过有更多混合题型来稍微改变它。",
+      "start": 405.26,
+      "end": 409.75
+    },
+    {
+      "speaker": "",
+      "en": "I've had like in some of the personal coach sessions, I'll be sent their essays to look at before we talk.",
+      "zh": "我有一些个人辅导课程，他们会在我们交谈前把作文发给我看。",
+      "start": 445.84,
+      "end": 453.54
+    },
+    {
+      "speaker": "",
+      "en": "And sometimes I'm looking at these questions and I'm like,",
+      "zh": "有时我看着这些问题，我想，",
+      "start": 453.62,
+      "end": 457.0
+    },
+    {
+      "speaker": "",
+      "en": "Where did they get these questions?",
+      "zh": "他们从哪里得到这些问题的？",
+      "start": 457.75,
+      "end": 459.67
+    },
+    {
+      "speaker": "",
+      "en": "This would not be on IELTS today.",
+      "zh": "这今天不会出现在雅思中。",
+      "start": 460.56,
+      "end": 462.56
+    },
+    {
+      "speaker": "",
+      "en": "Like some of these task ones are so complicated.",
+      "zh": "有些任务一太复杂了。",
+      "start": 462.6,
+      "end": 466.06
+    },
+    {
+      "speaker": "",
+      "en": "Like there's no way you'd see this on the test.",
+      "zh": "你不可能在考试中看到这个。",
+      "start": 466.48,
+      "end": 468.96
+    },
+    {
+      "speaker": "",
+      "en": "Like, they're from textbooks.",
+      "zh": "它们来自教科书。",
+      "start": 469.5,
+      "end": 470.96
+    },
+    {
+      "speaker": "",
+      "en": "They're from IELTS websites, you know?",
+      "zh": "它们来自雅思网站，你知道？",
+      "start": 470.98,
+      "end": 472.72
+    },
+    {
+      "speaker": "",
+      "en": "And so, yeah, it's hard to know what reflects current standards or what is acceptable or appropriate.",
+      "zh": "所以，对，很难知道什么反映当前标准或什么是可接受或合适的。",
+      "start": 472.8,
+      "end": 479.71
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, just stick with the resources you can trust and the most up-to-date ones.",
+      "zh": "所以，对，只坚持你可以信任的资源和最新的资源。",
+      "start": 480.55,
+      "end": 486.53
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "肯定。",
+      "start": 486.93,
+      "end": 487.45
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 487.47,
+      "end": 487.59
+    },
+    {
+      "speaker": "",
+      "en": "Um, just as a last note about who is grading your writing, right?",
+      "zh": "嗯，作为关于谁评分你的写作的最后说明，对吧？",
+      "start": 488.23,
+      "end": 491.98
+    },
+    {
+      "speaker": "",
+      "en": "So we already said that a different examiner will look at your task one and your task two.",
+      "zh": "我们已经说过，不同的考官会看你的任务一和任务二。",
+      "start": 492.04,
+      "end": 496.72
+    },
+    {
+      "speaker": "",
+      "en": "Now, how many times does it get graded?",
+      "zh": "现在，它被评分多少次？",
+      "start": 497.1,
+      "end": 499.72
+    },
+    {
+      "speaker": "",
+      "en": "Because if you guys have looked at the IELTS answer sheets, you know that there is space at the...",
+      "zh": "因为如果你看过雅思答题纸，你知道有空间在……",
+      "start": 499.82,
+      "end": 504.75
+    },
+    {
+      "speaker": "",
+      "en": "That doesn't always happen, guys.",
+      "zh": "那并不总是发生，大家。",
+      "start": 507.77,
+      "end": 509.21
+    },
+    {
+      "speaker": "",
+      "en": "Usually it's just one examiner that grades it.",
+      "zh": "通常只是一位考官评分它。",
+      "start": 509.35,
+      "end": 511.77
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes they get flagged for various reasons and an additional examiner will grade it.",
+      "zh": "有时它们因为各种原因被标记，另一位考官会评分它。",
+      "start": 512.15,
+      "end": 518.36
+    },
+    {
+      "speaker": "",
+      "en": "Maybe the examiner is getting checked and they'll be like an examiner trainer, like a higher-up authority...",
+      "zh": "也许考官正在被检查，他们会像考官培训师，一个更高的权威。",
+      "start": 518.82,
+      "end": 525.91
+    },
+    {
+      "speaker": "",
+      "en": "Who is going to grade your essay a second time.",
+      "zh": "他会第二次评分你的作文。",
+      "start": 526.63,
+      "end": 530.81
+    },
+    {
+      "speaker": "",
+      "en": "But that's not about you.",
+      "zh": "但那与你无关。",
+      "start": 531.23,
+      "end": 532.15
+    },
+    {
+      "speaker": "",
+      "en": "That's making sure that examiners are doing their job well.",
+      "zh": "那是确保考官做好他们的工作。",
+      "start": 532.29,
+      "end": 535.19
+    },
+    {
+      "speaker": "",
+      "en": "So that should give you comfort because we're always checked also, right?",
+      "zh": "所以这应该给你安慰，因为我们也总是被检查，对吧？",
+      "start": 535.27,
+      "end": 540.16
+    },
+    {
+      "speaker": "",
+      "en": "So the scores are going to be valid.",
+      "zh": "所以分数会是有效的。",
+      "start": 540.24,
+      "end": 542.36
+    },
+    {
+      "speaker": "",
+      "en": "But also sometimes if there's a huge difference in your score, like,",
+      "zh": "但有时如果你的分数有巨大差异，比如，",
+      "start": 542.44,
+      "end": 546.4
+    },
+    {
+      "speaker": "",
+      "en": "You get an eight in listening and a five in speaking or something, then your speaking exam might be graded again because that score doesn't make sense or like a huge difference between reading and writing.",
+      "zh": "你听力得八分，口语得五分之类的，然后你的口语考试可能会被再次评分，因为那个分数没有意义，或者阅读和写作之间有巨大差异。",
+      "start": 546.68,
+      "end": 560.13
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, there are times when it'll get graded twice, but usually not.",
+      "zh": "所以对，有时它会被评分两次，但通常不会。",
+      "start": 560.51,
+      "end": 565.83
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so it's good to know this, these inner workings of the exam.",
+      "zh": "好的，所以知道考试的这些内部运作很好。",
+      "start": 566.51,
+      "end": 569.81
+    },
+    {
+      "speaker": "",
+      "en": "So we understand, I mean, what we can do and what we can't, guys, you know, there's a system that flags things and you're well checked.",
+      "zh": "所以我们理解，我的意思是，我们能做什么、不能做什么，大家，你知道，有一个系统标记事情，你被很好地检查。",
+      "start": 569.83,
+      "end": 576.3
+    },
+    {
+      "speaker": "",
+      "en": "And you know, this is a valid exam.",
+      "zh": "你知道，这是一个有效的考试。",
+      "start": 576.56,
+      "end": 578.3
+    },
+    {
+      "speaker": "",
+      "en": "So all you guys have to do is learn what the examiner wants and give them that.",
+      "zh": "所以你们所有人要做的就是学习考官想要什么，并给他们那个。",
+      "start": 578.4,
+      "end": 583.08
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, exactly.",
+      "zh": "对，没错。",
+      "start": 584.1,
+      "end": 585.36
+    },
+    {
+      "speaker": "",
+      "en": "And then we don't have to worry about stuff like this.",
+      "zh": "然后我们不必担心这类事情。",
+      "start": 585.62,
+      "end": 587.78
+    },
+    {
+      "speaker": "",
+      "en": "I mean, like I'm not giving away any IELTS secrets today.",
+      "zh": "我的意思是，我今天没有泄露任何雅思秘密。",
+      "start": 587.84,
+      "end": 591.3
+    },
+    {
+      "speaker": "",
+      "en": "I think having this knowledge, it's not going to change your score, but it will make your practice more efficient because you're not worried about this other stuff that you don't have to worry about.",
+      "zh": "我认为，我认为拥有这些知识，它不会改变你的分数，但它会让你的练习更有效，因为你不会担心你不必担心的其他事情。",
+      "start": 591.42,
+      "end": 602.57
+    },
+    {
+      "speaker": "",
+      "en": "You know, exactly.",
+      "zh": "你知道，没错。",
+      "start": 602.93,
+      "end": 603.89
+    },
+    {
+      "speaker": "",
+      "en": "I love that.",
+      "zh": "我喜欢那样。",
+      "start": 603.99,
+      "end": 604.51
+    },
+    {
+      "speaker": "",
+      "en": "I love that.",
+      "zh": "我喜欢那样。",
+      "start": 604.71,
+      "end": 605.09
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 605.67,
+      "end": 605.97
+    },
+    {
+      "speaker": "",
+      "en": "So speaking guys, who grades you?",
+      "zh": "所以大家，口语，谁评分你？",
+      "start": 606.09,
+      "end": 609.11
+    },
+    {
+      "speaker": "",
+      "en": "What is that process?",
+      "zh": "那个过程是什么？",
+      "start": 609.35,
+      "end": 610.55
+    },
+    {
+      "speaker": "",
+      "en": "So the examiner you talk to on your speaking exam, that's the person that grades you.",
+      "zh": "所以你在口语考试中交谈的考官，那就是评分你的人。",
+      "start": 610.59,
+      "end": 615.58
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 616.0,
+      "end": 616.36
+    },
+    {
+      "speaker": "",
+      "en": "And I get asked that a lot.",
+      "zh": "我经常被问到那个。",
+      "start": 616.62,
+      "end": 618.1
+    },
+    {
+      "speaker": "",
+      "en": "And like, why is it recorded then?",
+      "zh": "为什么它被录音呢？",
+      "start": 618.26,
+      "end": 620.48
+    },
+    {
+      "speaker": "",
+      "en": "Good question.",
+      "zh": "好问题。",
+      "start": 620.72,
+      "end": 621.34
+    },
+    {
+      "speaker": "",
+      "en": "Because again, sometimes you will be graded more than once.",
+      "zh": "因为同样，有时你会被评分不止一次。",
+      "start": 621.64,
+      "end": 626.74
+    },
+    {
+      "speaker": "",
+      "en": "And...",
+      "zh": "而且……",
+      "start": 626.78,
+      "end": 626.88
+    },
+    {
+      "speaker": "",
+      "en": "You know, it's not always about you or your performance.",
+      "zh": "你知道，这并不总是关于你或你的表现。",
+      "start": 627.6,
+      "end": 630.46
+    },
+    {
+      "speaker": "",
+      "en": "It's no reflection on you.",
+      "zh": "这不反映你。",
+      "start": 630.5,
+      "end": 631.97
+    },
+    {
+      "speaker": "",
+      "en": "The examiners have to be double checked.",
+      "zh": "考官必须被双重检查。",
+      "start": 632.63,
+      "end": 634.71
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes their scores have to be sent to Cambridge for, you know, people to make sure that we're doing our job, that examiners are doing their job.",
+      "zh": "有时他们的分数必须送到剑桥，你知道，让人们确保我们在做我们的工作，考官在做他们的工作。",
+      "start": 635.05,
+      "end": 643.54
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 643.56,
+      "end": 643.74
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, sometimes it will be double-checked.",
+      "zh": "对，有时它会被双重检查。",
+      "start": 644.66,
+      "end": 646.37
+    },
+    {
+      "speaker": "",
+      "en": "That's why it's recorded.",
+      "zh": "这就是它被录音的原因。",
+      "start": 646.47,
+      "end": 647.61
+    },
+    {
+      "speaker": "",
+      "en": "And I think this just goes towards IELTS just being such a valid test.",
+      "zh": "我认为这只是说明雅思是一个多么有效的考试。",
+      "start": 647.73,
+      "end": 652.96
+    },
+    {
+      "speaker": "",
+      "en": "They're really just backups and backups.",
+      "zh": "他们真的只是备份再备份。",
+      "start": 653.03,
+      "end": 656.24
+    },
+    {
+      "speaker": "",
+      "en": "Just in case something goes wrong, that's why it's recorded.",
+      "zh": "以防万一出错，这就是它被录音的原因。",
+      "start": 657.1,
+      "end": 660.03
+    },
+    {
+      "speaker": "",
+      "en": "So you really don't have to worry, guys.",
+      "zh": "所以你真的不必担心，大家。",
+      "start": 660.07,
+      "end": 662.91
+    },
+    {
+      "speaker": "",
+      "en": "IELTS does all it can to make the whole process fair.",
+      "zh": "雅思尽一切努力使整个过程公平。",
+      "start": 662.93,
+      "end": 667.22
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 667.24,
+      "end": 667.8
+    },
+    {
+      "speaker": "",
+      "en": "And I think also probably would they use that for a rescoring when someone submits for a rescore, a recheck?",
+      "zh": "我认为也可能，他们会用那个来重新评分吗，当有人提交重新评分、复查时？",
+      "start": 668.42,
+      "end": 675.38
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 676.18,
+      "end": 676.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, yeah, yeah.",
+      "zh": "对，对，对。",
+      "start": 677.0,
+      "end": 677.7
+    },
+    {
+      "speaker": "",
+      "en": "So that's the third time, right?",
+      "zh": "所以那是第三次，对吧？",
+      "start": 677.72,
+      "end": 679.3
+    },
+    {
+      "speaker": "",
+      "en": "I don't usually recommend that you guys pay for having your exam rechecked.",
+      "zh": "嗯，我通常不推荐你们付费让考试被复查。",
+      "start": 679.92,
+      "end": 684.91
+    },
+    {
+      "speaker": "",
+      "en": "You don't have to do the whole exam recheck anymore.",
+      "zh": "你不能，你不必再做整个考试复查了。",
+      "start": 684.95,
+      "end": 688.65
+    },
+    {
+      "speaker": "",
+      "en": "Um...",
+      "zh": "嗯，",
+      "start": 689.39,
+      "end": 689.53
+    },
+    {
+      "speaker": "",
+      "en": "I think most test centers do say, okay, you only want an inquiry into your speaking test.",
+      "zh": "我认为大多数考试中心确实说，好的，你只想查询你的口语考试。",
+      "start": 689.79,
+      "end": 695.19
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 695.25,
+      "end": 695.51
+    },
+    {
+      "speaker": "",
+      "en": "And you could just do that.",
+      "zh": "你可以只做那个。",
+      "start": 696.11,
+      "end": 696.93
+    },
+    {
+      "speaker": "",
+      "en": "But still, you have to pay for it, guys, and it's not cheap.",
+      "zh": "但仍然，你必须为此付费，大家，而且不便宜。",
+      "start": 696.99,
+      "end": 699.91
+    },
+    {
+      "speaker": "",
+      "en": "And there's no guarantee that your score is going to change.",
+      "zh": "没有保证你的分数会改变。",
+      "start": 700.21,
+      "end": 702.99
+    },
+    {
+      "speaker": "",
+      "en": "I mean...",
+      "zh": "我的意思是——",
+      "start": 703.03,
+      "end": 703.29
+    },
+    {
+      "speaker": "",
+      "en": "If you take away one thing from today, it's that examiners are held to high standards and they're highly trained, always checked.",
+      "zh": "如果你从今天带走一件事，那就是考官被要求高标准，他们训练有素，总是被检查。",
+      "start": 704.81,
+      "end": 712.97
+    },
+    {
+      "speaker": "",
+      "en": "And your scores...",
+      "zh": "你的分数……",
+      "start": 713.41,
+      "end": 714.15
+    },
+    {
+      "speaker": "",
+      "en": "By and large, 99% of the time, are dependable.",
+      "zh": "总的来说，99%的时间是可靠的。",
+      "start": 714.97,
+      "end": 718.46
+    },
+    {
+      "speaker": "",
+      "en": "Like that is what you deserved on the test, right?",
+      "zh": "那就是你在考试中应得的，对吧？",
+      "start": 718.58,
+      "end": 721.34
+    },
+    {
+      "speaker": "",
+      "en": "So the recheck does not always yield results.",
+      "zh": "所以复查并不总是产生结果。",
+      "start": 721.62,
+      "end": 724.68
+    },
+    {
+      "speaker": "",
+      "en": "And I think, because it's a long process...",
+      "zh": "我认为——因为这是一个漫长的过程。",
+      "start": 724.8,
+      "end": 726.84
+    },
+    {
+      "speaker": "",
+      "en": "You have to like submit paperwork and then wait like, I don't know, at least two weeks at least.",
+      "zh": "你必须提交文件，然后等待，我不知道，至少两周。",
+      "start": 726.86,
+      "end": 731.56
+    },
+    {
+      "speaker": "",
+      "en": "So instead of doing that, just...",
+      "zh": "所以与其那样做，只是——",
+      "start": 732.0,
+      "end": 734.08
+    },
+    {
+      "speaker": "",
+      "en": "Work on your performance and learn more and do better next time",
+      "zh": "努力提高你的表现，学习更多，下次做得更好。",
+      "start": 734.6,
+      "end": 738.64
+    },
+    {
+      "speaker": "",
+      "en": "This could go to the you-don't-know-what-you-don't-know thing, because sometimes when we're so overconfident that we deserve a rescore, it's possible that we don't know about something that the examiner's looking for that we needed to include, and that would end up being a complete, foolish waste of money, and...",
+      "zh": "这可以归结为你不知道你不知道的事情，因为有时当我们过于自信认为我们应得重新评分时，有可能我们不知道考官在寻找的、我们需要包括的某些东西，那最终会是完全愚蠢的金钱浪费，而且……",
+      "start": 739.24,
+      "end": 753.18
+    },
+    {
+      "speaker": "",
+      "en": "If we don't even know exactly what the examiner wants and we think we need a rescore because we don't actually know what the criteria was very well.",
+      "zh": "如果我们甚至不知道考官确切想要什么，我们认为我们需要重新评分，因为我们实际上不太了解标准。",
+      "start": 753.5,
+      "end": 760.7
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 760.9,
+      "end": 761.18
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 761.28,
+      "end": 761.78
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 761.84,
+      "end": 762.3
+    },
+    {
+      "speaker": "",
+      "en": "That's why the most efficient way to improve your IELTS scores, guys, is to work backwards with us.",
+      "zh": "这就是提高雅思分数最有效的方法，大家，是和我们一起逆向工作。",
+      "start": 762.36,
+      "end": 768.73
+    },
+    {
+      "speaker": "",
+      "en": "Start with what the examiner expects.",
+      "zh": "从考官期望的开始。",
+      "start": 769.05,
+      "end": 770.91
+    },
+    {
+      "speaker": "",
+      "en": "So that way...",
+      "zh": "这样……",
+      "start": 771.27,
+      "end": 771.87
+    },
+    {
+      "speaker": "",
+      "en": "Everything you do from then on is directly connected to your score, right?",
+      "zh": "你从那时起做的所有事情都直接与你的分数相关，对吧？",
+      "start": 772.39,
+      "end": 776.58
+    },
+    {
+      "speaker": "",
+      "en": "There's no waste of time.",
+      "zh": "没有时间浪费。",
+      "start": 776.64,
+      "end": 777.98
+    },
+    {
+      "speaker": "",
+      "en": "There's no just filling hours of study, trying to justify that you're improving when you're not.",
+      "zh": "没有只是填满学习时间，试图证明你在进步而实际上没有。",
+      "start": 778.04,
+      "end": 784.53
+    },
+    {
+      "speaker": "",
+      "en": "You have to be able to look at everything you're doing and think, okay, I'm doing this because I'm increasing my fluency, right?",
+      "zh": "你必须能够看你正在做的所有事情并想，好的，我做这个是因为我在提高流利度，对吧？",
+      "start": 785.35,
+      "end": 792.12
+    },
+    {
+      "speaker": "",
+      "en": "That's why we talk out loud to ourselves.",
+      "zh": "这就是为什么我们大声对自己说话。",
+      "start": 792.24,
+      "end": 794.8
+    },
+    {
+      "speaker": "",
+      "en": "Or I'm doing this so I can increase my informal vocabulary.",
+      "zh": "或者我做这个是为了增加我的非正式词汇。",
+      "start": 794.86,
+      "end": 800.52
+    },
+    {
+      "speaker": "",
+      "en": "That's why I'm watching this movie.",
+      "zh": "这就是为什么我在看这部电影。",
+      "start": 800.7,
+      "end": 802.14
+    },
+    {
+      "speaker": "",
+      "en": "I really think being explicit as motivated adults, busy adults, being explicit about why you're doing whatever English thing you're doing and directly connecting it back to IELTS, that's motivation.",
+      "zh": "我真的认为，作为有动力的成年人、忙碌的成年人，明确说明你为什么做你正在做的任何英语事情，并直接把它与雅思联系起来，那是动力。",
+      "start": 802.49,
+      "end": 815.96
+    },
+    {
+      "speaker": "",
+      "en": "That's how you know you're doing your best, you're working hard, and you're not wasting your time.",
+      "zh": "这就是你知道你在尽力、你在努力工作、你没有浪费时间的方式。",
+      "start": 816.0,
+      "end": 820.26
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 820.32,
+      "end": 820.54
+    },
+    {
+      "speaker": "",
+      "en": "I love it.",
+      "zh": "我喜欢这样。",
+      "start": 832.29,
+      "end": 832.63
+    },
+    {
+      "speaker": "",
+      "en": "But I love these questions.",
+      "zh": "但我喜欢这些问题。",
+      "start": 832.67,
+      "end": 834.07
+    },
+    {
+      "speaker": "",
+      "en": "Thank you to Marco for this question.",
+      "zh": "感谢 Marco 的这个问题。",
+      "start": 834.09,
+      "end": 835.75
+    },
+    {
+      "speaker": "",
+      "en": "As many real questions we can get, it's just better and better.",
+      "zh": "我们能得到越多真实问题，就越好。",
+      "start": 842.63,
+      "end": 845.72
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 846.06,
+      "end": 846.36
+    },
+    {
+      "speaker": "",
+      "en": "Totally.",
+      "zh": "完全。",
+      "start": 846.44,
+      "end": 847.12
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 847.18,
+      "end": 848.12
+    },
+    {
+      "speaker": "",
+      "en": "We love your questions, guys.",
+      "zh": "我们喜欢你们的问题，大家。",
+      "start": 848.28,
+      "end": 849.84
+    },
+    {
+      "speaker": "",
+      "en": "Don't be embarrassed.",
+      "zh": "不要尴尬。",
+      "start": 874.39,
+      "end": 875.32
+    },
+    {
+      "speaker": "",
+      "en": "Every question is valid.",
+      "zh": "每个问题都是有效的。",
+      "start": 875.46,
+      "end": 876.64
+    },
+    {
+      "speaker": "",
+      "en": "You got it.",
+      "zh": "你说对了。",
+      "start": 877.26,
+      "end": 877.92
+    },
+    {
+      "speaker": "",
+      "en": "There we go.",
+      "zh": "就是这样。",
+      "start": 877.96,
+      "end": 878.58
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 878.76,
+      "end": 879.14
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 968.66,
+      "end": 969.34
+    },
+    {
+      "speaker": "",
+      "en": "Very cool.",
+      "zh": "非常酷。",
+      "start": 969.38,
+      "end": 969.96
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好啦。",
+      "start": 970.04,
+      "end": 970.36
+    },
+    {
+      "speaker": "",
+      "en": "We'll be back next week.",
+      "zh": "我们下周回来。",
+      "start": 970.38,
+      "end": 971.32
+    },
+    {
+      "speaker": "",
+      "en": "Jessica, have a good weekend.",
+      "zh": "Jessica，祝你周末愉快。",
+      "start": 971.34,
+      "end": 972.74
+    },
+    {
+      "speaker": "",
+      "en": "Thank you.",
+      "zh": "谢谢你。",
+      "start": 973.08,
+      "end": 973.6
+    },
+    {
+      "speaker": "",
+      "en": "You too.",
+      "zh": "你也是。",
+      "start": 973.66,
+      "end": 974.04
+    },
+    {
+      "speaker": "",
+      "en": "Happy Valentine's Day.",
+      "zh": "情人节快乐。",
+      "start": 974.08,
+      "end": 975.18
+    },
+    {
+      "speaker": "",
+      "en": "Thanks.",
+      "zh": "谢谢。",
+      "start": 975.74,
+      "end": 976.06
+    },
+    {
+      "speaker": "",
+      "en": "You too.",
+      "zh": "你也是。",
+      "start": 976.08,
+      "end": 976.44
+    },
+    {
+      "speaker": "",
+      "en": "Talk to you soon.",
+      "zh": "很快和你聊。",
+      "start": 976.46,
+      "end": 977.16
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好啦。",
+      "start": 977.64,
+      "end": 978.0
+    },
+    {
+      "speaker": "",
+      "en": "Bye-bye.",
+      "zh": "拜拜。",
+      "start": 978.62,
+      "end": 978.94
+    },
+    {
+      "speaker": "",
+      "en": "Oh, so many valuable insights.",
+      "zh": "哦，这么多有价值的见解。",
+      "start": 982.06,
+      "end": 984.38
+    },
+    {
+      "speaker": "",
+      "en": "I think my favorite here is that a different examiner will grade your essays.",
+      "zh": "我认为我最喜欢的是，不同的考官会评分你的作文。",
+      "start": 984.58,
+      "end": 989.77
+    },
+    {
+      "speaker": "",
+      "en": "A lot of students don't realize that, right?",
+      "zh": "许多学生没有意识到这一点，对吧？",
+      "start": 989.91,
+      "end": 991.89
+    },
+    {
+      "speaker": "",
+      "en": "So I'm glad we were able to answer this question about whether you can use the same vocabulary in task one and task two.",
+      "zh": "所以我很高兴我们能够回答关于你是否可以在任务一和任务二中使用相同词汇的问题。",
+      "start": 991.93,
+      "end": 998.0
+    },
+    {
+      "speaker": "",
+      "en": "It's so helpful to know that the same examiner is not going to grade those two essays.",
+      "zh": "知道同一位考官不会评分那两篇作文真的很有帮助。",
+      "start": 998.14,
+      "end": 1001.94
+    },
+    {
+      "speaker": "",
+      "en": "That is really good to know.",
+      "zh": "知道这一点真的很好。",
+      "start": 1002.46,
+      "end": 1003.62
+    },
+    {
+      "speaker": "",
+      "en": "That makes me feel like it's a valid test, and we know that it's a valid test.",
+      "zh": "这让我觉得这是一个有效的考试，我们知道这是一个有效的考试。",
+      "start": 1003.64,
+      "end": 1006.93
+    },
+    {
+      "speaker": "",
+      "en": "It's been in use for years and years and years.",
+      "zh": "它已经使用了很多年很多年。",
+      "start": 1006.97,
+      "end": 1009.05
+    },
+    {
+      "speaker": "",
+      "en": "And the details about whether your exam is double-checked are really, really interesting, don't you think?",
+      "zh": "关于你的考试是否被双重检查的细节真的非常有趣，你不觉得吗？",
+      "start": 1009.81,
+      "end": 1014.0
+    },
+    {
+      "speaker": "",
+      "en": "Yes, exactly.",
+      "zh": "是的，没错。",
+      "start": 1014.66,
+      "end": 1015.66
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1015.7,
+      "end": 1015.96
+    },
+    {
+      "speaker": "",
+      "en": "If an examiner is in training, there's likely going to be a second examiner looking at it.",
+      "zh": "如果考官在培训中，很可能有第二位考官查看它。",
+      "start": 1016.02,
+      "end": 1020.86
+    },
+    {
+      "speaker": "",
+      "en": "Or if you score really high on one test and low on another, maybe you get a nine on the reading exam, but a five on speaking.",
+      "zh": "或者如果你在一项考试中得分很高，在另一项中得分低，也许你阅读考试得九分，但口语得五分。",
+      "start": 1021.08,
+      "end": 1028.79
+    },
+    {
+      "speaker": "",
+      "en": "These are reasons that a second examiner will grade your exam to make sure that the score is accurate.",
+      "zh": "这些是第二位考官会评分你的考试以确保分数准确的原因。",
+      "start": 1029.25,
+      "end": 1034.5
+    },
+    {
+      "speaker": "",
+      "en": "The more you know about the scoring system and the process for scoring your IELTS exam, the more confident you'll be on test day, the better you'll have an understanding of what examiners are looking for.",
+      "zh": "你越了解评分系统和评分雅思考试的过程，你在考试日就越自信，你就越了解考官在寻找什么。",
+      "start": 1045.25,
+      "end": 1054.99
+    },
+    {
+      "speaker": "",
+      "en": "And exactly what you need to include in your essays and in your speaking answers so that you can get the score that you need.",
+      "zh": "以及你需要在作文和口语回答中包括什么，这样你就能得到你需要的分数。",
+      "start": 1055.49,
+      "end": 1061.49
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好啦。",
+      "start": 1096.41,
+      "end": 1096.61
+    },
+    {
+      "speaker": "",
+      "en": "And we'll see you back here very soon.",
+      "zh": "我们很快会在这里再见到你。",
+      "start": 1096.63,
+      "end": 1097.83
+    },
+    {
+      "speaker": "",
+      "en": "Aubrey, have a good rest of your day.",
+      "zh": "Aubrey，祝你今天剩下的时间愉快。",
+      "start": 1097.87,
+      "end": 1099.15
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 1116.06,
+      "end": 1116.38
+    },
+    {
+      "speaker": "",
+      "en": "Looking forward to it.",
+      "zh": "期待它。",
+      "start": 1116.39,
+      "end": 1117.24
+    },
+    {
+      "speaker": "",
+      "en": "Talk soon.",
+      "zh": "很快聊。",
+      "start": 1117.3,
+      "end": 1117.76
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 1118.38,
+      "end": 1119.58
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening to IELTS Energy.",
+      "zh": "感谢收听《IELTS Energy》。",
+      "start": 1124.14,
+      "end": 1126.2
+    }
+  ]
+}

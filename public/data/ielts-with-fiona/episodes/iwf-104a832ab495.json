@@ -1,0 +1,1455 @@
+{
+  "id": "iwf-104a832ab495",
+  "pid": "104a832ab4956d172dab7dc0e7f2bcc7",
+  "title": "IELTS Reading: The White Horse of Uffington",
+  "date": "2026-02-21",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/d3dbf0/podcast/play/115801658/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-20%2F5da8ee8e-b920-fad6-182d-4be3ba01c2d0.m4a",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/3e3e32a8-d628-4732-8f36-c62efcbe1f61.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1581,
+  "vocab": [
+    {
+      "term": "geoglyph",
+      "definition": "a large design made on the ground, visible from above",
+      "zh": "地画"
+    },
+    {
+      "term": "chalk",
+      "definition": "a soft white stone",
+      "zh": "白垩"
+    },
+    {
+      "term": "the vast majority",
+      "definition": "most; nearly all",
+      "zh": "绝大多数"
+    },
+    {
+      "term": "redated",
+      "definition": "given a new, different date",
+      "zh": "被重新定年"
+    },
+    {
+      "term": "prehistoric",
+      "definition": "from a time before written history",
+      "zh": "史前的"
+    },
+    {
+      "term": "burial mounds",
+      "definition": "hills of earth over ancient graves",
+      "zh": "墓丘"
+    },
+    {
+      "term": "ritual",
+      "definition": "a traditional ceremony",
+      "zh": "仪式"
+    },
+    {
+      "term": "fertility",
+      "definition": "the ability to produce new life",
+      "zh": "生育；丰饶"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello there, this is Fiona from IELTS with Fiona and the Members Academy.",
+      "zh": "大家好，我是 Fiona，来自 IELTS with Fiona 和 Members Academy。",
+      "start": 1.94,
+      "end": 6.43
+    },
+    {
+      "speaker": "",
+      "en": "This week it was Lunar New Year 2026, which is the year of the horse, so I've found an IELTS reading related to the horse.",
+      "zh": "这周是 2026 年农历新年，也就是马年，所以我找了一篇与马有关的雅思阅读。",
+      "start": 7.11,
+      "end": 20.77
+    },
+    {
+      "speaker": "",
+      "en": "Now, horses don't come up very often in IELTS, although if you look at my Task 1 Crash Course for Weird Questions, there is an academic writing task which asks you to describe the development of the horse's hoof, believe it or not.",
+      "zh": "马在雅思里不常出现，不过如果你看我的《Task 1 怪题速成课》，那里有一篇学术写作，要求你描述马蹄的发育，信不信由你。",
+      "start": 21.35,
+      "end": 40.54
+    },
+    {
+      "speaker": "",
+      "en": "But apart from that, I could only find this text, which isn't exactly about a horse.",
+      "zh": "但除此之外，我只能找到这篇文本，它其实并不完全是关于一匹马的。",
+      "start": 41.38,
+      "end": 49.35
+    },
+    {
+      "speaker": "",
+      "en": "It's called The White Horse of Uffington, and the white horse is an ancient chalk figure cut into a hillside in England.",
+      "zh": "它叫《The White Horse of Uffington》（Uffington 白马），这匹白马是英格兰山坡上刻出的一幅古代白垩图案。",
+      "start": 49.88,
+      "end": 63.99
+    },
+    {
+      "speaker": "",
+      "en": "I've seen this particular topic about ancient, mysterious drawings elsewhere in IELTS.",
+      "zh": "我在雅思的其他地方见过这个关于古代神秘图画的特定话题。",
+      "start": 82.57,
+      "end": 91.38
+    },
+    {
+      "speaker": "",
+      "en": "There's one about the Nazca lines in Peru, so it's really well worth doing this and learning a bit about this topic.",
+      "zh": "有一篇关于秘鲁纳斯卡线条的，所以真的很值得做这篇、了解一下这个话题。",
+      "start": 91.44,
+      "end": 102.98
+    },
+    {
+      "speaker": "",
+      "en": "Interestingly, it's passage one, but it seems to follow a kind of research-based structure.",
+      "zh": "有趣的是，它是第一篇阅读，但它似乎遵循一种以研究为基础的结构。",
+      "start": 103.84,
+      "end": 114.64
+    },
+    {
+      "speaker": "",
+      "en": "So if you've done my reading course, you'll know I talk about two different types of reading.",
+      "zh": "如果你上过我的阅读课程，你会知道我讲过两种不同类型的阅读。",
+      "start": 115.0,
+      "end": 122.13
+    },
+    {
+      "speaker": "",
+      "en": "One is mostly just factual and it's chronological.",
+      "zh": "一种主要是事实性的，按时间顺序排列。",
+      "start": 122.8,
+      "end": 127.66
+    },
+    {
+      "speaker": "",
+      "en": "It goes in order of time.",
+      "zh": "它按时间顺序展开。",
+      "start": 127.72,
+      "end": 129.76
+    },
+    {
+      "speaker": "",
+      "en": "So that often relates to people like scientists or artists and their life history.",
+      "zh": "这常常与科学家或艺术家之类的人及其生平有关。",
+      "start": 129.89,
+      "end": 137.24
+    },
+    {
+      "speaker": "",
+      "en": "The other type is the more difficult one and it's the type of reading that you'll get at university.",
+      "zh": "另一种是更难的那种，是你在大学里会遇到的阅读类型。",
+      "start": 137.26,
+      "end": 145.69
+    },
+    {
+      "speaker": "",
+      "en": "There's a problem that's introduced, something controversial, something people don't agree about, and then they try to find evidence to either prove or disprove a theory.",
+      "zh": "先提出一个问题，某种有争议、人们意见不一的事情，然后他们试图寻找证据来证明或推翻一个理论。",
+      "start": 146.09,
+      "end": 161.09
+    },
+    {
+      "speaker": "",
+      "en": "And that's exactly what we've got here.",
+      "zh": "这正是我们在这里遇到的。",
+      "start": 161.56,
+      "end": 164.72
+    },
+    {
+      "speaker": "",
+      "en": "So the question arises about, well, when this horse was made.",
+      "zh": "问题出现了：这匹马是什么时候制作的？",
+      "start": 165.26,
+      "end": 172.79
+    },
+    {
+      "speaker": "",
+      "en": "The text says it was probably created in the late Bronze Age.",
+      "zh": "文本说，它很可能创作于青铜时代晚期。",
+      "start": 173.77,
+      "end": 178.64
+    },
+    {
+      "speaker": "",
+      "en": "But this is debated, and this is what we will learn more about in the text, and also later, whether it has tribal, religious or cultural significance.",
+      "zh": "但这一点存在争议，这也是我们将在文本中、以及之后进一步了解的，还有它是否具有部落、宗教或文化意义。",
+      "start": 179.54,
+      "end": 196.48
+    },
+    {
+      "speaker": "",
+      "en": "So it starts.",
+      "zh": "文本是这样开始的。",
+      "start": 197.31,
+      "end": 199.55
+    },
+    {
+      "speaker": "",
+      "en": "The first paragraph is always the background.",
+      "zh": "第一段总是背景。",
+      "start": 200.33,
+      "end": 202.83
+    },
+    {
+      "speaker": "",
+      "en": "It gives us this word geoglyphs, and it tells us there in paragraph one that there are about 56 of these hill figures in England.",
+      "zh": "它给我们 geoglyphs（地画）这个词，并告诉我们，在第一段里，英格兰大约有 56 幅这样的山丘图案。",
+      "start": 202.87,
+      "end": 216.35
+    },
+    {
+      "speaker": "",
+      "en": "They're made of chalk and chalk is a kind of soft white stone.",
+      "zh": "它们由白垩制成，白垩是一种柔软的白色石头。",
+      "start": 218.16,
+      "end": 225.55
+    },
+    {
+      "speaker": "",
+      "en": "The problem is introduced in paragraph two: that this Uffington White Horse — Uffington is just a place — is older than previously thought.",
+      "zh": "问题在第二段提出：这匹 Uffington 白马——Uffington 只是一个地名——比以前认为的更古老。",
+      "start": 227.41,
+      "end": 240.73
+    },
+    {
+      "speaker": "",
+      "en": "Now, you might think, well, so what?",
+      "zh": "你可能会想，那又怎样？",
+      "start": 241.17,
+      "end": 243.13
+    },
+    {
+      "speaker": "",
+      "en": "Well, again, this comes from a real news item.",
+      "zh": "同样，这来自一条真实的新闻。",
+      "start": 243.67,
+      "end": 248.38
+    },
+    {
+      "speaker": "",
+      "en": "I found it on a website called World History Encyclopedia.",
+      "zh": "我在一个叫 World History Encyclopedia（世界历史百科全书）的网站上找到了它。",
+      "start": 248.88,
+      "end": 255.37
+    },
+    {
+      "speaker": "",
+      "en": "You can see the actual text there.",
+      "zh": "你可以在那里看到原文。",
+      "start": 255.87,
+      "end": 257.91
+    },
+    {
+      "speaker": "",
+      "en": "And this is big news that they've discovered that it might not be as recent as they think.",
+      "zh": "这是一个大新闻：他们发现它可能不像他们以为的那么新近。",
+      "start": 258.63,
+      "end": 268.11
+    },
+    {
+      "speaker": "",
+      "en": "It could be much older.",
+      "zh": "它可能古老得多。",
+      "start": 268.17,
+      "end": 269.55
+    },
+    {
+      "speaker": "",
+      "en": "So that was the news item.",
+      "zh": "这就是那条新闻。",
+      "start": 269.61,
+      "end": 271.99
+    },
+    {
+      "speaker": "",
+      "en": "It tells us a bit in paragraph three about how these geoglyphs were made and preserved.",
+      "zh": "第三段告诉我们一些这些地画是如何制作和保存的。",
+      "start": 272.5,
+      "end": 281.69
+    },
+    {
+      "speaker": "",
+      "en": "And then it gives us almost four paragraphs giving evidence about why they thought it was created in the Bronze Age.",
+      "zh": "然后它用了将近四段来给出证据，说明为什么他们认为它创作于青铜时代。",
+      "start": 282.23,
+      "end": 292.79
+    },
+    {
+      "speaker": "",
+      "en": "So it talks about the shape of the horse and then about the landscape and then about early records.",
+      "zh": "它讲了马的形状，然后讲地貌，然后讲早期记录。",
+      "start": 293.27,
+      "end": 301.61
+    },
+    {
+      "speaker": "",
+      "en": "Finally, it comes to the last section, when it tells us about more recent scientific testing and a new date for the horse.",
+      "zh": "最后到了最后一部分，告诉我们更近期的科学检测以及马的一个新年代。",
+      "start": 302.93,
+      "end": 312.85
+    },
+    {
+      "speaker": "",
+      "en": "And it concludes just by saying it doesn't really matter when the date was.",
+      "zh": "结尾只是说，年代到底是什么时候其实并不重要。",
+      "start": 313.41,
+      "end": 319.92
+    },
+    {
+      "speaker": "",
+      "en": "The importance is what it tells us about the people at that time and how they worshipped and what they thought and why these geoglyphs are important. So yes, this is the structure of an academic text and this is why you need to become familiar with this type of reading, because it's what you will need to study at university. So let's go through it.",
+      "zh": "重要的是它告诉我们那个时代的人们什么，他们如何崇拜、如何思考，以及为什么这些地画重要。所以是的，这就是一篇学术文本的结构，这也是为什么你需要熟悉这种类型的阅读，因为这是你在大学学习时需要的。好，我们来过一遍。",
+      "start": 319.95,
+      "end": 355.77
+    },
+    {
+      "speaker": "",
+      "en": "There are two sets of questions.",
+      "zh": "有两组题。",
+      "start": 356.19,
+      "end": 358.91
+    },
+    {
+      "speaker": "",
+      "en": "The usual true, false, not given and gap fill.",
+      "zh": "常见的判断题（对、错、未给出）和填空题。",
+      "start": 359.57,
+      "end": 363.6
+    },
+    {
+      "speaker": "",
+      "en": "And by the way, they also give you after the reading four items of vocabulary.",
+      "zh": "顺便说一下，他们在阅读之后还给了你四个词汇条目。",
+      "start": 364.24,
+      "end": 371.71
+    },
+    {
+      "speaker": "",
+      "en": "So you don't need to know these, but they tell us about the Iron Age, the Bronze Age, the Neolithic period.",
+      "zh": "你不需要知道这些，但他们告诉我们铁器时代、青铜时代、新石器时代。",
+      "start": 371.75,
+      "end": 382.17
+    },
+    {
+      "speaker": "",
+      "en": "And finally, the word Celtic comes up at the end and they tell us Celtic means an ancient people who migrated from Europe to Britain before the Romans.",
+      "zh": "最后，Celtic（凯尔特的）这个词在结尾出现，他们告诉我们 Celtic 指的是在罗马人之前从欧洲迁徙到不列颠的一个古代民族。",
+      "start": 382.77,
+      "end": 395.95
+    },
+    {
+      "speaker": "",
+      "en": "So they do give you some of that vocabulary again, so no need to worry about it.",
+      "zh": "他们确实又给了你一些这样的词汇，所以不用担心。",
+      "start": 396.53,
+      "end": 402.08
+    },
+    {
+      "speaker": "",
+      "en": "Let's look at the true, false and not given.",
+      "zh": "我们来看判断题。",
+      "start": 403.26,
+      "end": 406.82
+    },
+    {
+      "speaker": "",
+      "en": "Now, how many of these can we guess from that summary?",
+      "zh": "从那个总结中，我们能猜出其中多少？",
+      "start": 407.11,
+      "end": 411.35
+    },
+    {
+      "speaker": "",
+      "en": "So the first one is: most geoglyphs in England are located in a particular area of the country, so that keyword most is dangerous.",
+      "zh": "第一题是：英格兰的大多数地画位于该国的一个特定地区，所以关键词 most（大多数）很危险。",
+      "start": 412.45,
+      "end": 429.92
+    },
+    {
+      "speaker": "",
+      "en": "We need to look for something which tells us this.",
+      "zh": "我们需要找告诉我们这一点的东西。",
+      "start": 431.02,
+      "end": 437.35
+    },
+    {
+      "speaker": "",
+      "en": "So what does it say?",
+      "zh": "原文是怎么说的？",
+      "start": 437.75,
+      "end": 439.15
+    },
+    {
+      "speaker": "",
+      "en": "In the introduction it says there are 56 hill figures in England, with the vast majority in the country's southern counties.",
+      "zh": "在引言中它说，英格兰有 56 幅山丘图案，绝大多数位于该国南部的郡。",
+      "start": 439.56,
+      "end": 451.43
+    },
+    {
+      "speaker": "",
+      "en": "So absolutely, yes, the vast majority is a synonym for most in a particular area.",
+      "zh": "绝对是的，the vast majority（绝大多数）是 most 在一个特定地区的同义表达。",
+      "start": 452.05,
+      "end": 460.67
+    },
+    {
+      "speaker": "",
+      "en": "Yes, in the southern counties.",
+      "zh": "是的，在南部的郡。",
+      "start": 461.05,
+      "end": 463.55
+    },
+    {
+      "speaker": "",
+      "en": "So the first one is most definitely true.",
+      "zh": "所以第一题是“对”（most true）。",
+      "start": 463.61,
+      "end": 465.81
+    },
+    {
+      "speaker": "",
+      "en": "Now the second one: we always say to take care with comparisons, and it says there are more geoglyphs in the shape of a horse than any other creature.",
+      "zh": "第二题，我们总是说要小心比较，它说马形状的地画比任何其他生物形状的都多。",
+      "start": 465.83,
+      "end": 482.43
+    },
+    {
+      "speaker": "",
+      "en": "So there's a comparison there.",
+      "zh": "这里有一个比较。",
+      "start": 482.91,
+      "end": 484.61
+    },
+    {
+      "speaker": "",
+      "en": "Comparisons should ring alarm bells for you, because usually there's no comparison in the text, and that's the same here.",
+      "zh": "比较应该为你敲响警钟，因为通常文本里没有比较，这里也一样。",
+      "start": 485.19,
+      "end": 497.86
+    },
+    {
+      "speaker": "",
+      "en": "It does not mention how many of these are horse shaped.",
+      "zh": "它没有提到其中有多少是马形状的。",
+      "start": 498.48,
+      "end": 503.09
+    },
+    {
+      "speaker": "",
+      "en": "It just says the figures include giants, horses, crosses and badges.",
+      "zh": "它只是说这些图案包括巨人、马、十字架和徽章。",
+      "start": 503.47,
+      "end": 509.07
+    },
+    {
+      "speaker": "",
+      "en": "So number two is not given.",
+      "zh": "所以第二题是“未给出”。",
+      "start": 509.77,
+      "end": 511.76
+    },
+    {
+      "speaker": "",
+      "en": "So we know we're still in paragraph one because we're coming up to the third true, false question.",
+      "zh": "我们知道我们还在第一段，因为我们要来到第三道判断题了。",
+      "start": 511.8,
+      "end": 521.39
+    },
+    {
+      "speaker": "",
+      "en": "It's about the recent dating of the Uffington White Horse.",
+      "zh": "它是关于 Uffington 白马的近期定年的。",
+      "start": 522.32,
+      "end": 526.88
+    },
+    {
+      "speaker": "",
+      "en": "It indicates that people were mistaken about its age.",
+      "zh": "表明人们对它的年代判断错了。",
+      "start": 527.54,
+      "end": 533.25
+    },
+    {
+      "speaker": "",
+      "en": "So in paragraph two it says the White Horse has recently been redated and shown to be even older than the previous date.",
+      "zh": "第二段说，白马最近被重新定年，显示它甚至比之前的年代更古老。",
+      "start": 534.11,
+      "end": 549.17
+    },
+    {
+      "speaker": "",
+      "en": "So yes, it has recently been redated and this indicates that people were mistaken about its age.",
+      "zh": "是的，它最近被重新定年了，这表明人们对它的年代判断错了。",
+      "start": 549.86,
+      "end": 558.83
+    },
+    {
+      "speaker": "",
+      "en": "So number three is also true.",
+      "zh": "所以第三题也是“对”。",
+      "start": 559.37,
+      "end": 562.61
+    },
+    {
+      "speaker": "",
+      "en": "Number four: historians have come to an agreement about the origins of another called the Long Man of Wilmington.",
+      "zh": "第四题：历史学家已经就另一个叫 Long Man of Wilmington（Wilmington 长人）的地画的起源达成了一致。",
+      "start": 562.63,
+      "end": 576.28
+    },
+    {
+      "speaker": "",
+      "en": "Now, those are capital letters.",
+      "zh": "那些是大写字母。",
+      "start": 576.76,
+      "end": 578.54
+    },
+    {
+      "speaker": "",
+      "en": "You can find them easily like that in paragraph two, the Long Man of Wilmington.",
+      "zh": "你很容易在第二段找到它们，Long Man of Wilmington。",
+      "start": 578.98,
+      "end": 585.03
+    },
+    {
+      "speaker": "",
+      "en": "What does it say about this geoglyph?",
+      "zh": "原文对这个地画说了什么？",
+      "start": 585.47,
+      "end": 589.22
+    },
+    {
+      "speaker": "",
+      "en": "It says: more controversial is the date of the Long Man of Wilmington.",
+      "zh": "它说，更有争议的是 Long Man of Wilmington 的年代。",
+      "start": 590.08,
+      "end": 598.69
+    },
+    {
+      "speaker": "",
+      "en": "And you can see a perfect controversy structure here that we use in task two.",
+      "zh": "你可以看到这里有一个完美的争议结构，我们在任务二里用它。",
+      "start": 598.99,
+      "end": 605.48
+    },
+    {
+      "speaker": "",
+      "en": "It says, sorry, task two writing.",
+      "zh": "它说，抱歉，任务二写作。",
+      "start": 605.98,
+      "end": 609.59
+    },
+    {
+      "speaker": "",
+      "en": "We use this in the introduction.",
+      "zh": "我们在引言里用它。",
+      "start": 609.75,
+      "end": 611.79
+    },
+    {
+      "speaker": "",
+      "en": "It says: while many historians are convinced the figure is prehistoric, others believe it was the work of an artistic monk between the 11th and 15th centuries.",
+      "zh": "它说，虽然许多历史学家确信这个图案是史前的，但其他人认为它是一位有艺术天赋的修道士在 11 至 15 世纪之间的作品。",
+      "start": 611.95,
+      "end": 628.51
+    },
+    {
+      "speaker": "",
+      "en": "So you can see there you've got two points of view which differ and it's controversial.",
+      "zh": "你可以看到那里有两个不同的观点，而且它有争议。",
+      "start": 629.23,
+      "end": 636.72
+    },
+    {
+      "speaker": "",
+      "en": "So have historians come to an agreement?",
+      "zh": "历史学家达成一致了吗？",
+      "start": 637.14,
+      "end": 641.15
+    },
+    {
+      "speaker": "",
+      "en": "The answer is no because the date of the Wilmington man is still controversial.",
+      "zh": "答案是没有，因为 Wilmington 长人的年代仍然有争议。",
+      "start": 641.63,
+      "end": 651.34
+    },
+    {
+      "speaker": "",
+      "en": "They don't agree about it.",
+      "zh": "他们对此意见不一。",
+      "start": 651.46,
+      "end": 653.05
+    },
+    {
+      "speaker": "",
+      "en": "Now, number five, I've mentioned this about how the geoglyphs were created.",
+      "zh": "第五题，我提到过地画是如何创作的。",
+      "start": 654.85,
+      "end": 662.04
+    },
+    {
+      "speaker": "",
+      "en": "We know that they are, well, made of chalk, white chalk.",
+      "zh": "我们知道它们是由白垩、白色的白垩制成的。",
+      "start": 662.06,
+      "end": 667.63
+    },
+    {
+      "speaker": "",
+      "en": "And number five says: geoglyphs were created by people placing the white chalk on the hillside.",
+      "zh": "第五题说，地画是人们把白色白垩放在山坡上创作出来的。",
+      "start": 667.65,
+      "end": 678.47
+    },
+    {
+      "speaker": "",
+      "en": "So we have to go to paragraph three and find out how they created these pictures.",
+      "zh": "我们必须去第三段，找出他们是如何创作这些图画的。",
+      "start": 679.39,
+      "end": 688.21
+    },
+    {
+      "speaker": "",
+      "en": "It says: the method of cutting these huge figures was simply to remove the overlying grass to reveal the gleaming white chalk below.",
+      "zh": "原文说，刻出这些巨大图案的方法，仅仅是去除覆盖的草，露出下面闪亮的白色白垩。",
+      "start": 689.37,
+      "end": 705.07
+    },
+    {
+      "speaker": "",
+      "en": "So that's how they did it.",
+      "zh": "他们就是这样做的。",
+      "start": 706.59,
+      "end": 708.21
+    },
+    {
+      "speaker": "",
+      "en": "They removed the grass to reveal the chalk under the grass.",
+      "zh": "他们去除草，露出草下面的白垩。",
+      "start": 708.25,
+      "end": 715.1
+    },
+    {
+      "speaker": "",
+      "en": "Now go back to the question.",
+      "zh": "回到题目。",
+      "start": 715.74,
+      "end": 718.04
+    },
+    {
+      "speaker": "",
+      "en": "It says that the people placed white chalk on the hillside.",
+      "zh": "它说人们把白色白垩放在了山坡上。",
+      "start": 718.09,
+      "end": 723.91
+    },
+    {
+      "speaker": "",
+      "en": "Is that true?",
+      "zh": "这是真的吗？",
+      "start": 724.57,
+      "end": 725.48
+    },
+    {
+      "speaker": "",
+      "en": "No, the chalk was already on the hillside, but it was under the grass.",
+      "zh": "不，白垩本来就在山坡上，只是在草下面。",
+      "start": 725.5,
+      "end": 734.09
+    },
+    {
+      "speaker": "",
+      "en": "So number five is false.",
+      "zh": "所以第五题是“错”。",
+      "start": 734.83,
+      "end": 737.9
+    },
+    {
+      "speaker": "",
+      "en": "Number six: many geoglyphs in England are no longer visible.",
+      "zh": "第六题：英格兰的许多地画已不再可见。",
+      "start": 740.68,
+      "end": 747.87
+    },
+    {
+      "speaker": "",
+      "en": "So when we go to find the next sentence about the grass, it says: however, the grass would soon grow over the geoglyph again.",
+      "zh": "当我们去找关于草的下一句时，它说，然而，草很快会再次长满地画。",
+      "start": 748.82,
+      "end": 763.05
+    },
+    {
+      "speaker": "",
+      "en": "One reason that the vast majority of hill figures have disappeared — again, the vast majority, most of the hill figures have disappeared — is that people no longer bothered or remembered to clear away the grass to expose the chalk outline.",
+      "zh": "绝大多数山丘图案已经消失的一个原因——再次，绝大多数，大多数山丘图案已经消失——是人们不再费心或记得清除草来露出白垩轮廓。",
+      "start": 764.96,
+      "end": 790.17
+    },
+    {
+      "speaker": "",
+      "en": "So yes, many, in fact the vast majority, are no longer visible.",
+      "zh": "是的，许多，事实上绝大多数已不再可见。",
+      "start": 790.19,
+      "end": 798.48
+    },
+    {
+      "speaker": "",
+      "en": "So number six is true.",
+      "zh": "所以第六题是“对”。",
+      "start": 799.4,
+      "end": 801.02
+    },
+    {
+      "speaker": "",
+      "en": "And number seven, you could probably guess now.",
+      "zh": "第七题，你现在大概能猜到了。",
+      "start": 801.04,
+      "end": 806.07
+    },
+    {
+      "speaker": "",
+      "en": "The shape of some geoglyphs has been altered over time.",
+      "zh": "一些地画的形状随时间发生了改变。",
+      "start": 806.93,
+      "end": 812.44
+    },
+    {
+      "speaker": "",
+      "en": "So remember we said that the grass grows over the chalk.",
+      "zh": "记住我们说过草会长满白垩。",
+      "start": 813.26,
+      "end": 818.49
+    },
+    {
+      "speaker": "",
+      "en": "Well, it says: furthermore, over hundreds of years, the outlines would sometimes change.",
+      "zh": "原文说，此外，在数百年间，轮廓有时会改变。",
+      "start": 819.09,
+      "end": 828.08
+    },
+    {
+      "speaker": "",
+      "en": "So synonym there, change and alter.",
+      "zh": "这里的同义词是 change 和 alter（改变）。",
+      "start": 828.22,
+      "end": 831.04
+    },
+    {
+      "speaker": "",
+      "en": "Due to people not always cutting in exactly the same place, thus creating a different shape.",
+      "zh": "因为人们并不总是恰好在同一个地方切割，从而创造出不同的形状。",
+      "start": 832.3,
+      "end": 841.33
+    },
+    {
+      "speaker": "",
+      "en": "So synonyms again: altered shape, different shape to the original.",
+      "zh": "又是同义词，改变了的形状，与原来不同的形状。",
+      "start": 841.45,
+      "end": 847.7
+    },
+    {
+      "speaker": "",
+      "en": "So number seven is true.",
+      "zh": "所以第七题是“对”。",
+      "start": 847.95,
+      "end": 850.39
+    },
+    {
+      "speaker": "",
+      "en": "So the last one, number eight, we've had a nice balance so far of true, false and not given.",
+      "zh": "最后一题，第八题，到目前为止对、错、未给出的分布很均衡。",
+      "start": 852.58,
+      "end": 860.73
+    },
+    {
+      "speaker": "",
+      "en": "Number eight: the fame of the White Horse is due to its size.",
+      "zh": "第八题：白马的名气源于它的大小。",
+      "start": 861.29,
+      "end": 868.48
+    },
+    {
+      "speaker": "",
+      "en": "So turn that into a question.",
+      "zh": "把它变成一个问题。",
+      "start": 869.54,
+      "end": 872.27
+    },
+    {
+      "speaker": "",
+      "en": "Why is the Uffington White Horse so famous?",
+      "zh": "为什么 Uffington 白马如此有名？",
+      "start": 872.31,
+      "end": 877.77
+    },
+    {
+      "speaker": "",
+      "en": "Well, there's no mention of that.",
+      "zh": "原文没有提到这一点。",
+      "start": 879.03,
+      "end": 882.31
+    },
+    {
+      "speaker": "",
+      "en": "There's no mention why it's famous.",
+      "zh": "没有提到它为什么有名。",
+      "start": 882.91,
+      "end": 885.78
+    },
+    {
+      "speaker": "",
+      "en": "In fact, to be honest, I had never heard of it before I read this text.",
+      "zh": "事实上，说实话，在读这篇文本之前我从未听说过它。",
+      "start": 886.9,
+      "end": 893.91
+    },
+    {
+      "speaker": "",
+      "en": "The word famous comes up.",
+      "zh": "famous（有名的）这个词出现了。",
+      "start": 894.85,
+      "end": 896.49
+    },
+    {
+      "speaker": "",
+      "en": "It does say in paragraph two.",
+      "zh": "它确实在第二段说了。",
+      "start": 898.15,
+      "end": 901.8
+    },
+    {
+      "speaker": "",
+      "en": "It does say: the most famous of these figures is perhaps also the most mysterious.",
+      "zh": "它确实说，这些图案中最有名的也许也是最神秘的。",
+      "start": 902.3,
+      "end": 908.61
+    },
+    {
+      "speaker": "",
+      "en": "So, yes, it is the most famous.",
+      "zh": "是的，它是最有名的。",
+      "start": 909.77,
+      "end": 912.15
+    },
+    {
+      "speaker": "",
+      "en": "It's the most mysterious.",
+      "zh": "它是最神秘的。",
+      "start": 912.37,
+      "end": 913.63
+    },
+    {
+      "speaker": "",
+      "en": "But it doesn't say anything about why it's so famous.",
+      "zh": "但它没有说它为什么如此有名。",
+      "start": 914.42,
+      "end": 919.56
+    },
+    {
+      "speaker": "",
+      "en": "It certainly doesn't say it's because of its size.",
+      "zh": "它当然没有说是因为它的大小。",
+      "start": 919.66,
+      "end": 924.65
+    },
+    {
+      "speaker": "",
+      "en": "So number eight is not given.",
+      "zh": "所以第八题是“未给出”。",
+      "start": 925.71,
+      "end": 929.39
+    },
+    {
+      "speaker": "",
+      "en": "So we've looked at questions from paragraphs one, two and three.",
+      "zh": "我们看了第一、二、三段的题目。",
+      "start": 932.7,
+      "end": 939.2
+    },
+    {
+      "speaker": "",
+      "en": "So let's jump ahead to the next set of questions, which we can guess will come in paragraph four, because paragraph four relates to the location of the Uffington White Horse.",
+      "zh": "跳到下一组题，我们可以猜它会在第四段，因为第四段与 Uffington 白马的位置有关。",
+      "start": 939.24,
+      "end": 959.74
+    },
+    {
+      "speaker": "",
+      "en": "That's what we're looking for, and it says the horse is situated 2.5 kilometres from Uffington village.",
+      "zh": "这正是我们要找的，它说这匹马位于距 Uffington 村 2.5 公里处。",
+      "start": 959.86,
+      "end": 970.77
+    },
+    {
+      "speaker": "",
+      "en": "So that's the first bullet point.",
+      "zh": "这是第一个要点。",
+      "start": 970.85,
+      "end": 972.77
+    },
+    {
+      "speaker": "",
+      "en": "You can see that's already there.",
+      "zh": "你可以看到它已经在那里了。",
+      "start": 972.85,
+      "end": 975.93
+    },
+    {
+      "speaker": "",
+      "en": "We're looking for the next bullet point: near an ancient road known as the —",
+      "zh": "我们要找下一个要点：在一条被称为……的古代道路附近。",
+      "start": 976.53,
+      "end": 984.86
+    },
+    {
+      "speaker": "",
+      "en": "Now, here is a big clue.",
+      "zh": "这里有一个大线索。",
+      "start": 985.19,
+      "end": 988.52
+    },
+    {
+      "speaker": "",
+      "en": "Whenever you see known as in the reading and even the listening, there are some punctuation clues that help you.",
+      "zh": "每当你在阅读甚至听力中看到 known as（被称为）时，都有一些标点线索能帮你。",
+      "start": 988.54,
+      "end": 999.73
+    },
+    {
+      "speaker": "",
+      "en": "So very often they are in inverted commas or maybe they have capital letters.",
+      "zh": "它们常常在引号里，或者可能有大写字母。",
+      "start": 1005.12,
+      "end": 1011.15
+    },
+    {
+      "speaker": "",
+      "en": "And you need that help here because it's a long sentence.",
+      "zh": "你在这里需要这种帮助，因为这是一个长句。",
+      "start": 1012.72,
+      "end": 1016.56
+    },
+    {
+      "speaker": "",
+      "en": "And it says that the Uffington White Horse is on a steep slope close to the late Bronze Age hillfort of Uffington Castle and below the Ridgeway, which is a long-distance Neolithic track.",
+      "zh": "原文说，Uffington 村的这匹马在一个陡坡上，靠近青铜时代晚期的 Uffington Castle 山丘堡垒，在 Ridgeway 下方，Ridgeway 是一条长距离的新石器时代小径。",
+      "start": 1017.84,
+      "end": 1046.55
+    },
+    {
+      "speaker": "",
+      "en": "So which one of those words could we say it's known as? And I think this is tricky: the answer is the Ridgeway.",
+      "zh": "这些词中哪一个我们可以说它被称为……，我觉得这有点棘手，答案是 the Ridgeway。",
+      "start": 1049.05,
+      "end": 1060.1
+    },
+    {
+      "speaker": "",
+      "en": "It's got a capital R, so that tells us that it's a name, and it's got the before it.",
+      "zh": "它有一个大写的 R，所以这告诉我们它是一个名称，而且它前面有 the。",
+      "start": 1060.38,
+      "end": 1068.62
+    },
+    {
+      "speaker": "",
+      "en": "So that could help you too.",
+      "zh": "这也能帮到你。",
+      "start": 1069.44,
+      "end": 1071.15
+    },
+    {
+      "speaker": "",
+      "en": "So the answer is Ridgeway.",
+      "zh": "所以答案是 Ridgeway。",
+      "start": 1071.89,
+      "end": 1073.69
+    },
+    {
+      "speaker": "",
+      "en": "And they explain that that is a long distance track.",
+      "zh": "他们解释说那是一条长距离小径。",
+      "start": 1074.43,
+      "end": 1078.53
+    },
+    {
+      "speaker": "",
+      "en": "So track being a synonym for road and Neolithic track being a synonym for ancient.",
+      "zh": "track（小径）是 road（道路）的同义词，Neolithic track（新石器时代小径）是 ancient（古代的）的同义表达。",
+      "start": 1078.59,
+      "end": 1088.16
+    },
+    {
+      "speaker": "",
+      "en": "Now, another clue, how could you guess that?",
+      "zh": "还有另一个线索，你怎么能猜到呢？",
+      "start": 1090.33,
+      "end": 1094.19
+    },
+    {
+      "speaker": "",
+      "en": "Well, the next bullet point talks about an ancient cemetery and burial mounds.",
+      "zh": "下一个要点讲一个古代墓地和墓丘。",
+      "start": 1094.53,
+      "end": 1102.06
+    },
+    {
+      "speaker": "",
+      "en": "And that's in the next paragraph.",
+      "zh": "那在下一段。",
+      "start": 1102.72,
+      "end": 1105.16
+    },
+    {
+      "speaker": "",
+      "en": "You can see the burial mounds.",
+      "zh": "你可以看到墓丘。",
+      "start": 1105.18,
+      "end": 1106.94
+    },
+    {
+      "speaker": "",
+      "en": "So that tells you the answer must be in that sentence, and it helps you to focus and not look around anywhere else.",
+      "zh": "这告诉你答案一定在那个句子里，它帮你聚焦，不用去其他地方找。",
+      "start": 1107.46,
+      "end": 1118.05
+    },
+    {
+      "speaker": "",
+      "en": "Use the headings in the summary too.",
+      "zh": "也要利用总结中的标题。",
+      "start": 1120.67,
+      "end": 1123.47
+    },
+    {
+      "speaker": "",
+      "en": "So the next heading is all about the dating of the horse.",
+      "zh": "下一个标题全是关于马的定年的。",
+      "start": 1123.71,
+      "end": 1128.94
+    },
+    {
+      "speaker": "",
+      "en": "So we can jump again to paragraph six where we see lots of dates.",
+      "zh": "我们可以再次跳到第六段，那里有很多日期。",
+      "start": 1129.22,
+      "end": 1135.08
+    },
+    {
+      "speaker": "",
+      "en": "We've got the 1070s there.",
+      "zh": "那里有 1070 年代。",
+      "start": 1135.16,
+      "end": 1137.43
+    },
+    {
+      "speaker": "",
+      "en": "You can see it and that's our first bullet point.",
+      "zh": "你可以看到它，这是我们的第一个要点。",
+      "start": 1137.45,
+      "end": 1141.03
+    },
+    {
+      "speaker": "",
+      "en": "It says the first reference to White Horse Hill appears in something from the 1070s, so that preposition might help us.",
+      "zh": "它说，对 White Horse Hill（白马山）的第一次提及出现在 1070 年代的某种东西中，所以那个介词可能帮到我们。",
+      "start": 1142.17,
+      "end": 1153.52
+    },
+    {
+      "speaker": "",
+      "en": "It says: the earliest evidence of a horse at Uffington is from the 1070s, when White Horse Hill is mentioned in documents.",
+      "zh": "它说，Uffington 有马的最早证据来自 1070 年代，当时 White Horse Hill 在文件中被提及。",
+      "start": 1154.2,
+      "end": 1166.99
+    },
+    {
+      "speaker": "",
+      "en": "That's it.",
+      "zh": "就这些。",
+      "start": 1167.49,
+      "end": 1167.93
+    },
+    {
+      "speaker": "",
+      "en": "Documents is our answer and the in did help there.",
+      "zh": "Documents（文件）是我们的答案，in 确实帮了忙。",
+      "start": 1168.53,
+      "end": 1172.16
+    },
+    {
+      "speaker": "",
+      "en": "I have to say we can skip the next bullet point.",
+      "zh": "我得说我们可以跳过下一个要点。",
+      "start": 1172.28,
+      "end": 1176.96
+    },
+    {
+      "speaker": "",
+      "en": "Just look at the numbers.",
+      "zh": "只看数字。",
+      "start": 1177.59,
+      "end": 1178.87
+    },
+    {
+      "speaker": "",
+      "en": "It's about coins from 100 BCE.",
+      "zh": "它是关于公元前 100 年的硬币的。",
+      "start": 1178.95,
+      "end": 1183.23
+    },
+    {
+      "speaker": "",
+      "en": "So quickly find them: BCE, coins.",
+      "zh": "快速找到它们，公元前的硬币。",
+      "start": 1183.91,
+      "end": 1186.94
+    },
+    {
+      "speaker": "",
+      "en": "Skip that and then move to the third bullet point.",
+      "zh": "跳过那个，然后转到第三个要点。",
+      "start": 1187.02,
+      "end": 1193.37
+    },
+    {
+      "speaker": "",
+      "en": "According to analysis of the surrounding something, the horse is late Bronze Age.",
+      "zh": "根据对周围某种东西的分析，这匹马是青铜时代晚期的。",
+      "start": 1193.39,
+      "end": 1202.56
+    },
+    {
+      "speaker": "",
+      "en": "So, surrounding what? What was around the horse that they analysed? So paragraph seven, testing, there's your analysis: testing was carried out on soil from two of the layers of the horse's body, so the testing was carried out on soil and 11 is the answer, soil, the surrounding soil, S-O-I-L is the answer. The final part of the summary is possible reasons for the creation of the horse. The first idea is that it's an emblem to indicate land ownership, so we can see that in paragraph eight: a tribal emblem, like a symbol, marking the land of the inhabitants.",
+      "zh": "周围的什么？马周围有什么他们分析了？第七段，检测，这里是你的分析：对马身体两层中的土壤进行了检测，所以检测是在土壤上进行的，第 11 题的答案是 soil，周围的土壤，S-O-I-L 是答案。总结的最后一部分是马被创作的可能原因，第一个想法是它是一个表明土地所有权的徽章，所以我们可以在第八段看到这一点，一个部落徽章，像一个标志，标记着居民的土地。",
+      "start": 1202.7,
+      "end": 1260.6
+    },
+    {
+      "speaker": "",
+      "en": "OK, skip that one.",
+      "zh": "好，跳过那个。",
+      "start": 1261.06,
+      "end": 1262.22
+    },
+    {
+      "speaker": "",
+      "en": "Go to the next one.",
+      "zh": "转到下一个。",
+      "start": 1262.26,
+      "end": 1263.16
+    },
+    {
+      "speaker": "",
+      "en": "Formed part of an ancient ritual.",
+      "zh": "构成了一个古代仪式的一部分。",
+      "start": 1264.42,
+      "end": 1267.4
+    },
+    {
+      "speaker": "",
+      "en": "So here we've got Bronze/Iron Age ritual.",
+      "zh": "这里我们有青铜、铁器时代仪式。",
+      "start": 1268.28,
+      "end": 1272.99
+    },
+    {
+      "speaker": "",
+      "en": "So we know that the answer is going to come in the next line.",
+      "zh": "我们知道答案将在下一行出现。",
+      "start": 1273.59,
+      "end": 1278.66
+    },
+    {
+      "speaker": "",
+      "en": "It was a representation of goddess Epona.",
+      "zh": "它是女神 Epona 的代表。",
+      "start": 1280.0,
+      "end": 1283.72
+    },
+    {
+      "speaker": "",
+      "en": "So capital letter there.",
+      "zh": "那里有一个大写字母。",
+      "start": 1283.8,
+      "end": 1285.4
+    },
+    {
+      "speaker": "",
+      "en": "Very nice, easy to find.",
+      "zh": "很好，很容易找到。",
+      "start": 1286.18,
+      "end": 1287.96
+    },
+    {
+      "speaker": "",
+      "en": "Who was Epona?",
+      "zh": "Epona 是谁？",
+      "start": 1288.12,
+      "end": 1289.78
+    },
+    {
+      "speaker": "",
+      "en": "She was worshipped as a protector of horses and for her associations with fertility.",
+      "zh": "她被崇拜为马的保护者，并因她与生育的联系而受崇拜。",
+      "start": 1291.2,
+      "end": 1300.41
+    },
+    {
+      "speaker": "",
+      "en": "So two things, horses and fertility.",
+      "zh": "两件事：马和生育。",
+      "start": 1300.47,
+      "end": 1303.66
+    },
+    {
+      "speaker": "",
+      "en": "And we can see those two things in the gap.",
+      "zh": "我们可以在空里看到这两件事。",
+      "start": 1304.18,
+      "end": 1306.72
+    },
+    {
+      "speaker": "",
+      "en": "She was associated with protection of horses.",
+      "zh": "她与马的保护有关。",
+      "start": 1307.42,
+      "end": 1311.43
+    },
+    {
+      "speaker": "",
+      "en": "And gap twelve is fertility.",
+      "zh": "第 12 个空是 fertility（生育）。",
+      "start": 1311.47,
+      "end": 1315.85
+    },
+    {
+      "speaker": "",
+      "en": "Now the last one, gap 13, was a representation of a Welsh goddess, a Welsh goddess, capital W.",
+      "zh": "最后一个，第 13 个空，是一个威尔士女神的代表，一个威尔士女神，大写的 W。",
+      "start": 1318.31,
+      "end": 1330.71
+    },
+    {
+      "speaker": "",
+      "en": "Let's find Welsh. There we are. Called — again that clue, remember we said known as is often a clue. It makes it easier to find.",
+      "zh": "让我们找 Welsh（威尔士的），我们找到了。再次，那个线索，记住我们说过 known as 常常是一个线索，它使寻找更容易。",
+      "start": 1330.77,
+      "end": 1341.2
+    },
+    {
+      "speaker": "",
+      "en": "We're looking for a name, a capital letter, and that comes up right in the last bit, where it says Rhiannon, described in later Welsh mythology as a beautiful woman dressed in gold and riding a white horse.",
+      "zh": "我们要找一个名字，一个大写字母，它就在最后一部分出现，那里说 Rhiannon，在后来的威尔士神话中被描述为一位身着金衣、骑着白马的美丽女子。",
+      "start": 1341.26,
+      "end": 1360.06
+    },
+    {
+      "speaker": "",
+      "en": "So the answer is Rhiannon.",
+      "zh": "所以答案是 Rhiannon。",
+      "start": 1360.42,
+      "end": 1362.75
+    },
+    {
+      "speaker": "",
+      "en": "Remember to copy it exactly from the text.",
+      "zh": "记住要从文本中准确抄写。",
+      "start": 1363.77,
+      "end": 1366.45
+    },
+    {
+      "speaker": "",
+      "en": "Don't worry about spelling.",
+      "zh": "不用担心拼写。",
+      "start": 1366.5,
+      "end": 1368.18
+    },
+    {
+      "speaker": "",
+      "en": "If you don't know the word, just copy it.",
+      "zh": "如果你不知道这个词，抄下来就行。",
+      "start": 1368.46,
+      "end": 1370.69
+    },
+    {
+      "speaker": "",
+      "en": "So that is the story of the Uffington White Horse.",
+      "zh": "这就是 Uffington 白马的故事。",
+      "start": 1373.75,
+      "end": 1379.62
+    },
+    {
+      "speaker": "",
+      "en": "I've taken a few really important words of vocabulary from this reading.",
+      "zh": "我从这篇阅读中挑了几个真正重要的词汇。",
+      "start": 1380.3,
+      "end": 1387.24
+    },
+    {
+      "speaker": "",
+      "en": "If you're in the Bronze Academy, you can find this under the topic civilisation, and a few things I think that come up so often are things like the burial mounds, so burial, to bury, ancient graves, things like that; prehistoric, a time before written history; local customs, traditional ways of behaving in a community; native mythology, traditional stories of a local culture.",
+      "zh": "如果你在 Bronze Academy，你可以在文明话题下找到这个，我认为经常出现的一些东西是墓丘，所以 burial（埋葬）、to bury（埋）、古代坟墓之类的东西；prehistoric（史前的），有文字记载的历史之前的时期；local customs（当地习俗），社区中传统的行为方式；native mythology（本土神话），当地文化的传统故事。",
+      "start": 1387.72,
+      "end": 1423.82
+    },
+    {
+      "speaker": "",
+      "en": "Ritual is a traditional ceremony.",
+      "zh": "Ritual（仪式）是一种传统典礼。",
+      "start": 1424.94,
+      "end": 1427.85
+    },
+    {
+      "speaker": "",
+      "en": "Fertility, the ability to produce new life, and economic significance.",
+      "zh": "Fertility（生育），产生新生命的能力，以及 economic significance（经济意义）。",
+      "start": 1427.87,
+      "end": 1435.24
+    },
+    {
+      "speaker": "",
+      "en": "Remember those texts about Easter Island?",
+      "zh": "还记得那些关于复活节岛的文本吗？",
+      "start": 1436.02,
+      "end": 1439.72
+    },
+    {
+      "speaker": "",
+      "en": "For example, all of these texts often mention the economic significance, the importance for trade or wealth.",
+      "zh": "例如，所有这些文本常常提到经济意义，对贸易或财富的重要性。",
+      "start": 1440.46,
+      "end": 1450.53
+    },
+    {
+      "speaker": "",
+      "en": "And it might be useful to learn some of these expressions when you get these questions about describing a traditional celebration in your country.",
+      "zh": "当你遇到描述你国家传统庆祝活动的问题时，学习其中一些表达可能会有用。",
+      "start": 1452.3,
+      "end": 1464.99
+    },
+    {
+      "speaker": "",
+      "en": "So things like celebrations give us a sense of belonging.",
+      "zh": "比如庆祝活动给我们一种归属感。",
+      "start": 1468.12,
+      "end": 1473.39
+    },
+    {
+      "speaker": "",
+      "en": "People wear traditional clothes to honour ancient customs or ancestral customs.",
+      "zh": "人们穿传统服装来纪念古代习俗或祖先的习俗。",
+      "start": 1474.35,
+      "end": 1482.48
+    },
+    {
+      "speaker": "",
+      "en": "These celebrations or festivals are rooted in history.",
+      "zh": "这些庆祝活动或节日植根于历史。",
+      "start": 1483.48,
+      "end": 1489.81
+    },
+    {
+      "speaker": "",
+      "en": "They are passed down through generations.",
+      "zh": "它们代代相传。",
+      "start": 1492.03,
+      "end": 1495.92
+    },
+    {
+      "speaker": "",
+      "en": "There is a festive atmosphere in the streets.",
+      "zh": "街道上有节日的气氛。",
+      "start": 1496.69,
+      "end": 1499.94
+    },
+    {
+      "speaker": "",
+      "en": "It's a communal celebration.",
+      "zh": "这是一个社区庆祝活动。",
+      "start": 1500.24,
+      "end": 1502.46
+    },
+    {
+      "speaker": "",
+      "en": "It's a family reunion, a time when family members meet.",
+      "zh": "这是一个家庭团聚，家庭成员相聚的时刻。",
+      "start": 1503.72,
+      "end": 1508.13
+    },
+    {
+      "speaker": "",
+      "en": "It has symbolic meaning and people wear traditional costumes.",
+      "zh": "它有象征意义，人们穿传统服装。",
+      "start": 1509.03,
+      "end": 1514.89
+    },
+    {
+      "speaker": "",
+      "en": "It's part of our local heritage and it is often a public holiday.",
+      "zh": "它是我们当地遗产的一部分，而且常常是公共假日。",
+      "start": 1515.6,
+      "end": 1522.66
+    },
+    {
+      "speaker": "",
+      "en": "So everyone can get together, exchange gifts, decorate the house and maybe pay respect to their ancestors.",
+      "zh": "每个人都可以聚在一起，交换礼物，装饰房子，也许向祖先致敬。",
+      "start": 1523.29,
+      "end": 1533.2
+    },
+    {
+      "speaker": "",
+      "en": "So key vocabulary coming from that text there that you can use in your speaking test.",
+      "zh": "这就是那篇文本中的关键词汇，你可以在口语考试中使用。",
+      "start": 1533.3,
+      "end": 1540.81
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 1556.24,
+      "end": 1556.6
+    },
+    {
+      "speaker": "",
+      "en": "So if you have any questions or any special requests, please do get in touch with me in any way, shape or form, on social media.",
+      "zh": "如果你有任何问题或任何特殊要求，请以任何方式与我联系，在社交媒体上。",
+      "start": 1557.14,
+      "end": 1566.74
+    },
+    {
+      "speaker": "",
+      "en": "Leave a comment or email me.",
+      "zh": "留言或给我发电子邮件。",
+      "start": 1567.16,
+      "end": 1570.45
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening today.",
+      "zh": "感谢今天收听。",
+      "start": 1570.47,
+      "end": 1571.71
+    },
+    {
+      "speaker": "",
+      "en": "That's all for now.",
+      "zh": "今天就到这里。",
+      "start": 1579.47,
+      "end": 1580.21
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 1580.53,
+      "end": 1580.95
+    }
+  ]
+}

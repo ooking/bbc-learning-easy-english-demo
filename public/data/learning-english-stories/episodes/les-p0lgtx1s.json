@@ -1,0 +1,398 @@
+{
+  "id": "les-p0lgtx1s",
+  "pid": "p0lgtx1s",
+  "title": "Classic Stories: The Lost World",
+  "date": "2025-06-06",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0lgtvk0.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0lgtx1s",
+  "vocab": [
+    {
+      "term": "lose your head",
+      "definition": "to panic and stop thinking clearly",
+      "zh": "惊慌失措"
+    },
+    {
+      "term": "hazardous",
+      "definition": "dangerous",
+      "zh": "危险的"
+    },
+    {
+      "term": "lost his marbles",
+      "definition": "gone crazy",
+      "zh": "疯了"
+    },
+    {
+      "term": "disguise",
+      "definition": "something worn to hide who you are",
+      "zh": "伪装"
+    },
+    {
+      "term": "plateau",
+      "definition": "a large flat area of high land",
+      "zh": "高原"
+    },
+    {
+      "term": "prehistoric",
+      "definition": "from the time before written history",
+      "zh": "史前的"
+    },
+    {
+      "term": "extinct",
+      "definition": "no longer existing as a species",
+      "zh": "灭绝的"
+    },
+    {
+      "term": "disillusioned",
+      "definition": "disappointed because something is not as good as you believed",
+      "zh": "幻灭的；失望的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, my name's Tim.",
+      "zh": "你好，我叫 Tim。",
+      "start": 6.6,
+      "end": 11.64
+    },
+    {
+      "speaker": "",
+      "en": "If you saw a dinosaur, would you stay calm?",
+      "zh": "如果你看见恐龙，你会保持镇定吗？",
+      "start": 12.24,
+      "end": 15.74
+    },
+    {
+      "speaker": "",
+      "en": "Or would you lose your head?",
+      "zh": "还是会惊慌失措？",
+      "start": 16.06,
+      "end": 17.42
+    },
+    {
+      "speaker": "",
+      "en": "It's an idea that has inspired many famous novels and films, but Arthur Conan Doyle's classic adventure is a true original.",
+      "zh": "这个想法启发了许多著名小说和电影，但 Arthur Conan Doyle 的经典冒险故事是真正的原创。",
+      "start": 18.2,
+      "end": 26.9
+    },
+    {
+      "speaker": "",
+      "en": "Our story begins with the journalist Ned Malone.",
+      "zh": "故事从记者 Ned Malone 开始。",
+      "start": 26.9,
+      "end": 31.12
+    },
+    {
+      "speaker": "",
+      "en": "He's in love with Gladys Hungerton who declares that she will only marry a man capable of brave heroic deeds.",
+      "zh": "他爱着 Gladys Hungerton，她宣称只嫁给能做出勇敢英勇事迹的男人。",
+      "start": 31.94,
+      "end": 41.02
+    },
+    {
+      "speaker": "",
+      "en": "Determined not to lose her Ned volunteers for a hazardous job interviewing the grumpy and violent explorer George Edward Challenger.",
+      "zh": "决心不失去她，Ned 自愿接下一项危险工作：采访脾气暴躁、暴戾的探险家 George Edward Challenger。",
+      "start": 41.8,
+      "end": 51.68
+    },
+    {
+      "speaker": "",
+      "en": "Challenger has made an outrageous claim.",
+      "zh": "Challenger 提出了一个惊人的说法。",
+      "start": 51.68,
+      "end": 55.4
+    },
+    {
+      "speaker": "",
+      "en": "Dinosaurs are living in South America.",
+      "zh": "恐龙生活在南美洲。",
+      "start": 55.9,
+      "end": 58.34
+    },
+    {
+      "speaker": "",
+      "en": "And London society thinks he has lost his marbles.",
+      "zh": "伦敦社交界认为他疯了。",
+      "start": 59.14,
+      "end": 62.14
+    },
+    {
+      "speaker": "",
+      "en": "He hates journalists, so Malone pretends to be a student.",
+      "zh": "他讨厌记者，所以 Malone 假装成学生。",
+      "start": 62.98,
+      "end": 67.66
+    },
+    {
+      "speaker": "",
+      "en": "But Challenger quickly sees through this disguise and loses his temper.",
+      "zh": "但 Challenger 很快识破伪装，勃然大怒。",
+      "start": 68.42,
+      "end": 72.6
+    },
+    {
+      "speaker": "",
+      "en": "A fight breaks out and is witnessed by a passing policeman.",
+      "zh": "两人打了起来，被路过的警察目睹。",
+      "start": 73.28,
+      "end": 76.68
+    },
+    {
+      "speaker": "",
+      "en": "Malone refuses to press charges, which earns Challenger's respect.",
+      "zh": "Malone 拒绝起诉，这赢得了 Challenger 的尊重。",
+      "start": 76.68,
+      "end": 82.34
+    },
+    {
+      "speaker": "",
+      "en": "Challenger tells his tale at the Zoological Society.",
+      "zh": "Challenger 在动物学会讲述他的经历。",
+      "start": 83.22,
+      "end": 86.3
+    },
+    {
+      "speaker": "",
+      "en": "On a recent expedition to the Amazon, Challenger discovered an isolated plateau where prehistoric creatures are still living.",
+      "zh": "在最近一次亚马逊探险中，Challenger 发现了一片与世隔绝的高原，史前生物仍生活在那里。",
+      "start": 87.02,
+      "end": 96.13
+    },
+    {
+      "speaker": "",
+      "en": "He is mocked by the scientific community, especially by his rival, Professor Summerlee, but forms an expedition to investigate.",
+      "zh": "他被科学界嘲笑，尤其是对手 Summerlee 教授，但他组织了一支探险队去调查。",
+      "start": 96.9,
+      "end": 106.84
+    },
+    {
+      "speaker": "",
+      "en": "Malone volunteers, as does Summerlee, who wants to disprove the claims, and the famous adventurer, Lord John Roxton.",
+      "zh": "Malone 自愿参加，Summerlee 也参加——他想推翻这些说法——还有著名冒险家 John Roxton 勋爵。",
+      "start": 107.88,
+      "end": 116.42
+    },
+    {
+      "speaker": "",
+      "en": "They travel deep into the Amazon rainforest, using local guides so they don't lose their way.",
+      "zh": "他们深入亚马逊雨林，用当地向导以免迷路。",
+      "start": 126.7,
+      "end": 133.66
+    },
+    {
+      "speaker": "",
+      "en": "Challenger spots a pterodactyl flying in the distance, but Summerlee, unwilling to lose face, dismisses it as a large stork.",
+      "zh": "Challenger 看见远处一只翼龙飞过，但 Summerlee 不愿丢脸，称那只是一只大鹳。",
+      "start": 134.64,
+      "end": 143.28
+    },
+    {
+      "speaker": "",
+      "en": "One night, a pterodactyl swoops down and snatches their supper before their very eyes.",
+      "zh": "一天夜里，一只翼龙俯冲下来，在他们眼前抢走了晚餐。",
+      "start": 143.28,
+      "end": 150.66
+    },
+    {
+      "speaker": "",
+      "en": "Summerlee realises Challenger was right all along, and he apologises.",
+      "zh": "Summerlee 意识到 Challenger 一直是对的，向他道歉。",
+      "start": 151.34,
+      "end": 155.48
+    },
+    {
+      "speaker": "",
+      "en": "The four adventurers climb the plateau, using a tree as a makeshift bridge.",
+      "zh": "四位冒险家以一棵树为临时桥梁，爬上高原。",
+      "start": 156.48,
+      "end": 161.48
+    },
+    {
+      "speaker": "",
+      "en": "However, Gomez, one of their guides, destroys the bridge, trapping them.",
+      "zh": "然而向导之一 Gomez 毁掉了桥梁，把他们困住。",
+      "start": 162.14,
+      "end": 166.94
+    },
+    {
+      "speaker": "",
+      "en": "Turns out, Gomez's brother was a slave trader whom Roxton had killed on his last expedition.",
+      "zh": "原来 Gomez 的哥哥是奴隶贩子，在 Roxton 上次探险时被他杀死。",
+      "start": 166.94,
+      "end": 174.32
+    },
+    {
+      "speaker": "",
+      "en": "Roxton raises his rifle and shoots Gomez.",
+      "zh": "Roxton 举起步枪，射杀了 Gomez。",
+      "start": 175.24,
+      "end": 178.72
+    },
+    {
+      "speaker": "",
+      "en": "Roxton doesn't lose any sleep over this, and they explore this lost world.",
+      "zh": "Roxton 对此毫无愧疚，他们开始探索这个失落的世界。",
+      "start": 179.64,
+      "end": 184.88
+    },
+    {
+      "speaker": "",
+      "en": "They find lifeforms thought to be extinct, giant insects, exotic flora, and of course, dinosaurs.",
+      "zh": "他们发现了被认为已灭绝的生命：巨型昆虫、奇异植物，当然还有恐龙。",
+      "start": 185.82,
+      "end": 194.32
+    },
+    {
+      "speaker": "",
+      "en": "They encounter iguanodons grazing, they are attacked by pterodactyls in a swamp, and a megalosaurus destroys their camp.",
+      "zh": "他们遇见吃草的禽龙，在沼泽被翼龙攻击，一只斑龙毁掉了营地。",
+      "start": 194.32,
+      "end": 204.04
+    },
+    {
+      "speaker": "",
+      "en": "Roxton seems particularly interested in some blue clay deposits, but Malone heads off to study a stegosaurus.",
+      "zh": "Roxton 似乎对一些蓝黏土矿特别感兴趣，Malone 则出发去研究剑龙。",
+      "start": 205.14,
+      "end": 213.54
+    },
+    {
+      "speaker": "",
+      "en": "Another Megalosaurus attacks, and he barely manages to escape without losing his life.",
+      "zh": "另一只斑龙发起攻击，他险些丧命才逃脱。",
+      "start": 214.6,
+      "end": 220.06
+    },
+    {
+      "speaker": "",
+      "en": "Instead, he loses his footing and falls into a man -made pit.",
+      "zh": "他却失足掉进一个人造陷阱坑。",
+      "start": 220.06,
+      "end": 226.18
+    },
+    {
+      "speaker": "",
+      "en": "But who dug this pit?",
+      "zh": "但这坑是谁挖的？",
+      "start": 226.88,
+      "end": 228.64
+    },
+    {
+      "speaker": "",
+      "en": "By the time he returns to camp, everyone is missing!",
+      "zh": "等他回到营地，所有人都不见了！",
+      "start": 229.46,
+      "end": 233.34
+    },
+    {
+      "speaker": "",
+      "en": "He has almost lost heart, but then Roxton returns, saying they were captured by a group of ape-men.",
+      "zh": "他几乎灰心丧气，但 Roxton 回来了，说他们被一群猿人俘虏了。",
+      "start": 243.82,
+      "end": 252.22
+    },
+    {
+      "speaker": "",
+      "en": "Apparently, there is a tribe of indigenous humans living on the plateau too, the Accala, who are at war with these ape-men.",
+      "zh": "原来高原上还住着一个原住民部落 Accala 人，他们与猿人交战。",
+      "start": 252.9,
+      "end": 261.76
+    },
+    {
+      "speaker": "",
+      "en": "There's not a moment to lose and the two men set off to the rescue.",
+      "zh": "刻不容缓，两人出发救援。",
+      "start": 261.76,
+      "end": 266.16
+    },
+    {
+      "speaker": "",
+      "en": "They save Summerlee, Challenger, and some Accala prisoners too, including a tribal prince.",
+      "zh": "他们救出了 Summerlee、Challenger，还有一些 Accala 俘虏，包括一位部落王子。",
+      "start": 266.96,
+      "end": 273.4
+    },
+    {
+      "speaker": "",
+      "en": "With the manpower of the Accala and the firepower of the explorers, they defeat the ape-men for good.",
+      "zh": "凭借 Accala 的人力和探险家的火力，他们彻底击败了猿人。",
+      "start": 274.26,
+      "end": 281.34
+    },
+    {
+      "speaker": "",
+      "en": "In gratitude, the Prince shows them a route off the plateau.",
+      "zh": "为表感谢，王子给他们指了一条离开高原的路。",
+      "start": 282.28,
+      "end": 286.1
+    },
+    {
+      "speaker": "",
+      "en": "The explorers haven't lost sight of their original goal and capture a Pterodactyl chick before leaving.",
+      "zh": "探险家们没忘记最初目标，离开前捕获了一只翼龙幼崽。",
+      "start": 286.1,
+      "end": 294.2
+    },
+    {
+      "speaker": "",
+      "en": "Back at the Zoological Society, Challenger reveals the Pterodactyl, proving his claim and vindicating his reputation.",
+      "zh": "回到动物学会，Challenger 展示翼龙，证明了自己的说法，恢复了名誉。",
+      "start": 295.2,
+      "end": 303.42
+    },
+    {
+      "speaker": "",
+      "en": "Malone publishes the story and they all become famous.",
+      "zh": "Malone 发表了这个故事，他们都出名了。",
+      "start": 304.24,
+      "end": 307.88
+    },
+    {
+      "speaker": "",
+      "en": "The Pterodactyl is accidentally let loose and roams around London.",
+      "zh": "翼龙被意外放出，在伦敦游荡。",
+      "start": 308.64,
+      "end": 313.98
+    },
+    {
+      "speaker": "",
+      "en": "Roxton reveals that the blue clay contained diamonds, which are worth a fortune.",
+      "zh": "Roxton 透露，蓝黏土里含有钻石，价值连城。",
+      "start": 315.02,
+      "end": 321.7
+    },
+    {
+      "speaker": "",
+      "en": "He shares these with the group and Malone returns to Gladys, to find that she's already married a clerk with a very boring job.",
+      "zh": "他与大家分享，Malone 回到 Gladys 身边，却发现她已嫁给一个工作非常无聊的职员。",
+      "start": 322.4,
+      "end": 332.56
+    },
+    {
+      "speaker": "",
+      "en": "So much for brave heroic deeds!",
+      "zh": "勇敢英勇的事迹就这样泡汤了！",
+      "start": 333.3,
+      "end": 335.82
+    },
+    {
+      "speaker": "",
+      "en": "Disillusioned with love and with nothing to lose, Malone joins Roxton and returns to the lost world.",
+      "zh": "对爱情失望、无所顾忌的 Malone 加入 Roxton，重返失落的世界。",
+      "start": 336.98,
+      "end": 344.78
+    },
+    {
+      "speaker": "",
+      "en": "I do love to lose myself in a good adventure story. I hope you enjoyed it as much as me, and I'll see you next time for another classic story. Goodbye.",
+      "zh": "我确实喜欢沉浸在精彩的冒险故事里，希望你和我一样喜欢，下次再见，听另一个经典故事。再见。",
+      "start": 345.98,
+      "end": 356.32
+    }
+  ],
+  "duration": 367,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/06/07/155dc0b6-496b-404d-98e0-196539473386.mp3"
+}

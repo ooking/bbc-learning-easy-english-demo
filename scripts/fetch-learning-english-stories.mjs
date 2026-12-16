@@ -9,25 +9,26 @@
  * Classic Stories (~110, weekly, ~5 min), English At Work, Alice in
  * Wonderland / Father and Son / Gulliver's Travels / Frankenstein dramas
  * (10 unique episodes each, republished), Our Stories (5, Oct-Nov 2025)
- * and Christmas Stories (4). Only Our/Christmas Stories have BBC Learning
- * English transcript pages, and neither reaches 20 episodes, so this
- * course uses Classic Stories, the only current sub-series with enough
- * episodes. Classic Stories has NO official transcript page and no
- * vocabulary list (checked RSS descriptions + learningenglish/english/
- * stories): the English sentences in the per-episode JSON come from a
- * local Whisper transcription of the audio, proofread by hand, and the
- * vocabulary is picked from the story. MP3s are never committed.
+ * and Christmas Stories (4). Since 2026-12-16 the course carries the
+ * full ListenLeap set (92 episodes: Classic 78, Our 5, Christmas 4,
+ * Alice in Wonderland 5), not just the latest 20 Classic Stories.
+ * Only Our/Christmas Stories have BBC Learning English transcript
+ * pages; the English sentences in the per-episode JSON come from the
+ * ListenLeap ASR subtitle JSON (or local Whisper for the original 20),
+ * proofread by hand, and the vocabulary is picked from the story.
+ * MP3s are never committed.
  *
  * Playback: BBC mediaselector audio is unreachable from mainland China,
  * so episodes are matched to the ListenLeap mirror
  * (static.listenleap.com) by the BBC vpid embedded in its downloadUrl.
  * ListenLeap's copy of this show stops at 2026-04-17 and skips a few
- * episodes, so the catalog takes the latest 20 Classic Stories episodes
- * that HAVE a mirror; newer unmirrored episodes are skipped rather than
- * shipped with China-unreachable audio. Re-run later to pick up newer
- * episodes once ListenLeap catches up (ready episodes are preserved).
+ * episodes, so the catalog takes every mirrored episode of the four
+ * story sub-series; newer unmirrored episodes are skipped rather than
+ * shipped with China-unreachable audio. Previous catalog entries are
+ * always kept. Re-run later to pick up newer episodes once ListenLeap
+ * catches up (ready episodes are preserved).
  *
- * Usage: node scripts/fetch-learning-english-stories.mjs [--limit=20]
+ * Usage: node scripts/fetch-learning-english-stories.mjs [--limit=200]
  *
  * Regenerates public/data/learning-english-stories/episodes.json,
  * preserving ready status and mirrorUrl, and writes a skeleton
@@ -46,10 +47,18 @@ const PROGRAMME_PID = 'p02pc9s1';
 const COVER = 'https://ichef.bbci.co.uk/images/ic/672x672/p0hxqksj.jpg';
 const SUBSERIES = /^classic stories:/i;
 const CATEGORY = '经典故事';
+const CATEGORY_BY_PREFIX = [
+  [/^classic stories:/i, '经典故事'],
+  [/^our stories:/i, '我们的故事'],
+  [/^christmas stories:/i, '圣诞故事'],
+  [/^alice in wonderland:/i, '爱丽丝梦游仙境'],
+];
+const categoryOf = (title) =>
+  CATEGORY_BY_PREFIX.find(([re]) => re.test(title))?.[1] ?? CATEGORY;
 const LL_SHOW_ID = '0KuFCfATcIhZ8sSNdTKUwi'; // Learning English Stories on ListenLeap
 const LL_API = 'https://app.listenleap.com/front-api/podcast/getShowEpisodes';
 const UA = 'Mozilla/5.0 (compatible; listening-atlas/0.1; personal study site)';
-const limit = Number(process.argv.find((a) => a.startsWith('--limit='))?.slice(8)) || 20;
+const limit = Number(process.argv.find((a) => a.startsWith('--limit='))?.slice(8)) || 200;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const exists = async (p) => { try { await access(p); return true; } catch { return false; } };
 
@@ -109,7 +118,7 @@ async function main() {
     if (episodes.length >= limit) break;
     // Normalise the one "Classic stories:" lowercase-s title in the feed.
     const title = stripTags(pick(item, 'title')).replace(SUBSERIES, 'Classic Stories:');
-    if (!SUBSERIES.test(title)) continue;
+    if (!CATEGORY_BY_PREFIX.some(([re]) => re.test(title))) continue;
     const pageUrl = pick(item, 'link').replace('http://', 'https://');
     const pid = pageUrl.match(/programmes\/([a-z0-9]+)/)?.[1];
     if (!pid) continue;
@@ -130,7 +139,7 @@ async function main() {
       date,
       duration,
       description,
-      category: CATEGORY,
+      category: categoryOf(title),
       audioUrl: decode(enclosure).replace('http://', 'https://').replace('/proto/http/', '/proto/https/'),
       pageUrl,
       status: 'catalog', // catalog | skeleton | ready
@@ -175,6 +184,16 @@ async function main() {
       made += 1;
     }
   }
+
+  // Keep previous catalog entries the RSS/mirror pass no longer selects
+  // (e.g. episodes dropped from the RSS window) so ready content is
+  // never lost by a refresh.
+  try {
+    const prev = JSON.parse(await readFile(join(OUT_DIR, 'episodes.json'), 'utf8'));
+    const have = new Set(episodes.map((e) => e.id));
+    for (const e of prev.episodes) if (!have.has(e.id)) episodes.push(e);
+    episodes.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  } catch { /* first run */ }
 
   const catalog = {
     programme: 'Learning English Stories',

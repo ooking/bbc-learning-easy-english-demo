@@ -1,0 +1,461 @@
+{
+  "id": "les-p0lkg4bc",
+  "pid": "p0lkg4bc",
+  "title": "Classic Stories: The Piper of Hamelin",
+  "date": "2025-06-20",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0lkg2nr.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0lkg4bc",
+  "vocab": [
+    {
+      "term": "plague of rats",
+      "definition": "a huge number of rats causing serious problems",
+      "zh": "鼠灾"
+    },
+    {
+      "term": "greedy",
+      "definition": "wanting more money or things than you need",
+      "zh": "贪婪的"
+    },
+    {
+      "term": "neglect",
+      "definition": "to fail to look after something properly",
+      "zh": "玩忽；忽视"
+    },
+    {
+      "term": "in droves",
+      "definition": "in large numbers",
+      "zh": "成群结队地"
+    },
+    {
+      "term": "threadbare",
+      "definition": "worn thin and shabby from use",
+      "zh": "破旧不堪的"
+    },
+    {
+      "term": "mesmerising",
+      "definition": "so interesting that you cannot look away",
+      "zh": "令人着迷的"
+    },
+    {
+      "term": "double-crossed",
+      "definition": "betrayed or cheated by someone you trusted",
+      "zh": "被出卖；被耍"
+    },
+    {
+      "term": "haunting",
+      "definition": "beautiful but sad and hard to forget",
+      "zh": "萦绕心头的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, I'm Tim. The story I'm going to tell you is one of broken promises and revenge.",
+      "zh": "你好，我是 Tim。我要讲的故事关于背弃承诺与报复。",
+      "start": 9.74,
+      "end": 16.48
+    },
+    {
+      "speaker": "",
+      "en": "How a town, saved from a terrible plague of rats by a mysterious stranger, refuses to pay up, and so pays a heavy price.",
+      "zh": "一座城镇被神秘陌生人从可怕的鼠灾中拯救，却拒绝付钱，于是付出了沉重代价。",
+      "start": 17.36,
+      "end": 27.3
+    },
+    {
+      "speaker": "",
+      "en": "Hamelin was a peaceful town on the banks of a wide, deep river. People were wealthy and life was comfortable. For some, like the mayor, it was too comfortable. He grew greedy on the town's profits and neglected his duties. Bins overflowed in the streets and alleyways as rubbish wasn't collected. People were so busy making money that they didn't pay much attention, until one day, the rats arrived.",
+      "zh": "Hamelin 是宽阔深河边一座宁静的城镇，人们富有，生活舒适。对市长这样的人来说，太舒适了。他因城镇的利润变得贪婪，玩忽职守。垃圾无人收集，街道小巷的垃圾桶溢了出来。人们忙着赚钱，没太在意，直到一天，老鼠来了。",
+      "start": 28.5,
+      "end": 61.96
+    },
+    {
+      "speaker": "",
+      "en": "They came out of the gutters and sewers in droves.",
+      "zh": "它们成群结队地从排水沟和下水道涌出。",
+      "start": 62.74,
+      "end": 67.1
+    },
+    {
+      "speaker": "",
+      "en": "They were huge and black with red, bulging eyes, and there were hundreds of them, everywhere.",
+      "zh": "它们又大又黑，眼睛发红凸起，成百上千，无处不在。",
+      "start": 67.2,
+      "end": 74.0
+    },
+    {
+      "speaker": "",
+      "en": "They scurried across the pavements, swarmed through the gardens, and then they entered the houses.",
+      "zh": "它们窜过人行道，涌过花园，然后进入房屋。",
+      "start": 74.32,
+      "end": 80.72
+    },
+    {
+      "speaker": "",
+      "en": "'Do something,' the people asked the mayor, but he was a bit stupid as well as greedy and didn't have any ideas.",
+      "zh": "‘想想办法，’人们对市长说，但他既贪婪又有点愚蠢，毫无办法。",
+      "start": 81.18,
+      "end": 88.8
+    },
+    {
+      "speaker": "",
+      "en": "He was in a meeting at the town hall when suddenly the door was flung open and a young girl strode in.",
+      "zh": "他正在市政厅开会，突然门被猛地推开，一个年轻女孩大步走了进来。",
+      "start": 89.18,
+      "end": 96.74
+    },
+    {
+      "speaker": "",
+      "en": "Her velvet jacket was threadbare and covered in patches.",
+      "zh": "她的天鹅绒外套破旧不堪，满是补丁。",
+      "start": 97.12,
+      "end": 101.46
+    },
+    {
+      "speaker": "",
+      "en": "Around her neck she wore a pipe.",
+      "zh": "脖子上挂着一支笛子。",
+      "start": 101.78,
+      "end": 104.34
+    },
+    {
+      "speaker": "",
+      "en": "'I can help you,' she said in a strange accent.",
+      "zh": "‘我能帮你们，’她用奇怪的口音说。",
+      "start": 104.68,
+      "end": 108.1
+    },
+    {
+      "speaker": "",
+      "en": "Everyone looked at her astonished.",
+      "zh": "大家惊讶地看着她。",
+      "start": 109.0,
+      "end": 111.16
+    },
+    {
+      "speaker": "",
+      "en": "'I can get rid of the rats,' she said, 'but you will have to pay me well, and in gold coins.'",
+      "zh": "‘我能除掉老鼠，’她说，‘但你们得付我很多钱，用金币付。’",
+      "start": 111.5,
+      "end": 118.7
+    },
+    {
+      "speaker": "",
+      "en": "The mayor laughed. He didn't believe her.",
+      "zh": "市长笑了。他不相信她。",
+      "start": 119.56,
+      "end": 122.36
+    },
+    {
+      "speaker": "",
+      "en": "And then something quite extraordinary happened.",
+      "zh": "然后一件非常奇异的事发生了。",
+      "start": 123.28,
+      "end": 126.66
+    },
+    {
+      "speaker": "",
+      "en": "She picked up her pipe and started to play.",
+      "zh": "她拿起笛子开始吹奏。",
+      "start": 133.58,
+      "end": 136.84
+    },
+    {
+      "speaker": "",
+      "en": "A simple tune, but mesmerising.",
+      "zh": "曲调简单，却令人着迷。",
+      "start": 137.28,
+      "end": 140.18
+    },
+    {
+      "speaker": "",
+      "en": "And from behind the curtains, from under the floorboards, came the rats, drawn as if by magic.",
+      "zh": "老鼠从窗帘后、地板下涌出来，像被魔法吸引一样。",
+      "start": 141.14,
+      "end": 148.12
+    },
+    {
+      "speaker": "",
+      "en": "The girl stopped playing and turned to go.",
+      "zh": "女孩停止吹奏，转身要走。",
+      "start": 148.98,
+      "end": 151.74
+    },
+    {
+      "speaker": "",
+      "en": "The mayor hesitated.",
+      "zh": "市长犹豫了。",
+      "start": 151.88,
+      "end": 153.56
+    },
+    {
+      "speaker": "",
+      "en": "He hated parting with money.",
+      "zh": "他舍不得钱。",
+      "start": 153.56,
+      "end": 156.32
+    },
+    {
+      "speaker": "",
+      "en": "'It's a gamble,' he thought, 'but it could pay off.'",
+      "zh": "‘这是场赌博，’他想，‘但可能值得。’",
+      "start": 156.96,
+      "end": 160.62
+    },
+    {
+      "speaker": "",
+      "en": "'Wait,' he said. 'Get rid of the rats, and we'll pay you handsomely.'",
+      "zh": "‘等等，’他说。‘除掉老鼠，我们会付你丰厚的报酬。’",
+      "start": 160.82,
+      "end": 166.18
+    },
+    {
+      "speaker": "",
+      "en": "The piper nodded. 'It's a deal.'",
+      "zh": "吹笛人点了点头。‘成交。’",
+      "start": 166.68,
+      "end": 169.72
+    },
+    {
+      "speaker": "",
+      "en": "The girl played her pipe up and down the streets.",
+      "zh": "女孩吹着笛子走遍大街小巷。",
+      "start": 170.92,
+      "end": 173.78
+    },
+    {
+      "speaker": "",
+      "en": "From the deepest cellars and the highest attics, the rats came, drawn to the sound.",
+      "zh": "老鼠从最深的地窖和最高的阁楼涌来，被声音吸引。",
+      "start": 173.9,
+      "end": 179.5
+    },
+    {
+      "speaker": "",
+      "en": "They followed the piper, hypnotised, to the river.",
+      "zh": "它们像被催眠一样跟着吹笛人来到河边。",
+      "start": 179.66,
+      "end": 183.18
+    },
+    {
+      "speaker": "",
+      "en": "The people of Hamelin watched as she waded waist high into the deep river, still piping.",
+      "zh": "Hamelin 的人们看着她涉水走进深河，水没到腰间，仍吹着笛子。",
+      "start": 183.76,
+      "end": 190.0
+    },
+    {
+      "speaker": "",
+      "en": "The rats followed and jumped into the fast -flowing water.",
+      "zh": "老鼠跟着跳进湍急的河水。",
+      "start": 190.72,
+      "end": 195.46
+    },
+    {
+      "speaker": "",
+      "en": "They drowned, every single one of them.",
+      "zh": "它们全都淹死了，一只不剩。",
+      "start": 195.7,
+      "end": 199.82
+    },
+    {
+      "speaker": "",
+      "en": "The crowd fell silent.",
+      "zh": "人群沉默下来。",
+      "start": 200.58,
+      "end": 202.38
+    },
+    {
+      "speaker": "",
+      "en": "They were afraid of what they'd seen.",
+      "zh": "他们害怕所见的一切。",
+      "start": 202.98,
+      "end": 205.3
+    },
+    {
+      "speaker": "",
+      "en": "'But she must be in the pay of the devil,' they thought.",
+      "zh": "‘她一定是魔鬼派来的，’他们想。",
+      "start": 205.96,
+      "end": 209.22
+    },
+    {
+      "speaker": "",
+      "en": "They grabbed their children and fled.",
+      "zh": "他们抓起孩子逃跑了。",
+      "start": 209.74,
+      "end": 212.06
+    },
+    {
+      "speaker": "",
+      "en": "Only one small boy remained.",
+      "zh": "只有一个小男孩留了下来。",
+      "start": 212.18,
+      "end": 214.6
+    },
+    {
+      "speaker": "",
+      "en": "The piper returned to Hamelin to collect her pay, but the mayor locked the door.",
+      "zh": "吹笛人回到 Hamelin 收取报酬，但市长锁上了门。",
+      "start": 215.4,
+      "end": 221.1
+    },
+    {
+      "speaker": "",
+      "en": "'Open up,' she shouted.",
+      "zh": "‘开门，’她喊道。",
+      "start": 221.6,
+      "end": 223.3
+    },
+    {
+      "speaker": "",
+      "en": "'It's payday.' But the greedy mayor refused.",
+      "zh": "‘该付钱了。’但贪婪的市长拒绝了。",
+      "start": 223.46,
+      "end": 226.9
+    },
+    {
+      "speaker": "",
+      "en": "'Give me my money, you cheat, or you'll be sorry,' she shouted.",
+      "zh": "‘把钱给我，你这个骗子，否则你会后悔的，’她喊道。",
+      "start": 227.3,
+      "end": 231.9
+    },
+    {
+      "speaker": "",
+      "en": "The piper realised she'd been double-crossed.",
+      "zh": "吹笛人意识到自己被耍了。",
+      "start": 232.48,
+      "end": 235.52
+    },
+    {
+      "speaker": "",
+      "en": "'You'll all pay for this,' she cried angrily and left. That night the town held a big party.",
+      "zh": "‘你们都会为此付出代价，’她愤怒地喊道，然后离开了。那天晚上城镇举办了盛大派对。",
+      "start": 236.04,
+      "end": 244.32
+    },
+    {
+      "speaker": "",
+      "en": "The wine flowed freely.",
+      "zh": "酒水畅饮。",
+      "start": 244.86,
+      "end": 247.02
+    },
+    {
+      "speaker": "",
+      "en": "The mayor was congratulated on getting rid of the rats without paying a penny.",
+      "zh": "市长因不花一分钱除掉老鼠而受到祝贺。",
+      "start": 247.3,
+      "end": 252.84
+    },
+    {
+      "speaker": "",
+      "en": "At midnight, strange music could be heard in Hamelin.",
+      "zh": "午夜，Hamelin 传来奇怪的音乐。",
+      "start": 253.66,
+      "end": 257.94
+    },
+    {
+      "speaker": "",
+      "en": "It was the piper, of course, but only children could hear the tune.",
+      "zh": "当然是吹笛人，但只有孩子能听见曲调。",
+      "start": 258.12,
+      "end": 263.22
+    },
+    {
+      "speaker": "",
+      "en": "All across town, whilst their drunk parents slept, children rose from their beds as if sleepwalking.",
+      "zh": "全镇各处，醉酒的父母睡着时，孩子们像梦游一样从床上起来。",
+      "start": 263.66,
+      "end": 272.06
+    },
+    {
+      "speaker": "",
+      "en": "They walked like ghosts, following the pipe's haunting notes.",
+      "zh": "他们像幽灵一样走着，跟着笛子萦绕的音符。",
+      "start": 272.5,
+      "end": 277.42
+    },
+    {
+      "speaker": "",
+      "en": "Slowly, silently, they followed the Piper out of town.",
+      "zh": "他们缓慢、悄无声息地跟着吹笛人走出城镇。",
+      "start": 278.18,
+      "end": 282.58
+    },
+    {
+      "speaker": "",
+      "en": "She led them into a cave in the mountainside and the cave closed up.",
+      "zh": "她把他们领进山腰的一个山洞，山洞随即封闭。",
+      "start": 283.1,
+      "end": 288.38
+    },
+    {
+      "speaker": "",
+      "en": "Only one child, the little boy, remained outside.",
+      "zh": "只有一个孩子——那个小男孩——留在外面。",
+      "start": 288.58,
+      "end": 292.38
+    },
+    {
+      "speaker": "",
+      "en": "The next morning there was shock and despair as parents discovered empty beds.",
+      "zh": "第二天早上，父母发现空床，震惊绝望。",
+      "start": 299.1,
+      "end": 304.66
+    },
+    {
+      "speaker": "",
+      "en": "They gathered in the square.",
+      "zh": "他们聚集在广场上。",
+      "start": 304.92,
+      "end": 306.54
+    },
+    {
+      "speaker": "",
+      "en": "The mayor looked grave. Suddenly a tiny figure appeared, the small boy.",
+      "zh": "市长神情凝重。突然一个小小的身影出现了，是那个小男孩。",
+      "start": 306.78,
+      "end": 312.64
+    },
+    {
+      "speaker": "",
+      "en": "He led the way to the mountain, but the cave could not be found.",
+      "zh": "他带他们去山边，但找不到山洞了。",
+      "start": 313.04,
+      "end": 317.8
+    },
+    {
+      "speaker": "",
+      "en": "Neither the children nor the piper were ever seen again.",
+      "zh": "孩子们和吹笛人再也没出现过。",
+      "start": 318.44,
+      "end": 322.46
+    },
+    {
+      "speaker": "",
+      "en": "What a mystery, but that's the story.",
+      "zh": "真是谜团，但故事就是这样。",
+      "start": 323.22,
+      "end": 326.08
+    },
+    {
+      "speaker": "",
+      "en": "I hope you'll join me for another one soon.",
+      "zh": "希望很快再来听另一个。",
+      "start": 326.68,
+      "end": 329.08
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "下次见。",
+      "start": 329.26,
+      "end": 330.28
+    }
+  ],
+  "duration": 341,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/06/21/0f44d294-846a-4011-9091-572ca0bcd1c4.mp3"
+}

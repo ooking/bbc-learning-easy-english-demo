@@ -1,0 +1,293 @@
+{
+  "id": "les-p0lyfbyf",
+  "pid": "p0lyfbyf",
+  "title": "Classic Stories: Frankenstein",
+  "date": "2025-08-22",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0lyfbcr.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0lyfbyf",
+  "vocab": [
+    {
+      "term": "alchemy",
+      "definition": "an ancient form of chemistry that tried to turn metals into gold",
+      "zh": "炼金术"
+    },
+    {
+      "term": "creature",
+      "definition": "a living being",
+      "zh": "生物"
+    },
+    {
+      "term": "guilt",
+      "definition": "the feeling of having done something wrong",
+      "zh": "内疚"
+    },
+    {
+      "term": "roam",
+      "definition": "to walk or travel around without a fixed purpose",
+      "zh": "游荡"
+    },
+    {
+      "term": "confess",
+      "definition": "to admit that you did something wrong",
+      "zh": "承认；坦白"
+    },
+    {
+      "term": "revenge",
+      "definition": "harming someone because they harmed you",
+      "zh": "报复；报仇"
+    },
+    {
+      "term": "companion",
+      "definition": "a person or animal you spend time with",
+      "zh": "伴侣；伙伴"
+    },
+    {
+      "term": "make his blood boil",
+      "definition": "to make him extremely angry",
+      "zh": "让他怒火中烧"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, my name's Tim. Today's story is a little scary and involves a scientist who makes a monster that he can't control.",
+      "zh": "你好，我叫 Tim。今天的故事有点吓人，讲一位科学家制造了一个自己无法控制的怪物。",
+      "start": 34.69,
+      "end": 44.85
+    },
+    {
+      "speaker": "",
+      "en": "Any ideas what this story might be? Let's find out.",
+      "zh": "猜到是什么故事了吗？我们来看看。",
+      "start": 44.85,
+      "end": 48.8
+    },
+    {
+      "speaker": "",
+      "en": "The man in this story is called Victor Frankenstein.",
+      "zh": "故事中的男人叫 Victor Frankenstein。",
+      "start": 50.47,
+      "end": 54.74
+    },
+    {
+      "speaker": "",
+      "en": "As a boy, he loved science and went on to study it at university.",
+      "zh": "他小时候热爱科学，后来去大学学习科学。",
+      "start": 54.74,
+      "end": 60.18
+    },
+    {
+      "speaker": "",
+      "en": "He has made a name for himself by doing impressive experiments.",
+      "zh": "他凭借出色的实验出了名。",
+      "start": 60.18,
+      "end": 64.78
+    },
+    {
+      "speaker": "",
+      "en": "But his biggest idea is to bring a dead body to life.",
+      "zh": "但他最大的想法是让死尸复活。",
+      "start": 64.78,
+      "end": 68.97
+    },
+    {
+      "speaker": "",
+      "en": "Using a mixture of chemistry, alchemy and electricity, he finally succeeds, and a creature...",
+      "zh": "他结合化学、炼金术和电学，终于成功了，一个生物……",
+      "start": 70.43,
+      "end": 77.44
+    },
+    {
+      "speaker": "",
+      "en": "A monster rises from the dead. But the consequences of creating such a creature make life very hard for Victor.",
+      "zh": "一个怪物从死亡中苏醒。但创造这样一个生物的后果，让 Victor 的生活变得非常艰难。",
+      "start": 77.44,
+      "end": 94.8
+    },
+    {
+      "speaker": "",
+      "en": "His initial success turns to guilt, and he starts to worry about who will look after this creature.",
+      "zh": "最初的成功变成了内疚，他开始担心谁来照顾这个生物。",
+      "start": 94.81,
+      "end": 101.79
+    },
+    {
+      "speaker": "",
+      "en": "To make matters worse, he almost goes mad and, unable to deal with the situation, he runs away, leaving the monster to roam freely around the countryside.",
+      "zh": "更糟的是，他几乎发疯，无法应付局面，于是逃跑了，任由怪物在乡间游荡。",
+      "start": 102.75,
+      "end": 114.46
+    },
+    {
+      "speaker": "",
+      "en": "Then Victor gets terrible news that his younger brother, William, has been murdered.",
+      "zh": "然后 Victor 得到可怕的消息：弟弟 William 被谋杀了。",
+      "start": 116.13,
+      "end": 122.83
+    },
+    {
+      "speaker": "",
+      "en": "Nobody can catch the suspect, but Victor assumes that the murderer is his self-created monster.",
+      "zh": "没人能抓到嫌疑人，但 Victor 猜测凶手是他亲手创造的怪物。",
+      "start": 122.83,
+      "end": 129.82
+    },
+    {
+      "speaker": "",
+      "en": "But he can't tell anyone, so he makes for the mountains to hide.",
+      "zh": "但他不能告诉任何人，于是躲进山里。",
+      "start": 129.82,
+      "end": 134.61
+    },
+    {
+      "speaker": "",
+      "en": "It's here that he meets the monster he's created.",
+      "zh": "正是在那里，他遇到了自己创造的怪物。",
+      "start": 135.84,
+      "end": 139.52
+    },
+    {
+      "speaker": "",
+      "en": "The monster, who by now can read and understand language, confesses to the crime and wants to tell Victor his life story.",
+      "zh": "怪物此时已经能阅读和理解语言……它承认了罪行，想给 Victor 讲自己的身世。",
+      "start": 139.52,
+      "end": 149.06
+    },
+    {
+      "speaker": "",
+      "en": "The monster tells Victor he is lonely...",
+      "zh": "怪物告诉 Victor，他很孤独……",
+      "start": 149.06,
+      "end": 152.84
+    },
+    {
+      "speaker": "",
+      "en": "and, being a strange-looking creature, nobody accepts him.",
+      "zh": "而且因为长相怪异，没人接受他。",
+      "start": 152.84,
+      "end": 158.24
+    },
+    {
+      "speaker": "",
+      "en": "He tells Victor that he is angry for creating him and has killed his younger brother out of revenge.",
+      "zh": "他告诉 Victor，他恨 Victor 创造了自己，出于报复杀了他的弟弟。",
+      "start": 158.24,
+      "end": 165.22
+    },
+    {
+      "speaker": "",
+      "en": "Victor is shocked, but the monster then demands that he creates a female companion.",
+      "zh": "Victor 震惊不已，但怪物接着要求他创造一个女性伴侣。",
+      "start": 165.22,
+      "end": 171.15
+    },
+    {
+      "speaker": "",
+      "en": "Victor makes a start on creating monster number two, but then thinks this would bring destruction to humanity, so he destroys it.",
+      "zh": "Victor 开始制造第二个怪物，但想到这会给人类带来毁灭，便把它毁掉了。",
+      "start": 172.61,
+      "end": 182.2
+    },
+    {
+      "speaker": "",
+      "en": "The monster isn't happy. Moving on in the story, Victor is in Geneva and is about to get married to the beautiful Elizabeth.",
+      "zh": "怪物很不高兴。故事继续：Victor 在日内瓦，即将与美丽的 Elizabeth 结婚。",
+      "start": 182.2,
+      "end": 198.96
+    },
+    {
+      "speaker": "",
+      "en": "However, there's a problem. The monster has threatened to turn up at his wedding, and Victor is scared that he is going to kill him.",
+      "zh": "然而出了问题。怪物威胁要出现在婚礼上，Victor 害怕它会杀了自己。",
+      "start": 199.59,
+      "end": 207.79
+    },
+    {
+      "speaker": "",
+      "en": "But... oh no, Victor hears a scream. He goes to investigate and finds his bride has been killed, and sees the monster running away.",
+      "zh": "但……哦不，Victor 听见一声尖叫。他去查看，发现新娘已被杀害，看见怪物逃跑了。",
+      "start": 208.65,
+      "end": 219.48
+    },
+    {
+      "speaker": "",
+      "en": "This makes his blood boil, and he makes up his mind to devote the rest of his life to catching the monster and seeking his revenge.",
+      "zh": "这让他怒火中烧，他下定决心，用余生追捕怪物、报仇雪恨。",
+      "start": 221.13,
+      "end": 230.5
+    },
+    {
+      "speaker": "",
+      "en": "He eventually tracks him down in the snowy and icy north, but the monster escapes.",
+      "zh": "他最终在冰雪覆盖的北方追踪到怪物，但怪物逃脱了。",
+      "start": 231.2,
+      "end": 236.67
+    },
+    {
+      "speaker": "",
+      "en": "By now, Victor is exhausted, but he is rescued by a captain of a ship heading to the North Pole.",
+      "zh": "此时 Victor 已筋疲力尽，但被一位前往北极的船长救起。",
+      "start": 239.01,
+      "end": 245.73
+    },
+    {
+      "speaker": "",
+      "en": "The captain doesn't know what to make of his story, but he looks after him.",
+      "zh": "船长不知道该如何看待他的故事，但还是照顾他。",
+      "start": 245.74,
+      "end": 250.86
+    },
+    {
+      "speaker": "",
+      "en": "Sadly, however, his fever worsens and he dies.",
+      "zh": "可惜他的高烧加重，去世了。",
+      "start": 250.87,
+      "end": 255.35
+    },
+    {
+      "speaker": "",
+      "en": "Later, the captain makes time to go and visit his body, and there he finds the monster crying.",
+      "zh": "后来船长抽空去看他的遗体，在那里发现怪物在哭泣。",
+      "start": 256.78,
+      "end": 263.79
+    },
+    {
+      "speaker": "",
+      "en": "He tells the captain about his suffering and also his guilt over the damage he has caused.",
+      "zh": "怪物向船长讲述自己的痛苦，以及对所造成伤害的内疚。",
+      "start": 263.79,
+      "end": 270.69
+    },
+    {
+      "speaker": "",
+      "en": "The monster then runs off back to the icy northern lands to die.",
+      "zh": "然后怪物跑回冰封的北方，准备死去。",
+      "start": 270.69,
+      "end": 275.72
+    },
+    {
+      "speaker": "",
+      "en": "Like his creator, his suffering is over. An emotional ending and certainly not a happy one.",
+      "zh": "和创造者一样，他的痛苦结束了。一个令人动容的结局，绝不是幸福的结局。",
+      "start": 275.72,
+      "end": 285.34
+    },
+    {
+      "speaker": "",
+      "en": "But I hope you enjoyed this story and I hope you'll join me soon for another one.",
+      "zh": "但希望你喜欢这个故事，希望很快再来听另一个。",
+      "start": 285.34,
+      "end": 289.61
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 290.14,
+      "end": 290.52
+    }
+  ],
+  "duration": 291,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/08/23/19fb9319-1747-4365-ad85-8b1f1f23019c.mp3"
+}

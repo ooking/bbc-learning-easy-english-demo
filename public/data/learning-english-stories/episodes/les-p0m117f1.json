@@ -1,0 +1,363 @@
+{
+  "id": "les-p0m117f1",
+  "pid": "p0m117f1",
+  "title": "Classic Stories: The Murders in the Rue Morgue",
+  "date": "2025-09-05",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0m1160m.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0m117f1",
+  "vocab": [
+    {
+      "term": "make your blood run cold",
+      "definition": "to make you feel very frightened",
+      "zh": "让人不寒而栗"
+    },
+    {
+      "term": "intrigue",
+      "definition": "secret plotting or a mysterious quality",
+      "zh": "阴谋；神秘感"
+    },
+    {
+      "term": "high-pitched",
+      "definition": "with a high sound",
+      "zh": "声音尖细的"
+    },
+    {
+      "term": "sleuth",
+      "definition": "a detective",
+      "zh": "侦探"
+    },
+    {
+      "term": "evidence",
+      "definition": "facts or objects that help prove what happened",
+      "zh": "证据"
+    },
+    {
+      "term": "ape",
+      "definition": "a large monkey-like animal without a tail",
+      "zh": "猿"
+    },
+    {
+      "term": "confess",
+      "definition": "to admit that you did something wrong",
+      "zh": "坦白；承认"
+    },
+    {
+      "term": "gruesome",
+      "definition": "extremely unpleasant and shocking",
+      "zh": "骇人听闻的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello, I'm Mariam.",
+      "zh": "你好，我是 Mariam。",
+      "start": 71.56,
+      "end": 74.35
+    },
+    {
+      "speaker": "",
+      "en": "I hope you don't scare easily because today I've got a story that will make your blood run cold.",
+      "zh": "希望你胆子不小，因为今天的故事会让你不寒而栗。",
+      "start": 75.31,
+      "end": 81.78
+    },
+    {
+      "speaker": "",
+      "en": "It's a story about murder and intrigue and a detective who has to work out who has committed a very serious crime.",
+      "zh": "这是一个关于谋杀与阴谋的故事，一位侦探必须查清谁犯下了这桩重罪。",
+      "start": 82.99,
+      "end": 91.14
+    },
+    {
+      "speaker": "",
+      "en": "The story is set in Paris in the 19th century.",
+      "zh": "故事发生在 19 世纪的巴黎。",
+      "start": 92.42,
+      "end": 95.81
+    },
+    {
+      "speaker": "",
+      "en": "On a dark and foggy night a terrifying scream echoes around the streets.",
+      "zh": "一个黑暗多雾的夜晚，一声可怕的尖叫在街头回荡。",
+      "start": 97.41,
+      "end": 103.0
+    },
+    {
+      "speaker": "",
+      "en": "People nearby hear two voices coming from the apartment above.",
+      "zh": "附近的人听见楼上公寓传来两个声音。",
+      "start": 104.48,
+      "end": 108.59
+    },
+    {
+      "speaker": "",
+      "en": "One of them clearly sounds French, but the other one is high-pitched and isn't easy to understand.",
+      "zh": "一个明显是法语，另一个声音尖细，难以听懂。",
+      "start": 109.47,
+      "end": 116.99
+    },
+    {
+      "speaker": "",
+      "en": "Then it goes quiet.",
+      "zh": "然后安静下来。",
+      "start": 118.44,
+      "end": 121.03
+    },
+    {
+      "speaker": "",
+      "en": "Quickly, the people run into the house where the noise came from and run up the stairs.",
+      "zh": "人们迅速跑进传出声响的房子，冲上楼梯。",
+      "start": 128.65,
+      "end": 134.04
+    },
+    {
+      "speaker": "",
+      "en": "With a great force, they burst into the apartment.",
+      "zh": "他们用力撞开公寓的门。",
+      "start": 134.96,
+      "end": 138.31
+    },
+    {
+      "speaker": "",
+      "en": "What a horrific sight they see.",
+      "zh": "眼前是多么恐怖的景象。",
+      "start": 139.77,
+      "end": 142.09
+    },
+    {
+      "speaker": "",
+      "en": "There is mess everywhere.",
+      "zh": "到处一片狼藉。",
+      "start": 142.85,
+      "end": 144.96
+    },
+    {
+      "speaker": "",
+      "en": "There's a woman's body hanging from the chimney and another is on the courtyard below with blood running from a cut in her neck, and there are two bags of money left behind.",
+      "zh": "一个女人的尸体挂在烟囱上，另一个躺在下面的庭院里，脖子伤口流着血，还有两袋钱被留在原地。",
+      "start": 145.29,
+      "end": 157.43
+    },
+    {
+      "speaker": "",
+      "en": "No one has taken them.",
+      "zh": "没人拿走钱。",
+      "start": 158.01,
+      "end": 159.33
+    },
+    {
+      "speaker": "",
+      "en": "But strangely the windows are closed and the doors are locked and no one saw anyone run down the stairs as they came up.",
+      "zh": "但奇怪的是，窗户关着，门锁着，他们上楼时也没看见任何人跑下楼梯。",
+      "start": 160.9,
+      "end": 170.91
+    },
+    {
+      "speaker": "",
+      "en": "What a mystery.",
+      "zh": "真是谜团重重。",
+      "start": 170.93,
+      "end": 171.77
+    },
+    {
+      "speaker": "",
+      "en": "The police have never run up against something like this before, so it requires the brains of a super sleuth to solve it.",
+      "zh": "警方从没遇到过这种案子，需要一位超级侦探的头脑来破解。",
+      "start": 173.66,
+      "end": 181.47
+    },
+    {
+      "speaker": "",
+      "en": "Enter the smart private detective Dupin.",
+      "zh": "私家侦探 Dupin 登场了。",
+      "start": 182.65,
+      "end": 186.5
+    },
+    {
+      "speaker": "",
+      "en": "He runs through the evidence, with all the possible scenarios running through his head.",
+      "zh": "他梳理证据，脑海中闪过各种可能的情形。",
+      "start": 186.52,
+      "end": 191.78
+    },
+    {
+      "speaker": "",
+      "en": "The strange voice, someone very cruel, no means of escape.",
+      "zh": "奇怪的声音、极其残忍的人、无路可逃。",
+      "start": 192.78,
+      "end": 197.3
+    },
+    {
+      "speaker": "",
+      "en": "Then he examines the handprints on the woman's body.",
+      "zh": "然后他检查女人尸体上的手印。",
+      "start": 198.41,
+      "end": 201.57
+    },
+    {
+      "speaker": "",
+      "en": "They are large and possibly not human.",
+      "zh": "手印很大，可能不是人类的。",
+      "start": 202.53,
+      "end": 205.94
+    },
+    {
+      "speaker": "",
+      "en": "Could it be some kind of animal?",
+      "zh": "会不会是某种动物？",
+      "start": 207.16,
+      "end": 208.54
+    },
+    {
+      "speaker": "",
+      "en": "An ape, perhaps?",
+      "zh": "也许是猿？",
+      "start": 209.18,
+      "end": 211.0
+    },
+    {
+      "speaker": "",
+      "en": "That would explain the strange voice.",
+      "zh": "那就能解释奇怪的声音了。",
+      "start": 211.39,
+      "end": 213.63
+    },
+    {
+      "speaker": "",
+      "en": "But what about the other human voice that was heard?",
+      "zh": "那另一个人类的声音呢？",
+      "start": 214.6,
+      "end": 217.12
+    },
+    {
+      "speaker": "",
+      "en": "Detective Dupin thinks this voice might belong to the owner of the ape, who feels he might be blamed for the ape's behaviour.",
+      "zh": "Dupin 侦探认为，那声音可能属于猿的主人，他害怕自己会因猿的行为被怪罪。",
+      "start": 218.81,
+      "end": 227.54
+    },
+    {
+      "speaker": "",
+      "en": "Dupin doesn't want to run the risk of losing him, so he advertises for the owner of a lost ape and manages to track him down and gets him to confess what happened on that tragic night.",
+      "zh": "Dupin 不想冒失去他的风险，于是登广告寻找丢失猿的主人，成功追踪到他，让他坦白那个悲惨夜晚发生的事。",
+      "start": 228.5,
+      "end": 242.54
+    },
+    {
+      "speaker": "",
+      "en": "The ape's owner, a sailor, explains how one night the ape was playing with his razor.",
+      "zh": "猿的主人是一名水手，他解释说，一天晚上猿在玩他的剃刀。",
+      "start": 244.63,
+      "end": 251.14
+    },
+    {
+      "speaker": "",
+      "en": "He then ran away, taking the razor with him.",
+      "zh": "然后猿带着剃刀跑了。",
+      "start": 251.88,
+      "end": 254.91
+    },
+    {
+      "speaker": "",
+      "en": "The sailor desperately ran after him but couldn't catch him.",
+      "zh": "水手拼命追赶，却追不上。",
+      "start": 255.89,
+      "end": 259.56
+    },
+    {
+      "speaker": "",
+      "en": "Attracted by a light in the victim's window...",
+      "zh": "被受害者窗口的灯光吸引……",
+      "start": 260.51,
+      "end": 263.83
+    },
+    {
+      "speaker": "",
+      "en": "The ape climbed up the building and entered through the window.",
+      "zh": "猿爬上建筑，从窗户钻了进去。",
+      "start": 263.83,
+      "end": 267.43
+    },
+    {
+      "speaker": "",
+      "en": "The woman screamed, which made the ape panic.",
+      "zh": "女人尖叫起来，吓得猿惊慌失措。",
+      "start": 268.97,
+      "end": 272.12
+    },
+    {
+      "speaker": "",
+      "en": "He cut her throat and threw her out of the window.",
+      "zh": "它割断了她的喉咙，把她扔出窗外。",
+      "start": 272.82,
+      "end": 275.93
+    },
+    {
+      "speaker": "",
+      "en": "He then turned on the victim's daughter by strangling her.",
+      "zh": "然后它转而攻击受害者的女儿，掐死了她。",
+      "start": 277.07,
+      "end": 280.82
+    },
+    {
+      "speaker": "",
+      "en": "Then he escaped through the window, which then shut behind him.",
+      "zh": "随后它从窗户逃走，窗户在它身后关上了。",
+      "start": 282.15,
+      "end": 286.04
+    },
+    {
+      "speaker": "",
+      "en": "The sailor saw all this, but was traumatised and ran away.",
+      "zh": "水手目睹了这一切，但受到惊吓，逃跑了。",
+      "start": 287.28,
+      "end": 292.04
+    },
+    {
+      "speaker": "",
+      "en": "So clever Detective Dupin has got to the bottom of this murder mystery.",
+      "zh": "聪明的 Dupin 侦探查清了这桩谋杀谜案。",
+      "start": 299.93,
+      "end": 303.96
+    },
+    {
+      "speaker": "",
+      "en": "And what a gruesome one it is.",
+      "zh": "多么骇人听闻的一桩案子。",
+      "start": 304.7,
+      "end": 306.55
+    },
+    {
+      "speaker": "",
+      "en": "And I've come to the end of my story.",
+      "zh": "我的故事讲完了。",
+      "start": 307.73,
+      "end": 309.45
+    },
+    {
+      "speaker": "",
+      "en": "Oh, by the way, the ape was found and sold to a zoo, so we can all sleep safely tonight.",
+      "zh": "对了，那只猿被找到了，卖给了动物园，所以今晚我们可以安心睡觉了。",
+      "start": 309.95,
+      "end": 316.32
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's the end of my story.",
+      "zh": "好了，故事到此结束。",
+      "start": 317.87,
+      "end": 320.14
+    },
+    {
+      "speaker": "",
+      "en": "I hope you enjoyed it and I hope it didn't scare you too much and I hope you join me again soon.",
+      "zh": "希望你喜欢，也希望没把你吓得太厉害，希望很快再见。",
+      "start": 320.92,
+      "end": 336.99
+    }
+  ],
+  "duration": 369,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/09/08/464e925e-77db-465d-b95d-1500991f7d40.mp3"
+}

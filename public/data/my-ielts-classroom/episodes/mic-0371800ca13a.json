@@ -1,0 +1,4691 @@
+{
+  "id": "mic-0371800ca13a",
+  "pid": "0371800ca13a47901bc12c04cecd7499",
+  "title": "Unreal Conditionals in IELTS Listening!",
+  "date": "2023-06-13",
+  "status": "ready",
+  "audioUrl": "https://www.buzzsprout.com/1022455/episodes/13027018-unreal-conditionals-in-ielts-listening.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/2bd0b6fc-24bc-4afa-ab4c-aaf6c850e976.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 2406,
+  "vocab": [
+    {
+      "term": "unreal conditional",
+      "definition": "a conditional sentence imagining a situation opposite to reality",
+      "zh": "非真实条件句"
+    },
+    {
+      "term": "second conditional",
+      "definition": "if + past simple, would + infinitive, for an imaginary present",
+      "zh": "第二类条件句（与现在事实相反）"
+    },
+    {
+      "term": "third conditional",
+      "definition": "if + past perfect, would have + past participle, for an imaginary past",
+      "zh": "第三类条件句（与过去事实相反）"
+    },
+    {
+      "term": "reported speech",
+      "definition": "reporting what someone said, usually with tenses moved back",
+      "zh": "间接引语"
+    },
+    {
+      "term": "should have done",
+      "definition": "used for a past action that was a good idea but did not happen",
+      "zh": "本应该做（却没做）"
+    },
+    {
+      "term": "box matching",
+      "definition": "an IELTS listening task matching options in a box to questions",
+      "zh": "框内选项配对题"
+    },
+    {
+      "term": "literacy levels",
+      "definition": "how well people can read and write",
+      "zh": "识字水平"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Welcome to My IELTS Classroom, the podcast where two English experts talk all things IELTS.",
+      "zh": "欢迎来到《我的雅思课堂》，一档由两位英语专家聊雅思方方面面的播客。",
+      "start": 3.56,
+      "end": 10.49
+    },
+    {
+      "speaker": "",
+      "en": "I'm Shelley Cornick.",
+      "zh": "我是 Shelley Cornick。",
+      "start": 10.93,
+      "end": 11.92
+    },
+    {
+      "speaker": "",
+      "en": "And I'm Nick Long.",
+      "zh": "我是 Nick Long。",
+      "start": 11.94,
+      "end": 12.6
+    },
+    {
+      "speaker": "",
+      "en": "And today we are continuing last week's episode about opposites.",
+      "zh": "今天我们继续上周关于反义表达的节目。",
+      "start": 13.26,
+      "end": 19.05
+    },
+    {
+      "speaker": "",
+      "en": "We will review how IELTS tries to confuse you by using opposites.",
+      "zh": "我们会复习雅思如何利用反义表达来迷惑你。",
+      "start": 19.2,
+      "end": 23.77
+    },
+    {
+      "speaker": "",
+      "en": "Then we will talk about unreal conditionals.",
+      "zh": "然后我们会谈非真实条件句。",
+      "start": 24.37,
+      "end": 27.9
+    },
+    {
+      "speaker": "",
+      "en": "And then we will see those in action in the listening test.",
+      "zh": "然后我们会看它们在听力考试中的实际应用。",
+      "start": 28.5,
+      "end": 33.67
+    },
+    {
+      "speaker": "",
+      "en": "Good evening, Nick.",
+      "zh": "晚上好，Nick。",
+      "start": 36.89,
+      "end": 41.12
+    },
+    {
+      "speaker": "",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 41.14,
+      "end": 41.58
+    },
+    {
+      "speaker": "",
+      "en": "Good evening.",
+      "zh": "晚上好。",
+      "start": 41.68,
+      "end": 42.48
+    },
+    {
+      "speaker": "",
+      "en": "I'm alright, thank you.",
+      "zh": "我还好，谢谢。",
+      "start": 42.83,
+      "end": 43.59
+    },
+    {
+      "speaker": "",
+      "en": "Nice relaxing Monday evening.",
+      "zh": "一个不错的、放松的周一晚上。",
+      "start": 43.63,
+      "end": 45.72
+    },
+    {
+      "speaker": "",
+      "en": "Are you as hot as I am?",
+      "zh": "你和我一样热吗？",
+      "start": 46.62,
+      "end": 48.13
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it's extremely warm here.",
+      "zh": "对，这里极其温暖。",
+      "start": 48.13,
+      "end": 50.21
+    },
+    {
+      "speaker": "",
+      "en": "I am sweltering in a balmy 26 degrees, which in Australia would be a cool, pleasant afternoon, but in England everybody's just sat in their pants sweating because it's too hot.",
+      "zh": "我在宜人的 26 度中热得冒汗，这在澳大利亚会是一个凉爽宜人的下午，但在英格兰，每个人都只穿着内裤坐着热得直冒汗，因为太热了。",
+      "start": 50.23,
+      "end": 64.98
+    },
+    {
+      "speaker": "",
+      "en": "It's the humidity that gets you.",
+      "zh": "是湿度让人受不了。",
+      "start": 65.0,
+      "end": 66.72
+    },
+    {
+      "speaker": "",
+      "en": "It's the humidity and the lack of air conditioning.",
+      "zh": "是湿度和没有空调。",
+      "start": 67.21,
+      "end": 69.69
+    },
+    {
+      "speaker": "",
+      "en": "That is the difference, I think.",
+      "zh": "我觉得这就是区别。",
+      "start": 69.75,
+      "end": 70.95
+    },
+    {
+      "speaker": "",
+      "en": "So yes, I am looking forward to my lake swim tomorrow more than usual.",
+      "zh": "所以对，我比平时更期待明天去湖里游泳。",
+      "start": 71.9,
+      "end": 77.84
+    },
+    {
+      "speaker": "",
+      "en": "And I'm feeling quite smug, Nick, because I knew it was going to be hot this week.",
+      "zh": "Nick，我觉得挺得意的，因为我知道这周会很热。",
+      "start": 78.47,
+      "end": 81.27
+    },
+    {
+      "speaker": "",
+      "en": "So I booked my swim at the end of last week and now they are sold out.",
+      "zh": "所以我上周末就预订了游泳，现在名额售罄了。",
+      "start": 81.33,
+      "end": 85.47
+    },
+    {
+      "speaker": "",
+      "en": "All the places are taken for tomorrow and I will be there.",
+      "zh": "明天的所有名额都被订满了，而我会在那里。",
+      "start": 85.66,
+      "end": 88.99
+    },
+    {
+      "speaker": "",
+      "en": "Feeling smug.",
+      "zh": "感觉很得意。",
+      "start": 88.99,
+      "end": 89.94
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 91.4,
+      "end": 91.66
+    },
+    {
+      "speaker": "",
+      "en": "So last week, I enjoyed last week's episode.",
+      "zh": "所以上周，我很喜欢上周的那期节目。",
+      "start": 91.7,
+      "end": 95.33
+    },
+    {
+      "speaker": "",
+      "en": "It was a good fun one, wasn't it?",
+      "zh": "那是一期很有趣的节目，不是吗？",
+      "start": 95.35,
+      "end": 96.35
+    },
+    {
+      "speaker": "",
+      "en": "It was a good one.",
+      "zh": "那是一期好节目。",
+      "start": 96.93,
+      "end": 97.56
+    },
+    {
+      "speaker": "",
+      "en": "We were talking about the IELTS listening trick of using opposites.",
+      "zh": "我们谈的是雅思听力中利用反义表达的技巧。",
+      "start": 97.74,
+      "end": 103.42
+    },
+    {
+      "speaker": "",
+      "en": "So if I was talking in IELTS about how hot it is today, I wouldn't be saying, oh, it's very hot.",
+      "zh": "所以如果我在雅思中谈今天有多热，我不会说，哦，今天很热。",
+      "start": 103.42,
+      "end": 109.87
+    },
+    {
+      "speaker": "",
+      "en": "I would be saying, well.",
+      "zh": "我会说，嗯。",
+      "start": 110.07,
+      "end": 111.16
+    },
+    {
+      "speaker": "",
+      "en": "It's not cold today, is it?",
+      "zh": "今天不冷，对吧？",
+      "start": 111.44,
+      "end": 113.54
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, do you want to sort of?",
+      "zh": "所以 Nick，你想稍微……",
+      "start": 113.68,
+      "end": 116.69
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that was, if you listened to last week's episode, that would make sense.",
+      "zh": "我是说，如果你听了上周的节目，那就会明白。",
+      "start": 116.71,
+      "end": 120.59
+    },
+    {
+      "speaker": "",
+      "en": "But do you want to just give us a little quick recap about these opposites and how they're using them in the test?",
+      "zh": "但你想快速回顾一下这些反义表达，以及它们如何在考试中使用吗？",
+      "start": 120.63,
+      "end": 127.53
+    },
+    {
+      "speaker": "",
+      "en": "So we looked at some examples from the listening test, where usually we have a list of words that we have to choose as the answers.",
+      "zh": "所以我们看了听力考试的一些例子，通常我们有一个词表，必须从中选择答案。",
+      "start": 127.64,
+      "end": 136.28
+    },
+    {
+      "speaker": "",
+      "en": "And, as we know, whenever it's something like box matching or multiple choice questions, synonyms and paraphrasing are going to be used.",
+      "zh": "我们知道，每当是配对题或选择题之类的，同义词、改述就会被使用。",
+      "start": 136.37,
+      "end": 143.78
+    },
+    {
+      "speaker": "",
+      "en": "But rather than using standard paraphrasing, like if the question says hot, they might use warm or very warm.",
+      "zh": "但他们不使用标准的改述，比如如果问题说热，他们可能用温暖或非常温暖。",
+      "start": 144.26,
+      "end": 152.7
+    },
+    {
+      "speaker": "",
+      "en": "They would use, as you did, the opposite as the answer.",
+      "zh": "他们会像你做的那样，使用反义表达作为答案。",
+      "start": 153.12,
+      "end": 156.46
+    },
+    {
+      "speaker": "",
+      "en": "So they would say something like, it's really not cold at all or something like that.",
+      "zh": "所以他们会说类似“真的完全不冷”之类的话。",
+      "start": 156.48,
+      "end": 160.86
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 160.86,
+      "end": 161.69
+    },
+    {
+      "speaker": "",
+      "en": "So I think the way we looked at, particularly in terms of numbers, so you might have, what was the one last week?",
+      "zh": "所以我觉得我们看的方式，特别是就数量而言，你可能有……上周那个是什么？",
+      "start": 161.75,
+      "end": 168.67
+    },
+    {
+      "speaker": "",
+      "en": "It was like less and more.",
+      "zh": "它像是“更少”和“更多”。",
+      "start": 168.71,
+      "end": 172.68
+    },
+    {
+      "speaker": "",
+      "en": "Less and more is the same as, no, less hot is the same as more cold, I guess.",
+      "zh": "更少和更多是一样的，不，更不热和更冷是一样的，我猜。",
+      "start": 173.56,
+      "end": 183.24
+    },
+    {
+      "speaker": "",
+      "en": "I get confused with the examples.",
+      "zh": "我把例子搞混了。",
+      "start": 183.78,
+      "end": 185.22
+    },
+    {
+      "speaker": "",
+      "en": "The one we looked at that was really confusing was least and most.",
+      "zh": "我们看的那个真的很令人困惑的是“最少”和“最多”。",
+      "start": 185.28,
+      "end": 188.72
+    },
+    {
+      "speaker": "",
+      "en": "So the least environmentally friendly was the most damaging to the environment.",
+      "zh": "所以最不环保的就是对环境破坏最大的。",
+      "start": 188.75,
+      "end": 195.86
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 195.88,
+      "end": 196.38
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 196.46,
+      "end": 196.64
+    },
+    {
+      "speaker": "",
+      "en": "So all of the examples that we gave you last week were basically playing with lexis to create these opposites.",
+      "zh": "所以我们上周给你的所有例子，基本上都是在玩词汇，创造这些反义表达。",
+      "start": 196.68,
+      "end": 206.97
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 207.07,
+      "end": 207.35
+    },
+    {
+      "speaker": "",
+      "en": "So it would be hot, cold, most, least, things like that.",
+      "zh": "所以它会是热、冷、最多、最少之类的东西。",
+      "start": 207.76,
+      "end": 211.55
+    },
+    {
+      "speaker": "",
+      "en": "What we're going to look at today is almost exactly the same, right?",
+      "zh": "我们今天要看的几乎完全一样，对吧？",
+      "start": 211.55,
+      "end": 214.93
+    },
+    {
+      "speaker": "",
+      "en": "So it's IELTS playing with positives and negatives, but rather than doing it through the choice of words, so using opposites, so opposite adjectives or opposite quantifiers.",
+      "zh": "所以这是雅思在玩肯定和否定，但不是通过选词，也就是使用反义形容词或反义数量词。",
+      "start": 214.99,
+      "end": 226.24
+    },
+    {
+      "speaker": "",
+      "en": "They are playing with the grammar.",
+      "zh": "他们在玩语法。",
+      "start": 227.07,
+      "end": 229.61
+    },
+    {
+      "speaker": "",
+      "en": "And in particular, they are playing with conditional sentences, all right?",
+      "zh": "特别是，他们在玩条件句，好吗？",
+      "start": 229.63,
+      "end": 235.4
+    },
+    {
+      "speaker": "",
+      "en": "So I thought what we might do before we look at these conditional sentences, Because we're going to be looking now.",
+      "zh": "所以我想，在我们看这些条件句之前，我们可以做的是，因为我们现在要看……",
+      "start": 235.8,
+      "end": 244.52
+    },
+    {
+      "speaker": "",
+      "en": "We've already actually had an episode about conditional sentences, didn't we?",
+      "zh": "我们实际上已经做过一期关于条件句的节目了，对吧？",
+      "start": 244.54,
+      "end": 247.87
+    },
+    {
+      "speaker": "",
+      "en": "Ages ago.",
+      "zh": "很久以前。",
+      "start": 247.97,
+      "end": 248.47
+    },
+    {
+      "speaker": "",
+      "en": "Ages ago.",
+      "zh": "很久以前。",
+      "start": 248.49,
+      "end": 249.29
+    },
+    {
+      "speaker": "",
+      "en": "Which you led.",
+      "zh": "那期是你主持的。",
+      "start": 249.34,
+      "end": 250.52
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 250.98,
+      "end": 251.12
+    },
+    {
+      "speaker": "",
+      "en": "So a lot of these unreal conditionals that we're going to be looking at use the word would.",
+      "zh": "所以我们要看的很多非真实条件句都使用 would 这个词。",
+      "start": 251.14,
+      "end": 255.88
+    },
+    {
+      "speaker": "",
+      "en": "Mm hmm.",
+      "zh": "嗯哼。",
+      "start": 256.7,
+      "end": 256.83
+    },
+    {
+      "speaker": "",
+      "en": "So I thought it'd be really important, before we look at our conditionals, that we just think about the word would, W-O-U-L-D.",
+      "zh": "所以我觉得，在我们看条件句之前，先想想 would 这个词，W-O-U-L-D，这真的很重要。",
+      "start": 256.83,
+      "end": 265.07
+    },
+    {
+      "speaker": "",
+      "en": "Not wood like a forest, just to make it really clear how we use this word in English, right.",
+      "zh": "不是像森林那样的 wood（木头），只是为了非常清楚地说明我们在英语中如何使用这个词，对吧。",
+      "start": 265.43,
+      "end": 272.16
+    },
+    {
+      "speaker": "",
+      "en": "So now I would say that before we start looking at difficult conditionals, the first time we teach would in English, the word would is in the past form of will.",
+      "zh": "所以现在我会说，在我们开始看困难的条件句之前，我们第一次教英语中 would 这个词，是作为 will 的过去式。",
+      "start": 272.18,
+      "end": 282.97
+    },
+    {
+      "speaker": "",
+      "en": "So very simply, today I might say oh, I think I will go for a walk.",
+      "zh": "所以很简单，今天我可能会说，哦，我想我会去散步（will）。",
+      "start": 284.13,
+      "end": 289.26
+    },
+    {
+      "speaker": "",
+      "en": "But if I'm talking about that thing yesterday, I would say yesterday I thought I would go for a walk.",
+      "zh": "但如果我在谈昨天那件事，我会说：昨天我以为我会去散步（would）。",
+      "start": 290.24,
+      "end": 298.56
+    },
+    {
+      "speaker": "",
+      "en": "And Now I have to be honest, I find it interesting that we teach this.",
+      "zh": "现在我必须诚实地说，我觉得我们这样教很有意思。",
+      "start": 298.88,
+      "end": 302.12
+    },
+    {
+      "speaker": "",
+      "en": "You know, the first time we introduce students to would is as the past of will.",
+      "zh": "你知道，我们第一次向学生介绍 would，是作为 will 的过去式。",
+      "start": 302.7,
+      "end": 307.54
+    },
+    {
+      "speaker": "",
+      "en": "We don't actually use would.",
+      "zh": "我们其实并不使用 would……",
+      "start": 307.56,
+      "end": 309.47
+    },
+    {
+      "speaker": "",
+      "en": "Would as the past of will very often, do we?",
+      "zh": "would 作为 will 的过去式，并不经常使用，对吧？",
+      "start": 310.8,
+      "end": 313.17
+    },
+    {
+      "speaker": "",
+      "en": "No, we don't.",
+      "zh": "不，我们不。",
+      "start": 313.19,
+      "end": 314.15
+    },
+    {
+      "speaker": "",
+      "en": "I would say I mean the main.",
+      "zh": "我会说，我是说主要的……",
+      "start": 314.17,
+      "end": 315.27
+    },
+    {
+      "speaker": "",
+      "en": "I guess, when we do use it in everyday conversation, it would be part of reported speech.",
+      "zh": "我猜，当我们在日常对话中确实使用它时，它会是间接引语的一部分。",
+      "start": 315.51,
+      "end": 321.2
+    },
+    {
+      "speaker": "",
+      "en": "So that's where you know somebody says something and I you know.",
+      "zh": "所以那就是你知道某人说了什么，而我……你知道。",
+      "start": 321.66,
+      "end": 326.91
+    },
+    {
+      "speaker": "",
+      "en": "So person A says a sentence.",
+      "zh": "所以 A 说……说一个句子。",
+      "start": 326.93,
+      "end": 329.63
+    },
+    {
+      "speaker": "",
+      "en": "I will go for a walk, for example.",
+      "zh": "例如，我会去散步。",
+      "start": 329.71,
+      "end": 331.63
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 331.71,
+      "end": 332.31
+    },
+    {
+      "speaker": "",
+      "en": "And then I will then tell person B what that person said.",
+      "zh": "然后我会告诉 B 那个人说了什么。",
+      "start": 332.43,
+      "end": 337.0
+    },
+    {
+      "speaker": "",
+      "en": "Nick said he would go for a walk.",
+      "zh": "Nick 说他会去散步。",
+      "start": 337.42,
+      "end": 339.04
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 339.6,
+      "end": 340.08
+    },
+    {
+      "speaker": "",
+      "en": "So what we do in reported speech is we move everything back in tense, don't we?",
+      "zh": "所以我们在间接引语中所做的，是把一切时态都往后推，对吧？",
+      "start": 340.1,
+      "end": 344.75
+    },
+    {
+      "speaker": "",
+      "en": "So the present simple becomes a past simple.",
+      "zh": "所以一般现在时变成一般过去时。",
+      "start": 344.76,
+      "end": 347.25
+    },
+    {
+      "speaker": "",
+      "en": "Should becomes had to.",
+      "zh": "should 变成 had to。",
+      "start": 348.57,
+      "end": 350.29
+    },
+    {
+      "speaker": "",
+      "en": "Can becomes could and will becomes would.",
+      "zh": "can 变成 could，will 变成 would。",
+      "start": 350.56,
+      "end": 353.04
+    },
+    {
+      "speaker": "",
+      "en": "So Nick's just done it.",
+      "zh": "所以 Nick 刚刚做了这个。",
+      "start": 353.52,
+      "end": 354.98
+    },
+    {
+      "speaker": "",
+      "en": "But if I said to you, Nick, hey, John says that he will take you to the station, and you then go and tell somebody else, how would you report what I told you?",
+      "zh": "但如果我对你说，Nick，嘿，John 说他会送你去车站，然后你去告诉别人，你会如何转述我告诉你的话？",
+      "start": 355.04,
+      "end": 367.46
+    },
+    {
+      "speaker": "",
+      "en": "I would say, Shelley said...",
+      "zh": "我会说，Shelley 说……",
+      "start": 367.48,
+      "end": 369.44
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 370.54,
+      "end": 371.06
+    },
+    {
+      "speaker": "",
+      "en": "That John said.",
+      "zh": "John 说……",
+      "start": 371.08,
+      "end": 371.8
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 371.84,
+      "end": 373.63
+    },
+    {
+      "speaker": "",
+      "en": "He would take me to the station.",
+      "zh": "他会送我去车站。",
+      "start": 373.65,
+      "end": 375.47
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 376.36,
+      "end": 376.92
+    },
+    {
+      "speaker": "",
+      "en": "So not he will take you, but he would take me.",
+      "zh": "所以不是他会送你，而是他会送我。",
+      "start": 376.98,
+      "end": 381.59
+    },
+    {
+      "speaker": "",
+      "en": "So all the pronouns change.",
+      "zh": "所以所有代词都变了。",
+      "start": 381.61,
+      "end": 383.12
+    },
+    {
+      "speaker": "",
+      "en": "That is how we introduce students to would, right?",
+      "zh": "这就是我们……向学生介绍 would 的方式，对吧？",
+      "start": 383.64,
+      "end": 387.99
+    },
+    {
+      "speaker": "",
+      "en": "And so as purely the past of will.",
+      "zh": "纯粹作为 will 的过去式。",
+      "start": 388.05,
+      "end": 392.02
+    },
+    {
+      "speaker": "",
+      "en": "And I was thinking about this.",
+      "zh": "我在想这件事。",
+      "start": 392.06,
+      "end": 393.0
+    },
+    {
+      "speaker": "",
+      "en": "I was thinking, well, do they ever use would as the past of will in the listening exam?",
+      "zh": "我在想，嗯，他们在听力考试中真的会把 would 用作 will 的过去式吗？",
+      "start": 393.02,
+      "end": 400.08
+    },
+    {
+      "speaker": "",
+      "en": "So that is its most basic form.",
+      "zh": "那是它最基本的形式。",
+      "start": 400.1,
+      "end": 401.79
+    },
+    {
+      "speaker": "",
+      "en": "And actually...",
+      "zh": "实际上……",
+      "start": 402.23,
+      "end": 403.33
+    },
+    {
+      "speaker": "",
+      "en": "I realize that they do use this quite often.",
+      "zh": "我意识到他们确实经常这样用。",
+      "start": 403.99,
+      "end": 406.23
+    },
+    {
+      "speaker": "",
+      "en": "Basically, when we're talking about expectations.",
+      "zh": "基本上，当我们在谈期望时。",
+      "start": 406.31,
+      "end": 409.62
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 409.74,
+      "end": 410.72
+    },
+    {
+      "speaker": "",
+      "en": "So when I also, you know, you often get students who are talking about what they thought the course would be like compared to what it was.",
+      "zh": "所以当我也……你知道，你经常有学生在谈他们以为课程会是什么样，与它实际是什么样相比。",
+      "start": 410.74,
+      "end": 419.77
+    },
+    {
+      "speaker": "",
+      "en": "So if you imagine, you know, it's the beginning of your first year, and Nick and I are thinking, oh, this course looks difficult.",
+      "zh": "所以如果你想象，你知道，这是你第一年的开始，你知道这是第一年的开始，Nick 和我在想，哦，这门课看起来很难。",
+      "start": 419.77,
+      "end": 430.25
+    },
+    {
+      "speaker": "",
+      "en": "We're going to be using will, aren't we, to make a prediction, oh, this course looks difficult.",
+      "zh": "我们会用 will，不是吗？来做预测，哦，这门课看起来很难。",
+      "start": 430.63,
+      "end": 435.25
+    },
+    {
+      "speaker": "",
+      "en": "I think it will focus a lot on maths or I think it will do something.",
+      "zh": "我觉得它会很注重数学，或者我觉得它会做某事。",
+      "start": 435.37,
+      "end": 442.0
+    },
+    {
+      "speaker": "",
+      "en": "We're making predictions.",
+      "zh": "我们在做预测。",
+      "start": 442.01,
+      "end": 443.97
+    },
+    {
+      "speaker": "",
+      "en": "At the time we're going to use will, but then later, when we think back, we might say well, I thought it would be difficult.",
+      "zh": "当时我们会用 will，但后来当我们回想时，我们可能会说，嗯，我以为它会很难。",
+      "start": 443.97,
+      "end": 453.01
+    },
+    {
+      "speaker": "",
+      "en": "But it wasn't.",
+      "zh": "但它并不难。",
+      "start": 453.03,
+      "end": 453.81
+    },
+    {
+      "speaker": "",
+      "en": "But actually, it was quite easy.",
+      "zh": "但实际上，它相当容易。",
+      "start": 453.83,
+      "end": 455.04
+    },
+    {
+      "speaker": "",
+      "en": "Or I thought it would focus more on, I don't know.",
+      "zh": "或者我以为它会更注重，我不知道。",
+      "start": 455.04,
+      "end": 459.65
+    },
+    {
+      "speaker": "",
+      "en": "I thought we would be given the opportunity to do more practical things, but actually it was quite theoretical.",
+      "zh": "我以为我们会有机会做更多实践性的事情，但实际上它相当理论化。",
+      "start": 459.69,
+      "end": 468.08
+    },
+    {
+      "speaker": "",
+      "en": "So I think IELTS does use this word as the past of will.",
+      "zh": "所以我觉得雅思确实把这个词用作 will 的过去式。",
+      "start": 468.09,
+      "end": 472.14
+    },
+    {
+      "speaker": "",
+      "en": "So I thought we might just start with a nice simple question that focuses on this use of would.",
+      "zh": "所以我想我们可以用一个很好的简单问题开始，聚焦于 would 的这种用法。",
+      "start": 472.19,
+      "end": 480.62
+    },
+    {
+      "speaker": "",
+      "en": "Now, Nick, I'm not sure if we've done this listening before or we've spoken about a similar listening recently, but basically we've got two students who are studying to become vets.",
+      "zh": "现在 Nick，我不确定我们是否做过这个听力，或者我们最近谈过类似的听力，但基本上我们有两个正在学习成为兽医的学生。",
+      "start": 480.64,
+      "end": 491.77
+    },
+    {
+      "speaker": "",
+      "en": "It's a box matching right, so we have to understand.",
+      "zh": "这是一个配对题，对吧，所以我们必须理解。",
+      "start": 493.79,
+      "end": 496.21
+    },
+    {
+      "speaker": "",
+      "en": "They're going to discuss four different modules, right, and they're going to give their opinion.",
+      "zh": "他们要讨论四个不同的模块，对吧，他们要讨论并给出意见。",
+      "start": 496.25,
+      "end": 501.96
+    },
+    {
+      "speaker": "",
+      "en": "Now what's interesting is the uh, the.",
+      "zh": "现在有趣的是，呃，这个……",
+      "start": 502.14,
+      "end": 504.84
+    },
+    {
+      "speaker": "",
+      "en": "The instruction says what opinion do the students give about each of the following modules?",
+      "zh": "说明写着：学生对以下每个模块给出了什么意见？",
+      "start": 504.84,
+      "end": 511.51
+    },
+    {
+      "speaker": "",
+      "en": "Now that's kind of unusual because normally what it says is, what do the students agree on?",
+      "zh": "现在这有点不寻常，因为通常它写的是：学生同意什么？",
+      "start": 511.55,
+      "end": 516.83
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, about each of the following modules, or what surprised them about the modules?",
+      "zh": "对，关于以下每个模块，或者什么让他们对模块感到惊讶？",
+      "start": 516.87,
+      "end": 521.69
+    },
+    {
+      "speaker": "",
+      "en": "There'll be one, there'll be some sort of agreement or an emotion to listen for, and then it's what they both agree right, so they both thought this or they thought this.",
+      "zh": "会有某种一致意见或情绪要听，然后是他们都同意什么，对吧，所以他们都认为这个或他们认为这个。",
+      "start": 522.29,
+      "end": 531.79
+    },
+    {
+      "speaker": "",
+      "en": "What's unusual about this listening is that We are asked what opinion do the students give?",
+      "zh": "这个听力不寻常之处在于，我们被问：学生给出了什么意见？",
+      "start": 532.01,
+      "end": 537.68
+    },
+    {
+      "speaker": "",
+      "en": "Some of the answers are what Tim thinks.",
+      "zh": "有些答案是 Tim 的想法。",
+      "start": 538.18,
+      "end": 540.82
+    },
+    {
+      "speaker": "",
+      "en": "So that's the boy.",
+      "zh": "所以那是男生。",
+      "start": 541.11,
+      "end": 541.89
+    },
+    {
+      "speaker": "",
+      "en": "Some of the answers are what Diana thinks, which is the woman.",
+      "zh": "有些答案是 Diana 的想法，也就是女生。",
+      "start": 541.93,
+      "end": 545.59
+    },
+    {
+      "speaker": "",
+      "en": "And some of the answers are what they both think.",
+      "zh": "有些答案是他们两人的想法。",
+      "start": 546.05,
+      "end": 548.94
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 548.96,
+      "end": 549.08
+    },
+    {
+      "speaker": "",
+      "en": "Which is a bit different, isn't it?",
+      "zh": "这有点不同，不是吗？",
+      "start": 549.51,
+      "end": 551.24
+    },
+    {
+      "speaker": "",
+      "en": "So there's the agreement, basically, if they both think something.",
+      "zh": "所以基本上有一致意见，如果他们都认为某事。",
+      "start": 551.26,
+      "end": 553.68
+    },
+    {
+      "speaker": "",
+      "en": "So they are ones that they agree on.",
+      "zh": "所以他们……那些是他们同意的。",
+      "start": 553.74,
+      "end": 555.47
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 555.65,
+      "end": 556.09
+    },
+    {
+      "speaker": "",
+      "en": "So what I thought we'd do is we'll just listen to a couple of these.",
+      "zh": "所以我想我们要做的是，我们就听其中几个。",
+      "start": 556.51,
+      "end": 558.95
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 559.13,
+      "end": 559.41
+    },
+    {
+      "speaker": "",
+      "en": "So the first module they are going to discuss is medical terminology.",
+      "zh": "他们要讨论的第一个模块是医学术语。",
+      "start": 559.43,
+      "end": 564.4
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 564.99,
+      "end": 565.45
+    },
+    {
+      "speaker": "",
+      "en": "So I just want you you know while we're listening.",
+      "zh": "所以我只是想让你……你知道，在我们听的时候。",
+      "start": 566.23,
+      "end": 569.06
+    },
+    {
+      "speaker": "",
+      "en": "Let's for maximum practice.",
+      "zh": "让我们为了最大程度练习……",
+      "start": 569.7,
+      "end": 571.12
+    },
+    {
+      "speaker": "",
+      "en": "Why don't we write down what Diana thinks and what was...?",
+      "zh": "我们为什么不写下 Diana 的想法和……是什么？",
+      "start": 571.16,
+      "end": 576.99
+    },
+    {
+      "speaker": "",
+      "en": "The guy called Tim?",
+      "zh": "那个男生叫 Tim？",
+      "start": 577.01,
+      "end": 577.87
+    },
+    {
+      "speaker": "",
+      "en": "Tim.",
+      "zh": "Tim。",
+      "start": 577.89,
+      "end": 578.81
+    },
+    {
+      "speaker": "",
+      "en": "What does Tim think?",
+      "zh": "Tim 怎么想？",
+      "start": 578.83,
+      "end": 580.04
+    },
+    {
+      "speaker": "",
+      "en": "They may think the same things.",
+      "zh": "他们可能想法相同。",
+      "start": 580.06,
+      "end": 582.32
+    },
+    {
+      "speaker": "",
+      "en": "Yeah. they may think different things, okay?",
+      "zh": "对，他们可能想法不同，好吗？",
+      "start": 582.34,
+      "end": 584.55
+    },
+    {
+      "speaker": "",
+      "en": "So that'll be kind of interesting for us to write down as well.",
+      "zh": "所以写下那个也会很有趣。",
+      "start": 584.57,
+      "end": 587.33
+    },
+    {
+      "speaker": "",
+      "en": "So why don't we start by just playing that short extract?",
+      "zh": "我们为什么不从播放那段短摘录开始呢？",
+      "start": 587.35,
+      "end": 594.27
+    },
+    {
+      "speaker": "",
+      "en": "Now we've got to give a bit of feedback about last term's modules.",
+      "zh": "现在我们必须对上学期的模块给出一些反馈。",
+      "start": 594.88,
+      "end": 599.1
+    },
+    {
+      "speaker": "",
+      "en": "Just short comments, apparently.",
+      "zh": "显然只是简短的评论。",
+      "start": 599.57,
+      "end": 601.33
+    },
+    {
+      "speaker": "",
+      "en": "Shall we do that now?",
+      "zh": "我们现在做那个好吗？",
+      "start": 601.37,
+      "end": 603.03
+    },
+    {
+      "speaker": "",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 603.35,
+      "end": 604.19
+    },
+    {
+      "speaker": "",
+      "en": "So, medical terminology.",
+      "zh": "那么，医学术语。",
+      "start": 604.21,
+      "end": 606.06
+    },
+    {
+      "speaker": "",
+      "en": "Well, my heart sank when I saw that, especially right at the beginning of the course.",
+      "zh": "嗯，当我看到那个时，我的心一沉，尤其是在课程刚开始的时候。",
+      "start": 606.5,
+      "end": 612.39
+    },
+    {
+      "speaker": "",
+      "en": "And I did struggle with it.",
+      "zh": "我确实在它上面挣扎过。",
+      "start": 613.03,
+      "end": 614.98
+    },
+    {
+      "speaker": "",
+      "en": "I thought it'd be hard, but actually I found it all quite straightforward.",
+      "zh": "我以为它会很难，但实际上我发现一切都相当简单明了。",
+      "start": 615.61,
+      "end": 620.1
+    },
+    {
+      "speaker": "",
+      "en": "What did you think about diet and nutrition?",
+      "zh": "你对饮食和营养有什么看法？",
+      "start": 620.76,
+      "end": 623.21
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 626.47,
+      "end": 628.09
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, do Diana and Tim have the same opinion about medical terminology or do they have different feelings?",
+      "zh": "所以 Nick，Diana 和 Tim 对医学术语有相同的意见，还是有不同的感受？",
+      "start": 628.13,
+      "end": 635.7
+    },
+    {
+      "speaker": "",
+      "en": "They have different feelings about this one.",
+      "zh": "他们对这个有不同的感受。",
+      "start": 635.74,
+      "end": 638.43
+    },
+    {
+      "speaker": "",
+      "en": "They do.",
+      "zh": "他们确实不同。",
+      "start": 638.95,
+      "end": 639.41
+    },
+    {
+      "speaker": "",
+      "en": "So what did Diana, what was Diana's opinion?",
+      "zh": "那么 Diana……Diana 的意见是什么？",
+      "start": 639.53,
+      "end": 641.77
+    },
+    {
+      "speaker": "",
+      "en": "Um, so they were talking about medical terminology.",
+      "zh": "嗯，他们在谈医学术语。",
+      "start": 641.92,
+      "end": 644.95
+    },
+    {
+      "speaker": "",
+      "en": "She said, my heart sank when I saw that, as mine would as well.",
+      "zh": "她说，当我看到那个时，我的心一沉，我的也会。",
+      "start": 645.01,
+      "end": 649.38
+    },
+    {
+      "speaker": "",
+      "en": "Um, especially right at the beginning of the course.",
+      "zh": "尤其是在课程刚开始的时候。",
+      "start": 650.42,
+      "end": 652.23
+    },
+    {
+      "speaker": "",
+      "en": "And I did struggle with it.",
+      "zh": "我确实在它上面挣扎过。",
+      "start": 652.35,
+      "end": 654.05
+    },
+    {
+      "speaker": "",
+      "en": "So she found it difficult.",
+      "zh": "所以她觉得它难。",
+      "start": 654.11,
+      "end": 655.38
+    },
+    {
+      "speaker": "",
+      "en": "So she found it tricky.",
+      "zh": "所以她觉得它棘手。",
+      "start": 655.74,
+      "end": 657.91
+    },
+    {
+      "speaker": "",
+      "en": "Now, if we look in the box, we've got... There's only one option for Diana.",
+      "zh": "现在，如果我们看框里，我们有……Diana 只有一个选项。",
+      "start": 658.23,
+      "end": 663.28
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 663.34,
+      "end": 663.72
+    },
+    {
+      "speaker": "",
+      "en": "Which is, Diana may do some further study on this.",
+      "zh": "那就是：Diana 可能会在这方面做进一步学习。",
+      "start": 664.14,
+      "end": 666.66
+    },
+    {
+      "speaker": "",
+      "en": "It's definitely not that one, though.",
+      "zh": "但肯定不是那个。",
+      "start": 666.74,
+      "end": 667.99
+    },
+    {
+      "speaker": "",
+      "en": "No, she struggled.",
+      "zh": "不，她挣扎过。",
+      "start": 668.01,
+      "end": 668.99
+    },
+    {
+      "speaker": "",
+      "en": "But what did Tim say?",
+      "zh": "但 Tim 说了什么？",
+      "start": 669.45,
+      "end": 670.71
+    },
+    {
+      "speaker": "",
+      "en": "Tim said, I thought it would be hard.",
+      "zh": "Tim 说，我以为它会很难。",
+      "start": 670.95,
+      "end": 672.88
+    },
+    {
+      "speaker": "",
+      "en": "But actually, I found it quite straightforward.",
+      "zh": "但实际上，我发现它相当简单明了。",
+      "start": 673.6,
+      "end": 676.28
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 676.87,
+      "end": 677.65
+    },
+    {
+      "speaker": "",
+      "en": "So what I like about this, it's showing this would.",
+      "zh": "所以我喜欢这一点，它展示了这个 would。",
+      "start": 678.07,
+      "end": 681.04
+    },
+    {
+      "speaker": "",
+      "en": "I thought, now, but he didn't say would, did he?",
+      "zh": "我以为现在……但他没说 would，对吧？",
+      "start": 682.4,
+      "end": 684.53
+    },
+    {
+      "speaker": "",
+      "en": "He said, I thought it'd.",
+      "zh": "他说，我以为它'd……",
+      "start": 684.55,
+      "end": 686.23
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 687.27,
+      "end": 687.59
+    },
+    {
+      "speaker": "",
+      "en": "So that's the thing with would, is that we often contract it, don't we?",
+      "zh": "所以 would 的问题是，我们经常把它缩略，不是吗？",
+      "start": 687.85,
+      "end": 691.06
+    },
+    {
+      "speaker": "",
+      "en": "So he didn't say, I thought it would be hard.",
+      "zh": "所以他没说，我以为它 would 很难。",
+      "start": 691.58,
+      "end": 694.33
+    },
+    {
+      "speaker": "",
+      "en": "Say it for me, Nick.",
+      "zh": "为我说一遍，Nick。",
+      "start": 694.97,
+      "end": 695.79
+    },
+    {
+      "speaker": "",
+      "en": "I thought it'd be hard.",
+      "zh": "我以为它……我以为它'd 很难。",
+      "start": 695.96,
+      "end": 699.56
+    },
+    {
+      "speaker": "",
+      "en": "It'd be hard means it would be hard.",
+      "zh": "it'd be hard 意思是 it would be hard。",
+      "start": 700.4,
+      "end": 702.83
+    },
+    {
+      "speaker": "",
+      "en": "So that means that was what he was expecting.",
+      "zh": "所以那意味着那是他所期望的。",
+      "start": 702.85,
+      "end": 705.51
+    },
+    {
+      "speaker": "",
+      "en": "And then he said, but actually I found it all quite straightforward.",
+      "zh": "然后他说，但实际上我发现一切都相当简单明了。",
+      "start": 706.37,
+      "end": 709.91
+    },
+    {
+      "speaker": "",
+      "en": "So let's see what the options are for Tim because they've got different opinions.",
+      "zh": "让我们看看 Tim 的选项是什么，因为他们意见不同。",
+      "start": 710.42,
+      "end": 714.96
+    },
+    {
+      "speaker": "",
+      "en": "A, Tim found this easier than expected.",
+      "zh": "A，Tim 发现这比预期的容易。",
+      "start": 715.3,
+      "end": 717.84
+    },
+    {
+      "speaker": "",
+      "en": "Well, there we go.",
+      "zh": "嗯，就是它了。",
+      "start": 717.84,
+      "end": 718.33
+    },
+    {
+      "speaker": "",
+      "en": "That's it.",
+      "zh": "就是它。",
+      "start": 718.39,
+      "end": 718.69
+    },
+    {
+      "speaker": "",
+      "en": "That's the answer.",
+      "zh": "那就是答案。",
+      "start": 719.29,
+      "end": 720.05
+    },
+    {
+      "speaker": "",
+      "en": "Ding, ding, ding.",
+      "zh": "叮，叮，叮。",
+      "start": 720.43,
+      "end": 721.31
+    },
+    {
+      "speaker": "",
+      "en": "Thank you very much.",
+      "zh": "非常感谢。",
+      "start": 721.33,
+      "end": 721.99
+    },
+    {
+      "speaker": "",
+      "en": "So this is a word being used, you know, in its pure sense as the past of will.",
+      "zh": "所以这是一个词，你知道，在其纯粹意义上作为 will 的过去式使用。",
+      "start": 722.37,
+      "end": 728.54
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 728.87,
+      "end": 729.11
+    },
+    {
+      "speaker": "",
+      "en": "Should we do one more from this question?",
+      "zh": "我们应该再做一个这个问题吗？",
+      "start": 729.41,
+      "end": 731.65
+    },
+    {
+      "speaker": "",
+      "en": "Let's do one more.",
+      "zh": "让我们再做一个。",
+      "start": 731.85,
+      "end": 732.65
+    },
+    {
+      "speaker": "",
+      "en": "So the third module they discuss is animal disease.",
+      "zh": "他们讨论的第三个模块是动物疾病。",
+      "start": 732.67,
+      "end": 737.61
+    },
+    {
+      "speaker": "",
+      "en": "Riveting, I tell you. So again.",
+      "zh": "我告诉你，很引人入胜，所以同样。",
+      "start": 737.67,
+      "end": 741.7
+    },
+    {
+      "speaker": "",
+      "en": "Why don't we write down what did Diana think?",
+      "zh": "我们为什么不写下 Diana 怎么想？",
+      "start": 741.74,
+      "end": 744.28
+    },
+    {
+      "speaker": "",
+      "en": "What did Tim think?",
+      "zh": "Tim 怎么想？",
+      "start": 744.52,
+      "end": 745.52
+    },
+    {
+      "speaker": "",
+      "en": "You know, do they think the same thing or do they have different things?",
+      "zh": "你知道，他们想法相同，还是想法不同？",
+      "start": 745.66,
+      "end": 748.89
+    },
+    {
+      "speaker": "",
+      "en": "Plus, can you hear how would is used?",
+      "zh": "另外，你能听出 would 是如何使用的吗？",
+      "start": 750.15,
+      "end": 755.54
+    },
+    {
+      "speaker": "",
+      "en": "The module that really impressed me was the animal disease one, when we looked at domesticated animals in different parts of the world, like camels and water buffalo and alpacas.",
+      "zh": "真正给我留下深刻印象的模块是动物疾病那个，当时我们看了世界不同地区的驯养动物，比如骆驼、水牛和羊驼。",
+      "start": 757.97,
+      "end": 769.73
+    },
+    {
+      "speaker": "",
+      "en": "The economies of so many countries depend on these, but scientists don't know much about the diseases that affect them.",
+      "zh": "许多国家的经济依赖这些动物，但科学家对影响它们的疾病知之甚少。",
+      "start": 770.45,
+      "end": 777.68
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I thought they'd know a lot about ways of controlling and eradicating those diseases, but that's not the case at all.",
+      "zh": "是的，我以为他们会对控制和根除那些疾病的方法了解很多，但事实完全不是那样。",
+      "start": 778.0,
+      "end": 784.96
+    },
+    {
+      "speaker": "",
+      "en": "I loved the wildlife medication unit.",
+      "zh": "我很喜欢野生动物药物单元。",
+      "start": 785.68,
+      "end": 788.11
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 792.51,
+      "end": 792.79
+    },
+    {
+      "speaker": "",
+      "en": "So listeners, and Nick, this time did Diana and Tim have the same opinion or a different opinion?",
+      "zh": "所以听众们，还有 Nick，这次 Diana 和 Tim 意见相同还是不同？",
+      "start": 792.99,
+      "end": 798.32
+    },
+    {
+      "speaker": "",
+      "en": "They had the same opinion this time.",
+      "zh": "他们这次意见相同。",
+      "start": 799.38,
+      "end": 800.97
+    },
+    {
+      "speaker": "",
+      "en": "They did.",
+      "zh": "他们确实相同。",
+      "start": 801.87,
+      "end": 802.57
+    },
+    {
+      "speaker": "",
+      "en": "So if you had to summarize, what was their opinion about animal disease?",
+      "zh": "所以如果你必须总结，他们对动物疾病的意见是什么？",
+      "start": 802.63,
+      "end": 809.9
+    },
+    {
+      "speaker": "",
+      "en": "That they can't really, they don't know a lot about it and they can't really control it.",
+      "zh": "他们真的不能……他们对它了解不多，也真的无法控制它。",
+      "start": 811.19,
+      "end": 815.64
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 816.78,
+      "end": 817.62
+    },
+    {
+      "speaker": "",
+      "en": "So that's exactly it.",
+      "zh": "所以这正是关键。",
+      "start": 818.21,
+      "end": 819.31
+    },
+    {
+      "speaker": "",
+      "en": "Diana says, I think, something like scientists don't know much about the diseases that affect them.",
+      "zh": "Diana 说，我觉得类似科学家对影响它们的疾病知之甚少之类的话。",
+      "start": 819.35,
+      "end": 825.31
+    },
+    {
+      "speaker": "",
+      "en": "And Tim agrees, yes.",
+      "zh": "Tim 同意，是的。",
+      "start": 825.89,
+      "end": 827.77
+    },
+    {
+      "speaker": "",
+      "en": "And then he uses our would by saying, I thought they'd know.",
+      "zh": "然后他通过说“我以为他们会知道”来使用我们的 would。",
+      "start": 827.99,
+      "end": 833.68
+    },
+    {
+      "speaker": "",
+      "en": "So that's the problem with the contraction of would.",
+      "zh": "所以这就是 would 缩略的问题。",
+      "start": 834.85,
+      "end": 838.43
+    },
+    {
+      "speaker": "",
+      "en": "It's this apostrophe-D, but we also contract what other word with apostrophe-D, Nick?",
+      "zh": "它是这个撇号 D，但我们还把哪个词与撇号 D 缩略，Nick？",
+      "start": 838.59,
+      "end": 844.1
+    },
+    {
+      "speaker": "",
+      "en": "Had.",
+      "zh": "had。",
+      "start": 844.12,
+      "end": 844.22
+    },
+    {
+      "speaker": "",
+      "en": "Had.",
+      "zh": "had。",
+      "start": 844.24,
+      "end": 844.34
+    },
+    {
+      "speaker": "",
+      "en": "Had.",
+      "zh": "had。",
+      "start": 845.0,
+      "end": 845.5
+    },
+    {
+      "speaker": "",
+      "en": "So you have to know, could that be had in that sentence?",
+      "zh": "所以你必须知道，那个句子中可能是 had 吗？",
+      "start": 845.88,
+      "end": 850.41
+    },
+    {
+      "speaker": "",
+      "en": "I thought they'd know.",
+      "zh": "我以为他们'd 知道。",
+      "start": 850.51,
+      "end": 851.49
+    },
+    {
+      "speaker": "",
+      "en": "Well, no, because it would be they had known.",
+      "zh": "嗯，不，因为那会是 they had known。",
+      "start": 851.53,
+      "end": 853.9
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 854.7,
+      "end": 855.34
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 855.38,
+      "end": 855.75
+    },
+    {
+      "speaker": "",
+      "en": "So you should know, if it was going to be the past perfect with had, you need the past participle.",
+      "zh": "所以你应该知道，如果它是要用 had 的过去完成时，你需要过去分词。",
+      "start": 855.76,
+      "end": 861.51
+    },
+    {
+      "speaker": "",
+      "en": "But we always follow would with an infinitive.",
+      "zh": "但我们总是让 would 后跟动词原形。",
+      "start": 861.51,
+      "end": 864.99
+    },
+    {
+      "speaker": "",
+      "en": "So I thought they'd know a lot about controlling and eradicating.",
+      "zh": "所以我以为他们会对控制和根除了解很多。",
+      "start": 865.01,
+      "end": 868.72
+    },
+    {
+      "speaker": "",
+      "en": "Again, we've got this negative, this contrast, but that's not the case.",
+      "zh": "同样，我们有这个否定，这个对比，但事实并非如此。",
+      "start": 869.28,
+      "end": 873.51
+    },
+    {
+      "speaker": "",
+      "en": "So they're both negative, saying we don't know much about animal diseases.",
+      "zh": "所以他们都是否定的，说我们对动物疾病了解不多。",
+      "start": 873.53,
+      "end": 877.61
+    },
+    {
+      "speaker": "",
+      "en": "So let's have a look at the opinions in the box where they agree.",
+      "zh": "让我们看看框中他们同意的意见。",
+      "start": 877.71,
+      "end": 881.24
+    },
+    {
+      "speaker": "",
+      "en": "D is the first one.",
+      "zh": "D 是第一个。",
+      "start": 882.22,
+      "end": 883.44
+    },
+    {
+      "speaker": "",
+      "en": "They both found the reading required for this was quite difficult.",
+      "zh": "他们都发现这所需的阅读相当难。",
+      "start": 883.48,
+      "end": 886.91
+    },
+    {
+      "speaker": "",
+      "en": "No, nothing here about reading.",
+      "zh": "不，这里没提阅读。",
+      "start": 886.96,
+      "end": 888.2
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 888.68,
+      "end": 889.05
+    },
+    {
+      "speaker": "",
+      "en": "Or F, they were both surprised how little is known about some aspects of this.",
+      "zh": "或者 F，他们都惊讶于对这方面的某些方面知之甚少。",
+      "start": 889.07,
+      "end": 894.6
+    },
+    {
+      "speaker": "",
+      "en": "That's not very nice, is it?",
+      "zh": "那不太好听，是吗？",
+      "start": 894.82,
+      "end": 895.84
+    },
+    {
+      "speaker": "",
+      "en": "Some aspects of this?",
+      "zh": "这方面的某些方面？",
+      "start": 895.88,
+      "end": 897.28
+    },
+    {
+      "speaker": "",
+      "en": "I know.",
+      "zh": "我知道。",
+      "start": 898.08,
+      "end": 898.79
+    },
+    {
+      "speaker": "",
+      "en": "A lot of very inaccurate, woolly language there.",
+      "zh": "那里有很多非常不准确、含糊的语言。",
+      "start": 898.81,
+      "end": 903.24
+    },
+    {
+      "speaker": "",
+      "en": "But I guess how little is known.",
+      "zh": "但我猜“知之甚少”……",
+      "start": 903.86,
+      "end": 905.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, that's, of course, that's F, yeah.",
+      "zh": "对，当然，那是 F，对。",
+      "start": 905.96,
+      "end": 907.38
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I thought they'd know.",
+      "zh": "对，我以为他们会知道。",
+      "start": 907.87,
+      "end": 910.01
+    },
+    {
+      "speaker": "",
+      "en": "I thought they would know.",
+      "zh": "我以为他们 would 知道。",
+      "start": 910.07,
+      "end": 911.2
+    },
+    {
+      "speaker": "",
+      "en": "Means they don't know.",
+      "zh": "意思是他们不知道。",
+      "start": 911.22,
+      "end": 912.54
+    },
+    {
+      "speaker": "",
+      "en": "But that's not the case.",
+      "zh": "但事实并非如此。",
+      "start": 912.58,
+      "end": 913.12
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 913.68,
+      "end": 913.96
+    },
+    {
+      "speaker": "",
+      "en": "They don't though, do they though?",
+      "zh": "他们确实不知道，对吧？",
+      "start": 914.62,
+      "end": 915.81
+    },
+    {
+      "speaker": "",
+      "en": "That was from an English TV show.",
+      "zh": "那来自一个英国电视节目。",
+      "start": 916.15,
+      "end": 917.97
+    },
+    {
+      "speaker": "",
+      "en": "So that would is sometimes used in the exam.",
+      "zh": "所以那个 would 有时在考试中使用。",
+      "start": 917.99,
+      "end": 923.12
+    },
+    {
+      "speaker": "",
+      "en": "But when it is used, I mean, how difficult would you rate those particular questions, Nick?",
+      "zh": "但当它被使用时，我是说，Nick，你会如何评价那些特定问题的难度？",
+      "start": 923.25,
+      "end": 927.83
+    },
+    {
+      "speaker": "",
+      "en": "I mean they're not easy.",
+      "zh": "我是说它们不容易。",
+      "start": 928.27,
+      "end": 929.0
+    },
+    {
+      "speaker": "",
+      "en": "Uh, matching in part three is never easy.",
+      "zh": "呃，第三部分的配对从来都不容易。",
+      "start": 929.02,
+      "end": 932.42
+    },
+    {
+      "speaker": "",
+      "en": "I think on the scale of very difficult to very easy is well, let's say very difficult to not too bad.",
+      "zh": "我觉得在从非常难到非常容易的量表上，嗯，让我们说从非常难到还不算太糟。",
+      "start": 932.74,
+      "end": 940.2
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it's somewhere in the middle.",
+      "zh": "对，它在中间的某个位置。",
+      "start": 940.24,
+      "end": 942.6
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I would say not too bad.",
+      "zh": "对，我会说还不算太糟。",
+      "start": 943.43,
+      "end": 946.27
+    },
+    {
+      "speaker": "",
+      "en": "As long as you understand, very often these past predictions start with I thought.",
+      "zh": "只要你理解，很经常这些过去的预测以“我以为”开始。",
+      "start": 946.35,
+      "end": 951.68
+    },
+    {
+      "speaker": "",
+      "en": "I thought it would be easier.",
+      "zh": "我以为它会更容易。",
+      "start": 952.3,
+      "end": 955.18
+    },
+    {
+      "speaker": "",
+      "en": "I thought it would, you know, or I'd do something.",
+      "zh": "我以为它会，你知道，或者我'd 做某事。",
+      "start": 955.23,
+      "end": 958.81
+    },
+    {
+      "speaker": "",
+      "en": "That's telling you what they thought before the course, and then you need to wait to see what the truth was later in the sentence.",
+      "zh": "那告诉你他们在课程之前是怎么想的，然后你需要等待看句子后面真相是什么。",
+      "start": 959.27,
+      "end": 967.29
+    },
+    {
+      "speaker": "",
+      "en": "I do think that's difficult.",
+      "zh": "我确实觉得那很难。",
+      "start": 968.27,
+      "end": 969.29
+    },
+    {
+      "speaker": "",
+      "en": "However, that is not using the opposites trick, which I'd like to look at today.",
+      "zh": "然而，那并没有使用我想今天看的反义表达技巧。",
+      "start": 969.37,
+      "end": 974.53
+    },
+    {
+      "speaker": "",
+      "en": "What I want to look at today are instances where IELTS are using what I would call unreal conditionals.",
+      "zh": "我今天想看的是雅思使用我称之为非真实条件句的情况。",
+      "start": 975.17,
+      "end": 982.87
+    },
+    {
+      "speaker": "",
+      "en": "So in English, we have got four types of conditional sentence.",
+      "zh": "所以在英语中，我们有四种条件句。",
+      "start": 983.59,
+      "end": 987.04
+    },
+    {
+      "speaker": "",
+      "en": "I do.",
+      "zh": "我确实有。",
+      "start": 987.06,
+      "end": 987.34
+    },
+    {
+      "speaker": "",
+      "en": "Five, if you include mixed conditionals.",
+      "zh": "五种，如果你包括混合条件句。",
+      "start": 987.52,
+      "end": 990.05
+    },
+    {
+      "speaker": "",
+      "en": "So we've got the zero, the first, the second and the third.",
+      "zh": "所以我们有零类、第一类、第二类和第三类。",
+      "start": 990.59,
+      "end": 993.01
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 993.48,
+      "end": 993.61
+    },
+    {
+      "speaker": "",
+      "en": "The ones that IELTS really likes in part three are the second and the third, because these are the conditionals that we use to talk about things which are not real.",
+      "zh": "雅思在第三部分真正喜欢的是第二类和第三类，因为这些是我们用来谈不真实之事的条件句。",
+      "start": 993.61,
+      "end": 1004.07
+    },
+    {
+      "speaker": "",
+      "en": "And the way we do that is we often think about the opposite of the truth, all right?",
+      "zh": "我们这样做的方式是，我们经常……想想与真相相反的情况，好吗？",
+      "start": 1005.05,
+      "end": 1010.59
+    },
+    {
+      "speaker": "",
+      "en": "So right now, Nick, at the beginning of today's episode we discussed that it's pretty hot or warm right now in the UK and in Latvia.",
+      "zh": "所以现在 Nick，在今天节目开始时，我们讨论了现在英国和拉脱维亚相当热或温暖。",
+      "start": 1010.63,
+      "end": 1021.3
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 1021.88,
+      "end": 1022.53
+    },
+    {
+      "speaker": "",
+      "en": "That is the truth.",
+      "zh": "那是真相。",
+      "start": 1022.53,
+      "end": 1023.44
+    },
+    {
+      "speaker": "",
+      "en": "For the unreal conditional, we want to imagine the opposite of the truth.",
+      "zh": "对于非真实条件句，我们想想象与真相相反的情况。",
+      "start": 1023.72,
+      "end": 1026.89
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1027.23,
+      "end": 1027.97
+    },
+    {
+      "speaker": "",
+      "en": "So right now it is hot, but if it was cooler, Nick, what would you do this evening?",
+      "zh": "所以现在很热，但如果更凉爽，Nick，你今晚会做什么？",
+      "start": 1027.99,
+      "end": 1036.33
+    },
+    {
+      "speaker": "",
+      "en": "I would go to bed early.",
+      "zh": "我会早点睡觉。",
+      "start": 1037.19,
+      "end": 1039.52
+    },
+    {
+      "speaker": "",
+      "en": "Okay, because you can sleep better when it's cool.",
+      "zh": "好，因为凉爽时你能睡得更好。",
+      "start": 1039.88,
+      "end": 1043.09
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 1043.11,
+      "end": 1043.41
+    },
+    {
+      "speaker": "",
+      "en": "So what Nick has just done is finish our second conditional.",
+      "zh": "所以 Nick 刚刚做的是完成我们的第二类条件句。",
+      "start": 1044.01,
+      "end": 1048.02
+    },
+    {
+      "speaker": "",
+      "en": "So the second conditional is when we imagine the opposite of the truth now.",
+      "zh": "所以第二类条件句是当我们想象现在与真相相反的情况时。",
+      "start": 1048.04,
+      "end": 1054.03
+    },
+    {
+      "speaker": "",
+      "en": "And that is the key thing.",
+      "zh": "那是关键。",
+      "start": 1054.63,
+      "end": 1055.71
+    },
+    {
+      "speaker": "",
+      "en": "We are saying if it was cooler now...",
+      "zh": "我们在说如果现在更凉爽……",
+      "start": 1055.81,
+      "end": 1059.6
+    },
+    {
+      "speaker": "",
+      "en": "Nick would go to bed earlier.",
+      "zh": "Nick 会更早睡觉。",
+      "start": 1060.51,
+      "end": 1062.97
+    },
+    {
+      "speaker": "",
+      "en": "Now, you and I, Nick, recognize that this is the second conditional.",
+      "zh": "现在，Nick，你和我都认出这是第二类条件句。",
+      "start": 1063.45,
+      "end": 1067.4
+    },
+    {
+      "speaker": "",
+      "en": "We do.",
+      "zh": "我们确实认出。",
+      "start": 1067.42,
+      "end": 1067.7
+    },
+    {
+      "speaker": "",
+      "en": "From the grammar.",
+      "zh": "从语法上。",
+      "start": 1068.26,
+      "end": 1069.18
+    },
+    {
+      "speaker": "",
+      "en": "So what grammar do we use in this second conditional?",
+      "zh": "那么我们在这个第二类条件句中使用什么语法？",
+      "start": 1069.29,
+      "end": 1071.99
+    },
+    {
+      "speaker": "",
+      "en": "So we need to use past simple after if.",
+      "zh": "所以我们需要在 if 后使用一般过去时。",
+      "start": 1072.01,
+      "end": 1075.26
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 1075.98,
+      "end": 1076.22
+    },
+    {
+      "speaker": "",
+      "en": "If it was cooler.",
+      "zh": "如果更凉爽。",
+      "start": 1076.64,
+      "end": 1078.53
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 1079.13,
+      "end": 1079.35
+    },
+    {
+      "speaker": "",
+      "en": "And are we talking about the past?",
+      "zh": "我们在谈过去吗？",
+      "start": 1079.47,
+      "end": 1081.02
+    },
+    {
+      "speaker": "",
+      "en": "No, we're talking about the imaginary present.",
+      "zh": "不，我们在谈想象中的现在。",
+      "start": 1081.02,
+      "end": 1083.6
+    },
+    {
+      "speaker": "",
+      "en": "Yes, exactly.",
+      "zh": "对，没错。",
+      "start": 1084.29,
+      "end": 1085.31
+    },
+    {
+      "speaker": "",
+      "en": "And then what do we use in the second half?",
+      "zh": "然后我们在后半部分使用什么？",
+      "start": 1085.43,
+      "end": 1087.4
+    },
+    {
+      "speaker": "",
+      "en": "We would use would with the infinitive.",
+      "zh": "我们会用 would 加动词原形。",
+      "start": 1087.5,
+      "end": 1089.35
+    },
+    {
+      "speaker": "",
+      "en": "Again, would with the infinitive, right?",
+      "zh": "同样，would 加动词原形，对吧？",
+      "start": 1089.85,
+      "end": 1092.7
+    },
+    {
+      "speaker": "",
+      "en": "So if it was cooler, Nick would go to bed earlier.",
+      "zh": "所以如果更凉爽，Nick 会更早睡觉。",
+      "start": 1092.72,
+      "end": 1097.81
+    },
+    {
+      "speaker": "",
+      "en": "It's not cooler.",
+      "zh": "现在并不更凉爽。",
+      "start": 1098.23,
+      "end": 1099.05
+    },
+    {
+      "speaker": "",
+      "en": "He's not going to bed earlier.",
+      "zh": "他不会更早睡觉。",
+      "start": 1099.31,
+      "end": 1100.86
+    },
+    {
+      "speaker": "",
+      "en": "We are just imagining, okay?",
+      "zh": "我们只是在想象，好吗？",
+      "start": 1100.9,
+      "end": 1103.16
+    },
+    {
+      "speaker": "",
+      "en": "Also Nick, you are always a very busy man, aren't you?",
+      "zh": "另外 Nick，你总是一个很忙的人，不是吗？",
+      "start": 1104.11,
+      "end": 1107.39
+    },
+    {
+      "speaker": "",
+      "en": "So you don't have free time, but what would you do if you had some more free time?",
+      "zh": "所以你没有空闲时间，但如果你有更多空闲时间，你会做什么？",
+      "start": 1107.41,
+      "end": 1113.45
+    },
+    {
+      "speaker": "",
+      "en": "If I had more free time, I would get more sleep.",
+      "zh": "如果我有更多空闲时间，我会睡更多觉。",
+      "start": 1113.85,
+      "end": 1119.46
+    },
+    {
+      "speaker": "",
+      "en": "There's a pattern, can you notice?",
+      "zh": "有一个模式，你能注意到吗？",
+      "start": 1120.56,
+      "end": 1123.82
+    },
+    {
+      "speaker": "",
+      "en": "So, everything's going to be... What would you do if you won a million pounds?",
+      "zh": "所以，一切都会是……如果你赢了一百万英镑，你会做什么？",
+      "start": 1123.84,
+      "end": 1126.89
+    },
+    {
+      "speaker": "",
+      "en": "I would sleep more.",
+      "zh": "我会睡更多觉。",
+      "start": 1127.07,
+      "end": 1128.03
+    },
+    {
+      "speaker": "",
+      "en": "I would buy a nice bed.",
+      "zh": "我会买一张好床。",
+      "start": 1128.05,
+      "end": 1130.79
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 1131.04,
+      "end": 1131.34
+    },
+    {
+      "speaker": "",
+      "en": "So for our second conditional, what we are telling you.",
+      "zh": "所以对于我们的第二类条件句，我们告诉你的是……",
+      "start": 1131.94,
+      "end": 1134.71
+    },
+    {
+      "speaker": "",
+      "en": "You know, when English people use the second conditional, we are saying this is not true.",
+      "zh": "你知道，当英国人使用第二类条件句时，我们在说这不是真的。",
+      "start": 1134.75,
+      "end": 1138.82
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1139.18,
+      "end": 1139.46
+    },
+    {
+      "speaker": "",
+      "en": "But it is not cooler, I don't have free time.",
+      "zh": "但现在并不更凉爽，我没有空闲时间。",
+      "start": 1139.5,
+      "end": 1142.52
+    },
+    {
+      "speaker": "",
+      "en": "I don't have a million pounds.",
+      "zh": "我没有一百万英镑。",
+      "start": 1142.7,
+      "end": 1143.94
+    },
+    {
+      "speaker": "",
+      "en": "But if I did, let's imagine this is what I would do.",
+      "zh": "但如果我有，让我们想象这就是我会做的。",
+      "start": 1144.06,
+      "end": 1147.39
+    },
+    {
+      "speaker": "",
+      "en": "So there, as Nick said, we're using would and an infinitive, and just the past simple.",
+      "zh": "所以在那里，正如 Nick 所说，我们使用 would 和动词原形，以及一般过去时。",
+      "start": 1147.91,
+      "end": 1153.9
+    },
+    {
+      "speaker": "",
+      "en": "You use had, but that was just the main verb there.",
+      "zh": "你用了 had，但那只是那里的主要动词。",
+      "start": 1153.92,
+      "end": 1156.24
+    },
+    {
+      "speaker": "",
+      "en": "If I had more free time, it was the only verb.",
+      "zh": "如果我有更多空闲时间，它是唯一的动词。",
+      "start": 1156.29,
+      "end": 1159.19
+    },
+    {
+      "speaker": "",
+      "en": "So we can use that unreal conditional, the second conditional, to talk about imaginary things now.",
+      "zh": "所以我们可以使用那个非真实条件句，第二类条件句，来谈现在想象中的事情。",
+      "start": 1159.21,
+      "end": 1166.36
+    },
+    {
+      "speaker": "",
+      "en": "And then we've got our beautiful third conditional, which is the only conditional in English which refers to the past.",
+      "zh": "然后我们有我们美丽的第三类条件句，它是英语中唯一指过去的条件句。",
+      "start": 1166.36,
+      "end": 1173.6
+    },
+    {
+      "speaker": "",
+      "en": "And there we can think, you know, wouldn't we all love a time machine where we could go back and change the past, right?",
+      "zh": "在那里我们可以想，你知道，我们难道不都想要一台时光机，让我们能回去改变过去吗，对吧？",
+      "start": 1173.62,
+      "end": 1180.21
+    },
+    {
+      "speaker": "",
+      "en": "Regrets, things we wish we had done or hadn't done.",
+      "zh": "遗憾，我们希望做过或没做过的事情。",
+      "start": 1180.65,
+      "end": 1184.86
+    },
+    {
+      "speaker": "",
+      "en": "We can't actually go back and change them, but we can use our imaginations.",
+      "zh": "我们实际上无法回去改变它们，但我们可以使用想象。",
+      "start": 1185.08,
+      "end": 1190.41
+    },
+    {
+      "speaker": "",
+      "en": "So I might say something like, actually again, if I hadn't eaten my dinner so late yesterday, I wouldn't have...",
+      "zh": "所以我可能会说类似这样的话，实际上同样，如果我昨天晚饭没吃得那么晚，我就不会……",
+      "start": 1190.91,
+      "end": 1203.73
+    },
+    {
+      "speaker": "",
+      "en": "felt sick when I went to bed.",
+      "zh": "上床睡觉时感到不舒服了。",
+      "start": 1205.33,
+      "end": 1207.39
+    },
+    {
+      "speaker": "",
+      "en": "So now what is the structure of my third conditional?",
+      "zh": "所以现在我的第三类条件句的结构是什么？",
+      "start": 1208.88,
+      "end": 1213.19
+    },
+    {
+      "speaker": "",
+      "en": "How do you know, Nick, that I am talking about the past?",
+      "zh": "Nick，你怎么知道我在谈过去？",
+      "start": 1213.23,
+      "end": 1215.69
+    },
+    {
+      "speaker": "",
+      "en": "Well, first of all, we've got past perfect after if.",
+      "zh": "嗯，首先，我们在 if 后有过去完成时。",
+      "start": 1215.78,
+      "end": 1219.87
+    },
+    {
+      "speaker": "",
+      "en": "So rather than if I...",
+      "zh": "所以不是如果我……",
+      "start": 1220.15,
+      "end": 1222.38
+    },
+    {
+      "speaker": "",
+      "en": "What did you say, if I... I said, if I hadn't eaten dinner so late.",
+      "zh": "你说了什么，如果我……我说，如果我晚饭没吃得那么晚。",
+      "start": 1222.38,
+      "end": 1226.82
+    },
+    {
+      "speaker": "",
+      "en": "So you wouldn't say, if I hadn't eaten, which means you did eat late last night.",
+      "zh": "所以你不会说，如果我没吃，那意味着你昨晚确实吃得很晚。",
+      "start": 1226.96,
+      "end": 1237.36
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1237.38,
+      "end": 1238.21
+    },
+    {
+      "speaker": "",
+      "en": "Yes, so I'm using the past perfect, but I'm telling you the opposite of the truth, isn't it?",
+      "zh": "对，所以我在使用过去完成时，但我在告诉你与真相相反的情况，不是吗？",
+      "start": 1238.21,
+      "end": 1243.65
+    },
+    {
+      "speaker": "",
+      "en": "So I did eat late, so I'm imagining the opposite.",
+      "zh": "所以我确实吃得很晚，所以我在想象相反的情况。",
+      "start": 1243.99,
+      "end": 1246.92
+    },
+    {
+      "speaker": "",
+      "en": "If I hadn't eaten late, and what do we use in the second part now?",
+      "zh": "如果我没吃得很晚，我们现在在第二部分使用什么？",
+      "start": 1247.28,
+      "end": 1251.28
+    },
+    {
+      "speaker": "",
+      "en": "So we're using would again, but this time we're adding have before the infinitive.",
+      "zh": "所以我们再次使用 would，但这次我们在动词原形前加 have。",
+      "start": 1251.4,
+      "end": 1257.57
+    },
+    {
+      "speaker": "",
+      "en": "Before the past participle.",
+      "zh": "在过去分词之前。",
+      "start": 1257.57,
+      "end": 1259.36
+    },
+    {
+      "speaker": "",
+      "en": "Before the past participle, yes, of course.",
+      "zh": "在过去分词之前，对，当然。",
+      "start": 1259.38,
+      "end": 1261.12
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so I wouldn't have felt sick when I went to bed.",
+      "zh": "对，所以我上床睡觉时就不会感到不舒服了。",
+      "start": 1261.14,
+      "end": 1266.49
+    },
+    {
+      "speaker": "",
+      "en": "When you're starting English.",
+      "zh": "当你开始学英语时。",
+      "start": 1267.02,
+      "end": 1267.96
+    },
+    {
+      "speaker": "",
+      "en": "That is a lot of things to think about when you're constructing a sentence, isn't it right?",
+      "zh": "当你在构造句子时，那是要考虑很多事情，不是吗，对吧？",
+      "start": 1267.98,
+      "end": 1272.59
+    },
+    {
+      "speaker": "",
+      "en": "But if you hear, if I hadn't done something...",
+      "zh": "但如果你听到，如果我没做某事……",
+      "start": 1272.87,
+      "end": 1276.46
+    },
+    {
+      "speaker": "",
+      "en": "I wouldn't have done something or I would have.",
+      "zh": "我就不会做某事，或者我会做。",
+      "start": 1276.47,
+      "end": 1279.76
+    },
+    {
+      "speaker": "",
+      "en": "You should know that the speaker is telling you the opposite of the truth.",
+      "zh": "你应该知道说话者在告诉你与真相相反的情况。",
+      "start": 1280.22,
+      "end": 1285.72
+    },
+    {
+      "speaker": "",
+      "en": "And this is where the opposites come.",
+      "zh": "这就是反义表达出现的地方。",
+      "start": 1285.74,
+      "end": 1288.06
+    },
+    {
+      "speaker": "",
+      "en": "So I said then, if I hadn't eaten my dinner late, I had.",
+      "zh": "所以我当时说，如果我晚饭没吃得很晚，我其实吃了。",
+      "start": 1289.51,
+      "end": 1294.26
+    },
+    {
+      "speaker": "",
+      "en": "So I gave the negative when the truth was positive.",
+      "zh": "所以我给出了否定，而真相是肯定的。",
+      "start": 1294.3,
+      "end": 1296.81
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, do you want to give a sentence, Nick, where you give us a positive after if?",
+      "zh": "对，Nick，你想给一个句子，你在 if 后给出肯定吗？",
+      "start": 1297.09,
+      "end": 1302.96
+    },
+    {
+      "speaker": "",
+      "en": "If I had gone to bed early last night, I wouldn't have woken up in a bad mood.",
+      "zh": "如果……对对，嗯，如果我昨晚早点睡觉，我就不会心情不好地醒来。",
+      "start": 1303.04,
+      "end": 1316.28
+    },
+    {
+      "speaker": "",
+      "en": "Perfect.",
+      "zh": "完美。",
+      "start": 1317.14,
+      "end": 1317.67
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1317.77,
+      "end": 1318.13
+    },
+    {
+      "speaker": "",
+      "en": "So that means Nick didn't go to bed early and he did wake up in a bad mood.",
+      "zh": "所以那意味着 Nick 没有早点睡觉，他确实心情不好地醒来了。",
+      "start": 1318.15,
+      "end": 1323.92
+    },
+    {
+      "speaker": "",
+      "en": "Perfect.",
+      "zh": "完美。",
+      "start": 1324.2,
+      "end": 1324.64
+    },
+    {
+      "speaker": "",
+      "en": "So these conditional sentences give IELTS this opportunity to be playing with opposites, right?",
+      "zh": "所以这些条件句……给了雅思这个玩反义表达的机会，对吧？",
+      "start": 1325.06,
+      "end": 1333.41
+    },
+    {
+      "speaker": "",
+      "en": "Because whenever we use an unreal second or a third conditional, we are telling you the thing.",
+      "zh": "因为每当我们使用非真实的第二类或第三类条件句时，我们都在告诉你那件事……",
+      "start": 1333.43,
+      "end": 1338.69
+    },
+    {
+      "speaker": "",
+      "en": "That is not true.",
+      "zh": "那不是真的。",
+      "start": 1338.73,
+      "end": 1340.94
+    },
+    {
+      "speaker": "",
+      "en": "In the same way.",
+      "zh": "以同样的方式。",
+      "start": 1342.34,
+      "end": 1343.2
+    },
+    {
+      "speaker": "",
+      "en": "It's not necessarily a conditional sentence, Nick, but we also play this same trick with the truth and not the truth with should.",
+      "zh": "Nick，它不一定是条件句，但我们也用 should 玩这个真相与非真相的同样技巧。",
+      "start": 1343.22,
+      "end": 1350.97
+    },
+    {
+      "speaker": "",
+      "en": "We do, yes.",
+      "zh": "我们确实玩，对。",
+      "start": 1350.99,
+      "end": 1351.64
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1351.66,
+      "end": 1352.24
+    },
+    {
+      "speaker": "",
+      "en": "If you're talking, if I today say, oh, today I should go to the dentist, right?",
+      "zh": "如果你在谈，如果我今天说，哦，我今天应该去看牙医，对吧？",
+      "start": 1352.26,
+      "end": 1358.41
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1358.97,
+      "end": 1359.1
+    },
+    {
+      "speaker": "",
+      "en": "If I want to say that should in the past, right?",
+      "zh": "如果我想把那个 should 说成过去，对吧？",
+      "start": 1359.1,
+      "end": 1363.02
+    },
+    {
+      "speaker": "",
+      "en": "So yesterday I should go to the dentist.",
+      "zh": "所以昨天我应该去看牙医。",
+      "start": 1363.06,
+      "end": 1366.26
+    },
+    {
+      "speaker": "",
+      "en": "What is the past of should then?",
+      "zh": "那么 should 的过去式是什么？",
+      "start": 1366.28,
+      "end": 1367.81
+    },
+    {
+      "speaker": "",
+      "en": "There's no shoulded.",
+      "zh": "没有 shoulded。",
+      "start": 1368.55,
+      "end": 1370.29
+    },
+    {
+      "speaker": "",
+      "en": "You can only say I had to go to the dentist, right?",
+      "zh": "你只能说我不得不去看牙医，对吧？",
+      "start": 1371.47,
+      "end": 1374.87
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1375.3,
+      "end": 1375.93
+    },
+    {
+      "speaker": "",
+      "en": "So that had to is just saying like something I needed to do in the past.",
+      "zh": "所以那个 had to 只是说类似我在过去需要做的某事。",
+      "start": 1375.95,
+      "end": 1380.72
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1380.74,
+      "end": 1380.87
+    },
+    {
+      "speaker": "",
+      "en": "That's not the past of should that we're talking about, right?",
+      "zh": "那不是我们在谈的 should 的过去式，对吧？",
+      "start": 1380.87,
+      "end": 1384.09
+    },
+    {
+      "speaker": "",
+      "en": "I want to talk about should.",
+      "zh": "我想谈 should。",
+      "start": 1384.76,
+      "end": 1386.2
+    },
+    {
+      "speaker": "",
+      "en": "Usually, I guess, do we usually... Is it only for regrets, do you think?",
+      "zh": "通常，我猜，我们通常……你觉得它只是用于遗憾吗？",
+      "start": 1387.32,
+      "end": 1390.76
+    },
+    {
+      "speaker": "",
+      "en": "Um...",
+      "zh": "嗯……",
+      "start": 1392.02,
+      "end": 1392.34
+    },
+    {
+      "speaker": "",
+      "en": "I mean, it can be for regrets, but it can also be to talk about things that you didn't do or did do which maybe wasn't a good idea.",
+      "zh": "我是说，它可以用于遗憾，但它也可以用来谈你没做或确实做了、而也许不是好主意的事情。",
+      "start": 1394.7,
+      "end": 1404.66
+    },
+    {
+      "speaker": "",
+      "en": "So I guess it is kind of regrets, isn't it?",
+      "zh": "所以我猜它有点是遗憾，不是吗？",
+      "start": 1404.72,
+      "end": 1406.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1406.99,
+      "end": 1407.45
+    },
+    {
+      "speaker": "",
+      "en": "So let's imagine today, okay, this is true, right?",
+      "zh": "让我们想象今天，好吧，这是真的，对吧？",
+      "start": 1407.79,
+      "end": 1410.86
+    },
+    {
+      "speaker": "",
+      "en": "I parked my car under a tree.",
+      "zh": "我把车停在一棵树下。",
+      "start": 1410.88,
+      "end": 1412.68
+    },
+    {
+      "speaker": "",
+      "en": "Yep.",
+      "zh": "对。",
+      "start": 1412.8,
+      "end": 1413.38
+    },
+    {
+      "speaker": "",
+      "en": "And because it's summer, well yeah, not birds, but there's...",
+      "zh": "因为是夏天，嗯对，不是鸟，但有……",
+      "start": 1413.55,
+      "end": 1417.32
+    },
+    {
+      "speaker": "",
+      "en": "All of this stuff is coming from the tree and making my car sticky.",
+      "zh": "所有这些东西从树上掉下来，让我的车变得黏糊糊的。",
+      "start": 1417.45,
+      "end": 1420.9
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1421.48,
+      "end": 1421.62
+    },
+    {
+      "speaker": "",
+      "en": "So when I looked at my car this morning, I was like, oh God, look at my car.",
+      "zh": "所以当我今天早上看我的车时，我就想，哦天哪，看我的车。",
+      "start": 1422.18,
+      "end": 1426.53
+    },
+    {
+      "speaker": "",
+      "en": "I need to take it to the car wash now.",
+      "zh": "我现在需要把它开去洗车。",
+      "start": 1426.65,
+      "end": 1428.73
+    },
+    {
+      "speaker": "",
+      "en": "I'm an idiot.",
+      "zh": "我真是个白痴。",
+      "start": 1429.38,
+      "end": 1430.16
+    },
+    {
+      "speaker": "",
+      "en": "I shouldn't have parked it.",
+      "zh": "我不应该把它停在那里。",
+      "start": 1430.66,
+      "end": 1432.36
+    },
+    {
+      "speaker": "",
+      "en": "I shouldn't have parked it under the tree.",
+      "zh": "我不应该把它停在树下。",
+      "start": 1432.38,
+      "end": 1434.79
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1435.19,
+      "end": 1435.29
+    },
+    {
+      "speaker": "",
+      "en": "So when I say I shouldn't have parked it, it actually means you did park it and you feel bad about it.",
+      "zh": "所以当我说我不应该把它停在那里时，它实际上意味着你确实把它停在那里了，你为此感到难受。",
+      "start": 1435.28,
+      "end": 1442.72
+    },
+    {
+      "speaker": "",
+      "en": "And I feel bad about it.",
+      "zh": "我为此感到难受。",
+      "start": 1442.96,
+      "end": 1443.88
+    },
+    {
+      "speaker": "",
+      "en": "So whenever you hear I shouldn't have done something, or shouldn't have, it means the person did that thing.",
+      "zh": "所以每当你听到我不应该做某事或 shouldn't have，它意味着那个人确实做了那件事。",
+      "start": 1443.9,
+      "end": 1450.93
+    },
+    {
+      "speaker": "",
+      "en": "If I said I should have...",
+      "zh": "如果我说我应该……",
+      "start": 1452.16,
+      "end": 1454.22
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, oh, I should have gone for a run this morning.",
+      "zh": "所以，你知道，哦，我今天早上应该去跑步。",
+      "start": 1454.83,
+      "end": 1458.67
+    },
+    {
+      "speaker": "",
+      "en": "Did I go for a run?",
+      "zh": "我去跑步了吗？",
+      "start": 1458.77,
+      "end": 1459.87
+    },
+    {
+      "speaker": "",
+      "en": "It means you wanted to.",
+      "zh": "它意味着你想去。",
+      "start": 1460.41,
+      "end": 1461.41
+    },
+    {
+      "speaker": "",
+      "en": "It would have been a good idea.",
+      "zh": "那本来会是个好主意。",
+      "start": 1461.43,
+      "end": 1463.22
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 1463.26,
+      "end": 1464.0
+    },
+    {
+      "speaker": "",
+      "en": "But you didn't do it.",
+      "zh": "但你没做。",
+      "start": 1464.02,
+      "end": 1464.86
+    },
+    {
+      "speaker": "",
+      "en": "But I didn't.",
+      "zh": "但我没做。",
+      "start": 1465.4,
+      "end": 1466.04
+    },
+    {
+      "speaker": "",
+      "en": "So we've got to be really careful with this.",
+      "zh": "所以我们必须非常小心这一点。",
+      "start": 1466.6,
+      "end": 1468.72
+    },
+    {
+      "speaker": "",
+      "en": "Shouldn't have, should have, would have, wouldn't have, because we are telling you the opposite of the truth.",
+      "zh": "shouldn't have、should have、would have、wouldn't have，因为我们在告诉你与真相相反的情况。",
+      "start": 1468.78,
+      "end": 1476.34
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1476.36,
+      "end": 1476.49
+    },
+    {
+      "speaker": "",
+      "en": "So why don't we show... Now, I think we may have used this example before, actually.",
+      "zh": "我们为什么不展示……现在，我觉得我们以前可能用过这个例子，实际上。",
+      "start": 1477.12,
+      "end": 1485.99
+    },
+    {
+      "speaker": "",
+      "en": "But we've got two students who are talking about a traffic light system which is used by supermarkets, right?",
+      "zh": "但我们有两个学生在谈超市使用的红绿灯系统，对吧？",
+      "start": 1486.49,
+      "end": 1494.04
+    },
+    {
+      "speaker": "",
+      "en": "So I think it's the idea that, you know...",
+      "zh": "所以我觉得这个想法是，你知道……",
+      "start": 1494.06,
+      "end": 1496.85
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes now in England, when you go into a shop, they have packaging and it's got like green, yellow and red to show you how much sugar or fat is in a particular item.",
+      "zh": "有时现在在英格兰，当你走进商店，他们有包装，上面有绿色、黄色和红色，来显示某个物品含有多少糖或脂肪。",
+      "start": 1498.68,
+      "end": 1515.65
+    },
+    {
+      "speaker": "",
+      "en": "So if you pick up, I don't know, like a big...",
+      "zh": "所以如果你拿起，我不知道，比如一个大……",
+      "start": 1515.67,
+      "end": 1517.99
+    },
+    {
+      "speaker": "",
+      "en": "What would be the worst thing that you like eating, Nick?",
+      "zh": "Nick，你喜欢吃的最糟糕的东西是什么？",
+      "start": 1518.01,
+      "end": 1520.59
+    },
+    {
+      "speaker": "",
+      "en": "The worst thing that I like eating?",
+      "zh": "我喜欢吃的最糟糕的东西？",
+      "start": 1520.61,
+      "end": 1521.79
+    },
+    {
+      "speaker": "",
+      "en": "Probably a frozen pizza.",
+      "zh": "大概是冷冻披萨。",
+      "start": 1523.0,
+      "end": 1524.68
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1525.66,
+      "end": 1525.78
+    },
+    {
+      "speaker": "",
+      "en": "So if you pick up a big, lovely, delicious frozen pizza, it'll probably have a big red symbol on it for fat or salt.",
+      "zh": "所以如果你拿起一个大大的、可爱的、美味的冷冻披萨，它上面大概会有一个大大的红色标志，表示脂肪或盐。",
+      "start": 1525.8,
+      "end": 1532.6
+    },
+    {
+      "speaker": "",
+      "en": "Saturated fat, salt.",
+      "zh": "饱和脂肪、盐。",
+      "start": 1532.64,
+      "end": 1534.14
+    },
+    {
+      "speaker": "",
+      "en": "Saying bad.",
+      "zh": "表示不好。",
+      "start": 1534.16,
+      "end": 1535.2
+    },
+    {
+      "speaker": "",
+      "en": "Carbohydrates.",
+      "zh": "碳水化合物。",
+      "start": 1535.24,
+      "end": 1535.72
+    },
+    {
+      "speaker": "",
+      "en": "If you pick up a broccoli...",
+      "zh": "如果你拿起一个西兰花……",
+      "start": 1535.74,
+      "end": 1537.35
+    },
+    {
+      "speaker": "",
+      "en": "Or some mushrooms that'll have a big green healthy sticker.",
+      "zh": "或一些蘑菇，那上面会有一个大大的绿色健康贴纸。",
+      "start": 1537.87,
+      "end": 1542.01
+    },
+    {
+      "speaker": "",
+      "en": "So the students are talking about this and basically we have to choose.",
+      "zh": "所以学生们在谈这个，基本上我们必须选择。",
+      "start": 1542.03,
+      "end": 1548.82
+    },
+    {
+      "speaker": "",
+      "en": "So it's a multiple choice, right?",
+      "zh": "所以这是一个多项……多选题，对吧？",
+      "start": 1548.92,
+      "end": 1551.15
+    },
+    {
+      "speaker": "",
+      "en": "We have to say which two things are true about the participants in the study on the traffic light system.",
+      "zh": "我们必须说，关于红绿灯系统研究参与者，哪两件事是真的。",
+      "start": 1551.91,
+      "end": 1561.01
+    },
+    {
+      "speaker": "",
+      "en": "So basically, we need to listen for what is true about the people they spoke to in the traffic light system.",
+      "zh": "所以基本上，我们需要听关于他们在红绿灯系统中交谈的人，什么是真的。",
+      "start": 1561.93,
+      "end": 1570.17
+    },
+    {
+      "speaker": "",
+      "en": "Nick, I think we might actually have to tell our listeners what the five options are, otherwise it's too difficult. Okay, yeah, so can you read the five options for us?",
+      "zh": "Nick，我觉得我们可能真的必须告诉听众五个选项是什么，否则太难了，好吧对，所以你能为我们读五个选项吗？",
+      "start": 1570.63,
+      "end": 1581.28
+    },
+    {
+      "speaker": "",
+      "en": "So, from the list of things to choose that are true about the participants, one, they had low literacy levels.",
+      "zh": "所以，从要选择的关于参与者真实情况的列表中，一，他们识字水平低。",
+      "start": 1581.3,
+      "end": 1590.42
+    },
+    {
+      "speaker": "",
+      "en": "The second is they were regular consumers of packaged food.",
+      "zh": "第二是他们是包装食品的经常消费者。",
+      "start": 1591.24,
+      "end": 1594.59
+    },
+    {
+      "speaker": "",
+      "en": "C or three, they were selected randomly.",
+      "zh": "C 或三，他们是随机选择的。",
+      "start": 1595.85,
+      "end": 1598.51
+    },
+    {
+      "speaker": "",
+      "en": "The next one is they were from all socioeconomic groups.",
+      "zh": "下一个是他们来自所有社会经济群体。",
+      "start": 1599.33,
+      "end": 1603.04
+    },
+    {
+      "speaker": "",
+      "en": "And the last one, they were interviewed face to face.",
+      "zh": "最后一个，他们被面对面采访。",
+      "start": 1604.1,
+      "end": 1606.0
+    },
+    {
+      "speaker": "",
+      "en": "Okay, great.",
+      "zh": "好，很好。",
+      "start": 1607.58,
+      "end": 1607.98
+    },
+    {
+      "speaker": "",
+      "en": "So again, what we're listening for now is not, it's the opposite of opinion, really.",
+      "zh": "所以同样，我们现在听的不是……它实际上是意见的反面，真的。",
+      "start": 1608.27,
+      "end": 1612.5
+    },
+    {
+      "speaker": "",
+      "en": "We're just listening for the truth.",
+      "zh": "我们只是在听真相。",
+      "start": 1612.54,
+      "end": 1614.54
+    },
+    {
+      "speaker": "",
+      "en": "Not what the listeners think was good or bad or the speakers think was good or bad, but what is just true about the participants.",
+      "zh": "不是听众认为什么好或坏，或说话者认为什么好或坏，而是关于参与者什么只是真的。",
+      "start": 1615.66,
+      "end": 1622.62
+    },
+    {
+      "speaker": "",
+      "en": "So let's play this one.",
+      "zh": "让我们播放这个。",
+      "start": 1622.63,
+      "end": 1624.48
+    },
+    {
+      "speaker": "",
+      "en": "Let's play this one.",
+      "zh": "让我们播放这个。",
+      "start": 1627.56,
+      "end": 1627.96
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, maybe.",
+      "zh": "对，也许。",
+      "start": 1629.48,
+      "end": 1630.4
+    },
+    {
+      "speaker": "",
+      "en": "The participants in the survey were quite positive about the traffic light system.",
+      "zh": "调查参与者对红绿灯系统相当积极。",
+      "start": 1630.42,
+      "end": 1637.02
+    },
+    {
+      "speaker": "",
+      "en": "Hmm.",
+      "zh": "嗯。",
+      "start": 1637.04,
+      "end": 1637.13
+    },
+    {
+      "speaker": "",
+      "en": "But I don't think they targeted the right people.",
+      "zh": "但我觉得他们没有瞄准对的人。",
+      "start": 1637.13,
+      "end": 1639.96
+    },
+    {
+      "speaker": "",
+      "en": "They should have focused on people with low literacy levels, because these labels are designed to be accessible to them.",
+      "zh": "他们本应该聚焦于识字水平低的人，因为这些标签就是设计成让他们能理解的。",
+      "start": 1640.74,
+      "end": 1647.3
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1647.49,
+      "end": 1648.0
+    },
+    {
+      "speaker": "",
+      "en": "But it's good to get feedback from all socioeconomic groups.",
+      "zh": "但从所有社会经济群体获得反馈是好的。",
+      "start": 1648.6,
+      "end": 1651.74
+    },
+    {
+      "speaker": "",
+      "en": "And there wasn't much variation in their responses.",
+      "zh": "他们的回答没有太大差异。",
+      "start": 1652.57,
+      "end": 1655.01
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 1655.71,
+      "end": 1656.05
+    },
+    {
+      "speaker": "",
+      "en": "But if they hadn't interviewed participants face-to-face, they could have used a much bigger sample size.",
+      "zh": "但如果他们没有面对面采访参与者，他们本可以使用大得多的样本量。",
+      "start": 1656.89,
+      "end": 1662.92
+    },
+    {
+      "speaker": "",
+      "en": "I wonder why they chose that method.",
+      "zh": "我想知道他们为什么选择那种方法。",
+      "start": 1663.72,
+      "end": 1665.51
+    },
+    {
+      "speaker": "",
+      "en": "Dunno.",
+      "zh": "不知道。",
+      "start": 1666.31,
+      "end": 1667.25
+    },
+    {
+      "speaker": "",
+      "en": "How were they selected?",
+      "zh": "他们是如何被选择的？",
+      "start": 1667.3,
+      "end": 1668.48
+    },
+    {
+      "speaker": "",
+      "en": "Did they volunteer or were they approached?",
+      "zh": "他们是自愿的，还是被接洽邀请的？",
+      "start": 1668.5,
+      "end": 1672.09
+    },
+    {
+      "speaker": "",
+      "en": "I think they volunteered.",
+      "zh": "我觉得他们是自愿的。",
+      "start": 1672.11,
+      "end": 1673.55
+    },
+    {
+      "speaker": "",
+      "en": "The thing that wasn't stated was how often they bought packaged food.",
+      "zh": "没有说明的是他们多久买一次包装食品。",
+      "start": 1673.59,
+      "end": 1678.11
+    },
+    {
+      "speaker": "",
+      "en": "All we know is how frequently they used the supermarket.",
+      "zh": "我们所知道的只是他们多久去一次超市。",
+      "start": 1678.13,
+      "end": 1684.14
+    },
+    {
+      "speaker": "",
+      "en": "All right, so let's go through these one by one, because I don't think you'll ever find a better example of how IELTS loves these opposites.",
+      "zh": "好吧，让我们逐个过一遍，因为我觉得你永远找不到比这更好的例子，说明雅思有多喜欢这种反义表达。",
+      "start": 1686.3,
+      "end": 1695.9
+    },
+    {
+      "speaker": "",
+      "en": "Opposites by using unreal conditionals.",
+      "zh": "通过使用非真实条件句的反义表达。",
+      "start": 1695.92,
+      "end": 1698.02
+    },
+    {
+      "speaker": "",
+      "en": "So if we go through each of the options, so A...",
+      "zh": "所以如果我们逐个看选项，所以 A……",
+      "start": 1698.08,
+      "end": 1700.52
+    },
+    {
+      "speaker": "",
+      "en": "Is it true that the participants had low literacy levels?",
+      "zh": "参与者识字水平低，这是真的吗？",
+      "start": 1700.52,
+      "end": 1704.89
+    },
+    {
+      "speaker": "",
+      "en": "What did they say about low literacy levels?",
+      "zh": "他们关于低识字水平说了什么？",
+      "start": 1704.93,
+      "end": 1706.84
+    },
+    {
+      "speaker": "",
+      "en": "Well, Alice said they should have focused on people with low literacy levels, which means they did not focus on them.",
+      "zh": "嗯，Alice 说他们本应该聚焦于识字水平低的人，这意味着他们没有聚焦。",
+      "start": 1706.86,
+      "end": 1714.27
+    },
+    {
+      "speaker": "",
+      "en": "They didn't.",
+      "zh": "他们没有。",
+      "start": 1714.29,
+      "end": 1714.67
+    },
+    {
+      "speaker": "",
+      "en": "They should have focused on them means they didn't, exactly.",
+      "zh": "他们本应该聚焦于他们意味着他们没有，没错。",
+      "start": 1714.71,
+      "end": 1717.53
+    },
+    {
+      "speaker": "",
+      "en": "So A, you should actually be not circling as the answer, but eliminating it.",
+      "zh": "所以 A，你实际上不应该把它圈为答案，而是排除它。",
+      "start": 1717.99,
+      "end": 1721.73
+    },
+    {
+      "speaker": "",
+      "en": "Crossing it out, mm-hmm.",
+      "zh": "把它划掉，嗯哼。",
+      "start": 1721.76,
+      "end": 1722.51
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, right.",
+      "zh": "对，对。",
+      "start": 1722.51,
+      "end": 1723.6
+    },
+    {
+      "speaker": "",
+      "en": "They were regular consumers of packaged food.",
+      "zh": "他们是包装食品的经常消费者。",
+      "start": 1723.74,
+      "end": 1726.91
+    },
+    {
+      "speaker": "",
+      "en": "Alice said at the end, the thing that wasn't stated was how often they bought packaged food.",
+      "zh": "Alice 最后说，没有说明的是他们多久买一次包装食品。",
+      "start": 1727.05,
+      "end": 1734.43
+    },
+    {
+      "speaker": "",
+      "en": "So we don't know.",
+      "zh": "所以我们不知道。",
+      "start": 1734.47,
+      "end": 1735.38
+    },
+    {
+      "speaker": "",
+      "en": "We don't know.",
+      "zh": "我们不知道。",
+      "start": 1735.52,
+      "end": 1736.12
+    },
+    {
+      "speaker": "",
+      "en": "All that we know is that they frequently used the supermarket.",
+      "zh": "我们所知道的只是他们经常去超市。",
+      "start": 1736.22,
+      "end": 1739.89
+    },
+    {
+      "speaker": "",
+      "en": "So they were regular consumers at the supermarket.",
+      "zh": "所以他们是超市的经常消费者。",
+      "start": 1740.29,
+      "end": 1742.96
+    },
+    {
+      "speaker": "",
+      "en": "But not specifically of packaged food.",
+      "zh": "但不是专门包装食品的。",
+      "start": 1743.02,
+      "end": 1744.96
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 1745.58,
+      "end": 1745.82
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1746.04,
+      "end": 1746.28
+    },
+    {
+      "speaker": "",
+      "en": "C, they were selected randomly.",
+      "zh": "C，他们是随机选择的。",
+      "start": 1746.4,
+      "end": 1748.91
+    },
+    {
+      "speaker": "",
+      "en": "That's not true.",
+      "zh": "那不是真的。",
+      "start": 1749.51,
+      "end": 1750.61
+    },
+    {
+      "speaker": "",
+      "en": "They volunteered.",
+      "zh": "他们是自愿的。",
+      "start": 1750.65,
+      "end": 1751.37
+    },
+    {
+      "speaker": "",
+      "en": "They volunteered.",
+      "zh": "他们是自愿的。",
+      "start": 1751.88,
+      "end": 1752.62
+    },
+    {
+      "speaker": "",
+      "en": "So this is a good example of where eliminating the wrong answers can actually help you a lot, can help you find the right answers, because again, okay, D, they were from all socioeconomic groups.",
+      "zh": "所以这是一个很好的例子，说明排除错误答案实际上能帮你很多，能帮你找到正确答案，因为同样，好吧 D，他们都来自社会经济群体。",
+      "start": 1752.96,
+      "end": 1764.47
+    },
+    {
+      "speaker": "",
+      "en": "What did we get?",
+      "zh": "我们得到了什么？",
+      "start": 1764.67,
+      "end": 1765.57
+    },
+    {
+      "speaker": "",
+      "en": "That was the easiest one, I think.",
+      "zh": "我觉得那是最容易的一个。",
+      "start": 1765.69,
+      "end": 1767.18
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1767.2,
+      "end": 1768.08
+    },
+    {
+      "speaker": "",
+      "en": "Jack said it's good to get feedback from all socioeconomic groups.",
+      "zh": "Jack 说从所有社会经济群体获得反馈是好的。",
+      "start": 1768.4,
+      "end": 1773.96
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1773.96,
+      "end": 1774.89
+    },
+    {
+      "speaker": "",
+      "en": "So they actually... Yeah, they did get feedback from all socioeconomic groups.",
+      "zh": "所以他们实际上……对，他们确实从所有社会经济群体获得了反馈。",
+      "start": 1774.91,
+      "end": 1778.57
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1778.88,
+      "end": 1779.23
+    },
+    {
+      "speaker": "",
+      "en": "So they just gave that to you word for word.",
+      "zh": "所以他们只是逐字给了你那个。",
+      "start": 1779.28,
+      "end": 1781.38
+    },
+    {
+      "speaker": "",
+      "en": "But I think there was so much confusion between you should have.",
+      "zh": "但我觉得关于 you should have 有太多混淆。",
+      "start": 1781.76,
+      "end": 1785.36
+    },
+    {
+      "speaker": "",
+      "en": "Some students might not have got that.",
+      "zh": "一些学生可能没有理解那个。",
+      "start": 1785.38,
+      "end": 1787.77
+    },
+    {
+      "speaker": "",
+      "en": "And the last one, E, they were interviewed face to face.",
+      "zh": "最后一个，E，他们被面对面采访。",
+      "start": 1787.79,
+      "end": 1791.73
+    },
+    {
+      "speaker": "",
+      "en": "Is that true, Nick?",
+      "zh": "Nick，那是真的吗？",
+      "start": 1791.83,
+      "end": 1792.72
+    },
+    {
+      "speaker": "",
+      "en": "It is true, because Alice said if they hadn't interviewed participants face to face, they could have used a much bigger sample size.",
+      "zh": "那是真的，因为 Alice 说如果他们没有面对面采访参与者，他们本可以使用大得多的样本量。",
+      "start": 1792.72,
+      "end": 1802.75
+    },
+    {
+      "speaker": "",
+      "en": "So that means they didn't use a big sample size because they interviewed participants face to face.",
+      "zh": "所以那意味着他们没有使用大样本量，因为他们面对面采访了参与者。",
+      "start": 1803.23,
+      "end": 1809.32
+    },
+    {
+      "speaker": "",
+      "en": "So they did.",
+      "zh": "所以他们确实采访了。",
+      "start": 1809.5,
+      "end": 1810.42
+    },
+    {
+      "speaker": "",
+      "en": "So she was criticising, right?",
+      "zh": "所以她在批评，对吧？",
+      "start": 1810.46,
+      "end": 1812.85
+    },
+    {
+      "speaker": "",
+      "en": "If they hadn't interviewed them face to face, but that means they did.",
+      "zh": "如果他们没有面对面采访他们，但那意味着他们确实采访了。",
+      "start": 1813.47,
+      "end": 1816.91
+    },
+    {
+      "speaker": "",
+      "en": "So that is the answer.",
+      "zh": "所以那就是答案。",
+      "start": 1816.93,
+      "end": 1818.98
+    },
+    {
+      "speaker": "",
+      "en": "E, they were interviewed face to face.",
+      "zh": "E，他们被面对面采访。",
+      "start": 1819.24,
+      "end": 1821.16
+    },
+    {
+      "speaker": "",
+      "en": "So this whole question?",
+      "zh": "所以整个这个问题？",
+      "start": 1821.64,
+      "end": 1823.02
+    },
+    {
+      "speaker": "",
+      "en": "All they are doing, IELTS, is playing with...",
+      "zh": "雅思所做的全部就是在玩……",
+      "start": 1823.08,
+      "end": 1826.13
+    },
+    {
+      "speaker": "",
+      "en": "This should have, hadn't, could have, to try and confuse you.",
+      "zh": "这个 should have、hadn't、could have，试图迷惑你。",
+      "start": 1826.19,
+      "end": 1831.37
+    },
+    {
+      "speaker": "",
+      "en": "Ooh, they are so tricky.",
+      "zh": "哦，他们太狡猾了。",
+      "start": 1831.37,
+      "end": 1834.2
+    },
+    {
+      "speaker": "",
+      "en": "Okay, let's just have another look then.",
+      "zh": "好，让我们再看一下。",
+      "start": 1834.81,
+      "end": 1838.54
+    },
+    {
+      "speaker": "",
+      "en": "We're just going to have a couple more examples, right, to see how this second or third conditional is used quite consistently by IELTS, right.",
+      "zh": "我们只是要再看几个例子，对吧，看看这个第二类或第三类条件句如何被雅思相当一致地使用，对吧。",
+      "start": 1838.56,
+      "end": 1846.78
+    },
+    {
+      "speaker": "",
+      "en": "So we're only going to listen to short extracts again.",
+      "zh": "所以我们只会再听短摘录。",
+      "start": 1847.24,
+      "end": 1850.59
+    },
+    {
+      "speaker": "",
+      "en": "So this time we're going to listen to another box matching.",
+      "zh": "这次我们要听另一个配对题。",
+      "start": 1851.05,
+      "end": 1855.61
+    },
+    {
+      "speaker": "",
+      "en": "This is the box matching where students are discussing different bike-sharing schemes in different countries.",
+      "zh": "这是学生讨论不同国家不同共享单车计划的配对题。",
+      "start": 1856.5,
+      "end": 1862.31
+    },
+    {
+      "speaker": "",
+      "en": "Actually, it's sort of cities really, but they are different countries.",
+      "zh": "实际上它有点是城市，真的，但它们是不同国家。",
+      "start": 1863.52,
+      "end": 1866.7
+    },
+    {
+      "speaker": "",
+      "en": "So the one that I want to focus on is the last question, which is talking about the bike-sharing scheme in Sydney, Australia.",
+      "zh": "我想聚焦的是最后一个问题，它谈的是澳大利亚悉尼的共享单车计划。",
+      "start": 1867.12,
+      "end": 1875.62
+    },
+    {
+      "speaker": "",
+      "en": "So it's just three sentences.",
+      "zh": "所以它只有三个句子。",
+      "start": 1876.68,
+      "end": 1879.19
+    },
+    {
+      "speaker": "",
+      "en": "OK, but I'm not going to tell you the options in the box.",
+      "zh": "好，但我不会告诉你框中的选项。",
+      "start": 1879.35,
+      "end": 1882.35
+    },
+    {
+      "speaker": "",
+      "en": "But based on those sentences, what would you?",
+      "zh": "但基于那些句子，你会……",
+      "start": 1882.37,
+      "end": 1885.68
+    },
+    {
+      "speaker": "",
+      "en": "How would we summarise their opinion of the bike-sharing scheme in Sydney?",
+      "zh": "我们会如何总结他们对悉尼共享单车计划的意见？",
+      "start": 1885.74,
+      "end": 1897.69
+    },
+    {
+      "speaker": "",
+      "en": "I think so too.",
+      "zh": "我也这么想。",
+      "start": 1897.96,
+      "end": 1898.94
+    },
+    {
+      "speaker": "",
+      "en": "Sydney would be a good example to use.",
+      "zh": "悉尼会是一个很好的例子来用。",
+      "start": 1899.66,
+      "end": 1902.03
+    },
+    {
+      "speaker": "",
+      "en": "I would have expected it to have grown pretty quickly here.",
+      "zh": "我本以为它在这里会发展得相当快。",
+      "start": 1902.77,
+      "end": 1905.47
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 1905.78,
+      "end": 1906.12
+    },
+    {
+      "speaker": "",
+      "en": "I can't quite work out why it hasn't been an instant success like some of the others.",
+      "zh": "我不太能弄清为什么它不像其他一些那样立即成功。",
+      "start": 1907.02,
+      "end": 1911.51
+    },
+    {
+      "speaker": "",
+      "en": "It's a shame really.",
+      "zh": "真的很遗憾。",
+      "start": 1912.45,
+      "end": 1913.27
+    },
+    {
+      "speaker": "",
+      "en": "I know.",
+      "zh": "我知道。",
+      "start": 1913.59,
+      "end": 1913.97
+    },
+    {
+      "speaker": "",
+      "en": "OK, so now we've thought about all the...",
+      "zh": "好，所以现在我们已经想了所有……",
+      "start": 1914.01,
+      "end": 1917.56
+    },
+    {
+      "speaker": "",
+      "en": "All right, Nick.",
+      "zh": "好吧，Nick。",
+      "start": 1919.33,
+      "end": 1923.37
+    },
+    {
+      "speaker": "",
+      "en": "So can you see it's a similar sort of thing, isn't it?",
+      "zh": "所以你能看到这是一种类似的东西，不是吗？",
+      "start": 1923.39,
+      "end": 1925.84
+    },
+    {
+      "speaker": "",
+      "en": "Very similar.",
+      "zh": "非常相似。",
+      "start": 1925.86,
+      "end": 1926.12
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1926.14,
+      "end": 1926.82
+    },
+    {
+      "speaker": "",
+      "en": "So what do they think about this Sydney scheme here?",
+      "zh": "那么他们对悉尼这个计划有什么看法？",
+      "start": 1926.84,
+      "end": 1929.87
+    },
+    {
+      "speaker": "",
+      "en": "What's their opinion?",
+      "zh": "他们的意见是什么？",
+      "start": 1929.88,
+      "end": 1930.71
+    },
+    {
+      "speaker": "",
+      "en": "Well, she said, first of all, it would be a good example to use.",
+      "zh": "嗯，她首先说，它会是一个很好的例子来用。",
+      "start": 1930.89,
+      "end": 1933.45
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm, um.",
+      "zh": "嗯哼，嗯。",
+      "start": 1934.39,
+      "end": 1935.06
+    },
+    {
+      "speaker": "",
+      "en": "And then she said, I would have expected it to have grown pretty quickly here.",
+      "zh": "然后她说，我本以为它会发展得相当快。",
+      "start": 1936.04,
+      "end": 1939.37
+    },
+    {
+      "speaker": "",
+      "en": "And Jake agreed and said, yes, I can't quite work out why it hasn't been an instant success, like some of the others.",
+      "zh": "Jake 同意说，对，我不太能弄清为什么它不像其他一些那样立即成功。",
+      "start": 1939.67,
+      "end": 1947.16
+    },
+    {
+      "speaker": "",
+      "en": "So that first sentence I would have expected it to have grown pretty quickly.",
+      "zh": "所以第一个句子，我本以为它会发展得相当快。",
+      "start": 1947.51,
+      "end": 1952.8
+    },
+    {
+      "speaker": "",
+      "en": "That's our third conditional, isn't it?",
+      "zh": "那是我们的第三类条件句，不是吗？",
+      "start": 1953.69,
+      "end": 1955.25
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes we don't always use the third conditional with...",
+      "zh": "有时我们并不总是把第三类条件句与……",
+      "start": 1956.08,
+      "end": 1960.05
+    },
+    {
+      "speaker": "",
+      "en": "The if.",
+      "zh": "if 一起用。",
+      "start": 1961.11,
+      "end": 1961.57
+    },
+    {
+      "speaker": "",
+      "en": "You don't always have to have if it had... It could just be the would've.",
+      "zh": "你不总是必须有 if it had……它可以只是 would've。",
+      "start": 1962.11,
+      "end": 1966.72
+    },
+    {
+      "speaker": "",
+      "en": "I would've expected it to have grown pretty quickly.",
+      "zh": "我本以为它会发展得相当快。",
+      "start": 1967.1,
+      "end": 1969.44
+    },
+    {
+      "speaker": "",
+      "en": "Means that... It did not.",
+      "zh": "意味着……它没有。",
+      "start": 1969.87,
+      "end": 1971.45
+    },
+    {
+      "speaker": "",
+      "en": "It didn't.",
+      "zh": "它没有。",
+      "start": 1972.21,
+      "end": 1972.81
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1973.81,
+      "end": 1973.95
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1973.97,
+      "end": 1974.55
+    },
+    {
+      "speaker": "",
+      "en": "And he says, I can't work out why it hasn't been an instant success.",
+      "zh": "他说，我弄不清为什么它没有立即成功。",
+      "start": 1974.65,
+      "end": 1977.94
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1978.34,
+      "end": 1978.48
+    },
+    {
+      "speaker": "",
+      "en": "So I will read you option A. Mm-hmm.",
+      "zh": "所以我会给你读选项 A。嗯哼。",
+      "start": 1978.5,
+      "end": 1981.77
+    },
+    {
+      "speaker": "",
+      "en": "They agree it has been quite disappointing.",
+      "zh": "他们同意它相当令人失望。",
+      "start": 1982.69,
+      "end": 1984.88
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, that's probably going to be it, isn't it?",
+      "zh": "对，那大概就是它了，不是吗？",
+      "start": 1985.2,
+      "end": 1987.12
+    },
+    {
+      "speaker": "",
+      "en": "That is the answer.",
+      "zh": "那就是答案。",
+      "start": 1987.6,
+      "end": 1989.81
+    },
+    {
+      "speaker": "",
+      "en": "So they both thought, well, I had high expectations, but it didn't happen.",
+      "zh": "所以他们都想，嗯，我期望很高，但它没有发生。",
+      "start": 1989.83,
+      "end": 1993.9
+    },
+    {
+      "speaker": "",
+      "en": "So can you see, I would have expected it to have grown means that's what I thought, but it's not true.",
+      "zh": "所以你能看到吗，我本以为它会发展意味着那是我所想的，但事实不是。",
+      "start": 1994.34,
+      "end": 2000.15
+    },
+    {
+      "speaker": "",
+      "en": "It's not been the case yet.",
+      "zh": "目前还不是那样。",
+      "start": 2000.43,
+      "end": 2001.68
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2001.69,
+      "end": 2002.28
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 2002.96,
+      "end": 2003.2
+    },
+    {
+      "speaker": "",
+      "en": "I thought, as a final one, we would do an ABC matching, because we haven't done one of those yet.",
+      "zh": "我以为作为最后一个，我们会做一个 ABC 配对，因为我们还没有做过那种。",
+      "start": 2003.8,
+      "end": 2011.37
+    },
+    {
+      "speaker": "",
+      "en": "So this is where we don't have seven or eight options in a box.",
+      "zh": "所以这就是我们框中没有七八个选项的情况。",
+      "start": 2011.41,
+      "end": 2015.28
+    },
+    {
+      "speaker": "",
+      "en": "We have got four options and it's usually a grammar question.",
+      "zh": "我们有四个选项，它通常是一个语法问题。",
+      "start": 2015.98,
+      "end": 2019.43
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 2019.47,
+      "end": 2020.08
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2020.08,
+      "end": 2020.55
+    },
+    {
+      "speaker": "",
+      "en": "So we've got, you're absolutely right.",
+      "zh": "所以我们有，你完全正确。",
+      "start": 2020.57,
+      "end": 2022.17
+    },
+    {
+      "speaker": "",
+      "en": "There's three options in the box.",
+      "zh": "框中有三个选项。",
+      "start": 2022.36,
+      "end": 2023.92
+    },
+    {
+      "speaker": "",
+      "en": "But we're going to listen again to a, I think this time it's a student with a tutor.",
+      "zh": "但我们要再听，我觉得这次是一个学生和一位导师。",
+      "start": 2025.7,
+      "end": 2030.55
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2031.29,
+      "end": 2031.41
+    },
+    {
+      "speaker": "",
+      "en": "Discussing which modules he's going to study next year.",
+      "zh": "讨论他明年要学习哪些模块。",
+      "start": 2031.43,
+      "end": 2035.86
+    },
+    {
+      "speaker": "",
+      "en": "And we've only got three options.",
+      "zh": "我们只有三个选项。",
+      "start": 2035.9,
+      "end": 2038.19
+    },
+    {
+      "speaker": "",
+      "en": "He will do the module.",
+      "zh": "他会选这个模块。",
+      "start": 2038.25,
+      "end": 2039.83
+    },
+    {
+      "speaker": "",
+      "en": "He might do the module.",
+      "zh": "他可能会选这个模块。",
+      "start": 2040.62,
+      "end": 2042.33
+    },
+    {
+      "speaker": "",
+      "en": "Or he won't do the module.",
+      "zh": "或者他不会选这个模块。",
+      "start": 2042.72,
+      "end": 2044.78
+    },
+    {
+      "speaker": "",
+      "en": "So I guess for these ABC questions, where they choose will, might or won't, there's a slight difference here between just listening for agreeing or disagreeing, because we've now got this extra option, haven't we?",
+      "zh": "所以我猜对于这些 ABC 问题，他们选择 will、might 或 won't，这里与只是听同意或不同意相比有一点区别，因为我们现在有这个额外选项，不是吗？",
+      "start": 2045.18,
+      "end": 2057.61
+    },
+    {
+      "speaker": "",
+      "en": "Of might.",
+      "zh": "might 的选项。",
+      "start": 2058.07,
+      "end": 2058.43
+    },
+    {
+      "speaker": "",
+      "en": "Might.",
+      "zh": "might。",
+      "start": 2058.45,
+      "end": 2058.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2059.4,
+      "end": 2059.76
+    },
+    {
+      "speaker": "",
+      "en": "So if they might do something, what type of thing we tend to hear when they say I might do it is going to be something like, I need to think about it a bit more, or I'll have to give it a bit more thought, or that sounds like it could be good, but I need to think about something else first, something like that.",
+      "zh": "所以如果他们可能会做某事，当他们说我可能会做时，我们倾向于听到什么类型的东西，它会是类似“我需要再多想想”，或“我得再多考虑一下”，或“那听起来可能不错，但我需要先想想别的事情”之类的东西。",
+      "start": 2060.04,
+      "end": 2077.56
+    },
+    {
+      "speaker": "",
+      "en": "Basically exactly, exactly right.",
+      "zh": "基本上没错，没错，对。",
+      "start": 2077.62,
+      "end": 2079.71
+    },
+    {
+      "speaker": "",
+      "en": "So we're going to listen just to, um, the man, let's call him John, and the tutor talk about the module Gender Studies in Latin America.",
+      "zh": "所以我们要听，嗯，这个男人，我们叫他 John，和导师谈拉丁美洲性别研究模块。",
+      "start": 2080.17,
+      "end": 2092.18
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 2092.28,
+      "end": 2092.52
+    },
+    {
+      "speaker": "",
+      "en": "So he's going to talk about this.",
+      "zh": "所以他要谈这个。",
+      "start": 2092.54,
+      "end": 2093.72
+    },
+    {
+      "speaker": "",
+      "en": "And then we have to say, okay, A, will he do it?",
+      "zh": "然后我们必须说，好吧，A，他会选它吗？",
+      "start": 2094.26,
+      "end": 2097.13
+    },
+    {
+      "speaker": "",
+      "en": "B, might he do it?",
+      "zh": "B，他可能会选它吗？",
+      "start": 2097.39,
+      "end": 2098.59
+    },
+    {
+      "speaker": "",
+      "en": "Or C, won't he do it?",
+      "zh": "或 C，他不会选它吗？",
+      "start": 2098.97,
+      "end": 2101.1
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2104.34,
+      "end": 2104.48
+    },
+    {
+      "speaker": "",
+      "en": "But now let's look at these modules.",
+      "zh": "但现在让我们看看这些模块。",
+      "start": 2105.8,
+      "end": 2107.32
+    },
+    {
+      "speaker": "",
+      "en": "You'll need to start thinking about which ones you'll definitely want to study.",
+      "zh": "你需要开始想你肯定想学哪些。",
+      "start": 2107.78,
+      "end": 2111.12
+    },
+    {
+      "speaker": "",
+      "en": "The first one here is Gender Studies in Latin America.",
+      "zh": "这里第一个是拉丁美洲性别研究。",
+      "start": 2111.73,
+      "end": 2115.07
+    },
+    {
+      "speaker": "",
+      "en": "It looks at how gender analysis is reconfiguring civil society in Latin America.",
+      "zh": "它看性别分析如何正在重构拉丁美洲的公民社会。",
+      "start": 2115.11,
+      "end": 2120.99
+    },
+    {
+      "speaker": "",
+      "en": "Women are increasingly occupying positions in government and in other elected leadership positions in Latin America.",
+      "zh": "女性越来越多地在拉丁美洲占据政府职位和其他民选领导职位。",
+      "start": 2120.99,
+      "end": 2127.25
+    },
+    {
+      "speaker": "",
+      "en": "I think you'd find it interesting.",
+      "zh": "我觉得你会发现它很有趣。",
+      "start": 2127.67,
+      "end": 2129.07
+    },
+    {
+      "speaker": "",
+      "en": "If it was to do with people in the villages rather than those in the public sphere, I would.",
+      "zh": "如果它与村里的人有关，而不是公共领域的人，我会选。",
+      "start": 2129.57,
+      "end": 2133.2
+    },
+    {
+      "speaker": "",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 2133.58,
+      "end": 2134.4
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2134.44,
+      "end": 2135.5
+    },
+    {
+      "speaker": "",
+      "en": "I think this is tricky.",
+      "zh": "我觉得这很棘手。",
+      "start": 2135.52,
+      "end": 2142.23
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's quite fast delivery as well, actually.",
+      "zh": "对，它的语速也相当快，实际上。",
+      "start": 2142.48,
+      "end": 2144.95
+    },
+    {
+      "speaker": "",
+      "en": "Super quick.",
+      "zh": "超级快。",
+      "start": 2145.83,
+      "end": 2146.63
+    },
+    {
+      "speaker": "",
+      "en": "Actually, I was looking.",
+      "zh": "实际上，我在看。",
+      "start": 2146.71,
+      "end": 2147.59
+    },
+    {
+      "speaker": "",
+      "en": "So all four, they discuss four modules in total.",
+      "zh": "所以全部四个，他们总共讨论四个模块。",
+      "start": 2147.65,
+      "end": 2150.3
+    },
+    {
+      "speaker": "",
+      "en": "All of the discussion happens in just a minute and a half.",
+      "zh": "所有讨论只发生在一分半钟内。",
+      "start": 2151.04,
+      "end": 2153.4
+    },
+    {
+      "speaker": "",
+      "en": "Wow.",
+      "zh": "哇。",
+      "start": 2153.44,
+      "end": 2153.66
+    },
+    {
+      "speaker": "",
+      "en": "So it is just boom, boom, boom, boom.",
+      "zh": "所以它就是砰、砰、砰、砰。",
+      "start": 2154.39,
+      "end": 2155.95
+    },
+    {
+      "speaker": "",
+      "en": "Blindingly quick.",
+      "zh": "快得惊人。",
+      "start": 2156.03,
+      "end": 2157.02
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 2157.02,
+      "end": 2157.61
+    },
+    {
+      "speaker": "",
+      "en": "So this is interesting because we've got will, might won't, but we didn't hear anything like yes no, maybe let me think.",
+      "zh": "所以这很有趣，因为我们有 will、might、won't，但我们没有听到任何类似是、否、也许、让我想想的东西。",
+      "start": 2157.83,
+      "end": 2168.93
+    },
+    {
+      "speaker": "",
+      "en": "What was the sentence that he used that gave, that contained the answer?",
+      "zh": "他使用的包含答案的句子是什么？",
+      "start": 2169.37,
+      "end": 2173.6
+    },
+    {
+      "speaker": "",
+      "en": "Well, it was after the tutor had already introduced and sort of kind of explained the situation, using Latin America three times in two sentences, which was a bit overbearing.",
+      "zh": "嗯，那是在导师已经介绍并有点解释了情况之后，她在两个句子中使用了三次拉丁美洲，这有点过分。",
+      "start": 2173.84,
+      "end": 2186.29
+    },
+    {
+      "speaker": "",
+      "en": "But he said, after she said, I think you would find it interesting.",
+      "zh": "但他说，在她说我觉得你会发现它很有趣之后。",
+      "start": 2187.01,
+      "end": 2191.11
+    },
+    {
+      "speaker": "",
+      "en": "He said, if it was to do with people in the villages rather than those in the public sphere, I would.",
+      "zh": "他说，如果它与村里的人有关，而不是公共领域的人，我会选。",
+      "start": 2191.11,
+      "end": 2199.87
+    },
+    {
+      "speaker": "",
+      "en": "Which means... Yeah.",
+      "zh": "这意味着……对。",
+      "start": 2201.09,
+      "end": 2203.42
+    },
+    {
+      "speaker": "",
+      "en": "So interestingly, it's not a third conditional now, is it?",
+      "zh": "所以有趣的是，现在它不是第三类条件句，对吧？",
+      "start": 2203.5,
+      "end": 2205.76
+    },
+    {
+      "speaker": "",
+      "en": "It's not.",
+      "zh": "它不是。",
+      "start": 2205.82,
+      "end": 2206.14
+    },
+    {
+      "speaker": "",
+      "en": "It's a second conditional.",
+      "zh": "它是第二类条件句。",
+      "start": 2206.97,
+      "end": 2208.09
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2208.21,
+      "end": 2208.99
+    },
+    {
+      "speaker": "",
+      "en": "So if he's saying, if it was to do with the villages, I would, it means it's not to do with the villages.",
+      "zh": "所以如果他说如果它与村庄有关，我会选，它意味着它与村庄无关。",
+      "start": 2209.41,
+      "end": 2217.15
+    },
+    {
+      "speaker": "",
+      "en": "So I won't.",
+      "zh": "所以我不会选。",
+      "start": 2217.27,
+      "end": 2217.87
+    },
+    {
+      "speaker": "",
+      "en": "So I won't.",
+      "zh": "所以我不会选。",
+      "start": 2218.51,
+      "end": 2219.13
+    },
+    {
+      "speaker": "",
+      "en": "So the answer there is a big, strong C. It's not might, is it?",
+      "zh": "所以答案是一个大大的、强烈的 C。它不是 might，对吧？",
+      "start": 2219.59,
+      "end": 2223.82
+    },
+    {
+      "speaker": "",
+      "en": "It's definitely, he's not interested.",
+      "zh": "肯定是，他不感兴趣。",
+      "start": 2223.84,
+      "end": 2225.53
+    },
+    {
+      "speaker": "",
+      "en": "He is saying no without using any words that mean no, essentially.",
+      "zh": "他基本上在说不，却没有使用任何表示不的词。",
+      "start": 2225.56,
+      "end": 2233.32
+    },
+    {
+      "speaker": "",
+      "en": "But he's using that.",
+      "zh": "但他在使用那个。",
+      "start": 2233.62,
+      "end": 2234.54
+    },
+    {
+      "speaker": "",
+      "en": "You know if it.",
+      "zh": "你知道如果它……",
+      "start": 2234.58,
+      "end": 2235.36
+    },
+    {
+      "speaker": "",
+      "en": "You know, if I... English people use this quite a lot, don't they?",
+      "zh": "你知道如果我……英国人经常这样用，不是吗？",
+      "start": 2235.82,
+      "end": 2239.16
+    },
+    {
+      "speaker": "",
+      "en": "Like, come with me to the cinema.",
+      "zh": "比如，和我一起去电影院吧。",
+      "start": 2239.2,
+      "end": 2240.65
+    },
+    {
+      "speaker": "",
+      "en": "Ah, if I had the money, I would.",
+      "zh": "啊，如果我有钱，我会去。",
+      "start": 2241.01,
+      "end": 2243.13
+    },
+    {
+      "speaker": "",
+      "en": "Which means I don't have the money.",
+      "zh": "这意味着我没有钱。",
+      "start": 2244.13,
+      "end": 2245.38
+    },
+    {
+      "speaker": "",
+      "en": "So I'm not coming.",
+      "zh": "所以我不去。",
+      "start": 2245.43,
+      "end": 2246.12
+    },
+    {
+      "speaker": "",
+      "en": "So I'm not coming.",
+      "zh": "所以我不去。",
+      "start": 2246.44,
+      "end": 2247.14
+    },
+    {
+      "speaker": "",
+      "en": "It's actually a really polite way of saying no in English.",
+      "zh": "它实际上是英语中说不的一种非常礼貌的方式。",
+      "start": 2247.44,
+      "end": 2249.78
+    },
+    {
+      "speaker": "",
+      "en": "Oh, if I had more time, I would.",
+      "zh": "哦，如果我有更多时间，我会去。",
+      "start": 2250.04,
+      "end": 2251.57
+    },
+    {
+      "speaker": "",
+      "en": "I'm not coming.",
+      "zh": "我不去。",
+      "start": 2252.43,
+      "end": 2253.36
+    },
+    {
+      "speaker": "",
+      "en": "So a great example there of not the third conditional, which they tend to use more, but the second conditional.",
+      "zh": "所以那是一个很好的例子，不是他们倾向于更多使用的第三类条件句，而是第二类条件句。",
+      "start": 2253.36,
+      "end": 2260.5
+    },
+    {
+      "speaker": "",
+      "en": "So again, we're still playing with opposites, aren't we?",
+      "zh": "所以同样，我们仍在玩反义表达，不是吗？",
+      "start": 2260.52,
+      "end": 2262.99
+    },
+    {
+      "speaker": "",
+      "en": "But we're doing it now by using these unreal conditionals the second conditional, the third conditional, or that should have.",
+      "zh": "但我们现在通过使用这些非真实条件句，第二类条件句、第三类条件句，或那个 should have 来玩。",
+      "start": 2263.85,
+      "end": 2270.36
+    },
+    {
+      "speaker": "",
+      "en": "Wow, I'm glad we separated that, Nick.",
+      "zh": "哇，Nick，我很高兴我们把那个分开了。",
+      "start": 2272.87,
+      "end": 2274.9
+    },
+    {
+      "speaker": "",
+      "en": "I'm glad.",
+      "zh": "我很高兴。",
+      "start": 2275.22,
+      "end": 2275.62
+    },
+    {
+      "speaker": "",
+      "en": "It's a good idea actually to do that.",
+      "zh": "实际上那是个好主意。",
+      "start": 2275.64,
+      "end": 2276.97
+    },
+    {
+      "speaker": "",
+      "en": "It's too much, I think, for one lesson.",
+      "zh": "我觉得对一节课来说太多了。",
+      "start": 2277.69,
+      "end": 2279.36
+    },
+    {
+      "speaker": "",
+      "en": "This was a little bit more advanced as well, I think.",
+      "zh": "我觉得这个也有点更高级。",
+      "start": 2279.38,
+      "end": 2282.66
+    },
+    {
+      "speaker": "",
+      "en": "I agree.",
+      "zh": "我同意。",
+      "start": 2283.27,
+      "end": 2283.77
+    },
+    {
+      "speaker": "",
+      "en": "It's a bit more grammar heavy, isn't it?",
+      "zh": "它有点更重语法，不是吗？",
+      "start": 2283.81,
+      "end": 2285.39
+    },
+    {
+      "speaker": "",
+      "en": "So we're not saying, oh, we should have put it as one episode.",
+      "zh": "所以我们不是在说，哦，我们本应该把它做成一期。",
+      "start": 2286.48,
+      "end": 2290.77
+    },
+    {
+      "speaker": "",
+      "en": "We're saying, ding, ding, ding, correct.",
+      "zh": "我们在说，叮、叮、叮，正确。",
+      "start": 2291.15,
+      "end": 2292.97
+    },
+    {
+      "speaker": "",
+      "en": "It was a good idea to have it as two episodes, yeah.",
+      "zh": "把它做成……对，把它分开是个好主意。",
+      "start": 2293.03,
+      "end": 2296.69
+    },
+    {
+      "speaker": "",
+      "en": "So that was our, what do you call two things?",
+      "zh": "所以那是我们的……你管两样东西叫什么？",
+      "start": 2296.7,
+      "end": 2300.61
+    },
+    {
+      "speaker": "",
+      "en": "A brace.",
+      "zh": "一对（brace）。",
+      "start": 2300.67,
+      "end": 2301.31
+    },
+    {
+      "speaker": "",
+      "en": "Is that what you call it?",
+      "zh": "那是你叫它的方式吗？",
+      "start": 2301.55,
+      "end": 2303.26
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2303.28,
+      "end": 2304.2
+    },
+    {
+      "speaker": "",
+      "en": "I think when you get two goals is a brace in football.",
+      "zh": "我觉得当你进两个球时，在足球中那叫 brace（梅开二度）。",
+      "start": 2304.22,
+      "end": 2307.89
+    },
+    {
+      "speaker": "",
+      "en": "Is it?",
+      "zh": "是吗？",
+      "start": 2307.91,
+      "end": 2308.35
+    },
+    {
+      "speaker": "",
+      "en": "A brace is two.",
+      "zh": "brace 是两个。",
+      "start": 2308.47,
+      "end": 2309.11
+    },
+    {
+      "speaker": "",
+      "en": "That was our brace of lessons on the use of opposites in listening.",
+      "zh": "那是我们关于在听力中使用反义表达的一对课程。",
+      "start": 2309.13,
+      "end": 2313.2
+    },
+    {
+      "speaker": "",
+      "en": "Next week, Nick, we will be talking about the band descriptors, because there was a recent release of information from IELTS regarding the speaking and the writing band descriptors, which long-term listeners will know are the only things you should worry about in your IELTS preparation.",
+      "zh": "下周 Nick，我们会谈评分标准，因为雅思最近发布了关于口语和写作评分标准的信息，长期听众会知道，那些是你在雅思备考中唯一应该担心的事情。",
+      "start": 2313.22,
+      "end": 2330.45
+    },
+    {
+      "speaker": "",
+      "en": "And that is what we're going to be talking about next week.",
+      "zh": "那就是我们下周要谈的。",
+      "start": 2330.49,
+      "end": 2334.07
+    },
+    {
+      "speaker": "",
+      "en": "So don't, in two weeks' time, be thinking, I should have listened.",
+      "zh": "所以不要在两周后想，我本应该听的。",
+      "start": 2334.09,
+      "end": 2339.66
+    },
+    {
+      "speaker": "",
+      "en": "Be there or be square.",
+      "zh": "不来就落伍了。",
+      "start": 2339.68,
+      "end": 2341.3
+    },
+    {
+      "speaker": "",
+      "en": "See you next week.",
+      "zh": "下周见。",
+      "start": 2341.82,
+      "end": 2342.84
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 2342.93,
+      "end": 2343.67
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 2343.71,
+      "end": 2343.81
+    },
+    {
+      "speaker": "",
+      "en": "Nick and I do not represent IELTS, and everything you heard in this episode is our own personal opinion.",
+      "zh": "Nick 和我不代表雅思，你在本期听到的所有内容都是我们自己的个人观点。",
+      "start": 2354.46,
+      "end": 2362.09
+    },
+    {
+      "speaker": "",
+      "en": "Have a great week.",
+      "zh": "祝你一周愉快。",
+      "start": 2397.48,
+      "end": 2398.48
+    },
+    {
+      "speaker": "",
+      "en": "Study hard.",
+      "zh": "努力学习。",
+      "start": 2398.88,
+      "end": 2399.67
+    },
+    {
+      "speaker": "",
+      "en": "And remember, this is My IELTS Classroom.",
+      "zh": "记住，这里是我的雅思课堂。",
+      "start": 2400.07,
+      "end": 2403.62
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 2404.2,
+      "end": 2404.92
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you next week.",
+      "zh": "我们下周见。",
+      "start": 2405.41,
+      "end": 2406.41
+    }
+  ]
+}

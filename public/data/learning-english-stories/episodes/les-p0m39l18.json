@@ -1,0 +1,447 @@
+{
+  "id": "les-p0m39l18",
+  "pid": "p0m39l18",
+  "title": "Classic Stories: Orpheus and Eurydice",
+  "date": "2025-09-17",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0m39j9x.mp3",
+  "pageUrl": "https://www.bbc.co.uk/programmes/p0m39l18",
+  "vocab": [
+    {
+      "term": "lyre",
+      "definition": "an ancient stringed musical instrument",
+      "zh": "里拉琴"
+    },
+    {
+      "term": "spellbound",
+      "definition": "completely fascinated, as if by magic",
+      "zh": "入迷的"
+    },
+    {
+      "term": "nymph",
+      "definition": "a female spirit of nature in Greek mythology",
+      "zh": "（希腊神话）仙女"
+    },
+    {
+      "term": "inseparable",
+      "definition": "always together; impossible to separate",
+      "zh": "形影不离的"
+    },
+    {
+      "term": "underworld",
+      "definition": "the world of the dead in mythology",
+      "zh": "冥界"
+    },
+    {
+      "term": "treacherous",
+      "definition": "very dangerous",
+      "zh": "危机四伏的"
+    },
+    {
+      "term": "a long shot",
+      "definition": "something with only a small chance of success",
+      "zh": "希望渺茫的事"
+    },
+    {
+      "term": "fade",
+      "definition": "to gradually disappear",
+      "zh": "逐渐消失"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Today I'm going to tell you a story about Orpheus and Eurydice, Greek lovers who were tragically lost to each other because of a terrible mistake.",
+      "zh": "今天我要讲 Orpheus 和 Eurydice 的故事。这对希腊恋人因为一个可怕的错误，悲惨地失去了彼此。",
+      "start": 65.55,
+      "end": 74.7
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus was the son of Apollo, Greek god of the sun.",
+      "zh": "Orpheus 是太阳神 Apollo 的儿子。",
+      "start": 76.38,
+      "end": 80.83
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus had a wonderful gift.",
+      "zh": "Orpheus 有一种非凡的天赋。",
+      "start": 82.15,
+      "end": 85.05
+    },
+    {
+      "speaker": "",
+      "en": "Whenever he played the lyre, any animal or bird nearby would stop and listen, spellbound.",
+      "zh": "每当他弹奏里拉琴，附近的动物和鸟儿都会停下来，入迷地聆听。",
+      "start": 85.07,
+      "end": 92.1
+    },
+    {
+      "speaker": "",
+      "en": "All day long Orpheus would play, enchanting all the creatures around him, including the woodland nymphs in the tree above.",
+      "zh": "Orpheus 整天弹奏，迷住了周围所有生灵，包括头顶树上的林中仙女。",
+      "start": 93.05,
+      "end": 101.72
+    },
+    {
+      "speaker": "",
+      "en": "One day Orpheus was playing when he glanced upwards.",
+      "zh": "一天，Orpheus 弹奏时抬头看去。",
+      "start": 103.5,
+      "end": 107.25
+    },
+    {
+      "speaker": "",
+      "en": "There in the branches was a beautiful woodland nymph with dazzling long hair looking down at him with dark, dreamy eyes.",
+      "zh": "枝叶间有一位美丽的林中仙女，长发耀眼，一双深邃梦幻的眼睛正望着他。",
+      "start": 108.53,
+      "end": 116.5
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus was in love.",
+      "zh": "Orpheus 坠入爱河。",
+      "start": 117.88,
+      "end": 119.64
+    },
+    {
+      "speaker": "",
+      "en": "Before long, Eurydice, the nymph, was in love too.",
+      "zh": "不久，仙女 Eurydice 也爱上了他。",
+      "start": 120.23,
+      "end": 123.7
+    },
+    {
+      "speaker": "",
+      "en": "The pair became inseparable and soon they were married.",
+      "zh": "两人形影不离，很快结了婚。",
+      "start": 124.56,
+      "end": 128.16
+    },
+    {
+      "speaker": "",
+      "en": "They were blissfully happy, but their happiness didn't last long.",
+      "zh": "他们幸福极了，但幸福没有持续太久。",
+      "start": 129.2,
+      "end": 133.37
+    },
+    {
+      "speaker": "",
+      "en": "It came to an abrupt and cruel end one summer's day.",
+      "zh": "在一个夏日，幸福突然残酷地终结了。",
+      "start": 141.92,
+      "end": 145.66
+    },
+    {
+      "speaker": "",
+      "en": "It was unbearably hot, so Eurydice went to the river to cool down.",
+      "zh": "天气热得难以忍受，Eurydice 去河边降温。",
+      "start": 146.89,
+      "end": 151.7
+    },
+    {
+      "speaker": "",
+      "en": "Suddenly, out of nowhere, a swarm of bees came and attacked her.",
+      "zh": "突然，一群蜜蜂不知从哪儿冒出来，攻击她。",
+      "start": 152.56,
+      "end": 157.41
+    },
+    {
+      "speaker": "",
+      "en": "She clambered out of the water to escape, but the bees followed.",
+      "zh": "她爬出水面逃跑，但蜜蜂紧追不舍。",
+      "start": 158.35,
+      "end": 162.05
+    },
+    {
+      "speaker": "",
+      "en": "'Orpheus, help!' she screamed, but Orpheus was a long way off, playing his lyre.",
+      "zh": "‘Orpheus，救命！’她尖叫道，但 Orpheus 在远处弹着里拉琴。",
+      "start": 162.91,
+      "end": 169.46
+    },
+    {
+      "speaker": "",
+      "en": "Eurydice ran quickly.",
+      "zh": "Eurydice 飞快地跑。",
+      "start": 170.62,
+      "end": 172.28
+    },
+    {
+      "speaker": "",
+      "en": "Suddenly, a sharp pain pierced her foot and she fell.",
+      "zh": "突然，一阵剧痛刺穿她的脚，她倒下了。",
+      "start": 172.78,
+      "end": 176.59
+    },
+    {
+      "speaker": "",
+      "en": "A deadly snake had bitten her.",
+      "zh": "一条毒蛇咬了她。",
+      "start": 177.67,
+      "end": 179.41
+    },
+    {
+      "speaker": "",
+      "en": "It didn't take long for the poison to take its fatal effect.",
+      "zh": "毒液很快发作，夺走了她的生命。",
+      "start": 180.46,
+      "end": 184.06
+    },
+    {
+      "speaker": "",
+      "en": "When Orpheus finally arrived, the snake had long gone, and Eurydice was lifeless.",
+      "zh": "Orpheus 终于赶到时，蛇早已不见，Eurydice 已经没了气息。",
+      "start": 185.53,
+      "end": 192.06
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus was heartbroken.",
+      "zh": "Orpheus 心碎欲绝。",
+      "start": 193.52,
+      "end": 195.14
+    },
+    {
+      "speaker": "",
+      "en": "'As long as I live,' he swore, 'I'll never play music again.'",
+      "zh": "他发誓：‘只要我活着，再也不弹奏音乐。’",
+      "start": 196.56,
+      "end": 201.38
+    },
+    {
+      "speaker": "",
+      "en": "But he was wrong.",
+      "zh": "但他错了。",
+      "start": 202.75,
+      "end": 203.63
+    },
+    {
+      "speaker": "",
+      "en": "So Orpheus, a remarkable musician, could no longer bear to play his lyre.",
+      "zh": "于是，这位了不起的音乐家再也无法忍受弹奏里拉琴。",
+      "start": 203.67,
+      "end": 210.66
+    },
+    {
+      "speaker": "",
+      "en": "Then his father, Apollo, god of the sun, told him, 'Orpheus, go to the underworld.'",
+      "zh": "然后，他的父亲、太阳神 Apollo 对他说：‘Orpheus，去冥界吧。’",
+      "start": 211.9,
+      "end": 218.57
+    },
+    {
+      "speaker": "",
+      "en": "'Ask Hades, who is ruler there, to let Eurydice return to Earth.'",
+      "zh": "‘请求那里的统治者 Hades，让 Eurydice 回到人间。’",
+      "start": 219.29,
+      "end": 223.05
+    },
+    {
+      "speaker": "",
+      "en": "'But how will I persuade him?' said Orpheus.",
+      "zh": "‘可我怎么说服他？’Orpheus 说。",
+      "start": 224.22,
+      "end": 226.88
+    },
+    {
+      "speaker": "",
+      "en": "No one returns from the underworld.",
+      "zh": "‘没有人能从冥界回来。’",
+      "start": 228.28,
+      "end": 230.0
+    },
+    {
+      "speaker": "",
+      "en": "'Your music will speak for you,' said Apollo, who knew the mission would be a long shot.",
+      "zh": "‘你的音乐会替你说话，’Apollo 说。他知道这趟使命希望渺茫。",
+      "start": 231.7,
+      "end": 237.81
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus's journey was treacherous.",
+      "zh": "Orpheus 的旅途危机四伏。",
+      "start": 239.65,
+      "end": 241.51
+    },
+    {
+      "speaker": "",
+      "en": "He hypnotised Charon the ferryman with his playing to get across the River Styx, which separated Earth and the underworld.",
+      "zh": "他用琴声催眠了摆渡人 Charon，渡过分隔人间与冥界的冥河 Styx。",
+      "start": 242.53,
+      "end": 250.78
+    },
+    {
+      "speaker": "",
+      "en": "Then he had to charm Cerberus, the three-headed dog that guarded the gates of the underworld.",
+      "zh": "然后他还得迷住守护冥界大门的三头犬 Cerberus。",
+      "start": 250.96,
+      "end": 256.69
+    },
+    {
+      "speaker": "",
+      "en": "At long last he arrived in the dark underworld and found Hades on his throne with Eurydice at his side.",
+      "zh": "他终于抵达黑暗的冥界，看见 Hades 坐在宝座上，Eurydice 在他身旁。",
+      "start": 258.05,
+      "end": 266.44
+    },
+    {
+      "speaker": "",
+      "en": "'Why should Eurydice be allowed back to Earth?' asked Hades.",
+      "zh": "‘为什么要允许 Eurydice 回到人间？’Hades 问。",
+      "start": 275.35,
+      "end": 279.75
+    },
+    {
+      "speaker": "",
+      "en": "But Orpheus just played his lyre again, and Hades' gloomy face softened.",
+      "zh": "但 Orpheus 只是再次弹起里拉琴，Hades 阴沉的脸柔和下来。",
+      "start": 281.17,
+      "end": 286.4
+    },
+    {
+      "speaker": "",
+      "en": "'Go, Orpheus.'",
+      "zh": "‘走吧，Orpheus。’",
+      "start": 288.38,
+      "end": 289.24
+    },
+    {
+      "speaker": "",
+      "en": "'Take Eurydice.'",
+      "zh": "‘带走 Eurydice。’",
+      "start": 290.0,
+      "end": 290.88
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus stepped forward, but Hades stopped him.",
+      "zh": "Orpheus 上前一步，但 Hades 拦住了他。",
+      "start": 292.61,
+      "end": 295.65
+    },
+    {
+      "speaker": "",
+      "en": "'Just one condition.'",
+      "zh": "‘只有一个条件。’",
+      "start": 297.57,
+      "end": 298.65
+    },
+    {
+      "speaker": "",
+      "en": "'Eurydice must follow you.'",
+      "zh": "‘Eurydice 必须跟在你身后。’",
+      "start": 299.9,
+      "end": 301.16
+    },
+    {
+      "speaker": "",
+      "en": "'You must not look back until you have both reached Earth's light.'",
+      "zh": "‘在你们两人都到达人间的光明之前，你绝不能回头。’",
+      "start": 302.14,
+      "end": 305.44
+    },
+    {
+      "speaker": "",
+      "en": "'So long as you don't look, Eurydice will return.'",
+      "zh": "‘只要你不回头，Eurydice 就能回来。’",
+      "start": 306.32,
+      "end": 310.87
+    },
+    {
+      "speaker": "",
+      "en": "Orpheus set off with Eurydice following.",
+      "zh": "Orpheus 出发了，Eurydice 跟在后面。",
+      "start": 312.83,
+      "end": 315.03
+    },
+    {
+      "speaker": "",
+      "en": "He longed to turn round, but remembered Hades' words.",
+      "zh": "他渴望转身，但记着 Hades 的话。",
+      "start": 315.71,
+      "end": 319.2
+    },
+    {
+      "speaker": "",
+      "en": "As he stepped into Earth's light, panic came over him.",
+      "zh": "当他踏入人间的光明时，一阵恐慌袭来。",
+      "start": 320.42,
+      "end": 324.03
+    },
+    {
+      "speaker": "",
+      "en": "What if Hades was lying?",
+      "zh": "万一 Hades 在撒谎呢？",
+      "start": 325.15,
+      "end": 326.43
+    },
+    {
+      "speaker": "",
+      "en": "He quickly turned his head.",
+      "zh": "他猛地转过头。",
+      "start": 327.3,
+      "end": 328.64
+    },
+    {
+      "speaker": "",
+      "en": "Eurydice was on the point of stepping into the land of the living.",
+      "zh": "Eurydice 正要踏入生者的世界。",
+      "start": 329.52,
+      "end": 332.83
+    },
+    {
+      "speaker": "",
+      "en": "'Orpheus, what have you done?' she cried.",
+      "zh": "‘Orpheus，你做了什么？’她哭喊道。",
+      "start": 333.73,
+      "end": 336.3
+    },
+    {
+      "speaker": "",
+      "en": "She reached out her hand but quickly faded back into the underworld, gone forever.",
+      "zh": "她伸出手，却迅速消退回冥界，永远消失了。",
+      "start": 336.98,
+      "end": 342.79
+    },
+    {
+      "speaker": "",
+      "en": "Oh, what a sad ending.",
+      "zh": "哦，多么悲伤的结局。",
+      "start": 345.39,
+      "end": 347.15
+    },
+    {
+      "speaker": "",
+      "en": "But I suppose Orpheus didn't do what he was told.",
+      "zh": "不过我想，Orpheus 没有照吩咐去做。",
+      "start": 348.09,
+      "end": 350.68
+    },
+    {
+      "speaker": "",
+      "en": "I'm sure there's a message in there somewhere.",
+      "zh": "这故事里一定有什么寓意。",
+      "start": 351.7,
+      "end": 353.42
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's all for now.",
+      "zh": "好了，今天就到这里。",
+      "start": 354.68,
+      "end": 356.17
+    },
+    {
+      "speaker": "",
+      "en": "Join me again soon.",
+      "zh": "希望很快再见。",
+      "start": 356.73,
+      "end": 373.69
+    }
+  ],
+  "duration": 400,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/09/18/fc87edcf-a6c2-4a90-8dd0-23a727d4329b.mp3"
+}
