@@ -1,0 +1,1602 @@
+{
+  "id": "cm-charlie-chaplin",
+  "pid": "6457aefb5bb04ea299f95df124108e09",
+  "title": "[Black Friday Freebie #2] The Extraordinary Life of Charlie Chaplin",
+  "date": "2026-11-24",
+  "status": "ready",
+  "audioUrl": "https://p.podderapp.com/7325297561/dts.podtrac.com/redirect.mp3/media.transistor.fm/19220d0a/0a848fcd.mp3",
+  "pageUrl": "https://www.leonardoenglish.com/podcasts/charlie-chaplin",
+  "vocab": [
+    {
+      "definition": "from being very poor to being very rich",
+      "term": "rags to riches",
+      "zh": "从赤贫到暴富"
+    },
+    {
+      "definition": "extremely poor, with no money or possessions",
+      "term": "destitute",
+      "zh": "一贫如洗的"
+    },
+    {
+      "definition": "comedy based on exaggerated physical actions and accidents",
+      "term": "slapstick",
+      "zh": "滑稽喜剧；闹剧"
+    },
+    {
+      "definition": "a hard, round black hat formerly worn by British businessmen",
+      "term": "bowler hat",
+      "zh": "圆顶礼帽"
+    },
+    {
+      "definition": "someone who wants everything to be perfect",
+      "term": "perfectionist",
+      "zh": "完美主义者"
+    },
+    {
+      "definition": "humour that criticises people or society by making them look foolish",
+      "term": "satire",
+      "zh": "讽刺；讽刺作品"
+    },
+    {
+      "definition": "being forced to live away from your own country",
+      "term": "exile",
+      "zh": "流亡"
+    },
+    {
+      "definition": "when an audience stands up and claps to show great admiration",
+      "term": "standing ovation",
+      "zh": "起立鼓掌"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alastair Budge",
+      "en": "Hello, hello, hello, and welcome to English Learning for Curious Minds, by Leonardo English, the show where you can listen to fascinating stories and learn weird and wonderful things about the world at the same time as improving your English.",
+      "zh": "你好，你好，你好，欢迎收听 Leonardo English 的《English Learning for Curious Minds》，在这里你可以一边听引人入胜的故事、了解世界上奇妙有趣的事，一边提高英语。",
+      "start": 62.46,
+      "end": 77.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, and today we are going to be talking about the life of Charlie Chaplin.",
+      "zh": "我是 Alastair Budge，今天我们要谈查理·卓别林的一生。",
+      "start": 78.33,
+      "end": 84.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He is, by some measures, the most famous actor in history, and the story of his life is as fascinating as it is controversial, and as unlikely as it was, in hindsight, almost inevitable.",
+      "zh": "按某些衡量标准，他是历史上最著名的演员，他人生的故事既引人入胜又充满争议，既出乎意料，又在事后看来几乎不可避免。",
+      "start": 85.45,
+      "end": 100.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It’s a tale of poverty, wealth, comedy, tragedy, sexual misconduct, communism, fascism, and more.",
+      "zh": "这是一个关于贫困、财富、喜剧、悲剧、性不当行为、共产主义、法西斯主义等等的故事。",
+      "start": 101.33,
+      "end": 109.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, let's not waste a minute and get right into it.",
+      "zh": "那么，不要浪费一分钟，我们直接开始。",
+      "start": 110.53,
+      "end": 114.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You might know the English expression “ rags to riches ”.",
+      "zh": "你可能知道英语表达“rags”。",
+      "start": 116.0,
+      "end": 119.34
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "We use it to describe the story of someone who goes from growing up poor, without much money, to great success.",
+      "zh": "我们用它来描述一个人从贫穷长大、没有多少钱，到取得巨大成功的故事。",
+      "start": 120.37,
+      "end": 128.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It’s a term that journalists like to use.",
+      "zh": "这是记者喜欢用的术语。",
+      "start": 130.43,
+      "end": 133.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The riches part is normally factually correct, as the people they are describing are usually rich and famous; they have “riches”.",
+      "zh": "“富贵”部分通常在事实上是正确的，因为他们描述的人通常富有而出名；他们有“财富”。",
+      "start": 133.82,
+      "end": 142.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The rags part is not always quite correct.",
+      "zh": "“破衣”部分并不总是完全正确。",
+      "start": 143.6,
+      "end": 146.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Sure, it might be someone who grew up without much money, but they were normally not literally destitute, forced to wear rags for clothes.",
+      "zh": "当然，这可能是一个没多少钱长大的人，但他们通常不是 一贫如洗，被迫穿破衣烂衫。",
+      "start": 147.58,
+      "end": 157.03
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The story of Charlie Chaplin, however, can most certainly be described as rags to riches, as he went from extreme poverty to becoming the best-paid actor, debatably even the highest-paid person, in the entire world.",
+      "zh": "然而，查理·卓别林的故事无疑可以被描述为从破衣到荣华，因为他从极度贫困变成了整个世界收入最高的演员，甚至可以说收入最高的人。",
+      "start": 158.59,
+      "end": 176.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was born on April 16th, 1889, in Victorian London, the second son of two entertainers.",
+      "zh": "他出生于1889年4月16日，维多利亚时代的伦敦，是两个艺人的次子。",
+      "start": 177.73,
+      "end": 186.5
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His mother was a singer, his father also worked on stage, but they separated shortly after Charlie was born.",
+      "zh": "他的母亲是歌手，父亲也在舞台上工作，但他们在查理出生后不久就分开了。",
+      "start": 187.28,
+      "end": 194.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Life was tough from the start.",
+      "zh": "生活从一开始就很艰难。",
+      "start": 196.39,
+      "end": 198.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His father was an alcoholic, largely absent from the young boy’s life, and provided little financial support.",
+      "zh": "他的父亲是酒鬼，在小男孩的生活中基本缺席，几乎不提供经济支持。",
+      "start": 200.08,
+      "end": 207.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His mother tried to make ends meet, singing in music halls, which were the popular entertainment venues of the time that combined comedy, singing, and short theatrical performances.",
+      "zh": "他的母亲试图维持生计，在音乐厅唱歌，那是当时流行的娱乐场所，结合了喜剧、歌唱和短剧表演。",
+      "start": 208.88,
+      "end": 220.25
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She was good, reportedly, but it was a tough, competitive world, and money was hard to come by.",
+      "zh": "据报道，她唱得很好，但那是一个艰难、竞争激烈的世界，钱很难赚。",
+      "start": 221.47,
+      "end": 229.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Still, it was the only world the young boy knew, and his early years were spent watching his mother sing and perform on stage, copying her, as any child might do.",
+      "zh": "尽管如此，那是小男孩唯一知道的世界，他早年看着母亲在舞台上唱歌表演，模仿她，就像任何孩子会做的那样。",
+      "start": 230.26,
+      "end": 242.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And when he was just five years old, he took to the stage himself.",
+      "zh": "当他只有五岁时，他自己登上了舞台。",
+      "start": 243.81,
+      "end": 248.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It wasn’t planned, I should add.",
+      "zh": "我应该补充，这不是计划好的。",
+      "start": 249.96,
+      "end": 251.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His mother was on stage, mid-performance, singing to a packed audience.",
+      "zh": "他的母亲在舞台上，表演到一半，面对满座观众唱歌。",
+      "start": 252.3,
+      "end": 257.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then, her voice started to crack.",
+      "zh": "然后，她的声音开始破裂。",
+      "start": 258.37,
+      "end": 261.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She couldn't sing.",
+      "zh": "她唱不出来了。",
+      "start": 262.21,
+      "end": 262.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Her voice simply failed.",
+      "zh": "她的声音就这样失效了。",
+      "start": 263.65,
+      "end": 265.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The audience started to boo, to jeer at her, making fun of her.",
+      "zh": "观众开始起哄，嘲笑她，取笑她。",
+      "start": 266.66,
+      "end": 270.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The young Charlie was watching from the wings, the side of the stage.",
+      "zh": "小查理在侧幕、舞台侧面看着。",
+      "start": 272.44,
+      "end": 276.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The theatre manager, desperate to salvage the situation, pushed the young boy onto the stage to sing instead.",
+      "zh": "剧院经理 挽救局面，把小男孩推上舞台代替唱歌。",
+      "start": 277.01,
+      "end": 284.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He did.",
+      "zh": "他唱了。",
+      "start": 285.93,
+      "end": 286.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the crowd loved him.",
+      "zh": "观众爱他。",
+      "start": 286.85,
+      "end": 288.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The thing was, his mother’s breakdown on stage wasn’t simple exhaustion or some temporary illness; it was caused by what we would now politely describe as mental health issues.",
+      "zh": "问题是，他母亲在舞台上的崩溃不是简单的疲惫或某种暂时疾病；它是由我们现在礼貌地描述为心理健康问题引起的。",
+      "start": 289.22,
+      "end": 301.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Her mental health was deteriorating, and she wasn’t able to financially support her children.",
+      "zh": "她的心理健康在恶化，她无法在经济上支持她的孩子。",
+      "start": 302.93,
+      "end": 309.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, she did what many destitute Victorian parents were forced to do: send their children to the workhouse, and that is where, at the age of seven, Charlie Chaplin ended up, together with his older brother.",
+      "zh": "所以，她做了许多一贫如洗的维多利亚时代父母被迫做的事：把孩子送到济贫院，七岁时查理·卓别林和他哥哥一起到了那里。",
+      "start": 310.39,
+      "end": 325.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, it’s worth pausing here for a moment to talk about the idea of a “ workhouse ”.",
+      "zh": "值得在这里暂停一下，谈谈“济贫院”的概念。",
+      "start": 327.55,
+      "end": 333.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Workhouses, in the Victorian era, were places where the very poorest people in society were sent if they could not support themselves, or if their parents could not support them.",
+      "zh": "维多利亚时代的济贫院，是社会最贫穷的人如果无法养活自己、或父母无法养活他们，就会被送去的地方。",
+      "start": 335.1,
+      "end": 346.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And life inside was deliberately harsh.",
+      "zh": "里面的生活是故意严酷的。",
+      "start": 348.16,
+      "end": 351.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Families were often separated, food was basic, and the work was hard and monotonous.",
+      "zh": "家庭常常被拆散，食物简陋，工作艰苦单调。",
+      "start": 352.52,
+      "end": 359.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The idea was not just to provide shelter, but to discourage people from ever needing to rely on public help again.",
+      "zh": "其想法不仅仅是提供住所，而是阻止人们再次需要依赖公共帮助。",
+      "start": 360.97,
+      "end": 368.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If you know the story of Oliver Twist, or you have ever seen the classic 1968 musical adaptation, you might remember the scenes from the workhouse: children in rags, forced to work all day long, and given barely anything to eat.",
+      "zh": "如果你知道《雾都孤儿》的故事，或者看过1968年经典音乐剧改编版，你可能记得济贫院的场景：穿着破衣的孩子被迫整天工作，几乎没什么可吃的。",
+      "start": 370.1,
+      "end": 385.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the reality the young Charlie Chaplin lived was the reality Charles Dickens described.",
+      "zh": "小查理·卓别林生活的现实，就是查尔斯·狄更斯描述的现实。",
+      "start": 387.33,
+      "end": 393.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For a young child, it was a brutal environment, and Chaplin would later describe how humiliating and frightening this time was.",
+      "zh": "对一个小孩子来说，那是一个残酷的环境，卓别林后来描述这段时间多么屈辱和可怕。",
+      "start": 394.39,
+      "end": 403.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He and his brother did get out, and they briefly went to live with their father, who was a full-on, abusive and violent alcoholic by this point.",
+      "zh": "他和哥哥确实出来了，他们短暂地与父亲住在一起，此时父亲已是一个彻底的、虐待成性、暴力的酒鬼。",
+      "start": 405.33,
+      "end": 414.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The authorities got involved, the boys were reunited with their mother, but her mental health had continued to deteriorate, and she was completely incapable of looking after them.",
+      "zh": "当局介入，男孩们与母亲团聚，但她的心理健康持续恶化，完全无法照顾他们。",
+      "start": 415.7,
+      "end": 428.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The boys – Charlie and his brother – would spend several years floating from workhouse to workhouse.",
+      "zh": "男孩们——查理和他哥哥——在济贫院之间漂泊了好几年。",
+      "start": 429.68,
+      "end": 435.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "From an early age, Chaplin learned two important lessons: how easily a person could fall through the cracks of society, and how quickly the world could turn its back on you.",
+      "zh": "从小，卓别林就学到了两个重要的教训：一个人多么容易从社会的缝隙中掉下去，世界多么迅速地对你背过身去。",
+      "start": 437.01,
+      "end": 449.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But he would also learn something else; performance could be a way out.",
+      "zh": "但他也学到了别的东西；表演可以是一条出路。",
+      "start": 450.26,
+      "end": 456.03
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He discovered that he had a remarkable ability to make people laugh, not through jokes, but through movement, timing, and expression.",
+      "zh": "他发现自己有非凡的能力逗人发笑，不是靠笑话，而是靠动作、时机和表情。",
+      "start": 457.45,
+      "end": 467.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By the time he was a teenager, he had joined a professional comedy troupe, Fred Karno's company, one of the most successful music hall acts in Britain.",
+      "zh": "到青少年时，他加入了一个专业喜剧团，弗雷德·卡诺的公司，英国最成功的音乐厅表演团体之一。",
+      "start": 469.12,
+      "end": 478.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Karno specialised in slapstick comedy, physical humour with exaggerated movements, and comic timing.",
+      "zh": "卡诺专门从事滑稽喜剧，夸张动作的身体幽默和喜剧时机。",
+      "start": 480.53,
+      "end": 486.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And Chaplin was good.",
+      "zh": "卓别林很出色。",
+      "start": 488.36,
+      "end": 490.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Very good.",
+      "zh": "非常出色。",
+      "start": 491.3,
+      "end": 493.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1910, Karno’s company travelled to the United States.",
+      "zh": "1910年，卡诺的公司前往美国。",
+      "start": 493.48,
+      "end": 497.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And for Chaplin, America represented something entirely new.",
+      "zh": "对卓别林来说，美国代表着全新的东西。",
+      "start": 498.37,
+      "end": 503.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Unlike Britain, with its rigid class system, into which Chaplin was born firmly at the very bottom, the United States seemed to offer opportunity without asking where you came from.",
+      "zh": "与英国僵化的阶级制度不同——卓别林就出生在最底层——美国似乎提供机会，不问你来自哪里。",
+      "start": 505.28,
+      "end": 517.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And during a second tour, Chaplin caught the attention of a film producer in Hollywood.",
+      "zh": "在第二次巡演期间，卓别林引起了好莱坞一位电影制片人的注意。",
+      "start": 519.26,
+      "end": 526.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1913, he signed a contract with Keystone Studios for the very respectable wage of $150 a week, and just like that, he crossed another invisible line, from stage performer to film actor.",
+      "zh": "1913年，他与启斯东制片厂签约，周薪150美元，相当可观，就这样，他跨越了另一条无形的界线，从舞台表演者成为电影演员。",
+      "start": 526.63,
+      "end": 543.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At first, his roles were unremarkable.",
+      "zh": "起初，他的角色平平无奇。",
+      "start": 544.53,
+      "end": 547.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He played generic comic characters, often little more than background figures in short slapstick films.",
+      "zh": "他扮演普通的喜剧角色，往往只是滑稽短片中的背景人物。",
+      "start": 548.61,
+      "end": 555.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But Chaplin was quick to experiment.",
+      "zh": "但卓别林很快开始实验。",
+      "start": 556.68,
+      "end": 559.84
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He adjusted his costume, his walk and his facial expressions.",
+      "zh": "他调整了服装、步态和面部表情。",
+      "start": 560.48,
+      "end": 565.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then, almost by accident, he created the character that would make him famous: the Little Tramp, or simply, The Tramp.",
+      "zh": "然后，几乎是偶然地，他创造了使他成名的角色：小流浪汉，或简称流浪汉。",
+      "start": 566.43,
+      "end": 576.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was told to put on something funny, so he borrowed clothes from other actors: baggy trousers, a tight jacket, a small bowler hat, oversized shoes, and a cane.",
+      "zh": "他被告知穿上搞笑的东西，于是他从其他演员那里借了衣服：宽松的裤子、紧身夹克、小圆顶礼帽、过大的鞋子和手杖。",
+      "start": 577.97,
+      "end": 590.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He added a small toothbrush moustache and that was it.",
+      "zh": "他加了一撮小牙刷胡子，就这样。",
+      "start": 591.46,
+      "end": 595.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Little Tramp, as the character became known, was an instant hit.",
+      "zh": "小流浪汉，这个角色后来为人所知，立刻大受欢迎。",
+      "start": 597.09,
+      "end": 601.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A small, shabby figure with impeccable manners and a kind heart, getting into all sorts of trouble but always maintaining his dignity.",
+      "zh": "一个小小的、衣衫褴褛的人物，举止无可挑剔，心地善良，陷入各种麻烦，但始终保持尊严。",
+      "start": 602.41,
+      "end": 611.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And what made The Tramp so special was that he transcended language.",
+      "zh": "使流浪汉如此特别的是他超越了语言。",
+      "start": 612.56,
+      "end": 617.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Remember, these were silent films - no dialogue, just actions and expressions.",
+      "zh": "记住，这些是无声电影——没有对白，只有动作和表情。",
+      "start": 618.83,
+      "end": 624.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin's genius was in his ability to communicate emotion, humour, and story through nothing but movement and facial expressions.",
+      "zh": "卓别林的天才在于他仅通过动作和面部表情传达情感、幽默和故事的能力。",
+      "start": 626.3,
+      "end": 636.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Audiences loved The Tramp.",
+      "zh": "观众爱流浪汉。",
+      "start": 637.75,
+      "end": 639.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the studios quickly noticed.",
+      "zh": "制片厂很快注意到。",
+      "start": 640.4,
+      "end": 642.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin had signed with Keystone for $150 a week, which was double what he had been earning with Fred Karno.",
+      "zh": "卓别林与启斯东签约周薪150美元，是他在弗雷德·卡诺时收入的两倍。",
+      "start": 643.89,
+      "end": 651.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Not bad for a young man from the workhouses of Victorian London.",
+      "zh": "对一个来自维多利亚时代伦敦济贫院的年轻人来说不坏。",
+      "start": 652.5,
+      "end": 656.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But within just one year, his value had exploded.",
+      "zh": "但仅一年之内，他的价值就爆炸了。",
+      "start": 657.2,
+      "end": 661.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1915, the Essanay Film Manufacturing Company lured him away from Keystone with an offer of $1,250 a week, plus a $10,000 signing bonus.",
+      "zh": "1915年，艾塞耐电影制造公司以周薪1250美元外加1万美元签约奖金把他从启斯东挖走。",
+      "start": 662.55,
+      "end": 671.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To put that in context, $10,000 in 1915 would be well over $300,000 today.",
+      "zh": "为了提供背景，1915年的1万美元在今天远超过30万美元。",
+      "start": 677.01,
+      "end": 680.86
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But that was nothing compared to what came next.",
+      "zh": "但这与接下来发生的相比不算什么。",
+      "start": 680.88,
+      "end": 683.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In February 1916, just two years after making his first film, Chaplin signed a contract with the Mutual Film Corporation that shocked the entire entertainment industry.",
+      "zh": "1916年2月，在他拍第一部电影仅两年后，卓别林与互助电影公司签了一份震惊整个娱乐业的合同。",
+      "start": 690.23,
+      "end": 702.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "$10,000 per week, plus a $150,000 signing bonus.",
+      "zh": "每周1万美元，外加15万美元签约奖金。",
+      "start": 702.72,
+      "end": 706.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In total, $670,000 for one year's work, more than $20 million in today’s money.",
+      "zh": "总共一年工作67万美元，按今天的钱超过2000万美元。",
+      "start": 711.7,
+      "end": 721.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 26 years old, Charlie Chaplin had become the highest-paid person in the film industry, and arguably one of the highest-paid people in the entire world.",
+      "zh": "26岁时，查理·卓别林已成为电影业收入最高的人，可以说是整个世界收入最高的人之一。",
+      "start": 721.44,
+      "end": 732.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The newspapers couldn't believe it.",
+      "zh": "报纸不敢相信。",
+      "start": 733.34,
+      "end": 735.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The contract made front-page headlines.",
+      "zh": "合同登上了头版头条。",
+      "start": 735.8,
+      "end": 737.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "People were astonished that someone could be paid such an astronomical sum just to make people laugh.",
+      "zh": "人们惊讶于有人仅仅因为逗人发笑就能获得如此天文数字的报酬。",
+      "start": 738.59,
+      "end": 745.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the studio president explained it simply: \"We can afford to pay Mr. Chaplin this large sum annually because the public wants Chaplin and will pay for him.\"",
+      "zh": "但制片厂总裁简单地解释道：“我们付得起卓别林先生这笔巨额年薪，因为公众想要卓别林，并愿意为他付钱。”",
+      "start": 747.09,
+      "end": 756.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And they did pay.",
+      "zh": "他们确实付了。",
+      "start": 758.46,
+      "end": 759.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin's films were hugely commercially successful.",
+      "zh": "卓别林的电影在商业上大获成功。",
+      "start": 760.44,
+      "end": 763.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By the early 1920s, Charlie Chaplin was one of the most famous people on the planet.",
+      "zh": "到20世纪20年代初，查理·卓别林是地球上最著名的人之一。",
+      "start": 765.2,
+      "end": 770.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His films were shown everywhere from New York to Tokyo, from Paris to Buenos Aires.",
+      "zh": "他的电影在从纽约到东京、从巴黎到布宜诺斯艾利斯的各地放映。",
+      "start": 771.41,
+      "end": 776.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And he wasn't just acting in films.",
+      "zh": "他不只是在电影中表演。",
+      "start": 778.48,
+      "end": 780.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1919, he co-founded United Artists, a film studio, alongside some of the biggest stars and directors of the era.",
+      "zh": "1919年，他与当时一些最大的明星和导演共同创立了联艺电影公司。",
+      "start": 781.83,
+      "end": 790.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This gave Chaplin something that few actors had: complete artistic control over his work.",
+      "zh": "这给了卓别林少数演员才有的东西：对自己作品的完全艺术控制。",
+      "start": 791.35,
+      "end": 798.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He chose the stories, directed the films, edited them, and even composed the music.",
+      "zh": "他选择故事、导演电影、剪辑它们，甚至作曲。",
+      "start": 799.42,
+      "end": 805.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He worked slowly, obsessively, and entirely on his own terms.",
+      "zh": "他工作缓慢、痴迷，完全按自己的条件。",
+      "start": 806.13,
+      "end": 811.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And he was a legendary perfectionist.",
+      "zh": "他是传奇的完美主义者。",
+      "start": 812.91,
+      "end": 815.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There are stories of him shooting the same scene 50, 100, once even 342 times, until it was exactly right.",
+      "zh": "有故事说他同一个场景拍50次、100次，有一次甚至342次，直到完全正确。",
+      "start": 816.64,
+      "end": 826.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But, it worked.",
+      "zh": "但这奏效了。",
+      "start": 827.79,
+      "end": 829.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They were masterpieces.",
+      "zh": "它们是杰作。",
+      "start": 829.88,
+      "end": 830.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Kid, in 1921, mixing comedy with genuine pathos.",
+      "zh": "1921年的《寻子遇仙记》，将喜剧与真正的悲情混合。",
+      "start": 831.82,
+      "end": 836.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Gold Rush in 1925, with its iconic scene of Chaplin eating a boiled shoe.",
+      "zh": "1925年的《淘金记》，有卓别林吃煮鞋子的标志性场景。",
+      "start": 837.33,
+      "end": 843.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "City Lights in 1931, a love story that made audiences around the world weep.",
+      "zh": "1931年的《城市之光》，一个让世界各地观众落泪的爱情故事。",
+      "start": 844.39,
+      "end": 850.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the film industry was changing, and was about to have its biggest shift to date: by the late 1920s, so-called \"talkies\" had arrived.",
+      "zh": "但电影业正在改变，即将迎来迄今为止最大的转变：到20世纪20年代末，所谓的“有声电影”到来了。",
+      "start": 851.87,
+      "end": 862.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Films with sound, with dialogue.",
+      "zh": "有声音、有对白的电影。",
+      "start": 863.51,
+      "end": 865.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The entire industry was transforming.",
+      "zh": "整个行业正在转型。",
+      "start": 866.57,
+      "end": 868.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin resisted.",
+      "zh": "卓别林抵制。",
+      "start": 870.03,
+      "end": 871.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He believed, probably correctly, that The Tramp's universal appeal came from his silence, from the fact that he could be understood by anyone, anywhere, regardless of what language they spoke.",
+      "zh": "他相信——大概是正确的——流浪汉的普遍吸引力来自他的沉默，来自他可以被任何地方的任何人理解，无论他们说什么语言。",
+      "start": 872.78,
+      "end": 886.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He continued making silent films well into the 1930s, long after everyone else had moved on.",
+      "zh": "他一直拍无声电影到20世纪30年代，远在其他所有人都转行之后。",
+      "start": 887.81,
+      "end": 894.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And remarkably, they were still hugely successful.",
+      "zh": "值得注意的是，它们仍然大获成功。",
+      "start": 895.51,
+      "end": 898.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But as his professional success continued, his personal life was becoming increasingly complicated, and his political views were making him powerful enemies.",
+      "zh": "但随着他职业成功持续，他的个人生活变得越来越复杂，他的政治观点使他树了有权势的敌人。",
+      "start": 899.59,
+      "end": 910.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin had a pattern of relationships with very young women, relationships that would almost certainly be considered predatory by today’s standards.",
+      "zh": "卓别林有一系列与非常年轻女性的关系，按今天的标准几乎肯定会被认为是掠夺性的。",
+      "start": 912.47,
+      "end": 922.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He married four times, and three of his wives were teenagers when the relationships began.",
+      "zh": "他结过四次婚，其中三位妻子在关系开始时是青少年。",
+      "start": 923.8,
+      "end": 929.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His second wife, Lita Grey, was 16 when they married.",
+      "zh": "他的第二任妻子丽塔·格雷结婚时16岁。",
+      "start": 930.99,
+      "end": 934.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His fourth wife, Oona O'Neill, was 18 and he was 54.",
+      "zh": "他的第四任妻子乌娜·奥尼尔18岁，他54岁。",
+      "start": 935.5,
+      "end": 940.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The most damaging episode came in the mid-1920s, during his marriage to Lita Grey.",
+      "zh": "最具破坏性的事件发生在20世纪20年代中期，他与丽塔·格雷婚姻期间。",
+      "start": 941.51,
+      "end": 947.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When the marriage collapsed, Grey filed for divorce and accused Chaplin of cruelty and what she described as “ perverted sexual desires”.",
+      "zh": "当婚姻破裂时，格雷提出离婚，指控卓别林残酷和她所描述的“变态性欲”。",
+      "start": 948.2,
+      "end": 958.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The case never went to trial.",
+      "zh": "案件从未进入审判。",
+      "start": 960.65,
+      "end": 962.39
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin settled out of court, paying a very large sum of money, and all the details were never legally tested.",
+      "zh": "卓别林庭外和解，支付了巨额款项，所有细节从未在法律上被检验。",
+      "start": 962.95,
+      "end": 970.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the accusations were widely reported in the press, and for the first time, Chaplin’s image as a lovable underdog was seriously damaged.",
+      "zh": "但指控被媒体广泛报道，卓别林作为可爱弱者的形象首次受到严重损害。",
+      "start": 971.35,
+      "end": 982.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was a turning point.",
+      "zh": "这是一个转折点。",
+      "start": 983.44,
+      "end": 985.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "From this moment on, Chaplin was no longer just a comedian.",
+      "zh": "从这一刻起，卓别林不再只是一个喜剧演员。",
+      "start": 986.25,
+      "end": 990.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was a controversial public figure, watched closely, criticised harshly, and judged not only for his work, but for his character.",
+      "zh": "他是一个有争议的公众人物，被密切注视、严厉批评，不仅因作品、也因品格被评判。",
+      "start": 991.21,
+      "end": 1001.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the 1930s, as the world changed rapidly, Chaplin’s films began to change too.",
+      "zh": "20世纪30年代，随着世界迅速变化，卓别林的电影也开始改变。",
+      "start": 1002.35,
+      "end": 1008.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had been resisting the move to sound films longer than most, worried that dialogue would destroy the universality of his work.",
+      "zh": "他比大多数人更久地抵制转向有声电影，担心对白会破坏他作品的普遍性。",
+      "start": 1009.36,
+      "end": 1017.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But when he did speak, he did so deliberately.",
+      "zh": "但当他确实说话时，他是刻意地说的。",
+      "start": 1018.74,
+      "end": 1021.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In Modern Times, in 1936, he criticised the dehumanising effects of industrial capitalism.",
+      "zh": "在1936年的《摩登时代》中，他批评了工业资本主义的非人化影响。",
+      "start": 1022.95,
+      "end": 1030.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in 1940, he took an even bigger risk.",
+      "zh": "1940年，他冒了更大的风险。",
+      "start": 1031.11,
+      "end": 1034.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He took a jab at someone whose life and his were curiously intertwined: Adolf Hitler.",
+      "zh": "他抨击了一个与他的人生奇特交织的人：阿道夫·希特勒。",
+      "start": 1036.38,
+      "end": 1043.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The two men were born just four days apart, in April of 1889.",
+      "zh": "两人出生仅相隔四天，在1889年4月。",
+      "start": 1044.82,
+      "end": 1049.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They had both escaped poverty through charisma and performance, albeit in very different ways.",
+      "zh": "他们都通过魅力和表演逃离贫困，尽管方式非常不同。",
+      "start": 1049.84,
+      "end": 1057.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They were both instantly recognisable.",
+      "zh": "他们都一眼可认。",
+      "start": 1059.6,
+      "end": 1061.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And they had the same little dark moustache.",
+      "zh": "他们留着同样的小黑胡子。",
+      "start": 1063.26,
+      "end": 1066.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin’s response was The Great Dictator, which was released in 1940.",
+      "zh": "卓别林的回应是1940年上映的《大独裁者》。",
+      "start": 1068.16,
+      "end": 1073.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was his first true sound film, and it was a bold, risky move.",
+      "zh": "这是他第一部真正的有声电影，是一次大胆、冒险的举动。",
+      "start": 1074.18,
+      "end": 1079.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At the time, the United States had not yet entered the Second World War, and many in Hollywood were reluctant to criticise Hitler openly.",
+      "zh": "当时，美国尚未加入第二次世界大战，好莱坞许多人不愿公开批评希特勒。",
+      "start": 1081.28,
+      "end": 1090.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin was not.",
+      "zh": "卓别林不是。",
+      "start": 1091.49,
+      "end": 1092.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the film, he plays two roles: a brutal dictator, clearly based on Hitler, and a humble Jewish barber who looks exactly like him.",
+      "zh": "在电影中，他扮演两个角色：一个残暴的独裁者，显然以希特勒为原型，和一个长得和他一模一样的谦逊犹太理发师。",
+      "start": 1094.12,
+      "end": 1104.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Through satire and exaggeration, Chaplin mocked fascism, militarism, and the cult of personality that surrounded authoritarian leaders.",
+      "zh": "通过讽刺和夸张，卓别林嘲弄了法西斯主义、军国主义和围绕威权领导人的个人崇拜。",
+      "start": 1105.32,
+      "end": 1115.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then, at the end of the film, something remarkable happens.",
+      "zh": "然后，在电影结尾，发生了非凡的事情。",
+      "start": 1116.39,
+      "end": 1120.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The comedy stops.",
+      "zh": "喜剧停止了。",
+      "start": 1121.33,
+      "end": 1122.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin steps forward and delivers a long, emotional speech, not as the Tramp, not as a clown, but as himself.",
+      "zh": "卓别林走上前，发表了一段长长的、情感充沛的演讲，不是作为流浪汉，不是作为小丑，而是作为他自己。",
+      "start": 1123.49,
+      "end": 1132.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He speaks about humanity, kindness, democracy, and the dangers of hatred and division.",
+      "zh": "他谈人性、善良、民主，以及仇恨和分裂的危险。",
+      "start": 1133.72,
+      "end": 1140.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is a deeply sincere moment, and it shocked audiences who were used to seeing Chaplin communicate only through gestures and silence.",
+      "zh": "这是一个深深真诚的时刻，震惊了习惯于只通过手势和沉默看卓别林交流的观众。",
+      "start": 1142.29,
+      "end": 1152.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some people loved it.",
+      "zh": "有些人喜欢它。",
+      "start": 1153.62,
+      "end": 1154.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Others were deeply uncomfortable.",
+      "zh": "其他人深感不适。",
+      "start": 1155.62,
+      "end": 1157.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To some, Chaplin was a courageous moral voice.",
+      "zh": "对一些人来说，卓别林是勇敢的道德声音。",
+      "start": 1158.49,
+      "end": 1162.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To others, he was a foreigner lecturing America about politics.",
+      "zh": "对其他人来说，他是一个对美国讲政治的外国人。",
+      "start": 1162.95,
+      "end": 1167.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And this is where Chaplin’s problems with the United States really began.",
+      "zh": "卓别林与美国的问题真正从这里开始。",
+      "start": 1168.32,
+      "end": 1173.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "During the 1940s, America entered a period of intense political paranoia.",
+      "zh": "20世纪40年代，美国进入了一个强烈的政治偏执时期。",
+      "start": 1174.48,
+      "end": 1180.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Fear of communism spread through politics, the media, and the entertainment industry.",
+      "zh": "对共产主义的恐惧蔓延到政治、媒体和娱乐业。",
+      "start": 1180.99,
+      "end": 1186.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Anyone with left-wing sympathies, or even vaguely progressive views, could fall under suspicion.",
+      "zh": "任何有左翼同情、或甚至模糊进步观点的人都可能受到怀疑。",
+      "start": 1187.29,
+      "end": 1194.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin had never been a member of the Communist Party, but he was openly critical of capitalism, supportive of workers’ rights, and vocal about social inequality.",
+      "zh": "卓别林从未是共产党党员，但他公开批评资本主义、支持工人权利、直言社会不平等。",
+      "start": 1195.44,
+      "end": 1206.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had also never become an American citizen, despite having lived in the country for decades.",
+      "zh": "尽管在美国生活了几十年，他也从未成为美国公民。",
+      "start": 1207.87,
+      "end": 1214.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To figures like J. Edgar Hoover, the powerful head of the FBI, Chaplin looked suspicious.",
+      "zh": "对联邦调查局有权势的局长J·埃德加·胡佛这样的人物来说，卓别林看起来可疑。",
+      "start": 1215.68,
+      "end": 1222.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The FBI opened a file on him.",
+      "zh": "联邦调查局对他建立了档案。",
+      "start": 1224.31,
+      "end": 1226.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His speeches were analysed.",
+      "zh": "他的演讲被分析。",
+      "start": 1227.11,
+      "end": 1227.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His personal life was scrutinised.",
+      "zh": "他的个人生活被审查。",
+      "start": 1228.71,
+      "end": 1230.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His past scandals were quietly revisited.",
+      "zh": "他过去的丑闻被悄悄重提。",
+      "start": 1231.38,
+      "end": 1234.5
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And newspapers began to portray him not just as morally questionable, but as politically dangerous.",
+      "zh": "报纸开始把他描绘成不仅道德可疑，而且政治危险。",
+      "start": 1235.5,
+      "end": 1243.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then came another scandal.",
+      "zh": "然后又一起丑闻来了。",
+      "start": 1244.67,
+      "end": 1246.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the early 1940s, a young woman called Joan Barry accused Chaplin of fathering her child.",
+      "zh": "20世纪40年代初，一位名叫琼·巴里的年轻女子指控卓别林是她孩子的父亲。",
+      "start": 1247.51,
+      "end": 1254.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Blood tests showed that he was not the father, but under California law at the time, this did not matter.",
+      "zh": "血液检测显示他不是父亲，但根据当时加利福尼亚州法律，这并不重要。",
+      "start": 1255.8,
+      "end": 1263.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin was still ordered to pay child support.",
+      "zh": "卓别林仍被命令支付子女抚养费。",
+      "start": 1264.11,
+      "end": 1267.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Once again, the legal outcome mattered less than the headlines.",
+      "zh": "再一次，法律结果不如头条重要。",
+      "start": 1268.11,
+      "end": 1271.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By the early 1950s, Chaplin had become a deeply divisive figure in America.",
+      "zh": "到20世纪50年代初，卓别林在美国已成为一个极具分裂性的人物。",
+      "start": 1273.59,
+      "end": 1279.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was admired by many, but hated by others.",
+      "zh": "他被许多人钦佩，但被其他人憎恨。",
+      "start": 1280.3,
+      "end": 1283.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Protesters gathered outside his films.",
+      "zh": "抗议者聚集在他的电影外。",
+      "start": 1284.5,
+      "end": 1287.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Politicians spoke openly about removing him from the country.",
+      "zh": "政客公开谈论把他赶出这个国家。",
+      "start": 1287.64,
+      "end": 1291.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in 1952, while Chaplin was travelling to Europe for the premiere of a new film, the US government revoked his re-entry visa.",
+      "zh": "1952年，当卓别林前往欧洲参加一部新电影的首映时，美国政府撤销了他的再入境签证。",
+      "start": 1292.89,
+      "end": 1302.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was no trial.",
+      "zh": "没有审判。",
+      "start": 1303.47,
+      "end": 1304.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "No dramatic expulsion.",
+      "zh": "没有戏剧性的驱逐。",
+      "start": 1305.06,
+      "end": 1306.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Just a bureaucratic decision.",
+      "zh": "只是一个官僚决定。",
+      "start": 1307.22,
+      "end": 1309.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin realised that he was not welcome back.",
+      "zh": "卓别林意识到他不受欢迎回来。",
+      "start": 1310.76,
+      "end": 1313.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At the age of 63, after spending almost forty years in the United States, his adopted country, Charlie Chaplin went into exile.",
+      "zh": "63岁时，在美国——他收养的国家——度过近四十年后，查理·卓别林流亡了。",
+      "start": 1315.28,
+      "end": 1325.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He settled in Switzerland, in a quiet village overlooking Lake Geneva, with his wife Oona and their children.",
+      "zh": "他定居在瑞士，一个俯瞰日内瓦湖的安静村庄，与妻子乌娜和孩子们一起。",
+      "start": 1327.37,
+      "end": 1333.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He continued to work, but he was no longer at the centre of global culture.",
+      "zh": "他继续工作，但不再处于全球文化的中心。",
+      "start": 1335.44,
+      "end": 1340.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The man who had once been the most famous person on Earth now lived a relatively private life, making a few films, but nothing compared to his previous successes.",
+      "zh": "曾经是地球上最著名的人，现在过着相对私密的生活，拍了几部电影，但与他之前的成功相比不算什么。",
+      "start": 1341.64,
+      "end": 1352.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For years, he refused to return to the United States.",
+      "zh": "多年来，他拒绝返回美国。",
+      "start": 1354.27,
+      "end": 1357.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Gradually, however, attitudes began to change.",
+      "zh": "然而，态度逐渐开始改变。",
+      "start": 1359.49,
+      "end": 1363.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The hysteria of the Red Scare faded.",
+      "zh": "红色恐慌的歇斯底里消退了。",
+      "start": 1363.83,
+      "end": 1366.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin’s films were re-evaluated.",
+      "zh": "卓别林的电影被重新评价。",
+      "start": 1367.82,
+      "end": 1369.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A new generation discovered his work, not as political provocation, but as timeless art.",
+      "zh": "新一代人发现了他的作品，不是作为政治挑衅，而是作为永恒的艺术。",
+      "start": 1370.38,
+      "end": 1377.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in 1972, something extraordinary happened.",
+      "zh": "1972年，非凡的事情发生了。",
+      "start": 1378.95,
+      "end": 1382.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Academy of Motion Picture Arts and Sciences, the organisation behind the Oscars, invited Chaplin back to Los Angeles to receive an honorary award for his contribution to cinema.",
+      "zh": "电影艺术与科学学院，奥斯卡背后的组织，邀请卓别林回洛杉矶接受对电影贡献的荣誉奖。",
+      "start": 1383.92,
+      "end": 1397.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He accepted.",
+      "zh": "他接受了。",
+      "start": 1397.83,
+      "end": 1398.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "On April 10th, 1972, a frail 83-year-old Charlie Chaplin walked onto the stage at the Dorothy Chandler Pavilion.",
+      "zh": "1972年4月10日，虚弱的83岁查理·卓别林走上多萝西·钱德勒凉亭的舞台。",
+      "start": 1399.46,
+      "end": 1408.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The audience rose to their feet.",
+      "zh": "观众起立。",
+      "start": 1409.45,
+      "end": 1411.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And they kept clapping.",
+      "zh": "他们一直鼓掌。",
+      "start": 1412.85,
+      "end": 1414.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And clapping.",
+      "zh": "鼓掌。",
+      "start": 1415.01,
+      "end": 1415.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And clapping.",
+      "zh": "鼓掌。",
+      "start": 1416.27,
+      "end": 1416.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The standing ovation lasted twelve minutes - one of the longest in Oscar history.",
+      "zh": "起立鼓掌持续了十二分钟——奥斯卡历史上最长的之一。",
+      "start": 1417.96,
+      "end": 1423.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Chaplin, visibly moved, struggled to speak.",
+      "zh": "卓别林明显感动，难以说话。",
+      "start": 1425.01,
+      "end": 1428.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When he finally could, he simply said: \"Words seem so futile, so feeble...",
+      "zh": "当他终于能说时，他只是说：“言语似乎如此徒劳，如此无力……",
+      "start": 1429.91,
+      "end": 1436.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Thank you so very much.\"",
+      "zh": "非常感谢你们。”",
+      "start": 1436.92,
+      "end": 1438.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Three years later, Queen Elizabeth II knighted him.",
+      "zh": "三年后，伊丽莎白二世女王授予他爵士爵位。",
+      "start": 1440.27,
+      "end": 1443.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He became Sir Charles Chaplin.",
+      "zh": "他成为查尔斯·卓别林爵士。",
+      "start": 1444.43,
+      "end": 1446.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And two years after that, on Christmas Day, 1977, at his lakeside home in Switzerland, he died at the age of 88.",
+      "zh": "两年后，1977年圣诞节，在瑞士湖畔家中，他88岁去世。",
+      "start": 1447.59,
+      "end": 1456.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, what should we make of Charlie Chaplin?",
+      "zh": "那么，我们应该如何看待查理·卓别林？",
+      "start": 1458.36,
+      "end": 1461.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Here was a man who created the most universal character in the history of cinema - a character who spoke no words yet was understood in every language.",
+      "zh": "这是一个创造了电影史上最普遍角色的人——一个不说一句话却被每种语言理解的角色。",
+      "start": 1462.58,
+      "end": 1473.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A character who represented the little guy, the underdog, the person trying to maintain their dignity in an undignified world.",
+      "zh": "一个代表小人物、弱者、在不体面的世界中试图保持尊严的人的角色。",
+      "start": 1473.8,
+      "end": 1482.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What might have seemed controversial at the time, speaking out against Adolf Hitler, was undoubtedly an admirable and correct thing to do.",
+      "zh": "当时可能看起来有争议的事情——公开反对阿道夫·希特勒——无疑是值得钦佩和正确的事情。",
+      "start": 1483.48,
+      "end": 1492.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And yet the man himself was deeply flawed.",
+      "zh": "然而这个人本身深有缺陷。",
+      "start": 1493.78,
+      "end": 1496.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His relationships with young women were, by today's standards and even by the standards of his own time, deeply inappropriate.",
+      "zh": "他与年轻女性的关系，按今天的标准甚至按他自己时代的标准，都深深不恰当。",
+      "start": 1498.08,
+      "end": 1505.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His political views, whether genuinely held or simply naively expressed, made him enemies in powerful places.",
+      "zh": "他的政治观点，无论是真诚持有还是只是天真表达，都使他在有权势的地方树敌。",
+      "start": 1506.73,
+      "end": 1514.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But perhaps that's what makes his story so fascinating.",
+      "zh": "但也许这正是他的故事如此引人入胜的原因。",
+      "start": 1516.07,
+      "end": 1519.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He wasn't a saint.",
+      "zh": "他不是圣人。",
+      "start": 1520.8,
+      "end": 1521.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was complicated, contradictory, and controversial.",
+      "zh": "他复杂、矛盾、充满争议。",
+      "start": 1522.24,
+      "end": 1526.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A man who brought joy to hundreds of millions on screen, while in his personal life he was clearly capable of causing a great amount of pain to people he should have loved.",
+      "zh": "一个在银幕上给数亿人带来欢乐的人，而在个人生活中，他显然能够给本应爱的人带来巨大痛苦。",
+      "start": 1527.59,
+      "end": 1539.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "From the workhouses of Victorian London to the stages of Hollywood.",
+      "zh": "从维多利亚时代伦敦的济贫院到好莱坞的舞台。",
+      "start": 1540.06,
+      "end": 1544.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "From beloved icon to exiled pariah and back to honoured legend.",
+      "zh": "从受爱戴的偶像到被流放的贱民，再回到受尊敬的传奇。",
+      "start": 1544.46,
+      "end": 1549.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A fitting ending, perhaps, for a man once described as “the greatest clown ever to have lived”.",
+      "zh": "对一个曾被描述为“有史以来最伟大小丑”的人来说，这也许是一个合适的结局。",
+      "start": 1550.13,
+      "end": 1557.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK, then, that is it for today's episode on Charlie Chaplin.",
+      "zh": "好了，今天关于查理·卓别林的这一集就到这里。",
+      "start": 1559.74,
+      "end": 1563.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I hope it's been an interesting one and that you've learnt something new.",
+      "zh": "我希望它很有趣，你学到了一些新东西。",
+      "start": 1563.46,
+      "end": 1566.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As always, I would love to know what you thought of this episode.",
+      "zh": "和往常一样，我很想知道你对这一集的看法。",
+      "start": 1567.33,
+      "end": 1570.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Did you know this about Charlie Chaplin’s life?",
+      "zh": "你知道查理·卓别林人生的这些事吗？",
+      "start": 1570.6,
+      "end": 1572.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Are his films popular in your country?",
+      "zh": "他的电影在你的国家受欢迎吗？",
+      "start": 1573.26,
+      "end": 1575.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And what other actors or actresses would you like to hear about next?",
+      "zh": "你接下来想听关于哪些其他演员的故事？",
+      "start": 1575.5,
+      "end": 1579.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I would love to know, so let’s get this discussion started.",
+      "zh": "我很想知道，所以让我们开始讨论。",
+      "start": 1579.7,
+      "end": 1582.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You can head right into our community forum, which is at community.",
+      "zh": "你可以前往我们的社区论坛，地址是 community.",
+      "start": 1582.91,
+      "end": 1585.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "leonardoenglish.",
+      "zh": "leonardoenglish.",
+      "start": 1585.45,
+      "end": 1587.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "com and get chatting away to other curious minds.",
+      "zh": "com，与其他好奇的心聊天。",
+      "start": 1587.75,
+      "end": 1590.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You've been listening to English Learning for Curious Minds by Leonardo English.",
+      "zh": "你一直在收听 Leonardo English 的《English Learning for Curious Minds》。",
+      "start": 1591.1,
+      "end": 1595.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, you stay safe, and I'll catch you in the next episode.",
+      "zh": "我是 Alastair Budge，保重，我们下一集见。",
+      "start": 1596.01,
+      "end": 1600.77
+    }
+  ],
+  "duration": 1630.32,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/25/69063c08-e07a-48c9-88af-81a0869143da.mp3"
+}

@@ -1,0 +1,1168 @@
+{
+  "id": "cm-634",
+  "pid": "ad5654f04b256f9d6767eacde07f76f2",
+  "title": "#634 | Nuclear Power's Unlikely Comeback",
+  "date": "2026-09-25",
+  "status": "ready",
+  "audioUrl": "https://p.podderapp.com/7325297561/dts.podtrac.com/redirect.mp3/media.transistor.fm/69802836/59b067d3.mp3",
+  "pageUrl": "https://www.leonardoenglish.com/podcasts/nuclear-comeback",
+  "vocab": [
+    {
+      "definition": "the amount of electricity a power station can produce",
+      "term": "capacity",
+      "zh": "发电容量"
+    },
+    {
+      "definition": "the part of a nuclear power station where nuclear reactions produce heat",
+      "term": "reactor",
+      "zh": "反应堆"
+    },
+    {
+      "definition": "closing down a power station or facility permanently and safely",
+      "term": "decommissioning",
+      "zh": "退役；关闭拆除"
+    },
+    {
+      "definition": "general agreement among a group of people",
+      "term": "consensus",
+      "zh": "共识"
+    },
+    {
+      "definition": "the minimum amount of electricity needed continuously",
+      "term": "baseload power",
+      "zh": "基荷电力"
+    },
+    {
+      "definition": "the network that supplies electricity across a country or region",
+      "term": "grid",
+      "zh": "电网"
+    },
+    {
+      "definition": "a serious accident in which the core of a nuclear reactor overheats and melts",
+      "term": "meltdown",
+      "zh": "堆芯熔毁"
+    },
+    {
+      "definition": "spending more money on a project than was planned",
+      "term": "cost overrun",
+      "zh": "成本超支"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alastair Budge",
+      "en": "Hello, hello, hello, and welcome to English Learning for Curious Minds, by Leonardo English, the show where you can listen to fascinating stories and learn weird and wonderful things about the world at the same time as improving your English.",
+      "zh": "你好，你好，你好，欢迎收听 Leonardo English 的《English Learning for Curious Minds》，在这里你可以一边听引人入胜的故事、了解世界上奇妙有趣的事，一边提高英语。",
+      "start": 44.93,
+      "end": 60.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, and today we are going to be talking about the unexpected return of nuclear power.",
+      "zh": "我是 Alastair Budge，今天我们要谈核电的意外回归。",
+      "start": 61.07,
+      "end": 68.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's a story about technology, energy, politics, and the question of how to power the future.",
+      "zh": "这是一个关于技术、能源、政治，以及如何为未来供电的问题的故事。",
+      "start": 68.72,
+      "end": 75.39
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK then, let's not waste a minute and get right into it.",
+      "zh": "好了，不要浪费一分钟，我们直接开始。",
+      "start": 115.14,
+      "end": 119.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Politicians don't tend to be particularly good at admitting they were wrong.",
+      "zh": "政客往往不擅长承认自己错了。",
+      "start": 120.71,
+      "end": 125.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When your career depends on voters believing that you are the best person to lead the country, saying that you should have done something differently is hard.",
+      "zh": "当你的职业生涯依赖选民相信你是领导国家的最佳人选时，说你本应以不同方式做事很难。",
+      "start": 126.61,
+      "end": 136.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's uncomfortable.",
+      "zh": "这令人不舒服。",
+      "start": 137.3,
+      "end": 138.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Sometimes, though, it happens.",
+      "zh": "但有时，它会发生。",
+      "start": 139.22,
+      "end": 141.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In January of this year, January of 2026, the German Chancellor, Friedrich Merz, stood in front of the Chamber of Industry and Commerce in Dessau and admitted, in no uncertain terms, that his country, Germany, had made a mistake.",
+      "zh": "今年1月，2026年1月，德国总理弗里德里希·默茨站在德绍工商会前，明确承认他的国家德国犯了错误。",
+      "start": 142.29,
+      "end": 161.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To quote him exactly, \"It was a serious strategic mistake to exit nuclear energy… we simply don’t have enough energy generation capacity.\"",
+      "zh": "准确引用他：“退出核能是严重的战略错误……我们根本没有足够的发电能力。”",
+      "start": 162.4,
+      "end": 172.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As you may know, Germany now has no active nuclear power plants.",
+      "zh": "你可能知道，德国现在没有活跃的核电站。",
+      "start": 174.51,
+      "end": 179.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the 1990s, around 30% of Germany's electricity came from nuclear sources.",
+      "zh": "20世纪90年代，德国约30%电力来自核能。",
+      "start": 180.51,
+      "end": 186.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Today, that number is zero.",
+      "zh": "今天，这个数字是零。",
+      "start": 187.6,
+      "end": 190.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And many countries, especially in Europe, have gone a similar route: initial excitement in the post-war period about this \"new\" and revolutionary technology, and then a turn towards protest and opposition.",
+      "zh": "许多国家，尤其是欧洲，走了类似路线：战后初期对这种“新”革命技术的兴奋，然后转向抗议和反对。",
+      "start": 191.21,
+      "end": 205.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In many ways, it was hardly surprising.",
+      "zh": "在许多方面，这并不令人惊讶。",
+      "start": 206.93,
+      "end": 209.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There were question marks over what to do with nuclear waste.",
+      "zh": "核废料如何处理有疑问。",
+      "start": 210.05,
+      "end": 213.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1986, there was Chernobyl.",
+      "zh": "1986年，有切尔诺贝利。",
+      "start": 214.24,
+      "end": 215.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And twenty-five years later, in 2011, came Fukushima.",
+      "zh": "25年后，2011年，来了福岛。",
+      "start": 215.08,
+      "end": 217.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nuclear power was for many people simply too dangerous.",
+      "zh": "对许多人来说，核电太危险了。",
+      "start": 222.96,
+      "end": 227.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A risk not worth taking.",
+      "zh": "不值得冒的风险。",
+      "start": 227.99,
+      "end": 230.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But then, in the past couple of years, something has changed.",
+      "zh": "但过去几年，有些事情改变了。",
+      "start": 231.17,
+      "end": 235.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "People have started talking about a new nuclear age, a nuclear renaissance, where nuclear energy is treated not as \"the answer\" to how we power the planet, but as \"part of the answer\".",
+      "zh": "人们开始谈论新核时代、核复兴，核能被当作不是如何为地球供电的“答案”，而是“答案的一部分”。",
+      "start": 236.43,
+      "end": 249.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in some cases, this has resulted in some spectacular U-turns.",
+      "zh": "在某些情况下，这导致了一些壮观的180度转弯。",
+      "start": 251.04,
+      "end": 256.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Belgium is one example.",
+      "zh": "比利时是一个例子。",
+      "start": 257.89,
+      "end": 259.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 2003, Belgium passed a law committing itself to shutting down every nuclear reactor in the country.",
+      "zh": "2003年，比利时通过法律，承诺关闭该国每个核反应堆。",
+      "start": 260.63,
+      "end": 269.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was broadly the same story as Germany: public fear after Chernobyl, a strong Green movement, and a political consensus that nuclear power belonged to the past.",
+      "zh": "这与德国大致相同故事：切尔诺贝利后公众恐惧、强大的绿党运动，以及核电属于过去的政治共识。",
+      "start": 269.96,
+      "end": 283.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By last year, Belgium was most of the way there.",
+      "zh": "到去年，比利时已大部分完成。",
+      "start": 284.15,
+      "end": 287.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Plants had been scheduled for closure.",
+      "zh": "电站已安排关闭。",
+      "start": 288.91,
+      "end": 290.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Engineers had already begun the paperwork for decommissioning, which is the long, careful process of shutting a reactor down for good and making it safe.",
+      "zh": "工程师已经开始退役文书工作，这是关闭反应堆并使其安全的漫长谨慎过程。",
+      "start": 290.77,
+      "end": 301.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then, in May 2025, the Belgian parliament did something people weren't expecting.",
+      "zh": "然后，2025年5月，比利时议会做了人们没预料到的事。",
+      "start": 302.32,
+      "end": 308.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It repealed the law completely, cancelling it as if it had never existed.",
+      "zh": "它完全废除了法律，取消它好像从未存在。",
+      "start": 309.4,
+      "end": 315.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the government didn't just decide to keep the remaining reactors running.",
+      "zh": "政府不只是决定保持剩余反应堆运行。",
+      "start": 316.27,
+      "end": 320.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It announced it wanted to extend the lifespans of the ones that had already been prepared for shutdown, and it started looking at building new ones.",
+      "zh": "它宣布想延长已准备关闭的反应堆寿命，并开始考虑建造新反应堆。",
+      "start": 321.46,
+      "end": 331.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, a full reversal: from \"we're shutting it all down\" to \"we're not doing that AND we're building new ones\".",
+      "zh": "换句话说，完全逆转：从“我们关闭一切”到“我们不那样做，而且我们建造新的”。",
+      "start": 332.11,
+      "end": 340.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Belgium wasn't even the most extreme example.",
+      "zh": "比利时甚至不是最极端例子。",
+      "start": 341.53,
+      "end": 344.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Italy banned nuclear power after Chernobyl, and confirmed that ban again after Fukushima, when 94% of voters rejected building new reactors.",
+      "zh": "意大利在切尔诺贝利后禁止核电，福岛后再次确认禁令，当时94%选民拒绝建造新反应堆。",
+      "start": 345.48,
+      "end": 356.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Its last two reactors had already closed, back in 1990.",
+      "zh": "它的最后两个反应堆早在1990年关闭。",
+      "start": 357.74,
+      "end": 361.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But in October of last year, October 2025, Italy's government approved a new bill to bring nuclear power back: small modular reactors, new-generation designs, and even fusion.",
+      "zh": "但去年10月，2025年10月，意大利政府批准新法案带回核电：小型模块化反应堆、新一代设计，甚至聚变。",
+      "start": 363.96,
+      "end": 378.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The whole shebang.",
+      "zh": "全套。",
+      "start": 378.66,
+      "end": 379.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And it's a similar change of mood in the US, in Japan, the world over.",
+      "zh": "美国、日本、世界各地情绪类似变化。",
+      "start": 381.76,
+      "end": 386.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Even in countries that haven't reversed course entirely, the tone has changed.",
+      "zh": "即使在没有完全逆转路线的国家，语气也改变了。",
+      "start": 388.03,
+      "end": 394.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In many countries, nuclear power has become a non-partisan issue: something those on the right and the left agree on, and even something that some Green parties have started to come round to as an important tool in the fight against climate change.",
+      "zh": "在许多国家，核电已成为跨党派问题：右翼和左翼同意的事情，甚至一些绿党开始接受它作为对抗气候变化重要工具。",
+      "start": 394.93,
+      "end": 412.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So what changed?",
+      "zh": "什么改变了？",
+      "start": 413.16,
+      "end": 414.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Well, first, there's the question of energy security.",
+      "zh": "首先，能源安全问题。",
+      "start": 415.6,
+      "end": 419.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "After the Russian invasion of Ukraine, it became clear that relying on cheap Russian gas hadn't been the smartest move.",
+      "zh": "俄罗斯入侵乌克兰后，明显依赖廉价俄罗斯天然气不是最明智举动。",
+      "start": 420.77,
+      "end": 428.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Or in fact relying on anyone else for that matter.",
+      "zh": "事实上依赖任何其他人也是如此。",
+      "start": 429.31,
+      "end": 432.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To maintain acceptable prices and reliable supply, countries started to admit that being able to produce your own energy was extremely important.",
+      "zh": "为保持可接受价格和可靠供应，国家开始承认能够生产自己的能源极其重要。",
+      "start": 432.85,
+      "end": 443.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Second, there's the climate question.",
+      "zh": "第二，气候问题。",
+      "start": 444.72,
+      "end": 446.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For a long time, the assumption was that renewables like wind and solar could be enough.",
+      "zh": "很长一段时间，假设是风能和太阳能等可再生能源足够。",
+      "start": 447.7,
+      "end": 453.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Enough wind turbines and solar panels could deliver all the energy a country needed.",
+      "zh": "足够风力涡轮机和太阳能板能提供国家需要的所有能源。",
+      "start": 454.45,
+      "end": 459.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's a nice idea, but for most countries, it doesn't quite work.",
+      "zh": "这是美好想法，但对大多数国家，它不太奏效。",
+      "start": 460.83,
+      "end": 465.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Wind and solar are cheap, and they are quick and easy to build, relative to nuclear at least.",
+      "zh": "风能和太阳能便宜，建造快速容易，至少相对于核能。",
+      "start": 466.03,
+      "end": 471.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the sun doesn't always shine, and the wind doesn't always blow.",
+      "zh": "但太阳不总是照耀，风不总是吹。",
+      "start": 472.32,
+      "end": 476.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Solar might be able to power the entire grid in the middle of the day, but not at night or on a dark winter's day.",
+      "zh": "太阳能可能在中午为整个电网供电，但夜晚或黑暗冬日不行。",
+      "start": 477.5,
+      "end": 485.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And while batteries are getting cheaper every year, storing enough electricity to keep a country running for days at a time is still a long way off.",
+      "zh": "虽然电池每年更便宜，储存足够电力让国家运行数天仍遥远。",
+      "start": 486.27,
+      "end": 496.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nuclear power, on the other hand, doesn't care whether the sun is shining or the wind is blowing.",
+      "zh": "另一方面，核电不在乎太阳是否照耀或风是否吹。",
+      "start": 498.2,
+      "end": 504.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Grid engineers call this baseload power: a steady, reliable supply that is always there, whatever the weather.",
+      "zh": "电网工程师称之为基荷电力：稳定可靠供应，总是存在，无论天气。",
+      "start": 505.39,
+      "end": 513.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And increasingly, governments have concluded that nuclear and renewables need to work together, with nuclear providing the steady backbone that a renewable -heavy grid needs to actually function.",
+      "zh": "越来越多，政府得出结论核能和可再生能源需要共同工作，核能提供可再生能源为主电网实际运作需要的稳定骨干。",
+      "start": 514.76,
+      "end": 528.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And after it's up and running, nuclear power produces almost no carbon emissions.",
+      "zh": "运行后，核电几乎不产生碳排放。",
+      "start": 529.63,
+      "end": 535.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, not all Green parties agree with nuclear yet, but it's starting to change.",
+      "zh": "不是所有绿党都同意核能，但它开始改变。",
+      "start": 536.61,
+      "end": 542.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In Finland, the Green party voted back in 2022 to formally support nuclear power as part of its climate strategy, and the tone has started to change in several other countries too.",
+      "zh": "芬兰绿党2022年投票正式支持核能作为气候战略一部分，其他几个国家语气也开始改变。",
+      "start": 543.59,
+      "end": 557.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So you have the energy security question and the environmental one, but there's another factor: demand for electricity is booming, and this is largely coming from the technology sitting in your pocket.",
+      "zh": "你有能源安全问题和环境问题，但还有另一个因素：电力需求繁荣，这 主要 来自你口袋里的技术。",
+      "start": 558.35,
+      "end": 572.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Data centres in the United States now use more than 4% of the country's entire electricity supply.",
+      "zh": "美国数据中心现在使用该国整个电力供应超过4%。",
+      "start": 573.48,
+      "end": 580.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A data centre is a huge building full of computer servers, the machines that store and process information for the internet.",
+      "zh": "数据中心是满是计算机服务器的巨大建筑，存储和处理互联网信息的机器。",
+      "start": 581.13,
+      "end": 590.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They've been around for decades, and despite what the fear mongering might have you believe, most of what they do has nothing to do with artificial intelligence.",
+      "zh": "它们存在几十年，尽管恐惧宣传可能让你相信，它们做的大部分与人工智能无关。",
+      "start": 590.66,
+      "end": 600.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They're where your Netflix movies are stored, your Spotify playlists are saved, and where the tens of billions of hours of YouTube videos are held.",
+      "zh": "它们是你的 Netflix 电影存储、Spotify 播放列表保存、数百亿小时 YouTube 视频保存的地方。",
+      "start": 601.29,
+      "end": 610.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And yes, this episode and my voice today are brought to you courtesy of your local data centre.",
+      "zh": "是的，这一集和我今天声音 由 你当地数据中心。",
+      "start": 611.04,
+      "end": 617.34
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They are what companies talk about when they say \"the cloud\".",
+      "zh": "它们是公司说“云”时谈论的。",
+      "start": 618.8,
+      "end": 622.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's not a cloud, it's a huge warehouse in Arizona or somewhere like that.",
+      "zh": "它不是云，它是亚利桑那州或类似地方的巨大仓库。",
+      "start": 622.64,
+      "end": 627.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And for most of the last twenty years, these buildings have been growing steadily but predictably.",
+      "zh": "过去二十年大部分，这些建筑稳步但可预测增长。",
+      "start": 628.69,
+      "end": 635.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then came generative AI which, as I'm sure you know, or might remember from episode 585, has much more intensive energy requirements.",
+      "zh": "然后来了生成式人工智能，如我确信你知道，或可能记得第585集，它有 密集得多 能源需求。",
+      "start": 636.52,
+      "end": 647.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And with billions of people using AI, well, you get a level of electricity demand that didn't really exist five years ago.",
+      "zh": "数十亿人使用人工智能，你得到五年前不存在的电力需求水平。",
+      "start": 648.47,
+      "end": 656.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To put it in real terms, Goldman Sachs now projects that electricity demand from data centres will grow by 160% by 2030, driven largely by AI.",
+      "zh": "用真实术语，高盛现在预测数据中心电力需求到2030年增长160%， 主要 由人工智能驱动。",
+      "start": 657.53,
+      "end": 666.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It means that within a few years, the amount of power these buildings need could be more than double what it is today, on top of everything else the grid has to supply.",
+      "zh": "这意味着几年内，这些建筑需要的电力可能超过今天两倍，在电网必须供应的其他一切之上。",
+      "start": 671.53,
+      "end": 683.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "These data centres need reliable, 24/7 energy.",
+      "zh": "这些数据中心需要可靠、全天候能源。",
+      "start": 684.2,
+      "end": 687.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Technology companies have actually been some of the world's biggest buyers of wind and solar power for years, but renewables alone cannot promise power at every hour of every day.",
+      "zh": "科技公司实际上多年来是世界最大风能和太阳能买家之一，但仅可再生能源不能承诺每天每小时电力。",
+      "start": 689.32,
+      "end": 700.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And, one more thing.",
+      "zh": "还有一件事。",
+      "start": 702.48,
+      "end": 703.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Even once a data centre is built and ready to be turned on, you don't just plug it into the grid.",
+      "zh": "即使数据中心建成准备开启，你不只是把它插入电网。",
+      "start": 704.42,
+      "end": 710.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There are long waiting lists to ensure that a new customer won't overload the local network, and in some parts of the United States, these waiting lists stretch to eight years, which is eight years too long if you're a technology company racing to build the next generation of AI.",
+      "zh": "有长等待名单确保新客户不会 使过载 当地网络，在美国一些地区，这些等待名单 延伸 到八年，如果你是竞相建造下一代人工智能的科技公司，八年太长。",
+      "start": 711.39,
+      "end": 729.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So the world's biggest technology companies did something unexpected, or I guess rather obvious when you understand that electricity is their biggest constraint.",
+      "zh": "所以世界最大科技公司做了 出乎意料的事，或者我猜当你理解电力是他们最大约束时 相当明显。",
+      "start": 731.23,
+      "end": 741.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They decided to become energy companies themselves.",
+      "zh": "他们决定自己成为能源公司。",
+      "start": 742.42,
+      "end": 745.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And here, enter stage right, nuclear power.",
+      "zh": "在这里，核电从舞台右侧进入。",
+      "start": 746.83,
+      "end": 750.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Microsoft, for example, signed a deal back in 2024 to bring one of the two reactors at Three Mile Island, in Pennsylvania, back to life.",
+      "zh": "例如，微软2024年签署协议使宾夕法尼亚州三里岛两个反应堆之一复活。",
+      "start": 751.32,
+      "end": 761.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As you may remember, Three Mile Island was the site of a famous partial meltdown back in 1979, but that happened in the other reactor.",
+      "zh": "你可能记得，三里岛是1979年著名部分熔毁地点，但那发生在另一个反应堆。",
+      "start": 762.47,
+      "end": 772.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This one ran safely for decades, and only closed in 2019, for ordinary financial reasons.",
+      "zh": "这个安全运行几十年，仅2019年因普通财务原因关闭。",
+      "start": 773.49,
+      "end": 780.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The plant's owner, an energy company called Constellation, is spending $1.6 billion to refurbish it,",
+      "zh": "电站所有者，一家叫 Constellation 能源公司，正在花费16亿美元 翻新 它，",
+      "start": 781.69,
+      "end": 790.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "and Microsoft has agreed to buy 100% of the electricity the plant produces for the next twenty years.",
+      "zh": "微软同意购买电站未来二十年生产100%电力。",
+      "start": 790.34,
+      "end": 797.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, it effectively gets its own nuclear reactor, and all of the energy it produces is earmarked for data centres.",
+      "zh": "换句话说，它 实际上 得到自己的核反应堆，它生产所有能源 指定用于 数据中心。",
+      "start": 799.54,
+      "end": 807.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And it's a similar thing with Meta, Amazon, Google, all the big tech companies.",
+      "zh": "Meta、亚马逊、谷歌，所有大科技公司类似。",
+      "start": 809.04,
+      "end": 814.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some are restarting old plants, others are buying capacity from existing plants, others are investing in companies building small modular reactors, which are, as the name suggests, smaller reactors that are built off-site and then assembled, a bit like IKEA furniture, but with, I trust, slightly more helpful instructions.",
+      "zh": "一些重启旧电站，其他购买现有电站容量，其他投资建造小型模块化反应堆公司，如名字所示，较小反应堆 异地 建造然后 组装，有点像宜家家具，但我相信说明 略有帮助。",
+      "start": 815.03,
+      "end": 836.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Add it all together, and the nuclear capacity now committed to data centres by these companies is up to 13 gigawatts, and that is just in the United States.",
+      "zh": "加在一起，这些公司现在承诺数据中心核容量高达13吉瓦，那只是美国。",
+      "start": 837.13,
+      "end": 847.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To put it in context, this is more electricity than the entire Netherlands uses in a year.",
+      "zh": "提供背景，这比整个荷兰一年使用电力多。",
+      "start": 848.81,
+      "end": 854.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm not sure if that sounds like a lot or not.",
+      "zh": "我不确定那听起来多还是不多。",
+      "start": 855.93,
+      "end": 858.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's a lot when you think that it's like the electricity used by 18 million people, but if you think that this is powering products used by a large proportion of the world's population, perhaps it seems more reasonable.",
+      "zh": "当你想到它像1800万人使用电力时很多，但如果你想到这为世界人口 很大比例 使用产品供电，也许似乎更合理。",
+      "start": 859.38,
+      "end": 871.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In any case, never before has so much private money been committed to nuclear energy, and we are only six years into the decade.",
+      "zh": "无论如何，从未有如此多私人资金承诺核能，我们才进入十年六年。",
+      "start": 873.1,
+      "end": 882.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For decades, nuclear power depended almost entirely on governments: government funding, government regulation, government risk-taking, because private investors found it too expensive and too slow.",
+      "zh": "几十年来，核电几乎完全依赖政府：政府资金、政府监管、政府冒险，因为私人投资者发现它太贵太慢。",
+      "start": 883.66,
+      "end": 897.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now it's Microsoft, Meta, Amazon, and Google that are bankrolling reactors, providing the money that governments once did.",
+      "zh": "现在是微软、Meta、亚马逊和谷歌 资助 反应堆，提供政府曾经提供的钱。",
+      "start": 898.38,
+      "end": 905.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "These are companies whose main business has nothing to do with electricity.",
+      "zh": "这些公司主营业务与电力无关。",
+      "start": 906.73,
+      "end": 911.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the alternative is running out of power to sell their own products.",
+      "zh": "但替代是耗尽电力销售自己产品。",
+      "start": 911.62,
+      "end": 916.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Of course, not everyone is comfortable with that shift.",
+      "zh": "当然，不是每个人都 安心 这种转变。",
+      "start": 917.26,
+      "end": 920.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Critics point out that decisions made about something as safety-critical as nuclear power are increasingly being made by companies whose main interest is keeping their data centres running, not public accountability.",
+      "zh": "批评者指出，关于核电这样 安全关键 事情决定越来越多由主要兴趣保持数据中心运行、不是公共问责公司做出。",
+      "start": 921.32,
+      "end": 934.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, there are a few more things to talk about.",
+      "zh": "还有几件事要谈。",
+      "start": 935.74,
+      "end": 938.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Firstly, the financing of nuclear plants.",
+      "zh": "首先，核电站融资。",
+      "start": 939.38,
+      "end": 942.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One of the big criticisms of nuclear power, historically at least, is that it is expensive.",
+      "zh": "历史上核电大批评之一是它昂贵。",
+      "start": 943.32,
+      "end": 949.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Sure, once you get a plant up and running, it's cheap to run, but the build of it is incredibly expensive, and costs almost always overrun, or perhaps spiral out of control would be a better way of putting it.",
+      "zh": "当然，一旦电站运行，它运行便宜，但建造 极其 昂贵，成本几乎总是 超支，或也许 失控飙升 是更好说法。",
+      "start": 949.75,
+      "end": 964.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "That is still true, but there are a few things worth mentioning.",
+      "zh": "那仍真实，但有几件事值得提及。",
+      "start": 965.09,
+      "end": 969.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A large cost of building a full-scale nuclear plant is the cost of financing it, the cost of capital.",
+      "zh": "建造 全规模 核电站大成本是融资成本，资本成本。",
+      "start": 970.5,
+      "end": 978.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If banks and investors provide you with €1 billion in financing at a 10% interest rate, let's say, that's €100 million in interest payments every year.",
+      "zh": "如果银行和投资者以10%利率提供10亿欧元融资，比如，那是每年1亿欧元利息支付。",
+      "start": 979.78,
+      "end": 992.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Let's say, for the sake of example, a nuclear power plant takes 10 years to build, you will pay €1 billion in interest payments on a €1 billion loan.",
+      "zh": "比如，核电站需要10年建造，你将在10亿欧元贷款上支付10亿欧元利息。",
+      "start": 993.6,
+      "end": 1004.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the numbers are often much worse than that.",
+      "zh": "数字往往 糟糕得多。",
+      "start": 1005.45,
+      "end": 1008.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 2016, the UK approved a nuclear power station called Hinkley Point C, in the south-west of England.",
+      "zh": "2016年，英国批准英格兰西南部叫欣克利角C核电站。",
+      "start": 1009.77,
+      "end": 1018.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, plans had actually started for this plant as early as 1981, but that's another issue.",
+      "zh": "这个电站计划实际上早在1981年开始，但那是另一个问题。",
+      "start": 1018.99,
+      "end": 1025.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Anyway, its initial projected cost was £18 billion, and it was expected to come online in 2025.",
+      "zh": "无论如何，它最初 预计 成本180亿英镑，预计2025年上线。",
+      "start": 1026.43,
+      "end": 1035.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As of today, mid-2026, its projected cost is £48 billion in inflation-adjusted terms, and it's not scheduled to come online before 2030.",
+      "zh": "截至今天，2026年中期， 预计 成本按通胀调整480亿英镑，不安排2030年前上线。",
+      "start": 1037.28,
+      "end": 1049.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There are a few things to talk about here then.",
+      "zh": "这里有几件事要谈。",
+      "start": 1052.13,
+      "end": 1054.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The first is that big technology companies are still investing in nuclear energy despite these frequent cost overruns, which gives you some idea of just how desperate they are for power.",
+      "zh": "第一是大科技公司尽管这些 频繁 成本 超支s 仍投资核能，这让你了解他们对电力 迫切 程度。",
+      "start": 1054.93,
+      "end": 1066.84
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the second is that governments are now stepping in to help the financing of new nuclear power stations, guaranteeing the price for a set period, or offering a more manageable interest rate.",
+      "zh": "第二是政府现在 介入 帮助新核电站融资，保证 价格 设定期间，或提供更 可承受 利率。",
+      "start": 1067.98,
+      "end": 1080.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And small modular reactors, which I mentioned a few minutes ago, are another way to fight the issues that have plagued the construction of these large nuclear power plants.",
+      "zh": "我几分钟前提到的 小型模块化反应堆是另一个对抗 困扰 大型核电站建造问题方式。",
+      "start": 1082.22,
+      "end": 1093.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The fact that they are smaller means they are cheaper to build, faster to put up, and easier to place close to where the electricity is actually needed, like right next to a data centre.",
+      "zh": "它们较小意味着建造更便宜、更快 建成、更容易放置靠近电力实际需要地方，如数据中心旁边。",
+      "start": 1093.96,
+      "end": 1105.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At least, that's the idea.",
+      "zh": "至少，那是想法。",
+      "start": 1105.94,
+      "end": 1107.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This is still new technology, largely a technology of blueprints and prototypes rather than working power stations.",
+      "zh": "这仍是新技术，主要 蓝图和原型技术而不是工作电站。",
+      "start": 1108.34,
+      "end": 1116.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But 2026 has been the year SMRs, the small modular reactors, they started to look real.",
+      "zh": "但2026年是小型模块化反应堆开始看起来真实一年。",
+      "start": 1117.05,
+      "end": 1124.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There's an SMR in China which is scheduled to start commercial operation in the next 12 months, and others being built in Canada and America.",
+      "zh": "中国有一个小型模块化反应堆安排未来12个月开始商业运行，其他在加拿大和美国建造。",
+      "start": 1125.82,
+      "end": 1135.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Still, we've heard this kind of story before.",
+      "zh": "尽管如此，我们以前听过这种故事。",
+      "start": 1136.62,
+      "end": 1139.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nuclear power has a long history of projects that were promised on time and on budget, and then arrived years late and billions over.",
+      "zh": "核电有长历史项目承诺 按时按预算，然后 迟到多年、超支数十亿 到达。",
+      "start": 1139.91,
+      "end": 1148.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Sceptics point out that SMRs are, so far, mostly a story told in press releases and government funding announcements, not in electricity actually flowing onto the grid.",
+      "zh": "怀疑者指出，小型模块化反应堆迄今 大多 新闻稿和政府资金公告讲述故事，不是电力实际 流入 电网。",
+      "start": 1149.87,
+      "end": 1160.39
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And there's also the question that has haunted nuclear power for seventy years: nuclear waste.",
+      "zh": "还有困扰核电七十年问题：核废料。",
+      "start": 1161.69,
+      "end": 1168.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Anyone who grew up watching The Simpsons probably remembers Homer walking into his job at a nuclear power plant, and there being big drums of fluorescent green slime that gives fish three eyes.",
+      "zh": "任何看《辛普森一家》长大的人可能记得霍默走进核电站工作，有大桶 荧光绿黏液 使鱼有三只眼。",
+      "start": 1169.86,
+      "end": 1183.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Of course, spent nuclear fuel is dangerous, and it remains radioactive for thousands of years.",
+      "zh": "当然，乏 核燃料危险，它保持放射性数千年。",
+      "start": 1184.34,
+      "end": 1191.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But there has been significant investment and progress in solving this issue.",
+      "zh": "但解决这个问题有 重大 投资和进展。",
+      "start": 1191.77,
+      "end": 1197.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Recently, Finland has shown that the problem can be solved.",
+      "zh": "最近，芬兰显示问题可以解决。",
+      "start": 1198.74,
+      "end": 1203.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is in the final stages of opening a nuclear storage site deep underground that will be able to safely store nuclear waste for 100,000 years.",
+      "zh": "它处于开启地下深处核存储地点 最后阶段，将能够安全存储核废料100,000年。",
+      "start": 1204.07,
+      "end": 1213.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And there is also the promise, or at least the allure, of nuclear fusion, the other kind of nuclear power, the one that works by fusing atoms together rather than splitting them apart.",
+      "zh": "还有核聚变 前景，或至少 诱惑，另一种核电，通过 融合 原子而不是 分裂 它们工作。",
+      "start": 1216.02,
+      "end": 1227.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Fusion has been \"twenty years away\" for about seventy years, and 2026 hasn't quite broken that pattern.",
+      "zh": "聚变约七十年一直“二十年后”，2026年没有 完全 打破 模式。",
+      "start": 1229.05,
+      "end": 1237.48
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But something has changed here too.",
+      "zh": "但这里有些事情也改变了。",
+      "start": 1238.06,
+      "end": 1240.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "More than fourteen billion dollars in investment has gone into fusion companies, and almost a third of that arrived in the past year alone.",
+      "zh": "超过140亿美元投资进入聚变公司，几乎三分之一仅过去一年到达。",
+      "start": 1241.56,
+      "end": 1251.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Microsoft has signed a deal to buy fusion electricity from a company called Helion by 2028.",
+      "zh": "微软签署协议到2028年从叫 Helion 公司购买聚变电力。",
+      "start": 1252.14,
+      "end": 1258.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And regulators in the US have started treating fusion as a properly separate category from traditional nuclear power, with lighter rules, because a fusion reactor can't melt down the way a fission reactor can.",
+      "zh": "美国监管机构开始把聚变当作与传统核电 完全独立 类别，更宽松 规则，因为聚变反应堆不能像裂变反应堆那样熔毁。",
+      "start": 1259.56,
+      "end": 1273.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If nuclear fusion can work, and clearly there is a lot of smart money betting that it can, the economics of nuclear power change significantly.",
+      "zh": "如果核聚变能工作，显然很多 聪明资金押注 它能，核电经济 重大ly 改变。",
+      "start": 1275.03,
+      "end": 1285.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In a traditional nuclear power station, the fuel keeps producing heat even after the reactor has been switched off, and it has to be kept cool at all times.",
+      "zh": "传统核电站，燃料即使反应堆关闭后继续产生热量，必须始终保持 冷却。",
+      "start": 1286.34,
+      "end": 1297.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At Fukushima, the reactors had already shut themselves down, but the cooling failed, and the fuel melted.",
+      "zh": "福岛，反应堆已经关闭自己，但冷却失败，燃料熔化。",
+      "start": 1298.19,
+      "end": 1305.32
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This is why fission plants need so many layers of safety systems, and those layers are a big part of what makes them so expensive to build.",
+      "zh": "这就是为什么裂变电站需要 许多层 安全系统，那些 层 是使它们建造如此昂贵大 部分。",
+      "start": 1305.94,
+      "end": 1315.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A fusion reaction has the opposite problem: it is incredibly difficult to keep going.",
+      "zh": "聚变反应有 相反 问题：极其 困难 保持 持续。",
+      "start": 1316.4,
+      "end": 1322.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It only happens under extreme conditions, and there is only ever a tiny amount of fuel in the machine.",
+      "zh": "它只在 极端 条件发生，机器中 曾经 只有 微量 燃料。",
+      "start": 1322.78,
+      "end": 1330.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If anything goes wrong, the conditions collapse and the reaction simply stops.",
+      "zh": "如果任何事情出错，条件 崩溃，反应 就 停止。",
+      "start": 1331.17,
+      "end": 1336.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There is nothing that can melt down.",
+      "zh": "没有可以熔毁的东西。",
+      "start": 1336.89,
+      "end": 1338.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "That's a large part of why people are so excited about fusion: in theory, it offers something close to nuclear power's upside, of abundant, low-carbon electricity, without its biggest danger.",
+      "zh": "那是人们对聚变如此 兴奋 大 部分：理论上，它提供接近核电 好处，丰富、低碳 电力，没有最大危险。",
+      "start": 1339.66,
+      "end": 1353.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, to wrap things up, even a couple of years ago, nuclear power was a story about a fight between the past and the future: old reactors closing in Europe while new ones opened in Asia.",
+      "zh": "总结，即使几年前，核电是关于过去与未来斗争故事：欧洲旧反应堆关闭而亚洲新反应堆开启。",
+      "start": 1354.83,
+      "end": 1367.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Today, it's a story about the environment and about energy sovereignty, not just for governments but for big tech too.",
+      "zh": "今天，它是关于环境和能源主权故事，不仅政府还有大科技。",
+      "start": 1368.35,
+      "end": 1376.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The promise is alluring: cheap, clean, abundant electricity for everyone.",
+      "zh": "前景诱人：廉价、清洁、丰富 电力给所有人。",
+      "start": 1376.97,
+      "end": 1382.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Whether that can really be delivered, well, that is the trillion-dollar question.",
+      "zh": "是否真的能 实现，那是 万亿美元 问题。",
+      "start": 1383.12,
+      "end": 1387.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK, then, that is it for today's episode on the unexpected return of nuclear power.",
+      "zh": "好了，今天关于核电意外回归剧集就到这里。",
+      "start": 1389.97,
+      "end": 1394.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I hope it's been an interesting one and that you've learnt something new.",
+      "zh": "我希望它有趣，你学到了新东西。",
+      "start": 1395.27,
+      "end": 1398.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As always, I would love to know what you thought of this episode.",
+      "zh": "和往常一样，我很想知道你对这集看法。",
+      "start": 1399.06,
+      "end": 1402.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Let me know in the comments below, if you're listening to this somewhere where you can comment, and for the members among you, you can head right into our community forum, which is at community.",
+      "zh": "在下面评论告诉我，如果你 某个地方 可以评论听这个，对于会员，你们可以前往社区论坛，community.",
+      "start": 1402.56,
+      "end": 1411.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "leonardoenglish.",
+      "zh": "leonardoenglish.",
+      "start": 1411.23,
+      "end": 1413.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "com and get chatting away to other curious minds.",
+      "zh": "com，与其他好奇心聊天。",
+      "start": 1413.68,
+      "end": 1416.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You've been listening to English Learning for Curious Minds by Leonardo English.",
+      "zh": "你一直在收听 Leonardo English《English Learning for Curious Minds》。",
+      "start": 1433.33,
+      "end": 1437.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, you stay safe, and I'll catch you in the next episode.",
+      "zh": "我是 Alastair Budge，保重，下一集见。",
+      "start": 1438.28,
+      "end": 1443.46
+    }
+  ],
+  "duration": 1443.46,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/09/26/9a70c03f-0399-487f-8e3b-3976f41caaec.mp3"
+}

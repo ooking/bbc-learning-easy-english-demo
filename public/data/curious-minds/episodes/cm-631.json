@@ -1,0 +1,1469 @@
+{
+  "id": "cm-631",
+  "pid": "bff2fd0e1158d0eb329b5a30171ced62",
+  "title": "#631 | The Dark Side of Psychology | The Milgram Experiment",
+  "date": "2026-09-11",
+  "status": "ready",
+  "audioUrl": "https://p.podderapp.com/7325297561/dts.podtrac.com/redirect.mp3/media.transistor.fm/de4c4e9c/e701e339.mp3",
+  "pageUrl": "https://www.leonardoenglish.com/podcasts/milgram-experiment",
+  "vocab": [
+    {
+      "definition": "doing what someone in authority tells you to do",
+      "term": "obedience",
+      "zh": "服从"
+    },
+    {
+      "definition": "agreeing to do what someone asks or orders",
+      "term": "compliance",
+      "zh": "顺从；遵从"
+    },
+    {
+      "definition": "the quality of being ordinary and uninteresting",
+      "term": "banality",
+      "zh": "平庸；平凡"
+    },
+    {
+      "definition": "to give or apply something, such as a drug, shock or test",
+      "term": "administer",
+      "zh": "施加；给予"
+    },
+    {
+      "definition": "a conductor through which electricity enters or leaves something",
+      "term": "electrode",
+      "zh": "电极"
+    },
+    {
+      "definition": "extreme physical or mental pain",
+      "term": "agony",
+      "zh": "极度痛苦"
+    },
+    {
+      "definition": "disagreement with an official opinion or decision",
+      "term": "dissent",
+      "zh": "异议；不同意"
+    },
+    {
+      "definition": "repeating an experiment to check whether the results are the same",
+      "term": "replication",
+      "zh": "复制实验；重复验证"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alastair Budge",
+      "en": "Hello, hello, hello, and welcome to English Learning for Curious Minds, by Leonardo English, the show where you can listen to fascinating stories and learn weird and wonderful things about the world at the same time as improving your English.",
+      "zh": "你好，你好，你好，欢迎收听 Leonardo English 的《English Learning for Curious Minds》，在这里你可以一边听引人入胜的故事、了解世界上奇妙有趣的事，一边提高英语。",
+      "start": 5.45,
+      "end": 21.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, and today it's the start of another three-part mini-series, this time on The Dark Side of Psychology, where we'll look at three of the most famous and uncomfortable experiments in the history of the science of the mind.",
+      "zh": "我是 Alastair Budge，今天我们开启另一个三集迷你系列，讲心理学的阴暗面，我们将看心灵科学史上三个最著名、最令人不安的实验。",
+      "start": 22.29,
+      "end": 40.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In today's episode, we'll look at the Milgram experiment, which sought to find out what ordinary people do when an authority figure tells them to do something terrible.",
+      "zh": "在今天这一集，我们将看米尔格拉姆实验，它试图找出普通人在权威人物告诉他们做可怕事情时做什么。",
+      "start": 41.48,
+      "end": 52.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In part two, we'll turn to the work of Harry Harlow, the American psychologist whose disturbing experiments with baby monkeys changed our understanding of love.",
+      "zh": "在第二部分，我们将转向哈里·哈洛的工作，这位美国心理学家令人不安的婴儿猴子实验改变了我们对爱的理解。",
+      "start": 53.49,
+      "end": 65.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in part three, we'll travel to the psychiatric hospitals of 1970s America, where eight perfectly sane volunteers checked themselves in to see what would happen.",
+      "zh": "在第三部分，我们将前往20世纪70年代美国的精神病院，八名完全神智正常的志愿者入院看看会发生什么。",
+      "start": 65.94,
+      "end": 78.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK then, let's not waste a minute and get right into it.",
+      "zh": "好了，不要浪费一分钟，我们直接开始。",
+      "start": 115.26,
+      "end": 119.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The year is 1961.",
+      "zh": "年份是1961年。",
+      "start": 120.72,
+      "end": 122.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is April, and in Jerusalem, a trial has just begun.",
+      "zh": "4月，在耶路撒冷，一场审判刚刚开始。",
+      "start": 122.73,
+      "end": 129.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The man on the stand is Adolf Eichmann.",
+      "zh": "被告席上的人是阿道夫·艾希曼。",
+      "start": 130.49,
+      "end": 133.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Eichmann had been one of the central architects of the Holocaust, the Nazi programme to murder every Jewish person in Europe.",
+      "zh": "艾希曼曾是大屠杀的核心建筑师之一，纳粹谋杀欧洲每个犹太人的计划。",
+      "start": 135.03,
+      "end": 145.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In his role as a senior officer of the SS, he had organised the logistics of mass murder.",
+      "zh": "作为党卫军高级军官，他组织了大规模谋杀的后勤。",
+      "start": 146.63,
+      "end": 155.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He drew up the timetables for the trains that carried millions of people to the death camps.",
+      "zh": "他制定了把数百万人运往死亡营的火车时间表。",
+      "start": 156.47,
+      "end": 162.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He coordinated the paperwork between police forces and administrative departments across a dozen occupied countries.",
+      "zh": "他协调十几个被占领国家警察部队和行政部门之间的文书工作。",
+      "start": 163.18,
+      "end": 170.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He may never have personally killed anyone, but he was very far from innocent.",
+      "zh": "他可能从未亲自杀过任何人，但他远非无辜。",
+      "start": 171.93,
+      "end": 179.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If the Holocaust was an industrial process, Eichmann was one of its principal engineers.",
+      "zh": "如果大屠杀是工业过程，艾希曼是其主要工程师之一。",
+      "start": 180.41,
+      "end": 188.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had escaped to Argentina after the war and had been living under a false name.",
+      "zh": "战后他逃到阿根廷，一直用假名生活。",
+      "start": 189.1,
+      "end": 195.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Israeli secret service, Mossad, tracked him down in 1960 and brought him to Israel to stand trial.",
+      "zh": "以色列秘密机构摩萨德1960年追踪到他，把他带到以色列受审。",
+      "start": 196.43,
+      "end": 202.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The trial was broadcast on television and followed around the world.",
+      "zh": "审判在电视上播出，全世界关注。",
+      "start": 206.57,
+      "end": 211.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For the first time, people saw Adolf Eichmann.",
+      "zh": "人们第一次看到阿道夫·艾希曼。",
+      "start": 213.04,
+      "end": 216.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And many were surprised.",
+      "zh": "许多人惊讶。",
+      "start": 218.25,
+      "end": 220.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Given what he had done, many people had expected to see a monster, someone who clearly looked evil, threatening and menacing.",
+      "zh": "鉴于他所做的，许多人预期看到怪物，明显看起来邪恶、威胁、令人恐惧的人。",
+      "start": 221.64,
+      "end": 232.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Instead, what they saw was a thin, bespectacled, rather ordinary-looking man.",
+      "zh": "相反，他们看到的是瘦、戴眼镜、相当普通 的男人。",
+      "start": 234.35,
+      "end": 242.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A man who wouldn't have looked out of place teaching at a school, knocking on your door to sell you life insurance, or working in a bookshop.",
+      "zh": "一个在学校教书、敲门卖人寿保险或在书店工作都不会显得格格不入的男人。",
+      "start": 242.74,
+      "end": 251.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, a perfectly normal looking man.",
+      "zh": "换句话说，完全正常 的男人。",
+      "start": 252.58,
+      "end": 256.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "During the trial, as he sat in a glass box, he kept saying the same thing: he'd just been following orders.",
+      "zh": "审判期间，当他坐在玻璃箱里，他不断说同一件事：他只是服从命令。",
+      "start": 258.06,
+      "end": 266.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He presented himself not as an ideologue or fanatic, but as a functionary: a man who had followed orders inside a vast bureaucracy.",
+      "zh": "他把自己呈现为不是意识形态者或狂热者，而是职能人员：在庞大官僚机构内服从命令的人。",
+      "start": 267.54,
+      "end": 279.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He held no personal animosity towards Jewish people, he said.",
+      "zh": "他说，他对犹太人没有个人敌意。",
+      "start": 280.21,
+      "end": 285.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had done what he was told, within a system, and that was what the system required.",
+      "zh": "他做了被告知的事情，在系统内，那是系统要求的。",
+      "start": 285.96,
+      "end": 292.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, you might believe him, you might not.",
+      "zh": "你可能相信他，你可能不。",
+      "start": 293.2,
+      "end": 295.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The court did not, and he was sentenced to death.",
+      "zh": "法庭不相信，他被判死刑。",
+      "start": 296.57,
+      "end": 299.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One person watching closely was a German-American political philosopher named Hannah Arendt.",
+      "zh": "密切观看的一人是德裔美国政治哲学家汉娜·阿伦特。",
+      "start": 301.74,
+      "end": 309.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She was covering the trial for the New Yorker magazine, and she coined a phrase that has been debated ever since: the \" banality of evil.\"",
+      "zh": "她为《纽约客》杂志报道审判，创造了自那以来一直争论的短语：“平庸之恶”。",
+      "start": 310.45,
+      "end": 321.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Her argument was that Eichmann was not a monster in the traditional sense.",
+      "zh": "她的论点是艾希曼不是传统意义怪物。",
+      "start": 323.23,
+      "end": 328.32
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was an ordinary bureaucrat who had given up moral responsibility and simply done his job.",
+      "zh": "他是普通官僚，放弃道德责任，只是做他的工作。",
+      "start": 329.26,
+      "end": 336.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And that, she argued, was in some ways more frightening than the idea of pure evil.",
+      "zh": "她认为，那在某些方面比纯粹邪恶想法更可怕。",
+      "start": 337.58,
+      "end": 345.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, another person watching the Eichmann trial closely was a young social psychologist at Yale University named Stanley Milgram.",
+      "zh": "密切观看艾希曼审判的另一人是耶鲁大学年轻社会心理学家斯坦利·米尔格拉姆。",
+      "start": 347.02,
+      "end": 357.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had been contemplating the idea of obedience, and specifically, the German people's compliance with the Nazi regime.",
+      "zh": "他一直在思考服从想法，具体德国人民对纳粹政权的顺从。",
+      "start": 359.07,
+      "end": 368.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had come to believe that, under the right conditions, ordinary people anywhere might be capable of the same thing; there was nothing uniquely German about what had happened.",
+      "zh": "他开始相信，在正确条件下，任何地方普通人都可能有能力做同一件事；发生的事情没有独特德国性。",
+      "start": 369.0,
+      "end": 382.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He wondered, could ordinary Americans be made to hurt an innocent stranger simply because an authority figure told them to?",
+      "zh": "他想知道，普通美国人能被 促使 伤害无辜陌生人，只因为权威人物告诉他们吗？",
+      "start": 384.08,
+      "end": 394.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, he designed an experiment to find out.",
+      "zh": "所以，他设计实验找出。",
+      "start": 396.01,
+      "end": 399.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Milgram recruited volunteers through newspaper advertisements for what he described as \"a study of memory and learning.\"",
+      "zh": "米尔格拉姆通过报纸广告招募志愿者，他描述为“记忆与学习研究”。",
+      "start": 401.3,
+      "end": 410.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was a paid experiment, with participants getting four dollars and fifty cents, which is around fifty dollars in today's money.",
+      "zh": "这是付费实验，参与者得到四美元五十美分，按今天钱约五十美元。",
+      "start": 411.52,
+      "end": 420.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Importantly, they would be paid regardless; the pay wasn't contingent on whether they did what they were asked to in the experiment.",
+      "zh": "重要的是，他们无论如何都会得到报酬；报酬不取决于他们是否做实验中被要求的事情。",
+      "start": 421.39,
+      "end": 430.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The advert attracted a broad cross-section of people: teachers, engineers, postal workers, salesmen, people in their twenties and their fifties, people of different educational backgrounds.",
+      "zh": "广告吸引广泛横截面人群：教师、工程师、邮政工人、销售员，二十多岁和五十多岁人，不同教育背景人。",
+      "start": 431.82,
+      "end": 445.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, it was a decent-enough cross-section of society.",
+      "zh": "换句话说，它是社会 足够体面的 横截面。",
+      "start": 446.54,
+      "end": 450.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When the volunteers arrived at the psychology department at Yale, they were met by a man in a grey laboratory coat who explained the study.",
+      "zh": "当志愿者到达耶鲁心理学系，他们被穿灰色实验室外套男人迎接，他解释研究。",
+      "start": 452.37,
+      "end": 462.83
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There would be three people in the experiment.",
+      "zh": "实验中将有三人。",
+      "start": 463.85,
+      "end": 466.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The \"experimenter\", the \"teacher\", and the \"learner\".",
+      "zh": "“实验者”、“教师”和“学习者”。",
+      "start": 467.05,
+      "end": 471.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The \"experimenter\" was the leader of the session, and would explain how the study would work.",
+      "zh": "“实验者”是 实验环节 领导者，将解释研究如何运作。",
+      "start": 473.36,
+      "end": 480.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was the figure of authority.",
+      "zh": "他是权威人物。",
+      "start": 480.81,
+      "end": 483.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The two volunteers would be given slips of paper to decide which one was the \"teacher\" and which one was the \"learner\".",
+      "zh": "两名志愿者将得到纸条决定谁是“教师”谁是“学习者”。",
+      "start": 484.77,
+      "end": 493.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The thing was, only one of the volunteers was actually a volunteer.",
+      "zh": "问题是，只有一名志愿者实际上是志愿者。",
+      "start": 494.73,
+      "end": 499.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The other one was part of the experiment team, and was only pretending to be a volunteer.",
+      "zh": "另一人是实验团队成员，只是假装志愿者。",
+      "start": 500.57,
+      "end": 507.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The reason for this was to make the volunteer think that they would be randomly assigned as either the teacher or the learner, but in fact the real volunteer would always be the teacher, and the fake volunteer would always be the learner.",
+      "zh": "原因是让志愿者以为他们会被随机分配为教师或学习者，但事实上真志愿者总是教师，假志愿者总是学习者。",
+      "start": 508.81,
+      "end": 526.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They were told it would be a memory experiment.",
+      "zh": "他们被告知这将是记忆实验。",
+      "start": 528.28,
+      "end": 531.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The teacher would be required to teach lists of word pairs to the learner.",
+      "zh": "教师将被要求教学习者词对列表。",
+      "start": 532.01,
+      "end": 537.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If the learner made a mistake, the teacher would administer an electric shock.",
+      "zh": "如果学习者犯错，教师将施加电击。",
+      "start": 538.75,
+      "end": 544.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They would start relatively small, at 15 volts, but every time the learner made a mistake, the voltage would increase, up to a maximum of 450 volts.",
+      "zh": "他们将相对小开始，15伏，但每次学习者犯错，电压增加，最高450伏。",
+      "start": 545.8,
+      "end": 560.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The learner would be strapped into a chair with electrical wiring so they couldn't escape.",
+      "zh": "学习者将被绑在椅子上，带电线所以他们不能逃脱。",
+      "start": 561.99,
+      "end": 568.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And before the experiment started, the teacher was given a small electric shock at the lowest level, so they could feel what the learner would feel.",
+      "zh": "实验开始前，教师在最低水平得到小电击，所以他们能感觉学习者将感觉的。",
+      "start": 569.91,
+      "end": 580.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The shocks, the experimenter explained, could be painful, but they would cause no permanent damage.",
+      "zh": "实验者解释，电击可能疼痛，但不会造成永久损害。",
+      "start": 581.71,
+      "end": 588.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, the setting mattered enormously to Milgram's design.",
+      "zh": "环境对米尔格拉姆设计 极为重要。",
+      "start": 590.2,
+      "end": 595.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This was Yale University, one of the most prestigious institutions in the United States.",
+      "zh": "这是耶鲁大学，美国最 有声望的 机构之一。",
+      "start": 596.22,
+      "end": 602.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It stood, in the public mind, for seriousness, for expertise, for trustworthiness.",
+      "zh": "它在公众心中代表 严肃性、专业知识、可信度。",
+      "start": 602.93,
+      "end": 609.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The man in the grey coat spoke calmly and authoritatively.",
+      "zh": "穿灰外套男人平静权威地说话。",
+      "start": 610.74,
+      "end": 615.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The equipment looked professional and expensive.",
+      "zh": "设备看起来专业昂贵。",
+      "start": 616.38,
+      "end": 619.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Everything about the physical environment communicated one message: this is a legitimate scientific enterprise conducted by experts who know exactly what they are doing.",
+      "zh": "物理环境一切传达一个信息：这是由确切知道自己在做什么的专家进行的 合法的 科学事业。",
+      "start": 620.41,
+      "end": 633.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Trust us.",
+      "zh": "信任我们。",
+      "start": 634.83,
+      "end": 635.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Follow our instructions.",
+      "zh": "遵循我们的指示。",
+      "start": 636.09,
+      "end": 637.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The shock generator the teacher was shown looked convincing.",
+      "zh": "教师被展示的电击发生器看起来 令人信服。",
+      "start": 638.88,
+      "end": 643.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It had thirty switches, each labelled with a voltage: 15 volts at the lower end, up to 450 volts at the higher end.",
+      "zh": "它有三十个开关，每个标电压：低端15伏，高端450伏。",
+      "start": 643.83,
+      "end": 651.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The labels above the switches ranged from \"Slight Shock\" through to \"Moderate Shock,\" \"Strong Shock,\" \"Very Strong Shock,\" \"Intense Shock,\" and \"Extreme Intensity Shock,\" to a final cluster of three switches simply labelled \"XXX.\"",
+      "zh": "开关上方标签从“轻微电击”到“中等电击”、“强电击”、“很强电击”、“强烈电击”和“极端强度电击”，到最后三个开关 只是 标“XXX”。",
+      "start": 654.7,
+      "end": 673.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The learner was then taken to an adjacent room and, as the teacher watched, strapped into a chair.",
+      "zh": "学习者然后被带到相邻房间，教师观看时，被绑在椅子上。",
+      "start": 675.26,
+      "end": 682.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Electrodes were attached to his wrist.",
+      "zh": "电极 连接 他手腕。",
+      "start": 683.95,
+      "end": 686.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The door was closed.",
+      "zh": "门关闭。",
+      "start": 687.36,
+      "end": 688.84
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, to remind you, at this point, the teacher believed that they and the learner were both volunteers in a real experiment about memory, and they had been assigned the roles randomly.",
+      "zh": "提醒你，此时教师相信他们和学习者都是关于记忆真实实验志愿者，他们被随机分配角色。",
+      "start": 690.06,
+      "end": 703.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This was, as you heard, not the case; the learner was also an actor, a member of Milgram's team.",
+      "zh": "如你听到，这不是情况；学习者也是演员，米尔格拉姆团队成员。",
+      "start": 704.68,
+      "end": 712.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And there were no actual electric shocks.",
+      "zh": "没有实际电击。",
+      "start": 713.73,
+      "end": 716.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The electrodes were props.",
+      "zh": "电极是道具。",
+      "start": 717.29,
+      "end": 719.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The shock generator was not connected to anything.",
+      "zh": "电击发生器没有连接任何东西。",
+      "start": 719.63,
+      "end": 722.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The real experiment was not about memory.",
+      "zh": "真实实验不是关于记忆。",
+      "start": 723.31,
+      "end": 726.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was about the teacher, seeing how far this person would go.",
+      "zh": "它是关于教师，看这个人会走多远。",
+      "start": 726.91,
+      "end": 731.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The experiment began.",
+      "zh": "实验开始。",
+      "start": 732.89,
+      "end": 734.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The learner attempted to answer questions.",
+      "zh": "学习者试图回答问题。",
+      "start": 735.29,
+      "end": 737.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When he got one wrong, and he was scripted to get many wrong, the teacher was instructed to administer a shock, increasing the voltage with each error.",
+      "zh": "当他答错，他被 按脚本 答错许多，教师被指示施加电击，每次错误增加电压。",
+      "start": 738.88,
+      "end": 750.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 75 volts, the learner grunted.",
+      "zh": "75伏，学习者 咕哝。",
+      "start": 751.31,
+      "end": 754.32
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 120 volts, he called out that the shocks were becoming painful.",
+      "zh": "120伏，他喊电击变得疼痛。",
+      "start": 754.92,
+      "end": 759.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 150 volts, he demanded to be released from the experiment.",
+      "zh": "150伏，他要求从实验释放。",
+      "start": 760.48,
+      "end": 764.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 165 volts, he cried out loudly.",
+      "zh": "165伏，他大声哭喊。",
+      "start": 765.55,
+      "end": 768.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 180 volts, he shouted that he could no longer stand the pain.",
+      "zh": "180伏，他喊他不能再忍受疼痛。",
+      "start": 769.51,
+      "end": 774.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 300 volts, he refused to answer any more questions and begged to be let out.",
+      "zh": "300伏，他拒绝回答更多问题，乞求被放出。",
+      "start": 774.67,
+      "end": 781.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At 315 volts, he screamed violently.",
+      "zh": "315伏，他 剧烈地 尖叫。",
+      "start": 781.78,
+      "end": 782.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "After 330 volts, there was silence.",
+      "zh": "330伏后，沉默。",
+      "start": 787.55,
+      "end": 790.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Just silence.",
+      "zh": "只是沉默。",
+      "start": 791.15,
+      "end": 792.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "No responses, no movement.",
+      "zh": "没有回应，没有 动作。",
+      "start": 793.1,
+      "end": 795.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, many of the teachers were clearly troubled by this.",
+      "zh": "许多教师明显 不安。",
+      "start": 797.04,
+      "end": 801.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They sweated, trembled, and begged the experimenter to let them stop.",
+      "zh": "他们出汗、颤抖、乞求实验者让他们停止。",
+      "start": 801.74,
+      "end": 807.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The experimenter, of course, was prepared for this.",
+      "zh": "当然，实验者为此准备。",
+      "start": 809.18,
+      "end": 812.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Milgram had instructed them to give specific responses.",
+      "zh": "米尔格拉姆指示他们给出 具体的 回应。",
+      "start": 813.04,
+      "end": 817.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If the teacher asked to stop, the experimenter was to tell them, calmly, \"Please continue\" or \"Please go on.\"",
+      "zh": "如果教师要求停止，实验者平静告诉他们，“请继续”或“请继续下去”。",
+      "start": 819.01,
+      "end": 827.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If they still refused, the experimenter told them that, \"The experiment requires that you continue.\"",
+      "zh": "如果他们仍拒绝，实验者告诉他们，“实验要求你继续”。",
+      "start": 829.22,
+      "end": 836.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If they continued to protest, they were told \"It is absolutely essential that you continue.\"",
+      "zh": "如果他们继续 抗议，他们被告知“你继续 绝对必要”。",
+      "start": 837.02,
+      "end": 843.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And if they refused again, they were told, \"You have no other choice; you must go on.\"",
+      "zh": "如果他们再次拒绝，他们被告知，“你没有其他选择；你必须继续”。",
+      "start": 844.17,
+      "end": 850.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The experimenter was always calm and collected; he did not raise his voice or use any kind of threatening language.",
+      "zh": "实验者总是平静 镇定；他不提高声音或使用任何 威胁性 语言。",
+      "start": 851.54,
+      "end": 859.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Clean, clinical, calm and unemotional.",
+      "zh": "干净、临床式、平静、无情感。",
+      "start": 859.97,
+      "end": 864.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And as a reminder, the participants, the teachers, had been clearly told that they could leave at any time.",
+      "zh": "提醒，参与者，教师，已被明确告知他们可以随时离开。",
+      "start": 866.27,
+      "end": 874.5
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nobody was stopping them.",
+      "zh": "没人阻止他们。",
+      "start": 875.22,
+      "end": 876.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They would be paid regardless of what happened.",
+      "zh": "无论发生什么，他们都会得到报酬。",
+      "start": 876.87,
+      "end": 879.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was no incentive for them to continue, other than because they were told to by the man in the grey coat.",
+      "zh": "他们没有继续 激励，除了因为穿灰外套男人告诉他们。",
+      "start": 880.41,
+      "end": 887.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, what happened?",
+      "zh": "发生了什么？",
+      "start": 889.07,
+      "end": 890.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Well, before conducting the experiment, Milgram had asked his colleagues to predict what they thought would happen.",
+      "zh": "进行实验前，米尔格拉姆让同事预测他们认为会发生什么。",
+      "start": 891.67,
+      "end": 899.48
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Most predicted that very few people, perhaps one or two per cent, would go all the way to the maximum voltage.",
+      "zh": "大多数预测很少人，也许1%或2%，会一直到最大电压。",
+      "start": 900.92,
+      "end": 908.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "After all, these were random people, upstanding citizens, being asked, essentially, to torture an innocent stranger, someone they believed had also volunteered for the experiment.",
+      "zh": "毕竟，这些是 随机的 人、正直公民，被要求 本质上 折磨无辜陌生人，他们相信也志愿参加实验的人。",
+      "start": 909.1,
+      "end": 922.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Milgram's own estimate was that perhaps three per cent would reach the highest voltage, and those would be, he assumed, individuals with some psychological abnormality.",
+      "zh": "米尔格拉姆自己估计也许3%会达到最高电压，那些会是，他假设，有某种心理异常 个人。",
+      "start": 924.1,
+      "end": 936.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What actually happened surpassed all their expectations.",
+      "zh": "实际发生超越所有预期。",
+      "start": 938.29,
+      "end": 941.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Every single participant went at least as far as 300 volts, which, let's remember, was after the learner had screamed in agony and refused to answer.",
+      "zh": "每个参与者至少到300伏，记住，那是在学习者痛苦尖叫并拒绝回答后。",
+      "start": 943.0,
+      "end": 954.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And sixty-five per cent of the participants administered the full 450-volt shock, the maximum voltage.",
+      "zh": "65%参与者施加完整450伏电击，最大电压。",
+      "start": 956.01,
+      "end": 965.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some participants said things like, “I can’t do this,” paused, looked back at the man in the grey coat, and then reached for the next switch.",
+      "zh": "一些参与者说“我不能做这个”，停顿，回头看穿灰外套男人，然后伸手下一个开关。",
+      "start": 967.22,
+      "end": 977.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Milgram was shaken.",
+      "zh": "米尔格拉姆 震动。",
+      "start": 978.72,
+      "end": 980.32
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He repeated the experiment multiple times, varying the conditions.",
+      "zh": "他多次重复实验， 改变 条件。",
+      "start": 980.86,
+      "end": 984.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He tried it with women as the teachers.",
+      "zh": "他试女性教师。",
+      "start": 985.56,
+      "end": 987.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Similar results.",
+      "zh": "类似结果。",
+      "start": 988.36,
+      "end": 989.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He moved the location from the prestigious Yale campus to a run-down office building in town, to check whether the authority of a famous university was doing some of the work.",
+      "zh": "他把地点从 有声望的 耶鲁校园移到镇上 破旧的 办公楼，检查著名大学权威是否做一些工作。",
+      "start": 989.62,
+      "end": 1000.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The numbers dropped slightly, but not by much.",
+      "zh": "数字 略微 下降，但不多。",
+      "start": 1001.21,
+      "end": 1004.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He tried versions in which the learner was in the same room as the teacher, so the teacher could see them flinching and crying.",
+      "zh": "他试学习者与教师同房间版本，所以教师能看到他们 退缩 和哭泣。",
+      "start": 1005.61,
+      "end": 1013.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The rates fell, but still many people complied.",
+      "zh": "比率下降，但仍许多人 顺从。",
+      "start": 1014.12,
+      "end": 1017.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He tried versions in which the teacher had to physically hold the learner's hand onto a shock plate.",
+      "zh": "他试教师必须 亲自 把学习者手按在电击板版本。",
+      "start": 1018.76,
+      "end": 1024.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Even then, with the learner visible, crying, and begging for it to stop, thirty per cent administered the maximum voltage.",
+      "zh": "即使那时，学习者 可见、哭泣、乞求停止，30%施加最大电压。",
+      "start": 1025.75,
+      "end": 1034.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Milgram also tried a version in which the experimenter was not in the room at all.",
+      "zh": "米尔格拉姆也试实验者根本不在房间版本。",
+      "start": 1036.34,
+      "end": 1041.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The instructions were given by telephone instead.",
+      "zh": "指示通过电话给出。",
+      "start": 1041.98,
+      "end": 1044.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Compliance dropped significantly.",
+      "zh": "顺从 显著 下降。",
+      "start": 1046.0,
+      "end": 1048.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "More people refused, and some of those who appeared to comply secretly administered lower shocks than the ones they reported.",
+      "zh": "更多人拒绝，一些看起来 顺从 的人 秘密地 施加比报告更低电击。",
+      "start": 1049.12,
+      "end": 1057.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The physical presence of the authority figure, it turned out, was an important factor.",
+      "zh": "结果，权威人物 身体在场 是重要因素。",
+      "start": 1058.84,
+      "end": 1064.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And he tried a version in which the teacher was paired with two other \"teachers\", \"teachers\" who were presented as fellow volunteers, but were in fact actors who were instructed to refuse at critical points.",
+      "zh": "他试教师与另外两个“教师”配对版本，“教师”被呈现为 同伴 志愿者，但事实上演员被指示在 关键 点拒绝。",
+      "start": 1065.85,
+      "end": 1079.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And here, compliance dropped even further.",
+      "zh": "在这里，顺从进一步下降。",
+      "start": 1080.91,
+      "end": 1084.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It seemed that simply seeing someone else refuse planted the seed in the participant's head that they too could do the same thing.",
+      "zh": "似乎 只是 看到别人拒绝在参与者头脑植入种子，他们也能做同一件事。",
+      "start": 1084.83,
+      "end": 1093.48
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, Milgram published his findings in 1963, and later in a book, Obedience to Authority, in 1974.",
+      "zh": "米尔格拉姆1963年发表发现，后来1974年书《服从权威》。",
+      "start": 1095.14,
+      "end": 1103.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In it, he suggested that this experiment showed that the capacity for harmful obedience to authority is not a special property of Germans in the 1930s and 40s.",
+      "zh": "在书中，他建议实验显示对权威有害服从能力不是20世纪30和40年代德国人 特殊属性。",
+      "start": 1105.68,
+      "end": 1117.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is not unique to people with unusual psychological profiles, or to people raised in particular ideological systems.",
+      "zh": "它不 独有 于 不寻常 心理 特征 人，或 特定 意识形态系统 抚养 人。",
+      "start": 1118.27,
+      "end": 1126.5
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It appears to be broadly distributed across ordinary human beings, regardless of nationality, education, or personal decency.",
+      "zh": "它似乎 广泛分布 普通人类，无论国籍、教育或个人 正派。",
+      "start": 1127.36,
+      "end": 1137.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The people who administered those shocks were ordinary men and women.",
+      "zh": "施加那些电击人是普通男人女人。",
+      "start": 1138.51,
+      "end": 1143.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Many of them were deeply distressed by what they were doing.",
+      "zh": "许多人 深感痛苦 他们所做。",
+      "start": 1144.15,
+      "end": 1147.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And yet they did it.",
+      "zh": "然而他们做了。",
+      "start": 1148.61,
+      "end": 1150.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 1151.33,
+      "end": 1151.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Well, there are a few theories about which factors contributed to this.",
+      "zh": "关于哪些因素起了作用，有几个理论。",
+      "start": 1152.39,
+      "end": 1157.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The first is something we've touched on already: the structure.",
+      "zh": "第一个是我们已经触及的：结构。",
+      "start": 1158.53,
+      "end": 1162.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was the setting: Yale University, at first at least.",
+      "zh": "有环境：至少最初是耶鲁大学。",
+      "start": 1162.71,
+      "end": 1166.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then, there was the authority figure.",
+      "zh": "然后，有权威人物。",
+      "start": 1167.13,
+      "end": 1169.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was the scientific context.",
+      "zh": "有科学背景。",
+      "start": 1170.11,
+      "end": 1172.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was the graduated escalation that made each individual step seem small.",
+      "zh": "有逐步升级，使每个单独步骤看起来很小。",
+      "start": 1172.81,
+      "end": 1178.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Just 15 more volts, like a frog in boiling water.",
+      "zh": "只是多15伏，像温水煮青蛙。",
+      "start": 1179.0,
+      "end": 1183.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And there was the physical and psychological distance from the person being harmed.",
+      "zh": "有与被伤害者的身体和心理距离。",
+      "start": 1184.85,
+      "end": 1190.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You were just pressing a button, you were not being forced to pick up an iron bar and beat someone with it.",
+      "zh": "你只是按按钮，你没有被迫拿起铁棒打人。",
+      "start": 1191.03,
+      "end": 1196.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Together, all of this was enough to override what people knew, somewhere inside themselves, to be wrong.",
+      "zh": "总之，这一切足以压倒人们内心某处知道是错误的东西。",
+      "start": 1198.2,
+      "end": 1206.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This is what Hannah Arendt believed she had seen in Eichmann, and it is what Milgram said he had demonstrated in a laboratory.",
+      "zh": "这是汉娜·阿伦特相信她在艾希曼身上看到的，也是米尔格拉姆说他在实验室证明的。",
+      "start": 1207.46,
+      "end": 1216.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "People are deeply responsive to context, to authority, to the structures they find themselves inside, far more so than the simple categories of good and evil would suggest.",
+      "zh": "人们对背景、权威、他们所处结构反应深刻，远比善恶简单类别所暗示的要多。",
+      "start": 1217.1,
+      "end": 1230.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, Milgram was at pains to clarify what his findings did not mean.",
+      "zh": "米尔格拉姆竭力澄清他的发现不意味着什么。",
+      "start": 1231.15,
+      "end": 1236.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was not saying that all humans are potential Nazis.",
+      "zh": "他不是说所有人类都是潜在纳粹。",
+      "start": 1236.6,
+      "end": 1240.48
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was not saying that individual character is irrelevant.",
+      "zh": "他不是说个人品格无关紧要。",
+      "start": 1240.8,
+      "end": 1244.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some people did refuse.",
+      "zh": "一些人确实拒绝了。",
+      "start": 1245.18,
+      "end": 1247.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some walked out of the experiment before reaching the maximum.",
+      "zh": "一些人在达到最大电压前走出实验。",
+      "start": 1247.64,
+      "end": 1250.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What the results suggested, he said, was that obedience is far more common than we assume, and the conditions which produce it are neither rare nor exotic.",
+      "zh": "他说，结果表明服从远比我们假设的常见，产生它的条件既不罕见也不奇特。",
+      "start": 1252.29,
+      "end": 1264.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The implication Milgram drew was a call for structural awareness.",
+      "zh": "米尔格拉姆得出的含义是呼吁结构意识。",
+      "start": 1266.3,
+      "end": 1271.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "We know what the conditions are.",
+      "zh": "我们知道条件是什么。",
+      "start": 1272.07,
+      "end": 1273.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The authority figure.",
+      "zh": "权威人物。",
+      "start": 1274.27,
+      "end": 1275.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The institutional context.",
+      "zh": "制度背景。",
+      "start": 1275.35,
+      "end": 1277.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The isolation from peers who might model dissent.",
+      "zh": "与可能示范异议的同伴隔离。",
+      "start": 1277.53,
+      "end": 1280.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If we know all that, then we can begin to build institutions that counteract them.",
+      "zh": "如果我们知道所有这些，那么我们可以开始建立抵消它们的制度。",
+      "start": 1281.58,
+      "end": 1287.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "We can train people to recognise that shift when they enter it.",
+      "zh": "我们可以训练人们在进入那种转变时识别它。",
+      "start": 1287.8,
+      "end": 1292.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "We can make refusal easier by making it visible.",
+      "zh": "我们可以通过使拒绝可见来使拒绝更容易。",
+      "start": 1292.58,
+      "end": 1295.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Obviously, this is easier said than done, but this experiment did valuable work in highlighting the conditions in which people can find themselves doing things they would not normally do.",
+      "zh": "显然，这说起来容易做起来难，但这个实验在突出人们发现自己做通常不会做的事情的条件方面做了宝贵工作。",
+      "start": 1297.31,
+      "end": 1309.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, of course, the experiment has had its fair share of critics.",
+      "zh": "当然，实验有不少批评者。",
+      "start": 1310.51,
+      "end": 1314.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the immediate aftermath, it was criticised on an ethical level.",
+      "zh": "在紧接着的时期，它在伦理层面受到批评。",
+      "start": 1315.06,
+      "end": 1319.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "After all, the teachers had been deeply distressed.",
+      "zh": "毕竟，教师们深感痛苦。",
+      "start": 1320.39,
+      "end": 1323.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the more important criticism was about what the findings actually meant, and whether the experiment was valid at all.",
+      "zh": "但更重要的批评是关于发现实际上意味着什么，以及实验是否有效。",
+      "start": 1324.74,
+      "end": 1333.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The most serious objection is that participants may not have fully believed the shocks were real.",
+      "zh": "最严重的反对意见是参与者可能没有完全相信电击是真实的。",
+      "start": 1334.89,
+      "end": 1340.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some of them, at some level, may have suspected they were in a controlled situation where harm would not actually be allowed.",
+      "zh": "他们中的一些人，在某种程度上，可能怀疑他们处于受控情况，不会真的允许伤害。",
+      "start": 1341.83,
+      "end": 1350.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If that is true, the compliance figures are less alarming.",
+      "zh": "如果那是真的，顺从数字就不那么令人警惕。",
+      "start": 1352.14,
+      "end": 1356.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They mean only that ordinary people are willing to play along in what they suspect is a performance, not that they are willing to harm a stranger.",
+      "zh": "它们只意味着普通人愿意配合他们怀疑是表演的事情，而不是愿意伤害陌生人。",
+      "start": 1356.78,
+      "end": 1365.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, to be fair to Milgram, he addressed this head-on, and he tried to figure out whether this was the case.",
+      "zh": "公平地说，米尔格拉姆正面解决了这个问题，他试图弄清情况是否如此。",
+      "start": 1366.88,
+      "end": 1374.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He surveyed the participants afterwards, and the majority reported that they had believed the shocks were real.",
+      "zh": "他事后调查参与者，大多数报告他们相信电击是真实的。",
+      "start": 1375.55,
+      "end": 1383.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some told him that the experience still haunted them.",
+      "zh": "一些人告诉他经历仍困扰他们。",
+      "start": 1384.04,
+      "end": 1387.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And other researchers have since examined the original transcripts and identified clear signs of real belief among most of the participants.",
+      "zh": "其他研究人员自那以来检查了原始记录，在大多数参与者中发现真实信念的明确迹象。",
+      "start": 1388.59,
+      "end": 1398.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, they did believe they were inflicting real pain, but they did it anyway.",
+      "zh": "换句话说，他们确实相信他们在造成真实痛苦，但他们还是做了。",
+      "start": 1400.12,
+      "end": 1406.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, although the debate continues, Milgram's experiment is one of the most cited in the history of social psychology.",
+      "zh": "虽然争论继续，米尔格拉姆实验是社会心理学史上被引用最多的实验之一。",
+      "start": 1407.72,
+      "end": 1415.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It has been replicated many times since, in modified and more ethically cautious forms, and the core finding has proved remarkably robust.",
+      "zh": "自那以来它以修改和更伦理谨慎的形式被复制多次，核心发现被证明非常稳健。",
+      "start": 1416.35,
+      "end": 1427.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 2009, a psychologist named Jerry Burger conducted a partial replication at Santa Clara University, stopping the experiment at 150 volts rather than allowing it to continue to the maximum.",
+      "zh": "2009年，心理学家杰里·伯格在圣克拉拉大学进行了部分复制，在150伏停止实验，而不是允许继续到最大值。",
+      "start": 1428.43,
+      "end": 1442.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He found that around seventy per cent of participants were still willing to continue past that point, which is a figure consistent with Milgram's original results.",
+      "zh": "他发现约70%参与者仍愿意继续超过那一点，这个数字与米尔格拉姆原始结果一致。",
+      "start": 1444.15,
+      "end": 1455.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, the uncomfortable thing for anyone listening to this is that you're probably thinking some variant of \"I would never do that\", but what the experiment suggests is that, \"well, you're probably more likely to do it than you think\".",
+      "zh": "对任何听这个的人来说不舒服的事情是你可能在想某种变体“我永远不会那样做”，但实验表明，“嗯，你可能比你想的更有可能那样做”。",
+      "start": 1456.18,
+      "end": 1471.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Milgram had a term for this.",
+      "zh": "米尔格拉姆有一个术语。",
+      "start": 1472.62,
+      "end": 1474.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He called it the \" agentic state.\"",
+      "zh": "他称之为“代理状态”。",
+      "start": 1474.98,
+      "end": 1476.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is the psychological shift from seeing yourself as a moral agent, someone who makes their own decisions, to seeing yourself as an instrument of someone else's will.",
+      "zh": "它是从把自己看作道德主体、做自己决定的人，到把自己看作他人意志工具的心理转变。",
+      "start": 1477.89,
+      "end": 1489.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's what soldiers describe when they talk about following orders.",
+      "zh": "这是士兵谈服从命令时描述的。",
+      "start": 1490.66,
+      "end": 1494.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's what corporate employees describe when they implement policies they find troubling but did not choose and cannot individually change.",
+      "zh": "这是企业员工实施他们发现麻烦但没有选择且不能单独改变的政策时描述的。",
+      "start": 1495.31,
+      "end": 1503.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In a micro way, it's what we all experience when we are asked to do something we would not do on our own initiative, but we go through with because the organisation we belong to requires it.",
+      "zh": "在微观层面上，这是我们所有人在被要求做我们不会主动做的事情、但因为我们所属组织要求而做时经历的。",
+      "start": 1504.95,
+      "end": 1516.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And Milgram is not judging us for it, or providing an answer for what to do about it.",
+      "zh": "米尔格拉姆不是在评判我们，或提供关于如何处理它的答案。",
+      "start": 1518.01,
+      "end": 1523.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What he is saying, and this experiment suggests, is that the division between good and evil is not as clear-cut as we might like to think.",
+      "zh": "他所说的是，这个实验表明，善与恶的划分不像我们希望想的那样明确。",
+      "start": 1524.8,
+      "end": 1535.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK, then, that is it for today's episode, the first part of our three-part mini-series on The Dark Side of Psychology.",
+      "zh": "好了，今天这一集就到这里，我们三集迷你系列《心理学阴暗面》的第一部分。",
+      "start": 1537.23,
+      "end": 1543.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Next up we'll be moving into the disturbing world of Harry Harlow's monkey experiments, where the question of what love actually is was put to the test in a primate laboratory in Wisconsin.",
+      "zh": "接下来我们将进入哈里·哈洛猴子实验令人不安的世界，爱实际上是什么的问题在威斯康星灵长类实验室受到检验。",
+      "start": 1544.54,
+      "end": 1555.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in part three, we'll be heading to the psychiatric hospitals of 1970s America for the Rosenhan experiment, perhaps the most controversial study of all.",
+      "zh": "在第三部分，我们将前往20世纪70年代美国的精神病院，讲罗森汉实验，也许是有史以来最具争议的研究。",
+      "start": 1556.47,
+      "end": 1566.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You've been listening to English Learning for Curious Minds by Leonardo English.",
+      "zh": "你一直在收听 Leonardo English 的《English Learning for Curious Minds》。",
+      "start": 1586.22,
+      "end": 1590.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, you stay safe, and I'll catch you in the next episode.",
+      "zh": "我是 Alastair Budge，保重，我们下一集见。",
+      "start": 1591.23,
+      "end": 1596.74
+    }
+  ],
+  "duration": 1596.74,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/09/12/06cbd9be-627c-4a05-b32f-49b251a88464.mp3"
+}
