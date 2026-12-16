@@ -1,0 +1,6145 @@
+{
+  "id": "mic-01bb958acd07",
+  "pid": "01bb958acd07b1d9d90f8f79c7a55b41",
+  "title": "A new type of IELTS MCQ's in the reading exam?",
+  "date": "2022-11-29",
+  "status": "ready",
+  "audioUrl": "https://www.buzzsprout.com/1022455/episodes/11777192-a-new-type-of-ielts-mcq-s-in-the-reading-exam.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/6eb482ec-45d9-46ab-8326-1478335cc091.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 3476,
+  "vocab": [
+    {
+      "term": "multiple choice question",
+      "definition": "a question with several options to choose from",
+      "zh": "选择题"
+    },
+    {
+      "term": "main purpose",
+      "definition": "the writer's overall reason for writing",
+      "zh": "主要目的"
+    },
+    {
+      "term": "give an account of",
+      "definition": "to describe or explain what happened",
+      "zh": "叙述"
+    },
+    {
+      "term": "to illustrate",
+      "definition": "to show or explain something with examples",
+      "zh": "说明；举例说明"
+    },
+    {
+      "term": "to suggest",
+      "definition": "to imply something without stating it directly",
+      "zh": "暗示"
+    },
+    {
+      "term": "to argue that",
+      "definition": "to give reasons for a strong opinion",
+      "zh": "论证"
+    },
+    {
+      "term": "distractor",
+      "definition": "a wrong option designed to attract candidates",
+      "zh": "干扰项"
+    },
+    {
+      "term": "hit the mark",
+      "definition": "to be successful or exactly right",
+      "zh": "达到目标；切中要害"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Welcome to My IELTS Classroom, the podcast where two English experts talk all things IELTS.",
+      "zh": "欢迎来到 My IELTS Classroom，这个播客由两位英语专家聊一切雅思相关的话题。",
+      "start": 0.0,
+      "end": 9.95
+    },
+    {
+      "speaker": "",
+      "en": "I'm Shelley Cornick.",
+      "zh": "我是 Shelley Cornick。",
+      "start": 10.23,
+      "end": 11.03
+    },
+    {
+      "speaker": "",
+      "en": "And I'm Nick Long.",
+      "zh": "我是 Nick Long。",
+      "start": 11.23,
+      "end": 12.61
+    },
+    {
+      "speaker": "",
+      "en": "And today we are looking at a particular type of multiple choice question.",
+      "zh": "今天我们来看一种特殊类型的选择题。",
+      "start": 12.63,
+      "end": 18.18
+    },
+    {
+      "speaker": "",
+      "en": "The questions that ask you, what is the writer doing?",
+      "zh": "那些问你，作者在做什么的题目。",
+      "start": 18.62,
+      "end": 22.12
+    },
+    {
+      "speaker": "",
+      "en": "Why have IELTS decided to include more of these questions?",
+      "zh": "为什么雅思决定加入更多这类题目？",
+      "start": 22.63,
+      "end": 25.94
+    },
+    {
+      "speaker": "",
+      "en": "What do the questions look like and how should you approach them?",
+      "zh": "这些题目长什么样，你应该如何应对它们？",
+      "start": 26.48,
+      "end": 30.68
+    },
+    {
+      "speaker": "",
+      "en": "Good evening Nick.",
+      "zh": "晚上好，Nick。",
+      "start": 37.49,
+      "end": 40.46
+    },
+    {
+      "speaker": "",
+      "en": "Good evening.",
+      "zh": "晚上好。",
+      "start": 40.5,
+      "end": 41.12
+    },
+    {
+      "speaker": "",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 41.82,
+      "end": 42.27
+    },
+    {
+      "speaker": "",
+      "en": "I'm doing alright.",
+      "zh": "我挺好的。",
+      "start": 42.28,
+      "end": 43.35
+    },
+    {
+      "speaker": "",
+      "en": "It's been quite a busy week.",
+      "zh": "这一周相当忙。",
+      "start": 43.49,
+      "end": 44.93
+    },
+    {
+      "speaker": "",
+      "en": "Lots and lots of football as well.",
+      "zh": "也有很多很多足球。",
+      "start": 45.65,
+      "end": 47.6
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 48.66,
+      "end": 48.74
+    },
+    {
+      "speaker": "",
+      "en": "I've been watching lots of football.",
+      "zh": "我一直在看很多足球。",
+      "start": 48.76,
+      "end": 50.09
+    },
+    {
+      "speaker": "",
+      "en": "That's what I was going to ask you about.",
+      "zh": "那正是我想问你的。",
+      "start": 50.39,
+      "end": 51.85
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I would say, have you watched most matches?",
+      "zh": "我是说，我想问，你看过大多数比赛了吗？",
+      "start": 51.89,
+      "end": 53.94
+    },
+    {
+      "speaker": "",
+      "en": "Pretty much every match, but only sort of glancingly.",
+      "zh": "差不多每场都看了，但只是那种瞥一眼。",
+      "start": 54.92,
+      "end": 57.61
+    },
+    {
+      "speaker": "",
+      "en": "I haven't been actually paying attention to that many matches, actually, to be honest.",
+      "zh": "说实话，我其实并没有真正专注于那么多比赛。",
+      "start": 57.87,
+      "end": 62.3
+    },
+    {
+      "speaker": "",
+      "en": "I had my dad visit me last week, which was really nice.",
+      "zh": "我爸爸上周来看我，那真的很好。",
+      "start": 62.82,
+      "end": 66.19
+    },
+    {
+      "speaker": "",
+      "en": "And he made himself very busy doing jobs around my house because jobs I don't have tools for.",
+      "zh": "他让自己忙着做我房子周围的活，因为那些活我没有工具做。",
+      "start": 66.21,
+      "end": 72.28
+    },
+    {
+      "speaker": "",
+      "en": "So, like you know, putting up picture frames and curtains and things like that.",
+      "zh": "所以像你知道，挂相框和窗帘之类的。",
+      "start": 72.36,
+      "end": 77.23
+    },
+    {
+      "speaker": "",
+      "en": "So while he was doing that, i was just sat on the sofa watching the football and i completely enjoyed it, although i did not enjoy england's match against america.",
+      "zh": "所以当他在做那些时，我就坐在沙发上看足球，我完全享受它，尽管我不享受英格兰对美国的比赛。",
+      "start": 77.29,
+      "end": 87.31
+    },
+    {
+      "speaker": "",
+      "en": "That was dreadful, wasn't it?",
+      "zh": "那太糟糕了，不是吗？",
+      "start": 87.37,
+      "end": 88.19
+    },
+    {
+      "speaker": "",
+      "en": "It was so boring, Absolutely terrible.",
+      "zh": "它太无聊了，绝对糟糕。",
+      "start": 88.21,
+      "end": 91.75
+    },
+    {
+      "speaker": "",
+      "en": "But what I love about watching the football actually is that because we've got so many students from different countries, you know when Saudi Arabia beat.",
+      "zh": "但我喜欢看足球的实际上是，因为我们有这么多来自不同国家的学生，你知道当沙特阿拉伯赢了。",
+      "start": 92.49,
+      "end": 102.13
+    },
+    {
+      "speaker": "",
+      "en": "Who did they beat?",
+      "zh": "他们赢了谁？",
+      "start": 102.14,
+      "end": 104.03
+    },
+    {
+      "speaker": "",
+      "en": "Argentina.",
+      "zh": "阿根廷。",
+      "start": 104.33,
+      "end": 105.01
+    },
+    {
+      "speaker": "",
+      "en": "It was fantastic, wasn't it?",
+      "zh": "那太棒了，不是吗？",
+      "start": 105.11,
+      "end": 106.33
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it was an amazing game.",
+      "zh": "对，那是一场惊人的比赛。",
+      "start": 106.9,
+      "end": 108.34
+    },
+    {
+      "speaker": "",
+      "en": "I was thinking of all our Saudi students.",
+      "zh": "我想到了我们所有的沙特学生。",
+      "start": 108.36,
+      "end": 110.17
+    },
+    {
+      "speaker": "",
+      "en": "My hairdresser, and we've got a lot of Japanese students, but my hairdresser is Japanese.",
+      "zh": "我的理发师，我们有很多日本学生，但我的理发师是日本人。",
+      "start": 110.91,
+      "end": 115.28
+    },
+    {
+      "speaker": "",
+      "en": "So when they beat Germany the other day, Unbelievable.",
+      "zh": "所以当他们前几天赢了德国时，难以置信。",
+      "start": 115.7,
+      "end": 120.14
+    },
+    {
+      "speaker": "",
+      "en": "We've obviously got a couple of.",
+      "zh": "我们显然有几个。",
+      "start": 121.26,
+      "end": 122.58
+    },
+    {
+      "speaker": "",
+      "en": "I know we've got a Portuguese student at the minute who I know listens to every lesson.",
+      "zh": "我知道我们现在有一个葡萄牙学生，我知道她听每一节课。",
+      "start": 122.6,
+      "end": 127.31
+    },
+    {
+      "speaker": "",
+      "en": "Hello, Alana.",
+      "zh": "你好，Alana。",
+      "start": 128.09,
+      "end": 128.88
+    },
+    {
+      "speaker": "",
+      "en": "And also we've got a lot of Brazilians.",
+      "zh": "我们也有很多巴西人。",
+      "start": 129.24,
+      "end": 130.7
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, we have.",
+      "zh": "对，我们有。",
+      "start": 130.92,
+      "end": 131.88
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, so our.",
+      "zh": "所以对，所以我们的。",
+      "start": 131.9,
+      "end": 133.22
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I sort of feel like.",
+      "zh": "对，我有点觉得。",
+      "start": 134.23,
+      "end": 135.39
+    },
+    {
+      "speaker": "",
+      "en": "Hopefully, whoever wins will be able to share in that glory, because we will know at least one or two students.",
+      "zh": "希望无论谁赢，我们都能分享那份荣耀，因为我们至少会认识一两个学生。",
+      "start": 136.4,
+      "end": 141.87
+    },
+    {
+      "speaker": "",
+      "en": "Well, judging by their performance last week, no, Nick, it's not going to be England.",
+      "zh": "嗯，从他们上周的表现来看，不，Nick，不会是英格兰。",
+      "start": 142.81,
+      "end": 147.2
+    },
+    {
+      "speaker": "",
+      "en": "Talking about Brazil, actually, we had a really good result from a student this morning, didn't we?",
+      "zh": "说到巴西，实际上，我们今天早上有一个学生取得了很好的成绩，不是吗？",
+      "start": 147.9,
+      "end": 152.47
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 153.05,
+      "end": 153.18
+    },
+    {
+      "speaker": "",
+      "en": "Student Luan, who managed to get an eight overall in his first attempt, which is phenomenal.",
+      "zh": "学生 Luan，他第一次尝试就拿到了总分 8 分，这非常了不起。",
+      "start": 153.18,
+      "end": 159.79
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately, he needs extremely high scores because he wants to register as a teacher in Australia.",
+      "zh": "不幸的是，他需要极高的分数，因为他想在澳大利亚注册成为教师。",
+      "start": 160.45,
+      "end": 167.28
+    },
+    {
+      "speaker": "",
+      "en": "So he's still half a band away in a couple of areas.",
+      "zh": "所以他在几个方面还差半分。",
+      "start": 167.3,
+      "end": 170.45
+    },
+    {
+      "speaker": "",
+      "en": "But, you know, I think that is a good...",
+      "zh": "但你知道，我觉得那是一个很好的……",
+      "start": 170.59,
+      "end": 172.94
+    },
+    {
+      "speaker": "",
+      "en": "When I spoke to him this morning, his attitude was I feel really great that I've got as close to my target scores as I have.",
+      "zh": "当我今天早上和他说话时，他的态度是，我感觉真的很好，我已经如此接近我的目标分数了。",
+      "start": 173.37,
+      "end": 181.18
+    },
+    {
+      "speaker": "",
+      "en": "And although we definitely discourage students from sitting the exam again and again, you know, in the hope that they will get close to their target scores, i do think for some students it is a good idea.",
+      "zh": "虽然我们绝对不鼓励学生一次又一次地参加考试，希望他们能接近目标分数，但我确实觉得对一些学生来说这是个好主意。",
+      "start": 181.24,
+      "end": 193.94
+    },
+    {
+      "speaker": "",
+      "en": "You know if you've been preparing.",
+      "zh": "你知道，如果你一直在准备。",
+      "start": 193.96,
+      "end": 195.16
+    },
+    {
+      "speaker": "",
+      "en": "He's been with us for what?",
+      "zh": "他跟我们学了多久？",
+      "start": 195.54,
+      "end": 196.37
+    },
+    {
+      "speaker": "",
+      "en": "Two or three months now, even longer, i think, to be honest yeah, maybe even four or five months.",
+      "zh": "现在两三个月了，甚至更久，我想，说实话，对，也许甚至四五个月。",
+      "start": 196.43,
+      "end": 201.06
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes doing a test is a marker, do you think that's a good idea, nick?",
+      "zh": "有时候做一次考试是一个标志，你觉得那是个好主意吗，Nick？",
+      "start": 201.34,
+      "end": 205.1
+    },
+    {
+      "speaker": "",
+      "en": "It is because now he knows exactly what he needs to do to get an eight.",
+      "zh": "是的，因为现在他确切知道他需要做什么来拿到 8 分。",
+      "start": 205.21,
+      "end": 207.61
+    },
+    {
+      "speaker": "",
+      "en": "Um well, to get an eight in speaking and to get a seven in writing, because that's his target.",
+      "zh": "嗯，嗯，口语拿到 8 分，写作拿到 7 分，因为那是他的目标。",
+      "start": 208.39,
+      "end": 212.3
+    },
+    {
+      "speaker": "",
+      "en": "He knows exactly listening reading, zero problem.",
+      "zh": "他确切知道听力阅读，零问题。",
+      "start": 212.44,
+      "end": 215.28
+    },
+    {
+      "speaker": "",
+      "en": "Got a nine in both areas.",
+      "zh": "两个方面都拿到了 9 分。",
+      "start": 215.32,
+      "end": 216.47
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, just needs to focus a little bit on uh speaking, pushing it up to an eight, and on writing, pushing it up to a seven.",
+      "zh": "所以对，只需要稍微专注于口语，把它推到 8 分，写作推到 7 分。",
+      "start": 217.17,
+      "end": 224.19
+    },
+    {
+      "speaker": "",
+      "en": "Not easy, is it getting an eight?",
+      "zh": "拿到 8 分不容易，是吧？",
+      "start": 224.23,
+      "end": 225.86
+    },
+    {
+      "speaker": "",
+      "en": "It's not, um, but yeah, so well done, Luan.",
+      "zh": "不容易，嗯，但对，所以做得好，Luan。",
+      "start": 226.0,
+      "end": 228.65
+    },
+    {
+      "speaker": "",
+      "en": "Uh, if you're listening, And welcome to all of the new students that we've got thanks to our Black Friday promotion, even though I ran it on the wrong day.",
+      "zh": "嗯，如果你在听，欢迎所有因为我们的黑色星期五促销而来的新学生，尽管我在错误的日子搞了它。",
+      "start": 228.97,
+      "end": 237.61
+    },
+    {
+      "speaker": "",
+      "en": "But there are a lot of new students with us, which is absolutely fantastic.",
+      "zh": "但有很多新学生和我们一起，这绝对太棒了。",
+      "start": 238.23,
+      "end": 241.28
+    },
+    {
+      "speaker": "",
+      "en": "But let's move on to today's lesson.",
+      "zh": "但让我们进入今天的课。",
+      "start": 242.69,
+      "end": 244.73
+    },
+    {
+      "speaker": "",
+      "en": "So I'm obsessed, Nick, with General Training Cambridge IELTS Book 17.",
+      "zh": "所以我对剑桥雅思培训类第 17 册着迷，Nick。",
+      "start": 244.79,
+      "end": 250.82
+    },
+    {
+      "speaker": "",
+      "en": "I do not understand why it is not available for download online when every other Cambridge IELTS book is right.",
+      "zh": "我不明白为什么它不能在网上下载，而其他每一本剑桥雅思书都可以，对吧。",
+      "start": 251.94,
+      "end": 261.55
+    },
+    {
+      "speaker": "",
+      "en": "So about once a week, I go on a little mission to see if this week I can finally find it.",
+      "zh": "所以大约每周一次，我就去执行一个小任务，看看这周我是否终于能找到它。",
+      "start": 261.57,
+      "end": 266.97
+    },
+    {
+      "speaker": "",
+      "en": "Today's mission got me, I thought, very close to actually getting my hands on a copy.",
+      "zh": "今天的任务让我，我以为，非常接近真正拿到一本。",
+      "start": 267.57,
+      "end": 273.96
+    },
+    {
+      "speaker": "",
+      "en": "The links I were clicking on were taking me to successive pages which seemed to be mining deeper and deeper into the book, until I got to a page which said reading test one.",
+      "zh": "我点击的链接带我到连续的页面，似乎越挖越深进入这本书，直到我到了一页，上面写着阅读测试一。",
+      "start": 274.77,
+      "end": 284.72
+    },
+    {
+      "speaker": "",
+      "en": "And I opened it and I immediately understood this is not reading test one for the general training.",
+      "zh": "我打开它，立刻明白这不是培训类的阅读测试一。",
+      "start": 286.04,
+      "end": 292.58
+    },
+    {
+      "speaker": "",
+      "en": "Cambridge 17.",
+      "zh": "剑桥 17。",
+      "start": 292.75,
+      "end": 293.67
+    },
+    {
+      "speaker": "",
+      "en": "It's reading test one for the academic Cambridge 17.",
+      "zh": "它是学术类剑桥 17 的阅读测试一。",
+      "start": 293.69,
+      "end": 297.47
+    },
+    {
+      "speaker": "",
+      "en": "So as I was sitting there staring at my screen feeling a little bit depressed, I started casually flicking through the readings for book 17.",
+      "zh": "所以当我坐在那里盯着屏幕、感觉有点沮丧时，我开始随意翻看第 17 册的阅读。",
+      "start": 297.57,
+      "end": 307.61
+    },
+    {
+      "speaker": "",
+      "en": "And as I was doing, it sort of came to my attention.",
+      "zh": "当我在翻时，它有点引起了我的注意。",
+      "start": 307.65,
+      "end": 311.44
+    },
+    {
+      "speaker": "",
+      "en": "You know, If you just looked briefly, it does look like the book contains all of the usual questions that we've seen again and again in books 13 14 15, 16.",
+      "zh": "你知道，如果你只是粗略看一下，它看起来确实包含所有我们在第 13、14、15、16 册中一遍又一遍看到的常规题目。",
+      "start": 311.45,
+      "end": 321.93
+    },
+    {
+      "speaker": "",
+      "en": "I sort of began to realize that all of the multiple choice questions well, not all of them, but many of well, almost all of them",
+      "zh": "我有点开始意识到，所有的选择题，嗯，不是全部，但许多，嗯，几乎全部",
+      "start": 323.02,
+      "end": 330.25
+    },
+    {
+      "speaker": "",
+      "en": "So for the multiple choice questions that were for section three, all of the questions were asking more or less those questions.",
+      "zh": "所以对于第三部分的选择题，所有题目或多或少都在问那些问题。",
+      "start": 330.27,
+      "end": 339.05
+    },
+    {
+      "speaker": "",
+      "en": "What is the writer doing?",
+      "zh": "作者在做什么？",
+      "start": 339.69,
+      "end": 341.21
+    },
+    {
+      "speaker": "",
+      "en": "Oh, dear.",
+      "zh": "哦，天哪。",
+      "start": 341.35,
+      "end": 341.75
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 342.8,
+      "end": 344.02
+    },
+    {
+      "speaker": "",
+      "en": "Interpretation.",
+      "zh": "解读。",
+      "start": 345.12,
+      "end": 346.3
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, if we look back at Cambridge books, well, even Cambridge book 15 or 16, right?",
+      "zh": "所以你知道，如果我们回顾剑桥的书，嗯，甚至剑桥第 15 或 16 册，对吧？",
+      "start": 346.38,
+      "end": 351.49
+    },
+    {
+      "speaker": "",
+      "en": "There are multiple choice questions which ask what the writer is doing, but they tend to be.",
+      "zh": "有选择题问作者在做什么，但它们往往是。",
+      "start": 352.11,
+      "end": 357.35
+    },
+    {
+      "speaker": "",
+      "en": "There might be one.",
+      "zh": "可能有一道。",
+      "start": 358.13,
+      "end": 359.38
+    },
+    {
+      "speaker": "",
+      "en": "You know, if there are six multiple choice questions, there might be one question like that.",
+      "zh": "你知道，如果有六道选择题，可能有一道那样的题。",
+      "start": 359.64,
+      "end": 363.52
+    },
+    {
+      "speaker": "",
+      "en": "What struck me was there were, I think, three part three passages with multiple choice questions, and all of the questions in that section were asking what the writer is doing.",
+      "zh": "让我印象深刻的是，我想，有三篇第三部分的文章带有选择题，那一部分的所有题目都在问作者在做什么。",
+      "start": 364.01,
+      "end": 376.62
+    },
+    {
+      "speaker": "",
+      "en": "Now, if you're new to IELTS and you don't really understand the basics of multiple choice questions, just press pause on this episode.",
+      "zh": "现在，如果你是雅思新手，不太理解选择题的基础知识，就暂停这一期。",
+      "start": 376.64,
+      "end": 383.77
+    },
+    {
+      "speaker": "",
+      "en": "And go to our blog, blog.myieltsclassroom.com.",
+      "zh": "去我们的博客，blog.myieltsclassroom.com。",
+      "start": 384.11,
+      "end": 387.65
+    },
+    {
+      "speaker": "",
+      "en": "And just if you click on reading, if you go down, you'll see we've got a lesson there which teaches you the sort of basic good skills or good practice for multiple choice questions.",
+      "zh": "只要你点击阅读，往下翻，你会看到我们那里有一节课，教你选择题的基本好技巧或好做法。",
+      "start": 388.2,
+      "end": 398.72
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 398.9,
+      "end": 399.03
+    },
+    {
+      "speaker": "",
+      "en": "But I felt Nick, having a look at the questions that were being asked in book 17, even students who kind of knew the best practice may struggle because they're really asking you to identify questions.",
+      "zh": "但我觉得 Nick，看了第 17 册中被问的题目，即使是知道最佳做法的学生也可能挣扎，因为它们真的要求你识别题目。",
+      "start": 399.03,
+      "end": 411.62
+    },
+    {
+      "speaker": "",
+      "en": "I guess the intention of the writer.",
+      "zh": "我猜是作者的意图。",
+      "start": 411.68,
+      "end": 414.71
+    },
+    {
+      "speaker": "",
+      "en": "So that means you know, for these questions we're not being asked to understand sort of facts or information given in the text, but we're being asked to understand why is the writer giving us those facts?",
+      "zh": "所以那意味着你知道，对于这些题目，我们不是被要求理解文本中给出的事实或信息，而是被要求理解作者为什么给我们那些事实？",
+      "start": 415.25,
+      "end": 428.0
+    },
+    {
+      "speaker": "",
+      "en": "Well, I might ask you, Nick, why do you think IELTS asked this type of question?",
+      "zh": "嗯，我可能会问你，Nick，你觉得为什么雅思问这种类型的题目？",
+      "start": 428.62,
+      "end": 432.69
+    },
+    {
+      "speaker": "",
+      "en": "You know, why does the writer give this example?",
+      "zh": "你知道，为什么作者举这个例子？",
+      "start": 432.73,
+      "end": 435.0
+    },
+    {
+      "speaker": "",
+      "en": "Or what is the writer's main purpose?",
+      "zh": "或者作者的主要目的是什么？",
+      "start": 435.06,
+      "end": 437.27
+    },
+    {
+      "speaker": "",
+      "en": "Why do you think IELTS are sort of introducing these questions?",
+      "zh": "你觉得为什么雅思在引入这些题目？",
+      "start": 437.29,
+      "end": 440.33
+    },
+    {
+      "speaker": "",
+      "en": "I guess it's probably to test really, if the student has a full, deep understanding of the purpose of each paragraph maybe, or of the sentences that they're asking about.",
+      "zh": "我猜它可能是为了真正测试学生是否对每一段的目的，或者他们所问的句子的目的，有全面、深入的理解。",
+      "start": 440.33,
+      "end": 452.49
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "绝对是。",
+      "start": 453.36,
+      "end": 453.94
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I would say...",
+      "zh": "我是说，我会说……",
+      "start": 454.1,
+      "end": 455.22
+    },
+    {
+      "speaker": "",
+      "en": "You know, IELTS or any good English exam tries to reflect what you need to do in the real world.",
+      "zh": "你知道，雅思或任何好的英语考试都试图反映你在现实世界中需要做的事情。",
+      "start": 455.91,
+      "end": 462.69
+    },
+    {
+      "speaker": "",
+      "en": "And finding specific information, which is what True False, Not Given does, for example, is something we do in the real world.",
+      "zh": "寻找具体信息，比如判断题 True False Not Given 所做的，是我们在现实世界中做的事情。",
+      "start": 463.29,
+      "end": 469.76
+    },
+    {
+      "speaker": "",
+      "en": "But most of the time, you know, when you're reading...",
+      "zh": "但大多数时候，你知道，当你在阅读时……",
+      "start": 470.31,
+      "end": 473.29
+    },
+    {
+      "speaker": "",
+      "en": "Be it a newspaper article or something online, you know you should be asking yourself why has the writer written this?",
+      "zh": "无论是报纸文章还是网上的东西，你知道你应该问自己，作者为什么写这个？",
+      "start": 474.54,
+      "end": 483.01
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 483.11,
+      "end": 483.3
+    },
+    {
+      "speaker": "",
+      "en": "Writers write for a reason.",
+      "zh": "作者写作是有原因的。",
+      "start": 483.36,
+      "end": 484.92
+    },
+    {
+      "speaker": "",
+      "en": "And, you know, usually they're kind of doing one of three things.",
+      "zh": "你知道，通常他们在做三件事之一。",
+      "start": 485.0,
+      "end": 487.98
+    },
+    {
+      "speaker": "",
+      "en": "They're trying to persuade you of something.",
+      "zh": "他们在试图说服你某件事。",
+      "start": 488.02,
+      "end": 489.77
+    },
+    {
+      "speaker": "",
+      "en": "They're trying to convince you of an idea.",
+      "zh": "他们在试图让你相信一个想法。",
+      "start": 490.25,
+      "end": 492.33
+    },
+    {
+      "speaker": "",
+      "en": "They're trying to inform you of something.",
+      "zh": "他们在试图告知你某件事。",
+      "start": 492.35,
+      "end": 494.77
+    },
+    {
+      "speaker": "",
+      "en": "Or they're trying to entertain you, right?",
+      "zh": "或者他们在试图娱乐你，对吧？",
+      "start": 495.55,
+      "end": 497.61
+    },
+    {
+      "speaker": "",
+      "en": "But I think that's not something that's usually.",
+      "zh": "但我觉得那通常不是。",
+      "start": 497.63,
+      "end": 500.78
+    },
+    {
+      "speaker": "",
+      "en": "I mean, obviously we're not going to be entertained in IELTS reading, but writers have a motive or a purpose.",
+      "zh": "我是说，显然我们在雅思阅读中不会被娱乐，但作者有动机或目的。",
+      "start": 500.94,
+      "end": 509.73
+    },
+    {
+      "speaker": "",
+      "en": "For why they're writing something.",
+      "zh": "他们为什么写某件事。",
+      "start": 509.73,
+      "end": 511.29
+    },
+    {
+      "speaker": "",
+      "en": "And I think what IELTS is trying to do is trying to introduce students to the idea of you know critically, maybe analyzing, the text that they're reading.",
+      "zh": "我觉得雅思试图做的是，让学生接触批判性地、也许是分析他们正在阅读的文本这个想法。",
+      "start": 511.71,
+      "end": 520.98
+    },
+    {
+      "speaker": "",
+      "en": "So not just understanding the words, but understanding why have you been given this information?",
+      "zh": "所以不仅理解词语，还要理解为什么你被给了这些信息？",
+      "start": 521.0,
+      "end": 526.01
+    },
+    {
+      "speaker": "",
+      "en": "The other thing I think, Nick...",
+      "zh": "另一件事我觉得，Nick……",
+      "start": 527.05,
+      "end": 528.49
+    },
+    {
+      "speaker": "",
+      "en": "And actually that's interesting because Luan made a comment this morning about how in his reading exam recently he'd been given a true false, not given question where the answer was not given.",
+      "zh": "实际上那很有意思，因为 Luan 今天早上评论说，在他最近的阅读考试中，他被给了一道判断题，答案是 Not Given。",
+      "start": 529.59,
+      "end": 543.63
+    },
+    {
+      "speaker": "",
+      "en": "But the sentence was genuinely not given, right?",
+      "zh": "但那句话真的没有给出，对吧？",
+      "start": 543.83,
+      "end": 548.34
+    },
+    {
+      "speaker": "",
+      "en": "We spend a lot of time telling students not given doesn't mean there's no information.",
+      "zh": "我们花很多时间告诉学生，Not Given 不意味着没有信息。",
+      "start": 548.4,
+      "end": 551.93
+    },
+    {
+      "speaker": "",
+      "en": "It just means we don't have enough information to know if the answer is true or false.",
+      "zh": "它只是意味着我们没有足够的信息来知道答案是 True 还是 False。",
+      "start": 552.05,
+      "end": 558.1
+    },
+    {
+      "speaker": "",
+      "en": "But in this exam, he said there was literally nothing there.",
+      "zh": "但在这场考试中，他说那里真的什么都没有。",
+      "start": 558.1,
+      "end": 562.16
+    },
+    {
+      "speaker": "",
+      "en": "But what do you think that meant for him in terms of answering that question?",
+      "zh": "但你觉得那对他回答那个问题意味着什么？",
+      "start": 562.26,
+      "end": 566.15
+    },
+    {
+      "speaker": "",
+      "en": "That he probably had to read quite a lot of the text to know that it wasn't there.",
+      "zh": "他可能不得不读很多文本才知道它不在那里。",
+      "start": 566.57,
+      "end": 572.28
+    },
+    {
+      "speaker": "",
+      "en": "He just thought he'd made a mistake.",
+      "zh": "他只是以为自己犯了错。",
+      "start": 573.39,
+      "end": 574.74
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 574.84,
+      "end": 575.22
+    },
+    {
+      "speaker": "",
+      "en": "So he kept going back thinking, well, I don't understand.",
+      "zh": "所以他不断回去想，嗯，我不明白。",
+      "start": 575.24,
+      "end": 577.54
+    },
+    {
+      "speaker": "",
+      "en": "What have I missed?",
+      "zh": "我错过了什么？",
+      "start": 577.6,
+      "end": 578.38
+    },
+    {
+      "speaker": "",
+      "en": "And he said he wasted loads of time on that question because it wasn't there.",
+      "zh": "他说他在那个问题上浪费了很多时间，因为它不在那里。",
+      "start": 578.42,
+      "end": 583.13
+    },
+    {
+      "speaker": "",
+      "en": "I have the feeling IELTS is trying to throw little...",
+      "zh": "我有种感觉雅思在试图扔一些小……",
+      "start": 583.78,
+      "end": 586.96
+    },
+    {
+      "speaker": "",
+      "en": "Curveballs.",
+      "zh": "意外难题。",
+      "start": 587.11,
+      "end": 588.05
+    },
+    {
+      "speaker": "",
+      "en": "Yes, right.",
+      "zh": "对，没错。",
+      "start": 588.47,
+      "end": 589.15
+    },
+    {
+      "speaker": "",
+      "en": "I was going to say confusion bombs.",
+      "zh": "我正想说困惑炸弹。",
+      "start": 589.4,
+      "end": 590.92
+    },
+    {
+      "speaker": "",
+      "en": "Curveballs is an actual idiom from baseball.",
+      "zh": "Curveballs 是棒球中的一个真实习语。",
+      "start": 591.32,
+      "end": 595.14
+    },
+    {
+      "speaker": "",
+      "en": "I think they're trying to throw us some curveballs.",
+      "zh": "我觉得他们在试图给我们扔一些意外难题。",
+      "start": 595.16,
+      "end": 597.31
+    },
+    {
+      "speaker": "",
+      "en": "And I think one of the curveballs is... And maybe it's not a curveball.",
+      "zh": "我觉得其中一个意外难题是……也许它不是意外难题。",
+      "start": 598.27,
+      "end": 601.62
+    },
+    {
+      "speaker": "",
+      "en": "Maybe they're trying to help students.",
+      "zh": "也许他们在试图帮助学生。",
+      "start": 601.68,
+      "end": 603.04
+    },
+    {
+      "speaker": "",
+      "en": "But you and I know one of the main problems or the biggest that students make is trying to answer all of the reading questions using scanning or skimming.",
+      "zh": "但你和我知道，学生犯的主要问题或最大问题之一，是试图用扫读或略读来回答所有阅读问题。",
+      "start": 603.44,
+      "end": 614.14
+    },
+    {
+      "speaker": "",
+      "en": "Well, these questions which are asking you about the purpose of the writer or what the writer is doing.",
+      "zh": "嗯，这些问你作者目的或作者在做什么的问题。",
+      "start": 614.16,
+      "end": 620.95
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be absolutely impossible to answer those questions using scanning right.",
+      "zh": "用扫读来回答那些问题将绝对不可能，对吧。",
+      "start": 621.2,
+      "end": 626.33
+    },
+    {
+      "speaker": "",
+      "en": "You're going to have to understand a whole paragraph, a whole argument, going to have to be able to summarize it or analyze it.",
+      "zh": "你将不得不理解一整段、一个完整的论点，不得不能够总结它或分析它。",
+      "start": 626.37,
+      "end": 634.34
+    },
+    {
+      "speaker": "",
+      "en": "And to do that, you actually have to read.",
+      "zh": "要做到这一点，你实际上必须阅读。",
+      "start": 634.34,
+      "end": 636.9
+    },
+    {
+      "speaker": "",
+      "en": "I think that's why they're using these questions because some students just won't understand that.",
+      "zh": "我觉得那就是他们使用这些问题的原因，因为一些学生就是不理解这一点。",
+      "start": 637.2,
+      "end": 641.96
+    },
+    {
+      "speaker": "",
+      "en": "And they'll just be trying to match keywords.",
+      "zh": "他们只会试图匹配关键词。",
+      "start": 642.5,
+      "end": 644.57
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 645.25,
+      "end": 645.34
+    },
+    {
+      "speaker": "",
+      "en": "Bow, bow, bow, bow.",
+      "zh": "啪，啪，啪，啪。",
+      "start": 645.34,
+      "end": 646.43
+    },
+    {
+      "speaker": "",
+      "en": "Not good.",
+      "zh": "不好。",
+      "start": 647.88,
+      "end": 648.5
+    },
+    {
+      "speaker": "",
+      "en": "So if you ever want a justification for why we argue, read once, read well.",
+      "zh": "所以如果你 ever 想要一个理由，为什么我们主张读一次、读好。",
+      "start": 649.09,
+      "end": 656.34
+    },
+    {
+      "speaker": "",
+      "en": "This is the one, isn't it?",
+      "zh": "这就是那个，对吧？",
+      "start": 656.34,
+      "end": 658.76
+    },
+    {
+      "speaker": "",
+      "en": "This type of questions.",
+      "zh": "这种类型的问题。",
+      "start": 658.78,
+      "end": 659.74
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 659.86,
+      "end": 660.1
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, I chose, as I said, I think three of the part threes had questions like these.",
+      "zh": "所以 Nick，我选了，正如我说过的，我想有三个第三部分有这样的问题。",
+      "start": 660.66,
+      "end": 665.85
+    },
+    {
+      "speaker": "",
+      "en": "I just chose the one from reading from test one.",
+      "zh": "我只选了阅读测试一的那个。",
+      "start": 665.91,
+      "end": 670.54
+    },
+    {
+      "speaker": "",
+      "en": "So it's test one, Cambridge 17, passage three.",
+      "zh": "所以它是测试一，剑桥 17，文章三。",
+      "start": 670.7,
+      "end": 673.5
+    },
+    {
+      "speaker": "",
+      "en": "Always good practice to, before you start reading, to read the title of the text so we know what we're reading about.",
+      "zh": "在你开始阅读之前，读文本的标题总是一个好做法，这样我们就知道我们在读什么。",
+      "start": 674.44,
+      "end": 681.24
+    },
+    {
+      "speaker": "",
+      "en": "But Nick, as always, you're going to be my student today.",
+      "zh": "但 Nick，和往常一样，你今天要做我的学生。",
+      "start": 681.78,
+      "end": 684.36
+    },
+    {
+      "speaker": "",
+      "en": "I think we always want to read the title and if there's a subtitle.",
+      "zh": "我觉得我们总是想读标题，以及如果有副标题的话。",
+      "start": 685.55,
+      "end": 689.26
+    },
+    {
+      "speaker": "",
+      "en": "Why do you have a read of what's here?",
+      "zh": "你读一下这里有什么，怎么样？",
+      "start": 690.32,
+      "end": 692.92
+    },
+    {
+      "speaker": "",
+      "en": "So the title is To Catch a King.",
+      "zh": "所以标题是《To Catch a King》（抓捕国王）。",
+      "start": 693.63,
+      "end": 695.47
+    },
+    {
+      "speaker": "",
+      "en": "And the subtitle says, Anna, I'm going to guess that's Keay.",
+      "zh": "副标题说，Anna，我猜那是 Keay。",
+      "start": 696.31,
+      "end": 699.98
+    },
+    {
+      "speaker": "",
+      "en": "It's a bit of a weird surname.",
+      "zh": "那是一个有点奇怪的姓氏。",
+      "start": 700.54,
+      "end": 701.64
+    },
+    {
+      "speaker": "",
+      "en": "Anna Keay reviews Charles Spencer's book about the hunt for King Charles II during the English Civil War of the 17th century.",
+      "zh": "Anna Keay 评论 Charles Spencer 关于 17 世纪英国内战期间追捕国王查理二世的书。",
+      "start": 701.72,
+      "end": 711.86
+    },
+    {
+      "speaker": "",
+      "en": "Side question.",
+      "zh": "题外话。",
+      "start": 712.76,
+      "end": 713.68
+    },
+    {
+      "speaker": "",
+      "en": "Is Charles Spencer Princess Diana's dad?",
+      "zh": "Charles Spencer 是戴安娜王妃的爸爸吗？",
+      "start": 714.16,
+      "end": 717.49
+    },
+    {
+      "speaker": "",
+      "en": "I think it might be Princess Diana's brother.",
+      "zh": "我想它可能是戴安娜王妃的弟弟。",
+      "start": 719.78,
+      "end": 722.39
+    },
+    {
+      "speaker": "",
+      "en": "Brother, okay.",
+      "zh": "弟弟，好。",
+      "start": 722.51,
+      "end": 723.31
+    },
+    {
+      "speaker": "",
+      "en": "I think he was the guy when Princess Diana died who raised all the money and built all the statues.",
+      "zh": "我想他是戴安娜王妃去世时筹集了所有资金、建了所有雕像的那个人。",
+      "start": 724.13,
+      "end": 731.45
+    },
+    {
+      "speaker": "",
+      "en": "Good knowledge.",
+      "zh": "知识不错。",
+      "start": 732.39,
+      "end": 733.05
+    },
+    {
+      "speaker": "",
+      "en": "Now what makes me laugh Nick, is that, as English people Like genuine little English people who should have studied English history",
+      "zh": "现在让我发笑的是，Nick，作为英国人，像真正的小英国人，应该是学过英国历史的",
+      "start": 733.5,
+      "end": 741.88
+    },
+    {
+      "speaker": "",
+      "en": "Do you know anything about King Charles II?",
+      "zh": "你知道关于国王查理二世的任何事吗？",
+      "start": 741.9,
+      "end": 744.07
+    },
+    {
+      "speaker": "",
+      "en": "King Charles II.",
+      "zh": "国王查理二世。",
+      "start": 744.45,
+      "end": 745.15
+    },
+    {
+      "speaker": "",
+      "en": "Something probably connected with Scotland.",
+      "zh": "可能与苏格兰有关的东西。",
+      "start": 745.27,
+      "end": 748.6
+    },
+    {
+      "speaker": "",
+      "en": "Scotland.",
+      "zh": "苏格兰。",
+      "start": 748.62,
+      "end": 748.86
+    },
+    {
+      "speaker": "",
+      "en": "That's about the extent of my knowledge.",
+      "zh": "那大概就是我知识的范围了。",
+      "start": 751.1,
+      "end": 753.31
+    },
+    {
+      "speaker": "",
+      "en": "Well, I'm sure some of our as always, you know students who were educated in Russia usually have a good idea of English history.",
+      "zh": "嗯，我相信我们的一些，和往常一样，你知道在俄罗斯受教育的学生通常对英国历史有很好的了解。",
+      "start": 753.97,
+      "end": 759.16
+    },
+    {
+      "speaker": "",
+      "en": "If you were sat at home saying, he's the king who hid in the oak tree, you are correct.",
+      "zh": "如果你坐在家里说，他是藏在橡树里的国王，你是对的。",
+      "start": 759.18,
+      "end": 764.33
+    },
+    {
+      "speaker": "",
+      "en": "I didn't know that, Nick.",
+      "zh": "我不知道那个，Nick。",
+      "start": 764.69,
+      "end": 766.27
+    },
+    {
+      "speaker": "",
+      "en": "Until after I read this today.",
+      "zh": "直到我今天读了这个之后。",
+      "start": 766.27,
+      "end": 767.6
+    },
+    {
+      "speaker": "",
+      "en": "But we've already got a clue, I think, in this little title and subtitle, about the type of writing we're about to read.",
+      "zh": "但我觉得，在这个小标题和副标题中，我们已经有一个线索，关于我们即将阅读的写作类型。",
+      "start": 768.06,
+      "end": 777.13
+    },
+    {
+      "speaker": "",
+      "en": "So what is this passage that we're going to read?",
+      "zh": "所以我们要读的这篇文章是什么？",
+      "start": 777.79,
+      "end": 781.24
+    },
+    {
+      "speaker": "",
+      "en": "What is it that we're reading?",
+      "zh": "我们在读的是什么？",
+      "start": 781.34,
+      "end": 782.46
+    },
+    {
+      "speaker": "",
+      "en": "What style will it be written in?",
+      "zh": "它会以什么风格写？",
+      "start": 782.52,
+      "end": 783.86
+    },
+    {
+      "speaker": "",
+      "en": "It's a book review, isn't it?",
+      "zh": "它是一篇书评，不是吗？",
+      "start": 783.88,
+      "end": 784.92
+    },
+    {
+      "speaker": "",
+      "en": "It is a book review.",
+      "zh": "它是一篇书评。",
+      "start": 785.43,
+      "end": 786.95
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 787.17,
+      "end": 787.67
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 787.73,
+      "end": 787.93
+    },
+    {
+      "speaker": "",
+      "en": "So that's kind of important, isn't it?",
+      "zh": "所以那有点重要，不是吗？",
+      "start": 788.01,
+      "end": 789.37
+    },
+    {
+      "speaker": "",
+      "en": "Because this is not somebody talking about Charles II.",
+      "zh": "因为这不是某人在谈论查理二世。",
+      "start": 789.39,
+      "end": 791.88
+    },
+    {
+      "speaker": "",
+      "en": "This is somebody reviewing a book by Charles Spencer.",
+      "zh": "这是某人在评论 Charles Spencer 的一本书。",
+      "start": 792.7,
+      "end": 796.68
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 797.36,
+      "end": 797.54
+    },
+    {
+      "speaker": "",
+      "en": "Who was talking about King Charles II.",
+      "zh": "他谈论的是国王查理二世。",
+      "start": 797.9,
+      "end": 799.61
+    },
+    {
+      "speaker": "",
+      "en": "So you know, when we look at the very first question OK, it says what is the reviewer's main purpose?",
+      "zh": "所以你知道，当我们看第一个问题时，好，它说评论者的主要目的是什么？",
+      "start": 799.64,
+      "end": 807.42
+    },
+    {
+      "speaker": "",
+      "en": "In the first paragraph.",
+      "zh": "在第一段中。",
+      "start": 807.42,
+      "end": 808.94
+    },
+    {
+      "speaker": "",
+      "en": "When they say what is the reviewers' main purpose, whose opinion are we looking for here?",
+      "zh": "当他们说评论者的主要目的是什么时，我们在这里找的是谁的观点？",
+      "start": 809.75,
+      "end": 815.17
+    },
+    {
+      "speaker": "",
+      "en": "The reviewers'.",
+      "zh": "评论者的。",
+      "start": 815.19,
+      "end": 816.19
+    },
+    {
+      "speaker": "",
+      "en": "So that is Anna's opinion or purpose, sorry, not Charles Spencer's purpose.",
+      "zh": "所以那是 Anna 的观点或目的，抱歉，不是 Charles Spencer 的目的。",
+      "start": 816.68,
+      "end": 825.03
+    },
+    {
+      "speaker": "",
+      "en": "So we want to be thinking as we're reading.",
+      "zh": "所以我们在阅读时要思考。",
+      "start": 825.05,
+      "end": 827.6
+    },
+    {
+      "speaker": "",
+      "en": "Essentially, why is Anna Keay telling us all of this information in the first paragraph?",
+      "zh": "本质上，Anna Keay 为什么在第一段告诉我们所有这些信息？",
+      "start": 827.62,
+      "end": 833.99
+    },
+    {
+      "speaker": "",
+      "en": "So the first thing you want to just think about.",
+      "zh": "所以第一件你想思考的事情。",
+      "start": 834.01,
+      "end": 835.69
+    },
+    {
+      "speaker": "",
+      "en": "I mean that sounds quite basic, but But for some students even this can be a little bit confusing.",
+      "zh": "我是说那听起来相当基础，但对一些学生来说，即使这也可能有点困惑。",
+      "start": 835.71,
+      "end": 840.42
+    },
+    {
+      "speaker": "",
+      "en": "The second thing it says.",
+      "zh": "第二件事它说。",
+      "start": 842.12,
+      "end": 843.24
+    },
+    {
+      "speaker": "",
+      "en": "The question says what is the reviewer's main purpose in the first paragraph?",
+      "zh": "问题说，评论者在第一段的主要目的是什么？",
+      "start": 843.7,
+      "end": 848.83
+    },
+    {
+      "speaker": "",
+      "en": "So why is that word main added to that sentence?",
+      "zh": "为什么 main（主要）这个词被加到那个句子里？",
+      "start": 849.27,
+      "end": 852.51
+    },
+    {
+      "speaker": "",
+      "en": "Because I guess there are probably going to be other purposes as well.",
+      "zh": "因为我猜可能还会有其他目的。",
+      "start": 852.53,
+      "end": 856.98
+    },
+    {
+      "speaker": "",
+      "en": "Right, exactly.",
+      "zh": "对，完全正确。",
+      "start": 858.23,
+      "end": 859.19
+    },
+    {
+      "speaker": "",
+      "en": "So what I would say is if you've got that question, what is the main purpose?",
+      "zh": "所以我会说，如果你有那个问题，主要目的是什么？",
+      "start": 859.27,
+      "end": 863.76
+    },
+    {
+      "speaker": "",
+      "en": "And it's a common question.",
+      "zh": "它是一个常见问题。",
+      "start": 863.78,
+      "end": 864.76
+    },
+    {
+      "speaker": "",
+      "en": "We need to be careful of is, you're not?",
+      "zh": "我们需要注意的是，你不是？",
+      "start": 865.26,
+      "end": 867.99
+    },
+    {
+      "speaker": "",
+      "en": "You don't just want to check to see if these things are mentioned?",
+      "zh": "你不只是想检查这些事情是否被提到？",
+      "start": 868.25,
+      "end": 872.14
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm, in the paragraph, right?",
+      "zh": "嗯哼。在段落中，对吧？",
+      "start": 872.2,
+      "end": 874.17
+    },
+    {
+      "speaker": "",
+      "en": "You probably are gonna find all of these pieces of information mentioned, but what you wanna be looking for is the one which is the sort of the overall reason why all of the information has been given.",
+      "zh": "你可能会发现所有这些信息都被提到了，但你要找的是那个总体原因，为什么所有信息都被给出。",
+      "start": 874.87,
+      "end": 888.56
+    },
+    {
+      "speaker": "",
+      "en": "And very simply, very often that's going to be probably.",
+      "zh": "非常简单地，那往往会是可能。",
+      "start": 888.68,
+      "end": 892.14
+    },
+    {
+      "speaker": "",
+      "en": "You know, if you're confusing the exam, I would always look for what takes up the most space in the paragraph, I guess.",
+      "zh": "你知道，如果你在考试中困惑，我总是会看什么在段落中占据最多空间，我猜。",
+      "start": 892.16,
+      "end": 899.95
+    },
+    {
+      "speaker": "",
+      "en": "If one of the options is only half a line or a sentence, It's probably unlikely that it's the main idea.",
+      "zh": "如果其中一个选项只有半行或一句话，它不太可能是主要想法。",
+      "start": 900.01,
+      "end": 906.21
+    },
+    {
+      "speaker": "",
+      "en": "OK, so I mentioned a moment ago Nick, that we've already done a lesson on sort of you know basic, good multiple choice skills or practice.",
+      "zh": "好，所以我刚才提到 Nick，我们已经做了一节关于基本的、好的选择题技巧或做法的课。",
+      "start": 906.93,
+      "end": 917.78
+    },
+    {
+      "speaker": "",
+      "en": "What's the sort of the best way to answer any multiple choice question?",
+      "zh": "回答任何选择题的最好方法是什么？",
+      "start": 918.18,
+      "end": 923.03
+    },
+    {
+      "speaker": "",
+      "en": "To read the question.",
+      "zh": "读问题。",
+      "start": 923.07,
+      "end": 924.67
+    },
+    {
+      "speaker": "",
+      "en": "Understand the key words in the question, what you need to find.",
+      "zh": "理解问题中的关键词，你需要找什么。",
+      "start": 925.62,
+      "end": 928.86
+    },
+    {
+      "speaker": "",
+      "en": "Read the paragraph and try to answer the question in your own words.",
+      "zh": "读段落，试着用你自己的话回答问题。",
+      "start": 930.02,
+      "end": 933.69
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 934.57,
+      "end": 935.32
+    },
+    {
+      "speaker": "",
+      "en": "So what I would say and I think Nick's hit it on the head is if you can ignore the four options you are given.",
+      "zh": "所以我会说，我觉得 Nick 说到点子上了，如果你能忽略给你的四个选项。",
+      "start": 935.32,
+      "end": 942.19
+    },
+    {
+      "speaker": "",
+      "en": "Don't read those before you start reading.",
+      "zh": "在你开始阅读之前不要读那些。",
+      "start": 943.05,
+      "end": 945.28
+    },
+    {
+      "speaker": "",
+      "en": "Nope.",
+      "zh": "不。",
+      "start": 945.64,
+      "end": 945.74
+    },
+    {
+      "speaker": "",
+      "en": "It's going to confuse you.",
+      "zh": "它会让你困惑。",
+      "start": 945.99,
+      "end": 947.26
+    },
+    {
+      "speaker": "",
+      "en": "You've got no context.",
+      "zh": "你没有任何背景。",
+      "start": 947.4,
+      "end": 948.7
+    },
+    {
+      "speaker": "",
+      "en": "My advice would always be, even for a difficult question like this, which is really a summary question, read the paragraph first, as Nick said, to understand the paragraph right.",
+      "zh": "我的建议总是，即使对于这样一个难题，它实际上是一个总结题，先读段落，正如 Nick 说的，理解段落，对吧。",
+      "start": 949.12,
+      "end": 961.91
+    },
+    {
+      "speaker": "",
+      "en": "This is where students go wrong.",
+      "zh": "这就是学生出错的地方。",
+      "start": 961.93,
+      "end": 963.24
+    },
+    {
+      "speaker": "",
+      "en": "I would say, although these questions can be difficult, if you actually understand the paragraph, ironically they can be very, very quick to answer.",
+      "zh": "我会说，虽然这些问题可能很难，但如果你真的理解段落，讽刺的是，它们回答起来可以非常非常快。",
+      "start": 963.5,
+      "end": 972.88
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 972.94,
+      "end": 973.79
+    },
+    {
+      "speaker": "",
+      "en": "So I think what we will do then is Nick for this first paragraph.",
+      "zh": "所以我觉得我们要做的是，Nick，对于这第一段。",
+      "start": 973.8,
+      "end": 978.43
+    },
+    {
+      "speaker": "",
+      "en": "Now, it's quite long and, it is to be honest, it's quite detailed.",
+      "zh": "现在，它相当长，说实话，它相当详细。",
+      "start": 978.5,
+      "end": 981.82
+    },
+    {
+      "speaker": "",
+      "en": "It's a lot of historical facts here.",
+      "zh": "这里有很多历史事实。",
+      "start": 981.84,
+      "end": 983.54
+    },
+    {
+      "speaker": "",
+      "en": "But remember, the facts are not really the important thing.",
+      "zh": "但记住，事实并不是真正重要的东西。",
+      "start": 984.23,
+      "end": 987.15
+    },
+    {
+      "speaker": "",
+      "en": "What's important is just try and think.",
+      "zh": "重要的是试着思考。",
+      "start": 987.25,
+      "end": 989.83
+    },
+    {
+      "speaker": "",
+      "en": "Why is she giving us all of this information?",
+      "zh": "她为什么给我们所有这些信息？",
+      "start": 989.83,
+      "end": 992.91
+    },
+    {
+      "speaker": "",
+      "en": "What is she trying to do in this first paragraph?",
+      "zh": "她在第一段试图做什么？",
+      "start": 992.99,
+      "end": 996.47
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so Charles Spencer's latest book, To Catch a King, tells us the story of the hunt for King Charles II in the six weeks after his resounding defeat at the Battle of Worcester in September 1651.",
+      "zh": "好，所以 Charles Spencer 的最新著作《To Catch a King》，讲述了国王查理二世在 1651 年 9 月伍斯特战役惨败后六周内被追捕的故事。",
+      "start": 998.39,
+      "end": 1015.15
+    },
+    {
+      "speaker": "",
+      "en": "And what a story it is.",
+      "zh": "这真是一个故事。",
+      "start": 1015.69,
+      "end": 1018.67
+    },
+    {
+      "speaker": "",
+      "en": "After his father was executed by the parliamentarians in 1649, the young Charles II sacrificed one of the very principles his father had died for and did a deal with the Scots, thereby accepting Presbyterianism as the national religion in return for being crowned King of Scots.",
+      "zh": "在他父亲 1649 年被议会派处决后，年轻的查理二世牺牲了他父亲为之而死的一个原则，与苏格兰人做了一笔交易，从而接受长老会为国教，以换取被加冕为苏格兰国王。",
+      "start": 1018.67,
+      "end": 1040.54
+    },
+    {
+      "speaker": "",
+      "en": "His arrival in Edinburgh prompted the English Parliamentary Army to invade Scotland in a pre-emptive strike.",
+      "zh": "他抵达爱丁堡，促使英格兰议会军先发制人入侵苏格兰。",
+      "start": 1041.36,
+      "end": 1048.22
+    },
+    {
+      "speaker": "",
+      "en": "This was followed by a Scottish invasion of England.",
+      "zh": "随后苏格兰入侵英格兰。",
+      "start": 1048.87,
+      "end": 1051.69
+    },
+    {
+      "speaker": "",
+      "en": "The two sides finally faced one another at Worcester in the west of England in 1651.",
+      "zh": "双方最终于 1651 年在英格兰西部的伍斯特对峙。",
+      "start": 1052.33,
+      "end": 1058.19
+    },
+    {
+      "speaker": "",
+      "en": "After being comprehensively defeated on the meadows outside the city by the parliamentarian army, the 21-year-old king found himself the subject of a national manhunt, with a huge sum offered for his capture.",
+      "zh": "在城外草地上被议会军彻底击败后，这位 21 岁的国王发现自己成为全国追捕的对象，悬赏巨额抓捕他。",
+      "start": 1058.19,
+      "end": 1072.8
+    },
+    {
+      "speaker": "",
+      "en": "Over the following six weeks, he managed, through a series of heart-poundingly close escapes, to evade the parliamentarians, before seeking refuge in France.",
+      "zh": "在接下来的六周里，他通过一系列惊心动魄的险险逃脱，成功躲避了议会派，然后在法国寻求庇护。",
+      "start": 1072.8,
+      "end": 1082.55
+    },
+    {
+      "speaker": "",
+      "en": "For the next nine years, the penniless and defeated Charles wandered around Europe with only a small group of loyal supporters.",
+      "zh": "在接下来的九年里，身无分文、被击败的查理带着一小群忠诚的支持者在欧洲游荡。",
+      "start": 1083.19,
+      "end": 1090.97
+    },
+    {
+      "speaker": "",
+      "en": "Thank you, Nick.",
+      "zh": "谢谢你，Nick。",
+      "start": 1092.1,
+      "end": 1092.86
+    },
+    {
+      "speaker": "",
+      "en": "I was right about Scotland.",
+      "zh": "我关于苏格兰是对的。",
+      "start": 1092.94,
+      "end": 1093.9
+    },
+    {
+      "speaker": "",
+      "en": "Beautifully.",
+      "zh": "非常对。",
+      "start": 1094.02,
+      "end": 1094.92
+    },
+    {
+      "speaker": "",
+      "en": "You were completely right about Scotland.",
+      "zh": "你关于苏格兰完全正确。",
+      "start": 1094.94,
+      "end": 1096.79
+    },
+    {
+      "speaker": "",
+      "en": "That impressed me.",
+      "zh": "那让我印象深刻。",
+      "start": 1096.81,
+      "end": 1097.57
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1097.87,
+      "end": 1098.07
+    },
+    {
+      "speaker": "",
+      "en": "So I understand for students it can be a little bit overwhelming, right?",
+      "zh": "所以我理解对学生来说这可能有点 overwhelming（令人不知所措），对吧？",
+      "start": 1098.91,
+      "end": 1103.34
+    },
+    {
+      "speaker": "",
+      "en": "We've got a lot of technical, we've got difficult English names, right?",
+      "zh": "我们有很多技术性的，我们有难的英文名字，对吧？",
+      "start": 1103.36,
+      "end": 1107.23
+    },
+    {
+      "speaker": "",
+      "en": "The Battle of Worcester.",
+      "zh": "伍斯特战役。",
+      "start": 1107.31,
+      "end": 1108.47
+    },
+    {
+      "speaker": "",
+      "en": "We've got Political parties, right?",
+      "zh": "我们有政党，对吧？",
+      "start": 1109.01,
+      "end": 1111.94
+    },
+    {
+      "speaker": "",
+      "en": "The parliamentarians.",
+      "zh": "议会派。",
+      "start": 1111.98,
+      "end": 1113.22
+    },
+    {
+      "speaker": "",
+      "en": "We've got religions, the Presbyterianism, which looks similar to parliamentarians, right?",
+      "zh": "我们有宗教，长老会，它看起来与议会派相似，对吧？",
+      "start": 1113.6,
+      "end": 1119.57
+    },
+    {
+      "speaker": "",
+      "en": "We've got dates.",
+      "zh": "我们有日期。",
+      "start": 1119.77,
+      "end": 1120.63
+    },
+    {
+      "speaker": "",
+      "en": "It's a lot of information.",
+      "zh": "这是很多信息。",
+      "start": 1121.25,
+      "end": 1122.65
+    },
+    {
+      "speaker": "",
+      "en": "The good news is, though, we don't actually have to understand all of the information, right?",
+      "zh": "好消息是，不过，我们实际上不必理解所有信息，对吧？",
+      "start": 1122.99,
+      "end": 1128.24
+    },
+    {
+      "speaker": "",
+      "en": "We don't.",
+      "zh": "我们不必。",
+      "start": 1128.66,
+      "end": 1130.41
+    },
+    {
+      "speaker": "",
+      "en": "What is the writer doing?",
+      "zh": "作者在做什么？",
+      "start": 1130.41,
+      "end": 1132.61
+    },
+    {
+      "speaker": "",
+      "en": "So once you've read the first paragraph, and I would read it exactly as Nick did there.",
+      "zh": "所以一旦你读了第一段，我会像 Nick 那样读它。",
+      "start": 1132.63,
+      "end": 1137.39
+    },
+    {
+      "speaker": "",
+      "en": "By the way, if you found it difficult to listen to, I'm not surprised, right?",
+      "zh": "顺便说一下，如果你觉得听起来很难，我不惊讶，对吧？",
+      "start": 1137.83,
+      "end": 1141.76
+    },
+    {
+      "speaker": "",
+      "en": "Reading is different to listening.",
+      "zh": "阅读与听力不同。",
+      "start": 1141.82,
+      "end": 1143.54
+    },
+    {
+      "speaker": "",
+      "en": "So if you go to the blog again, you'll find the post for this episode.",
+      "zh": "所以如果你再去博客，你会找到这一期的文章。",
+      "start": 1143.6,
+      "end": 1147.56
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to put these sections of the text up there so you can actually read them while you listen.",
+      "zh": "我会把文本的这些部分放在那里，这样你可以在听的同时真正阅读它们。",
+      "start": 1147.56,
+      "end": 1153.1
+    },
+    {
+      "speaker": "",
+      "en": "Once you've read it and you've kind of understood it as best you can, I would then, as you said...",
+      "zh": "一旦你读了它，并尽可能理解了它，我会然后，正如你说的……",
+      "start": 1153.12,
+      "end": 1161.43
+    },
+    {
+      "speaker": "",
+      "en": "Go through each of the options and try to see which of them match best what you have read.",
+      "zh": "过每一个选项，试着看哪个与你读到的最匹配。",
+      "start": 1161.43,
+      "end": 1166.99
+    },
+    {
+      "speaker": "",
+      "en": "Nick, before we look at the options in your own words, what do you think she's really doing in that paragraph?",
+      "zh": "Nick，在我们用你自己的话看选项之前，你觉得她在那一段真正在做什么？",
+      "start": 1167.01,
+      "end": 1173.35
+    },
+    {
+      "speaker": "",
+      "en": "Well, she's definitely not talking about the book itself.",
+      "zh": "嗯，她肯定不是在谈论这本书本身。",
+      "start": 1173.37,
+      "end": 1177.84
+    },
+    {
+      "speaker": "",
+      "en": "Really?",
+      "zh": "真的？",
+      "start": 1178.55,
+      "end": 1178.99
+    },
+    {
+      "speaker": "",
+      "en": "No, she's not.",
+      "zh": "不，她不是。",
+      "start": 1179.23,
+      "end": 1180.03
+    },
+    {
+      "speaker": "",
+      "en": "She does have a couple of comments here.",
+      "zh": "她确实在这里有几句评论。",
+      "start": 1180.05,
+      "end": 1181.47
+    },
+    {
+      "speaker": "",
+      "en": "She says, 'and what a story it is', but that's not really about Charles Spencer's book.",
+      "zh": "她说，这真是一个故事，但那并不是真的关于 Charles Spencer 的书。",
+      "start": 1181.53,
+      "end": 1185.82
+    },
+    {
+      "speaker": "",
+      "en": "That's about the story of what happened to King Charles II.",
+      "zh": "那是关于国王查理二世发生了什么的故事。",
+      "start": 1185.88,
+      "end": 1188.34
+    },
+    {
+      "speaker": "",
+      "en": "Yes, exactly.",
+      "zh": "是的，完全正确。",
+      "start": 1189.4,
+      "end": 1190.73
+    },
+    {
+      "speaker": "",
+      "en": "So I would say she's really here given a very short summary, hasn't she?",
+      "zh": "所以我会说她在这里真的给了一个非常简短的总结，不是吗？",
+      "start": 1190.77,
+      "end": 1195.03
+    },
+    {
+      "speaker": "",
+      "en": "Of the beginning of of the story.",
+      "zh": "关于故事的开头。",
+      "start": 1195.67,
+      "end": 1199.12
+    },
+    {
+      "speaker": "",
+      "en": "Now, i guess, if you think about, you know this is this is a real book review.",
+      "zh": "现在，我猜，如果你想，你知道这是一篇真实的书评。",
+      "start": 1199.14,
+      "end": 1203.05
+    },
+    {
+      "speaker": "",
+      "en": "Why would she start from there?",
+      "zh": "她为什么从那里开始？",
+      "start": 1203.17,
+      "end": 1205.08
+    },
+    {
+      "speaker": "",
+      "en": "Well, i guess it's kind of introducing the reader of the review to the sort of the story of of what charles spencer's written, like the sort of the key details of what happened, i guess.",
+      "zh": "嗯，我猜它有点在向评论的读者介绍 Charles Spencer 所写故事的那种，发生了什么的关键细节，我猜。",
+      "start": 1205.12,
+      "end": 1217.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I mean if, like me, you know nothing about history, before you start reading a book, you probably want to know the basics of who Charles II was and you know why he",
+      "zh": "对，我是说如果像我一样，你对历史一无所知，在你开始读一本书之前，你可能想知道查理二世是谁的基本情况，以及你知道为什么他",
+      "start": 1218.88,
+      "end": 1231.27
+    },
+    {
+      "speaker": "",
+      "en": "Yes, and why he needed to escape, essentially.",
+      "zh": "是的，以及为什么他需要逃跑，本质上。",
+      "start": 1231.28,
+      "end": 1234.67
+    },
+    {
+      "speaker": "",
+      "en": "So based on that.",
+      "zh": "所以基于这一点。",
+      "start": 1235.95,
+      "end": 1237.27
+    },
+    {
+      "speaker": "",
+      "en": "So again, that's the sort of thing you want to be thinking to yourself like what have I got here?",
+      "zh": "所以同样，那是你想对自己思考的那种事情，比如我这里有什么？",
+      "start": 1237.31,
+      "end": 1241.34
+    },
+    {
+      "speaker": "",
+      "en": "I've got a lot of factual information, right?",
+      "zh": "我有很多事实信息，对吧？",
+      "start": 1241.36,
+      "end": 1243.28
+    },
+    {
+      "speaker": "",
+      "en": "She's not reviewing the book.",
+      "zh": "她不是在评论这本书。",
+      "start": 1243.3,
+      "end": 1244.8
+    },
+    {
+      "speaker": "",
+      "en": "She's really telling me what happened to Charles II.",
+      "zh": "她真的在告诉我查理二世发生了什么。",
+      "start": 1244.82,
+      "end": 1247.77
+    },
+    {
+      "speaker": "",
+      "en": "I don't really understand all of the words, but it seems to be some sort of description.",
+      "zh": "我不太理解所有的词，但它似乎是某种描述。",
+      "start": 1248.57,
+      "end": 1252.6
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1252.61,
+      "end": 1253.08
+    },
+    {
+      "speaker": "",
+      "en": "Once you've got that, start going through the options.",
+      "zh": "一旦你有了那个，开始过选项。",
+      "start": 1253.64,
+      "end": 1257.47
+    },
+    {
+      "speaker": "",
+      "en": "And I would think some of them you will be able to dismiss quite quickly.",
+      "zh": "我想其中一些将能够很快被排除。",
+      "start": 1257.69,
+      "end": 1261.76
+    },
+    {
+      "speaker": "",
+      "en": "Some of them.",
+      "zh": "其中一些。",
+      "start": 1262.36,
+      "end": 1262.7
+    },
+    {
+      "speaker": "",
+      "en": "We may think of the answer, but I would always look at all four before you lock in your answer.",
+      "zh": "我们可能会想到答案，但我总是会在锁定答案之前看全部四个。",
+      "start": 1262.74,
+      "end": 1268.21
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1268.25,
+      "end": 1268.6
+    },
+    {
+      "speaker": "",
+      "en": "A bit like who wants to be a millionaire.",
+      "zh": "有点像《谁想成为百万富翁》。",
+      "start": 1268.6,
+      "end": 1270.26
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1271.02,
+      "end": 1271.24
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1271.72,
+      "end": 1272.12
+    },
+    {
+      "speaker": "",
+      "en": "So A says to describe what happened during the Battle of Worcester.",
+      "zh": "所以 A 说，描述伍斯特战役期间发生了什么。",
+      "start": 1272.14,
+      "end": 1276.93
+    },
+    {
+      "speaker": "",
+      "en": "So you know, if we just use the basic premise of the main idea, will probably take up the most of the passage.",
+      "zh": "所以你知道，如果我们只用主要想法的基本前提，它可能会占据文章的大部分。",
+      "start": 1278.8,
+      "end": 1287.23
+    },
+    {
+      "speaker": "",
+      "en": "How much information here is about the Battle of Worcester?",
+      "zh": "这里有多少信息是关于伍斯特战役的？",
+      "start": 1287.27,
+      "end": 1290.29
+    },
+    {
+      "speaker": "",
+      "en": "Well, I think we can also look at the first word in this type of question, because they use this type of question quite a lot in multiple choice questions.",
+      "zh": "嗯，我觉得我们也可以看这种问题中的第一个词，因为他们在选择题中经常使用这种问题。",
+      "start": 1290.35,
+      "end": 1297.71
+    },
+    {
+      "speaker": "",
+      "en": "And we've got four very different things.",
+      "zh": "我们有四个非常不同的东西。",
+      "start": 1297.87,
+      "end": 1300.77
+    },
+    {
+      "speaker": "",
+      "en": "Well, we've got three very different things.",
+      "zh": "嗯，我们有三个非常不同的东西。",
+      "start": 1300.77,
+      "end": 1303.3
+    },
+    {
+      "speaker": "",
+      "en": "A couple of them are quite similar, which is typical for multiple choice questions.",
+      "zh": "其中几个相当相似，这对选择题来说是典型的。",
+      "start": 1303.36,
+      "end": 1308.39
+    },
+    {
+      "speaker": "",
+      "en": "You do often get two which could be the answer or look really like they could be the answer.",
+      "zh": "你经常会得到两个可能是答案，或者看起来真的可能是答案的。",
+      "start": 1308.41,
+      "end": 1312.78
+    },
+    {
+      "speaker": "",
+      "en": "The first one says to describe what happened during the Battle of Worcester.",
+      "zh": "第一个说，描述伍斯特战役期间发生了什么。",
+      "start": 1313.48,
+      "end": 1315.9
+    },
+    {
+      "speaker": "",
+      "en": "The Battle of Worcester is mentioned, but there is no description of what happened during it.",
+      "zh": "伍斯特战役被提到了，但没有描述期间发生了什么。",
+      "start": 1316.29,
+      "end": 1320.97
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 1321.65,
+      "end": 1322.39
+    },
+    {
+      "speaker": "",
+      "en": "So I totally agree Nick.",
+      "zh": "所以我完全同意 Nick。",
+      "start": 1322.85,
+      "end": 1324.41
+    },
+    {
+      "speaker": "",
+      "en": "If it says and we'll look at those keywords in a moment but if it says the main idea is to describe something, you would expect a detailed description, wouldn't you?",
+      "zh": "如果它说，我们一会儿会看那些关键词，但如果它说主要想法是描述某事，你会期待一个详细的描述，不是吗？",
+      "start": 1324.43,
+      "end": 1333.68
+    },
+    {
+      "speaker": "",
+      "en": "You would.",
+      "zh": "你会。",
+      "start": 1333.7,
+      "end": 1334.22
+    },
+    {
+      "speaker": "",
+      "en": "And here, as you said, it's just mentioned that he was defeated at the Battle of Worcester.",
+      "zh": "在这里，正如你说的，只是提到他在伍斯特战役中被击败了。",
+      "start": 1334.39,
+      "end": 1339.72
+    },
+    {
+      "speaker": "",
+      "en": "That is it, right?",
+      "zh": "就是这样，对吧？",
+      "start": 1340.54,
+      "end": 1341.6
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't really go through that in any more detail.",
+      "zh": "它并没有更详细地讲述那件事。",
+      "start": 1341.62,
+      "end": 1345.43
+    },
+    {
+      "speaker": "",
+      "en": "What about B then?",
+      "zh": "那 B 呢？",
+      "start": 1345.93,
+      "end": 1346.77
+    },
+    {
+      "speaker": "",
+      "en": "To give an account of the circumstances leading to Charles II's escape.",
+      "zh": "叙述导致查理二世逃跑的情况。",
+      "start": 1346.81,
+      "end": 1351.24
+    },
+    {
+      "speaker": "",
+      "en": "Well, this one I think is probably the answer.",
+      "zh": "嗯，我觉得这个可能是答案。",
+      "start": 1352.55,
+      "end": 1354.91
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1355.89,
+      "end": 1356.33
+    },
+    {
+      "speaker": "",
+      "en": "Why do you think that?",
+      "zh": "你为什么这么想？",
+      "start": 1356.35,
+      "end": 1357.33
+    },
+    {
+      "speaker": "",
+      "en": "Because it does talk about the circumstances.",
+      "zh": "因为它确实谈到了情况。",
+      "start": 1357.47,
+      "end": 1360.54
+    },
+    {
+      "speaker": "",
+      "en": "It's what was happening during this time.",
+      "zh": "是这段时间发生的事情。",
+      "start": 1360.64,
+      "end": 1362.52
+    },
+    {
+      "speaker": "",
+      "en": "His father died, troubles with Scotland, religion, battles, things like that, the army after him.",
+      "zh": "他父亲死了，与苏格兰的麻烦，宗教，战役，诸如此类，军队在追他。",
+      "start": 1363.42,
+      "end": 1369.89
+    },
+    {
+      "speaker": "",
+      "en": "So, I mean, these are, it's this kind of timeline, isn't it, of what happened?",
+      "zh": "所以，我是说，这些是，它是这种时间线，不是吗，发生了什么？",
+      "start": 1370.45,
+      "end": 1375.46
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1375.48,
+      "end": 1375.58
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 1376.05,
+      "end": 1376.71
+    },
+    {
+      "speaker": "",
+      "en": "So, I mean, give an account of is actually quite similar.",
+      "zh": "所以，我是说，give an account of 实际上相当相似。",
+      "start": 1376.77,
+      "end": 1379.82
+    },
+    {
+      "speaker": "",
+      "en": "It's almost a synonym of to describe.",
+      "zh": "它几乎是 to describe 的同义词。",
+      "start": 1380.1,
+      "end": 1382.02
+    },
+    {
+      "speaker": "",
+      "en": "But I think what is described here is not the Battle of Worcester, but it is the circumstances.",
+      "zh": "但我觉得这里描述的不是伍斯特战役，而是情况。",
+      "start": 1382.48,
+      "end": 1387.29
+    },
+    {
+      "speaker": "",
+      "en": "And there's a lot of circumstances that led to Charles II's escape.",
+      "zh": "有很多导致查理二世逃跑的情况。",
+      "start": 1387.47,
+      "end": 1392.06
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, if this was the exam, I definitely have a little pencil mark next to B.",
+      "zh": "所以你知道，如果这是考试，我肯定会在 B 旁边做一个小铅笔标记。",
+      "start": 1392.5,
+      "end": 1396.73
+    },
+    {
+      "speaker": "",
+      "en": "What about C then, to provide details of the parliamentarians' political views?",
+      "zh": "那 C 呢，提供议会派政治观点的细节？",
+      "start": 1396.73,
+      "end": 1402.04
+    },
+    {
+      "speaker": "",
+      "en": "Well again, we do have a lot of details here which I guess is kind of similar, to give an account of.",
+      "zh": "嗯同样，我们这里确实有很多细节，我猜有点类似于叙述。",
+      "start": 1402.7,
+      "end": 1409.27
+    },
+    {
+      "speaker": "",
+      "en": "But their political views are not mentioned anywhere.",
+      "zh": "但他们的政治观点在任何地方都没有被提到。",
+      "start": 1411.43,
+      "end": 1414.68
+    },
+    {
+      "speaker": "",
+      "en": "No, I mean, they're kind of very, very touched upon.",
+      "zh": "不，我是说，它们有点非常非常被触及。",
+      "start": 1416.57,
+      "end": 1420.94
+    },
+    {
+      "speaker": "",
+      "en": "I think about you know, we know that they're not going to be happy.",
+      "zh": "我想你知道，我们知道他们不会高兴。",
+      "start": 1420.98,
+      "end": 1424.84
+    },
+    {
+      "speaker": "",
+      "en": "Yeah for his making a deal with the Scots, but there is no real explanation or step-by-step detailing of their political views.",
+      "zh": "对，因为他与苏格兰人做交易，但没有真正的解释或逐步详述他们的政治观点。",
+      "start": 1424.86,
+      "end": 1436.73
+    },
+    {
+      "speaker": "",
+      "en": "Is there?",
+      "zh": "有吗？",
+      "start": 1436.79,
+      "end": 1437.23
+    },
+    {
+      "speaker": "",
+      "en": "We just have to sort of assume that or infer that from the text.",
+      "zh": "我们只能假设或从文本中推断。",
+      "start": 1437.25,
+      "end": 1441.19
+    },
+    {
+      "speaker": "",
+      "en": "So, as you said, I think so far for A and C, although the Battle of Worcester and the parliamentarians' views are mentioned, they're not described, or there aren't that many details provided about them, which means that it's not true.",
+      "zh": "所以，正如你说的，我觉得你知道，到目前为止对于 A 和 C，虽然伍斯特战役和议会派的观点被提到了，但它们没有被描述，或者没有提供那么多关于它们的细节，这意味着它不是真的。",
+      "start": 1441.66,
+      "end": 1457.26
+    },
+    {
+      "speaker": "",
+      "en": "So what about D to compare?",
+      "zh": "那 D 比较呢？",
+      "start": 1457.9,
+      "end": 1460.09
+    },
+    {
+      "speaker": "",
+      "en": "So this is completely different, isn't it?",
+      "zh": "所以这完全不同，不是吗？",
+      "start": 1460.13,
+      "end": 1461.63
+    },
+    {
+      "speaker": "",
+      "en": "Compare Charles II's beliefs with those of his father.",
+      "zh": "比较查理二世的信仰与他父亲的信仰。",
+      "start": 1461.65,
+      "end": 1465.46
+    },
+    {
+      "speaker": "",
+      "en": "Well, we don't even know what Charles II's beliefs were, let alone what his father's beliefs were.",
+      "zh": "嗯，我们甚至不知道查理二世的信仰是什么，更不用说他父亲的信仰了。",
+      "start": 1465.62,
+      "end": 1470.69
+    },
+    {
+      "speaker": "",
+      "en": "There's no comparison at all in this paragraph.",
+      "zh": "这一段根本没有比较。",
+      "start": 1470.71,
+      "end": 1473.54
+    },
+    {
+      "speaker": "",
+      "en": "I mean I guess there's the sentence that said Charles II sacrificed one of the very principles his fathers had died for.",
+      "zh": "我是说我猜有那句话说，查理二世牺牲了他父亲为之而死的一个原则。",
+      "start": 1474.7,
+      "end": 1482.46
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I guess actually, yeah, you might see that as a comparison.",
+      "zh": "对，我猜实际上，对，你可能把那看作比较。",
+      "start": 1482.74,
+      "end": 1486.06
+    },
+    {
+      "speaker": "",
+      "en": "And it is a comparison, but it's a comparison of one... Belief.",
+      "zh": "它确实是一个比较，但它是一个……信仰的比较。",
+      "start": 1486.62,
+      "end": 1491.19
+    },
+    {
+      "speaker": "",
+      "en": "Principle or one belief.",
+      "zh": "原则或一个信仰。",
+      "start": 1491.83,
+      "end": 1493.15
+    },
+    {
+      "speaker": "",
+      "en": "And again, although that is mentioned, that is not what the whole paragraph is about.",
+      "zh": "同样，虽然那被提到了，但那不是整段的内容。",
+      "start": 1493.25,
+      "end": 1499.07
+    },
+    {
+      "speaker": "",
+      "en": "If that was the main purpose, we would have, you know, a description of...",
+      "zh": "如果那是主要目的，我们会有，你知道，对……的描述",
+      "start": 1499.71,
+      "end": 1504.78
+    },
+    {
+      "speaker": "",
+      "en": "Charles II's beliefs, a description of his father's belief, how they differed.",
+      "zh": "查理二世的信仰，他父亲信仰的描述，它们如何不同。",
+      "start": 1505.16,
+      "end": 1508.99
+    },
+    {
+      "speaker": "",
+      "en": "It would be much, much more detailed.",
+      "zh": "它会详细得多得多。",
+      "start": 1509.17,
+      "end": 1511.16
+    },
+    {
+      "speaker": "",
+      "en": "It would.",
+      "zh": "它会。",
+      "start": 1511.18,
+      "end": 1511.46
+    },
+    {
+      "speaker": "",
+      "en": "So I would say, Nick, I am very happy to lock in B.",
+      "zh": "所以我会说，Nick，我很乐意锁定 B。",
+      "start": 1512.08,
+      "end": 1516.37
+    },
+    {
+      "speaker": "",
+      "en": "Do, do, do.",
+      "zh": "嘟，嘟，嘟。",
+      "start": 1516.39,
+      "end": 1518.9
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1518.92,
+      "end": 1519.02
+    },
+    {
+      "speaker": "",
+      "en": "Correct.",
+      "zh": "正确。",
+      "start": 1519.02,
+      "end": 1519.72
+    },
+    {
+      "speaker": "",
+      "en": "Now, as you said again Nick, I think what we've already started to do is those keywords that come at the very beginning of these options, these what I would call function words to describe, to give an account, to provide details,",
+      "zh": "现在，正如你再次说的 Nick，我觉得我们已经开始做的是，那些出现在这些选项最开头的关键词，我称之为功能词，to describe（描述）、to give an account（叙述）、to provide details（提供细节），",
+      "start": 1521.7,
+      "end": 1537.11
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1537.17,
+      "end": 1537.66
+    },
+    {
+      "speaker": "",
+      "en": "You really want to pay attention to those, right?",
+      "zh": "你真的想注意那些，对吧？",
+      "start": 1537.66,
+      "end": 1539.85
+    },
+    {
+      "speaker": "",
+      "en": "Because they're telling you the type of information that you're looking for.",
+      "zh": "因为它们告诉你你正在寻找的信息类型。",
+      "start": 1539.87,
+      "end": 1545.08
+    },
+    {
+      "speaker": "",
+      "en": "Brilliant.",
+      "zh": "太好了。",
+      "start": 1545.1,
+      "end": 1545.68
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so let's then move on to question 37, which is our second question today.",
+      "zh": "好，那么让我们进入第 37 题，这是我们今天的第二个问题。",
+      "start": 1545.81,
+      "end": 1553.28
+    },
+    {
+      "speaker": "",
+      "en": "Do you want to read that for us, Nick?",
+      "zh": "你想为我们读那个吗，Nick？",
+      "start": 1553.3,
+      "end": 1554.62
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1554.64,
+      "end": 1554.74
+    },
+    {
+      "speaker": "",
+      "en": "Why does the reviewer include examples of the fugitive's behavior in the third paragraph?",
+      "zh": "为什么评论者在第三段中包括逃亡者行为的例子？",
+      "start": 1556.78,
+      "end": 1563.37
+    },
+    {
+      "speaker": "",
+      "en": "Okay, great.",
+      "zh": "好，很好。",
+      "start": 1564.71,
+      "end": 1565.07
+    },
+    {
+      "speaker": "",
+      "en": "So now we're being asked not to identify the main purpose of a paragraph, but we've really been asked to identify.",
+      "zh": "所以现在我们被要求不是识别一段的主要目的，而是我们真的被要求识别。",
+      "start": 1565.62,
+      "end": 1572.32
+    },
+    {
+      "speaker": "",
+      "en": "You know why has the writer given us these examples?",
+      "zh": "你知道为什么作者给我们这些例子？",
+      "start": 1572.36,
+      "end": 1577.31
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1577.79,
+      "end": 1577.92
+    },
+    {
+      "speaker": "",
+      "en": "What are they trying to illustrate or show us by using those examples?",
+      "zh": "他们试图通过使用那些例子来说明或向我们展示什么？",
+      "start": 1577.92,
+      "end": 1583.17
+    },
+    {
+      "speaker": "",
+      "en": "So we can use some of our basic academic knowledge you know skills here to sort of logically think about where we're going to find our information um.",
+      "zh": "所以我们可以在这里使用一些我们基本的学术知识，你知道技能，来逻辑地思考我们将在哪里找到我们的信息，嗯。",
+      "start": 1583.87,
+      "end": 1594.94
+    },
+    {
+      "speaker": "",
+      "en": "We did a podcast ages ago mate, about um, where you should put examples in your paragraph, Because a lot of students mistakenly think that examples always finish a paragraph.",
+      "zh": "我们很久以前做过一个播客，伙计，关于嗯，你应该把例子放在段落的哪里，因为很多学生错误地认为例子总是结束一段。",
+      "start": 1596.11,
+      "end": 1608.33
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, unfortunately.",
+      "zh": "对，不幸的是。",
+      "start": 1608.35,
+      "end": 1610.47
+    },
+    {
+      "speaker": "",
+      "en": "But where should an example come, I guess?",
+      "zh": "但例子应该放在哪里，我猜？",
+      "start": 1610.49,
+      "end": 1612.98
+    },
+    {
+      "speaker": "",
+      "en": "An example should come in the middle.",
+      "zh": "例子应该放在中间。",
+      "start": 1613.02,
+      "end": 1614.35
+    },
+    {
+      "speaker": "",
+      "en": "Right, Nick, I totally agree.",
+      "zh": "对，Nick，我完全同意。",
+      "start": 1615.32,
+      "end": 1616.69
+    },
+    {
+      "speaker": "",
+      "en": "They do tend to come in the middle.",
+      "zh": "它们确实往往出现在中间。",
+      "start": 1616.73,
+      "end": 1618.43
+    },
+    {
+      "speaker": "",
+      "en": "Let's be a little bit more specific.",
+      "zh": "让我们更具体一点。",
+      "start": 1618.86,
+      "end": 1620.46
+    },
+    {
+      "speaker": "",
+      "en": "What sentences would probably be around or before an example?",
+      "zh": "什么句子可能会在例子周围或之前？",
+      "start": 1620.6,
+      "end": 1626.58
+    },
+    {
+      "speaker": "",
+      "en": "Well, usually it's when someone sort of illustrates something or makes a point.",
+      "zh": "嗯，通常是当某人有点说明某事或提出一个观点时。",
+      "start": 1627.05,
+      "end": 1631.24
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1632.35,
+      "end": 1632.55
+    },
+    {
+      "speaker": "",
+      "en": "And they want to use an example to demonstrate or to highlight that point.",
+      "zh": "他们想用一个例子来证明或突出那个观点。",
+      "start": 1632.57,
+      "end": 1637.01
+    },
+    {
+      "speaker": "",
+      "en": "Show that it's true, basically.",
+      "zh": "基本上显示它是真的。",
+      "start": 1637.09,
+      "end": 1639.05
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 1639.89,
+      "end": 1640.53
+    },
+    {
+      "speaker": "",
+      "en": "So you know.",
+      "zh": "所以你知道。",
+      "start": 1640.91,
+      "end": 1641.28
+    },
+    {
+      "speaker": "",
+      "en": "That's why when I tell students, you can put an example at the very end of a paragraph if that sentence, that example, directly proves something you have mentioned in the previous sentence.",
+      "zh": "那就是为什么当我告诉学生，你可以把例子放在段落的最后，如果那个句子，那个例子，直接证明了你在前一句中提到的某事。",
+      "start": 1641.54,
+      "end": 1654.42
+    },
+    {
+      "speaker": "",
+      "en": "Essentially,",
+      "zh": "本质上，",
+      "start": 1654.44,
+      "end": 1654.94
+    },
+    {
+      "speaker": "",
+      "en": "So you know, if you're going to say many people today work long hours, then you're going to put the example after that.",
+      "zh": "所以你知道，如果你要说今天许多人工作时间长，然后你把例子放在那之后。",
+      "start": 1655.24,
+      "end": 1662.19
+    },
+    {
+      "speaker": "",
+      "en": "For example, teachers today typically work 50 hours a week.",
+      "zh": "例如，今天的教师通常每周工作 50 小时。",
+      "start": 1662.31,
+      "end": 1666.32
+    },
+    {
+      "speaker": "",
+      "en": "That example of teachers is making clear or illustrating the sentence that came directly before.",
+      "zh": "教师的那个例子正在澄清或说明紧接在前面的句子。",
+      "start": 1666.72,
+      "end": 1672.83
+    },
+    {
+      "speaker": "",
+      "en": "So if we think about this one when it says why does the reviewer include examples of the fugitive's behavior in the third paragraph?",
+      "zh": "所以如果我们想这个，当它说为什么评论者在第三段中包括逃亡者行为的例子时？",
+      "start": 1673.55,
+      "end": 1681.07
+    },
+    {
+      "speaker": "",
+      "en": "Well, What might be a logical way to answer this question?",
+      "zh": "嗯，回答这个问题的逻辑方法可能是什么？",
+      "start": 1681.75,
+      "end": 1685.31
+    },
+    {
+      "speaker": "",
+      "en": "To read the sentence before the examples are introduced.",
+      "zh": "读例子被引入之前的句子。",
+      "start": 1686.15,
+      "end": 1688.5
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, read the.",
+      "zh": "对，读。",
+      "start": 1689.19,
+      "end": 1690.39
+    },
+    {
+      "speaker": "",
+      "en": "Read the paragraph, as always, from start to finish, but then think to yourself what were the examples?",
+      "zh": "读段落，和往常一样，从头到尾，但然后对自己想，例子是什么？",
+      "start": 1690.67,
+      "end": 1696.39
+    },
+    {
+      "speaker": "",
+      "en": "And then have a look at the sentence before to see what they are illustrating.",
+      "zh": "然后看前面的句子，看看它们在说明什么。",
+      "start": 1696.65,
+      "end": 1701.3
+    },
+    {
+      "speaker": "",
+      "en": "So nick, i think i think we'll get you to read this paragraph as well.",
+      "zh": "所以 Nick，我想我想我们也让你读这一段。",
+      "start": 1702.02,
+      "end": 1704.88
+    },
+    {
+      "speaker": "",
+      "en": "Some of the later ones, you might have to go to the blog to read them, but why don't we do this one?",
+      "zh": "后面的一些，你可能不得不去博客读它们，但我们为什么不做这个呢？",
+      "start": 1704.96,
+      "end": 1709.03
+    },
+    {
+      "speaker": "",
+      "en": "One of the joys of Spencer's book, a result not least of its use of Charles II's own narrative as well as those of his supporters, is just how close the reader gets to the action.",
+      "zh": "Spencer 这本书的乐趣之一，这在很大程度上是由于它使用了查理二世自己的叙述以及他的支持者的叙述，就是读者离行动有多近。",
+      "start": 1709.72,
+      "end": 1721.61
+    },
+    {
+      "speaker": "",
+      "en": "The day-by-day retelling of the fugitive's doings provides delicious details: the cutting of the king's long hair with agricultural shears, the use of walnut leaves to dye his pale skin, and the day Charles spent lying on the branch of the great oak tree in Boscobel Wood as the parliamentary soldiers scoured the forest floor below.",
+      "zh": "对逃亡者行为的逐日复述提供了美味的细节：用农用剪刀剪国王的长发，用胡桃叶染他苍白的皮肤，以及查理在 Boscobel Wood 的大橡树枝上躺了一天，而议会士兵在下面搜查森林地面。",
+      "start": 1721.61,
+      "end": 1745.87
+    },
+    {
+      "speaker": "",
+      "en": "Spencer draws out both the humour, such as the preposterous refusal of Charles's friend, Henry Wilmot, to adopt disguise on the grounds that it was beneath his dignity, and the emotional tension when the secret of the king's presence was cautiously revealed to his supporters.",
+      "zh": "Spencer 既引出了幽默，比如查理的朋友 Henry Wilmot 荒谬地拒绝伪装，理由是那有损他的尊严，也引出了当国王在场的秘密被谨慎地透露给他的支持者时的情感紧张。",
+      "start": 1745.91,
+      "end": 1764.32
+    },
+    {
+      "speaker": "",
+      "en": "Wonderful.",
+      "zh": "太棒了。",
+      "start": 1766.03,
+      "end": 1766.73
+    },
+    {
+      "speaker": "",
+      "en": "So the question is asking us to examine examples of the fugitive's behaviour.",
+      "zh": "所以问题要求我们检查逃亡者行为的例子。",
+      "start": 1767.2,
+      "end": 1772.49
+    },
+    {
+      "speaker": "",
+      "en": "Most of this paragraph actually, isn't it, is examples of the fugitive's behaviour.",
+      "zh": "这一段的大部分实际上，不是吗，是逃亡者行为的例子。",
+      "start": 1773.66,
+      "end": 1778.25
+    },
+    {
+      "speaker": "",
+      "en": "Cutting the king's long hair, using the walnut leaves.",
+      "zh": "剪国王的长发，用胡桃叶。",
+      "start": 1778.29,
+      "end": 1781.55
+    },
+    {
+      "speaker": "",
+      "en": "And then you know the refusal of Henry Wilmot.",
+      "zh": "然后你知道 Henry Wilmot 的拒绝。",
+      "start": 1781.55,
+      "end": 1784.75
+    },
+    {
+      "speaker": "",
+      "en": "All of, you know, I would say 70% of the words in that paragraph are giving the examples.",
+      "zh": "所有你知道，我会说那一段 70% 的词都在给出例子。",
+      "start": 1785.25,
+      "end": 1791.61
+    },
+    {
+      "speaker": "",
+      "en": "But if we look at the words before those...",
+      "zh": "但如果我们看那些之前的词……",
+      "start": 1792.13,
+      "end": 1796.02
+    },
+    {
+      "speaker": "",
+      "en": "What would you say is maybe carrying the answer?",
+      "zh": "你会说什么可能承载着答案？",
+      "start": 1796.19,
+      "end": 1800.7
+    },
+    {
+      "speaker": "",
+      "en": "What from the words before could we guess the answer might be?",
+      "zh": "从之前的词中我们能猜答案可能是什么？",
+      "start": 1800.8,
+      "end": 1804.36
+    },
+    {
+      "speaker": "",
+      "en": "So what comes before the delicious details?",
+      "zh": "所以在美味的细节之前有什么？",
+      "start": 1804.8,
+      "end": 1807.53
+    },
+    {
+      "speaker": "",
+      "en": "So it says that the reader gets close to the action.",
+      "zh": "所以它说读者离行动很近。",
+      "start": 1809.65,
+      "end": 1814.52
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1815.46,
+      "end": 1815.82
+    },
+    {
+      "speaker": "",
+      "en": "One of the joys of Spencer's book is just how close the reader gets to the action.",
+      "zh": "Spencer 这本书的乐趣之一就是读者离行动有多近。",
+      "start": 1816.14,
+      "end": 1821.05
+    },
+    {
+      "speaker": "",
+      "en": "The day-by-day retelling of the fugitive's doings, which is the fugitive's behaviour.",
+      "zh": "对逃亡者行为的逐日复述，也就是逃亡者的行为。",
+      "start": 1821.13,
+      "end": 1826.56
+    },
+    {
+      "speaker": "",
+      "en": "Provides delicious details.",
+      "zh": "提供了美味的细节。",
+      "start": 1826.56,
+      "end": 1828.69
+    },
+    {
+      "speaker": "",
+      "en": "What a lovely expression there.",
+      "zh": "多么可爱的表达。",
+      "start": 1829.55,
+      "end": 1830.75
+    },
+    {
+      "speaker": "",
+      "en": "So we've got this idea of we're getting close to the action.",
+      "zh": "所以我们有这个想法，我们离行动很近。",
+      "start": 1831.1,
+      "end": 1833.6
+    },
+    {
+      "speaker": "",
+      "en": "There are delicious details.",
+      "zh": "有美味的细节。",
+      "start": 1833.72,
+      "end": 1835.08
+    },
+    {
+      "speaker": "",
+      "en": "There are also a couple of other examples towards the end where she says such as.",
+      "zh": "在结尾附近还有几个其他例子，她说 such as（比如）。",
+      "start": 1835.88,
+      "end": 1839.97
+    },
+    {
+      "speaker": "",
+      "en": "So it says he draws out the humor and the emotional tension.",
+      "zh": "所以它说他引出了幽默和情感紧张。",
+      "start": 1840.03,
+      "end": 1845.5
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1845.9,
+      "end": 1846.03
+    },
+    {
+      "speaker": "",
+      "en": "So I guess we're close to the action.",
+      "zh": "所以我猜我们离行动很近。",
+      "start": 1846.03,
+      "end": 1848.11
+    },
+    {
+      "speaker": "",
+      "en": "There are lots of details.",
+      "zh": "有很多细节。",
+      "start": 1848.23,
+      "end": 1849.69
+    },
+    {
+      "speaker": "",
+      "en": "It's funny and it's emotional.",
+      "zh": "它有趣，它情感丰富。",
+      "start": 1850.82,
+      "end": 1852.5
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1853.7,
+      "end": 1853.92
+    },
+    {
+      "speaker": "",
+      "en": "So sometimes there might be more than one piece of information in a paragraph, right?",
+      "zh": "所以有时候一段中可能有不止一条信息，对吧？",
+      "start": 1853.96,
+      "end": 1858.14
+    },
+    {
+      "speaker": "",
+      "en": "Yeah. the general feeling that these examples are giving us.",
+      "zh": "对。这些例子给我们的总体感觉。",
+      "start": 1858.64,
+      "end": 1866.02
+    },
+    {
+      "speaker": "",
+      "en": "Once we've done that, then we can go up And I think, if you read it, some of these, as I said before, we can dismiss pretty quickly.",
+      "zh": "一旦我们做了那个，然后我们可以上去，我觉得，如果你读它，其中一些，正如我之前说的，我们可以很快排除。",
+      "start": 1866.69,
+      "end": 1875.14
+    },
+    {
+      "speaker": "",
+      "en": "What's A, Nick?",
+      "zh": "A 是什么，Nick？",
+      "start": 1875.48,
+      "end": 1876.36
+    },
+    {
+      "speaker": "",
+      "en": "So A is to explain how close Charles II came to losing his life, which I guess, is not really what this is about at all.",
+      "zh": "所以 A 是解释查理二世离失去生命有多近，我猜，这根本不是这段的内容。",
+      "start": 1876.74,
+      "end": 1885.1
+    },
+    {
+      "speaker": "",
+      "en": "No, I don't know why somebody would choose that, to be honest.",
+      "zh": "不，说实话，我不知道为什么有人会选那个。",
+      "start": 1885.1,
+      "end": 1887.73
+    },
+    {
+      "speaker": "",
+      "en": "That's got nothing to do with the examples.",
+      "zh": "那与例子无关。",
+      "start": 1887.75,
+      "end": 1890.68
+    },
+    {
+      "speaker": "",
+      "en": "I guess maybe you know, if you're a weaker student and you see the cutting of the king's hair, you might think oh.",
+      "zh": "我猜也许你知道，如果你是一个较弱的学生，你看到剪国王的头发，你可能会想哦。",
+      "start": 1890.76,
+      "end": 1897.93
+    },
+    {
+      "speaker": "",
+      "en": "That is true, actually.",
+      "zh": "那是真的，实际上。",
+      "start": 1898.89,
+      "end": 1900.89
+    },
+    {
+      "speaker": "",
+      "en": "Right, so students who are just trying to match keywords.",
+      "zh": "对，所以只是试图匹配关键词的学生。",
+      "start": 1900.91,
+      "end": 1904.34
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so if you understand cutting, Because there's a lot of difficult vocabulary in this, to be honest.",
+      "zh": "对，所以如果你理解 cutting（剪），因为说实话，这里面有很多难的词汇。",
+      "start": 1904.68,
+      "end": 1910.05
+    },
+    {
+      "speaker": "",
+      "en": "Yes, there is, yeah.",
+      "zh": "对，有，对。",
+      "start": 1910.07,
+      "end": 1910.75
+    },
+    {
+      "speaker": "",
+      "en": "And B is to suggest that Charles II's supporters were badly prepared...",
+      "zh": "B 是暗示查理二世的支持者准备不足……",
+      "start": 1911.94,
+      "end": 1916.65
+    },
+    {
+      "speaker": "",
+      "en": "Which I guess you might think again.",
+      "zh": "我猜你可能又会这么想。",
+      "start": 1921.25,
+      "end": 1923.78
+    },
+    {
+      "speaker": "",
+      "en": "Cutting the hair with the agricultural shears.",
+      "zh": "用农用剪刀剪头发。",
+      "start": 1923.86,
+      "end": 1927.78
+    },
+    {
+      "speaker": "",
+      "en": "The refusal of Henry Wilmot to put on a disguise.",
+      "zh": "Henry Wilmot 拒绝伪装。",
+      "start": 1928.72,
+      "end": 1931.57
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1931.65,
+      "end": 1931.73
+    },
+    {
+      "speaker": "",
+      "en": "I think that's a good distractor.",
+      "zh": "我觉得那是一个很好的干扰项。",
+      "start": 1932.89,
+      "end": 1934.44
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it is.",
+      "zh": "对，它是。",
+      "start": 1934.66,
+      "end": 1935.36
+    },
+    {
+      "speaker": "",
+      "en": "I can see why that would be attractive to many students, because they're obviously living on the road, aren't they?",
+      "zh": "我能理解为什么那对许多学生有吸引力，因为他们显然在路上生活，不是吗？",
+      "start": 1936.08,
+      "end": 1943.54
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1943.7,
+      "end": 1944.33
+    },
+    {
+      "speaker": "",
+      "en": "But I don't think that's the reason why those examples have been given.",
+      "zh": "但我不认为那是给出那些例子的原因。",
+      "start": 1944.33,
+      "end": 1949.49
+    },
+    {
+      "speaker": "",
+      "en": "That's not why the examples have been given at all.",
+      "zh": "那根本不是给出例子的原因。",
+      "start": 1950.65,
+      "end": 1952.94
+    },
+    {
+      "speaker": "",
+      "en": "No, like there's nothing before the examples that says something like...",
+      "zh": "不，比如例子之前没有任何东西说类似……",
+      "start": 1952.96,
+      "end": 1957.03
+    },
+    {
+      "speaker": "",
+      "en": "Lack of preparation.",
+      "zh": "缺乏准备。",
+      "start": 1957.04,
+      "end": 1958.47
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1958.87,
+      "end": 1959.35
+    },
+    {
+      "speaker": "",
+      "en": "Or, you know, the people traveling with the king had sadly not done enough to be ready for this.",
+      "zh": "或者，你知道，和国王一起旅行的人遗憾地没有为此做足够准备。",
+      "start": 1959.75,
+      "end": 1964.86
+    },
+    {
+      "speaker": "",
+      "en": "No, there's nothing about that, is there?",
+      "zh": "不，没有关于那方面的，有吗？",
+      "start": 1965.08,
+      "end": 1966.6
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "没有。",
+      "start": 1966.81,
+      "end": 1967.12
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1967.14,
+      "end": 1967.41
+    },
+    {
+      "speaker": "",
+      "en": "What about C?",
+      "zh": "C 呢？",
+      "start": 1967.43,
+      "end": 1968.35
+    },
+    {
+      "speaker": "",
+      "en": "And to illustrate how the events of the six weeks are brought to life.",
+      "zh": "说明六周的事件是如何被生动呈现的。",
+      "start": 1968.71,
+      "end": 1972.48
+    },
+    {
+      "speaker": "",
+      "en": "Ding, ding, ding.",
+      "zh": "叮，叮，叮。",
+      "start": 1975.14,
+      "end": 1976.06
+    },
+    {
+      "speaker": "",
+      "en": "That looks good to me, doesn't it?",
+      "zh": "那对我来说看起来不错，不是吗？",
+      "start": 1976.9,
+      "end": 1978.91
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1978.93,
+      "end": 1979.21
+    },
+    {
+      "speaker": "",
+      "en": "One of the joys is just how close the reader gets to the action.",
+      "zh": "乐趣之一就是读者离行动有多近。",
+      "start": 1979.65,
+      "end": 1982.75
+    },
+    {
+      "speaker": "",
+      "en": "The day-to-day provides delicious details.",
+      "zh": "逐日的叙述提供了美味的细节。",
+      "start": 1983.43,
+      "end": 1985.76
+    },
+    {
+      "speaker": "",
+      "en": "This is all saying that you know all of these, all of you know the examples she gives are the examples that she felt made her feel like she was traveling with them, right?",
+      "zh": "这都在说，你知道所有这些，所有你知道她给的例子，是她觉得让她感觉像在和他们一起旅行的例子，对吧？",
+      "start": 1985.8,
+      "end": 1995.64
+    },
+    {
+      "speaker": "",
+      "en": "On the road.",
+      "zh": "在路上。",
+      "start": 1995.66,
+      "end": 1996.18
+    },
+    {
+      "speaker": "",
+      "en": "That to me definitely... matches the information that's given before the examples.",
+      "zh": "那对我来说绝对……与例子之前给出的信息相匹配。",
+      "start": 1997.04,
+      "end": 2003.22
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "绝对是。",
+      "start": 2003.48,
+      "end": 2003.9
+    },
+    {
+      "speaker": "",
+      "en": "What have we got for D?",
+      "zh": "D 是什么？",
+      "start": 2004.24,
+      "end": 2005.32
+    },
+    {
+      "speaker": "",
+      "en": "To argue that certain aspects are not as well known as they should be.",
+      "zh": "论证某些方面不如它们应该的那样为人所知。",
+      "start": 2005.57,
+      "end": 2010.0
+    },
+    {
+      "speaker": "",
+      "en": "Which, no.",
+      "zh": "那个，不。",
+      "start": 2011.8,
+      "end": 2012.42
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that's not even close, really.",
+      "zh": "我是说，那甚至不接近，真的。",
+      "start": 2012.94,
+      "end": 2015.33
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 2015.35,
+      "end": 2015.55
+    },
+    {
+      "speaker": "",
+      "en": "I mean, these details are not given to illustrate, oh, you should know this.",
+      "zh": "我是说，这些细节不是为了说明，哦，你应该知道这个而给出的。",
+      "start": 2016.23,
+      "end": 2021.9
+    },
+    {
+      "speaker": "",
+      "en": "It's got nothing to do with that, really.",
+      "zh": "它与那无关，真的。",
+      "start": 2021.94,
+      "end": 2023.84
+    },
+    {
+      "speaker": "",
+      "en": "And I have to say, I think this is a really good example of how, if you do understand the text and you do understand, you know, if you pay attention to those first few sentences, I do think the answer just kind of jumps out, doesn't it?",
+      "zh": "我不得不说，我觉得这是一个很好的例子，说明如果你理解文本，你理解，你知道，如果你注意前几句，我确实觉得答案就有点跳出来了，不是吗？",
+      "start": 2024.28,
+      "end": 2040.86
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, absolutely.",
+      "zh": "对，绝对是。",
+      "start": 2040.88,
+      "end": 2042.13
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2042.13,
+      "end": 2042.51
+    },
+    {
+      "speaker": "",
+      "en": "Now we've also though, we've got some more function words at the beginning here.",
+      "zh": "现在我们也有，不过，我们这里开头还有一些功能词。",
+      "start": 2043.03,
+      "end": 2046.99
+    },
+    {
+      "speaker": "",
+      "en": "So A was just the basic to explain, isn't it?",
+      "zh": "所以 A 只是基本的 to explain（解释），不是吗？",
+      "start": 2047.03,
+      "end": 2050.32
+    },
+    {
+      "speaker": "",
+      "en": "Which is very similar to describe or provide details of.",
+      "zh": "它与 describe（描述）或 provide details of（提供……的细节）非常相似。",
+      "start": 2050.36,
+      "end": 2053.98
+    },
+    {
+      "speaker": "",
+      "en": "I mean, really, they're just synonyms.",
+      "zh": "我是说，真的，它们只是同义词。",
+      "start": 2054.06,
+      "end": 2055.92
+    },
+    {
+      "speaker": "",
+      "en": "What about B?",
+      "zh": "B 呢？",
+      "start": 2057.54,
+      "end": 2058.18
+    },
+    {
+      "speaker": "",
+      "en": "If you've got an answer that says to suggest, how is that different to explain or describe?",
+      "zh": "如果你有一个答案说 to suggest（暗示），那与 explain 或 describe 有什么不同？",
+      "start": 2058.22,
+      "end": 2064.03
+    },
+    {
+      "speaker": "",
+      "en": "Well, I guess if someone is suggesting that something is true, maybe they're not utterly convinced.",
+      "zh": "嗯，我猜如果某人暗示某事是真的，也许他们不是完全确信。",
+      "start": 2065.02,
+      "end": 2072.84
+    },
+    {
+      "speaker": "",
+      "en": "Maybe they think other people, it's not facts that they're talking about.",
+      "zh": "也许他们认为其他人，他们谈的不是事实。",
+      "start": 2072.94,
+      "end": 2075.95
+    },
+    {
+      "speaker": "",
+      "en": "It's speculation kind of, I guess, maybe.",
+      "zh": "它是某种推测，我猜，也许。",
+      "start": 2076.07,
+      "end": 2079.77
+    },
+    {
+      "speaker": "",
+      "en": "It is exactly that, I think.",
+      "zh": "我觉得正是那样。",
+      "start": 2079.77,
+      "end": 2081.4
+    },
+    {
+      "speaker": "",
+      "en": "It's like some kind of you're basically saying this is what we think or we don't know if they were badly prepared, but this is what it looks like.",
+      "zh": "它像某种你基本上在说这是我们认为的，或者我们不知道他们是否准备不足，但看起来是这样。",
+      "start": 2081.44,
+      "end": 2091.47
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2091.49,
+      "end": 2091.97
+    },
+    {
+      "speaker": "",
+      "en": "Kind of thing.",
+      "zh": "那种事。",
+      "start": 2091.99,
+      "end": 2092.43
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2092.75,
+      "end": 2093.31
+    },
+    {
+      "speaker": "",
+      "en": "Now to illustrate literally means.",
+      "zh": "现在 to illustrate（说明）字面意思是。",
+      "start": 2093.33,
+      "end": 2095.23
+    },
+    {
+      "speaker": "",
+      "en": "To give examples.",
+      "zh": "举例。",
+      "start": 2095.25,
+      "end": 2096.18
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2096.2,
+      "end": 2096.29
+    },
+    {
+      "speaker": "",
+      "en": "To give examples.",
+      "zh": "举例。",
+      "start": 2096.29,
+      "end": 2097.5
+    },
+    {
+      "speaker": "",
+      "en": "So if no other reason, that would be a good reason to choose C, which is the correct answer.",
+      "zh": "所以如果没有其他理由，那会是选择 C 的一个好理由，它是正确答案。",
+      "start": 2097.52,
+      "end": 2101.71
+    },
+    {
+      "speaker": "",
+      "en": "And then D, to argue that.",
+      "zh": "然后 D，to argue that（论证……）。",
+      "start": 2101.75,
+      "end": 2104.09
+    },
+    {
+      "speaker": "",
+      "en": "If you're reading an argument, that means that the writer of the text has got a strong opinion about something, haven't they?",
+      "zh": "如果你在读一个论证，那意味着文本作者对某事有强烈的观点，不是吗？",
+      "start": 2106.3,
+      "end": 2112.85
+    },
+    {
+      "speaker": "",
+      "en": "So they might be contradicting or trying to build or persuade you.",
+      "zh": "所以他们可能在反驳，或者试图构建或说服你。",
+      "start": 2112.91,
+      "end": 2117.24
+    },
+    {
+      "speaker": "",
+      "en": "There's no persuasion happening.",
+      "zh": "没有说服发生。",
+      "start": 2118.06,
+      "end": 2119.67
+    },
+    {
+      "speaker": "",
+      "en": "Not in this paragraph, no.",
+      "zh": "在这一段没有，不。",
+      "start": 2119.91,
+      "end": 2120.89
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 2121.33,
+      "end": 2121.65
+    },
+    {
+      "speaker": "",
+      "en": "So they are some good words.",
+      "zh": "所以那些是一些好词。",
+      "start": 2122.53,
+      "end": 2123.56
+    },
+    {
+      "speaker": "",
+      "en": "Now other common stem words or words which I've seen particularly in book 17, is to defend an idea.",
+      "zh": "现在其他常见的题干词或我在第 17 册中特别看到的词，是 to defend an idea（为一个想法辩护）。",
+      "start": 2123.6,
+      "end": 2130.38
+    },
+    {
+      "speaker": "",
+      "en": "So what does it mean to defend an idea?",
+      "zh": "所以为一个想法辩护是什么意思？",
+      "start": 2130.39,
+      "end": 2132.34
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, um, to what we would call in modern vernacular 'steelman' an argument. So basically, there's obviously some idea that's been criticised, isn't there?",
+      "zh": "对，嗯，用我们现代俗语所说的 steelman（以最强形式陈述）一个论证，对，所以基本上，显然有一些想法被批评了，不是吗？",
+      "start": 2132.36,
+      "end": 2147.46
+    },
+    {
+      "speaker": "",
+      "en": "And then if if, if the writer was defending idea, they would be giving some arguments that were like actually this i you know um, Go back.",
+      "zh": "然后如果，如果，如果作者在为想法辩护，他们会给出一些论证，像实际上这个我，你知道，嗯，回去。",
+      "start": 2147.48,
+      "end": 2155.19
+    },
+    {
+      "speaker": "",
+      "en": "This idea is okay.",
+      "zh": "这个想法没问题。",
+      "start": 2155.29,
+      "end": 2156.57
+    },
+    {
+      "speaker": "",
+      "en": "It would be.",
+      "zh": "它会是。",
+      "start": 2156.72,
+      "end": 2157.3
+    },
+    {
+      "speaker": "",
+      "en": "I think it would look like a bit of a discussion and it would use maybe, the passive voice.",
+      "zh": "我觉得它看起来会有点像讨论，它可能会使用被动语态。",
+      "start": 2157.32,
+      "end": 2161.45
+    },
+    {
+      "speaker": "",
+      "en": "Some people say, and it would sort of use these sort of contrasting sentences.",
+      "zh": "有些人说，它会有点使用这种对比句。",
+      "start": 2161.51,
+      "end": 2166.34
+    },
+    {
+      "speaker": "",
+      "en": "Yes, exactly.",
+      "zh": "是的，完全正确。",
+      "start": 2167.08,
+      "end": 2168.3
+    },
+    {
+      "speaker": "",
+      "en": "Like it has been argued that blah blah blah however, etc.",
+      "zh": "像 it has been argued that blah blah blah, however（有人论证说……，然而）等等。",
+      "start": 2168.32,
+      "end": 2174.07
+    },
+    {
+      "speaker": "",
+      "en": "To disprove a view.",
+      "zh": "To disprove a view（反驳一个观点）。",
+      "start": 2174.41,
+      "end": 2175.83
+    },
+    {
+      "speaker": "",
+      "en": "I guess that's the opposite, isn't it?",
+      "zh": "我猜那是相反的，不是吗？",
+      "start": 2175.89,
+      "end": 2177.16
+    },
+    {
+      "speaker": "",
+      "en": "You can defend an idea to say, no, it's true.",
+      "zh": "你可以为一个想法辩护，说，不，它是真的。",
+      "start": 2177.22,
+      "end": 2179.43
+    },
+    {
+      "speaker": "",
+      "en": "If you disprove it, you're basically showing that the view is wrong.",
+      "zh": "如果你反驳它，你基本上在显示这个观点是错的。",
+      "start": 2179.73,
+      "end": 2182.72
+    },
+    {
+      "speaker": "",
+      "en": "What about justify a claim?",
+      "zh": "justify a claim（为一个主张辩护）呢？",
+      "start": 2182.78,
+      "end": 2185.77
+    },
+    {
+      "speaker": "",
+      "en": "Justify a claim.",
+      "zh": "为一个主张辩护。",
+      "start": 2186.29,
+      "end": 2187.43
+    },
+    {
+      "speaker": "",
+      "en": "Um, so a claim we had we had a chat about this with some of my students what a claim is, because it's quite a tricky word that is used in some listening questions and some reading questions as well and a claim basically, is what someone says Yes.",
+      "zh": "嗯，所以一个 claim，我们和我的一些学生聊过 claim 是什么，因为它是一个相当棘手的词，用在一些听力问题和一些阅读问题中，claim 基本上是某人说的话，是的。",
+      "start": 2187.87,
+      "end": 2204.13
+    },
+    {
+      "speaker": "",
+      "en": "So it's not a fact.",
+      "zh": "所以它不是事实。",
+      "start": 2205.18,
+      "end": 2206.65
+    },
+    {
+      "speaker": "",
+      "en": "It's not a fact, but it's what somebody believes is true.",
+      "zh": "它不是事实，但它是某人相信是真的东西。",
+      "start": 2206.67,
+      "end": 2209.42
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2210.25,
+      "end": 2210.87
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2210.89,
+      "end": 2211.03
+    },
+    {
+      "speaker": "",
+      "en": "So if the writer was justifying the claim, they may say something like it's best to visit Paris in spring, for example.",
+      "zh": "所以如果作者在为这个主张辩护，他们可能会说比如春天去巴黎最好。",
+      "start": 2211.4,
+      "end": 2219.29
+    },
+    {
+      "speaker": "",
+      "en": "And then they would be saying, that's because you can see the new flowers.",
+      "zh": "然后他们会说，那是因为你可以看到新花。",
+      "start": 2219.31,
+      "end": 2223.48
+    },
+    {
+      "speaker": "",
+      "en": "So the justification would be the reason why they have a belief, I think.",
+      "zh": "所以辩护会是他们有这个信念的原因，我想。",
+      "start": 2223.5,
+      "end": 2229.05
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2229.39,
+      "end": 2229.46
+    },
+    {
+      "speaker": "",
+      "en": "And then the other one, which is probably a little bit easier to recognize, is criticism.",
+      "zh": "然后另一个，可能更容易识别的，是 criticism（批评）。",
+      "start": 2229.47,
+      "end": 2233.66
+    },
+    {
+      "speaker": "",
+      "en": "So that is literally just explaining why they think of you as wrong essentially, or there's a problem.",
+      "zh": "所以那字面上只是解释为什么他们认为你错了，本质上，或者有一个问题。",
+      "start": 2234.85,
+      "end": 2242.81
+    },
+    {
+      "speaker": "",
+      "en": "Okay, good.",
+      "zh": "好，很好。",
+      "start": 2243.49,
+      "end": 2244.72
+    },
+    {
+      "speaker": "",
+      "en": "So let's move on then to question 38.",
+      "zh": "那么让我们进入第 38 题。",
+      "start": 2244.72,
+      "end": 2246.51
+    },
+    {
+      "speaker": "",
+      "en": "What's that question, Nick?",
+      "zh": "那个问题是什么，Nick？",
+      "start": 2247.24,
+      "end": 2248.6
+    },
+    {
+      "speaker": "",
+      "en": "Question 38 asks us, what point does the reviewer make about Charles II in the fourth paragraph?",
+      "zh": "第 38 题问我们，评论者在第四段对查理二世提出了什么观点？",
+      "start": 2248.62,
+      "end": 2256.77
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2256.79,
+      "end": 2257.03
+    },
+    {
+      "speaker": "",
+      "en": "So this question, what point does the reviewer make?",
+      "zh": "所以这个问题，评论者提出了什么观点？",
+      "start": 2257.23,
+      "end": 2260.28
+    },
+    {
+      "speaker": "",
+      "en": "Another very common question.",
+      "zh": "另一个非常常见的问题。",
+      "start": 2260.92,
+      "end": 2262.34
+    },
+    {
+      "speaker": "",
+      "en": "I think though, Nick, maybe an easier question.",
+      "zh": "不过我觉得，Nick，也许是一个更容易的问题。",
+      "start": 2262.7,
+      "end": 2265.25
+    },
+    {
+      "speaker": "",
+      "en": "Because if the writer's making a point, it usually means essentially they are making one core argument.",
+      "zh": "因为如果作者在提出观点，它通常意味着本质上他们在提出一个核心论证。",
+      "start": 2266.01,
+      "end": 2274.35
+    },
+    {
+      "speaker": "",
+      "en": "So all we have to do is really match as closely as we can the main argument in a paragraph to one of the four options.",
+      "zh": "所以我们要做的就是尽可能紧密地把一段中的主要论证与四个选项之一匹配。",
+      "start": 2274.43,
+      "end": 2284.51
+    },
+    {
+      "speaker": "",
+      "en": "I do think this may be the only type of question where it's not actually possible to answer the question in your own words before you check.",
+      "zh": "我确实觉得这可能是唯一一种问题类型，在检查之前实际上不可能用你自己的话回答问题。",
+      "start": 2284.53,
+      "end": 2297.75
+    },
+    {
+      "speaker": "",
+      "en": "You might have to go through each option and eliminate them yeah, one by one.",
+      "zh": "你可能不得不过每个选项，逐一排除它们，对。",
+      "start": 2297.77,
+      "end": 2301.61
+    },
+    {
+      "speaker": "",
+      "en": "However, i still think always read the paragraph first, understand it and then look at the options.",
+      "zh": "然而，我仍然觉得总是先读段落，理解它，然后看选项。",
+      "start": 2301.67,
+      "end": 2309.09
+    },
+    {
+      "speaker": "",
+      "en": "If you try to read them, as if you try and sort of read the options as you're reading, you're going to get confused.",
+      "zh": "如果你试图读它们，如果你试图在阅读时读选项，你会困惑。",
+      "start": 2309.17,
+      "end": 2315.51
+    },
+    {
+      "speaker": "",
+      "en": "Now Nick, it's up to you.",
+      "zh": "现在 Nick，轮到你了。",
+      "start": 2315.51,
+      "end": 2316.72
+    },
+    {
+      "speaker": "",
+      "en": "Do you really think you want to read all of that?",
+      "zh": "你真的觉得你想读所有那些吗？",
+      "start": 2316.78,
+      "end": 2318.3
+    },
+    {
+      "speaker": "",
+      "en": "Let's go for it.",
+      "zh": "让我们来吧。",
+      "start": 2318.34,
+      "end": 2319.13
+    },
+    {
+      "speaker": "",
+      "en": "I'll read it.",
+      "zh": "我来读它。",
+      "start": 2319.35,
+      "end": 2319.73
+    },
+    {
+      "speaker": "",
+      "en": "Okay, go for it.",
+      "zh": "好，来吧。",
+      "start": 2319.75,
+      "end": 2320.51
+    },
+    {
+      "speaker": "",
+      "en": "I'm enjoying my reading today.",
+      "zh": "我今天很享受我的阅读。",
+      "start": 2320.53,
+      "end": 2321.67
+    },
+    {
+      "speaker": "",
+      "en": "Charles's adventures after losing the Battle of Worcester hide the uncomfortable truth that, whilst almost everyone in England had been appalled by the execution of his father, they had not welcomed the arrival of his son with the Scots Army, but had instead firmly bolted their doors.",
+      "zh": "查理在输掉伍斯特战役后的冒险，掩盖了一个令人不安的真相：尽管英格兰几乎所有人都对他父亲的处决感到震惊，他们并没有欢迎他儿子与苏格兰军队一起到来，而是坚定地闩上了他们的门。",
+      "start": 2322.97,
+      "end": 2340.88
+    },
+    {
+      "speaker": "",
+      "en": "This was partly because he rode at the head of what looked like a foreign invasion force and partly because, after almost a decade of civil war, people were desperate to avoid it beginning again.",
+      "zh": "这部分是因为他骑在一支看起来像外国入侵部队的队伍前面，部分是因为，在近十年的内战之后，人们迫切希望避免它再次开始。",
+      "start": 2341.58,
+      "end": 2354.71
+    },
+    {
+      "speaker": "",
+      "en": "This makes it all the more interesting that Charles II himself loved the story so much ever after, as well as retelling it to anyone who would listen, causing eye-rolling among courtiers.",
+      "zh": "这使得查理二世本人此后如此喜爱这个故事更加有趣，他向任何愿意听的人复述它，引起朝臣翻白眼。",
+      "start": 2354.71,
+      "end": 2367.57
+    },
+    {
+      "speaker": "",
+      "en": "He set in train a series of initiatives to memorialise it.",
+      "zh": "他启动了一系列纪念它的举措。",
+      "start": 2368.11,
+      "end": 2372.77
+    },
+    {
+      "speaker": "",
+      "en": "There was to be a new order of chivalry, the Knights of the Royal Oak.",
+      "zh": "将有一个新的骑士团，皇家橡树骑士团。",
+      "start": 2372.77,
+      "end": 2376.73
+    },
+    {
+      "speaker": "",
+      "en": "A series of enormous oil paintings depicting the episode were produced, including a two-metre-wide canvas of Boscobel Wood and a set of six similarly enormous paintings of the King on the Run.",
+      "zh": "一系列描绘这一事件的巨大油画被制作出来，包括一幅两米宽的 Boscobel Wood 画布，以及一组六幅同样巨大的《逃亡中的国王》画作。",
+      "start": 2377.19,
+      "end": 2390.38
+    },
+    {
+      "speaker": "",
+      "en": "In 1660, Charles II commissioned the artist John Michael Wright to paint a flying squadron of cherubs carrying an oak tree to the heavens on the ceiling of his bedchamber.",
+      "zh": "1660 年，查理二世委托艺术家 John Michael Wright 在他卧室的天花板上画一队飞翔的小天使，把一棵橡树带到天堂。",
+      "start": 2390.39,
+      "end": 2402.58
+    },
+    {
+      "speaker": "",
+      "en": "It is hard to imagine many other kings marking their lowest point in their life so enthusiastically, or indeed pulling off such an escape in the first place.",
+      "zh": "很难想象许多其他国王如此热情地纪念他们人生的最低点，或者确实首先成功完成这样的逃脱。",
+      "start": 2402.59,
+      "end": 2412.37
+    },
+    {
+      "speaker": "",
+      "en": "Nick, as you were reading that, I just realised why there are so many pubs in England called the Royal Oak.",
+      "zh": "Nick，当你在读那个时，我刚意识到为什么英格兰有这么多酒吧叫皇家橡树。",
+      "start": 2413.97,
+      "end": 2419.12
+    },
+    {
+      "speaker": "",
+      "en": "Mmm.",
+      "zh": "嗯。",
+      "start": 2419.86,
+      "end": 2419.94
+    },
+    {
+      "speaker": "",
+      "en": "I just thought it was because we had lots of oak trees.",
+      "zh": "我只是以为那是因为我们有很多橡树。",
+      "start": 2419.94,
+      "end": 2422.89
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 2424.61,
+      "end": 2424.87
+    },
+    {
+      "speaker": "",
+      "en": "So let's do this one from D to A, all right?",
+      "zh": "那么让我们从 D 到 A 做这个，好吗？",
+      "start": 2425.47,
+      "end": 2430.46
+    },
+    {
+      "speaker": "",
+      "en": "Because it doesn't really matter which order we look at the answers.",
+      "zh": "因为我们看答案的顺序并不重要。",
+      "start": 2430.48,
+      "end": 2433.47
+    },
+    {
+      "speaker": "",
+      "en": "What I would say is, now that you've read it, Have a little look at each option and you're probably going to want to quickly scan back through and just see.",
+      "zh": "我会说，既然你已经读了它，稍微看一下每个选项，你可能想快速扫回去看看。",
+      "start": 2434.15,
+      "end": 2442.92
+    },
+    {
+      "speaker": "",
+      "en": "You know, was this mentioned or not?",
+      "zh": "你知道，这被提到了吗？",
+      "start": 2442.98,
+      "end": 2444.66
+    },
+    {
+      "speaker": "",
+      "en": "So D, he was driven by a desire to be popular.",
+      "zh": "所以 D，他被渴望受欢迎所驱动。",
+      "start": 2444.76,
+      "end": 2448.27
+    },
+    {
+      "speaker": "",
+      "en": "It's not mentioned at all.",
+      "zh": "它根本没有被提到。",
+      "start": 2448.29,
+      "end": 2449.49
+    },
+    {
+      "speaker": "",
+      "en": "I can't find anything about that.",
+      "zh": "我找不到任何关于那方面的东西。",
+      "start": 2450.59,
+      "end": 2452.2
+    },
+    {
+      "speaker": "",
+      "en": "I mean, he did a lot of things, but I'm just immediately like, no.",
+      "zh": "我是说，他做了很多事，但我立刻就想，不。",
+      "start": 2452.26,
+      "end": 2455.38
+    },
+    {
+      "speaker": "",
+      "en": "The word popular.",
+      "zh": "popular（受欢迎）这个词。",
+      "start": 2455.48,
+      "end": 2455.86
+    },
+    {
+      "speaker": "",
+      "en": "He aimed...",
+      "zh": "他旨在……",
+      "start": 2455.89,
+      "end": 2456.97
+    },
+    {
+      "speaker": "",
+      "en": "To restore people's faith in the monarchy.",
+      "zh": "恢复人们对君主制的信心。",
+      "start": 2457.11,
+      "end": 2459.64
+    },
+    {
+      "speaker": "",
+      "en": "No, not really.",
+      "zh": "不，不太是。",
+      "start": 2459.68,
+      "end": 2468.03
+    },
+    {
+      "speaker": "",
+      "en": "Not really.",
+      "zh": "不太是。",
+      "start": 2468.91,
+      "end": 2469.41
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I mean, there's nothing there.",
+      "zh": "我是说，我是说，那里什么都没有。",
+      "start": 2469.49,
+      "end": 2470.89
+    },
+    {
+      "speaker": "",
+      "en": "There's nothing here that that really says that explicitly says that.",
+      "zh": "这里没有任何东西真的明确说那一点。",
+      "start": 2470.99,
+      "end": 2476.22
+    },
+    {
+      "speaker": "",
+      "en": "And I would say the first time you read them, I would just go on.",
+      "zh": "我会说你第一次读它们时，我会直接继续。",
+      "start": 2477.18,
+      "end": 2480.91
+    },
+    {
+      "speaker": "",
+      "en": "If you're thinking, it's probably no.",
+      "zh": "如果你在想，它可能是不。",
+      "start": 2481.19,
+      "end": 2484.63
+    },
+    {
+      "speaker": "",
+      "en": "I mean, if you do that for all four, go back, think again.",
+      "zh": "我是说，如果你对全部四个都那样做，回去，再想想。",
+      "start": 2484.75,
+      "end": 2489.84
+    },
+    {
+      "speaker": "",
+      "en": "But if you're sort of thinking, oh, I don't think so.",
+      "zh": "但如果你有点在想，哦，我不这么认为。",
+      "start": 2489.88,
+      "end": 2492.22
+    },
+    {
+      "speaker": "",
+      "en": "The answer is probably no.",
+      "zh": "答案可能是不。",
+      "start": 2492.28,
+      "end": 2493.49
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 2493.73,
+      "end": 2494.39
+    },
+    {
+      "speaker": "",
+      "en": "He misunderstood the motives of his opponents.",
+      "zh": "他误解了对手的动机。",
+      "start": 2494.41,
+      "end": 2497.99
+    },
+    {
+      "speaker": "",
+      "en": "No, not at all.",
+      "zh": "不，根本不。",
+      "start": 2498.03,
+      "end": 2498.93
+    },
+    {
+      "speaker": "",
+      "en": "Not at all, right?",
+      "zh": "根本不，对吧？",
+      "start": 2499.32,
+      "end": 2500.26
+    },
+    {
+      "speaker": "",
+      "en": "So we've only got one option left now, which is A.",
+      "zh": "所以我们现在只剩一个选项了，那就是 A。",
+      "start": 2500.34,
+      "end": 2502.63
+    },
+    {
+      "speaker": "",
+      "en": "He chose to celebrate what was essentially a defeat.",
+      "zh": "他选择庆祝本质上是一场失败的事情。",
+      "start": 2503.13,
+      "end": 2507.16
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2507.28,
+      "end": 2507.44
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that's what the last sentence says.",
+      "zh": "我是说，那是最后一句说的。",
+      "start": 2507.6,
+      "end": 2509.99
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2510.57,
+      "end": 2510.9
+    },
+    {
+      "speaker": "",
+      "en": "It's hard to imagine many other monarchs marking the lowest point in their life so enthusiastically.",
+      "zh": "很难想象许多其他君主如此热情地纪念他们人生的最低点。",
+      "start": 2511.24,
+      "end": 2517.57
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2518.07,
+      "end": 2518.71
+    },
+    {
+      "speaker": "",
+      "en": "I mean, he basically made his whole identity about him just about escaping with his life.",
+      "zh": "我是说，他基本上把他的整个身份都建立在他差点逃掉性命这件事上。",
+      "start": 2518.73,
+      "end": 2524.71
+    },
+    {
+      "speaker": "",
+      "en": "It is definitely A, isn't it?",
+      "zh": "它绝对是 A，不是吗？",
+      "start": 2526.47,
+      "end": 2528.3
+    },
+    {
+      "speaker": "",
+      "en": "So I do think these questions, what point does the reviewer make?",
+      "zh": "所以我确实觉得这些问题，评论者提出了什么观点？",
+      "start": 2529.02,
+      "end": 2532.51
+    },
+    {
+      "speaker": "",
+      "en": "If you just read the paragraph and understand it.",
+      "zh": "如果你只是读段落并理解它。",
+      "start": 2533.01,
+      "end": 2537.09
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I'm saying the same thing for every question, really.",
+      "zh": "我是说，我对每个问题都在说同样的话，真的。",
+      "start": 2537.11,
+      "end": 2539.83
+    },
+    {
+      "speaker": "",
+      "en": "But these questions are not about scanning.",
+      "zh": "但这些问题不是关于扫读的。",
+      "start": 2540.32,
+      "end": 2544.36
+    },
+    {
+      "speaker": "",
+      "en": "They're not about matching words.",
+      "zh": "它们不是关于匹配词语的。",
+      "start": 2544.4,
+      "end": 2545.78
+    },
+    {
+      "speaker": "",
+      "en": "They're about matching the general idea that's been given in the text.",
+      "zh": "它们是关于匹配文本中给出的总体想法。",
+      "start": 2545.82,
+      "end": 2550.49
+    },
+    {
+      "speaker": "",
+      "en": "Okay, let's move on to question 39.",
+      "zh": "好，让我们进入第 39 题。",
+      "start": 2551.01,
+      "end": 2552.88
+    },
+    {
+      "speaker": "",
+      "en": "We're doing very well.",
+      "zh": "我们做得很好。",
+      "start": 2553.12,
+      "end": 2553.92
+    },
+    {
+      "speaker": "",
+      "en": "What does this one say?",
+      "zh": "这个说什么？",
+      "start": 2553.98,
+      "end": 2554.93
+    },
+    {
+      "speaker": "",
+      "en": "What does the reviewer say about Charles Spencer in the fifth paragraph?",
+      "zh": "评论者在第五段对 Charles Spencer 说了什么？",
+      "start": 2555.67,
+      "end": 2559.65
+    },
+    {
+      "speaker": "",
+      "en": "Now, let's be clear.",
+      "zh": "现在，让我们说清楚。",
+      "start": 2560.36,
+      "end": 2561.36
+    },
+    {
+      "speaker": "",
+      "en": "This is a text about Charles II.",
+      "zh": "这是一篇关于查理二世的文本。",
+      "start": 2561.48,
+      "end": 2562.84
+    },
+    {
+      "speaker": "",
+      "en": "Who is Charles Spencer?",
+      "zh": "Charles Spencer 是谁？",
+      "start": 2563.42,
+      "end": 2564.5
+    },
+    {
+      "speaker": "",
+      "en": "He is the writer of the book.",
+      "zh": "他是这本书的作者。",
+      "start": 2564.52,
+      "end": 2565.55
+    },
+    {
+      "speaker": "",
+      "en": "He is the writer of the book.",
+      "zh": "他是这本书的作者。",
+      "start": 2566.09,
+      "end": 2567.05
+    },
+    {
+      "speaker": "",
+      "en": "Which is being reviewed in this IELTS text.",
+      "zh": "它在这篇雅思文本中被评论。",
+      "start": 2567.07,
+      "end": 2569.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2570.7,
+      "end": 2570.84
+    },
+    {
+      "speaker": "",
+      "en": "So don't get confused.",
+      "zh": "所以不要混淆。",
+      "start": 2571.28,
+      "end": 2573.44
+    },
+    {
+      "speaker": "",
+      "en": "Now, very often, as I said before, what you might find is, is that the...",
+      "zh": "现在，正如我之前说的，你可能经常发现的是，……",
+      "start": 2573.46,
+      "end": 2578.66
+    },
+    {
+      "speaker": "",
+      "en": "And the reviewer is going to say a lot of things about Charles Spencer, right?",
+      "zh": "评论者会对 Charles Spencer 说很多话，对吧？",
+      "start": 2578.66,
+      "end": 2582.99
+    },
+    {
+      "speaker": "",
+      "en": "So not all of them are going to be the answer.",
+      "zh": "所以不是所有都会是答案。",
+      "start": 2583.05,
+      "end": 2585.12
+    },
+    {
+      "speaker": "",
+      "en": "We just need to find one of the things that they say about Charles Spencer and identify that as an argument.",
+      "zh": "我们只需要找到他们对 Charles Spencer 说的事情之一，并将其识别为一个论点。",
+      "start": 2585.16,
+      "end": 2590.86
+    },
+    {
+      "speaker": "",
+      "en": "So if you're listening at home, let's play a little game.",
+      "zh": "所以如果你在家听，让我们玩个小游戏。",
+      "start": 2591.43,
+      "end": 2594.39
+    },
+    {
+      "speaker": "",
+      "en": "Okay, Nick's going to read this paragraph.",
+      "zh": "好，Nick 要读这一段。",
+      "start": 2594.59,
+      "end": 2596.29
+    },
+    {
+      "speaker": "",
+      "en": "It's much shorter.",
+      "zh": "它短得多。",
+      "start": 2596.39,
+      "end": 2597.43
+    },
+    {
+      "speaker": "",
+      "en": "Let's imagine that your friend can't hear Nick speaking.",
+      "zh": "让我们想象你的朋友听不到 Nick 说话。",
+      "start": 2598.8,
+      "end": 2602.99
+    },
+    {
+      "speaker": "",
+      "en": "And at the end of it you have to tell him or her what the writer says about Charles Spencer, like any points they make,",
+      "zh": "在结尾你必须告诉他或她作者对 Charles Spencer 说了什么，比如他们提出的任何观点，",
+      "start": 2603.09,
+      "end": 2610.84
+    },
+    {
+      "speaker": "",
+      "en": "Now you can summarize them.",
+      "zh": "现在你可以总结它们。",
+      "start": 2610.9,
+      "end": 2612.15
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 2612.65,
+      "end": 2612.93
+    },
+    {
+      "speaker": "",
+      "en": "But let's see if we can make a list of three or four things that the writer says about Charles Spencer.",
+      "zh": "但让我们看看我们是否能列出作者对 Charles Spencer 说的三四件事。",
+      "start": 2613.03,
+      "end": 2618.26
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 2618.58,
+      "end": 2618.68
+    },
+    {
+      "speaker": "",
+      "en": "Charles Spencer is the perfect person to pass the story on to a new generation.",
+      "zh": "Charles Spencer 是把这个故事传递给新一代的完美人选。",
+      "start": 2619.08,
+      "end": 2623.98
+    },
+    {
+      "speaker": "",
+      "en": "His pacey, readable prose steers deftly clear of modern idioms and elegantly brings to life the details of the great tale.",
+      "zh": "他节奏明快、易读的散文巧妙地避开了现代习语，优雅地让这个伟大故事的细节栩栩如生。",
+      "start": 2624.18,
+      "end": 2632.69
+    },
+    {
+      "speaker": "",
+      "en": "He has even-handed sympathy for both the fugitive king and the fierce republican regime that haunted him, and he succeeds in his desire to explore far more of the background of the story than previous books on the subject have done.",
+      "zh": "他对逃亡的国王和追捕他的凶猛共和政权都有公正的同情，他成功实现了探索故事背景远比以前关于这个主题的书更多的愿望。",
+      "start": 2632.69,
+      "end": 2647.23
+    },
+    {
+      "speaker": "",
+      "en": "Indeed, the opening third of the book is about how Charles II found himself at Worcester in the first place, which for some will be reason alone to read To Catch a King.",
+      "zh": "确实，这本书的开头三分之一是关于查理二世最初如何来到伍斯特的，对一些人来说，这本身就是读《To Catch a King》的理由。",
+      "start": 2647.27,
+      "end": 2658.36
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to be honest, Nick, even I want to read To Catch a King.",
+      "zh": "我跟你说实话，Nick，连我都想读《To Catch a King》。",
+      "start": 2659.59,
+      "end": 2661.85
+    },
+    {
+      "speaker": "",
+      "en": "Sounds good, doesn't it, actually?",
+      "zh": "听起来不错，不是吗，实际上？",
+      "start": 2661.87,
+      "end": 2662.77
+    },
+    {
+      "speaker": "",
+      "en": "It does sound good, actually.",
+      "zh": "它听起来确实不错，实际上。",
+      "start": 2662.99,
+      "end": 2664.53
+    },
+    {
+      "speaker": "",
+      "en": "So what can we say about Charles Spencer?",
+      "zh": "所以我们能对 Charles Spencer 说什么？",
+      "start": 2664.92,
+      "end": 2667.4
+    },
+    {
+      "speaker": "",
+      "en": "He was the right person.",
+      "zh": "他是合适的人。",
+      "start": 2668.14,
+      "end": 2669.56
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2669.92,
+      "end": 2670.06
+    },
+    {
+      "speaker": "",
+      "en": "To give the story to a new generation.",
+      "zh": "把故事给新一代。",
+      "start": 2670.62,
+      "end": 2672.67
+    },
+    {
+      "speaker": "",
+      "en": "Yep.",
+      "zh": "对。",
+      "start": 2672.71,
+      "end": 2673.71
+    },
+    {
+      "speaker": "",
+      "en": "Now, how could we summarize this?",
+      "zh": "现在，我们如何总结这个？",
+      "start": 2673.91,
+      "end": 2675.96
+    },
+    {
+      "speaker": "",
+      "en": "His pacey, readable prose was prose.",
+      "zh": "他节奏明快、易读的散文是散文。",
+      "start": 2676.08,
+      "end": 2679.26
+    },
+    {
+      "speaker": "",
+      "en": "The way that somebody writes.",
+      "zh": "某人写作的方式。",
+      "start": 2679.86,
+      "end": 2680.98
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2681.32,
+      "end": 2681.74
+    },
+    {
+      "speaker": "",
+      "en": "Steers deftly clear of modern idioms and elegantly brings to life the details of the great tale.",
+      "zh": "巧妙地避开现代习语，优雅地让伟大故事的细节栩栩如生。",
+      "start": 2682.24,
+      "end": 2688.95
+    },
+    {
+      "speaker": "",
+      "en": "So what can we say about the way he writes?",
+      "zh": "所以我们能对他写作的方式说什么？",
+      "start": 2689.09,
+      "end": 2691.28
+    },
+    {
+      "speaker": "",
+      "en": "So he's not writing in a sort of... he's, he's writing in a, in a way that sort of justifies, not justifies that's the wrong word, but it's, he's using the right language for the topic that's being discussed.",
+      "zh": "所以他不是以一种……他，他在以一种有点证明的方式写作，不是证明，那是错词，但它是，他在使用适合所讨论话题的正确语言。",
+      "start": 2691.48,
+      "end": 2705.86
+    },
+    {
+      "speaker": "",
+      "en": "That's exactly right.",
+      "zh": "那完全正确。",
+      "start": 2706.43,
+      "end": 2707.65
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2707.69,
+      "end": 2707.87
+    },
+    {
+      "speaker": "",
+      "en": "So he's not using modern language or modern idioms and slang.",
+      "zh": "所以他没有使用现代语言或现代习语和俚语。",
+      "start": 2707.89,
+      "end": 2711.42
+    },
+    {
+      "speaker": "",
+      "en": "You know, we're talking about a king 700, however years ago.",
+      "zh": "你知道，我们在谈论一个 700 年前，不管多少年前的国王。",
+      "start": 2711.44,
+      "end": 2715.37
+    },
+    {
+      "speaker": "",
+      "en": "Is that right?",
+      "zh": "那对吗？",
+      "start": 2715.39,
+      "end": 2716.15
+    },
+    {
+      "speaker": "",
+      "en": "When was it?",
+      "zh": "那是什么时候？",
+      "start": 2716.17,
+      "end": 2716.55
+    },
+    {
+      "speaker": "",
+      "en": "300 years ago, 400 years ago.",
+      "zh": "300 年前，400 年前。",
+      "start": 2716.57,
+      "end": 2718.26
+    },
+    {
+      "speaker": "",
+      "en": "17th century.",
+      "zh": "17 世纪。",
+      "start": 2718.28,
+      "end": 2722.43
+    },
+    {
+      "speaker": "",
+      "en": "Well done, Shelley.",
+      "zh": "做得好，Shelley。",
+      "start": 2722.91,
+      "end": 2723.82
+    },
+    {
+      "speaker": "",
+      "en": "History A-level?",
+      "zh": "历史 A-level？",
+      "start": 2724.52,
+      "end": 2725.24
+    },
+    {
+      "speaker": "",
+      "en": "No, not for me.",
+      "zh": "不，不适合我。",
+      "start": 2725.46,
+      "end": 2726.54
+    },
+    {
+      "speaker": "",
+      "en": "Right, so he's not using a lot of modern language, which would sound a bit strange, right?",
+      "zh": "对，所以他没有使用很多现代语言，那听起来会有点奇怪，对吧？",
+      "start": 2727.46,
+      "end": 2732.03
+    },
+    {
+      "speaker": "",
+      "en": "And it brings it to life.",
+      "zh": "它让它栩栩如生。",
+      "start": 2732.21,
+      "end": 2733.46
+    },
+    {
+      "speaker": "",
+      "en": "What's the next thing?",
+      "zh": "下一件事是什么？",
+      "start": 2733.72,
+      "end": 2734.54
+    },
+    {
+      "speaker": "",
+      "en": "He has even-handed sympathy for both the king...",
+      "zh": "他对国王和……都有公正的同情",
+      "start": 2734.64,
+      "end": 2738.08
+    },
+    {
+      "speaker": "",
+      "en": "And the regime.",
+      "zh": "政权。",
+      "start": 2738.08,
+      "end": 2739.09
+    },
+    {
+      "speaker": "",
+      "en": "So what could we say about him there?",
+      "zh": "所以我们在那里能对他说什么？",
+      "start": 2739.11,
+      "end": 2740.61
+    },
+    {
+      "speaker": "",
+      "en": "He's got even handed.",
+      "zh": "他有公正。",
+      "start": 2740.91,
+      "end": 2741.99
+    },
+    {
+      "speaker": "",
+      "en": "So it's a balanced account.",
+      "zh": "所以它是一个平衡的叙述。",
+      "start": 2742.11,
+      "end": 2743.98
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2744.14,
+      "end": 2744.48
+    },
+    {
+      "speaker": "",
+      "en": "He's not picking a side.",
+      "zh": "他没有选边站。",
+      "start": 2744.76,
+      "end": 2745.84
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2746.6,
+      "end": 2746.86
+    },
+    {
+      "speaker": "",
+      "en": "Very good.",
+      "zh": "非常好。",
+      "start": 2748.06,
+      "end": 2748.48
+    },
+    {
+      "speaker": "",
+      "en": "So it's kind of not, yeah, good.",
+      "zh": "所以它有点不，对，好。",
+      "start": 2748.52,
+      "end": 2750.45
+    },
+    {
+      "speaker": "",
+      "en": "I'm not going to use the word.",
+      "zh": "我不会用那个词。",
+      "start": 2750.61,
+      "end": 2751.51
+    },
+    {
+      "speaker": "",
+      "en": "And then the last one, I guess, is he gives more details about the background of the story than any other book.",
+      "zh": "然后最后一个，我猜，是他给出了比任何其他书更多的故事背景细节。",
+      "start": 2751.53,
+      "end": 2756.76
+    },
+    {
+      "speaker": "",
+      "en": "Great.",
+      "zh": "很好。",
+      "start": 2757.52,
+      "end": 2758.21
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 2758.21,
+      "end": 2758.86
+    },
+    {
+      "speaker": "",
+      "en": "So once you've read it, once you've got all of those things, we just need to find one of them.",
+      "zh": "所以一旦你读了它，一旦你有了所有那些东西，我们只需要找到其中之一。",
+      "start": 2758.88,
+      "end": 2762.57
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 2762.93,
+      "end": 2763.19
+    },
+    {
+      "speaker": "",
+      "en": "A, his decision to write the book comes as a surprise.",
+      "zh": "A，他写这本书的决定令人惊讶。",
+      "start": 2764.54,
+      "end": 2767.53
+    },
+    {
+      "speaker": "",
+      "en": "Not mentioned anywhere at all.",
+      "zh": "任何地方都没有提到。",
+      "start": 2767.65,
+      "end": 2769.07
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 2769.47,
+      "end": 2769.79
+    },
+    {
+      "speaker": "",
+      "en": "B, he takes an unbiased approach to the subject matter.",
+      "zh": "B，他对主题采取不偏不倚的方法。",
+      "start": 2770.07,
+      "end": 2773.18
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2773.22,
+      "end": 2773.46
+    },
+    {
+      "speaker": "",
+      "en": "Even-handed sympathy.",
+      "zh": "公正的同情。",
+      "start": 2774.82,
+      "end": 2775.86
+    },
+    {
+      "speaker": "",
+      "en": "Even-handed sympathy.",
+      "zh": "公正的同情。",
+      "start": 2776.7,
+      "end": 2777.8
+    },
+    {
+      "speaker": "",
+      "en": "That to me, I almost don't want to continue, but we should just to be sure.",
+      "zh": "那对我来说，我几乎不想继续了，但我们应该只是为了确定。",
+      "start": 2778.38,
+      "end": 2782.73
+    },
+    {
+      "speaker": "",
+      "en": "His description of events would be better if they included more detail.",
+      "zh": "他对事件的描述如果包括更多细节会更好。",
+      "start": 2782.75,
+      "end": 2786.57
+    },
+    {
+      "speaker": "",
+      "en": "The opposite is true.",
+      "zh": "相反的是真的。",
+      "start": 2786.67,
+      "end": 2787.55
+    },
+    {
+      "speaker": "",
+      "en": "He had a lot of detail.",
+      "zh": "他有很多细节。",
+      "start": 2787.93,
+      "end": 2789.98
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely the opposite.",
+      "zh": "绝对相反。",
+      "start": 2790.85,
+      "end": 2791.95
+    },
+    {
+      "speaker": "",
+      "en": "So if you are just like that's there for the students who are just matching keywords.",
+      "zh": "所以如果你只是那样，那是为那些只是匹配关键词的学生准备的。",
+      "start": 2791.97,
+      "end": 2797.2
+    },
+    {
+      "speaker": "",
+      "en": "If you see that C says detail and in the passage is the word details.",
+      "zh": "如果你看到 C 说 detail（细节），而文章中有 details 这个词。",
+      "start": 2797.54,
+      "end": 2801.81
+    },
+    {
+      "speaker": "",
+      "en": "Oh, look, that's the answer.",
+      "zh": "哦，看，那是答案。",
+      "start": 2802.59,
+      "end": 2803.63
+    },
+    {
+      "speaker": "",
+      "en": "No, it's the opposite, isn't it?",
+      "zh": "不，它是相反的，不是吗？",
+      "start": 2803.79,
+      "end": 2805.63
+    },
+    {
+      "speaker": "",
+      "en": "Same, I think, for D. He chooses language that is suitable for a 21st century audience.",
+      "zh": "同样，我觉得，对于 D。他选择适合 21 世纪读者的语言。",
+      "start": 2806.11,
+      "end": 2811.26
+    },
+    {
+      "speaker": "",
+      "en": "It's true again.",
+      "zh": "它又是真的。",
+      "start": 2811.28,
+      "end": 2812.09
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, exactly.",
+      "zh": "对，完全正确。",
+      "start": 2812.09,
+      "end": 2813.48
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, he's not using modern idioms.",
+      "zh": "对，他没有使用现代习语。",
+      "start": 2814.03,
+      "end": 2815.95
+    },
+    {
+      "speaker": "",
+      "en": "So again, if you're not reading it all and you're not really thinking carefully, it's really easy just to go.",
+      "zh": "所以同样，如果你没有读完它，没有真的仔细思考，真的很容易就去。",
+      "start": 2815.97,
+      "end": 2822.82
+    },
+    {
+      "speaker": "",
+      "en": "Oh look, modern idioms, 21st century audience boom.",
+      "zh": "哦看，现代习语，21 世纪读者，砰。",
+      "start": 2822.88,
+      "end": 2826.45
+    },
+    {
+      "speaker": "",
+      "en": "That's the answer.",
+      "zh": "那是答案。",
+      "start": 2826.47,
+      "end": 2827.11
+    },
+    {
+      "speaker": "",
+      "en": "But Actually, the passage says the opposite.",
+      "zh": "但实际上，文章说的是相反的。",
+      "start": 2827.45,
+      "end": 2829.64
+    },
+    {
+      "speaker": "",
+      "en": "That is why you want to read it all before you choose the answer.",
+      "zh": "那就是为什么你想在选择答案之前读完它。",
+      "start": 2829.7,
+      "end": 2833.32
+    },
+    {
+      "speaker": "",
+      "en": "I guess steers deftly clear is extremely difficult language, actually, you know.",
+      "zh": "我猜 steers deftly clear 是极其难的语言，实际上，你知道。",
+      "start": 2833.34,
+      "end": 2837.91
+    },
+    {
+      "speaker": "",
+      "en": "Well, we've got his pacey, readable prose.",
+      "zh": "嗯，我们有他节奏明快、易读的散文。",
+      "start": 2838.19,
+      "end": 2841.11
+    },
+    {
+      "speaker": "",
+      "en": "Pacey, like moves quickly.",
+      "zh": "Pacey，像移动得快。",
+      "start": 2841.68,
+      "end": 2844.08
+    },
+    {
+      "speaker": "",
+      "en": "Prose, that's difficult to mean writing.",
+      "zh": "Prose，那很难，意思是写作。",
+      "start": 2844.51,
+      "end": 2846.76
+    },
+    {
+      "speaker": "",
+      "en": "Steers deftly clear means avoids, doesn't it?",
+      "zh": "Steers deftly clear 意思是避免，不是吗？",
+      "start": 2846.86,
+      "end": 2849.39
+    },
+    {
+      "speaker": "",
+      "en": "Modern idioms.",
+      "zh": "现代习语。",
+      "start": 2850.01,
+      "end": 2850.69
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that is a question really which is based on vocabulary, which is a good link to the final question, Nick.",
+      "zh": "我是说，那是一个真正基于词汇的问题，这是一个很好的链接到最后一个问题，Nick。",
+      "start": 2850.83,
+      "end": 2860.52
+    },
+    {
+      "speaker": "",
+      "en": "So just have a read of this final question for me.",
+      "zh": "所以为我读一下这个最后的问题。",
+      "start": 2860.54,
+      "end": 2863.05
+    },
+    {
+      "speaker": "",
+      "en": "So when the reviewer says the book doesn't quite hit the mark, she is making the point that so we've got half a sentence, not a question.",
+      "zh": "所以当评论者说这本书没有完全达到目标时，她在提出观点，所以我们有半个句子，不是一个问题。",
+      "start": 2863.15,
+      "end": 2871.83
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 2873.77,
+      "end": 2874.25
+    },
+    {
+      "speaker": "",
+      "en": "Now I don't think I've ever actually seen a question like this before Book 17 in IELTS, even the academic module.",
+      "zh": "现在我不认为我在第 17 册之前的雅思中真正见过这样的问题，即使是学术模块。",
+      "start": 2874.75,
+      "end": 2884.7
+    },
+    {
+      "speaker": "",
+      "en": "I've seen a couple of these now in this book.",
+      "zh": "我现在在这本书中见过几个这样的。",
+      "start": 2885.23,
+      "end": 2887.52
+    },
+    {
+      "speaker": "",
+      "en": "And what strikes me is this is a definite new thing for IELTS.",
+      "zh": "让我印象深刻的是，这是雅思的一个明确的新东西。",
+      "start": 2888.0,
+      "end": 2891.68
+    },
+    {
+      "speaker": "",
+      "en": "I don't know if you're going to remember, Nick.",
+      "zh": "我不知道你是否会记得，Nick。",
+      "start": 2891.7,
+      "end": 2893.55
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I haven't taught it very much, but this question reminds me of another academic exam.",
+      "zh": "我是说，我没有教它很多，但这个问题让我想起另一个学术考试。",
+      "start": 2893.67,
+      "end": 2899.36
+    },
+    {
+      "speaker": "",
+      "en": "Do you know what that might be?",
+      "zh": "你知道那可能是什么吗？",
+      "start": 2899.7,
+      "end": 2900.78
+    },
+    {
+      "speaker": "",
+      "en": "TOEFL.",
+      "zh": "托福。",
+      "start": 2900.82,
+      "end": 2902.48
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, we spoke about it a long time ago.",
+      "zh": "对，我们很久以前谈过它。",
+      "start": 2903.22,
+      "end": 2905.45
+    },
+    {
+      "speaker": "",
+      "en": "So TOEFL, the other academic English exam, which is now less popular, it tests reading in a different way.",
+      "zh": "所以托福，另一个学术英语考试，现在不太受欢迎，它以不同的方式测试阅读。",
+      "start": 2905.49,
+      "end": 2913.16
+    },
+    {
+      "speaker": "",
+      "en": "It has a bottom up approach, which means it will give you, like.",
+      "zh": "它有一种自下而上的方法，意思是它会给你，比如。",
+      "start": 2913.26,
+      "end": 2916.4
+    },
+    {
+      "speaker": "",
+      "en": "This word is used in the text literally.",
+      "zh": "这个词在文本中字面使用。",
+      "start": 2916.42,
+      "end": 2919.17
+    },
+    {
+      "speaker": "",
+      "en": "What does it mean?",
+      "zh": "它是什么意思？",
+      "start": 2919.27,
+      "end": 2921.02
+    },
+    {
+      "speaker": "",
+      "en": "I've never seen that in IELTS before, but really this is what this is doing, I guess, isn't it?",
+      "zh": "我以前从未在雅思中见过那个，但真的这就是这个在做的，我猜，不是吗？",
+      "start": 2921.02,
+      "end": 2925.16
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, right.",
+      "zh": "对，没错。",
+      "start": 2925.18,
+      "end": 2925.82
+    },
+    {
+      "speaker": "",
+      "en": "You know.",
+      "zh": "你知道。",
+      "start": 2925.84,
+      "end": 2926.14
+    },
+    {
+      "speaker": "",
+      "en": "So to begin with you've got to understand if something doesn't quite hit the mark.",
+      "zh": "所以首先你必须理解如果某事没有完全达到目标。",
+      "start": 2926.48,
+      "end": 2931.59
+    },
+    {
+      "speaker": "",
+      "en": "What does that mean generally, Nick?",
+      "zh": "那一般是什么意思，Nick？",
+      "start": 2931.69,
+      "end": 2933.37
+    },
+    {
+      "speaker": "",
+      "en": "That there's something that could be better about it.",
+      "zh": "它有某些可以更好的地方。",
+      "start": 2934.39,
+      "end": 2937.62
+    },
+    {
+      "speaker": "",
+      "en": "Something that could be better.",
+      "zh": "某些可以更好的东西。",
+      "start": 2938.15,
+      "end": 2939.26
+    },
+    {
+      "speaker": "",
+      "en": "And if we look at the four options, we're not going to read them, because we never do that before we read.",
+      "zh": "如果我们看四个选项，我们不会读它们，因为我们在阅读之前从不那样做。",
+      "start": 2939.28,
+      "end": 2943.56
+    },
+    {
+      "speaker": "",
+      "en": "But we've got it overlooks, it lacks, it omits, it fails.",
+      "zh": "但我们有 it overlooks（它忽视）、it lacks（它缺乏）、it omits（它省略）、it fails（它未能）。",
+      "start": 2944.04,
+      "end": 2948.41
+    },
+    {
+      "speaker": "",
+      "en": "So that's a clue there.",
+      "zh": "所以那里有一个线索。",
+      "start": 2948.45,
+      "end": 2950.45
+    },
+    {
+      "speaker": "",
+      "en": "If you don't really understand, doesn't hit the mark.",
+      "zh": "如果你不太理解 doesn't hit the mark。",
+      "start": 2950.73,
+      "end": 2953.0
+    },
+    {
+      "speaker": "",
+      "en": "That doesn't hit the mark is something bad, isn't it?",
+      "zh": "doesn't hit the mark 是不好的东西，不是吗？",
+      "start": 2953.02,
+      "end": 2956.79
+    },
+    {
+      "speaker": "",
+      "en": "So because this question is asking us, you know, why does the reviewer use a particular phrase?",
+      "zh": "所以因为这个问题在问我们，你知道，为什么评论者使用一个特定的短语？",
+      "start": 2956.79,
+      "end": 2963.2
+    },
+    {
+      "speaker": "",
+      "en": "You might think, well, the first thing I'm going to have to do is find the phrase.",
+      "zh": "你可能想，嗯，我要做的第一件事是找到这个短语。",
+      "start": 2963.7,
+      "end": 2968.37
+    },
+    {
+      "speaker": "",
+      "en": "Well, that is definitely true.",
+      "zh": "嗯，那绝对是真的。",
+      "start": 2969.23,
+      "end": 2970.89
+    },
+    {
+      "speaker": "",
+      "en": "I mean, this is question 40.",
+      "zh": "我是说，这是第 40 题。",
+      "start": 2970.91,
+      "end": 2972.71
+    },
+    {
+      "speaker": "",
+      "en": "So guess where do you think that phrase is going to be in the final paragraph?",
+      "zh": "所以猜猜你觉得那个短语会在最后一段的哪里？",
+      "start": 2972.76,
+      "end": 2975.62
+    },
+    {
+      "speaker": "",
+      "en": "It's in the final paragraph.",
+      "zh": "它在最后一段。",
+      "start": 2976.02,
+      "end": 2977.3
+    },
+    {
+      "speaker": "",
+      "en": "And actually, you can very, very easily scan and you can see it's directly in the middle.",
+      "zh": "实际上，你可以非常非常容易地扫读，你可以看到它直接在中间。",
+      "start": 2977.7,
+      "end": 2982.85
+    },
+    {
+      "speaker": "",
+      "en": "This is one area where the book doesn't quite hit the mark.",
+      "zh": "这是这本书没有完全达到目标的一个方面。",
+      "start": 2982.93,
+      "end": 2986.3
+    },
+    {
+      "speaker": "",
+      "en": "There it is.",
+      "zh": "它在那里。",
+      "start": 2986.32,
+      "end": 2986.86
+    },
+    {
+      "speaker": "",
+      "en": "However, does finding that sentence actually help us answer the question?",
+      "zh": "然而，找到那个句子真的能帮我们回答问题吗？",
+      "start": 2987.42,
+      "end": 2991.71
+    },
+    {
+      "speaker": "",
+      "en": "Not really, but it does give us a little bit of a clue and a little bit of help.",
+      "zh": "不太能，但它确实给我们一点线索和一点帮助。",
+      "start": 2992.27,
+      "end": 2995.85
+    },
+    {
+      "speaker": "",
+      "en": "It does.",
+      "zh": "它确实。",
+      "start": 2996.34,
+      "end": 2996.9
+    },
+    {
+      "speaker": "",
+      "en": "So if it says this is the one area, where are we going to find the answer?",
+      "zh": "所以如果它说这是那一个方面，我们将在哪里找到答案？",
+      "start": 2997.08,
+      "end": 3000.97
+    },
+    {
+      "speaker": "",
+      "en": "Is it going to be before that sentence or after it?",
+      "zh": "它会在那个句子之前还是之后？",
+      "start": 3000.99,
+      "end": 3002.98
+    },
+    {
+      "speaker": "",
+      "en": "Before.",
+      "zh": "之前。",
+      "start": 3003.0,
+      "end": 3003.2
+    },
+    {
+      "speaker": "",
+      "en": "Previous sentence.",
+      "zh": "前一句。",
+      "start": 3003.3,
+      "end": 3004.06
+    },
+    {
+      "speaker": "",
+      "en": "This.",
+      "zh": "这个。",
+      "start": 3004.18,
+      "end": 3004.38
+    },
+    {
+      "speaker": "",
+      "en": "What's this?",
+      "zh": "这个是什么？",
+      "start": 3004.76,
+      "end": 3005.23
+    },
+    {
+      "speaker": "",
+      "en": "Let's read the previous sentence and find out.",
+      "zh": "让我们读前一句，找出来。",
+      "start": 3005.33,
+      "end": 3007.19
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 3007.51,
+      "end": 3008.27
+    },
+    {
+      "speaker": "",
+      "en": "Previous sentence or even the sentences.",
+      "zh": "前一句，甚至那些句子。",
+      "start": 3008.49,
+      "end": 3010.42
+    },
+    {
+      "speaker": "",
+      "en": "So even if you've got a question like this, I still think it's better to start from the beginning and read until you find the phrase you're being asked about, because I think you're more likely to be able to find the answer more easily then.",
+      "zh": "所以即使你有这样的问题，我仍然觉得最好从头开始读，直到你找到你被问的短语，因为我觉得你更有可能更容易找到答案。",
+      "start": 3010.88,
+      "end": 3024.39
+    },
+    {
+      "speaker": "",
+      "en": "So come on, Nick, one last piece of reading.",
+      "zh": "所以来吧，Nick，最后一段阅读。",
+      "start": 3024.43,
+      "end": 3026.43
+    },
+    {
+      "speaker": "",
+      "en": "The tantalising question left, in the end, is that of what it all meant.",
+      "zh": "最后留下的诱人问题是，这一切意味着什么。",
+      "start": 3026.7,
+      "end": 3031.66
+    },
+    {
+      "speaker": "",
+      "en": "Would Charles II have been a different king had these six weeks never happened?",
+      "zh": "如果这六周从未发生，查理二世会成为一个不同的国王吗？",
+      "start": 3032.08,
+      "end": 3037.71
+    },
+    {
+      "speaker": "",
+      "en": "The days and nights spent in hiding must have affected him in some way.",
+      "zh": "躲藏的日日夜夜一定以某种方式影响了他。",
+      "start": 3037.71,
+      "end": 3042.13
+    },
+    {
+      "speaker": "",
+      "en": "Did the need to assume disguises, to survive on wit and charm alone, to use trickery and subterfuge to escape from tight corners, help form him?",
+      "zh": "需要伪装、仅靠机智和魅力生存、用诡计和 subterfuge（托词）从困境中逃脱，是否帮助塑造了他？",
+      "start": 3042.75,
+      "end": 3053.08
+    },
+    {
+      "speaker": "",
+      "en": "This is the one area where the book doesn't quite hit the mark.",
+      "zh": "这是这本书没有完全达到目标的一个方面。",
+      "start": 3053.58,
+      "end": 3057.23
+    },
+    {
+      "speaker": "",
+      "en": "Instead, its depiction of Charles II, in his final years, as an ineffective, pleasure-loving monarch doesn't do justice to the man, neither is it accurate or to the complexity of his character.",
+      "zh": "相反，它对查理二世晚年作为一个无能、爱享乐的君主的描绘，没有公正对待这个人，也没有准确对待他性格的复杂性。",
+      "start": 3057.38,
+      "end": 3072.08
+    },
+    {
+      "speaker": "",
+      "en": "But this one niggle aside, To Catch a King is an excellent read.",
+      "zh": "但抛开这个小抱怨，《To Catch a King》是一本优秀的读物。",
+      "start": 3072.54,
+      "end": 3077.16
+    },
+    {
+      "speaker": "",
+      "en": "And those who come to it knowing little of the famous tale will find they have a treat in store.",
+      "zh": "那些对这个著名故事知之甚少的人来读它，会发现他们有一份惊喜在等着。",
+      "start": 3077.16,
+      "end": 3084.79
+    },
+    {
+      "speaker": "",
+      "en": "Very good.",
+      "zh": "非常好。",
+      "start": 3084.81,
+      "end": 3085.37
+    },
+    {
+      "speaker": "",
+      "en": "So, Nick, in your own words, what's she saying?",
+      "zh": "所以，Nick，用你自己的话，她在说什么？",
+      "start": 3085.99,
+      "end": 3088.8
+    },
+    {
+      "speaker": "",
+      "en": "What is her one niggle?",
+      "zh": "她的一个小抱怨是什么？",
+      "start": 3088.88,
+      "end": 3092.53
+    },
+    {
+      "speaker": "",
+      "en": "What's the one thing that doesn't quite hit the mark?",
+      "zh": "没有完全达到目标的那一件事是什么？",
+      "start": 3092.55,
+      "end": 3094.63
+    },
+    {
+      "speaker": "",
+      "en": "Um...",
+      "zh": "嗯……",
+      "start": 3095.15,
+      "end": 3095.43
+    },
+    {
+      "speaker": "",
+      "en": "That it doesn't really go into enough detail about how important these six weeks were to his rule, I guess.",
+      "zh": "它没有真正足够详细地探讨这六周对他的统治有多重要，我猜。",
+      "start": 3097.17,
+      "end": 3114.03
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3114.05,
+      "end": 3114.15
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, what was the impact of those six weeks maybe, right?",
+      "zh": "对，那六周的影响可能是什么，对吧？",
+      "start": 3114.6,
+      "end": 3119.27
+    },
+    {
+      "speaker": "",
+      "en": "The tantalizing question left is what it all meant.",
+      "zh": "留下的诱人问题是这一切意味着什么。",
+      "start": 3119.35,
+      "end": 3122.92
+    },
+    {
+      "speaker": "",
+      "en": "Would he have been different, right?",
+      "zh": "他会不同吗，对吧？",
+      "start": 3123.6,
+      "end": 3125.49
+    },
+    {
+      "speaker": "",
+      "en": "Did he need – did they help form him?",
+      "zh": "他需要——它们帮助塑造了他吗？",
+      "start": 3125.63,
+      "end": 3128.51
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3128.73,
+      "end": 3128.97
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3129.34,
+      "end": 3129.42
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 3129.43,
+      "end": 3129.78
+    },
+    {
+      "speaker": "",
+      "en": "So again, once you've kind of got that, we can then have a look at the four options.",
+      "zh": "所以同样，一旦你有了那个，我们就可以看四个选项。",
+      "start": 3130.28,
+      "end": 3135.66
+    },
+    {
+      "speaker": "",
+      "en": "A, it overlooks the impact of events on ordinary people.",
+      "zh": "A，它忽视了事件对普通人的影响。",
+      "start": 3135.93,
+      "end": 3139.83
+    },
+    {
+      "speaker": "",
+      "en": "Ordinary people not mentioned at all here.",
+      "zh": "这里根本没有提到普通人。",
+      "start": 3139.95,
+      "end": 3141.81
+    },
+    {
+      "speaker": "",
+      "en": "So it's definitely not that one.",
+      "zh": "所以绝对不是那个。",
+      "start": 3141.85,
+      "end": 3143.14
+    },
+    {
+      "speaker": "",
+      "en": "It lacks an analysis of prevalent views on monarchy.",
+      "zh": "它缺乏对君主制普遍观点的分析。",
+      "start": 3143.86,
+      "end": 3147.53
+    },
+    {
+      "speaker": "",
+      "en": "Again, not mentioned whatsoever really here.",
+      "zh": "同样，这里真的根本没有提到。",
+      "start": 3148.01,
+      "end": 3149.84
+    },
+    {
+      "speaker": "",
+      "en": "At all.",
+      "zh": "根本没有。",
+      "start": 3150.26,
+      "end": 3150.7
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 3150.84,
+      "end": 3151.02
+    },
+    {
+      "speaker": "",
+      "en": "It omits any references to the deceit practiced by Charles II during his time in hiding.",
+      "zh": "它省略了任何关于查理二世躲藏期间所实施欺骗的提及。",
+      "start": 3151.42,
+      "end": 3157.6
+    },
+    {
+      "speaker": "",
+      "en": "Well, no, it's the opposite.",
+      "zh": "嗯，不，它是相反的。",
+      "start": 3157.62,
+      "end": 3158.82
+    },
+    {
+      "speaker": "",
+      "en": "It says the opposite here.",
+      "zh": "这里说的是相反的。",
+      "start": 3158.84,
+      "end": 3160.06
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, there's lots of references, but what we don't know is what those things meant.",
+      "zh": "对，有很多提及，但我们不知道的是那些事情意味着什么。",
+      "start": 3160.67,
+      "end": 3164.87
+    },
+    {
+      "speaker": "",
+      "en": "So this is where in the exam you've got that awful feeling of.",
+      "zh": "所以这就是在考试中你有那种糟糕感觉的地方。",
+      "start": 3164.91,
+      "end": 3168.1
+    },
+    {
+      "speaker": "",
+      "en": "Please let the last one be recognisable.",
+      "zh": "请让最后一个是可识别的。",
+      "start": 3168.72,
+      "end": 3172.43
+    },
+    {
+      "speaker": "",
+      "en": "It fails to address whether Charles II's experiences had a lasting influence on him.",
+      "zh": "它未能探讨查理二世的经历是否对他有持久影响。",
+      "start": 3172.93,
+      "end": 3178.3
+    },
+    {
+      "speaker": "",
+      "en": "Ding, ding, ding.",
+      "zh": "叮，叮，叮。",
+      "start": 3178.92,
+      "end": 3179.76
+    },
+    {
+      "speaker": "",
+      "en": "Ding, ding, ding.",
+      "zh": "叮，叮，叮。",
+      "start": 3180.21,
+      "end": 3180.97
+    },
+    {
+      "speaker": "",
+      "en": "100%, isn't it?",
+      "zh": "百分之百，不是吗？",
+      "start": 3181.37,
+      "end": 3182.53
+    },
+    {
+      "speaker": "",
+      "en": "You've won a million pounds.",
+      "zh": "你赢了一百万英镑。",
+      "start": 3182.75,
+      "end": 3183.8
+    },
+    {
+      "speaker": "",
+      "en": "Congratulations.",
+      "zh": "恭喜。",
+      "start": 3185.18,
+      "end": 3186.46
+    },
+    {
+      "speaker": "",
+      "en": "You have a seven.",
+      "zh": "你有 7 分了。",
+      "start": 3187.1,
+      "end": 3188.53
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 3189.37,
+      "end": 3191.19
+    },
+    {
+      "speaker": "",
+      "en": "So I think the one thing you can I hope you've learned from this lesson is, if you read the paragraph and understand it, you don't often get confused by the options, right?",
+      "zh": "所以我觉得你能，我希望你从这节课学到的一件事是，如果你读段落并理解它，你通常不会被选项混淆，对吧？",
+      "start": 3191.37,
+      "end": 3204.6
+    },
+    {
+      "speaker": "",
+      "en": "There's been no real options here today where we've been like oh, it could be this, it could be that.",
+      "zh": "今天这里没有真正的选项让我们觉得，哦，它可能是这个，可能是那个。",
+      "start": 3204.62,
+      "end": 3210.71
+    },
+    {
+      "speaker": "",
+      "en": "Other types of multiple choice which focus on a particular sentence or you asking a question.",
+      "zh": "其他类型的选择题，专注于一个特定句子或问你一个问题。",
+      "start": 3210.73,
+      "end": 3215.89
+    },
+    {
+      "speaker": "",
+      "en": "They can be confusing.",
+      "zh": "它们可能令人困惑。",
+      "start": 3216.34,
+      "end": 3217.88
+    },
+    {
+      "speaker": "",
+      "en": "But I do think these ones where you're asked about what does the writer mean, or what point does the writer make, or what's their main idea, if you read the whole paragraph, I do think.",
+      "zh": "但我确实觉得这些问你作者是什么意思，或作者提出什么观点，或他们的主要想法是什么的，如果你读整段，我确实觉得。",
+      "start": 3217.94,
+      "end": 3231.56
+    },
+    {
+      "speaker": "",
+      "en": "In a strange way, Nick, these actually could be a little bit easier.",
+      "zh": "以一种奇怪的方式，Nick，这些实际上可能有点更容易。",
+      "start": 3232.34,
+      "end": 3236.14
+    },
+    {
+      "speaker": "",
+      "en": "What do you think?",
+      "zh": "你觉得呢？",
+      "start": 3236.19,
+      "end": 3236.91
+    },
+    {
+      "speaker": "",
+      "en": "I think you're right.",
+      "zh": "我觉得你是对的。",
+      "start": 3237.05,
+      "end": 3237.59
+    },
+    {
+      "speaker": "",
+      "en": "I mean, we've not struggled with any of these questions today.",
+      "zh": "我是说，我们今天没有在任何这些问题上挣扎。",
+      "start": 3237.61,
+      "end": 3239.8
+    },
+    {
+      "speaker": "",
+      "en": "I will say, though, this is a very difficult text.",
+      "zh": "不过我会说，这是一篇非常难的文本。",
+      "start": 3240.38,
+      "end": 3242.74
+    },
+    {
+      "speaker": "",
+      "en": "There's a lot of high level vocabulary here.",
+      "zh": "这里有很多高水平词汇。",
+      "start": 3242.78,
+      "end": 3244.83
+    },
+    {
+      "speaker": "",
+      "en": "That was going to be my next thing to say is that for us, maybe the reason we can answer these questions so easily is that we do understand the whole paragraph.",
+      "zh": "那正是我接下来要说的，对我们来说，也许我们能如此容易回答这些问题的原因是我们理解整段。",
+      "start": 3245.35,
+      "end": 3255.5
+    },
+    {
+      "speaker": "",
+      "en": "And if you are a student who has got a lot of blanks throughout the paragraph, it may be more confusing.",
+      "zh": "如果你是一个在整段中有很多空白的学生，它可能更令人困惑。",
+      "start": 3255.92,
+      "end": 3262.17
+    },
+    {
+      "speaker": "",
+      "en": "But I do think some of these basic principles, if you ask for a main idea and you're not sure...",
+      "zh": "但我确实觉得一些基本原则，如果你被问主要想法，你不确定……",
+      "start": 3262.25,
+      "end": 3267.11
+    },
+    {
+      "speaker": "",
+      "en": "What takes up the majority of the paragraph?",
+      "zh": "什么占据段落的大部分？",
+      "start": 3267.11,
+      "end": 3269.62
+    },
+    {
+      "speaker": "",
+      "en": "Go for that one.",
+      "zh": "选那个。",
+      "start": 3269.66,
+      "end": 3270.3
+    },
+    {
+      "speaker": "",
+      "en": "If you're asked, you know, why does a writer give an example?",
+      "zh": "如果你被问，你知道，为什么作者举一个例子？",
+      "start": 3270.72,
+      "end": 3273.27
+    },
+    {
+      "speaker": "",
+      "en": "Look before that example.",
+      "zh": "看那个例子之前。",
+      "start": 3273.71,
+      "end": 3274.89
+    },
+    {
+      "speaker": "",
+      "en": "What point have they tried to make before the example?",
+      "zh": "他们在例子之前试图提出什么观点？",
+      "start": 3274.97,
+      "end": 3277.8
+    },
+    {
+      "speaker": "",
+      "en": "That's probably going to point you in the right direction, right?",
+      "zh": "那可能会指引你走向正确的方向，对吧？",
+      "start": 3278.18,
+      "end": 3282.36
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 3283.95,
+      "end": 3284.35
+    },
+    {
+      "speaker": "",
+      "en": "Have we got any?",
+      "zh": "我们有任何吗？",
+      "start": 3285.24,
+      "end": 3286.1
+    },
+    {
+      "speaker": "",
+      "en": "Oh yeah.",
+      "zh": "哦对。",
+      "start": 3286.5,
+      "end": 3286.7
+    },
+    {
+      "speaker": "",
+      "en": "And the other thing is, you know if you've been asked to understand the meaning of a particular lexical phrase?",
+      "zh": "另一件事是，你知道如果你被要求理解一个特定词汇短语的意思？",
+      "start": 3286.72,
+      "end": 3292.43
+    },
+    {
+      "speaker": "",
+      "en": "Yes, you're going to find that phrase, but don't just, I wouldn't just scan and look for it.",
+      "zh": "是的，你会找到那个短语，但不要只是，我不会只是扫读寻找它。",
+      "start": 3293.33,
+      "end": 3296.86
+    },
+    {
+      "speaker": "",
+      "en": "I would read the paragraph and understand it in context, rather than just looking for that one sentence that contains it.",
+      "zh": "我会读段落，在上下文中理解它，而不是只是看包含它的那一个句子。",
+      "start": 3296.88,
+      "end": 3304.45
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3304.47,
+      "end": 3304.57
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 3304.59,
+      "end": 3305.22
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 3305.24,
+      "end": 3305.47
+    },
+    {
+      "speaker": "",
+      "en": "Anything else we can say about these types of questions, Nick?",
+      "zh": "关于这些类型的问题，我们还能说什么，Nick？",
+      "start": 3306.45,
+      "end": 3309.2
+    },
+    {
+      "speaker": "",
+      "en": "I do think, yeah, the words that are used at the beginning can sometimes give you a big clue, the function words.",
+      "zh": "我确实觉得对，开头使用的词有时可以给你一个大线索，功能词。",
+      "start": 3309.68,
+      "end": 3315.38
+    },
+    {
+      "speaker": "",
+      "en": "I think that's the key thing for me.",
+      "zh": "我觉得那对我来说是关键。",
+      "start": 3315.42,
+      "end": 3316.93
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3317.71,
+      "end": 3317.81
+    },
+    {
+      "speaker": "",
+      "en": "And if you understand the different functions, I mean it is difficult, especially in Part 3 of the reading test.",
+      "zh": "如果你理解不同的功能，我是说它很难，特别是在阅读任务的第三部分。",
+      "start": 3317.91,
+      "end": 3325.27
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3325.59,
+      "end": 3326.11
+    },
+    {
+      "speaker": "",
+      "en": "Because that's when they're going to use the most difficult type of stuff.",
+      "zh": "因为那是他们将使用最难类型东西的时候。",
+      "start": 3326.13,
+      "end": 3328.99
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 3329.78,
+      "end": 3329.87
+    },
+    {
+      "speaker": "",
+      "en": "But when you're preparing for the information matching questions as well, we speak about understanding the difference between these things.",
+      "zh": "但当你在准备信息匹配问题时，我们也谈论理解这些事情之间的区别。",
+      "start": 3329.87,
+      "end": 3337.26
+    },
+    {
+      "speaker": "",
+      "en": "And that's something that no matter what your level is, you can learn.",
+      "zh": "那是无论你的水平如何，你都能学的东西。",
+      "start": 3337.94,
+      "end": 3341.44
+    },
+    {
+      "speaker": "",
+      "en": "You definitely can.",
+      "zh": "你绝对能。",
+      "start": 3342.28,
+      "end": 3343.26
+    },
+    {
+      "speaker": "",
+      "en": "I think you're absolutely right, Nick.",
+      "zh": "我觉得你完全正确，Nick。",
+      "start": 3343.34,
+      "end": 3344.48
+    },
+    {
+      "speaker": "",
+      "en": "And actually, for lower level students, that might be a little bit of extra support, which you need.",
+      "zh": "实际上，对于较低水平的学生，那可能是一点额外的支持，你需要的。",
+      "start": 3344.5,
+      "end": 3348.79
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "绝对是。",
+      "start": 3349.85,
+      "end": 3350.41
+    },
+    {
+      "speaker": "",
+      "en": "I mean.",
+      "zh": "我是说。",
+      "start": 3350.9,
+      "end": 3351.08
+    },
+    {
+      "speaker": "",
+      "en": "What I would suggest now is, if you've struggled with this today, go and get your hands on Cambridge 17 Academic if you are an academic student.",
+      "zh": "我现在建议的是，如果你今天在这方面挣扎，去拿到剑桥 17 学术类，如果你是学术类学生。",
+      "start": 3351.1,
+      "end": 3358.4
+    },
+    {
+      "speaker": "",
+      "en": "And just have a look and find the other questions like this in the text.",
+      "zh": "看看，在文本中找到其他这样的问题。",
+      "start": 3358.4,
+      "end": 3362.18
+    },
+    {
+      "speaker": "",
+      "en": "You'll recognise them in the book.",
+      "zh": "你会在书中认出。",
+      "start": 3362.2,
+      "end": 3363.78
+    },
+    {
+      "speaker": "",
+      "en": "You'll recognise them immediately because they all say you know what does the writer mean in passage three.",
+      "zh": "你会立刻认出它们，因为它们都说你知道作者在第三篇文章中是什么意思。",
+      "start": 3363.8,
+      "end": 3369.81
+    },
+    {
+      "speaker": "",
+      "en": "They're all multiple choice questions.",
+      "zh": "它们都是选择题。",
+      "start": 3369.83,
+      "end": 3372.2
+    },
+    {
+      "speaker": "",
+      "en": "I do think, with a bit of practice though, depending on your ability to understand the general meaning of the paragraph.",
+      "zh": "我确实觉得，不过经过一点练习，取决于你理解段落总体意思的能力。",
+      "start": 3372.3,
+      "end": 3380.23
+    },
+    {
+      "speaker": "",
+      "en": "They're not as difficult as they first look.",
+      "zh": "它们不像最初看起来那么难。",
+      "start": 3381.58,
+      "end": 3385.09
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 3385.11,
+      "end": 3385.44
+    },
+    {
+      "speaker": "",
+      "en": "Very good, Nick.",
+      "zh": "非常好，Nick。",
+      "start": 3385.86,
+      "end": 3386.42
+    },
+    {
+      "speaker": "",
+      "en": "Thank you.",
+      "zh": "谢谢你。",
+      "start": 3386.48,
+      "end": 3386.76
+    },
+    {
+      "speaker": "",
+      "en": "I enjoyed that a lot.",
+      "zh": "我很享受那个。",
+      "start": 3386.78,
+      "end": 3387.61
+    },
+    {
+      "speaker": "",
+      "en": "I appreciated your reading skills.",
+      "zh": "我欣赏你的阅读技巧。",
+      "start": 3387.67,
+      "end": 3389.49
+    },
+    {
+      "speaker": "",
+      "en": "Thank you.",
+      "zh": "谢谢你。",
+      "start": 3389.55,
+      "end": 3390.66
+    },
+    {
+      "speaker": "",
+      "en": "And then come back next week where we will have another free IELTS lesson.",
+      "zh": "然后下周回来，我们将有另一节免费雅思课。",
+      "start": 3405.52,
+      "end": 3411.0
+    },
+    {
+      "speaker": "",
+      "en": "Take care until then.",
+      "zh": "在此之前保重。",
+      "start": 3411.0,
+      "end": 3411.95
+    },
+    {
+      "speaker": "",
+      "en": "Bye-bye.",
+      "zh": "拜拜。",
+      "start": 3412.23,
+      "end": 3413.08
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "拜。",
+      "start": 3418.41,
+      "end": 3431.63
+    },
+    {
+      "speaker": "",
+      "en": "Have a great week.",
+      "zh": "祝你一周愉快。",
+      "start": 3466.85,
+      "end": 3467.79
+    },
+    {
+      "speaker": "",
+      "en": "Study hard.",
+      "zh": "努力学习。",
+      "start": 3468.17,
+      "end": 3468.98
+    },
+    {
+      "speaker": "",
+      "en": "And remember, this is my IELTS classroom.",
+      "zh": "记住，这是 My IELTS Classroom。",
+      "start": 3469.38,
+      "end": 3472.93
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 3473.51,
+      "end": 3474.24
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you next week.",
+      "zh": "我们下周见。",
+      "start": 3474.72,
+      "end": 3475.86
+    }
+  ]
+}

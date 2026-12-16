@@ -1,0 +1,3879 @@
+{
+  "id": "mic-fbf9da74d520",
+  "pid": "fbf9da74d520a5de1e5ebc5fed1f2f2b",
+  "title": "The Top 5 IELTS Essay Errors! ",
+  "date": "2022-09-27",
+  "status": "ready",
+  "audioUrl": "https://www.buzzsprout.com/1022455/episodes/11388639-the-top-5-ielts-essay-errors.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/8285f292-4425-4d38-b420-5e03727a7161.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 2116,
+  "vocab": [
+    {
+      "term": "paraphrasing",
+      "definition": "expressing an idea in different words",
+      "zh": "改写/释义"
+    },
+    {
+      "term": "topic sentence",
+      "definition": "a sentence summarising a paragraph's main idea",
+      "zh": "主题句"
+    },
+    {
+      "term": "progression",
+      "definition": "development of ideas through a paragraph",
+      "zh": "论证推进"
+    },
+    {
+      "term": "transition signals",
+      "definition": "linking words such as however or therefore",
+      "zh": "过渡信号"
+    },
+    {
+      "term": "task response",
+      "definition": "how fully an essay answers the question",
+      "zh": "任务回应"
+    },
+    {
+      "term": "subject-verb agreement",
+      "definition": "matching a verb correctly to its subject",
+      "zh": "主谓一致"
+    },
+    {
+      "term": "second conditional",
+      "definition": "a structure for hypothetical situations",
+      "zh": "第二条件句"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Welcome to My IELTS Classroom, the podcast where two English experts talk all things IELTS.",
+      "zh": "欢迎来到 My IELTS Classroom，这档播客由两位英语专家聊一切雅思相关话题。",
+      "start": 0.0,
+      "end": 9.98
+    },
+    {
+      "speaker": "",
+      "en": "I'm Shelley Cornick.",
+      "zh": "我是 Shelley Cornick。",
+      "start": 10.46,
+      "end": 11.4
+    },
+    {
+      "speaker": "",
+      "en": "And I'm Nick Long.",
+      "zh": "我是 Nick Long。",
+      "start": 11.43,
+      "end": 12.11
+    },
+    {
+      "speaker": "",
+      "en": "And today we're going to compare the five errors we see most in IELTS essays.",
+      "zh": "今天我们要比较我们在雅思作文中最常看到的五个错误。",
+      "start": 12.67,
+      "end": 19.09
+    },
+    {
+      "speaker": "",
+      "en": "What is our number one error?",
+      "zh": "我们的第一大错误是什么？",
+      "start": 19.5,
+      "end": 21.85
+    },
+    {
+      "speaker": "",
+      "en": "Will Nick and I agree on the top five?",
+      "zh": "Nick 和我会在前五上达成一致吗？",
+      "start": 22.16,
+      "end": 24.95
+    },
+    {
+      "speaker": "",
+      "en": "And are you making any of these mistakes in your essays?",
+      "zh": "你在作文中犯了这些错误中的任何一个吗？",
+      "start": 25.41,
+      "end": 29.79
+    },
+    {
+      "speaker": "",
+      "en": "Hello, Nick.",
+      "zh": "你好，Nick。",
+      "start": 31.69,
+      "end": 32.23
+    },
+    {
+      "speaker": "",
+      "en": "Happy birthday.",
+      "zh": "生日快乐。",
+      "start": 33.13,
+      "end": 38.48
+    },
+    {
+      "speaker": "",
+      "en": "To us.",
+      "zh": "给我们。",
+      "start": 38.5,
+      "end": 39.18
+    },
+    {
+      "speaker": "",
+      "en": "Ladies and gentlemen, if you're a longtime listener, you will know Nick and I have very similar birthdays.",
+      "zh": "女士们先生们，如果你是长期听众，你会知道 Nick 和我的生日非常接近。",
+      "start": 39.2,
+      "end": 44.76
+    },
+    {
+      "speaker": "",
+      "en": "You're the 18th, aren't you?",
+      "zh": "你是 18 号，不是吗？",
+      "start": 44.77,
+      "end": 45.96
+    },
+    {
+      "speaker": "",
+      "en": "I am, correct.",
+      "zh": "我是，没错。",
+      "start": 46.14,
+      "end": 46.98
+    },
+    {
+      "speaker": "",
+      "en": "And I am the 21st.",
+      "zh": "我是 21 号。",
+      "start": 47.26,
+      "end": 48.73
+    },
+    {
+      "speaker": "",
+      "en": "So we are both coming at you this week a year older than we were.",
+      "zh": "所以我们这周都比以前大一岁了。",
+      "start": 49.01,
+      "end": 53.14
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately.",
+      "zh": "很遗憾。",
+      "start": 53.9,
+      "end": 54.44
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 55.32,
+      "end": 55.74
+    },
+    {
+      "speaker": "",
+      "en": "That's the problem that I've got.",
+      "zh": "那是我有的问题。",
+      "start": 55.8,
+      "end": 57.16
+    },
+    {
+      "speaker": "",
+      "en": "Did you have a nice day though, Nick?",
+      "zh": "不过 Nick，你度过了美好的一天吗？",
+      "start": 57.42,
+      "end": 58.53
+    },
+    {
+      "speaker": "",
+      "en": "Tell us quickly.",
+      "zh": "快速告诉我们。",
+      "start": 58.55,
+      "end": 59.05
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I was the lucky one this time because my birthday was on a Sunday.",
+      "zh": "是的，这次我是幸运的，因为我的生日在周日。",
+      "start": 59.23,
+      "end": 62.91
+    },
+    {
+      "speaker": "",
+      "en": "Yours was on a Wednesday.",
+      "zh": "你的是周三。",
+      "start": 62.95,
+      "end": 64.37
+    },
+    {
+      "speaker": "",
+      "en": "It was Saturday.",
+      "zh": "是周六。",
+      "start": 64.37,
+      "end": 66.14
+    },
+    {
+      "speaker": "",
+      "en": "But yeah, it was good.",
+      "zh": "但对，它很好。",
+      "start": 66.16,
+      "end": 66.7
+    },
+    {
+      "speaker": "",
+      "en": "Saturday, we went to the beach.",
+      "zh": "周六，我们去了海滩。",
+      "start": 66.76,
+      "end": 69.71
+    },
+    {
+      "speaker": "",
+      "en": "We went to a seaside town, which was very nice.",
+      "zh": "我们去了一个海滨小镇，非常好。",
+      "start": 70.19,
+      "end": 72.43
+    },
+    {
+      "speaker": "",
+      "en": "We walked 20 kilometers that day.",
+      "zh": "我们那天走了 20 公里。",
+      "start": 73.45,
+      "end": 75.75
+    },
+    {
+      "speaker": "",
+      "en": "You did not.",
+      "zh": "你没有。",
+      "start": 76.04,
+      "end": 77.28
+    },
+    {
+      "speaker": "",
+      "en": "Really?",
+      "zh": "真的？",
+      "start": 77.3,
+      "end": 77.5
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it was great.",
+      "zh": "对，它很棒。",
+      "start": 77.52,
+      "end": 78.12
+    },
+    {
+      "speaker": "",
+      "en": "Charlie enjoyed it, of course.",
+      "zh": "Charlie 当然喜欢它。",
+      "start": 79.42,
+      "end": 81.1
+    },
+    {
+      "speaker": "",
+      "en": "We went out for a meal.",
+      "zh": "我们出去吃了一顿饭。",
+      "start": 81.54,
+      "end": 82.28
+    },
+    {
+      "speaker": "",
+      "en": "We rented an apartment.",
+      "zh": "我们租了一套公寓。",
+      "start": 82.33,
+      "end": 84.37
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 84.93,
+      "end": 85.58
+    },
+    {
+      "speaker": "",
+      "en": "And I think it's maybe the best place I've ever stayed anywhere ever.",
+      "zh": "我觉得它可能是我住过的最好的地方。",
+      "start": 85.58,
+      "end": 90.22
+    },
+    {
+      "speaker": "",
+      "en": "What, even better than a hotel or something?",
+      "zh": "什么，甚至比酒店之类的更好？",
+      "start": 91.08,
+      "end": 92.81
+    },
+    {
+      "speaker": "",
+      "en": "It was so good.",
+      "zh": "它太好了。",
+      "start": 92.83,
+      "end": 93.59
+    },
+    {
+      "speaker": "",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 94.25,
+      "end": 94.65
+    },
+    {
+      "speaker": "",
+      "en": "It was an old one-bedroom Soviet flat yeah, but it had a super modern interior.",
+      "zh": "它是一套旧的一居室苏联公寓，对，但它有超级现代的内部。",
+      "start": 94.71,
+      "end": 100.18
+    },
+    {
+      "speaker": "",
+      "en": "Everything was really nice, really like friendly warm, welcoming.",
+      "zh": "一切都非常好，真的友好、温暖、欢迎。",
+      "start": 100.48,
+      "end": 103.77
+    },
+    {
+      "speaker": "",
+      "en": "Um, everything was comfortable, there was towels, there was there was soap and there was coffee in the kitchen in the morning to make your own coffee, there was tea, there was everything.",
+      "zh": "嗯，一切都舒适，有毛巾，有肥皂，早上厨房有咖啡可以自己做咖啡，有茶，有一切。",
+      "start": 103.79,
+      "end": 114.25
+    },
+    {
+      "speaker": "",
+      "en": "30 euros oh, come on.",
+      "zh": "30 欧元，哦，拜托。",
+      "start": 114.27,
+      "end": 116.51
+    },
+    {
+      "speaker": "",
+      "en": "And it was five minute walk to the beach okay yeah, so it was excellent.",
+      "zh": "步行五分钟到海滩，好吧，对，所以它非常出色。",
+      "start": 116.75,
+      "end": 121.88
+    },
+    {
+      "speaker": "",
+      "en": "And then on the sunday, we rented a small cottage in the countryside, had a barbecue and then went into the sauna.",
+      "zh": "然后周日，我们在乡下租了一间小屋，烧烤，然后去了桑拿。",
+      "start": 121.94,
+      "end": 127.85
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so it's good nick.",
+      "zh": "对，所以它很好，Nick。",
+      "start": 128.97,
+      "end": 130.27
+    },
+    {
+      "speaker": "",
+      "en": "I don't think i want to share what i did on my birthday.",
+      "zh": "我不觉得我想分享我生日做了什么。",
+      "start": 130.37,
+      "end": 133.92
+    },
+    {
+      "speaker": "",
+      "en": "Well, as you said, mine was on a wednesday, So I did my final open water swim of the season.",
+      "zh": "嗯，就像你说的，我的是周三，所以我做了本季最后一次开放水域游泳。",
+      "start": 134.42,
+      "end": 140.84
+    },
+    {
+      "speaker": "",
+      "en": "So my lake is now unfortunately closed.",
+      "zh": "所以我的湖现在很遗憾关闭了。",
+      "start": 140.87,
+      "end": 143.4
+    },
+    {
+      "speaker": "",
+      "en": "The water was back to 16 degrees.",
+      "zh": "水温回到 16 度。",
+      "start": 143.6,
+      "end": 145.99
+    },
+    {
+      "speaker": "",
+      "en": "So it was pretty cold, but I warmed myself up afterwards with some nice big steaks and some red wine.",
+      "zh": "所以它相当冷，但之后我用一些不错的大牛排和红酒让自己暖和起来。",
+      "start": 146.91,
+      "end": 152.44
+    },
+    {
+      "speaker": "",
+      "en": "Very good.",
+      "zh": "很好。",
+      "start": 152.58,
+      "end": 153.08
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 153.76,
+      "end": 153.92
+    },
+    {
+      "speaker": "",
+      "en": "I would have continued.",
+      "zh": "我会继续。",
+      "start": 154.12,
+      "end": 155.32
+    },
+    {
+      "speaker": "",
+      "en": "I think the actual lake shuts at the end of next week, but I am going to have an operation on Monday.",
+      "zh": "我觉得湖实际上在下周末关闭，但我周一要做手术。",
+      "start": 155.4,
+      "end": 160.67
+    },
+    {
+      "speaker": "",
+      "en": "So everyone, fingers crossed for me.",
+      "zh": "所以大家，为我祈祷。",
+      "start": 160.71,
+      "end": 162.16
+    },
+    {
+      "speaker": "",
+      "en": "It's not a serious thing.",
+      "zh": "它不是严重的事情。",
+      "start": 162.19,
+      "end": 163.14
+    },
+    {
+      "speaker": "",
+      "en": "I'm not sick or anything, but I'm getting something done which I've been waiting for for a long time, which is great.",
+      "zh": "我没生病之类的，但我在做一件等了很久的事，这很好。",
+      "start": 163.2,
+      "end": 167.38
+    },
+    {
+      "speaker": "",
+      "en": "So yes, I felt like that was my last chance to kind of stretch and swim before I am bed bound for a week.",
+      "zh": "所以对，我觉得那是我在卧床一周前伸展和游泳的最后机会。",
+      "start": 167.58,
+      "end": 175.51
+    },
+    {
+      "speaker": "",
+      "en": "I'm quite looking forward to spending a week in bed, to be honest.",
+      "zh": "说实话，我相当期待在床上度过一周。",
+      "start": 175.53,
+      "end": 178.24
+    },
+    {
+      "speaker": "",
+      "en": "I wish I could.",
+      "zh": "我希望我能。",
+      "start": 178.26,
+      "end": 178.76
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I might play a bit of PlayStation, read some books, phone some friends.",
+      "zh": "对，我可能会玩一点 PlayStation，读一些书，给朋友打电话。",
+      "start": 178.8,
+      "end": 182.48
+    },
+    {
+      "speaker": "",
+      "en": "I think it's going to be a lovely time.",
+      "zh": "我觉得那会是美好时光。",
+      "start": 182.54,
+      "end": 183.84
+    },
+    {
+      "speaker": "",
+      "en": "So those were our birthdays.",
+      "zh": "所以那些是我们的生日。",
+      "start": 185.09,
+      "end": 187.11
+    },
+    {
+      "speaker": "",
+      "en": "But that is obviously not going to be the topic of your IELTS essay, or it might be a speaking question.",
+      "zh": "但那显然不会是你的雅思作文话题，或者它可能是口语问题。",
+      "start": 187.19,
+      "end": 193.13
+    },
+    {
+      "speaker": "",
+      "en": "What i thought we'd do today, nick um, is i thought you know we've had lots of episodes in the past where we talk about specific aspects of ielts writing, but i thought it might be nice, um particularly for anyone new who's listening for us to maybe spend today going through what we feel are the sort of Five most common errors that test takers make when they're writing essays.",
+      "zh": "我想我们今天做的是，Nick，嗯，我想你知道我们过去有很多期谈论雅思写作的具体方面，但我想，特别是对于任何新听众，我们今天花时间过一遍我们觉得考生写作文时犯的五种最常见错误，可能会很好。",
+      "start": 193.15,
+      "end": 218.04
+    },
+    {
+      "speaker": "",
+      "en": "And so where I thought we'd do this is if anybody joins our silver or gold writing packages, the first thing we do is get them to write a first assessment, isn't it?",
+      "zh": "所以我想我们这样做的地方是，如果任何人加入我们的银牌或金牌写作套餐，我们做的第一件事是让他们写第一份评估，不是吗？",
+      "start": 218.86,
+      "end": 228.17
+    },
+    {
+      "speaker": "",
+      "en": "And that's really more for us than it is for them, because we get to see what the student has been doing previously and we get to understand why they haven't been hitting their target scores and basically we know then what we need to focus on in the coming pieces of marking.",
+      "zh": "那真的更多是为我们而不是为他们，因为我们能看到学生以前在做什么，理解为什么他们没有达到目标分数，基本上知道我们在接下来的批改中需要聚焦什么。",
+      "start": 229.14,
+      "end": 246.05
+    },
+    {
+      "speaker": "",
+      "en": "So i spoke to nick this morning.",
+      "zh": "所以我今天早上和 Nick 谈了。",
+      "start": 246.61,
+      "end": 248.42
+    },
+    {
+      "speaker": "",
+      "en": "I said i want you to think about all the first assessments you've done in the last few weeks and i'll think about mine.",
+      "zh": "我说我想让你想想你过去几周做的所有第一份评估，我会想我的。",
+      "start": 248.46,
+      "end": 253.76
+    },
+    {
+      "speaker": "",
+      "en": "Are there any common themes?",
+      "zh": "有共同主题吗？",
+      "start": 253.76,
+      "end": 255.65
+    },
+    {
+      "speaker": "",
+      "en": "Are there comments that you have written again and again for multiple students?",
+      "zh": "有你为多个学生一再写的评论吗？",
+      "start": 255.81,
+      "end": 259.25
+    },
+    {
+      "speaker": "",
+      "en": "And I think the answer Nick, for both of us, is that there are definitely common themes, aren't there?",
+      "zh": "我觉得答案，Nick，对我们俩来说，肯定有共同主题，不是吗？",
+      "start": 259.27,
+      "end": 263.96
+    },
+    {
+      "speaker": "",
+      "en": "For sure.",
+      "zh": "当然。",
+      "start": 264.12,
+      "end": 264.6
+    },
+    {
+      "speaker": "",
+      "en": "100%.",
+      "zh": "百分之百。",
+      "start": 264.62,
+      "end": 264.94
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 265.08,
+      "end": 265.5
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 265.73,
+      "end": 266.41
+    },
+    {
+      "speaker": "",
+      "en": "So I'm not sure what Nick's five most common writing errors are, right?",
+      "zh": "所以我不确定 Nick 的五种最常见写作错误是什么，对吧？",
+      "start": 266.43,
+      "end": 271.0
+    },
+    {
+      "speaker": "",
+      "en": "I'd be surprised if we had completely different lists.",
+      "zh": "如果我们有完全不同的清单，我会惊讶。",
+      "start": 271.0,
+      "end": 274.78
+    },
+    {
+      "speaker": "",
+      "en": "I'm sure there is some overlap.",
+      "zh": "我确信有一些重叠。",
+      "start": 275.46,
+      "end": 277.04
+    },
+    {
+      "speaker": "",
+      "en": "But yeah, I just hope that you're you know, listening at home, you'll just get an idea of the type of feedback we're giving our students and you can check to see if you are making any of these errors.",
+      "zh": "但对，我只是希望你在家听，你会了解我们给学生的反馈类型，你可以检查你是否犯了这些错误中的任何一个。",
+      "start": 278.02,
+      "end": 287.72
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, do you want to go first or should we have ladies first?",
+      "zh": "所以 Nick，你想先来还是女士优先？",
+      "start": 287.77,
+      "end": 292.24
+    },
+    {
+      "speaker": "",
+      "en": "Let's have ladies first.",
+      "zh": "女士优先。",
+      "start": 292.25,
+      "end": 294.68
+    },
+    {
+      "speaker": "",
+      "en": "Age before beauty.",
+      "zh": "年龄在美貌之前。",
+      "start": 294.7,
+      "end": 295.76
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so my first error and, I'll be honest, the first thing that came into my mind when I was thinking about first assessments was a lovely student that I worked with yesterday Ramasha, who.",
+      "zh": "好的，所以我的第一个错误，说实话，当我思考第一份评估时，我脑海中第一个出现的是一位可爱的学生，我昨天和她一起工作，Ramasha，她……",
+      "start": 296.38,
+      "end": 309.08
+    },
+    {
+      "speaker": "",
+      "en": "She's a Pakistani lady.",
+      "zh": "她是巴基斯坦女士。",
+      "start": 309.67,
+      "end": 310.83
+    },
+    {
+      "speaker": "",
+      "en": "She needs a 7.5, which is obviously a very high score.",
+      "zh": "她需要 7.5，显然那是非常高的分数。",
+      "start": 311.09,
+      "end": 314.56
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 315.02,
+      "end": 315.12
+    },
+    {
+      "speaker": "",
+      "en": "She's currently fluctuating between a 6.5 and a 7.",
+      "zh": "她目前在 6.5 和 7 之间波动。",
+      "start": 315.14,
+      "end": 319.23
+    },
+    {
+      "speaker": "",
+      "en": "But she's a very, very high level student in terms of her language.",
+      "zh": "但就语言而言，她是非常非常高水平的学生。",
+      "start": 320.15,
+      "end": 323.79
+    },
+    {
+      "speaker": "",
+      "en": "She lives in the UK.",
+      "zh": "她住在英国。",
+      "start": 323.81,
+      "end": 324.86
+    },
+    {
+      "speaker": "",
+      "en": "You know, when we're communicating, it feels very much like I'm talking to a native speaker.",
+      "zh": "你知道，当我们交流时，感觉非常像我在和母语者说话。",
+      "start": 325.26,
+      "end": 329.96
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 330.57,
+      "end": 330.67
+    },
+    {
+      "speaker": "",
+      "en": "However and this is true for many of our students, as I started going through her essay, you know there'd be some lovely sentences.",
+      "zh": "然而，这对我们的许多学生都是真的，当我开始过她的作文时，你知道会有一些可爱的句子。",
+      "start": 331.24,
+      "end": 340.32
+    },
+    {
+      "speaker": "",
+      "en": "And then in the middle of the sentence there would be words which just did not belong to In that sentence.",
+      "zh": "然后在句子中间会有根本不属于那个句子的词。",
+      "start": 340.46,
+      "end": 347.52
+    },
+    {
+      "speaker": "",
+      "en": "So my number one choice and it's number one because it's the one I remembered first, but it's the mistake I think most students make is trying too hard with paraphrasing.",
+      "zh": "所以我的第一选择，它是第一，因为它是我首先记住的，但我觉得大多数学生犯的错误是改写太用力。",
+      "start": 347.54,
+      "end": 358.2
+    },
+    {
+      "speaker": "",
+      "en": "And I think you know when I spoke to the student and said you know, Why have you used this word in this context?",
+      "zh": "我觉得你知道当我和学生说话，说你知道，你为什么在这个语境中使用这个词？",
+      "start": 359.88,
+      "end": 366.12
+    },
+    {
+      "speaker": "",
+      "en": "She could immediately replace it with the correct word.",
+      "zh": "她可以立刻用正确的词替换它。",
+      "start": 366.14,
+      "end": 368.46
+    },
+    {
+      "speaker": "",
+      "en": "Why do you think she had been tempted, I guess we could say, to use words that were not correct?",
+      "zh": "你为什么觉得她被诱惑，我想我们可以说，使用不正确的词？",
+      "start": 369.38,
+      "end": 375.98
+    },
+    {
+      "speaker": "",
+      "en": "What's the habits that we often see from our students or the reasons why they have a bad habit?",
+      "zh": "我们经常从学生那里看到的习惯或他们有坏习惯的原因是什么？",
+      "start": 376.04,
+      "end": 382.4
+    },
+    {
+      "speaker": "",
+      "en": "I think the reason why this happens is because the student thinks that it sounds better.",
+      "zh": "我觉得这发生的原因是学生觉得它听起来更好。",
+      "start": 382.62,
+      "end": 386.85
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 387.71,
+      "end": 389.43
+    },
+    {
+      "speaker": "",
+      "en": "I think that is definitely one of the reasons.",
+      "zh": "我觉得那肯定是原因之一。",
+      "start": 389.45,
+      "end": 392.15
+    },
+    {
+      "speaker": "",
+      "en": "I think there's a lot of myth involved in IELTS.",
+      "zh": "我觉得雅思涉及很多神话。",
+      "start": 392.24,
+      "end": 395.36
+    },
+    {
+      "speaker": "",
+      "en": "And so when students have a choice between a simple word which is accurate in context, and one which they have found in the thesaurus, or one that they think is academic, they usually choose or, as a student would say, plump for the more complex words.",
+      "zh": "所以当学生在语境中准确的简单词和他们在同义词词典中找到的词，或他们觉得学术的词之间选择时，他们通常选择，或者正如学生会说的，plump for 更复杂的词。",
+      "start": 395.46,
+      "end": 412.81
+    },
+    {
+      "speaker": "",
+      "en": "And 90% of the time, it just doesn't work.",
+      "zh": "90% 的时间，它根本不管用。",
+      "start": 413.31,
+      "end": 416.92
+    },
+    {
+      "speaker": "",
+      "en": "The other reason and I think that this really is true, less about the student trying too hard and more about a student following poor advice is that so many students are told you must never repeat words in an essay.",
+      "zh": "另一个原因，我觉得这真的是真的，与其说是学生太用力，不如说是学生遵循糟糕建议，是如此多学生被告知你永远不能在作文中重复词。",
+      "start": 418.32,
+      "end": 433.54
+    },
+    {
+      "speaker": "",
+      "en": "That's true, yeah.",
+      "zh": "那是真的，对。",
+      "start": 433.56,
+      "end": 434.38
+    },
+    {
+      "speaker": "",
+      "en": "So it's either a word that's come from the task or it's a word that they've already used.",
+      "zh": "所以它要么是来自题目的词，要么是他们已经用过的词。",
+      "start": 434.92,
+      "end": 440.15
+    },
+    {
+      "speaker": "",
+      "en": "And so what usually happens is, The beginning of the essays are quite good.",
+      "zh": "所以通常发生的是，作文开头相当好。",
+      "start": 440.23,
+      "end": 443.68
+    },
+    {
+      "speaker": "",
+      "en": "But as you continue through and you know, there are only so many synonyms for the word money or children.",
+      "zh": "但当你继续，你知道，money 或 children 这个词只有那么多同义词。",
+      "start": 443.78,
+      "end": 450.2
+    },
+    {
+      "speaker": "",
+      "en": "And in this instance it was the essay about when students should start a second language, and her paraphrases for language were getting worse and worse.",
+      "zh": "在这个例子中，它是关于学生应该何时开始第二语言的作文，她对 language 的改写越来越糟。",
+      "start": 450.74,
+      "end": 459.85
+    },
+    {
+      "speaker": "",
+      "en": "The paraphrases for lessons for students were getting worse and worse, and she was, quite frankly, shocked when I assured her it was absolutely okay to use the word children more than once in an essay.",
+      "zh": "对 lessons、students 的改写越来越糟，她相当坦率地说，当我向她保证在作文中多次使用 children 这个词完全没问题时，她震惊了。",
+      "start": 459.88,
+      "end": 473.21
+    },
+    {
+      "speaker": "",
+      "en": "So Definitely.",
+      "zh": "所以肯定。",
+      "start": 473.71,
+      "end": 475.38
+    },
+    {
+      "speaker": "",
+      "en": "And we've spoken about this before, but I'm often quite shocked that when students...",
+      "zh": "我们以前谈过这个，但我经常相当震惊，当学生……",
+      "start": 475.4,
+      "end": 481.75
+    },
+    {
+      "speaker": "",
+      "en": "When I ask a student, what do you think the reason is why you're getting a 6.5?",
+      "zh": "当我问学生，你觉得你得 6.5 的原因是什么？",
+      "start": 482.01,
+      "end": 487.22
+    },
+    {
+      "speaker": "",
+      "en": "Almost everybody says Lexis and paraphrasing, but it is almost never the reason, I would say.",
+      "zh": "几乎每个人都说词汇和改写，但我会说它几乎从不是原因。",
+      "start": 487.84,
+      "end": 494.33
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I mean, it's not everybody who does this.",
+      "zh": "对，我的意思是，不是每个人都这样做。",
+      "start": 494.35,
+      "end": 498.82
+    },
+    {
+      "speaker": "",
+      "en": "It's not even close to everybody who does this. um but i would say it's it's a problem of students who already have a good vocabulary yes usually um and not it's never because someone has weak vocabulary that this happens You're absolutely right.",
+      "zh": "甚至接近每个人都这样做。嗯，但我会说它是已经有好词汇的学生的问题，是的，通常，嗯，不是，从不是因为某人词汇弱才发生，你完全正确。",
+      "start": 498.98,
+      "end": 515.93
+    },
+    {
+      "speaker": "",
+      "en": "I think what often happens is strong students don't realize that they have a strong vocabulary.",
+      "zh": "我觉得经常发生的是强学生没有意识到他们有强词汇。",
+      "start": 515.97,
+      "end": 520.84
+    },
+    {
+      "speaker": "",
+      "en": "So they kind of think, well, if I know this word, it's not good enough.",
+      "zh": "所以他们有点想，嗯，如果我知道这个词，它不够好。",
+      "start": 521.3,
+      "end": 523.79
+    },
+    {
+      "speaker": "",
+      "en": "I need something better.",
+      "zh": "我需要更好的东西。",
+      "start": 525.25,
+      "end": 526.9
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I think you're absolutely right there, Nick.",
+      "zh": "对，我觉得你在那里完全正确，Nick。",
+      "start": 527.42,
+      "end": 529.16
+    },
+    {
+      "speaker": "",
+      "en": "So I would say, you know, for many of our students, and as you said, particularly strong students.",
+      "zh": "所以我会说，你知道，对于我们的许多学生，就像你说的，特别是强学生。",
+      "start": 529.18,
+      "end": 534.85
+    },
+    {
+      "speaker": "",
+      "en": "Trying too hard with paraphrasing is the number one killer.",
+      "zh": "改写太用力是第一杀手。",
+      "start": 535.98,
+      "end": 540.51
+    },
+    {
+      "speaker": "",
+      "en": "It's the silent killer of essays, I would say.",
+      "zh": "我会说它是作文的无声杀手。",
+      "start": 540.55,
+      "end": 542.78
+    },
+    {
+      "speaker": "",
+      "en": "Because I would say most of those students don't realise they're making a mistake.",
+      "zh": "因为我会说大多数那些学生没有意识到他们在犯错误。",
+      "start": 543.16,
+      "end": 546.3
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 546.73,
+      "end": 546.83
+    },
+    {
+      "speaker": "",
+      "en": "And so that's why you know it's often unnoticed until somebody like you or me, points it out to them.",
+      "zh": "所以那是你知道它经常不被注意，直到像你或我这样的人向他们指出的原因。",
+      "start": 547.39,
+      "end": 553.1
+    },
+    {
+      "speaker": "",
+      "en": "That's true.",
+      "zh": "那是真的。",
+      "start": 553.12,
+      "end": 553.58
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 553.6,
+      "end": 553.91
+    },
+    {
+      "speaker": "",
+      "en": "That's my number one.",
+      "zh": "那是我的第一。",
+      "start": 553.91,
+      "end": 554.94
+    },
+    {
+      "speaker": "",
+      "en": "What would be, I don't know if you're going to go straight to the top of your list.",
+      "zh": "你会什么，我不知道你是否直接去你清单的顶部。",
+      "start": 554.96,
+      "end": 557.53
+    },
+    {
+      "speaker": "",
+      "en": "I'm just going to add before you finish that.",
+      "zh": "我只是在你结束前加一下。",
+      "start": 557.55,
+      "end": 559.29
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 559.39,
+      "end": 559.65
+    },
+    {
+      "speaker": "",
+      "en": "I think because I've noticed this in speaking as well.",
+      "zh": "我觉得因为我在口语中也注意到这个。",
+      "start": 560.39,
+      "end": 562.51
+    },
+    {
+      "speaker": "",
+      "en": "And I think students, high level students especially need to remember you will never, ever impress an English writing or speaking examiner by showing off.",
+      "zh": "我觉得学生，特别是高水平学生，需要记住，你永远永远不会通过炫耀给英语写作或口语考官留下印象。",
+      "start": 564.16,
+      "end": 575.03
+    },
+    {
+      "speaker": "",
+      "en": "OK, that's interesting.",
+      "zh": "好吧，那很有意思。",
+      "start": 576.25,
+      "end": 577.67
+    },
+    {
+      "speaker": "",
+      "en": "By trying too hard and rather than just saying what you should say and what makes sense, you're not going to impress them by making your language more flowery or, you know, trying to use these big, complicated words or these funny, strange idioms.",
+      "zh": "通过太用力，而不是只说你应该说的、有意义的话，你不会通过让语言更华丽，或你知道，试图使用这些大、复杂的词或这些好笑、奇怪的习语给他们留下印象。",
+      "start": 578.03,
+      "end": 594.92
+    },
+    {
+      "speaker": "",
+      "en": "It's not.",
+      "zh": "它不会。",
+      "start": 594.92,
+      "end": 595.67
+    },
+    {
+      "speaker": "",
+      "en": "They're just going to be annoyed rather than impressed, to be honest.",
+      "zh": "说实话，他们只会恼怒而不是印象深刻。",
+      "start": 595.83,
+      "end": 598.92
+    },
+    {
+      "speaker": "",
+      "en": "Yes, i totally agree.",
+      "zh": "是的，我完全同意。",
+      "start": 599.2,
+      "end": 600.26
+    },
+    {
+      "speaker": "",
+      "en": "I think.",
+      "zh": "我觉得。",
+      "start": 600.32,
+      "end": 600.6
+    },
+    {
+      "speaker": "",
+      "en": "I think it's really.",
+      "zh": "我觉得它真的。",
+      "start": 600.66,
+      "end": 601.44
+    },
+    {
+      "speaker": "",
+      "en": "I think it's worse or like that situation feels really bad, when there is a simple way of explaining what you want to say, of explaining what you want to say, and instead of using that simple path, the students take the very complicated highway.",
+      "zh": "我觉得情况更糟或感觉真的很糟，当有简单方式解释你想说的，解释你想说的，而学生不使用那条简单路径，而是走非常复杂的高速公路。",
+      "start": 601.58,
+      "end": 617.01
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, and that's where mistakes come.",
+      "zh": "对，那是错误产生的地方。",
+      "start": 617.53,
+      "end": 618.98
+    },
+    {
+      "speaker": "",
+      "en": "I totally agree.",
+      "zh": "我完全同意。",
+      "start": 619.06,
+      "end": 619.96
+    },
+    {
+      "speaker": "",
+      "en": "Obviously you can impress the examiner in terms of using like, really great collocations and specific lexis, for sure, but it's got to be relevant, yep, and used sparingly.",
+      "zh": "显然你可以通过使用真的很好的搭配和具体词汇给考官留下印象，当然，但它必须相关，对，而且要 sparingly 使用。",
+      "start": 620.42,
+      "end": 631.01
+    },
+    {
+      "speaker": "",
+      "en": "And it's got to sound natural and normal.",
+      "zh": "它必须听起来自然、正常。",
+      "start": 631.03,
+      "end": 633.23
+    },
+    {
+      "speaker": "",
+      "en": "So many students, I just want to say, just write as you speak and you'll do a lot better.",
+      "zh": "如此多学生，我只想说，就像你说话一样写，你会做得好得多。",
+      "start": 635.1,
+      "end": 638.84
+    },
+    {
+      "speaker": "",
+      "en": "Okay, brilliant.",
+      "zh": "好的，太棒了。",
+      "start": 639.32,
+      "end": 640.16
+    },
+    {
+      "speaker": "",
+      "en": "All right, Nick, so what would you choose for number one?",
+      "zh": "好吧，Nick，所以你会为第一选择什么？",
+      "start": 640.18,
+      "end": 641.87
+    },
+    {
+      "speaker": "",
+      "en": "I don't know if this is your biggest one.",
+      "zh": "我不知道这是否是你最大的一个。",
+      "start": 641.91,
+      "end": 643.19
+    },
+    {
+      "speaker": "",
+      "en": "It could just be the first that comes to your head, but.",
+      "zh": "它可能只是第一个出现在你脑海中的，但。",
+      "start": 643.25,
+      "end": 645.64
+    },
+    {
+      "speaker": "",
+      "en": "I mean, it's just the first.",
+      "zh": "我的意思是，它只是第一个。",
+      "start": 645.64,
+      "end": 646.6
+    },
+    {
+      "speaker": "",
+      "en": "I don't have mine in any particular order, but the first thing and it was actually because of a first assessment I looked at today.",
+      "zh": "我的没有特定顺序，但第一件事，实际上是因为我今天看的第一份评估。",
+      "start": 646.92,
+      "end": 652.31
+    },
+    {
+      "speaker": "",
+      "en": "Very, very good student, very good language, pretty good grammar, but terrible introduction right.",
+      "zh": "非常非常好的学生，非常好的语言，相当好的语法，但糟糕的引言，对。",
+      "start": 652.93,
+      "end": 660.19
+    },
+    {
+      "speaker": "",
+      "en": "So introductions to essays are a big problem.",
+      "zh": "所以作文引言是大问题。",
+      "start": 660.89,
+      "end": 665.55
+    },
+    {
+      "speaker": "",
+      "en": "Now, i think introductions are strange actually, because on the one hand, they are the one part of an essay where i do think there's more than one approach yeah, for sure, 100 but they're also the part of the essay where students can get off on a really bad footing.",
+      "zh": "现在，我觉得引言实际上很奇怪，因为一方面，它们是作文中我确实觉得有不止一种方法的一部分，对，当然，百分之百，但它们也是作文中学生可能开局非常糟糕的部分。",
+      "start": 665.61,
+      "end": 682.19
+    },
+    {
+      "speaker": "",
+      "en": "So what would be sort of you know, when you say poor introduction, what would be an example of the type of things that students are doing?",
+      "zh": "所以你知道，当你说糟糕的引言时，学生做的事情的例子会是什么？",
+      "start": 682.53,
+      "end": 687.75
+    },
+    {
+      "speaker": "",
+      "en": "Obviously we can't cover all of them because every essay has got a different introduction, but basic errors which students make.",
+      "zh": "显然我们不能涵盖所有，因为每篇作文都有不同的引言，但学生犯的基本错误。",
+      "start": 688.05,
+      "end": 694.2
+    },
+    {
+      "speaker": "",
+      "en": "And we have spoken about this on the podcast before.",
+      "zh": "我们在播客中以前谈过这个。",
+      "start": 694.3,
+      "end": 696.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 697.15,
+      "end": 697.39
+    },
+    {
+      "speaker": "",
+      "en": "We did a big detailed look at introductions a couple of months ago, three or four months ago, maybe.",
+      "zh": "我们几个月前，三个或四个月前，也许，对引言做了大而详细的查看。",
+      "start": 697.63,
+      "end": 703.09
+    },
+    {
+      "speaker": "",
+      "en": "We did, yeah.",
+      "zh": "我们做了，对。",
+      "start": 703.11,
+      "end": 704.07
+    },
+    {
+      "speaker": "",
+      "en": "So you can use this as an extension of that.",
+      "zh": "所以你可以用这个作为那个的延伸。",
+      "start": 704.21,
+      "end": 706.56
+    },
+    {
+      "speaker": "",
+      "en": "I'm basically going to repeat what we said there.",
+      "zh": "我基本上要重复我们在那里说的。",
+      "start": 706.58,
+      "end": 708.57
+    },
+    {
+      "speaker": "",
+      "en": "But things like, as we spoke about in an agree disagree question introducing the essay with the statement from the question, paraphrasing the statement as the introduction and then saying I agree with this.",
+      "zh": "但类似，就像我们谈的，在同意不同意问题中，用题目中的陈述引入作文，把陈述改写为引言，然后说我同意这个。",
+      "start": 708.57,
+      "end": 722.77
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 724.12,
+      "end": 724.2
+    },
+    {
+      "speaker": "",
+      "en": "Rather than having a general introduction.",
+      "zh": "而不是有一般引言。",
+      "start": 724.22,
+      "end": 726.32
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 726.88,
+      "end": 727.47
+    },
+    {
+      "speaker": "",
+      "en": "And then, you know, paraphrasing the question when you present your opinion.",
+      "zh": "然后，你知道，当你呈现观点时改写问题。",
+      "start": 727.47,
+      "end": 731.43
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 732.07,
+      "end": 732.17
+    },
+    {
+      "speaker": "",
+      "en": "Which we agreed was probably the better way to do that.",
+      "zh": "我们同意那大概是做那的更好方式。",
+      "start": 732.19,
+      "end": 735.32
+    },
+    {
+      "speaker": "",
+      "en": "Well, it's a much stronger way.",
+      "zh": "嗯，它是强得多的方��。",
+      "start": 735.34,
+      "end": 736.68
+    },
+    {
+      "speaker": "",
+      "en": "Much stronger way.",
+      "zh": "强得多的方��。",
+      "start": 736.7,
+      "end": 738.14
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "肯定。",
+      "start": 738.55,
+      "end": 739.01
+    },
+    {
+      "speaker": "",
+      "en": "I think having main arguments in the introduction as well is another common thing that I meet, when they should be in the body paragraphs.",
+      "zh": "我觉得在引言中也有主要论点是我遇到的另一件常见事，当它们应该在正文段落中时。",
+      "start": 739.03,
+      "end": 746.47
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 746.47,
+      "end": 746.96
+    },
+    {
+      "speaker": "",
+      "en": "Why would you say that?",
+      "zh": "你为什么那样说？",
+      "start": 747.06,
+      "end": 748.02
+    },
+    {
+      "speaker": "",
+      "en": "Because I totally agree with you.",
+      "zh": "因为我完全同意你。",
+      "start": 748.04,
+      "end": 749.39
+    },
+    {
+      "speaker": "",
+      "en": "So why would we sort of want to put our main arguments in the body, not in the introduction?",
+      "zh": "所以我们为什么想把主要论点放在正文，而不是引言？",
+      "start": 749.41,
+      "end": 754.27
+    },
+    {
+      "speaker": "",
+      "en": "Because the introduction is not it's.",
+      "zh": "因为引言不是，它是。",
+      "start": 754.29,
+      "end": 755.84
+    },
+    {
+      "speaker": "",
+      "en": "The introduction is for the introduction to the topic and your opinion.",
+      "zh": "引言是为话题引言和你的观点。",
+      "start": 755.96,
+      "end": 760.14
+    },
+    {
+      "speaker": "",
+      "en": "That's it.",
+      "zh": "就是这样。",
+      "start": 760.24,
+      "end": 760.82
+    },
+    {
+      "speaker": "",
+      "en": "That's all you need.",
+      "zh": "那是你需要的全部。",
+      "start": 760.84,
+      "end": 761.46
+    },
+    {
+      "speaker": "",
+      "en": "And then you discuss the main ideas in the body paragraphs.",
+      "zh": "然后你在正文段落中讨论主要想法。",
+      "start": 762.25,
+      "end": 765.67
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, we just don't have time to really introduce them all in the introduction.",
+      "zh": "对，我们只是没有时间在引言中真的介绍它们全部。",
+      "start": 766.04,
+      "end": 769.21
+    },
+    {
+      "speaker": "",
+      "en": "I agree.",
+      "zh": "我同意。",
+      "start": 769.25,
+      "end": 769.91
+    },
+    {
+      "speaker": "",
+      "en": "I totally agree.",
+      "zh": "我完全同意。",
+      "start": 770.39,
+      "end": 770.98
+    },
+    {
+      "speaker": "",
+      "en": "I also think we have a lot of students who always want to use some people in every introduction.",
+      "zh": "我也觉得我们有很多学生总是想在每个引言中使用 some people。",
+      "start": 771.3,
+      "end": 776.1
+    },
+    {
+      "speaker": "",
+      "en": "Yes, that's another thing. even when there's no people in the question whatsoever.",
+      "zh": "是的，那是另一件事，即使问题中根本没有 people。",
+      "start": 776.22,
+      "end": 780.77
+    },
+    {
+      "speaker": "",
+      "en": "Or I really hate that phrase, it is thought by some, never used by some, together.",
+      "zh": "或者我真的讨厌那个短语 it is thought by some，从不被 some 一起使用。",
+      "start": 781.45,
+      "end": 787.08
+    },
+    {
+      "speaker": "",
+      "en": "Inventing a fake opinion so you can write a complex sentence to disagree with it.",
+      "zh": "编造假观点，这样你就可以写复杂句不同意它。",
+      "start": 787.38,
+      "end": 791.21
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 791.62,
+      "end": 793.05
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "完全正确。",
+      "start": 793.05,
+      "end": 793.96
+    },
+    {
+      "speaker": "",
+      "en": "And I think the thing with introductions maybe it actually was a good one to have here at the beginning, because I think it's a bit like paraphrasing, for some reason.",
+      "zh": "我觉得引言的事情也许实际上是开始时很好的一个，因为我觉得它有点像改写，出于某种原因。",
+      "start": 794.36,
+      "end": 801.31
+    },
+    {
+      "speaker": "",
+      "en": "That seems to be the area of the essay where students try too hard.",
+      "zh": "那似乎是作文中学生太用力的区域。",
+      "start": 801.48,
+      "end": 805.06
+    },
+    {
+      "speaker": "",
+      "en": "And they often use a lot of memorized language.",
+      "zh": "他们经常使用很多背诵语言。",
+      "start": 805.1,
+      "end": 808.83
+    },
+    {
+      "speaker": "",
+      "en": "That could be the other problem in introductions.",
+      "zh": "那可能是引言中的另一个问题。",
+      "start": 808.85,
+      "end": 810.53
+    },
+    {
+      "speaker": "",
+      "en": "That's definitely true.",
+      "zh": "那肯定是真的。",
+      "start": 810.55,
+      "end": 811.98
+    },
+    {
+      "speaker": "",
+      "en": "And it just doesn't work.",
+      "zh": "它根本不管用。",
+      "start": 812.42,
+      "end": 813.68
+    },
+    {
+      "speaker": "",
+      "en": "Whereas, you know, if you just get the general topic in directly answer the question, two sentences start the essay.",
+      "zh": "而，你知道，如果你只是直接引入一般话题，回答问题，两句话开始作文。",
+      "start": 813.7,
+      "end": 820.07
+    },
+    {
+      "speaker": "",
+      "en": "That's all you need.",
+      "zh": "那是你需要的全部。",
+      "start": 820.09,
+      "end": 821.23
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, definitely.",
+      "zh": "对，肯定。",
+      "start": 821.41,
+      "end": 822.87
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 822.87,
+      "end": 823.3
+    },
+    {
+      "speaker": "",
+      "en": "Well, if you've gone for the introduction, my second one, I guess, would be what the student would write next, which is poor topic sentences.",
+      "zh": "嗯，如果你选了引言，我的第二个，我想，会是学生接下来写的，那就是糟糕的主题句。",
+      "start": 823.32,
+      "end": 831.07
+    },
+    {
+      "speaker": "",
+      "en": "Ding, ding, ding, ding.",
+      "zh": "叮叮叮叮。",
+      "start": 832.27,
+      "end": 833.11
+    },
+    {
+      "speaker": "",
+      "en": "Same for me.",
+      "zh": "我也是。",
+      "start": 833.33,
+      "end": 833.85
+    },
+    {
+      "speaker": "",
+      "en": "Is that on your list as well?",
+      "zh": "那也在你的清单上吗？",
+      "start": 834.25,
+      "end": 836.44
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 836.46,
+      "end": 836.8
+    },
+    {
+      "speaker": "",
+      "en": "It's kind of interesting that students sort of put too much effort into their introductions and, I think, not enough effort into their topics.",
+      "zh": "有点有意思，学生把太多精力放在引言上，我觉得，对主题句精力不够。",
+      "start": 837.2,
+      "end": 844.89
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 845.25,
+      "end": 845.47
+    },
+    {
+      "speaker": "",
+      "en": "So either I mean there are so many things that I mean Topic sentences are not actually that difficult to write, but there seems to be a number of things that can go wrong.",
+      "zh": "所以要么我的意思是，有很多事情，我的意思是主题句实际上不难写，但似乎有很多事情可能出错。",
+      "start": 845.79,
+      "end": 853.36
+    },
+    {
+      "speaker": "",
+      "en": "So it could be, you know, a student doesn't have a transition signal into the topic sentence.",
+      "zh": "所以它可能是，你知道，学生没有过渡信号进入主题句。",
+      "start": 853.42,
+      "end": 857.51
+    },
+    {
+      "speaker": "",
+      "en": "Especially after the introduction.",
+      "zh": "特别是引言之后。",
+      "start": 857.73,
+      "end": 858.95
+    },
+    {
+      "speaker": "",
+      "en": "Yes, which I think you know.",
+      "zh": "是的，我觉得你知道。",
+      "start": 859.51,
+      "end": 860.67
+    },
+    {
+      "speaker": "",
+      "en": "Having on the one hand or first, that's something which you know most natives, don't speakers would expect to see.",
+      "zh": "有 on the one hand 或 first，那是你知道大多数母语者期望看到的。",
+      "start": 860.71,
+      "end": 867.76
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "肯定。",
+      "start": 868.28,
+      "end": 869.07
+    },
+    {
+      "speaker": "",
+      "en": "And it also is making it clear that you're moving from the introduction to the main arguments as well.",
+      "zh": "它也明确表明你在从引言移动到主要论点。",
+      "start": 869.15,
+      "end": 873.52
+    },
+    {
+      "speaker": "",
+      "en": "It's good cohesion.",
+      "zh": "它是好的衔接。",
+      "start": 873.6,
+      "end": 876.04
+    },
+    {
+      "speaker": "",
+      "en": "Yes, absolutely.",
+      "zh": "是的，完全正确。",
+      "start": 876.68,
+      "end": 878.11
+    },
+    {
+      "speaker": "",
+      "en": "Then we've got, you know, this idea of, you know, what is the purpose of a topic sentence?",
+      "zh": "然后我们有，你知道，这个想法，你知道，主题句的目的是什么？",
+      "start": 878.22,
+      "end": 882.25
+    },
+    {
+      "speaker": "",
+      "en": "It's supposed to summarize the whole paragraph.",
+      "zh": "它应该总结整个段落。",
+      "start": 882.36,
+      "end": 885.58
+    },
+    {
+      "speaker": "",
+      "en": "So if you've got an essay, you know again.",
+      "zh": "所以如果你有作文，你知道再说一次。",
+      "start": 885.95,
+      "end": 888.17
+    },
+    {
+      "speaker": "",
+      "en": "We've got another podcast, all about this.",
+      "zh": "我们有另一期播客，关于这个。",
+      "start": 888.23,
+      "end": 890.88
+    },
+    {
+      "speaker": "",
+      "en": "I think here is a cohesion podcast, but",
+      "zh": "我觉得这里是衔接播客，但",
+      "start": 890.92,
+      "end": 893.02
+    },
+    {
+      "speaker": "",
+      "en": "If you've got a paragraph, that's got two ideas, which can sometimes be a great thing to do.",
+      "zh": "如果你有一段，有两个想法，有时那可以是很好的事情。",
+      "start": 893.23,
+      "end": 897.44
+    },
+    {
+      "speaker": "",
+      "en": "If you're talking advantages or disadvantages, don't give us a specific idea in the topic sentence.",
+      "zh": "如果你谈优点或缺点，不要在主题句中给我们具体想法。",
+      "start": 897.46,
+      "end": 904.15
+    },
+    {
+      "speaker": "",
+      "en": "If you do, it's only going to cover half.",
+      "zh": "如果你那样做，它只会涵盖一半。",
+      "start": 904.24,
+      "end": 906.44
+    },
+    {
+      "speaker": "",
+      "en": "You're going to have to have one of those umbrella general topic sentences that just lets the reader know hey, this is a paragraph about advantages or hey, this is the paragraph that will give you.",
+      "zh": "你得有那种伞形一般主题句，让读者知道嘿，这是关于优点的段落，或嘿，这是将给你……的段落。",
+      "start": 906.69,
+      "end": 919.42
+    },
+    {
+      "speaker": "",
+      "en": "The causes of a problem.",
+      "zh": "问题的原因。",
+      "start": 919.87,
+      "end": 921.37
+    },
+    {
+      "speaker": "",
+      "en": "You're obviously not going to say hey, you're going to say something.",
+      "zh": "你显然不会说嘿，你会说某种东西。",
+      "start": 921.59,
+      "end": 924.62
+    },
+    {
+      "speaker": "",
+      "en": "Like you know, there are two main reasons why the gap between the rich and poor has increased.",
+      "zh": "比如你知道，贫富差距扩大的两个主要原因。",
+      "start": 924.68,
+      "end": 930.17
+    },
+    {
+      "speaker": "",
+      "en": "We're not saying why.",
+      "zh": "我们不说为什么。",
+      "start": 930.93,
+      "end": 932.41
+    },
+    {
+      "speaker": "",
+      "en": "We're not giving one of those reasons.",
+      "zh": "我们不给其中一个原因。",
+      "start": 932.45,
+      "end": 934.3
+    },
+    {
+      "speaker": "",
+      "en": "We're just saying this is what's going to happen.",
+      "zh": "我们只是说这将发生。",
+      "start": 934.38,
+      "end": 936.94
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 937.54,
+      "end": 937.88
+    },
+    {
+      "speaker": "",
+      "en": "You know, then there's more complex problems.",
+      "zh": "你知道，然后有更复杂的问题。",
+      "start": 938.54,
+      "end": 940.45
+    },
+    {
+      "speaker": "",
+      "en": "You know, if you're getting into discuss both sides essays, those topic sentences have to let the reader know which side is being discussed and they have to carry your opinion, and without any of the main arguments.",
+      "zh": "你知道，如果你进入讨论双方作文，那些主题句必须让读者知道讨论哪一方，它们必须承载你的观点，没有任何主要论点。",
+      "start": 940.47,
+      "end": 955.12
+    },
+    {
+      "speaker": "",
+      "en": "Without any main argument.",
+      "zh": "没有任何主要论点。",
+      "start": 955.29,
+      "end": 956.99
+    },
+    {
+      "speaker": "",
+      "en": "Again, we had a nice episode where we discussed this.",
+      "zh": "再说一次，我们有一期很好的节目讨论这个。",
+      "start": 957.07,
+      "end": 959.64
+    },
+    {
+      "speaker": "",
+      "en": "I mean, this is a kind of a summary episode, really.",
+      "zh": "我的意思是，这是一种总结节目，真的。",
+      "start": 959.76,
+      "end": 962.22
+    },
+    {
+      "speaker": "",
+      "en": "I guess.",
+      "zh": "我想。",
+      "start": 962.24,
+      "end": 963.29
+    },
+    {
+      "speaker": "",
+      "en": "But you really want to have something you know.",
+      "zh": "但你真的想有某种东西，你知道。",
+      "start": 963.31,
+      "end": 965.03
+    },
+    {
+      "speaker": "",
+      "en": "On the one hand, it could be argued that it's best to learn a second language at secondary school.",
+      "zh": "一方面，可以认为最好在中学学习第二语言。",
+      "start": 965.35,
+      "end": 971.18
+    },
+    {
+      "speaker": "",
+      "en": "We're not saying what the reasons are.",
+      "zh": "我们不说原因是什么。",
+      "start": 971.48,
+      "end": 973.52
+    },
+    {
+      "speaker": "",
+      "en": "Nope.",
+      "zh": "不。",
+      "start": 973.57,
+      "end": 973.71
+    },
+    {
+      "speaker": "",
+      "en": "But we're saying it could be argued that to show this is not my opinion.",
+      "zh": "但我们说 it could be argued that，表明这不是我的观点。",
+      "start": 973.79,
+      "end": 977.24
+    },
+    {
+      "speaker": "",
+      "en": "And then we're letting the reader know this is the view we're discussing.",
+      "zh": "然后我们让读者知道这是我们讨论的观点。",
+      "start": 978.37,
+      "end": 981.66
+    },
+    {
+      "speaker": "",
+      "en": "Obviously, if...",
+      "zh": "显然，如果……",
+      "start": 982.54,
+      "end": 983.63
+    },
+    {
+      "speaker": "",
+      "en": "You've got an agree-disagree essay where the only thing you're doing is giving your own opinion.",
+      "zh": "你有同意不同意作文，你做的唯一事情是给出自己的观点。",
+      "start": 983.93,
+      "end": 988.31
+    },
+    {
+      "speaker": "",
+      "en": "Then each paragraph is going to have just one main idea, and then it's absolutely fine.",
+      "zh": "那么每段将只有一个主要想法，然后完全没问题。",
+      "start": 988.51,
+      "end": 993.3
+    },
+    {
+      "speaker": "",
+      "en": "And you should tell me what that main idea is in that topic sentence.",
+      "zh": "你应该在主题句中告诉我那个主要想法是什么。",
+      "start": 993.4,
+      "end": 997.95
+    },
+    {
+      "speaker": "",
+      "en": "But if you're going to have two ideas, don't tell me what they are.",
+      "zh": "但如果你要有两个想法，不要告诉我它们是什么。",
+      "start": 998.27,
+      "end": 1001.4
+    },
+    {
+      "speaker": "",
+      "en": "Have the topic sentence first with the general theme and then give it to me.",
+      "zh": "先有带一般主题的主题句，然后给我。",
+      "start": 1001.4,
+      "end": 1006.39
+    },
+    {
+      "speaker": "",
+      "en": "I would say there's very few essays we mark which have got good topic sentences.",
+      "zh": "我会说我们批改的作文中很少有好的主题句。",
+      "start": 1006.97,
+      "end": 1012.77
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, that's true.",
+      "zh": "对，那是真的。",
+      "start": 1012.97,
+      "end": 1014.19
+    },
+    {
+      "speaker": "",
+      "en": "Before they've studied on the course.",
+      "zh": "在他们在课程上学习之前。",
+      "start": 1014.37,
+      "end": 1015.75
+    },
+    {
+      "speaker": "",
+      "en": "Before they've done the course, yeah.",
+      "zh": "在他们上课程之前，对。",
+      "start": 1015.77,
+      "end": 1019.16
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so that was one of yours as well.",
+      "zh": "好的，所以那也是你的一个。",
+      "start": 1019.28,
+      "end": 1022.21
+    },
+    {
+      "speaker": "",
+      "en": "So you've already done two.",
+      "zh": "所以你已经做了两个。",
+      "start": 1022.27,
+      "end": 1023.39
+    },
+    {
+      "speaker": "",
+      "en": "So why don't you tell us your third one?",
+      "zh": "所以你为什么不告诉我们你的第三个？",
+      "start": 1023.41,
+      "end": 1025.15
+    },
+    {
+      "speaker": "",
+      "en": "I guess that's what comes logically next after the topic sentence, which is the main body paragraph.",
+      "zh": "我想那是主题句之后逻辑上下一个，也就是正文段落。",
+      "start": 1025.93,
+      "end": 1032.05
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1032.46,
+      "end": 1032.77
+    },
+    {
+      "speaker": "",
+      "en": "And a lack of development in the paragraph.",
+      "zh": "段落中缺乏展开。",
+      "start": 1033.57,
+      "end": 1038.51
+    },
+    {
+      "speaker": "",
+      "en": "So circular arguments, for example, arguments that don't move forward, that just repeat the same idea but using different words, things like that.",
+      "zh": "所以循环论证，例如，不前进的论证，只是用不同词重复同样想法，之类的。",
+      "start": 1039.15,
+      "end": 1049.05
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I mean, definitely progression.",
+      "zh": "对，我的意思是，肯定是 progression。",
+      "start": 1050.28,
+      "end": 1054.07
+    },
+    {
+      "speaker": "",
+      "en": "That's the word that's used in the band descriptors.",
+      "zh": "那是 Band 描述中使用的词。",
+      "start": 1054.53,
+      "end": 1056.64
+    },
+    {
+      "speaker": "",
+      "en": "And that is something I think particularly lower level students can struggle with, because they often want some type of plan or template for an essay.",
+      "zh": "那是我觉得特别是低水平学生可能吃力的事，因为他们经常想要某种计划或作文模板。",
+      "start": 1057.3,
+      "end": 1067.76
+    },
+    {
+      "speaker": "",
+      "en": "And unfortunately, in the lesson we did about paragraph development, which actually is one of our most popular lessons, as we saw, there's not one way to develop an idea.",
+      "zh": "很遗憾，在我们做的关于段落展开的课程中，实际上是我们最受欢迎的课程之一，正如我们看到的，没有一种展开想法的方式。",
+      "start": 1068.18,
+      "end": 1078.65
+    },
+    {
+      "speaker": "",
+      "en": "No, there isn't, yeah.",
+      "zh": "不，没有，对。",
+      "start": 1078.75,
+      "end": 1080.88
+    },
+    {
+      "speaker": "",
+      "en": "It's going to depend on what the idea is and how it's best expressed.",
+      "zh": "它将取决于想法是什么以及如何最好表达。",
+      "start": 1080.88,
+      "end": 1084.92
+    },
+    {
+      "speaker": "",
+      "en": "You should be able to give, you know, have what I would call like an arsenal or a toolbox of ways to develop an argument.",
+      "zh": "你应该能够给出，你知道，有我所说的展开论证方式的武器库或工具箱。",
+      "start": 1084.96,
+      "end": 1092.49
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, using a conditional sentence or having an example or giving a reason or a result.",
+      "zh": "所以，你知道，使用条件句或有例子或给出原因或结果。",
+      "start": 1092.53,
+      "end": 1099.19
+    },
+    {
+      "speaker": "",
+      "en": "I think another common thing as well is poor organization of paragraphs.",
+      "zh": "我觉得另一件常见事也是段落组织糟糕。",
+      "start": 1099.19,
+      "end": 1102.91
+    },
+    {
+      "speaker": "",
+      "en": "Like I've seen so many paragraphs where the first sentence is the topic sentence.",
+      "zh": "比如我见过很多段落，第一句是主题句。",
+      "start": 1103.7,
+      "end": 1108.73
+    },
+    {
+      "speaker": "",
+      "en": "Okay, the topic sentence is good.",
+      "zh": "好的，主题句很好。",
+      "start": 1108.87,
+      "end": 1110.15
+    },
+    {
+      "speaker": "",
+      "en": "Well done.",
+      "zh": "干得好。",
+      "start": 1110.21,
+      "end": 1110.58
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1111.26,
+      "end": 1111.36
+    },
+    {
+      "speaker": "",
+      "en": "And that's followed by as a result.",
+      "zh": "然后跟着 as a result。",
+      "start": 1111.38,
+      "end": 1112.92
+    },
+    {
+      "speaker": "",
+      "en": "You can't have a result from the topic sentence.",
+      "zh": "你不能从主题句有结果。",
+      "start": 1114.74,
+      "end": 1117.59
+    },
+    {
+      "speaker": "",
+      "en": "The topic sentence is introducing an idea.",
+      "zh": "主题句在介绍想法。",
+      "start": 1117.61,
+      "end": 1120.24
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1121.06,
+      "end": 1121.6
+    },
+    {
+      "speaker": "",
+      "en": "And I think, as we said in that episode, what is almost always missing when students have poor progression is the explanation.",
+      "zh": "我觉得，就像我们在那期说的，学生 progression 糟糕时几乎总是缺少的是解释。",
+      "start": 1121.62,
+      "end": 1128.79
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, the explanation.",
+      "zh": "对，解释。",
+      "start": 1128.79,
+      "end": 1129.92
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1130.03,
+      "end": 1130.49
+    },
+    {
+      "speaker": "",
+      "en": "I worked with a great Russian guy this week great English skills, obviously very intelligent, brilliant ideas.",
+      "zh": "我这周和一位很棒的俄罗斯人一起工作，很棒的英语技能，显然非常聪明，出色 的想法。",
+      "start": 1131.07,
+      "end": 1137.04
+    },
+    {
+      "speaker": "",
+      "en": "But all he was doing was giving me the idea exactly as you said, and then the result.",
+      "zh": "但他做的只是给我想法，完全就像你说的，然后结果。",
+      "start": 1137.14,
+      "end": 1141.14
+    },
+    {
+      "speaker": "",
+      "en": "And I said to him, you've got to explain stuff more in IELTS.",
+      "zh": "我对他说，你在雅思中必须更多解释东西。",
+      "start": 1141.16,
+      "end": 1144.59
+    },
+    {
+      "speaker": "",
+      "en": "His whole paragraph was three sentences or two sentences even.",
+      "zh": "他的整个段落是三句甚至两句。",
+      "start": 1144.63,
+      "end": 1148.29
+    },
+    {
+      "speaker": "",
+      "en": "And I showed him how we could have expanded that into six very easily, not adding any new ideas, but just describing, explaining and justifying his ideas more.",
+      "zh": "我向他展示我们如何能很容易把它扩展到六句，不加新想法，只是更多描述、解释和证明他的想法。",
+      "start": 1148.66,
+      "end": 1157.3
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1157.86,
+      "end": 1160.38
+    },
+    {
+      "speaker": "",
+      "en": "It's also interesting.",
+      "zh": "它也有意思。",
+      "start": 1160.4,
+      "end": 1161.22
+    },
+    {
+      "speaker": "",
+      "en": "I think maybe the reason that students have problems with their development is that, again...",
+      "zh": "我觉得也许学生展开有问题的原因是，再说一次……",
+      "start": 1161.27,
+      "end": 1167.4
+    },
+    {
+      "speaker": "",
+      "en": "A kind of misinformation.",
+      "zh": "一种错误信息。",
+      "start": 1168.32,
+      "end": 1169.4
+    },
+    {
+      "speaker": "",
+      "en": "A lot of people are told your ideas aren't important.",
+      "zh": "很多人被告知你的想法不重要。",
+      "start": 1169.42,
+      "end": 1171.37
+    },
+    {
+      "speaker": "",
+      "en": "And I think that's a really misleading statement, because I think your opinion is not important, meaning we don't care if you agree or you disagree.",
+      "zh": "我觉得那是真的误导的陈述，因为我觉得你的观点不重要，意思是我们不在乎你同意还是不同意。",
+      "start": 1172.37,
+      "end": 1182.38
+    },
+    {
+      "speaker": "",
+      "en": "But your ideas or your arguments have to be well-developed, extended and relevant.",
+      "zh": "但你的想法或论点必须展开良好、扩展且相关。",
+      "start": 1182.4,
+      "end": 1188.27
+    },
+    {
+      "speaker": "",
+      "en": "If you want to get the highest scores, at least anyway, for task response.",
+      "zh": "如果你想得最高分，至少对于任务回应。",
+      "start": 1188.49,
+      "end": 1192.62
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "完全正确。",
+      "start": 1193.14,
+      "end": 1193.78
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "完全正确。",
+      "start": 1194.14,
+      "end": 1194.66
+    },
+    {
+      "speaker": "",
+      "en": "Well, it's interesting.",
+      "zh": "嗯，它有意思。",
+      "start": 1195.06,
+      "end": 1195.74
+    },
+    {
+      "speaker": "",
+      "en": "I'm not sure that my third idea then is exactly the same as yours, but it's pretty close, because I think quite often what happens is that we get ideas that are off topic.",
+      "zh": "我不确定我的第三个想法是否与你的完全相同，但它相当接近，因为我觉得经常发生的是我们得到偏题的想法。",
+      "start": 1195.78,
+      "end": 1206.98
+    },
+    {
+      "speaker": "",
+      "en": "Mm hmm.",
+      "zh": "嗯哼。",
+      "start": 1207.18,
+      "end": 1207.32
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, the student's language will be good.",
+      "zh": "所以，你知道，学生的语言会很好。",
+      "start": 1208.1,
+      "end": 1211.2
+    },
+    {
+      "speaker": "",
+      "en": "The way they're writing is good.",
+      "zh": "他们写作的方式很好。",
+      "start": 1211.24,
+      "end": 1212.72
+    },
+    {
+      "speaker": "",
+      "en": "But what they've written doesn't actually address the question that we were given.",
+      "zh": "但他们写的不实际上涵盖我们得到的问题。",
+      "start": 1212.78,
+      "end": 1217.49
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1218.23,
+      "end": 1218.41
+    },
+    {
+      "speaker": "",
+      "en": "We've got a great question.",
+      "zh": "我们有一个很好的问题。",
+      "start": 1219.11,
+      "end": 1220.39
+    },
+    {
+      "speaker": "",
+      "en": "It's a discuss both side question, which says some people believe that children should learn to read using traditional paper sources, ie books.",
+      "zh": "它是讨论双方问题，说有些人认为儿童应该使用传统纸质资源，即书，学习阅读。",
+      "start": 1220.41,
+      "end": 1232.03
+    },
+    {
+      "speaker": "",
+      "en": "Others believe that they should learn to read online.",
+      "zh": "其他人认为他们应该在线学习阅读。",
+      "start": 1232.65,
+      "end": 1235.14
+    },
+    {
+      "speaker": "",
+      "en": "Discuss both views and give your own opinion.",
+      "zh": "讨论双方观点并给出你的观点。",
+      "start": 1235.66,
+      "end": 1237.48
+    },
+    {
+      "speaker": "",
+      "en": "80% of students, I think, make mistakes with that essay.",
+      "zh": "80% 的学生，我觉得，在那篇作文上犯错误。",
+      "start": 1237.5,
+      "end": 1243.67
+    },
+    {
+      "speaker": "",
+      "en": "What do you think is the mistake that they make, Nick?",
+      "zh": "你觉得他们犯的错误是什么，Nick？",
+      "start": 1243.85,
+      "end": 1246.89
+    },
+    {
+      "speaker": "",
+      "en": "I'm not sure.",
+      "zh": "我不确定。",
+      "start": 1249.59,
+      "end": 1250.11
+    },
+    {
+      "speaker": "",
+      "en": "You're going to have to explain this one to me.",
+      "zh": "你得向我解释这个。",
+      "start": 1250.13,
+      "end": 1251.43
+    },
+    {
+      "speaker": "",
+      "en": "It sounds pretty straightforward to me.",
+      "zh": "它对我来说听起来相当直接。",
+      "start": 1252.14,
+      "end": 1253.44
+    },
+    {
+      "speaker": "",
+      "en": "Well, what's the essay actually about?",
+      "zh": "嗯，作文实际上关于什么？",
+      "start": 1254.62,
+      "end": 1257.89
+    },
+    {
+      "speaker": "",
+      "en": "Is it about... How children should learn to read?",
+      "zh": "它关于……儿童应该如何学习阅读？",
+      "start": 1258.19,
+      "end": 1260.3
+    },
+    {
+      "speaker": "",
+      "en": "It's about how children should learn to read.",
+      "zh": "它关于儿童应该如何学习阅读。",
+      "start": 1260.72,
+      "end": 1262.36
+    },
+    {
+      "speaker": "",
+      "en": "But what do you think 90% of students think it's about?",
+      "zh": "但你觉得 90% 的学生认为它关于什么？",
+      "start": 1262.5,
+      "end": 1265.01
+    },
+    {
+      "speaker": "",
+      "en": "What children should read.",
+      "zh": "儿童应该读什么。",
+      "start": 1265.13,
+      "end": 1266.67
+    },
+    {
+      "speaker": "",
+      "en": "Well, literally, they forget.",
+      "zh": "嗯，字面上，他们忘记。",
+      "start": 1266.8,
+      "end": 1268.39
+    },
+    {
+      "speaker": "",
+      "en": "They don't care about children learning to read.",
+      "zh": "他们不在乎儿童学习阅读。",
+      "start": 1268.41,
+      "end": 1270.54
+    },
+    {
+      "speaker": "",
+      "en": "All they do is they see the words paper book versus online materials.",
+      "zh": "他们做的只是看到 paper book 与 online materials 这些词。",
+      "start": 1270.68,
+      "end": 1275.61
+    },
+    {
+      "speaker": "",
+      "en": "And they talk about the advantages and disadvantages of them.",
+      "zh": "他们谈论它们的优点和缺点。",
+      "start": 1275.67,
+      "end": 1278.26
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1278.28,
+      "end": 1278.37
+    },
+    {
+      "speaker": "",
+      "en": "And they're talking about, you know, oh, online is better because children can Google.",
+      "zh": "他们谈论，你知道，哦，在线更好，因为儿童可以 Google。",
+      "start": 1278.37,
+      "end": 1283.67
+    },
+    {
+      "speaker": "",
+      "en": "I'm like, these are five-year-olds.",
+      "zh": "我像，这些是五岁孩子。",
+      "start": 1283.71,
+      "end": 1285.06
+    },
+    {
+      "speaker": "",
+      "en": "They can't read.",
+      "zh": "他们不能读。",
+      "start": 1285.1,
+      "end": 1286.14
+    },
+    {
+      "speaker": "",
+      "en": "How are they going to Google?",
+      "zh": "他们如何 Google？",
+      "start": 1286.26,
+      "end": 1288.06
+    },
+    {
+      "speaker": "",
+      "en": "That's true.",
+      "zh": "那是真的。",
+      "start": 1288.48,
+      "end": 1289.15
+    },
+    {
+      "speaker": "",
+      "en": "You can fit more books onto a tablet device.",
+      "zh": "你可以在纸质设备上装更多书。",
+      "start": 1289.17,
+      "end": 1291.35
+    },
+    {
+      "speaker": "",
+      "en": "Okay, all of these things are true, but they're not really relevant to the question.",
+      "zh": "好的，所有这些都是真的，但它们与问题不真的相关。",
+      "start": 1291.43,
+      "end": 1296.59
+    },
+    {
+      "speaker": "",
+      "en": "They're not relevant to children learning to read, and that's where people go wrong.",
+      "zh": "它们与儿童学习阅读不相关，那是人们出错的地方。",
+      "start": 1296.61,
+      "end": 1300.84
+    },
+    {
+      "speaker": "",
+      "en": "So if your ideas are off topic Yeah, I had a great example of this yesterday.",
+      "zh": "所以如果你的想法偏题，对，我昨天有很好的例子。",
+      "start": 1300.94,
+      "end": 1308.25
+    },
+    {
+      "speaker": "",
+      "en": "One of the students who we've been working with for a long time I think a couple of months.",
+      "zh": "我们长期一起工作的学生之一，我觉得几个月。",
+      "start": 1308.57,
+      "end": 1313.35
+    },
+    {
+      "speaker": "",
+      "en": "I've read a lot of her essays and she's improved massively over the last two months.",
+      "zh": "我读了她很多作文，她在过去两个月大幅进步。",
+      "start": 1313.4,
+      "end": 1318.1
+    },
+    {
+      "speaker": "",
+      "en": "Really?",
+      "zh": "真的？",
+      "start": 1318.58,
+      "end": 1318.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's Ara.",
+      "zh": "对，它是 Ara。",
+      "start": 1319.04,
+      "end": 1320.27
+    },
+    {
+      "speaker": "",
+      "en": "I was going to say, yeah, that was Ara.",
+      "zh": "我正要说，对，那是 Ara。",
+      "start": 1320.27,
+      "end": 1322.41
+    },
+    {
+      "speaker": "",
+      "en": "She's sitting tomorrow and like she's gone from the first couple of essays 5.5, 6, lots of vocabulary, grammar mistakes, really weak arguments in the beginning.",
+      "zh": "她明天考试，她从最初几篇作文 5.5、6，很多词汇、语法错误，开始时真的弱的论点。",
+      "start": 1322.45,
+      "end": 1333.91
+    },
+    {
+      "speaker": "",
+      "en": "And now she's writing consistently seven every time.",
+      "zh": "现在她每次都稳定写 7。",
+      "start": 1333.91,
+      "end": 1337.88
+    },
+    {
+      "speaker": "",
+      "en": "It's fantastic.",
+      "zh": "它 太棒了。",
+      "start": 1338.46,
+      "end": 1339.24
+    },
+    {
+      "speaker": "",
+      "en": "And yesterday I think she I marked probably the best essay I've read by her in terms of almost no errors, really really good vocabulary, really strong arguments which were really well developed, but they were off topic.",
+      "zh": "昨天我觉得她，我批改了大概我读过的她最好的作文，几乎没有错误，真的很好的词汇，真的强的论点，展开很好，但它们偏题了。",
+      "start": 1339.71,
+      "end": 1354.71
+    },
+    {
+      "speaker": "",
+      "en": "Because she missed the part of the question that was critical to the essay.",
+      "zh": "因为她错过了问题中对作文关键的部分。",
+      "start": 1354.71,
+      "end": 1360.98
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1361.68,
+      "end": 1362.66
+    },
+    {
+      "speaker": "",
+      "en": "But she did so well that she still managed to get a seven.",
+      "zh": "但她做得如此好，她仍然设法得 7。",
+      "start": 1362.88,
+      "end": 1365.56
+    },
+    {
+      "speaker": "",
+      "en": "But she could have got even higher if she'd focused more on that aspect of the question.",
+      "zh": "但如果她更聚焦问题的那个方面，她本可以得更高。",
+      "start": 1365.58,
+      "end": 1369.71
+    },
+    {
+      "speaker": "",
+      "en": "This is the problem, basically, is that if you're off topic.",
+      "zh": "这基本上是问题，如果你偏题。",
+      "start": 1369.73,
+      "end": 1373.94
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm. you are just giving so many points away.",
+      "zh": "嗯哼。你只是在送掉很多分数。",
+      "start": 1373.96,
+      "end": 1378.44
+    },
+    {
+      "speaker": "",
+      "en": "I have told her, you have to read the question three times.",
+      "zh": "我告诉她，你必须读问题三次。",
+      "start": 1378.98,
+      "end": 1383.69
+    },
+    {
+      "speaker": "",
+      "en": "Just to make sure you've got exactly every aspect of it in your arguments.",
+      "zh": "只是确保你的论点中有它的每个方面。",
+      "start": 1383.71,
+      "end": 1387.62
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1387.81,
+      "end": 1388.47
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1388.87,
+      "end": 1389.39
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 1390.05,
+      "end": 1390.25
+    },
+    {
+      "speaker": "",
+      "en": "So that's My third one.",
+      "zh": "所以那是我的第三个。",
+      "start": 1390.31,
+      "end": 1392.04
+    },
+    {
+      "speaker": "",
+      "en": "I might sneak in and give my fourth one here as well, because I do actually think it's connected to ideas and progression.",
+      "zh": "我可能偷偷在这里也给出我的第四个，因为我确实觉得它与想法和 progression 相关。",
+      "start": 1392.16,
+      "end": 1397.85
+    },
+    {
+      "speaker": "",
+      "en": "I would say overusing transition signals.",
+      "zh": "我会说过度使用过渡信号。",
+      "start": 1398.85,
+      "end": 1401.8
+    },
+    {
+      "speaker": "",
+      "en": "And I think this is just something again, this is a mistake often made by lower level students.",
+      "zh": "我觉得这只是某种再说一次，这是低水平学生经常犯的错误。",
+      "start": 1403.78,
+      "end": 1409.21
+    },
+    {
+      "speaker": "",
+      "en": "But, you know, in a body paragraph.",
+      "zh": "但，你知道，在正文段落中。",
+      "start": 1409.85,
+      "end": 1411.71
+    },
+    {
+      "speaker": "",
+      "en": "Having transition signals between every sentence... Not the best idea, is it?",
+      "zh": "每句之间都有过渡信号……不是最好的想法，是吗？",
+      "start": 1412.15,
+      "end": 1416.5
+    },
+    {
+      "speaker": "",
+      "en": "Is not a best idea.",
+      "zh": "不是最好的想法。",
+      "start": 1416.64,
+      "end": 1417.64
+    },
+    {
+      "speaker": "",
+      "en": "But I think it happens when students don't know how to build paragraphs.",
+      "zh": "但我觉得它发生在学生不知道如何构建段落时。",
+      "start": 1417.66,
+      "end": 1421.33
+    },
+    {
+      "speaker": "",
+      "en": "I think it's connected.",
+      "zh": "我觉得它相关。",
+      "start": 1421.38,
+      "end": 1422.37
+    },
+    {
+      "speaker": "",
+      "en": "So when you don't know how to build a paragraph, I think students sort of just keep saying you know.",
+      "zh": "所以当你不知道如何构建段落时，我觉得学生只是不断说你知道。",
+      "start": 1423.13,
+      "end": 1427.13
+    },
+    {
+      "speaker": "",
+      "en": "As a result therefore however,",
+      "zh": "As a result、therefore、however，",
+      "start": 1427.15,
+      "end": 1430.24
+    },
+    {
+      "speaker": "",
+      "en": "That's, you know, which can be a way of triggering ideas.",
+      "zh": "那，你知道，可以是触发想法的方式。",
+      "start": 1430.44,
+      "end": 1434.02
+    },
+    {
+      "speaker": "",
+      "en": "But if you're doing that between every sentence.",
+      "zh": "但如果你每句之间都那样做。",
+      "start": 1434.08,
+      "end": 1436.86
+    },
+    {
+      "speaker": "",
+      "en": "It just gets a bit awkward to read, doesn't it?",
+      "zh": "读起来有点尴尬，不是吗？",
+      "start": 1437.21,
+      "end": 1439.91
+    },
+    {
+      "speaker": "",
+      "en": "That's the main problem.",
+      "zh": "那是主要问题。",
+      "start": 1440.11,
+      "end": 1440.89
+    },
+    {
+      "speaker": "",
+      "en": "It's just not natural.",
+      "zh": "它只是不自然。",
+      "start": 1440.91,
+      "end": 1441.47
+    },
+    {
+      "speaker": "",
+      "en": "It's not natural, yeah.",
+      "zh": "它不自然，对。",
+      "start": 1441.63,
+      "end": 1442.99
+    },
+    {
+      "speaker": "",
+      "en": "No, and good students are going to make arguments which are not confined to one sentence, aren't they?",
+      "zh": "不，好学生会做出不限于一句的论证，不是吗？",
+      "start": 1443.01,
+      "end": 1449.14
+    },
+    {
+      "speaker": "",
+      "en": "Of course, yeah.",
+      "zh": "当然，对。",
+      "start": 1449.22,
+      "end": 1449.82
+    },
+    {
+      "speaker": "",
+      "en": "So some arguments will stretch across multiple sentences and therefore you don't always need a transition signal like therefore, at the start of all of them.",
+      "zh": "所以一些论证会跨越多句，因此你不总需要在它们所有开头有 therefore 之类的过渡信号。",
+      "start": 1449.84,
+      "end": 1458.24
+    },
+    {
+      "speaker": "",
+      "en": "So I'm just going to sneak my fourth one in there because I do think it's kind of connected.",
+      "zh": "所以我只是偷偷把我的第四个放进去，因为我确实觉得它有点相关。",
+      "start": 1458.24,
+      "end": 1462.04
+    },
+    {
+      "speaker": "",
+      "en": "But we have stuff on the course about how to develop an argument without transition signals, don't we?",
+      "zh": "但我们在课程上有关于如何在没有过渡信号的情况下展开论证的内容，不是吗？",
+      "start": 1462.66,
+      "end": 1467.17
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "完全正确。",
+      "start": 1467.59,
+      "end": 1468.19
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1468.31,
+      "end": 1468.89
+    },
+    {
+      "speaker": "",
+      "en": "Using this, referencing.",
+      "zh": "使用 this、referencing。",
+      "start": 1468.91,
+      "end": 1470.15
+    },
+    {
+      "speaker": "",
+      "en": "Yes, referencing.",
+      "zh": "是的，referencing。",
+      "start": 1470.41,
+      "end": 1471.64
+    },
+    {
+      "speaker": "",
+      "en": "We've got a great podcast about it because we did.",
+      "zh": "我们有一期很好的播客关于它，因为我们做了。",
+      "start": 1471.74,
+      "end": 1474.3
+    },
+    {
+      "speaker": "",
+      "en": "A podcast where we have to develop paragraphs with two ideas, and then a podcast where we have to develop paragraphs with one idea.",
+      "zh": "一期我们必须展开有两个想法的段落的播客，然后一期我们必须展开有一个想法的段落的播客。",
+      "start": 1474.59,
+      "end": 1480.8
+    },
+    {
+      "speaker": "",
+      "en": "And that was all about how you can develop without overusing transitions.",
+      "zh": "那全是关于你如何不通过过度使用过渡来展开。",
+      "start": 1480.84,
+      "end": 1485.25
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, that would be the other one.",
+      "zh": "所以，对，那会是另一个。",
+      "start": 1485.71,
+      "end": 1486.99
+    },
+    {
+      "speaker": "",
+      "en": "But I mean, I think a lot of students' problems come in those body paragraphs giving the idea, developing the idea, having everything that's on topic and relevant.",
+      "zh": "但我的意思是，我觉得学生的许多问题出现在那些正文段落，给出想法、展开想法、让一切切题相关。",
+      "start": 1487.07,
+      "end": 1496.27
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that is a real academic skill that's not a language skill.",
+      "zh": "我的意思是，那是真正的学术技能，不是语言技能。",
+      "start": 1496.29,
+      "end": 1501.06
+    },
+    {
+      "speaker": "",
+      "en": "And I think that's where a lot of students fall down because they focus a lot on the language.",
+      "zh": "我觉得那是许多学生跌倒的地方，因为他们聚焦很多语言。",
+      "start": 1501.08,
+      "end": 1504.42
+    },
+    {
+      "speaker": "",
+      "en": "They're focusing on the lexis, the paraphrasing.",
+      "zh": "他们聚焦词汇、改写。",
+      "start": 1504.45,
+      "end": 1507.23
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1507.25,
+      "end": 1507.39
+    },
+    {
+      "speaker": "",
+      "en": "And unfortunately, all of the stuff we've been talking about are the scores for task response and coherence and cohesion.",
+      "zh": "很遗憾，我们谈的所有东西都是任务回应和连贯性与衔接性的分数。",
+      "start": 1507.91,
+      "end": 1513.4
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1513.78,
+      "end": 1513.88
+    },
+    {
+      "speaker": "",
+      "en": "And that's where students can definitely slip up.",
+      "zh": "那是学生肯定可能滑倒的地方。",
+      "start": 1513.9,
+      "end": 1516.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1517.27,
+      "end": 1517.51
+    },
+    {
+      "speaker": "",
+      "en": "Cool.",
+      "zh": "酷。",
+      "start": 1517.77,
+      "end": 1518.27
+    },
+    {
+      "speaker": "",
+      "en": "All right, Nick, what's your fourth one then?",
+      "zh": "好吧，Nick，你的第四个是什么？",
+      "start": 1518.29,
+      "end": 1519.73
+    },
+    {
+      "speaker": "",
+      "en": "My fourth one is going to continue the theme of going through the entire essay from start to finish.",
+      "zh": "我的第四个将继续从头到尾过整个作文的主题。",
+      "start": 1520.11,
+      "end": 1524.24
+    },
+    {
+      "speaker": "",
+      "en": "And it's the conclusion.",
+      "zh": "它是结论。",
+      "start": 1524.9,
+      "end": 1525.86
+    },
+    {
+      "speaker": "",
+      "en": "We're going to end with the conclusion.",
+      "zh": "我们以结论结束。",
+      "start": 1525.9,
+      "end": 1527.39
+    },
+    {
+      "speaker": "",
+      "en": "Oh, yeah.",
+      "zh": "哦，对。",
+      "start": 1527.43,
+      "end": 1528.17
+    },
+    {
+      "speaker": "",
+      "en": "So generally, I would say overall, conclusions are not that bad on first assessments.",
+      "zh": "所以一般，我会说总体上，第一份评估的结论不太糟。",
+      "start": 1528.47,
+      "end": 1533.08
+    },
+    {
+      "speaker": "",
+      "en": "But I think the thing that sticks out most to me is just not great organization of the conclusions.",
+      "zh": "但我觉得对我最突出的是结论组织不太好。",
+      "start": 1533.79,
+      "end": 1539.6
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1539.6,
+      "end": 1540.57
+    },
+    {
+      "speaker": "",
+      "en": "Well, I mean, the funny thing about conclusions is, compared to introductions.",
+      "zh": "嗯，我的意思是，结论的有趣之处是，与引言相比。",
+      "start": 1540.59,
+      "end": 1544.76
+    },
+    {
+      "speaker": "",
+      "en": "They should be relatively easy to write because they always more or less have the same two ingredients, which are why don't you tell us now?",
+      "zh": "它们应该相对容易写，因为它们总或多或少有同样的两种成分，它们是，你为什么不现在告诉我们？",
+      "start": 1544.8,
+      "end": 1552.11
+    },
+    {
+      "speaker": "",
+      "en": "So a good conclusion should have, first of all, a summary of the main arguments from the essay.",
+      "zh": "所以好的结论应该首先有作文主要论点的总结。",
+      "start": 1552.13,
+      "end": 1557.11
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1557.82,
+      "end": 1558.04
+    },
+    {
+      "speaker": "",
+      "en": "Not any new arguments, which sometimes happens.",
+      "zh": "没有任何新论点，有时发生。",
+      "start": 1558.54,
+      "end": 1562.63
+    },
+    {
+      "speaker": "",
+      "en": "But yeah, summary of all the arguments and then simply your opinion again, one more time.",
+      "zh": "但对，所有论点的总结，然后只是再次你的观点，再一次。",
+      "start": 1562.71,
+      "end": 1567.82
+    },
+    {
+      "speaker": "",
+      "en": "Restate your opinion.",
+      "zh": "重申你的观点。",
+      "start": 1568.4,
+      "end": 1569.44
+    },
+    {
+      "speaker": "",
+      "en": "And that is so important because it clearly says in the band descriptors you have to have a clear position, not just throughout your essay, but there should be a clear conclusion.",
+      "zh": "那如此重要，因为 Band 描述中清楚说你必须有清晰立场，不只是贯穿作文，还应该有清晰结论。",
+      "start": 1569.58,
+      "end": 1578.92
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1579.48,
+      "end": 1579.62
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, not doing that.",
+      "zh": "所以，你知道，不做那。",
+      "start": 1580.0,
+      "end": 1582.19
+    },
+    {
+      "speaker": "",
+      "en": "I would say of those two elements, which ones do students often forget?",
+      "zh": "我会说那两个元素中，学生经常忘记哪个？",
+      "start": 1582.21,
+      "end": 1586.87
+    },
+    {
+      "speaker": "",
+      "en": "Is it to summarize the main ideas?",
+      "zh": "是总结主要想法吗？",
+      "start": 1586.89,
+      "end": 1590.06
+    },
+    {
+      "speaker": "",
+      "en": "From my experience, at least, I most often read conclusions without summaries.",
+      "zh": "至少从我的经验，我最常读没有总结的结论。",
+      "start": 1590.24,
+      "end": 1596.09
+    },
+    {
+      "speaker": "",
+      "en": "If we're talking about first assessments, yeah.",
+      "zh": "如果我们谈第一份评估，对。",
+      "start": 1596.33,
+      "end": 1598.07
+    },
+    {
+      "speaker": "",
+      "en": "That's what I think it is.",
+      "zh": "我觉得那就是。",
+      "start": 1598.13,
+      "end": 1599.4
+    },
+    {
+      "speaker": "",
+      "en": "I think students just go straight in for re-answering the question.",
+      "zh": "我觉得学生直接重新回答问题。",
+      "start": 1599.4,
+      "end": 1602.62
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, right.",
+      "zh": "对，对。",
+      "start": 1602.68,
+      "end": 1603.45
+    },
+    {
+      "speaker": "",
+      "en": "At the beginning.",
+      "zh": "在开头。",
+      "start": 1603.47,
+      "end": 1603.93
+    },
+    {
+      "speaker": "",
+      "en": "And then they'll say because and repeat the arguments sometimes.",
+      "zh": "然后他们会说 because 并有时重复论点。",
+      "start": 1603.95,
+      "end": 1608.32
+    },
+    {
+      "speaker": "",
+      "en": "But I would say have two sentences.",
+      "zh": "但我会说有两句。",
+      "start": 1608.34,
+      "end": 1610.73
+    },
+    {
+      "speaker": "",
+      "en": "One where you are just reminding the reader or the examiner what arguments you have given or what has been discussed, and one where you readdress the question, and if you do that, it doesn't matter which essay you're writing, you're not.",
+      "zh": "一句你只是提醒读者或考官你给出了什么论点或讨论了什么，一句你重新涵盖问题，如果你那样做，不管你写哪篇作文，你不……",
+      "start": 1611.07,
+      "end": 1625.59
+    },
+    {
+      "speaker": "",
+      "en": "That's all you ever need.",
+      "zh": "那是你永远需要的全部。",
+      "start": 1625.85,
+      "end": 1626.81
+    },
+    {
+      "speaker": "",
+      "en": "It's as clear as possible, isn't it?",
+      "zh": "它尽可能清晰，不是吗？",
+      "start": 1627.31,
+      "end": 1628.91
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's strange, it's that summary.",
+      "zh": "对，它很奇怪，它是那个总结。",
+      "start": 1628.93,
+      "end": 1631.52
+    },
+    {
+      "speaker": "",
+      "en": "That and it's being specific you don't just want to say In conclusion, there are advantages and disadvantages to cats.",
+      "zh": "那个，而且要具体，你不只想说总之，猫有优点和缺点。",
+      "start": 1631.54,
+      "end": 1637.77
+    },
+    {
+      "speaker": "",
+      "en": "That's not a summary.",
+      "zh": "那不是总结。",
+      "start": 1638.33,
+      "end": 1639.15
+    },
+    {
+      "speaker": "",
+      "en": "You want to say in conclusion while it's nice to sit with a cat on your lap purring in the winter, cats also can go to toilet on your bed.",
+      "zh": "你想说总之，虽然冬天猫在你腿上呼噜坐着很好，猫也可以在你的床上上厕所。",
+      "start": 1639.17,
+      "end": 1649.79
+    },
+    {
+      "speaker": "",
+      "en": "I don't know, but you actually need to give specific arguments.",
+      "zh": "我不知道，但你实际上需要给出具体论点。",
+      "start": 1649.99,
+      "end": 1654.49
+    },
+    {
+      "speaker": "",
+      "en": "The specific argument that you've discussed yeah yeah definitely okay, cool.",
+      "zh": "你讨论的具体论点，对，对，肯定，好的，酷。",
+      "start": 1654.59,
+      "end": 1659.78
+    },
+    {
+      "speaker": "",
+      "en": "Well, i guess then, if we're at conclusions, there's no, there's no other part of the essay that we can do.",
+      "zh": "嗯，我想然后，如果我们在结论，没有作文的其他部分我们可以做。",
+      "start": 1659.8,
+      "end": 1664.58
+    },
+    {
+      "speaker": "",
+      "en": "So my last point was i'm going to say grammar errors.",
+      "zh": "所以我的最后一点是，我要说语法错误。",
+      "start": 1665.09,
+      "end": 1668.97
+    },
+    {
+      "speaker": "",
+      "en": "I know that sounds silly, because every student is going to make grammar errors yes, but what i'm going to say is grammar errors that are specific to your first language.",
+      "zh": "我知道那听起来傻，因为每个学生都会犯语法错误，是的，但我要说的是特定于你第一语言的语法错误。",
+      "start": 1669.05,
+      "end": 1680.47
+    },
+    {
+      "speaker": "",
+      "en": "So I've done two first assessments this week, where the first was with, as I said, a student from Pakistan who I knew was going to make the classic error of starting a sentence with although",
+      "zh": "所以我这周做了两份第一份评估，第一份是，就像我说的，来自巴基斯坦的学生，我知道她会犯以 although 开始句子的经典错误",
+      "start": 1680.49,
+      "end": 1694.39
+    },
+    {
+      "speaker": "",
+      "en": "Go on, finish it, Nick.",
+      "zh": "继续，完成它，Nick。",
+      "start": 1694.41,
+      "end": 1695.59
+    },
+    {
+      "speaker": "",
+      "en": "What do you think she did?",
+      "zh": "你觉得她做了什么？",
+      "start": 1695.61,
+      "end": 1696.49
+    },
+    {
+      "speaker": "",
+      "en": "Although, and then a comma.",
+      "zh": "Although，然后逗号。",
+      "start": 1697.52,
+      "end": 1698.71
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, and then... And then only one clause, not two.",
+      "zh": "对，然后……然后只有一个从句，不是两个。",
+      "start": 1699.27,
+      "end": 1702.55
+    },
+    {
+      "speaker": "",
+      "en": "Well, and then almost, that is the third problem.",
+      "zh": "嗯，然后几乎，那是第三个问题。",
+      "start": 1703.04,
+      "end": 1706.31
+    },
+    {
+      "speaker": "",
+      "en": "She put the extra but in the middle of the sentence.",
+      "zh": "她在句子中间加了额外的 but。",
+      "start": 1706.35,
+      "end": 1710.07
+    },
+    {
+      "speaker": "",
+      "en": "Ah, I see.",
+      "zh": "啊，我明白。",
+      "start": 1710.09,
+      "end": 1710.43
+    },
+    {
+      "speaker": "",
+      "en": "So when you start a sentence with although, that although is joining the two clauses.",
+      "zh": "所以当你以 although 开始句子时，那个 although 连接两个从句。",
+      "start": 1710.49,
+      "end": 1714.66
+    },
+    {
+      "speaker": "",
+      "en": "You don't need to add a but in the middle.",
+      "zh": "你不需要在中间加 but。",
+      "start": 1714.74,
+      "end": 1717.05
+    },
+    {
+      "speaker": "",
+      "en": "Of course she did that.",
+      "zh": "当然她那样做了。",
+      "start": 1717.47,
+      "end": 1718.41
+    },
+    {
+      "speaker": "",
+      "en": "Why did she do that?",
+      "zh": "她为什么那样做？",
+      "start": 1718.79,
+      "end": 1719.94
+    },
+    {
+      "speaker": "",
+      "en": "For some reason, that's what all our students do from India and Pakistan, whether or not that's okay in.",
+      "zh": "出于某种原因，那是我们所有来自印度和巴基斯坦的学生做的，不管那在……是否没问题。",
+      "start": 1719.94,
+      "end": 1724.82
+    },
+    {
+      "speaker": "",
+      "en": "You know that variety of English.",
+      "zh": "你知道那种英语变体。",
+      "start": 1725.82,
+      "end": 1727.84
+    },
+    {
+      "speaker": "",
+      "en": "But you could predict the other mistakes you made over using the present continuous.",
+      "zh": "但你可以预测你犯的其他错误，过度使用现在进行时。",
+      "start": 1728.51,
+      "end": 1733.73
+    },
+    {
+      "speaker": "",
+      "en": "Again, that is an error.",
+      "zh": "再说一次，那是错误。",
+      "start": 1733.93,
+      "end": 1735.8
+    },
+    {
+      "speaker": "",
+      "en": "That is found with our students from that area of the world.",
+      "zh": "那在我们来自世界那个地区的学生中发现。",
+      "start": 1735.86,
+      "end": 1739.05
+    },
+    {
+      "speaker": "",
+      "en": "That's true.",
+      "zh": "那是真的。",
+      "start": 1739.09,
+      "end": 1739.85
+    },
+    {
+      "speaker": "",
+      "en": "In the same week, I had a student from Russia.",
+      "zh": "同一周，我有一位来自俄罗斯的学生。",
+      "start": 1740.15,
+      "end": 1742.73
+    },
+    {
+      "speaker": "",
+      "en": "He made all the Russian mistakes.",
+      "zh": "他犯了所有俄罗斯错误。",
+      "start": 1743.42,
+      "end": 1745.34
+    },
+    {
+      "speaker": "",
+      "en": "He confused this and these.",
+      "zh": "他混淆 this 和 these。",
+      "start": 1745.4,
+      "end": 1746.9
+    },
+    {
+      "speaker": "",
+      "en": "Of course, he did his Russian.",
+      "zh": "当然，他做了他的俄罗斯。",
+      "start": 1747.85,
+      "end": 1748.93
+    },
+    {
+      "speaker": "",
+      "en": "He had poor use of commas.",
+      "zh": "他逗号使用糟糕。",
+      "start": 1748.99,
+      "end": 1751.39
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1752.97,
+      "end": 1753.34
+    },
+    {
+      "speaker": "",
+      "en": "Russian commas are a nightmare though, aren't they?",
+      "zh": "不过俄罗斯逗号是噩梦，不是吗？",
+      "start": 1753.42,
+      "end": 1754.98
+    },
+    {
+      "speaker": "",
+      "en": "A complete nightmare.",
+      "zh": "完全的噩梦。",
+      "start": 1755.42,
+      "end": 1756.5
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1756.68,
+      "end": 1756.82
+    },
+    {
+      "speaker": "",
+      "en": "But I would say, you know, maybe we should make a little book of... International list of errors.",
+      "zh": "但我会说，你知道，也许我们应该做一本小书……国际错误清单。",
+      "start": 1756.82,
+      "end": 1763.65
+    },
+    {
+      "speaker": "",
+      "en": "Oh, that's the other one I did.",
+      "zh": "哦，那是我做的另一个。",
+      "start": 1764.26,
+      "end": 1765.4
+    },
+    {
+      "speaker": "",
+      "en": "I had a new Chinese student and they made a lot of subject-verb agreement errors, particularly with the verb to be, is super common for our Chinese speakers.",
+      "zh": "我有一位新中国学生，他们犯了很多主谓一致错误，特别是动词 to be，对我们的中国说话者超级常见。",
+      "start": 1765.42,
+      "end": 1774.02
+    },
+    {
+      "speaker": "",
+      "en": "I'm saying this not because I'm just saying this because your first language is going to have an influence on the type of grammar errors you make.",
+      "zh": "我说这个不是因为我只是说这个，因为你的第一语言会影响你犯的语法错误类型。",
+      "start": 1774.59,
+      "end": 1780.36
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's true, yeah.",
+      "zh": "对，它是真的，对。",
+      "start": 1780.42,
+      "end": 1781.41
+    },
+    {
+      "speaker": "",
+      "en": "So, although everyone's got their own personal errors, there are some you should be able to predict based on your first language.",
+      "zh": "所以，虽然每个人都有自己的个人错误，有些你应该能够根据第一语言预测。",
+      "start": 1781.43,
+      "end": 1789.07
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 1789.17,
+      "end": 1789.31
+    },
+    {
+      "speaker": "",
+      "en": "So I would say spend some time looking at the errors commonly made.",
+      "zh": "所以我会说花些时间看常见错误。",
+      "start": 1789.49,
+      "end": 1793.76
+    },
+    {
+      "speaker": "",
+      "en": "And maybe this is an episode for the future.",
+      "zh": "也许这是未来的节目。",
+      "start": 1793.92,
+      "end": 1796.16
+    },
+    {
+      "speaker": "",
+      "en": "Because I always think it's really sad when students make those mistakes, because they are entirely predictable.",
+      "zh": "因为我总是觉得当学生犯那些错误时真的很遗憾，因为它们完全可预测。",
+      "start": 1798.11,
+      "end": 1803.96
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, that's my fourth.",
+      "zh": "所以，对，那是我的第四个。",
+      "start": 1805.82,
+      "end": 1806.87
+    },
+    {
+      "speaker": "",
+      "en": "A fifth error is grammar errors which are specific to a student.",
+      "zh": "第五个错误是特定于学生的语法错误。",
+      "start": 1807.01,
+      "end": 1811.09
+    },
+    {
+      "speaker": "",
+      "en": "Those can be predicted good.",
+      "zh": "那些可以预测，好。",
+      "start": 1812.02,
+      "end": 1815.04
+    },
+    {
+      "speaker": "",
+      "en": "Okay yeah, that's a good one.",
+      "zh": "好的对，那是好的一个。",
+      "start": 1815.81,
+      "end": 1817.07
+    },
+    {
+      "speaker": "",
+      "en": "I've not thought about that one before, but you're absolutely right yeah, i guess.",
+      "zh": "我以前没想过那个，但你完全正确，对，我想。",
+      "start": 1817.11,
+      "end": 1821.94
+    },
+    {
+      "speaker": "",
+      "en": "My final one then is another grammar.",
+      "zh": "我的最后一个然后是另一个语法。",
+      "start": 1821.98,
+      "end": 1823.86
+    },
+    {
+      "speaker": "",
+      "en": "Is another grammar point actually?",
+      "zh": "实际上是另一个语法点？",
+      "start": 1823.96,
+      "end": 1825.18
+    },
+    {
+      "speaker": "",
+      "en": "Um, and it's the wrong tense of verb used to discuss a topic.",
+      "zh": "嗯，它是用来讨论话题的动词时态错误。",
+      "start": 1825.22,
+      "end": 1832.56
+    },
+    {
+      "speaker": "",
+      "en": "Okay,",
+      "zh": "好的，",
+      "start": 1832.57,
+      "end": 1833.66
+    },
+    {
+      "speaker": "",
+      "en": "Interesting.",
+      "zh": "有意思。",
+      "start": 1834.58,
+      "end": 1835.14
+    },
+    {
+      "speaker": "",
+      "en": "So give us an example.",
+      "zh": "所以给我们例子。",
+      "start": 1835.22,
+      "end": 1836.57
+    },
+    {
+      "speaker": "",
+      "en": "So a lot of the first assessment questions that we give to our students contain the word should in the question and a lot of them contain the word will in the question.",
+      "zh": "所以我们给学生的许多第一份评估问题包含问题中的 should 这个词，许多包含问题中的 will 这个词。",
+      "start": 1836.71,
+      "end": 1851.23
+    },
+    {
+      "speaker": "",
+      "en": "So if you're, if you have an essay where you're discussing a question with the word should in it, like should education for all students be free?",
+      "zh": "所以如果你，你有作文讨论带 should 这个词的问题，比如所有学生的教育应该免费吗？",
+      "start": 1851.27,
+      "end": 1861.85
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, You need to offer hypothetical arguments.",
+      "zh": "对，你需要提供假设论点。",
+      "start": 1861.87,
+      "end": 1866.63
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1867.21,
+      "end": 1867.49
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, because this is not happening now.",
+      "zh": "对，因为这现在没有发生。",
+      "start": 1867.77,
+      "end": 1869.78
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1870.28,
+      "end": 1870.54
+    },
+    {
+      "speaker": "",
+      "en": "It's not a prediction.",
+      "zh": "它不是预测。",
+      "start": 1870.74,
+      "end": 1871.66
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 1872.48,
+      "end": 1872.54
+    },
+    {
+      "speaker": "",
+      "en": "It's what should happen or if you make your arguments, making education free would...",
+      "zh": "它是应该发生什么，或者如果你提出论点，让教育免费会……",
+      "start": 1872.56,
+      "end": 1880.67
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, I see a lot of essays where students use, will or just simply use the present tense to discuss that.",
+      "zh": "所以对，我看到很多作文，学生使用 will 或只是简单使用现在时讨论那。",
+      "start": 1880.67,
+      "end": 1887.96
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, absolutely.",
+      "zh": "对，完全正确。",
+      "start": 1888.48,
+      "end": 1889.11
+    },
+    {
+      "speaker": "",
+      "en": "Because I think what they're kind of doing is I was often. this should happen and if you're given a proposal you've got to think well what would happen is like a second conditional second conditional if that happened yeah I think you're absolutely right that is a really common error particularly for agree disagree essays um And definitely, you know, we've got the whole episode on essays about social trends, which is one of my favorite episodes where we talk about those essays that discuss a future prediction.",
+      "zh": "因为我觉得他们有点做的是，我经常。这应该发生，如果你得到提议，你必须想嗯会发生什么像第二条件句，第二条件句，如果那发生，对，我觉得你完全正确，那是真的常见错误，特别是同意不同意作文，嗯，肯定，你知道，我们有整期关于社会趋势作文的节目，那是我最喜欢的节目之一，我们谈论那些讨论未来预测的作文。",
+      "start": 1889.13,
+      "end": 1919.72
+    },
+    {
+      "speaker": "",
+      "en": "And if you're predicting the future, you absolutely have to talk about the future.",
+      "zh": "如果你预测未来，你绝对必须谈论未来。",
+      "start": 1920.02,
+      "end": 1923.42
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, you need to use will.",
+      "zh": "对，你需要使用 will。",
+      "start": 1923.44,
+      "end": 1924.54
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, that's true, actually.",
+      "zh": "对，那是真的，实际上。",
+      "start": 1925.18,
+      "end": 1927.05
+    },
+    {
+      "speaker": "",
+      "en": "And that's actually a really good one Nick, because when that happens often, everything else about the essay is pretty good.",
+      "zh": "那实际上是真的好的一个，Nick，因为当那发生时，经常作文的其他一切都相当好。",
+      "start": 1927.07,
+      "end": 1932.08
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, yeah, yeah.",
+      "zh": "对，对，对。",
+      "start": 1932.19,
+      "end": 1933.5
+    },
+    {
+      "speaker": "",
+      "en": "It's just that it just kind of ruins the argument because they don't really logically make any sense without the right grammar.",
+      "zh": "只是它有点毁了论点，因为没有正确的语法，它们不真的逻辑上有意义。",
+      "start": 1933.52,
+      "end": 1940.39
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1940.99,
+      "end": 1941.27
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1941.41,
+      "end": 1942.0
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "肯定。",
+      "start": 1942.0,
+      "end": 1942.73
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "肯定。",
+      "start": 1943.45,
+      "end": 1943.97
+    },
+    {
+      "speaker": "",
+      "en": "Okay, interesting.",
+      "zh": "好的，有意思。",
+      "start": 1944.97,
+      "end": 1945.68
+    },
+    {
+      "speaker": "",
+      "en": "So it's kind of interesting there that we had a couple that were the same, like the topic sentences, a couple that were similar.",
+      "zh": "所以那里有点有意思，我们有几个相同，比如主题句，几个类似。",
+      "start": 1945.7,
+      "end": 1951.63
+    },
+    {
+      "speaker": "",
+      "en": "So you know, you just went for poor development of paragraphs, whereas I'd gone for sort of ideas off topic overuse of transition signals, but kind of the same really.",
+      "zh": "所以你知道，你只是选了段落展开糟糕，而我选了想法偏题、过度使用过渡信号，但真的有点相同。",
+      "start": 1951.65,
+      "end": 1962.41
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1963.51,
+      "end": 1963.61
+    },
+    {
+      "speaker": "",
+      "en": "And then, yeah, we each had a grammar one at the end.",
+      "zh": "然后，对，我们最后各有一个语法。",
+      "start": 1964.48,
+      "end": 1967.43
+    },
+    {
+      "speaker": "",
+      "en": "Interesting.",
+      "zh": "有意思。",
+      "start": 1967.97,
+      "end": 1968.91
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, interesting.",
+      "zh": "对，有意思。",
+      "start": 1968.93,
+      "end": 1969.67
+    },
+    {
+      "speaker": "",
+      "en": "So, I mean, I guess the question is, people at home, have you been making some of these mistakes?",
+      "zh": "所以，我的意思是，我想问题是，在家的人，你们犯了这些错误中的一些吗？",
+      "start": 1969.73,
+      "end": 1975.25
+    },
+    {
+      "speaker": "",
+      "en": "If you have.",
+      "zh": "如果你有。",
+      "start": 1976.13,
+      "end": 1976.67
+    },
+    {
+      "speaker": "",
+      "en": "You know, Nick and I referred a lot in this podcast back to previous episodes that we've done.",
+      "zh": "你知道，Nick 和我在这期播客中很多次提及我们做过的以前节目。",
+      "start": 1976.77,
+      "end": 1982.2
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1982.24,
+      "end": 1982.54
+    },
+    {
+      "speaker": "",
+      "en": "So if you are struggling with introductions, we've got at least one or two.",
+      "zh": "所以如果你在引言上吃力，我们至少有一两期。",
+      "start": 1985.41,
+      "end": 1991.34
+    },
+    {
+      "speaker": "",
+      "en": "Good episodes for that.",
+      "zh": "那的好节目。",
+      "start": 1991.65,
+      "end": 1992.79
+    },
+    {
+      "speaker": "",
+      "en": "We've got the two episodes about developing paragraphs.",
+      "zh": "我们有两期关于展开段落的节目。",
+      "start": 1992.84,
+      "end": 1995.54
+    },
+    {
+      "speaker": "",
+      "en": "We've got loads of stuff about grammar errors, particularly like three most common grammar errors which were subject-verb agreement, and although",
+      "zh": "我们有很多关于语法错误的东西，特别是三个最常见语法错误，它们是主谓一致和 although",
+      "start": 1996.2,
+      "end": 2003.06
+    },
+    {
+      "speaker": "",
+      "en": "We've got lots of stuff about paraphrasing.",
+      "zh": "我们有很多关于改写的东西。",
+      "start": 2003.1,
+      "end": 2007.05
+    },
+    {
+      "speaker": "",
+      "en": "I guess we'll just remind it.",
+      "zh": "我想我们只是提醒它。",
+      "start": 2007.41,
+      "end": 2009.04
+    },
+    {
+      "speaker": "",
+      "en": "It's a veritable library of... Yes.",
+      "zh": "它是名副其实的图书馆……是的。",
+      "start": 2009.08,
+      "end": 2013.16
+    },
+    {
+      "speaker": "",
+      "en": "Use our previous library.",
+      "zh": "使用我们以前的图书馆。",
+      "start": 2013.18,
+      "end": 2014.51
+    },
+    {
+      "speaker": "",
+      "en": "Don't always wait for what's coming next week.",
+      "zh": "不要总是等待下周来什么。",
+      "start": 2014.53,
+      "end": 2016.57
+    },
+    {
+      "speaker": "",
+      "en": "Have a look back because there are some really great episodes there.",
+      "zh": "回头看看，因为那里有一些真的很好的节目。",
+      "start": 2017.15,
+      "end": 2020.62
+    },
+    {
+      "speaker": "",
+      "en": "So, Nick, we're one year older.",
+      "zh": "所以，Nick，我们大一岁了。",
+      "start": 2025.59,
+      "end": 2027.59
+    },
+    {
+      "speaker": "",
+      "en": "Mm-hmm.",
+      "zh": "嗯哼。",
+      "start": 2028.03,
+      "end": 2028.17
+    },
+    {
+      "speaker": "",
+      "en": "Next time I see you, I will be one operation.",
+      "zh": "下次我见你，我会做一次手术。",
+      "start": 2028.85,
+      "end": 2032.21
+    },
+    {
+      "speaker": "",
+      "en": "I don't know if that's a phrase.",
+      "zh": "我不知道那是否是短语。",
+      "start": 2032.23,
+      "end": 2035.39
+    },
+    {
+      "speaker": "",
+      "en": "Wish me luck.",
+      "zh": "祝我好运。",
+      "start": 2035.88,
+      "end": 2036.54
+    },
+    {
+      "speaker": "",
+      "en": "Thank you, mate.",
+      "zh": "谢谢你，伙计。",
+      "start": 2037.96,
+      "end": 2038.5
+    },
+    {
+      "speaker": "",
+      "en": "I hope everybody else has a lovely, healthy, safe week.",
+      "zh": "我希望其他每个人都有美好、健康、安全的一周。",
+      "start": 2038.98,
+      "end": 2041.96
+    },
+    {
+      "speaker": "",
+      "en": "And God willing, we will both be back next week with another new episode.",
+      "zh": "如果上帝愿意，我们下周都会带着新节目回来。",
+      "start": 2042.09,
+      "end": 2048.31
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah.",
+      "zh": "所以，对。",
+      "start": 2048.73,
+      "end": 2049.11
+    },
+    {
+      "speaker": "",
+      "en": "Have a lovely week and take care until then.",
+      "zh": "度过美好的一周，在那之前保重。",
+      "start": 2049.91,
+      "end": 2052.47
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 2052.53,
+      "end": 2053.53
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 2056.13,
+      "end": 2058.5
+    },
+    {
+      "speaker": "",
+      "en": "My IELTS Classroom podcast is a production of My IELTS Classroom Limited.",
+      "zh": "My IELTS Classroom 播客是 My IELTS Classroom Limited 的制作。",
+      "start": 2058.52,
+      "end": 2063.18
+    },
+    {
+      "speaker": "",
+      "en": "Nick and I do not represent IELTS, and everything you heard in this episode is our own personal opinion.",
+      "zh": "Nick 和我不代表雅思，你在这期听到的所有内容都是我们个人观点。",
+      "start": 2064.04,
+      "end": 2071.59
+    },
+    {
+      "speaker": "",
+      "en": "Our theme music is by Heartbeat and our artwork is produced by David Brown.",
+      "zh": "我们的主题音乐由 Heartbeat 制作，美术由 David Brown 制作。",
+      "start": 2101.3,
+      "end": 2106.39
+    },
+    {
+      "speaker": "",
+      "en": "Have a great week.",
+      "zh": "度过愉快的一周。",
+      "start": 2107.11,
+      "end": 2108.43
+    },
+    {
+      "speaker": "",
+      "en": "Study hard.",
+      "zh": "努力学习。",
+      "start": 2108.45,
+      "end": 2109.24
+    },
+    {
+      "speaker": "",
+      "en": "And remember, this is my IELTS classroom.",
+      "zh": "记住，这是我的雅思课堂。",
+      "start": 2109.66,
+      "end": 2113.77
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 2113.79,
+      "end": 2114.51
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you next week.",
+      "zh": "我们下周见。",
+      "start": 2114.98,
+      "end": 2115.94
+    }
+  ]
+}

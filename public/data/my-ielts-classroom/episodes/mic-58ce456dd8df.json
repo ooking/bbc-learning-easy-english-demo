@@ -1,0 +1,4950 @@
+{
+  "id": "mic-58ce456dd8df",
+  "pid": "58ce456dd8df155ccde2ddb9047423ed",
+  "title": "Cambridge IELTS 17 letters analysed (we think!)",
+  "date": "2022-10-11",
+  "status": "ready",
+  "audioUrl": "https://www.buzzsprout.com/1022455/episodes/11473237-cambridge-ielts-17-letters-analysed-we-think.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/bb2fbfb5-efa0-49fe-80c1-3a00b72f124a.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 2553,
+  "vocab": [
+    {
+      "term": "semi-formal",
+      "definition": "neither very formal nor informal",
+      "zh": "半正式的"
+    },
+    {
+      "term": "acknowledge an invitation",
+      "definition": "show that you have received an invitation",
+      "zh": "提及/确认收到邀请"
+    },
+    {
+      "term": "the devil is in the detail",
+      "definition": "small details are very important",
+      "zh": "魔鬼在细节里"
+    },
+    {
+      "term": "topic-specific vocabulary",
+      "definition": "words closely related to a subject",
+      "zh": "话题专用词汇"
+    },
+    {
+      "term": "coherence and cohesion",
+      "definition": "logical organisation and linking in writing",
+      "zh": "连贯性与衔接性"
+    },
+    {
+      "term": "task achievement",
+      "definition": "how fully a letter answers the task",
+      "zh": "任务完成度"
+    },
+    {
+      "term": "letter of complaint",
+      "definition": "a formal letter expressing dissatisfaction",
+      "zh": "投诉信"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Welcome to My IELTS Classroom, the podcast where two English experts talk all things IELTS.",
+      "zh": "欢迎来到 My IELTS Classroom，这档播客由两位英语专家聊一切雅思相关话题。",
+      "start": 0.0,
+      "end": 10.17
+    },
+    {
+      "speaker": "",
+      "en": "I'm Shelley Cornick.",
+      "zh": "我是 Shelley Cornick。",
+      "start": 10.19,
+      "end": 11.03
+    },
+    {
+      "speaker": "",
+      "en": "And I'm Nick Long.",
+      "zh": "我是 Nick Long。",
+      "start": 11.43,
+      "end": 12.11
+    },
+    {
+      "speaker": "",
+      "en": "And today we are going to examine the letters questions from the new Cambridge IELTS 17.",
+      "zh": "今天我们要看看新版《剑桥雅思 17》里的书信题。",
+      "start": 12.63,
+      "end": 19.85
+    },
+    {
+      "speaker": "",
+      "en": "What are the four questions in the new Cambridge book?",
+      "zh": "这本新剑桥书里有哪四道题？",
+      "start": 19.85,
+      "end": 22.81
+    },
+    {
+      "speaker": "",
+      "en": "How do Nick and I think you should approach each part of the letter?",
+      "zh": "Nick 和我认为你应该如何处理信的每个部分？",
+      "start": 23.55,
+      "end": 27.11
+    },
+    {
+      "speaker": "",
+      "en": "And is there anything tricky in the new book?",
+      "zh": "新书里有什么 tricky 的地方吗？",
+      "start": 27.83,
+      "end": 39.75
+    },
+    {
+      "speaker": "",
+      "en": "Good morning Nick.",
+      "zh": "早上好，Nick。",
+      "start": 39.77,
+      "end": 40.67
+    },
+    {
+      "speaker": "",
+      "en": "Good morning.",
+      "zh": "早上好。",
+      "start": 40.9,
+      "end": 41.96
+    },
+    {
+      "speaker": "",
+      "en": "I feel like today we have returned to our normal recording schedule.",
+      "zh": "我感觉今天我们回到了正常的录制时间表。",
+      "start": 43.05,
+      "end": 48.15
+    },
+    {
+      "speaker": "",
+      "en": "Yes, we are back in the morning on a Monday.",
+      "zh": "是的，我们又在周一早上录了。",
+      "start": 48.17,
+      "end": 51.82
+    },
+    {
+      "speaker": "",
+      "en": "It feels good.",
+      "zh": "感觉不错。",
+      "start": 53.04,
+      "end": 53.58
+    },
+    {
+      "speaker": "",
+      "en": "How are you?",
+      "zh": "你怎么样？",
+      "start": 53.64,
+      "end": 54.0
+    },
+    {
+      "speaker": "",
+      "en": "How was your weekend?",
+      "zh": "周末过得如何？",
+      "start": 54.06,
+      "end": 54.82
+    },
+    {
+      "speaker": "",
+      "en": "My weekend was very nice.",
+      "zh": "我的周末很不错。",
+      "start": 55.5,
+      "end": 56.41
+    },
+    {
+      "speaker": "",
+      "en": "We went to a lovely Latvian restaurant on Saturday.",
+      "zh": "周六我们去了一家很棒的拉脱维亚餐厅。",
+      "start": 57.33,
+      "end": 60.85
+    },
+    {
+      "speaker": "",
+      "en": "Had some nice traditional food, homemade, and a few beers.",
+      "zh": "吃了些不错的传统家常菜，还喝了几杯啤酒。",
+      "start": 61.19,
+      "end": 64.93
+    },
+    {
+      "speaker": "",
+      "en": "And then on Sunday, it was a very sporty day.",
+      "zh": "然后周日是非常运动的一天。",
+      "start": 65.96,
+      "end": 69.44
+    },
+    {
+      "speaker": "",
+      "en": "Had Formula One in the morning.",
+      "zh": "早上看了 F1。",
+      "start": 70.47,
+      "end": 71.83
+    },
+    {
+      "speaker": "",
+      "en": "And then we went out for the day.",
+      "zh": "然后我们出门玩了一天。",
+      "start": 72.69,
+      "end": 74.24
+    },
+    {
+      "speaker": "",
+      "en": "We went to a palace, which is very similar to the ones in St.",
+      "zh": "我们去了一座宫殿，很像圣彼得堡的那些。",
+      "start": 74.28,
+      "end": 79.11
+    },
+    {
+      "speaker": "",
+      "en": "Petersburg.",
+      "zh": "宫殿。",
+      "start": 79.15,
+      "end": 79.55
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 79.87,
+      "end": 80.27
+    },
+    {
+      "speaker": "",
+      "en": "Same style.",
+      "zh": "同样的风格。",
+      "start": 80.53,
+      "end": 81.09
+    },
+    {
+      "speaker": "",
+      "en": "And then we came home and I watched football and then football and then American football.",
+      "zh": "然后我们回家，我看了足球，又看足球，还看了美式橄榄球。",
+      "start": 81.17,
+      "end": 84.78
+    },
+    {
+      "speaker": "",
+      "en": "And I had a great day.",
+      "zh": "我过得特别开心。",
+      "start": 87.01,
+      "end": 87.51
+    },
+    {
+      "speaker": "",
+      "en": "So basically a perfect day.",
+      "zh": "所以基本上是完美的一天。",
+      "start": 87.53,
+      "end": 88.69
+    },
+    {
+      "speaker": "",
+      "en": "It was good.",
+      "zh": "挺好的。",
+      "start": 89.29,
+      "end": 89.79
+    },
+    {
+      "speaker": "",
+      "en": "It was good.",
+      "zh": "挺好的。",
+      "start": 89.81,
+      "end": 90.19
+    },
+    {
+      "speaker": "",
+      "en": "It was very nice.",
+      "zh": "非常不错。",
+      "start": 90.22,
+      "end": 90.96
+    },
+    {
+      "speaker": "",
+      "en": "Very good.",
+      "zh": "很好。",
+      "start": 91.19,
+      "end": 91.69
+    },
+    {
+      "speaker": "",
+      "en": "I am continuing to recuperate after my operation.",
+      "zh": "我还在手术后继续恢复。",
+      "start": 92.45,
+      "end": 95.8
+    },
+    {
+      "speaker": "",
+      "en": "It is so boring.",
+      "zh": "太无聊了。",
+      "start": 96.14,
+      "end": 97.74
+    },
+    {
+      "speaker": "",
+      "en": "I always thought I was quite lazy.",
+      "zh": "我一直以为自己挺懒的。",
+      "start": 97.98,
+      "end": 100.17
+    },
+    {
+      "speaker": "",
+      "en": "I am not lazy at all.",
+      "zh": "其实我一点都不懒。",
+      "start": 100.19,
+      "end": 101.83
+    },
+    {
+      "speaker": "",
+      "en": "I find it very difficult just to have to sit in the same place.",
+      "zh": "我发现一直坐着不动真的很难。",
+      "start": 101.97,
+      "end": 106.84
+    },
+    {
+      "speaker": "",
+      "en": "But I managed to... put up a bit more furniture in my new flat.",
+      "zh": "但我还是设法在新公寓里多组装了些家具。",
+      "start": 107.03,
+      "end": 111.04
+    },
+    {
+      "speaker": "",
+      "en": "So I'm feeling a bit better now.",
+      "zh": "所以我现在感觉好一点了。",
+      "start": 111.14,
+      "end": 112.97
+    },
+    {
+      "speaker": "",
+      "en": "And I also had a friend come on Saturday who brought over a game.",
+      "zh": "周六还有位朋友来，带了一款游戏。",
+      "start": 113.35,
+      "end": 116.8
+    },
+    {
+      "speaker": "",
+      "en": "Have you ever heard of it?",
+      "zh": "你听说过吗？",
+      "start": 116.82,
+      "end": 117.54
+    },
+    {
+      "speaker": "",
+      "en": "Rummikub.",
+      "zh": "Rummikub（拉密）。",
+      "start": 117.56,
+      "end": 118.23
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I have heard of it.",
+      "zh": "是的，我听说过。",
+      "start": 118.75,
+      "end": 120.17
+    },
+    {
+      "speaker": "",
+      "en": "I don't remember how to play it, though.",
+      "zh": "不过我不记得怎么玩了。",
+      "start": 120.19,
+      "end": 121.51
+    },
+    {
+      "speaker": "",
+      "en": "Oh, it's such a great game.",
+      "zh": "哦，那游戏太棒了。",
+      "start": 121.86,
+      "end": 123.4
+    },
+    {
+      "speaker": "",
+      "en": "I used to play it a lot in Australia.",
+      "zh": "我在澳大利亚时经常玩。",
+      "start": 123.44,
+      "end": 125.34
+    },
+    {
+      "speaker": "",
+      "en": "And she's a German girl, my friend, and she came over with this edition of Rummikub.",
+      "zh": "我朋友是德国女孩，她带来了这个版本的 Rummikub。",
+      "start": 126.13,
+      "end": 132.2
+    },
+    {
+      "speaker": "",
+      "en": "And so we had seven games on Saturday evening.",
+      "zh": "于是周六晚上我们玩了七局。",
+      "start": 132.26,
+      "end": 135.06
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately, I lost 4-3, but it was just really nice just to sit and play a game.",
+      "zh": "很遗憾我 3 比 4 输了，但能坐下来玩游戏真的很开心。",
+      "start": 135.06,
+      "end": 140.58
+    },
+    {
+      "speaker": "",
+      "en": "I haven't done that for years.",
+      "zh": "我好多年没这样了。",
+      "start": 140.62,
+      "end": 141.62
+    },
+    {
+      "speaker": "",
+      "en": "It was good fun.",
+      "zh": "很有趣。",
+      "start": 141.8,
+      "end": 142.68
+    },
+    {
+      "speaker": "",
+      "en": "We had a lovely evening a few months ago.",
+      "zh": "几个月前我们也度过了一个很愉快的晚上。",
+      "start": 143.0,
+      "end": 145.15
+    },
+    {
+      "speaker": "",
+      "en": "Did you?",
+      "zh": "是吗？",
+      "start": 145.17,
+      "end": 145.55
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I won.",
+      "zh": "对，我赢了。",
+      "start": 145.65,
+      "end": 146.87
+    },
+    {
+      "speaker": "",
+      "en": "That's funny.",
+      "zh": "真好笑。",
+      "start": 148.6,
+      "end": 149.37
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 149.37,
+      "end": 149.88
+    },
+    {
+      "speaker": "",
+      "en": "So we are all fit and healthy.",
+      "zh": "所以我们都健健康康的。",
+      "start": 150.32,
+      "end": 152.9
+    },
+    {
+      "speaker": "",
+      "en": "We hope that you are as well, if you're listening or you are listening.",
+      "zh": "希望正在收听的你也一样。",
+      "start": 152.98,
+      "end": 157.03
+    },
+    {
+      "speaker": "",
+      "en": "What we're going to do today is, I guess, following on from last week's episode where we looked at you know how to write informal letters that are genuinely informal.",
+      "zh": "我们今天要做的，我想是接着上周那期——我们讲了怎么写真正非正式的非正式信件。",
+      "start": 158.09,
+      "end": 168.13
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 168.91,
+      "end": 168.98
+    },
+    {
+      "speaker": "",
+      "en": "I thought I would have a look to see if I could find the new Cambridge 17 general training.",
+      "zh": "我想看看能不能找到新版《剑桥 17》培训类。",
+      "start": 168.98,
+      "end": 176.3
+    },
+    {
+      "speaker": "",
+      "en": "And it was interesting because we actually had a message in our private Facebook group from a student who was asking: is the new Cambridge 17 available?",
+      "zh": "有意思的是，我们私密 Facebook 群里其实有位学生在 coffee point 留言，问新版《剑桥 17》出来了吗？",
+      "start": 177.26,
+      "end": 187.45
+    },
+    {
+      "speaker": "",
+      "en": "Because if you have a look online, it was published in July, which is quite a long time ago, now three or four months.",
+      "zh": "因为如果你上网看，它是 7 月出版的，已经挺久了，现在都三四个月了。",
+      "start": 187.46,
+      "end": 194.1
+    },
+    {
+      "speaker": "",
+      "en": "For some reason, not that Nick and I endorse this, for some reason...",
+      "zh": "出于某种原因——不是说 Nick 和我赞成这样——出于某种原因……",
+      "start": 194.88,
+      "end": 199.94
+    },
+    {
+      "speaker": "",
+      "en": "I couldn't see any copies of the book online, which is quite unusual.",
+      "zh": "我在网上看不到这本书的任何副本，这挺不寻常的。",
+      "start": 200.54,
+      "end": 204.77
+    },
+    {
+      "speaker": "",
+      "en": "So I don't really understand why.",
+      "zh": "所以我真不明白为什么。",
+      "start": 206.13,
+      "end": 208.7
+    },
+    {
+      "speaker": "",
+      "en": "Maybe Cambridge are becoming hot on copyright?",
+      "zh": "也许剑桥开始严抓版权了？",
+      "start": 208.74,
+      "end": 212.25
+    },
+    {
+      "speaker": "",
+      "en": "Maybe, yeah.",
+      "zh": "也许吧。",
+      "start": 212.71,
+      "end": 213.47
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 213.94,
+      "end": 214.68
+    },
+    {
+      "speaker": "",
+      "en": "But I am sure the book's been published.",
+      "zh": "但我确信这本书已经出版了。",
+      "start": 214.72,
+      "end": 217.28
+    },
+    {
+      "speaker": "",
+      "en": "And what I did find were a couple of websites where people had written, to be honest, quite poor model answers for the letters in Cambridge 17.",
+      "zh": "我找到的是几个网站，上面有人写了说实话挺差的《剑桥 17》书信范文。",
+      "start": 217.3,
+      "end": 227.9
+    },
+    {
+      "speaker": "",
+      "en": "But they both had the same wording for the letters.",
+      "zh": "但他们两边的题目措辞都一样。",
+      "start": 228.0,
+      "end": 231.61
+    },
+    {
+      "speaker": "",
+      "en": "So I am going to hope that what we look at today really are the letters in the Cambridge 17 book okay.",
+      "zh": "所以我希望我们今天看的真的就是《剑桥 17》里的书信题，好吗？",
+      "start": 231.67,
+      "end": 241.96
+    },
+    {
+      "speaker": "",
+      "en": "But like always, until we can actually get our hands on a real copy, I can't be 100% sure.",
+      "zh": "但和往常一样，在真正拿到实体书之前，我不能百分之百确定。",
+      "start": 242.07,
+      "end": 247.69
+    },
+    {
+      "speaker": "",
+      "en": "However...",
+      "zh": "不过……",
+      "start": 248.93,
+      "end": 249.65
+    },
+    {
+      "speaker": "",
+      "en": "Even if these are not the actual questions in Cambridge 17, they are for, I think, quite genuine looking IELTS prompts.",
+      "zh": "即使这些不是《剑桥 17》的真题，我觉得它们看起来也是相当真实的雅思题目。",
+      "start": 250.07,
+      "end": 258.51
+    },
+    {
+      "speaker": "",
+      "en": "And it will still give us an opportunity to analyse the questions.",
+      "zh": "这仍然给我们机会来分析这些题目。",
+      "start": 258.91,
+      "end": 262.18
+    },
+    {
+      "speaker": "",
+      "en": "Talk about what the student should include, think about language.",
+      "zh": "谈谈学生应该包含什么，思考语言。",
+      "start": 262.78,
+      "end": 266.04
+    },
+    {
+      "speaker": "",
+      "en": "And basically just have a lesson where we analyse some letters.",
+      "zh": "基本上就是上一堂分析书信的课。",
+      "start": 266.04,
+      "end": 269.34
+    },
+    {
+      "speaker": "",
+      "en": "So I think we can all agree that it's going to be a worthwhile lesson, even if in the future we discover that these are not the questions from Cambridge 17.",
+      "zh": "所以我觉得我们都能同意，这会是一堂值得的课，即使将来发现这些不是《剑桥 17》的题目。",
+      "start": 269.38,
+      "end": 280.58
+    },
+    {
+      "speaker": "",
+      "en": "And if they're not, I'll apologise, but we'll do this again with the real questions.",
+      "zh": "如果不是，我会道歉，但我们会用真题再做一次。",
+      "start": 281.16,
+      "end": 284.99
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 285.49,
+      "end": 287.01
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 287.03,
+      "end": 287.43
+    },
+    {
+      "speaker": "",
+      "en": "You may want now, before Nick and I go through these prompts, to have a look at them yourself.",
+      "zh": "在 Nick 和我讲解这些题目之前，你可能想先自己看看。",
+      "start": 294.67,
+      "end": 299.86
+    },
+    {
+      "speaker": "",
+      "en": "Think about what your ideas would be.",
+      "zh": "想想你的想法会是什么。",
+      "start": 300.34,
+      "end": 302.29
+    },
+    {
+      "speaker": "",
+      "en": "You know, like any letters prompt, think about what bullets you're going to need to pay special attention to.",
+      "zh": "你知道，就像任何书信题一样，想想哪些要点需要特别注意。",
+      "start": 302.69,
+      "end": 309.3
+    },
+    {
+      "speaker": "",
+      "en": "If there's anything that looks difficult, why don't you?",
+      "zh": "如果有什么看起来难的，你为什么不……",
+      "start": 309.32,
+      "end": 312.23
+    },
+    {
+      "speaker": "",
+      "en": "Just, you know, go and do that now, analyze these yourself, come up with your own own ideas, and And then come back and listen to Nick, and I do that.",
+      "zh": "就去做吧，现在就分析这些题目，想出你自己的想法，然后回来听 Nick 和我分析。",
+      "start": 312.29,
+      "end": 320.42
+    },
+    {
+      "speaker": "",
+      "en": "Because if you do, I think you'll get more out of this episode than just passively listening to Nick, and I do all the work.",
+      "zh": "因为如果你这样做，我觉得你会比只是被动听 Nick 和我做所有工作从这期里收获更多。",
+      "start": 320.5,
+      "end": 329.32
+    },
+    {
+      "speaker": "",
+      "en": "So go and do that now.",
+      "zh": "所以现在就去做吧。",
+      "start": 329.34,
+      "end": 330.45
+    },
+    {
+      "speaker": "",
+      "en": "Go on.",
+      "zh": "去吧。",
+      "start": 330.47,
+      "end": 331.05
+    },
+    {
+      "speaker": "",
+      "en": "Go on.",
+      "zh": "去吧。",
+      "start": 331.59,
+      "end": 332.24
+    },
+    {
+      "speaker": "",
+      "en": "Go on, just do it.",
+      "zh": "去吧，做吧。",
+      "start": 332.24,
+      "end": 333.37
+    },
+    {
+      "speaker": "",
+      "en": "And hopefully now you've come back with your own ideas.",
+      "zh": "希望现在你已经带着自己的想法回来了。",
+      "start": 333.94,
+      "end": 336.68
+    },
+    {
+      "speaker": "",
+      "en": "And Nick, we can begin.",
+      "zh": "Nick，我们可以开始了。",
+      "start": 337.14,
+      "end": 338.18
+    },
+    {
+      "speaker": "",
+      "en": "So would you like to read the first prompt for us?",
+      "zh": "你愿意为我们读第一道题吗？",
+      "start": 338.26,
+      "end": 340.91
+    },
+    {
+      "speaker": "",
+      "en": "Yes, for sure.",
+      "zh": "当然愿意。",
+      "start": 340.93,
+      "end": 341.99
+    },
+    {
+      "speaker": "",
+      "en": "So the first one says the parents of your Australian friend Chris, have invited you to a surprise birthday party for him or her.",
+      "zh": "第一道说：你的澳大利亚朋友 Chris 的父母邀请你参加为他/她举办的惊喜生日派对。",
+      "start": 342.01,
+      "end": 350.98
+    },
+    {
+      "speaker": "",
+      "en": "Write a letter to Chris's parents and in your letter say why you think Chris will enjoy the surprise party.",
+      "zh": "给 Chris 的父母写一封信，信中说明你为什么认为 Chris 会喜欢这个惊喜派对。",
+      "start": 351.72,
+      "end": 357.81
+    },
+    {
+      "speaker": "",
+      "en": "Explain why you won't be able to attend the party and give details of a plan to see Chris at a different time.",
+      "zh": "解释你为什么不能参加派对，并详细介绍另找时间见 Chris 的计划。",
+      "start": 358.36,
+      "end": 366.97
+    },
+    {
+      "speaker": "",
+      "en": "Interesting right.",
+      "zh": "有意思，对吧。",
+      "start": 367.53,
+      "end": 369.06
+    },
+    {
+      "speaker": "",
+      "en": "So Nick, I agree, I am not convinced that this is 100 genuine.",
+      "zh": "Nick，我同意，我不太相信这是百分之百真实的。",
+      "start": 369.18,
+      "end": 374.48
+    },
+    {
+      "speaker": "",
+      "en": "It sounds a bit odd, doesn't it?",
+      "zh": "听起来有点怪，不是吗？",
+      "start": 375.73,
+      "end": 377.27
+    },
+    {
+      "speaker": "",
+      "en": "Well, you I mean your intonation, I think gave it away.",
+      "zh": "嗯，你的语调，我觉得已经暴露了。",
+      "start": 377.42,
+      "end": 381.09
+    },
+    {
+      "speaker": "",
+      "en": "I do think it's strange to specify that your friend is Australian.",
+      "zh": "我确实觉得特意说明你的朋友是澳大利亚人很奇怪。",
+      "start": 381.19,
+      "end": 384.87
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, a little bit.",
+      "zh": "对，有点。",
+      "start": 385.01,
+      "end": 386.76
+    },
+    {
+      "speaker": "",
+      "en": "Usually your friend is just English speaking.",
+      "zh": "通常你的朋友只是说英语的人。",
+      "start": 386.78,
+      "end": 389.7
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 390.16,
+      "end": 390.3
+    },
+    {
+      "speaker": "",
+      "en": "So it would normally be the parents of an English speaking friend.",
+      "zh": "所以正常会是说一位说英语的朋友的父母。",
+      "start": 390.32,
+      "end": 393.41
+    },
+    {
+      "speaker": "",
+      "en": "It's also strange that they've given the friend a name.",
+      "zh": "给朋友起名字也很奇怪。",
+      "start": 394.03,
+      "end": 396.35
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 396.41,
+      "end": 397.27
+    },
+    {
+      "speaker": "",
+      "en": "Chris, and well, some students might be thinking, how can it be him or her?",
+      "zh": "Chris，嗯，有些学生可能会想，怎么能是他或她呢？",
+      "start": 397.79,
+      "end": 401.76
+    },
+    {
+      "speaker": "",
+      "en": "Christine, Christopher.",
+      "zh": "Christine、Christopher。",
+      "start": 402.88,
+      "end": 404.54
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 404.56,
+      "end": 404.88
+    },
+    {
+      "speaker": "",
+      "en": "So there's Christine and there's Christopher.",
+      "zh": "所以有 Christine，也有 Christopher。",
+      "start": 404.98,
+      "end": 406.96
+    },
+    {
+      "speaker": "",
+      "en": "So I mean, let's just put that to one side, because I guess receiving an invitation for an English speaking friend right for a surprise birthday, that does sound like the kind of prompt IELTS might write, because it's a bit strange.",
+      "zh": "所以我们先把这个放一边，因为我想收到说英语朋友惊喜生日的邀请，确实听起来像雅思会出的题目，因为有点奇怪。",
+      "start": 407.0,
+      "end": 424.19
+    },
+    {
+      "speaker": "",
+      "en": "I would say then, if we are writing to the parents of a friend, I guess the first question you always want to ask yourself for any letter is what tone do we want to write this letter in?",
+      "zh": "我想说，如果我们给朋友的父母写信，我想对任何信件你首先要问自己的就是：我们想用什么语气写？",
+      "start": 426.11,
+      "end": 437.55
+    },
+    {
+      "speaker": "",
+      "en": "Now, usually that answer is pretty easy, right?",
+      "zh": "通常答案挺简单，对吧？",
+      "start": 437.61,
+      "end": 440.11
+    },
+    {
+      "speaker": "",
+      "en": "If you're writing to a friend, it's informal.",
+      "zh": "如果你给朋友写信，是非正式的。",
+      "start": 440.15,
+      "end": 442.04
+    },
+    {
+      "speaker": "",
+      "en": "If you're writing to somebody in an official context who you don't know, it's formal.",
+      "zh": "如果你在正式场合给不认识的人写信，是正式的。",
+      "start": 442.5,
+      "end": 447.51
+    },
+    {
+      "speaker": "",
+      "en": "And if you're writing to someone you do know in an informal or less formal context, it's semi-formal.",
+      "zh": "如果你给认识的人在非正式或不太正式的场合写信，是半正式的。",
+      "start": 447.51,
+      "end": 454.16
+    },
+    {
+      "speaker": "",
+      "en": "How would you approach this question?",
+      "zh": "你会怎么处理这道题？",
+      "start": 455.54,
+      "end": 457.4
+    },
+    {
+      "speaker": "",
+      "en": "I think this is definitely semi-formal.",
+      "zh": "我觉得这肯定是半正式的。",
+      "start": 457.42,
+      "end": 458.86
+    },
+    {
+      "speaker": "",
+      "en": "I think it is as well.",
+      "zh": "我也觉得是。",
+      "start": 459.96,
+      "end": 461.01
+    },
+    {
+      "speaker": "",
+      "en": "Because it's the parents of your friend, isn't it?",
+      "zh": "因为是朋友的父母，对吧？",
+      "start": 461.07,
+      "end": 463.37
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 463.45,
+      "end": 463.83
+    },
+    {
+      "speaker": "",
+      "en": "So there still needs to be some level of formality there, right?",
+      "zh": "所以还是需要一定程度的正式，对吧？",
+      "start": 464.01,
+      "end": 467.96
+    },
+    {
+      "speaker": "",
+      "en": "I mean, we did a great episode quite a few months ago now where we looked at you know, not all semi-formal letters are the same.",
+      "zh": "我的意思是，我们几个月前做过一期很棒的节目，讲了不是所有半正式信件都一样。",
+      "start": 468.48,
+      "end": 475.29
+    },
+    {
+      "speaker": "",
+      "en": "Some semi-formal letters can swing to the more formal and some can swing to the informal.",
+      "zh": "有些半正式信可以偏正式，有些可以偏非正式。",
+      "start": 475.43,
+      "end": 483.59
+    },
+    {
+      "speaker": "",
+      "en": "I guess this one...",
+      "zh": "我想这封……",
+      "start": 483.61,
+      "end": 484.65
+    },
+    {
+      "speaker": "",
+      "en": "I guess it is actually like you say.",
+      "zh": "我想其实就像你说的。",
+      "start": 486.27,
+      "end": 487.61
+    },
+    {
+      "speaker": "",
+      "en": "Maybe I mean, if anything, it's more informal than formal, I guess.",
+      "zh": "也许，我的意思是，如果非要说，它更偏非正式而不是正式，我想。",
+      "start": 487.63,
+      "end": 492.81
+    },
+    {
+      "speaker": "",
+      "en": "But I think it's almost sort of like in the middle, a classic semi-formal letter.",
+      "zh": "但我觉得它几乎在中间，是经典的半正式信。",
+      "start": 492.87,
+      "end": 496.94
+    },
+    {
+      "speaker": "",
+      "en": "Do you think?",
+      "zh": "你觉得呢？",
+      "start": 497.92,
+      "end": 498.52
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I agree.",
+      "zh": "对，我同意。",
+      "start": 498.6,
+      "end": 500.47
+    },
+    {
+      "speaker": "",
+      "en": "I suppose you can be a bit informal, but you also need to be very polite as well.",
+      "zh": "我想你可以有点非正式，但也需要非常礼貌。",
+      "start": 500.77,
+      "end": 504.1
+    },
+    {
+      "speaker": "",
+      "en": "Yes, because they are of an older generation.",
+      "zh": "是的，因为他们是长辈。",
+      "start": 504.3,
+      "end": 506.64
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, for this, I would be using contractions.",
+      "zh": "所以，对这封信，我会用缩略形式。",
+      "start": 506.7,
+      "end": 509.49
+    },
+    {
+      "speaker": "",
+      "en": "I would...",
+      "zh": "我会……",
+      "start": 509.75,
+      "end": 511.52
+    },
+    {
+      "speaker": "",
+      "en": "Definitely not be using very formal verbs, but I still think we need to remain polite.",
+      "zh": "肯定不用非常正式的动词，但我仍认为我们需要保持礼貌。",
+      "start": 511.52,
+      "end": 517.32
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 518.18,
+      "end": 518.53
+    },
+    {
+      "speaker": "",
+      "en": "So I thought what we do today, we'll go through each part of a letter so we can think about it.",
+      "zh": "我想我们今天这样做：逐个看信的每个部分，这样可以思考。",
+      "start": 518.95,
+      "end": 524.94
+    },
+    {
+      "speaker": "",
+      "en": "So you know, after you've written the greeting, the first thing we're going to have to do is write our opener.",
+      "zh": "你知道，写完称呼后，第一件事就是写开头。",
+      "start": 525.0,
+      "end": 530.13
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 531.19,
+      "end": 531.28
+    },
+    {
+      "speaker": "",
+      "en": "I would say what would be the.",
+      "zh": "我想说，什么会是……",
+      "start": 531.28,
+      "end": 533.5
+    },
+    {
+      "speaker": "",
+      "en": "I mean, obviously every opener has to include the purpose of why you're writing.",
+      "zh": "我的意思是，显然每个开头都必须包含写信目的。",
+      "start": 533.52,
+      "end": 539.17
+    },
+    {
+      "speaker": "",
+      "en": "So I guess, what would the purpose of this letter be?",
+      "zh": "所以我想，这封信的目的是什么？",
+      "start": 539.73,
+      "end": 544.54
+    },
+    {
+      "speaker": "",
+      "en": "Well, obviously the purpose of this letter is to say that we can't come to the party.",
+      "zh": "嗯，显然这封信的目的是说我们不能来派对。",
+      "start": 544.98,
+      "end": 549.38
+    },
+    {
+      "speaker": "",
+      "en": "We're replying to the invitation.",
+      "zh": "我们在回复邀请。",
+      "start": 549.46,
+      "end": 551.26
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 551.87,
+      "end": 552.13
+    },
+    {
+      "speaker": "",
+      "en": "So we need to acknowledge the invitation.",
+      "zh": "所以我们需要提及邀请。",
+      "start": 552.27,
+      "end": 555.21
+    },
+    {
+      "speaker": "",
+      "en": "So something like dear David and Susan, thank you so much for inviting me to Chris's 18th birthday party at Sydney Opera House.",
+      "zh": "比如：亲爱的 David 和 Susan，非常感谢你们邀请我参加 Chris 在悉尼歌剧院的 18 岁生日派对。",
+      "start": 555.81,
+      "end": 566.31
+    },
+    {
+      "speaker": "",
+      "en": "Crocodile farm.",
+      "zh": "鳄鱼农场。",
+      "start": 568.38,
+      "end": 569.33
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 569.35,
+      "end": 570.35
+    },
+    {
+      "speaker": "",
+      "en": "However, unfortunately, I will be unable to attend the event or something like that.",
+      "zh": "然而，很遗憾，我将无法参加这次活动之类的。",
+      "start": 572.24,
+      "end": 579.39
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 579.39,
+      "end": 579.92
+    },
+    {
+      "speaker": "",
+      "en": "So you definitely want to say, I think in the opener, that you can't attend, even though one of the bullets is explaining why that's different.",
+      "zh": "所以我觉得你肯定想在开头就说你不能参加，即使其中一个要点是解释原因，那是不同的。",
+      "start": 579.96,
+      "end": 589.68
+    },
+    {
+      "speaker": "",
+      "en": "I still think you need to say, don't you?",
+      "zh": "我仍觉得你需要说，对吧？",
+      "start": 589.7,
+      "end": 591.67
+    },
+    {
+      "speaker": "",
+      "en": "Like, you know, unfortunately, I won't be able to attend.",
+      "zh": "比如，你知道，很遗憾，我不能参加。",
+      "start": 591.75,
+      "end": 593.83
+    },
+    {
+      "speaker": "",
+      "en": "And you're absolutely right.",
+      "zh": "你说得完全对。",
+      "start": 594.29,
+      "end": 595.46
+    },
+    {
+      "speaker": "",
+      "en": "I think the key thing here is that.",
+      "zh": "我觉得这里的关键是。",
+      "start": 595.48,
+      "end": 597.03
+    },
+    {
+      "speaker": "",
+      "en": "Because you've been invited, I think you definitely want to start by acknowledging that invitation.",
+      "zh": "因为你被邀请了，我觉得你肯定想先提及那个邀请。",
+      "start": 597.03,
+      "end": 601.31
+    },
+    {
+      "speaker": "",
+      "en": "As you said, you know, thank you for the invite.",
+      "zh": "就像你说的，你知道，感谢邀请。",
+      "start": 601.33,
+      "end": 603.93
+    },
+    {
+      "speaker": "",
+      "en": "However, unfortunately, blah, blah, blah.",
+      "zh": "然而，很遗憾，等等等等。",
+      "start": 604.15,
+      "end": 606.1
+    },
+    {
+      "speaker": "",
+      "en": "Great.",
+      "zh": "很好。",
+      "start": 606.56,
+      "end": 606.94
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so that is the acknowledgement.",
+      "zh": "好的，那就是提及邀请。",
+      "start": 607.72,
+      "end": 610.61
+    },
+    {
+      "speaker": "",
+      "en": "Now, if we look then, I thought we could look at all of the bullets individually.",
+      "zh": "现在，如果我们看，我想我们可以逐个看所有要点。",
+      "start": 611.53,
+      "end": 616.5
+    },
+    {
+      "speaker": "",
+      "en": "So the first bullet, I think, is a bit tricky, really.",
+      "zh": "第一个要点，我觉得真的有点 tricky。",
+      "start": 616.64,
+      "end": 620.87
+    },
+    {
+      "speaker": "",
+      "en": "Say why you think Chris will enjoy the surprise party.",
+      "zh": "说明你为什么认为 Chris 会喜欢惊喜派对。",
+      "start": 621.01,
+      "end": 624.26
+    },
+    {
+      "speaker": "",
+      "en": "I think.",
+      "zh": "我觉得。",
+      "start": 624.28,
+      "end": 626.4
+    },
+    {
+      "speaker": "",
+      "en": "To answer this bullet.",
+      "zh": "要回答这个要点。",
+      "start": 627.39,
+      "end": 628.94
+    },
+    {
+      "speaker": "",
+      "en": "Like all letters actually, I really believe a bit.",
+      "zh": "像所有信件一样，我真的相信有点……",
+      "start": 628.96,
+      "end": 632.67
+    },
+    {
+      "speaker": "",
+      "en": "Like we discussed last week, the devil is in the detail.",
+      "zh": "就像我们上周讨论的，魔鬼在细节里。",
+      "start": 632.71,
+      "end": 635.92
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 636.1,
+      "end": 636.96
+    },
+    {
+      "speaker": "",
+      "en": "So if you just... continue to talk throughout your letter about the surprise party.",
+      "zh": "所以如果你只是……在信里一直谈惊喜派对。",
+      "start": 636.98,
+      "end": 642.9
+    },
+    {
+      "speaker": "",
+      "en": "Everything's going to be quite general and it's going to be quite difficult to explain why he's going to like it or why he's not going to attend it.",
+      "zh": "一切都会很笼统，很难解释他为什么会喜欢，或者为什么不能参加。",
+      "start": 644.04,
+      "end": 649.85
+    },
+    {
+      "speaker": "",
+      "en": "I think, if you can just add a few more details, like Nick just did there, naturally you said it was his 18th birthday at the Sydney Opera House, right?",
+      "zh": "我觉得，如果你能多加些细节，就像 Nick 刚才自然地说的，那是他在悉尼歌剧院的 18 岁生日，对吧？",
+      "start": 650.41,
+      "end": 659.04
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 659.44,
+      "end": 659.98
+    },
+    {
+      "speaker": "",
+      "en": "Instead of just talking about the party.",
+      "zh": "不要只谈派对。",
+      "start": 660.86,
+      "end": 662.68
+    },
+    {
+      "speaker": "",
+      "en": "If we invent the details, that maybe the party I don't know it could be at the Sydney Opera House.",
+      "zh": "如果我们编造细节，比如派对可能在悉尼歌剧院。",
+      "start": 662.82,
+      "end": 669.15
+    },
+    {
+      "speaker": "",
+      "en": "It could be at the Crocodile Farm, as I said.",
+      "zh": "也可能在鳄鱼农场，就像我说的。",
+      "start": 669.62,
+      "end": 674.52
+    },
+    {
+      "speaker": "",
+      "en": "It could be, yeah.",
+      "zh": "也可能，对。",
+      "start": 674.52,
+      "end": 675.73
+    },
+    {
+      "speaker": "",
+      "en": "If you actually think, well, where is this party?",
+      "zh": "如果你真的想，好吧，这派对在哪里？",
+      "start": 676.05,
+      "end": 678.5
+    },
+    {
+      "speaker": "",
+      "en": "That will naturally, I think, help you answer why he's going to enjoy it.",
+      "zh": "我觉得这自然会帮你回答他为什么会喜欢。",
+      "start": 678.6,
+      "end": 682.69
+    },
+    {
+      "speaker": "",
+      "en": "So I mean I guess, actually I guess a restaurant would be a good thing, because you know, and then again,",
+      "zh": "所以我的意思是，我想其实餐厅会是个好选择，因为你知道，然后再说，",
+      "start": 683.29,
+      "end": 691.59
+    },
+    {
+      "speaker": "",
+      "en": "What are we going to do?",
+      "zh": "我们要做什么？",
+      "start": 691.6,
+      "end": 692.49
+    },
+    {
+      "speaker": "",
+      "en": "We're going to add some personal details.",
+      "zh": "我们要加一些个人细节。",
+      "start": 692.53,
+      "end": 694.35
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, I know that Chris absolutely loves burgers.",
+      "zh": "所以，你知道，我知道 Chris 特别爱汉堡。",
+      "start": 694.41,
+      "end": 699.86
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I know he absolutely loves burgers.",
+      "zh": "对，我知道他特别爱汉堡。",
+      "start": 700.55,
+      "end": 701.83
+    },
+    {
+      "speaker": "",
+      "en": "Hungry Jack's food.",
+      "zh": "Hungry Jack's 的食物。",
+      "start": 702.09,
+      "end": 702.57
+    },
+    {
+      "speaker": "",
+      "en": "Hungry Jack's, Hungry Jack's.",
+      "zh": "Hungry Jack's，Hungry Jack's。",
+      "start": 703.07,
+      "end": 704.46
+    },
+    {
+      "speaker": "",
+      "en": "That's the thing he loves the most.",
+      "zh": "那是他最爱的东西。",
+      "start": 704.48,
+      "end": 705.89
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, Hungry Jacks is the Australian name for Burger King, right?",
+      "zh": "对，Hungry Jack's 是汉堡王在澳大利亚的名字，对吧？",
+      "start": 705.89,
+      "end": 710.29
+    },
+    {
+      "speaker": "",
+      "en": "I know that Chris absolutely loves burgers, so I'm sure he'll be thrilled with the party at Hungry Jacks right.",
+      "zh": "我知道 Chris 特别爱汉堡，所以我确信他会对在 Hungry Jack's 办派对感到非常兴奋，对吧。",
+      "start": 710.77,
+      "end": 716.56
+    },
+    {
+      "speaker": "",
+      "en": "Or you know, I know, that Chris loves music, so i know he'll be thrilled to have his party at the opera house, right something?",
+      "zh": "或者你知道，我知道 Chris 爱音乐，所以我知道他会对在歌剧院办派对感到非常兴奋，对吧，之类的？",
+      "start": 717.38,
+      "end": 727.64
+    },
+    {
+      "speaker": "",
+      "en": "Think of a reason why he's going to enjoy the surprise party.",
+      "zh": "想一个他为什么会喜欢惊喜派对的理由。",
+      "start": 728.02,
+      "end": 730.89
+    },
+    {
+      "speaker": "",
+      "en": "I think the thing to avoid here is to write about why he will enjoy the surprise.",
+      "zh": "我觉得这里要避免的是写他为什么会喜欢“惊喜”本身。",
+      "start": 731.25,
+      "end": 738.47
+    },
+    {
+      "speaker": "",
+      "en": "But I don't know.",
+      "zh": "但我不知道。",
+      "start": 738.79,
+      "end": 739.47
+    },
+    {
+      "speaker": "",
+      "en": "Is that easy to write about?",
+      "zh": "那容易写吗？",
+      "start": 739.49,
+      "end": 741.03
+    },
+    {
+      "speaker": "",
+      "en": "That seems difficult to me.",
+      "zh": "我觉得那看起来很难。",
+      "start": 741.05,
+      "end": 741.93
+    },
+    {
+      "speaker": "",
+      "en": "It would be more difficult, I think.",
+      "zh": "我觉得那会更难。",
+      "start": 741.95,
+      "end": 743.25
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I think you should focus on the place where it's going to be.",
+      "zh": "对，我觉得你应该聚焦派对举办的地点。",
+      "start": 743.27,
+      "end": 745.62
+    },
+    {
+      "speaker": "",
+      "en": "The place or the type of party.",
+      "zh": "地点或派对类型。",
+      "start": 746.2,
+      "end": 747.96
+    },
+    {
+      "speaker": "",
+      "en": "Maybe the other thing you could focus on would be the guests.",
+      "zh": "也许另一个可以聚焦的是客人。",
+      "start": 748.36,
+      "end": 751.43
+    },
+    {
+      "speaker": "",
+      "en": "So you know, I'm sure Chris will be thrilled that to you know to have a party with all his old university friends or with all his school friends.",
+      "zh": "所以你知道，我确信 Chris 会非常兴奋能和所有大学老朋友或所有学校朋友一起派对。",
+      "start": 752.37,
+      "end": 761.93
+    },
+    {
+      "speaker": "",
+      "en": "Jane and Sandra are flying from New Zealand specially or something like that.",
+      "zh": "Jane 和 Sandra 特意从新西兰飞来之类的。",
+      "start": 761.99,
+      "end": 765.57
+    },
+    {
+      "speaker": "",
+      "en": "Oh my God, that would be brilliant.",
+      "zh": "哦天哪，那太棒了。",
+      "start": 765.59,
+      "end": 767.35
+    },
+    {
+      "speaker": "",
+      "en": "Or it could be a party on the beach or something.",
+      "zh": "或者可以是海滩派对之类的。",
+      "start": 767.35,
+      "end": 769.62
+    },
+    {
+      "speaker": "",
+      "en": "He'll love that we can all go surfing together.",
+      "zh": "他会喜欢我们能一起冲浪。",
+      "start": 769.64,
+      "end": 771.81
+    },
+    {
+      "speaker": "",
+      "en": "I mean, we're using every Australian spirit.",
+      "zh": "我的意思是，我们用上了所有澳大利亚元素。",
+      "start": 772.49,
+      "end": 775.6
+    },
+    {
+      "speaker": "",
+      "en": "Now, so I think, yeah, so I think the key to the first... bullet is sort of adding details, right?",
+      "zh": "现在，所以我觉得，对，我觉得第一个要点的关键就是加细节，对吧？",
+      "start": 776.74,
+      "end": 782.7
+    },
+    {
+      "speaker": "",
+      "en": "Where is this party?",
+      "zh": "派对在哪里？",
+      "start": 782.78,
+      "end": 783.8
+    },
+    {
+      "speaker": "",
+      "en": "Who's coming?",
+      "zh": "谁会来？",
+      "start": 783.9,
+      "end": 784.58
+    },
+    {
+      "speaker": "",
+      "en": "Use that for why he's going to enjoy it.",
+      "zh": "用这些来说明他为什么会喜欢。",
+      "start": 785.27,
+      "end": 787.05
+    },
+    {
+      "speaker": "",
+      "en": "Now, explain why you won't be able to attend the party.",
+      "zh": "现在，解释你为什么不能参加派对。",
+      "start": 787.49,
+      "end": 790.88
+    },
+    {
+      "speaker": "",
+      "en": "I guess...",
+      "zh": "我想……",
+      "start": 790.92,
+      "end": 794.61
+    },
+    {
+      "speaker": "",
+      "en": "I guess here you just need a good reason.",
+      "zh": "我想这里你只需要一个好理由。",
+      "start": 796.01,
+      "end": 800.58
+    },
+    {
+      "speaker": "",
+      "en": "I mean, what are good excuses essentially for not going to a party?",
+      "zh": "我的意思是，基本上不去派对的好借口是什么？",
+      "start": 800.68,
+      "end": 805.29
+    },
+    {
+      "speaker": "",
+      "en": "Well, probably something that you can't get out of.",
+      "zh": "嗯，大概是某种你推不掉的事。",
+      "start": 805.31,
+      "end": 807.33
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 808.12,
+      "end": 808.5
+    },
+    {
+      "speaker": "",
+      "en": "So something that definitely can't be changed.",
+      "zh": "所以是某种绝对改不了的事。",
+      "start": 809.07,
+      "end": 811.39
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 811.49,
+      "end": 811.79
+    },
+    {
+      "speaker": "",
+      "en": "So maybe you know, sadly we've already used.",
+      "zh": "所以也许你知道，很遗憾，我们已经用过了。",
+      "start": 811.97,
+      "end": 816.0
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately sadly, I have my driving test on that day.",
+      "zh": "很遗憾，那天我有驾照考试。",
+      "start": 816.04,
+      "end": 819.71
+    },
+    {
+      "speaker": "",
+      "en": "Or sadly, we've got an exam at college or I've already agreed to, I don't know.",
+      "zh": "或者很遗憾，我们在大学有考试，或者我已经答应了，我不知道。",
+      "start": 819.77,
+      "end": 827.62
+    },
+    {
+      "speaker": "",
+      "en": "Or I'm going to be away.",
+      "zh": "或者我要出门。",
+      "start": 827.64,
+      "end": 828.96
+    },
+    {
+      "speaker": "",
+      "en": "Work that weekend or I'm going to be away on holiday.",
+      "zh": "那个周末要工作，或者我要去度假。",
+      "start": 828.96,
+      "end": 832.78
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 833.32,
+      "end": 834.64
+    },
+    {
+      "speaker": "",
+      "en": "I mean again, I think, starting it with you know sadly, I've already agreed or I've already planned something like that.",
+      "zh": "我的意思是，再说一次，我觉得以“你知道，很遗憾，我已经答应了”或“我已经计划了”之类开头。",
+      "start": 834.66,
+      "end": 843.27
+    },
+    {
+      "speaker": "",
+      "en": "I think that's probably the easiest of the bullets, why you can't attend.",
+      "zh": "我觉得那大概是最容易的要点，为什么你不能参加。",
+      "start": 843.27,
+      "end": 848.37
+    },
+    {
+      "speaker": "",
+      "en": "The last one then, give details of a plan to see Chris at a different time.",
+      "zh": "最后一个，详细介绍另找时间见 Chris 的计划。",
+      "start": 849.41,
+      "end": 853.0
+    },
+    {
+      "speaker": "",
+      "en": "I think this one's a bit strange as well, actually.",
+      "zh": "我觉得这个也有点奇怪，其实。",
+      "start": 853.52,
+      "end": 855.97
+    },
+    {
+      "speaker": "",
+      "en": "The wording of that seems a bit strange.",
+      "zh": "它的措辞看起来有点奇怪。",
+      "start": 856.67,
+      "end": 858.46
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's a little bit odd, isn't it?",
+      "zh": "对，有点怪，不是吗？",
+      "start": 858.48,
+      "end": 859.66
+    },
+    {
+      "speaker": "",
+      "en": "Give details of that.",
+      "zh": "详细介绍那个。",
+      "start": 860.02,
+      "end": 860.92
+    },
+    {
+      "speaker": "",
+      "en": "Give details.",
+      "zh": "详细介绍。",
+      "start": 861.16,
+      "end": 861.66
+    },
+    {
+      "speaker": "",
+      "en": "I mean, that suggests that you already have a plan, I guess.",
+      "zh": "我的意思是，那暗示你已经有计划了，我想。",
+      "start": 861.96,
+      "end": 866.73
+    },
+    {
+      "speaker": "",
+      "en": "That's what I think.",
+      "zh": "我也是这么想的。",
+      "start": 867.13,
+      "end": 868.37
+    },
+    {
+      "speaker": "",
+      "en": "Rather than just saying, I'll catch up with Chris later and I'll meet him at some point.",
+      "zh": "而不是只说，我之后会和 Chris 聚聚，某个时候见他。",
+      "start": 868.47,
+      "end": 872.25
+    },
+    {
+      "speaker": "",
+      "en": "It's suggesting that you've already sort of prearranged something with him, isn't it?",
+      "zh": "它暗示你已经和他预先安排了什么，不是吗？",
+      "start": 872.65,
+      "end": 876.78
+    },
+    {
+      "speaker": "",
+      "en": "A little bit.",
+      "zh": "有点。",
+      "start": 876.8,
+      "end": 877.28
+    },
+    {
+      "speaker": "",
+      "en": "I think it sounds like you're going to write a sentence that says something like luckily, I've already arranged or I've already agreed to meet Chris I don't know at the end of August, when we I don't know when we have a school, at the school reunion, or when we when I am visiting Sydney next, or something like that.",
+      "zh": "我觉得听起来你会写一句像“幸运的是，我已经安排了”或“我已经答应见 Chris”，我不知道，在 8 月底，当我们……我不知道当我们有学校聚会时，在学校聚会上，或者当我下次去悉尼时，之类的。",
+      "start": 877.75,
+      "end": 901.07
+    },
+    {
+      "speaker": "",
+      "en": "I don't.",
+      "zh": "我不……",
+      "start": 901.81,
+      "end": 903.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I find the wording of that one quite strange, because it I don't think you, it's not like a suggestion, isn't it?",
+      "zh": "对，我觉得那个措辞很奇怪，因为我不觉得你……它不像一个建议，不是吗？",
+      "start": 903.86,
+      "end": 911.41
+    },
+    {
+      "speaker": "",
+      "en": "Why don't chris and i meet?",
+      "zh": "为什么 Chris 和我不见面呢？",
+      "start": 911.53,
+      "end": 912.87
+    },
+    {
+      "speaker": "",
+      "en": "Blah blah, blah?",
+      "zh": "等等等等？",
+      "start": 913.73,
+      "end": 914.21
+    },
+    {
+      "speaker": "",
+      "en": "Because it would be strange to arrange to meet chris with his parents exactly yeah, so i think, like you said, i think you just need to reassure his parents that you've already got plans to see chris.",
+      "zh": "因为通过他的父母安排见 Chris 会很奇怪，完全正确，所以我觉得就像你说的，我觉得你只需要让他的父母放心，你已经有见 Chris 的计划了。",
+      "start": 914.23,
+      "end": 924.59
+    },
+    {
+      "speaker": "",
+      "en": "What about if you said something like i'll get in contact with him over the weekend and make a different arrangement, or something like that?",
+      "zh": "如果你说类似“我会在周末联系他，另作安排”之类的话怎么样？",
+      "start": 924.99,
+      "end": 931.42
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, you could do something like that.",
+      "zh": "对，你可以那样做。",
+      "start": 931.97,
+      "end": 933.73
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, you could just say You don't have a concrete plan, but you are planning to get in touch with them and arrange something different.",
+      "zh": "对，你可以只说你没有具体计划，但你打算联系他们，安排别的事。",
+      "start": 933.89,
+      "end": 941.85
+    },
+    {
+      "speaker": "",
+      "en": "I suppose.",
+      "zh": "我想是的。",
+      "start": 941.89,
+      "end": 942.29
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I think you can do that.",
+      "zh": "对，我觉得你可以那样做。",
+      "start": 942.63,
+      "end": 944.42
+    },
+    {
+      "speaker": "",
+      "en": "I guess if you do do that, just give something specific.",
+      "zh": "我想如果你那样做，就给点具体的东西。",
+      "start": 944.5,
+      "end": 947.57
+    },
+    {
+      "speaker": "",
+      "en": "So you know I'll call like you said.",
+      "zh": "所以你知道，我会打电话，像你说的。",
+      "start": 947.95,
+      "end": 950.09
+    },
+    {
+      "speaker": "",
+      "en": "Maybe I'll call Chris in the next couple of weeks to see if he would like to come out for dinner instead to celebrate his birthday.",
+      "zh": "也许我会在接下来几周给 Chris 打电话，看看他是否愿意改天出来吃晚饭庆祝生日。",
+      "start": 950.11,
+      "end": 957.97
+    },
+    {
+      "speaker": "",
+      "en": "Like actually give a plan because it said give details of a plan.",
+      "zh": "真的给出一个计划，因为题目说详细介绍一个计划。",
+      "start": 958.45,
+      "end": 962.2
+    },
+    {
+      "speaker": "",
+      "en": "I will be intrigued to see if that is the real wording, because that one there does not seem quite right to me.",
+      "zh": "我很好奇那是不是真实措辞，因为那个在我看来不太对。",
+      "start": 963.05,
+      "end": 969.68
+    },
+    {
+      "speaker": "",
+      "en": "But again.",
+      "zh": "但再说一次。",
+      "start": 969.85,
+      "end": 970.35
+    },
+    {
+      "speaker": "",
+      "en": "We are using reported questions, even from the Cambridge book, that is the danger.",
+      "zh": "我们用的是转述的题目，即使来自剑桥书，这就是危险所在。",
+      "start": 971.61,
+      "end": 976.28
+    },
+    {
+      "speaker": "",
+      "en": "In terms of the closer, then do you think in the closer we should, what should we?",
+      "zh": "至于结尾，你觉得在结尾我们应该……我们应该什么？",
+      "start": 977.18,
+      "end": 984.61
+    },
+    {
+      "speaker": "",
+      "en": "You know, the closer's purpose is to sort of like summarise why we've written.",
+      "zh": "你知道，结尾的目的是总结我们为什么写信。",
+      "start": 984.63,
+      "end": 988.23
+    },
+    {
+      "speaker": "",
+      "en": "I guess.",
+      "zh": "我想。",
+      "start": 988.58,
+      "end": 988.98
+    },
+    {
+      "speaker": "",
+      "en": "So do you think here we should summarise that?",
+      "zh": "所以你觉得这里我们应该总结那个吗？",
+      "start": 989.58,
+      "end": 992.84
+    },
+    {
+      "speaker": "",
+      "en": "That we can't go?",
+      "zh": "我们不能去？",
+      "start": 993.41,
+      "end": 994.46
+    },
+    {
+      "speaker": "",
+      "en": "Or what would be a natural way to end this?",
+      "zh": "或者自然的结尾方式是什么？",
+      "start": 994.5,
+      "end": 996.8
+    },
+    {
+      "speaker": "",
+      "en": "I think we could kind of do a couple of bullet points.",
+      "zh": "我觉得我们可以做几个要点。",
+      "start": 996.82,
+      "end": 1000.55
+    },
+    {
+      "speaker": "",
+      "en": "We could say, thanks once again for your invitation.",
+      "zh": "我们可以说，再次感谢你的邀请。",
+      "start": 1000.59,
+      "end": 1002.84
+    },
+    {
+      "speaker": "",
+      "en": "I'm really sorry I can't make it.",
+      "zh": "我真的很抱歉我不能来。",
+      "start": 1002.88,
+      "end": 1004.74
+    },
+    {
+      "speaker": "",
+      "en": "Oh, perfect.",
+      "zh": "哦，完美。",
+      "start": 1005.32,
+      "end": 1005.92
+    },
+    {
+      "speaker": "",
+      "en": "Something like that.",
+      "zh": "类似那样。",
+      "start": 1005.97,
+      "end": 1006.85
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, for me, the natural thing to to end here, to end this letter with, would be a repetition of the thanks for the invite.",
+      "zh": "对，对我来说，自然的结尾，结束这封信，会是重复感谢邀请。",
+      "start": 1007.08,
+      "end": 1014.85
+    },
+    {
+      "speaker": "",
+      "en": "Um, and i agree, if you want.",
+      "zh": "嗯，我同意，如果你想。",
+      "start": 1015.27,
+      "end": 1017.43
+    },
+    {
+      "speaker": "",
+      "en": "You know, and i'm really sorry i can't make it, that would be perfect.",
+      "zh": "你知道，“我真的很抱歉我不能来”，那会很完美。",
+      "start": 1017.62,
+      "end": 1020.34
+    },
+    {
+      "speaker": "",
+      "en": "But i would say, of the two things i think thanking for the invite for some reason the english person in me thinks that is the main thing that should go in, the closer the, The politeness, yeah.",
+      "zh": "但我会说，这两件事中，我觉得感谢邀请，出于某种原因，我内心的英国人觉得那是结尾应该放的主要东西，礼貌，对。",
+      "start": 1020.46,
+      "end": 1030.19
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, for the thanks.",
+      "zh": "对，感谢。",
+      "start": 1030.39,
+      "end": 1031.47
+    },
+    {
+      "speaker": "",
+      "en": "On a scale of one to ten, Nick, how difficult do we think this is?",
+      "zh": "Nick，一到十分，我们觉得这有多难？",
+      "start": 1033.74,
+      "end": 1037.35
+    },
+    {
+      "speaker": "",
+      "en": "On a scale of barbecue to didgeridoo, it's didgeridoo.",
+      "zh": "从烧烤到迪吉里杜管的等级，是迪吉里杜管。",
+      "start": 1037.4,
+      "end": 1041.79
+    },
+    {
+      "speaker": "",
+      "en": "No, it's quite, I would say it's around a six or a seven.",
+      "zh": "不，它挺……我会说大概六或七。",
+      "start": 1042.21,
+      "end": 1046.02
+    },
+    {
+      "speaker": "",
+      "en": "It's not the easiest, but it's...",
+      "zh": "它不是最容易的，但它……",
+      "start": 1046.08,
+      "end": 1047.7
+    },
+    {
+      "speaker": "",
+      "en": "I think it's probably not the hardest, but I think the best answers will come with lots of personal details, like we spoke about last week.",
+      "zh": "我觉得它大概不是最难的，但我觉得最好的答案会有很多个人细节，就像我们上周谈的。",
+      "start": 1048.15,
+      "end": 1057.17
+    },
+    {
+      "speaker": "",
+      "en": "I agree.",
+      "zh": "我同意。",
+      "start": 1057.32,
+      "end": 1057.82
+    },
+    {
+      "speaker": "",
+      "en": "I think some students might be thrown by, it's a strange thing to write to parents of a friend.",
+      "zh": "我觉得有些学生可能会被难住，给朋友的父母写信是件奇怪的事。",
+      "start": 1058.24,
+      "end": 1063.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1063.79,
+      "end": 1064.37
+    },
+    {
+      "speaker": "",
+      "en": "But if you really think about it, all of the bullets are relatively friendly.",
+      "zh": "但如果你真的想想，所有要点都相对友好。",
+      "start": 1064.39,
+      "end": 1069.2
+    },
+    {
+      "speaker": "",
+      "en": "And as you said, I think the key is personal details.",
+      "zh": "就像你说的，我觉得关键是个人细节。",
+      "start": 1069.7,
+      "end": 1072.59
+    },
+    {
+      "speaker": "",
+      "en": "And getting the tone right as well, actually.",
+      "zh": "还有把语气弄对，其实。",
+      "start": 1072.67,
+      "end": 1075.06
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1075.06,
+      "end": 1075.55
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1076.07,
+      "end": 1076.38
+    },
+    {
+      "speaker": "",
+      "en": "So I think you want to definitely stay in the semi-formal.",
+      "zh": "所以我觉得你肯定想保持半正式。",
+      "start": 1076.62,
+      "end": 1079.58
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1079.6,
+      "end": 1079.78
+    },
+    {
+      "speaker": "",
+      "en": "So that's our first one.",
+      "zh": "那是我们的第一道。",
+      "start": 1079.82,
+      "end": 1080.9
+    },
+    {
+      "speaker": "",
+      "en": "We think we're not a hundred percent sure.",
+      "zh": "我们觉得我们不是百分之百确定。",
+      "start": 1081.24,
+      "end": 1082.96
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look at the second one then.",
+      "zh": "我们来看看第二道吧。",
+      "start": 1083.32,
+      "end": 1084.81
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 1085.21,
+      "end": 1085.41
+    },
+    {
+      "speaker": "",
+      "en": "Number two says you have bought some clothing online and are not satisfied with your purchase.",
+      "zh": "第二道说：你在网上买了一些衣服，对购买不满意。",
+      "start": 1085.43,
+      "end": 1090.15
+    },
+    {
+      "speaker": "",
+      "en": "Write an email to the company that you bought the clothing from and in your email, give details of the purchase, describe the problem and explain why you need a replacement urgently.",
+      "zh": "给购买衣服的公司写一封电子邮件，邮件中详细介绍购买情况、描述问题，并解释为什么你急需换货。",
+      "start": 1090.17,
+      "end": 1100.37
+    },
+    {
+      "speaker": "",
+      "en": "So again, let's start with the tone.",
+      "zh": "再说一次，我们先从语气开始。",
+      "start": 1100.73,
+      "end": 1103.36
+    },
+    {
+      "speaker": "",
+      "en": "Clearly, Letter of complaint.",
+      "zh": "显然，投诉信。",
+      "start": 1105.08,
+      "end": 1106.97
+    },
+    {
+      "speaker": "",
+      "en": "It's a letter of complaint.",
+      "zh": "这是投诉信。",
+      "start": 1107.41,
+      "end": 1108.31
+    },
+    {
+      "speaker": "",
+      "en": "It's formal.",
+      "zh": "是正式的。",
+      "start": 1108.39,
+      "end": 1109.52
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 1109.54,
+      "end": 1109.78
+    },
+    {
+      "speaker": "",
+      "en": "So that should be pretty easy.",
+      "zh": "所以那应该挺容易。",
+      "start": 1111.14,
+      "end": 1113.88
+    },
+    {
+      "speaker": "",
+      "en": "You know.",
+      "zh": "你知道。",
+      "start": 1113.9,
+      "end": 1116.13
+    },
+    {
+      "speaker": "",
+      "en": "The main thing for this, I guess, is that you know we are specifically told it's clothing.",
+      "zh": "我想这道题的主要是，你知道，我们被明确告知是衣服。",
+      "start": 1116.17,
+      "end": 1120.54
+    },
+    {
+      "speaker": "",
+      "en": "So we're going to have to hope that you have some nice vocabulary for clothing, which is what we'll discuss in a moment.",
+      "zh": "所以我们得希望你有一些不错的衣服词汇，我们一会儿会讨论。",
+      "start": 1120.62,
+      "end": 1128.25
+    },
+    {
+      "speaker": "",
+      "en": "A lot about this on the surface looks like a classic complaint letter.",
+      "zh": "表面上看，这很多方面像经典投诉信。",
+      "start": 1128.79,
+      "end": 1134.28
+    },
+    {
+      "speaker": "",
+      "en": "So it should be quite easy.",
+      "zh": "所以应该挺容易。",
+      "start": 1134.48,
+      "end": 1136.98
+    },
+    {
+      "speaker": "",
+      "en": "But I do think there is something you need to be careful of.",
+      "zh": "但我确实觉得有件事你需要注意。",
+      "start": 1136.98,
+      "end": 1140.49
+    },
+    {
+      "speaker": "",
+      "en": "And this is why it's really important that you plan before you write.",
+      "zh": "这就是为什么写之前计划真的很重要。",
+      "start": 1140.53,
+      "end": 1144.92
+    },
+    {
+      "speaker": "",
+      "en": "Because if you're just a student who's just like OK boom, letter of complaint clothing and you start at the first bullet and you just start writing your letter and you address all three bullets.",
+      "zh": "因为如果你只是个学生，就像好吧，砰，投诉信、衣服，你从第一个要点开始写信，涵盖所有三个要点。",
+      "start": 1145.22,
+      "end": 1154.89
+    },
+    {
+      "speaker": "",
+      "en": "The third bullet here, I think, kind of dictates what we're going to have to put for our first two bullets.",
+      "zh": "这里第三个要点，我觉得决定了我们前两个要点必须写什么。",
+      "start": 1156.0,
+      "end": 1163.87
+    },
+    {
+      "speaker": "",
+      "en": "Because the third bullet says, explain why you need a replacement urgently.",
+      "zh": "因为第三个要点说，解释为什么你急需换货。",
+      "start": 1163.89,
+      "end": 1167.3
+    },
+    {
+      "speaker": "",
+      "en": "Why do we need to consider that bullet as we're planning the first two?",
+      "zh": "为什么我们在计划前两个要点时需要考虑那个要点？",
+      "start": 1168.42,
+      "end": 1173.66
+    },
+    {
+      "speaker": "",
+      "en": "Because it's going to suggest that what you've got is some kind of... unfixable problem.",
+      "zh": "因为它暗示你遇到的某种……无法修复的问题。",
+      "start": 1174.37,
+      "end": 1178.62
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1180.06,
+      "end": 1180.36
+    },
+    {
+      "speaker": "",
+      "en": "And it's not just like.",
+      "zh": "不只是像。",
+      "start": 1180.64,
+      "end": 1181.74
+    },
+    {
+      "speaker": "",
+      "en": "It's not something like the colour is slightly wrong maybe, but it might be like a physical sort of issue with the clothes, or So you're going to have to.",
+      "zh": "不只是颜色有点不对之类的，也许，而是衣服的物理问题，或者所以你得……",
+      "start": 1181.88,
+      "end": 1192.6
+    },
+    {
+      "speaker": "",
+      "en": "Basically, you definitely need a replacement.",
+      "zh": "基本上，你肯定需要换货。",
+      "start": 1192.72,
+      "end": 1194.75
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely, Nick.",
+      "zh": "完全正确，Nick。",
+      "start": 1195.61,
+      "end": 1196.37
+    },
+    {
+      "speaker": "",
+      "en": "And I also think...",
+      "zh": "我也觉得……",
+      "start": 1196.41,
+      "end": 1197.43
+    },
+    {
+      "speaker": "",
+      "en": "You need a replacement urgently.",
+      "zh": "你急需换货。",
+      "start": 1198.43,
+      "end": 1200.65
+    },
+    {
+      "speaker": "",
+      "en": "Well, you know, if you're going to say that you've got a problem with a white T-shirt.",
+      "zh": "嗯，你知道，如果你说你的白 T 恤有问题。",
+      "start": 1201.06,
+      "end": 1205.79
+    },
+    {
+      "speaker": "",
+      "en": "It's not going to be a problem urgently.",
+      "zh": "那不会是急需的问题。",
+      "start": 1206.05,
+      "end": 1207.24
+    },
+    {
+      "speaker": "",
+      "en": "You urgently need fixing, isn't it?",
+      "zh": "你急需修好，不是吗？",
+      "start": 1207.26,
+      "end": 1208.82
+    },
+    {
+      "speaker": "",
+      "en": "Who needs a white t-shirt tomorrow?",
+      "zh": "谁明天需要白 T 恤？",
+      "start": 1208.9,
+      "end": 1211.25
+    },
+    {
+      "speaker": "",
+      "en": "Nobody, unless they're playing at Wimbledon, right?",
+      "zh": "没人，除非他们在温布尔登打球，对吧？",
+      "start": 1211.27,
+      "end": 1214.94
+    },
+    {
+      "speaker": "",
+      "en": "So I guess you know to get everything right and to get the tone right and to get a coherent, the coherence and cohesion of this letter, i guess we want to start with what are occasions when people need an item of clothing tomorrow.",
+      "zh": "所以我想，你知道，为了把一切弄对、语气弄对、让这封信连贯——连贯性和衔接性——我想我们想先想人们明天需要一件衣服的场合。",
+      "start": 1214.96,
+      "end": 1231.38
+    },
+    {
+      "speaker": "",
+      "en": "So what's the first things that come to your head, nick?",
+      "zh": "Nick，你首先想到的是什么？",
+      "start": 1231.48,
+      "end": 1233.86
+    },
+    {
+      "speaker": "",
+      "en": "Wedding is the first thing that comes to my head for a wedding.",
+      "zh": "婚礼是我首先想到的，为婚礼。",
+      "start": 1233.86,
+      "end": 1236.31
+    },
+    {
+      "speaker": "",
+      "en": "That's what I've got.",
+      "zh": "我也是这么想的。",
+      "start": 1236.33,
+      "end": 1237.08
+    },
+    {
+      "speaker": "",
+      "en": "You're going to a wedding and you need this for the wedding.",
+      "zh": "你要去参加婚礼，你需要这个参加婚礼。",
+      "start": 1237.62,
+      "end": 1240.66
+    },
+    {
+      "speaker": "",
+      "en": "It is urgent.",
+      "zh": "很紧急。",
+      "start": 1240.83,
+      "end": 1241.95
+    },
+    {
+      "speaker": "",
+      "en": "The other thing I came up with was that maybe you're going on holiday.",
+      "zh": "我想到的另一件事是也许你要去度假。",
+      "start": 1242.07,
+      "end": 1246.0
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so you don't have time to...",
+      "zh": "对，所以你没时间……",
+      "start": 1246.02,
+      "end": 1248.35
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, you need these shorts because you're going on a cruise and the cruise leaves on Saturday.",
+      "zh": "对，你需要这些短裤，因为你要去乘游轮，游轮周六出发。",
+      "start": 1248.58,
+      "end": 1253.01
+    },
+    {
+      "speaker": "",
+      "en": "So I need them tomorrow.",
+      "zh": "所以我明天需要它们。",
+      "start": 1253.05,
+      "end": 1255.01
+    },
+    {
+      "speaker": "",
+      "en": "I mean, apart from, can you think of any other reasons why you'd need an item of clothing?",
+      "zh": "我的意思是，除此之外，你能想到其他需要一件衣服的理由吗？",
+      "start": 1255.17,
+      "end": 1259.38
+    },
+    {
+      "speaker": "",
+      "en": "Maybe, yeah.",
+      "zh": "也许，对。",
+      "start": 1259.4,
+      "end": 1260.06
+    },
+    {
+      "speaker": "",
+      "en": "An interview?",
+      "zh": "面试？",
+      "start": 1260.08,
+      "end": 1260.48
+    },
+    {
+      "speaker": "",
+      "en": "An interview would be one, a funeral maybe as well.",
+      "zh": "面试是一个，葬礼也许也是。",
+      "start": 1260.68,
+      "end": 1262.99
+    },
+    {
+      "speaker": "",
+      "en": "Oh God, a funeral, that's not good.",
+      "zh": "哦天哪，葬礼，那不好。",
+      "start": 1263.27,
+      "end": 1265.29
+    },
+    {
+      "speaker": "",
+      "en": "To have a really sort of negative tone, serious negative tone.",
+      "zh": "会有非常负面的语气，严肃的负面语气。",
+      "start": 1265.31,
+      "end": 1270.08
+    },
+    {
+      "speaker": "",
+      "en": "Absolutely.",
+      "zh": "完全正确。",
+      "start": 1270.23,
+      "end": 1271.21
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1271.69,
+      "end": 1271.93
+    },
+    {
+      "speaker": "",
+      "en": "So I think once you've thought about the reason, right?",
+      "zh": "所以我觉得一旦你想好了理由，对吧？",
+      "start": 1272.25,
+      "end": 1275.84
+    },
+    {
+      "speaker": "",
+      "en": "So you know, if it's a wedding, maybe the item of clothing if you're a woman is going to be a dress.",
+      "zh": "所以你知道，如果是婚礼，也许衣服，如果你是女性，会是连衣裙。",
+      "start": 1275.9,
+      "end": 1281.01
+    },
+    {
+      "speaker": "",
+      "en": "If it's a man, it's going to be a suit.",
+      "zh": "如果是男性，会是西装。",
+      "start": 1281.09,
+      "end": 1282.84
+    },
+    {
+      "speaker": "",
+      "en": "If you're going on holiday, it might be shorts.",
+      "zh": "如果你要去度假，可能是短裤。",
+      "start": 1283.58,
+      "end": 1285.52
+    },
+    {
+      "speaker": "",
+      "en": "A funeral, it could be something black.",
+      "zh": "葬礼，可能是黑色的东西。",
+      "start": 1286.27,
+      "end": 1287.99
+    },
+    {
+      "speaker": "",
+      "en": "I mean...",
+      "zh": "我的意思是……",
+      "start": 1288.13,
+      "end": 1288.71
+    },
+    {
+      "speaker": "",
+      "en": "That's the third bullet.",
+      "zh": "那是第三个要点。",
+      "start": 1290.01,
+      "end": 1291.15
+    },
+    {
+      "speaker": "",
+      "en": "But if you haven't looked at that third bullet and then you've given a description of I don't know like a black leather jacket,",
+      "zh": "但如果你没看第三个要点，然后你描述了，我不知道，比如黑色皮夹克，",
+      "start": 1291.17,
+      "end": 1296.8
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1297.37,
+      "end": 1298.27
+    },
+    {
+      "speaker": "",
+      "en": "Unless you're going to like a motorbike convention.",
+      "zh": "除非你要去摩托车大会之类的。",
+      "start": 1298.29,
+      "end": 1301.52
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be hard to think of a reason why you need to replace that urgently.",
+      "zh": "很难想出你为什么急需换掉它的理由。",
+      "start": 1301.53,
+      "end": 1305.11
+    },
+    {
+      "speaker": "",
+      "en": "So always consider all of the bullets and read all of the bullets before you start planning, because you've got to make sure that whatever you choose links to everything.",
+      "zh": "所以在开始计划前，总是考虑所有要点、读所有要点，因为你必须确保你选择的一切都与所有内容关联。",
+      "start": 1305.77,
+      "end": 1316.1
+    },
+    {
+      "speaker": "",
+      "en": "So once you've done that, I guess, then it is just you know.",
+      "zh": "所以一旦你做了那个，我想，然后就只是你知道。",
+      "start": 1316.45,
+      "end": 1320.94
+    },
+    {
+      "speaker": "",
+      "en": "The first bullet says give details of the purchase.",
+      "zh": "第一个要点说详细介绍购买情况。",
+      "start": 1321.36,
+      "end": 1324.01
+    },
+    {
+      "speaker": "",
+      "en": "So I guess, first of all, to give details, we're going to have to say.",
+      "zh": "所以我想，首先，要详细介绍，我们得说。",
+      "start": 1325.03,
+      "end": 1328.91
+    },
+    {
+      "speaker": "",
+      "en": "We're going to have to go into detail.",
+      "zh": "我们得详细说明。",
+      "start": 1330.34,
+      "end": 1331.96
+    },
+    {
+      "speaker": "",
+      "en": "Yes, of, in particular.",
+      "zh": "是的，特别是。",
+      "start": 1332.92,
+      "end": 1334.94
+    },
+    {
+      "speaker": "",
+      "en": "And the key word to remember here is that you bought the clothing online.",
+      "zh": "这里要记住的关键词是你在线买的衣服。",
+      "start": 1335.0,
+      "end": 1340.97
+    },
+    {
+      "speaker": "",
+      "en": "So I would say, if you give details of the purchase you might want to say you know when did you make that purchase?",
+      "zh": "所以我会说，如果你详细介绍购买情况，你可能想说，你知道，你什么时候买的？",
+      "start": 1341.87,
+      "end": 1347.0
+    },
+    {
+      "speaker": "",
+      "en": "From the net, you might want to give a name of the website.",
+      "zh": "从网上，你可能想给出网站名称。",
+      "start": 1347.86,
+      "end": 1350.45
+    },
+    {
+      "speaker": "",
+      "en": "Order number, the order number.",
+      "zh": "订单号，订单编号。",
+      "start": 1350.81,
+      "end": 1352.64
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, so something like I ordered a pink dress from your website, www.pinkdress.com, on... and then give the date it arrived.",
+      "zh": "所以对，类似我在某日从你们网站 www.pinkdress.com 订了一条粉色连衣裙，然后给出到达日期。",
+      "start": 1352.7,
+      "end": 1366.15
+    },
+    {
+      "speaker": "",
+      "en": "It arrived after three days however, and then you can start describing the problem.",
+      "zh": "然而它三天后到达，然后你可以开始描述问题。",
+      "start": 1366.81,
+      "end": 1373.84
+    },
+    {
+      "speaker": "",
+      "en": "But you know again, remember for all of this the examiner, the more details you can give, you know, relevant details you can give, the higher your score is going to be.",
+      "zh": "但你知道，再说一次，记住对所有这些，考官，你能给的细节越多，你知道，相关细节越多，你的分数越高。",
+      "start": 1373.86,
+      "end": 1383.66
+    },
+    {
+      "speaker": "",
+      "en": "So you know if we go back to a black jacket.",
+      "zh": "所以你知道，如果我们回到黑色夹克。",
+      "start": 1383.75,
+      "end": 1386.37
+    },
+    {
+      "speaker": "",
+      "en": "If you just said I bought a black jacket from your website, that's fine.",
+      "zh": "如果你只说我从你们网站买了一件黑色夹克，那没问题。",
+      "start": 1386.55,
+      "end": 1390.16
+    },
+    {
+      "speaker": "",
+      "en": "But black jackets, not really.",
+      "zh": "但黑色夹克，不太……",
+      "start": 1390.3,
+      "end": 1391.86
+    },
+    {
+      "speaker": "",
+      "en": "Could go into more detail there, couldn't you?",
+      "zh": "你可以更详细，对吧？",
+      "start": 1392.8,
+      "end": 1394.41
+    },
+    {
+      "speaker": "",
+      "en": "You could.",
+      "zh": "你可以。",
+      "start": 1394.55,
+      "end": 1394.87
+    },
+    {
+      "speaker": "",
+      "en": "So you could say a black leather jacket, or even, like you know, a black suit jacket.",
+      "zh": "所以你可以说黑色皮夹克，或者甚至，你知道，黑色西装外套。",
+      "start": 1394.97,
+      "end": 1400.34
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, a black leather, double-breasted jacket or something you know.",
+      "zh": "对，黑色皮质双排扣夹克之类的，你知道。",
+      "start": 1400.74,
+      "end": 1404.59
+    },
+    {
+      "speaker": "",
+      "en": "Just if you've got clothing vocabulary, use it, use it.",
+      "zh": "如果你有衣服词汇，就用它，用它。",
+      "start": 1405.83,
+      "end": 1409.91
+    },
+    {
+      "speaker": "",
+      "en": "You know.",
+      "zh": "你知道。",
+      "start": 1410.48,
+      "end": 1410.82
+    },
+    {
+      "speaker": "",
+      "en": "You could talk about the mid-length.",
+      "zh": "你可以谈中长款。",
+      "start": 1410.9,
+      "end": 1413.08
+    },
+    {
+      "speaker": "",
+      "en": "It's got a hood, whatever it is.",
+      "zh": "它有兜帽，不管是什么。",
+      "start": 1413.58,
+      "end": 1415.34
+    },
+    {
+      "speaker": "",
+      "en": "Just give details, the type of pattern that it's got.",
+      "zh": "就给出细节，它有什么图案。",
+      "start": 1416.37,
+      "end": 1419.75
+    },
+    {
+      "speaker": "",
+      "en": "Um, It's the same with the problem, isn't it?",
+      "zh": "嗯，问题也一样，不是吗？",
+      "start": 1420.77,
+      "end": 1423.39
+    },
+    {
+      "speaker": "",
+      "en": "I mean, as you said, Nick, the problem needs to be a reason to actually get a replacement.",
+      "zh": "我的意思是，就像你说的，Nick，问题需要是真正换货的理由。",
+      "start": 1423.41,
+      "end": 1427.52
+    },
+    {
+      "speaker": "",
+      "en": "So what could good problems with clothing be in terms of vocabulary?",
+      "zh": "所以就词汇而言，衣服的好问题可能是什么？",
+      "start": 1428.32,
+      "end": 1433.95
+    },
+    {
+      "speaker": "",
+      "en": "So you could describe various issues like maybe the cuffs are too big.",
+      "zh": "你可以描述各种问题，比如袖口太大了。",
+      "start": 1435.17,
+      "end": 1438.8
+    },
+    {
+      "speaker": "",
+      "en": "Maybe there is a button missing or something like that.",
+      "zh": "也许少了一颗纽扣之类的。",
+      "start": 1439.55,
+      "end": 1442.5
+    },
+    {
+      "speaker": "",
+      "en": "Or maybe they've sent the wrong size.",
+      "zh": "或者也许他们发错了尺码。",
+      "start": 1442.78,
+      "end": 1445.87
+    },
+    {
+      "speaker": "",
+      "en": "Oh, that's good.",
+      "zh": "哦，那很好。",
+      "start": 1446.53,
+      "end": 1447.17
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, they've sent the wrong size would be good.",
+      "zh": "对，他们发错尺码会很好。",
+      "start": 1447.57,
+      "end": 1449.29
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, again, right.",
+      "zh": "对，再说一次，对。",
+      "start": 1449.71,
+      "end": 1450.58
+    },
+    {
+      "speaker": "",
+      "en": "So Nick just said like the cuffs.",
+      "zh": "所以 Nick 刚说了袖口。",
+      "start": 1450.62,
+      "end": 1452.08
+    },
+    {
+      "speaker": "",
+      "en": "I mean, cuff, topic specific vocabulary.",
+      "zh": "我的意思是，cuff，话题专用词汇。",
+      "start": 1452.44,
+      "end": 1455.12
+    },
+    {
+      "speaker": "",
+      "en": "If you don't know, that's where you've got at the end of the arm or the sleeve, that bit of material that goes the other way.",
+      "zh": "如果你不知道，那就是手臂末端或袖子末端，那块反方向的布料。",
+      "start": 1455.57,
+      "end": 1461.88
+    },
+    {
+      "speaker": "",
+      "en": "That's a cuff right.",
+      "zh": "那就是 cuff，对吧。",
+      "start": 1461.92,
+      "end": 1463.24
+    },
+    {
+      "speaker": "",
+      "en": "Um, you know, you could say something like i said.",
+      "zh": "嗯，你知道，你可以说类似我说的。",
+      "start": 1463.9,
+      "end": 1466.26
+    },
+    {
+      "speaker": "",
+      "en": "You could say there is a small hole.",
+      "zh": "你可以说有个小洞。",
+      "start": 1466.28,
+      "end": 1468.14
+    },
+    {
+      "speaker": "",
+      "en": "But you could also say something like you know the lining is coming undone at the seams.",
+      "zh": "但你也可以说，你知道，内衬在接缝处散开了。",
+      "start": 1468.82,
+      "end": 1473.15
+    },
+    {
+      "speaker": "",
+      "en": "I mean lining undone seams boom boom, boom.",
+      "zh": "我的意思是内衬、散开、接缝，砰砰砰。",
+      "start": 1473.49,
+      "end": 1476.83
+    },
+    {
+      "speaker": "",
+      "en": "Three very topic, specific phrases yes, Do your best.",
+      "zh": "三个非常话题专用的短语，是的，尽力而为。",
+      "start": 1477.03,
+      "end": 1481.78
+    },
+    {
+      "speaker": "",
+      "en": "Just scan your brain.",
+      "zh": "扫描你的大脑。",
+      "start": 1481.84,
+      "end": 1482.98
+    },
+    {
+      "speaker": "",
+      "en": "Like, what vocabulary do I know about problems with clothes?",
+      "zh": "比如，我知道哪些关于衣服问题的词汇？",
+      "start": 1483.02,
+      "end": 1486.41
+    },
+    {
+      "speaker": "",
+      "en": "And choose the one which is the most specific.",
+      "zh": "选择最具体的一个。",
+      "start": 1486.43,
+      "end": 1489.46
+    },
+    {
+      "speaker": "",
+      "en": "And I do just think for those first two, details of the purchase, describe the problem.",
+      "zh": "我确实觉得对前两个，购买细节、描述问题。",
+      "start": 1489.56,
+      "end": 1494.45
+    },
+    {
+      "speaker": "",
+      "en": "You're just trying to write naturally...",
+      "zh": "你只是试图自然地写……",
+      "start": 1494.79,
+      "end": 1497.99
+    },
+    {
+      "speaker": "",
+      "en": "Or show the examiner naturally any good topic-specific vocabulary you've got for clothing.",
+      "zh": "或者自然地向考官展示你掌握的任何好的衣服话题专用词汇。",
+      "start": 1499.07,
+      "end": 1504.68
+    },
+    {
+      "speaker": "",
+      "en": "And then for the last bullet, which I think is maybe the one which has got the most scope for expansion, is explaining why do you need this replacement.",
+      "zh": "然后最后一个要点，我觉得可能是扩展空间最大的，是解释为什么你需要换货。",
+      "start": 1505.35,
+      "end": 1516.49
+    },
+    {
+      "speaker": "",
+      "en": "Are you going to a wedding?",
+      "zh": "你要去参加婚礼吗？",
+      "start": 1516.51,
+      "end": 1517.35
+    },
+    {
+      "speaker": "",
+      "en": "Going on a cruise?",
+      "zh": "去乘游轮？",
+      "start": 1517.43,
+      "end": 1518.17
+    },
+    {
+      "speaker": "",
+      "en": "When are you leaving?",
+      "zh": "你什么时候出发？",
+      "start": 1518.23,
+      "end": 1519.36
+    },
+    {
+      "speaker": "",
+      "en": "You can't get this anywhere else.",
+      "zh": "你在其他地方买不到这个。",
+      "start": 1519.37,
+      "end": 1521.88
+    },
+    {
+      "speaker": "",
+      "en": "Go into detail for why you need a replacement.",
+      "zh": "详细说明为什么你需要换货。",
+      "start": 1523.24,
+      "end": 1527.09
+    },
+    {
+      "speaker": "",
+      "en": "I'm going on holiday this weekend.",
+      "zh": "我这个周末要去度假。",
+      "start": 1528.19,
+      "end": 1531.41
+    },
+    {
+      "speaker": "",
+      "en": "The cruise leaves on Saturday at 10 a.m.",
+      "zh": "游轮周六上午 10 点出发。",
+      "start": 1531.47,
+      "end": 1534.94
+    },
+    {
+      "speaker": "",
+      "en": "I would therefore need a replacement by Friday at the very latest.",
+      "zh": "因此我最迟周五需要换货。",
+      "start": 1535.42,
+      "end": 1538.75
+    },
+    {
+      "speaker": "",
+      "en": "What about asking questions in this final paragraph?",
+      "zh": "在最后一段提问怎么样？",
+      "start": 1539.17,
+      "end": 1541.37
+    },
+    {
+      "speaker": "",
+      "en": "Like would it be possible to arrange to collect a smaller jacket from your warehouse on Mulberry Lane or something like that?",
+      "zh": "比如，是否可以安排从你们在 Mulberry Lane 的仓库取一件小一号的夹克之类的？",
+      "start": 1541.39,
+      "end": 1551.66
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "当然。",
+      "start": 1551.81,
+      "end": 1552.41
+    },
+    {
+      "speaker": "",
+      "en": "I mean, you could definitely explain why you need it urgently and then offer a way of getting that.",
+      "zh": "我的意思是，你肯定可以解释为什么你急需它，然后提供获取方式。",
+      "start": 1552.51,
+      "end": 1557.48
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, that's great.",
+      "zh": "对，那很好。",
+      "start": 1557.52,
+      "end": 1559.26
+    },
+    {
+      "speaker": "",
+      "en": "Like I mean, it would be great if you could send me one, but I'm also happy to go and collect one from your local shop.",
+      "zh": "比如我的意思是，如果你们能寄一件给我就太好了，但我也乐意去你们当地商店取一件。",
+      "start": 1559.3,
+      "end": 1565.01
+    },
+    {
+      "speaker": "",
+      "en": "Remember, letters of complaint don't need to be the most terrible thing in the world.",
+      "zh": "记住，投诉信不需要是世界上最糟糕的东西。",
+      "start": 1565.05,
+      "end": 1569.01
+    },
+    {
+      "speaker": "",
+      "en": "No, you don't want to be like, I cannot believe this.",
+      "zh": "不，你不想说，我不敢相信。",
+      "start": 1569.01,
+      "end": 1573.15
+    },
+    {
+      "speaker": "",
+      "en": "Like, no, you want the replacement.",
+      "zh": "比如，不，你想要换货。",
+      "start": 1573.23,
+      "end": 1576.19
+    },
+    {
+      "speaker": "",
+      "en": "Help them give you the replacement.",
+      "zh": "帮助他们给你换货。",
+      "start": 1576.67,
+      "end": 1578.6
+    },
+    {
+      "speaker": "",
+      "en": "As you said Nick, I think it would be very natural to say, if possible, I could come and collect it in person from a store.",
+      "zh": "就像你说的 Nick，我觉得说“如果可以，我可以亲自去商店取”会很自然。",
+      "start": 1578.7,
+      "end": 1585.99
+    },
+    {
+      "speaker": "",
+      "en": "If there is a store.",
+      "zh": "如果有商店的话。",
+      "start": 1586.43,
+      "end": 1587.39
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1587.96,
+      "end": 1588.28
+    },
+    {
+      "speaker": "",
+      "en": "Just make sure you explain why.",
+      "zh": "只要确保你解释为什么。",
+      "start": 1588.66,
+      "end": 1590.93
+    },
+    {
+      "speaker": "",
+      "en": "Before you do that.",
+      "zh": "在你做那之前。",
+      "start": 1590.93,
+      "end": 1592.18
+    },
+    {
+      "speaker": "",
+      "en": "But that would make your letter like adding those personal comments last week.",
+      "zh": "但那会让你的信像上周加那些个人评论一样。",
+      "start": 1592.92,
+      "end": 1597.51
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1598.15,
+      "end": 1598.25
+    },
+    {
+      "speaker": "",
+      "en": "Having a suggestion of how you can help them solve your problem would make your letter sound very natural.",
+      "zh": "提出你如何帮助他们解决问题的建议，会让你的信听起来非常自然。",
+      "start": 1598.27,
+      "end": 1604.0
+    },
+    {
+      "speaker": "",
+      "en": "Brilliant.",
+      "zh": "太棒了。",
+      "start": 1604.92,
+      "end": 1605.48
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1605.5,
+      "end": 1605.7
+    },
+    {
+      "speaker": "",
+      "en": "So for that one, where would we put that on a scale of one to ten for difficulty?",
+      "zh": "所以对那道，我们在难度一到十上放哪里？",
+      "start": 1606.38,
+      "end": 1611.61
+    },
+    {
+      "speaker": "",
+      "en": "It's not difficult.",
+      "zh": "它不难。",
+      "start": 1611.63,
+      "end": 1612.92
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 1612.92,
+      "end": 1613.47
+    },
+    {
+      "speaker": "",
+      "en": "But it's very difficult potentially to get a high score.",
+      "zh": "但可能很难得高分。",
+      "start": 1613.49,
+      "end": 1616.24
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1617.12,
+      "end": 1617.36
+    },
+    {
+      "speaker": "",
+      "en": "I think if you're missing that topic specific clothing vocabulary, I think you could struggle.",
+      "zh": "我觉得如果你缺少话题专用的衣服词汇，我觉得你可能会吃力。",
+      "start": 1617.6,
+      "end": 1623.07
+    },
+    {
+      "speaker": "",
+      "en": "I think it's easy to address these three points and probably write a fairly good letter.",
+      "zh": "我觉得涵盖这三点、写一封相当不错的信很容易。",
+      "start": 1623.39,
+      "end": 1627.98
+    },
+    {
+      "speaker": "",
+      "en": "But it is going that extra mile demands higher vocabulary.",
+      "zh": "但更进一步需要更高的词汇。",
+      "start": 1628.06,
+      "end": 1631.93
+    },
+    {
+      "speaker": "",
+      "en": "And also, as Nick said, the way you could go wrong there and I think you're completely right is going too angry, too over the top.",
+      "zh": "还有，就像 Nick 说的，你可能出错的方式，我觉得你完全正确，是太愤怒、太过头。",
+      "start": 1632.45,
+      "end": 1639.73
+    },
+    {
+      "speaker": "",
+      "en": "Letters of complaint don't have to be aggressive.",
+      "zh": "投诉信不必咄咄逼人。",
+      "start": 1641.22,
+      "end": 1643.18
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1643.72,
+      "end": 1643.9
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "当然。",
+      "start": 1643.92,
+      "end": 1644.91
+    },
+    {
+      "speaker": "",
+      "en": "OK, great.",
+      "zh": "好的，很好。",
+      "start": 1645.31,
+      "end": 1645.95
+    },
+    {
+      "speaker": "",
+      "en": "So, Nick, why don't you read this third one?",
+      "zh": "Nick，你为什么不读第三道？",
+      "start": 1645.97,
+      "end": 1647.61
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 1647.67,
+      "end": 1647.87
+    },
+    {
+      "speaker": "",
+      "en": "Number three, then.",
+      "zh": "第三道。",
+      "start": 1647.89,
+      "end": 1648.6
+    },
+    {
+      "speaker": "",
+      "en": "We have got your English speaking friend who lives in your town has asked for your advice about learning a new sport.",
+      "zh": "我们有：你住在你镇上的说英语的朋友向你咨询学习一项新运动的建议。",
+      "start": 1648.76,
+      "end": 1655.79
+    },
+    {
+      "speaker": "",
+      "en": "Write an email to your friend and in your email recommend a new sport that would be suitable for your friend to learn.",
+      "zh": "给你的朋友写一封电子邮件，邮件中推荐一项适合你朋友学习的新运动。",
+      "start": 1656.59,
+      "end": 1662.86
+    },
+    {
+      "speaker": "",
+      "en": "Explain how your friend could learn this sport. and suggest that you both learn this sport together.",
+      "zh": "解释你的朋友如何学习这项运动，并建议你们一起学习这项运动。",
+      "start": 1663.46,
+      "end": 1670.11
+    },
+    {
+      "speaker": "",
+      "en": "Brilliant.",
+      "zh": "太棒了。",
+      "start": 1670.65,
+      "end": 1671.09
+    },
+    {
+      "speaker": "",
+      "en": "So, first of all, then, tone, Nick.",
+      "zh": "所以首先，语气，Nick。",
+      "start": 1671.25,
+      "end": 1673.78
+    },
+    {
+      "speaker": "",
+      "en": "Obviously, this one is... A nice informal letter to a friend.",
+      "zh": "显然，这是一封……给朋友的友好非正式信。",
+      "start": 1673.8,
+      "end": 1677.17
+    },
+    {
+      "speaker": "",
+      "en": "An informal letter to a friend.",
+      "zh": "给朋友的非正式信。",
+      "start": 1677.37,
+      "end": 1678.78
+    },
+    {
+      "speaker": "",
+      "en": "And this sounds more like a genuine prompt because it says your English speaking friends, not your Welsh friend David.",
+      "zh": "这听起来更像真题，因为它说你说英语的朋友，而不是你的威尔士朋友 David。",
+      "start": 1678.8,
+      "end": 1686.85
+    },
+    {
+      "speaker": "",
+      "en": "Very honest.",
+      "zh": "非常诚实。",
+      "start": 1688.77,
+      "end": 1689.01
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1690.02,
+      "end": 1691.26
+    },
+    {
+      "speaker": "",
+      "en": "So.",
+      "zh": "所以。",
+      "start": 1691.34,
+      "end": 1691.61
+    },
+    {
+      "speaker": "",
+      "en": "I guess, a bit similar though to the first informal letter or the first letter sorry where you were writing to your friend's parents.",
+      "zh": "我想，有点像第一封非正式信，或者第一封信，抱歉，你给朋友父母写的那封。",
+      "start": 1691.61,
+      "end": 1699.11
+    },
+    {
+      "speaker": "",
+      "en": "I guess in this one, in the opener, again, your friend has asked you for advice.",
+      "zh": "我想在这封信的开头，再说一次，你的朋友向你寻求建议。",
+      "start": 1700.13,
+      "end": 1705.59
+    },
+    {
+      "speaker": "",
+      "en": "So I guess in the opener, it's going to be important that we acknowledge that.",
+      "zh": "所以我想在开头，提及这一点很重要。",
+      "start": 1705.61,
+      "end": 1711.08
+    },
+    {
+      "speaker": "",
+      "en": "That we've received a letter from them essentially asking for advice.",
+      "zh": "我们 收到他们寻求建议的信。",
+      "start": 1711.43,
+      "end": 1714.77
+    },
+    {
+      "speaker": "",
+      "en": "I would usually do this in the second sentence or the third sentence of the opener though.",
+      "zh": "不过我通常会在开头的第二句或第三句做这个。",
+      "start": 1715.69,
+      "end": 1721.01
+    },
+    {
+      "speaker": "",
+      "en": "So, like as the final sentence where you make your purpose clear, you can just say something like you know anyway, I'd love to give you advice about taking up a new sport, or something like that.",
+      "zh": "所以，比如作为你明确目的的最后一句，你可以说类似，你知道，反正，我很乐意给你关于开始一项新运动的建议，之类的。",
+      "start": 1721.03,
+      "end": 1732.58
+    },
+    {
+      "speaker": "",
+      "en": "After some chit chat, as long as the chit chat is good.",
+      "zh": "在一些闲聊之后，只要闲聊写得好。",
+      "start": 1732.58,
+      "end": 1737.95
+    },
+    {
+      "speaker": "",
+      "en": "But we know that the key to writing a good letter here, if you've listened to our episode last week.",
+      "zh": "但我们知道，如果你听了我们上周那期，写好这封信的关键。",
+      "start": 1739.15,
+      "end": 1744.13
+    },
+    {
+      "speaker": "",
+      "en": "It is going to be adding those personal comments.",
+      "zh": "将是加入那些个人评论。",
+      "start": 1744.86,
+      "end": 1747.36
+    },
+    {
+      "speaker": "",
+      "en": "And I think we've got a lot of scope here to add personal comments, haven't we?",
+      "zh": "我觉得我们这里有很多空间加入个人评论，不是吗？",
+      "start": 1747.8,
+      "end": 1751.59
+    },
+    {
+      "speaker": "",
+      "en": "So in that first one, recommend a new sport that would be suitable for your friend to learn.",
+      "zh": "所以在第一个要点，推荐一项适合你朋友学习的新运动。",
+      "start": 1752.05,
+      "end": 1757.4
+    },
+    {
+      "speaker": "",
+      "en": "How could we use some of the techniques that we looked at last week?",
+      "zh": "我们如何使用上周看的一些技巧？",
+      "start": 1757.44,
+      "end": 1761.93
+    },
+    {
+      "speaker": "",
+      "en": "We talked about the history of our relationship.",
+      "zh": "我们谈到了我们关系的历史。",
+      "start": 1762.35,
+      "end": 1763.89
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1764.95,
+      "end": 1765.19
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 1765.48,
+      "end": 1766.34
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, I might say something like, I know that you love swimming.",
+      "zh": "所以，你知道，我可能会说类似，我知道你爱游泳。",
+      "start": 1766.72,
+      "end": 1771.38
+    },
+    {
+      "speaker": "",
+      "en": "So why not think about taking up diving or something?",
+      "zh": "所以为什么不考虑开始潜水之类的？",
+      "start": 1771.53,
+      "end": 1774.49
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1774.73,
+      "end": 1775.01
+    },
+    {
+      "speaker": "",
+      "en": "Or I know that you like watching football.",
+      "zh": "或者我知道你喜欢看足球。",
+      "start": 1775.73,
+      "end": 1778.55
+    },
+    {
+      "speaker": "",
+      "en": "So how about actually playing it?",
+      "zh": "所以为什么不真的去踢呢？",
+      "start": 1778.75,
+      "end": 1780.42
+    },
+    {
+      "speaker": "",
+      "en": "Can you think of any other ways that you could sort of add personal comments apart from that?",
+      "zh": "你能想到其他加入个人评论的方式吗？",
+      "start": 1782.38,
+      "end": 1786.24
+    },
+    {
+      "speaker": "",
+      "en": "I know that one.",
+      "zh": "我知道那个。",
+      "start": 1786.26,
+      "end": 1787.48
+    },
+    {
+      "speaker": "",
+      "en": "Maybe you could talk about something like, I remember that you used to play tennis at university.",
+      "zh": "也许你可以谈类似，我记得你大学时打网球。",
+      "start": 1787.67,
+      "end": 1793.92
+    },
+    {
+      "speaker": "",
+      "en": "Or if I remember right.",
+      "zh": "或者如果我记对的话。",
+      "start": 1794.84,
+      "end": 1797.2
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1797.81,
+      "end": 1798.15
+    },
+    {
+      "speaker": "",
+      "en": "Make it a conditional sentence.",
+      "zh": "把它变成条件句。",
+      "start": 1798.17,
+      "end": 1799.27
+    },
+    {
+      "speaker": "",
+      "en": "So why not take up squash or badminton?",
+      "zh": "所以为什么不开始打壁球或羽毛球？",
+      "start": 1799.69,
+      "end": 1802.45
+    },
+    {
+      "speaker": "",
+      "en": "Yes, like another racket sport.",
+      "zh": "是的，比如另一项球拍运动。",
+      "start": 1803.02,
+      "end": 1804.34
+    },
+    {
+      "speaker": "",
+      "en": "Another racket sport.",
+      "zh": "另一项球拍运动。",
+      "start": 1804.36,
+      "end": 1805.56
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, good.",
+      "zh": "对，好。",
+      "start": 1805.58,
+      "end": 1806.56
+    },
+    {
+      "speaker": "",
+      "en": "But again, I think...",
+      "zh": "但再说一次，我觉得……",
+      "start": 1806.58,
+      "end": 1808.11
+    },
+    {
+      "speaker": "",
+      "en": "To make this sound genuine.",
+      "zh": "为了让这听起来真实。",
+      "start": 1808.85,
+      "end": 1810.37
+    },
+    {
+      "speaker": "",
+      "en": "You can't just start by saying I think you would like horse riding, if you don't give a reason why you think they would like horse riding.",
+      "zh": "你不能只说我觉得你会喜欢骑马，如果你不给出你认为他们会喜欢骑马的理由。",
+      "start": 1810.41,
+      "end": 1818.56
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1818.64,
+      "end": 1818.82
+    },
+    {
+      "speaker": "",
+      "en": "You know, if you add just something like, I know that you love being outdoors.",
+      "zh": "你知道，如果你加一句类似，我知道你喜欢户外。",
+      "start": 1818.84,
+      "end": 1822.5
+    },
+    {
+      "speaker": "",
+      "en": "So have you thought about horse riding now that actually feels natural?",
+      "zh": "所以你考虑过骑马吗？现在那真的感觉自然了。",
+      "start": 1823.22,
+      "end": 1826.63
+    },
+    {
+      "speaker": "",
+      "en": "Otherwise, it just sounds really strange.",
+      "zh": "否则听起来真的很奇怪。",
+      "start": 1826.73,
+      "end": 1829.47
+    },
+    {
+      "speaker": "",
+      "en": "In terms of explaining how your friend could learn this sport.",
+      "zh": "至于解释你的朋友如何学习这项运动。",
+      "start": 1829.75,
+      "end": 1833.62
+    },
+    {
+      "speaker": "",
+      "en": "I guess there's a limited number of answers.",
+      "zh": "我想答案数量有限。",
+      "start": 1834.51,
+      "end": 1836.79
+    },
+    {
+      "speaker": "",
+      "en": "How can somebody learn any sport?",
+      "zh": "一个人如何学习任何运动？",
+      "start": 1837.45,
+      "end": 1839.72
+    },
+    {
+      "speaker": "",
+      "en": "I guess you have to go to a club or something, don't you?",
+      "zh": "我想你得去俱乐部之类的，不是吗？",
+      "start": 1839.74,
+      "end": 1843.13
+    },
+    {
+      "speaker": "",
+      "en": "Or a trainer or something like that.",
+      "zh": "或者教练之类的。",
+      "start": 1843.15,
+      "end": 1844.56
+    },
+    {
+      "speaker": "",
+      "en": "That's what I would think.",
+      "zh": "我也是这么想的。",
+      "start": 1844.77,
+      "end": 1845.85
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 1846.1,
+      "end": 1846.41
+    },
+    {
+      "speaker": "",
+      "en": "So again, be specific.",
+      "zh": "所以再说一次，要具体。",
+      "start": 1846.47,
+      "end": 1848.94
+    },
+    {
+      "speaker": "",
+      "en": "So this is where specific details are going to help us.",
+      "zh": "所以这就是具体细节会帮助我们的地方。",
+      "start": 1849.06,
+      "end": 1850.88
+    },
+    {
+      "speaker": "",
+      "en": "The club on Meadow Lane.",
+      "zh": "Meadow Lane 上的俱乐部。",
+      "start": 1851.3,
+      "end": 1853.07
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1853.83,
+      "end": 1854.19
+    },
+    {
+      "speaker": "",
+      "en": "I know that there's a great club here.",
+      "zh": "我知道这里有个很棒的俱乐部。",
+      "start": 1854.81,
+      "end": 1856.35
+    },
+    {
+      "speaker": "",
+      "en": "I've heard good things about them.",
+      "zh": "我听说他们很好。",
+      "start": 1856.41,
+      "end": 1857.62
+    },
+    {
+      "speaker": "",
+      "en": "Or my friend's daughter learned to ride a horse here.",
+      "zh": "或者我朋友的女儿在这里学骑马。",
+      "start": 1857.64,
+      "end": 1861.32
+    },
+    {
+      "speaker": "",
+      "en": "Blah, blah, blah.",
+      "zh": "等等等等。",
+      "start": 1861.8,
+      "end": 1863.81
+    },
+    {
+      "speaker": "",
+      "en": "I think yeah, it's about being specific for that one, because there's a limited number of ways that you could learn the sport now.",
+      "zh": "我觉得对，就是要具体，因为学习运动的方式数量有限。",
+      "start": 1864.39,
+      "end": 1871.11
+    },
+    {
+      "speaker": "",
+      "en": "Just like the previous question, I actually think this third bullet suggests that you both learn this sport together again might dictate what you write for the first two bullets.",
+      "zh": "就像上一道题，我其实觉得第三个要点——建议你们一起学习这项运动——可能再次决定你前两个要点写什么。",
+      "start": 1871.39,
+      "end": 1882.53
+    },
+    {
+      "speaker": "",
+      "en": "Yes, Because it could.",
+      "zh": "是的，因为它可能。",
+      "start": 1882.95,
+      "end": 1884.56
+    },
+    {
+      "speaker": "",
+      "en": "If you don't read that or think about that third bullet at the beginning, you may make the mistake of pretending that you're an expert in judo in the first bullet and say you know, I mean, why don't you come and do judo with me?",
+      "zh": "如果你一开始没读或没想第三个要点，你可能会犯错，在第一个要点假装你是柔道专家，说你知道，我的意思是，为什么不和我一起练柔道？",
+      "start": 1884.58,
+      "end": 1900.29
+    },
+    {
+      "speaker": "",
+      "en": "You know, I've been doing it for years and I think you'd love it too.",
+      "zh": "你知道，我练了很多年，我觉得你也会喜欢。",
+      "start": 1900.33,
+      "end": 1903.23
+    },
+    {
+      "speaker": "",
+      "en": "Well, then you'd be in trouble in the third bullet because it says you've got to suggest that you both learn this sport together and if you already know this sport, you're not learning this sport, You're not learning the sports.",
+      "zh": "嗯，那你在第三个要点就会有麻烦，因为它说你得建议你们一起学习这项运动，如果你已经会这项运动，你就不是在学习这项运动，你不是在学习运动。",
+      "start": 1904.28,
+      "end": 1913.82
+    },
+    {
+      "speaker": "",
+      "en": "You've got to make sure that you recommend a sport that you also haven't played.",
+      "zh": "你必须确保你推荐一项你也没玩过的运动。",
+      "start": 1913.84,
+      "end": 1917.04
+    },
+    {
+      "speaker": "",
+      "en": "And then, yeah, I mean, I think suggest that you learn it together.",
+      "zh": "然后，对，我的意思是，我觉得建议你们一起学习。",
+      "start": 1918.38,
+      "end": 1923.31
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I think a sentence like, you know, in fact, I've always wanted to... rock climb as well.",
+      "zh": "我的意思是，我觉得一句像，你知道，事实上，我一直想……也攀岩。",
+      "start": 1923.45,
+      "end": 1930.12
+    },
+    {
+      "speaker": "",
+      "en": "Why don't we join together?",
+      "zh": "为什么我们不一起加入？",
+      "start": 1930.18,
+      "end": 1931.8
+    },
+    {
+      "speaker": "",
+      "en": "I don't know what it's going to be.",
+      "zh": "我不知道会是什么。",
+      "start": 1931.82,
+      "end": 1933.55
+    },
+    {
+      "speaker": "",
+      "en": "But yeah, again, this is why you have to plan.",
+      "zh": "但对，再说一次，这就是为什么你必须计划。",
+      "start": 1934.97,
+      "end": 1938.04
+    },
+    {
+      "speaker": "",
+      "en": "Make sure...",
+      "zh": "确保……",
+      "start": 1938.1,
+      "end": 1939.21
+    },
+    {
+      "speaker": "",
+      "en": "All of the information in your letter is cohesive by, you know, don't contradict yourself.",
+      "zh": "你信中的所有信息都连贯，你知道，不要自相矛盾。",
+      "start": 1939.31,
+      "end": 1943.97
+    },
+    {
+      "speaker": "",
+      "en": "You can't be an expert when you recommend and a novice... When you're starting to do it.",
+      "zh": "你不能在推荐时是专家，在开始做时是新手。",
+      "start": 1943.99,
+      "end": 1948.92
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1948.94,
+      "end": 1949.2
+    },
+    {
+      "speaker": "",
+      "en": "I think, though, I mean, again, scale of 1 to 10, a 4 maybe?",
+      "zh": "我觉得，不过，我的意思是，再说一次，一到十，大概 4？",
+      "start": 1949.64,
+      "end": 1954.37
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's not too difficult.",
+      "zh": "对，它不太难。",
+      "start": 1954.43,
+      "end": 1955.43
+    },
+    {
+      "speaker": "",
+      "en": "But again, I think, yeah, as we said, if you really think about the details...",
+      "zh": "但再说一次，我觉得，对，就像我们说的，如果你真的思考细节……",
+      "start": 1955.45,
+      "end": 1958.93
+    },
+    {
+      "speaker": "",
+      "en": "If someone doesn't think about the details, they're not going to have a good time with this letter.",
+      "zh": "如果有人不思考细节，他们写这封信不会顺利。",
+      "start": 1959.76,
+      "end": 1964.37
+    },
+    {
+      "speaker": "",
+      "en": "And well, like always, you can end up with a letter that addresses the bullets but doesn't actually feel like a letter to a friend.",
+      "zh": "而且，和往常一样，你最终可能写出一封涵盖要点但实际上不像给朋友的信。",
+      "start": 1965.01,
+      "end": 1972.2
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 1972.22,
+      "end": 1972.46
+    },
+    {
+      "speaker": "",
+      "en": "So you know you could say you could be quite mean and say I know that you're not very sporty and you really hate all aerobic activities.",
+      "zh": "所以你知道，你可以说，你可以挺刻薄，说我知道你不太爱运动，你真的讨厌所有有氧活动。",
+      "start": 1973.14,
+      "end": 1980.85
+    },
+    {
+      "speaker": "",
+      "en": "So why not?",
+      "zh": "所以为什么不？",
+      "start": 1980.93,
+      "end": 1981.6
+    },
+    {
+      "speaker": "",
+      "en": "Why not take up dance?",
+      "zh": "为什么不开始跳舞？",
+      "start": 1981.63,
+      "end": 1983.54
+    },
+    {
+      "speaker": "",
+      "en": "I know that you like drinking alcohol, so why not play darts?",
+      "zh": "我知道你喜欢喝酒，所以为什么不玩飞镖呢？",
+      "start": 1986.08,
+      "end": 1989.63
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1989.65,
+      "end": 1990.17
+    },
+    {
+      "speaker": "",
+      "en": "I mean, you can have a bit of fun with this letter, but add those personal comments.",
+      "zh": "我的意思是，你可以让这封信有点趣味，但要加入那些个人评论。",
+      "start": 1990.19,
+      "end": 1994.14
+    },
+    {
+      "speaker": "",
+      "en": "Be specific and just make sure that you're not talking from a point of expertise for the first couple of bullets.",
+      "zh": "要具体，确保你在前几个要点不是以专家立场说话。",
+      "start": 1994.34,
+      "end": 2002.14
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2002.52,
+      "end": 2002.61
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, I think that's probably the easiest of all of them, actually.",
+      "zh": "对，我觉得那大概是所有题目中最容易的，其实。",
+      "start": 2002.61,
+      "end": 2005.39
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2005.41,
+      "end": 2005.59
+    },
+    {
+      "speaker": "",
+      "en": "So far, I think.",
+      "zh": "到目前为止，我觉得。",
+      "start": 2005.99,
+      "end": 2007.17
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look at the final one then.",
+      "zh": "我们来看看最后一道吧。",
+      "start": 2008.33,
+      "end": 2009.95
+    },
+    {
+      "speaker": "",
+      "en": "Okay, the last one then.",
+      "zh": "好的，最后一道。",
+      "start": 2010.32,
+      "end": 2011.16
+    },
+    {
+      "speaker": "",
+      "en": "It says, you recently booked a part-time course at a college.",
+      "zh": "它说：你最近在一所学院预订了一门兼职课程。",
+      "start": 2011.18,
+      "end": 2014.18
+    },
+    {
+      "speaker": "",
+      "en": "You now need to cancel your booking.",
+      "zh": "你现在需要取消预订。",
+      "start": 2014.2,
+      "end": 2016.4
+    },
+    {
+      "speaker": "",
+      "en": "Write a letter to the college administrator and in your letter say which part-time course you booked.",
+      "zh": "给学院管理员写一封信，信中说明你预订了哪门兼职课程。",
+      "start": 2017.01,
+      "end": 2021.47
+    },
+    {
+      "speaker": "",
+      "en": "Explain why you need to cancel your booking.",
+      "zh": "解释你为什么需要取消预订。",
+      "start": 2021.87,
+      "end": 2024.06
+    },
+    {
+      "speaker": "",
+      "en": "And ask about booking a different course.",
+      "zh": "并询问预订另一门课程的事。",
+      "start": 2024.29,
+      "end": 2027.35
+    },
+    {
+      "speaker": "",
+      "en": "Letter of request, right?",
+      "zh": "请求信，对吧？",
+      "start": 2028.23,
+      "end": 2029.71
+    },
+    {
+      "speaker": "",
+      "en": "Would that be?",
+      "zh": "会是吗？",
+      "start": 2031.06,
+      "end": 2031.58
+    },
+    {
+      "speaker": "",
+      "en": "Well, I suppose you're requesting to cancel.",
+      "zh": "嗯，我想你在请求取消。",
+      "start": 2031.92,
+      "end": 2034.94
+    },
+    {
+      "speaker": "",
+      "en": "I mean, I guess so.",
+      "zh": "我的意思是，我想是的。",
+      "start": 2034.98,
+      "end": 2036.22
+    },
+    {
+      "speaker": "",
+      "en": "It's not really a complaint, is it?",
+      "zh": "它不真的是投诉信，是吗？",
+      "start": 2036.3,
+      "end": 2038.01
+    },
+    {
+      "speaker": "",
+      "en": "No, it's not a complaint.",
+      "zh": "不，它不是投诉信。",
+      "start": 2038.41,
+      "end": 2039.31
+    },
+    {
+      "speaker": "",
+      "en": "Oh, it's definitely not a complaint.",
+      "zh": "哦，它肯定不是投诉信。",
+      "start": 2039.33,
+      "end": 2040.13
+    },
+    {
+      "speaker": "",
+      "en": "I guess it's a letter of arrangement maybe or...",
+      "zh": "我想它是安排信之类的，或者……",
+      "start": 2040.15,
+      "end": 2043.07
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, it's an interesting one actually, because it doesn't necessarily fall into any of the neat categories.",
+      "zh": "对，它其实很有意思，因为它不一定归入任何整齐的类别。",
+      "start": 2043.22,
+      "end": 2051.31
+    },
+    {
+      "speaker": "",
+      "en": "I'm trying to think of the 18 categories of letters that I teach.",
+      "zh": "我在想我教的 18 类信件。",
+      "start": 2051.33,
+      "end": 2054.29
+    },
+    {
+      "speaker": "",
+      "en": "I can't remember now.",
+      "zh": "我现在记不起来了。",
+      "start": 2056.18,
+      "end": 2057.0
+    },
+    {
+      "speaker": "",
+      "en": "It's not inquiry.",
+      "zh": "它不是咨询信。",
+      "start": 2057.06,
+      "end": 2058.34
+    },
+    {
+      "speaker": "",
+      "en": "I guess it's a type of request.",
+      "zh": "我想它是一种请求信。",
+      "start": 2058.56,
+      "end": 2060.57
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2060.73,
+      "end": 2060.93
+    },
+    {
+      "speaker": "",
+      "en": "Because you're requesting a cancellation, essentially.",
+      "zh": "因为你 在请求取消。",
+      "start": 2061.11,
+      "end": 2063.79
+    },
+    {
+      "speaker": "",
+      "en": "And requesting to do a...",
+      "zh": "并请求做一个……",
+      "start": 2063.82,
+      "end": 2065.39
+    },
+    {
+      "speaker": "",
+      "en": "No, asking about a different course.",
+      "zh": "不，询问另一门课程。",
+      "start": 2065.39,
+      "end": 2067.2
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 2067.22,
+      "end": 2067.46
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2067.48,
+      "end": 2067.89
+    },
+    {
+      "speaker": "",
+      "en": "So it's a request and an inquiry.",
+      "zh": "所以它是请求加咨询。",
+      "start": 2067.91,
+      "end": 2069.69
+    },
+    {
+      "speaker": "",
+      "en": "That's what it is.",
+      "zh": "就是这样。",
+      "start": 2070.51,
+      "end": 2071.15
+    },
+    {
+      "speaker": "",
+      "en": "And I guess the thing is, it is a request because I guess that there's no guarantee that they will definitely cancel your booking.",
+      "zh": "我想问题是，它是请求，因为我想他们不保证一定会取消你的预订。",
+      "start": 2071.23,
+      "end": 2077.61
+    },
+    {
+      "speaker": "",
+      "en": "So you need to be quite polite, I guess, because they may say they may have a policy.",
+      "zh": "所以你需要相当礼貌，我想，因为他们可能会说他们有政策。",
+      "start": 2077.63,
+      "end": 2081.14
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2081.4,
+      "end": 2082.13
+    },
+    {
+      "speaker": "",
+      "en": "So you need to be quite polite.",
+      "zh": "所以你需要相当礼貌。",
+      "start": 2082.13,
+      "end": 2084.04
+    },
+    {
+      "speaker": "",
+      "en": "So, again, I think if we have a look at these three bullets in terms of the tone.",
+      "zh": "所以，再说一次，我觉得如果我们看这三个要点的语气。",
+      "start": 2085.97,
+      "end": 2090.14
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "当然。",
+      "start": 2090.18,
+      "end": 2091.58
+    },
+    {
+      "speaker": "",
+      "en": "Definitely formal, isn't it?",
+      "zh": "肯定是正式的，不是吗？",
+      "start": 2092.1,
+      "end": 2093.22
+    },
+    {
+      "speaker": "",
+      "en": "I mean, you haven't been to the college yet.",
+      "zh": "我的意思是，你还没去过学院。",
+      "start": 2093.24,
+      "end": 2095.35
+    },
+    {
+      "speaker": "",
+      "en": "You don't know these people.",
+      "zh": "你不认识这些人。",
+      "start": 2095.39,
+      "end": 2096.55
+    },
+    {
+      "speaker": "",
+      "en": "Definitely formal.",
+      "zh": "肯定是正式的。",
+      "start": 2097.23,
+      "end": 2098.01
+    },
+    {
+      "speaker": "",
+      "en": "Again, I think there's one bullet here that may dictate what you write for the other bullets.",
+      "zh": "再说一次，我觉得这里有一个要点可能决定你其他要点写什么。",
+      "start": 2098.51,
+      "end": 2105.8
+    },
+    {
+      "speaker": "",
+      "en": "So we've got to say which course you booked, why you want to cancel and ask about booking a different course.",
+      "zh": "所以我们得说你预订了哪门课程、为什么想取消，并询问预订另一门课程。",
+      "start": 2105.88,
+      "end": 2110.57
+    },
+    {
+      "speaker": "",
+      "en": "Which of those bullets do we want to make sure doesn't contradict anything?",
+      "zh": "哪个要点我们要确保不与任何内容矛盾？",
+      "start": 2111.17,
+      "end": 2114.19
+    },
+    {
+      "speaker": "",
+      "en": "I would say probably the course and the explanation.",
+      "zh": "我会说大概是课程和解释。",
+      "start": 2115.66,
+      "end": 2118.28
+    },
+    {
+      "speaker": "",
+      "en": "Well, all three of them really because, if you like, Maybe you could have a language and you want to change it for a different language.",
+      "zh": "嗯，三个都是真的，因为，如果你愿意，也许你选了语言，想换成另一种语言。",
+      "start": 2118.52,
+      "end": 2127.07
+    },
+    {
+      "speaker": "",
+      "en": "And the reason why could be, I just decided I hate French.",
+      "zh": "原因可能是，我刚决定我讨厌法语。",
+      "start": 2127.15,
+      "end": 2130.09
+    },
+    {
+      "speaker": "",
+      "en": "Yes, you could.",
+      "zh": "是的，你可以。",
+      "start": 2132.44,
+      "end": 2133.94
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 2134.38,
+      "end": 2135.59
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 2136.21,
+      "end": 2136.81
+    },
+    {
+      "speaker": "",
+      "en": "So, I mean, I think it's the why you need to cancel is important, right?",
+      "zh": "所以，我的意思是，我觉得为什么需要取消很重要，对吧？",
+      "start": 2137.07,
+      "end": 2140.28
+    },
+    {
+      "speaker": "",
+      "en": "If you said I can't afford the course now.",
+      "zh": "如果你说我现在负担不起这门课程。",
+      "start": 2140.44,
+      "end": 2142.42
+    },
+    {
+      "speaker": "",
+      "en": "Then you can't afford another one.",
+      "zh": "那你负担不起另一门。",
+      "start": 2143.34,
+      "end": 2144.73
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, unless that one is free.",
+      "zh": "对，除非那门是免费的。",
+      "start": 2144.74,
+      "end": 2146.79
+    },
+    {
+      "speaker": "",
+      "en": "So then you'd have to think well, I have to make sure that I only book a different course which is free.",
+      "zh": "所以你得想，好吧，我必须确保我只预订另一门免费的课程。",
+      "start": 2146.83,
+      "end": 2151.56
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, same about dates.",
+      "zh": "所以，你知道，日期也一样。",
+      "start": 2151.96,
+      "end": 2153.64
+    },
+    {
+      "speaker": "",
+      "en": "If you say you know I'm going on holiday now in June, you can't book a different course which is also in June, unless you say I'd like to book on the next course or",
+      "zh": "如果你说你知道我现在 6 月要去度假，你不能预订另一门也在 6 月的课程，除非你说我想预订下一门课程或",
+      "start": 2153.7,
+      "end": 2163.31
+    },
+    {
+      "speaker": "",
+      "en": "A different course.",
+      "zh": "另一门课程。",
+      "start": 2163.32,
+      "end": 2164.77
+    },
+    {
+      "speaker": "",
+      "en": "So just make sure everything is consistent.",
+      "zh": "所以只要确保一切一致。",
+      "start": 2164.79,
+      "end": 2167.24
+    },
+    {
+      "speaker": "",
+      "en": "We are writing a real letter.",
+      "zh": "我们在写一封真实的信。",
+      "start": 2167.7,
+      "end": 2169.14
+    },
+    {
+      "speaker": "",
+      "en": "So then.",
+      "zh": "所以然后。",
+      "start": 2171.23,
+      "end": 2171.81
+    },
+    {
+      "speaker": "",
+      "en": "In terms of the opener, we're just going to say you know, you're probably just exactly what it's telling you to do.",
+      "zh": "至于开头，我们就说你知道，你大概就完全按它告诉你的做。",
+      "start": 2172.23,
+      "end": 2179.41
+    },
+    {
+      "speaker": "",
+      "en": "Hello, my name is blah, blah, blah.",
+      "zh": "你好，我的名字是等等等等。",
+      "start": 2179.43,
+      "end": 2180.74
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2181.14,
+      "end": 2181.42
+    },
+    {
+      "speaker": "",
+      "en": "I recently applied for a course and unfortunately I need to cancel or something like that.",
+      "zh": "我最近申请了一门课程，很遗憾我需要取消之类的。",
+      "start": 2181.64,
+      "end": 2185.75
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 2185.77,
+      "end": 2186.08
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 2186.08,
+      "end": 2186.77
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, the course you've chosen, again, it doesn't matter.",
+      "zh": "所以，你知道，你选择的课程，再说一次，没关系。",
+      "start": 2187.61,
+      "end": 2191.34
+    },
+    {
+      "speaker": "",
+      "en": "It is a college course, though.",
+      "zh": "不过它是学院课程。",
+      "start": 2191.74,
+      "end": 2193.3
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2193.34,
+      "end": 2194.26
+    },
+    {
+      "speaker": "",
+      "en": "So it's probably going to be something practical.",
+      "zh": "所以它大概是某种实用的东西。",
+      "start": 2194.28,
+      "end": 2197.61
+    },
+    {
+      "speaker": "",
+      "en": "Like you said, it might be a language course.",
+      "zh": "就像你说的，可能是语言课程。",
+      "start": 2197.67,
+      "end": 2199.51
+    },
+    {
+      "speaker": "",
+      "en": "It might be a photography course.",
+      "zh": "可能是摄影课程。",
+      "start": 2199.57,
+      "end": 2201.43
+    },
+    {
+      "speaker": "",
+      "en": "It's not going to be molecular biology.",
+      "zh": "它不会是分子生物学。",
+      "start": 2202.44,
+      "end": 2204.28
+    },
+    {
+      "speaker": "",
+      "en": "No, exactly.",
+      "zh": "不，没错。",
+      "start": 2204.45,
+      "end": 2205.99
+    },
+    {
+      "speaker": "",
+      "en": "My brain surgery course or something.",
+      "zh": "我的脑外科课程之类的。",
+      "start": 2206.01,
+      "end": 2208.11
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2208.13,
+      "end": 2208.41
+    },
+    {
+      "speaker": "",
+      "en": "So it's going to be something a bit more practical.",
+      "zh": "所以它会是更实用的东西。",
+      "start": 2208.43,
+      "end": 2210.22
+    },
+    {
+      "speaker": "",
+      "en": "What would be good reasons to cancel a booking?",
+      "zh": "取消预订的好理由是什么？",
+      "start": 2211.22,
+      "end": 2213.42
+    },
+    {
+      "speaker": "",
+      "en": "Something reasonable.",
+      "zh": "某种合理的。",
+      "start": 2215.42,
+      "end": 2218.71
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, like maybe it's going to be like. um you have been offered this course or you needed this course for your job but now you don't oh that's good for example or maybe you've got family coming to visit you when the course begins or yes maybe you have taken on extra hours at work and you can no longer attend every session Great.",
+      "zh": "所以，对，比如也许是这样，嗯，你被提供了这门课程，或者你工作需要这门课程但现在不需要了，哦那很好，例如，或者也许课程开始时你有家人来访，或者是的，也许你工作增加了工时，再也不能参加每次课了，很好。",
+      "start": 2218.73,
+      "end": 2243.63
+    },
+    {
+      "speaker": "",
+      "en": "I think Nick, in all three of those options there, which are all great, their scope.",
+      "zh": "我觉得 Nick，在所有这三个选项中，都很棒，有扩展空间。",
+      "start": 2244.31,
+      "end": 2248.74
+    },
+    {
+      "speaker": "",
+      "en": "I guess the thing is, something has changed, hasn't there?",
+      "zh": "我想问题是，某些事情变了，不是吗？",
+      "start": 2248.8,
+      "end": 2251.93
+    },
+    {
+      "speaker": "",
+      "en": "You made the booking, but since then, circumstances have changed.",
+      "zh": "你预订了，但从那以后，情况变了。",
+      "start": 2251.95,
+      "end": 2255.67
+    },
+    {
+      "speaker": "",
+      "en": "What they are. like you said, maybe it could just be, I can't get childcare now in the evenings.",
+      "zh": "是什么。就像你说的，也许只是，我现在晚上找不到人照顾孩子了。",
+      "start": 2255.84,
+      "end": 2260.64
+    },
+    {
+      "speaker": "",
+      "en": "Unfortunately, I like your one.",
+      "zh": "很遗憾，我喜欢你的那个。",
+      "start": 2260.7,
+      "end": 2262.69
+    },
+    {
+      "speaker": "",
+      "en": "Like if you choose a course which is a work related course, like introduction to a bookkeeping or accountancy or something.",
+      "zh": "比如如果你选择一门工作相关的课程，比如簿记或会计入门之类的。",
+      "start": 2263.03,
+      "end": 2269.0
+    },
+    {
+      "speaker": "",
+      "en": "And then you, you know, you don't need that anymore.",
+      "zh": "然后你，你知道，你不再需要那个了。",
+      "start": 2269.53,
+      "end": 2272.39
+    },
+    {
+      "speaker": "",
+      "en": "That's great.",
+      "zh": "那很好。",
+      "start": 2272.75,
+      "end": 2273.39
+    },
+    {
+      "speaker": "",
+      "en": "Um, And I actually think that could.",
+      "zh": "嗯，我其实觉得那可以。",
+      "start": 2273.97,
+      "end": 2276.92
+    },
+    {
+      "speaker": "",
+      "en": "Like you said, Nick could actually then feed into the third one, ask about booking a different course.",
+      "zh": "就像你说的，Nick 实际上可以衔接到第三个，询问预订另一门课程。",
+      "start": 2276.98,
+      "end": 2281.31
+    },
+    {
+      "speaker": "",
+      "en": "Because you might just say it could be something completely different.",
+      "zh": "因为你可能只说它可以是完全不同的东西。",
+      "start": 2281.91,
+      "end": 2286.12
+    },
+    {
+      "speaker": "",
+      "en": "So maybe you were going to do I don't know Indian cooking, but now you're going to do Asian cooking or something.",
+      "zh": "所以也许你本来要学，我不知道，印度烹饪，但现在你要学亚洲烹饪之类的。",
+      "start": 2286.14,
+      "end": 2291.93
+    },
+    {
+      "speaker": "",
+      "en": "Something like that, something a bit broader.",
+      "zh": "类似那样，更广泛一点的东西。",
+      "start": 2291.95,
+      "end": 2293.49
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2293.49,
+      "end": 2294.02
+    },
+    {
+      "speaker": "",
+      "en": "Or maybe you know I don't know you were going to do a work course, but you've noticed that they also have photography courses.",
+      "zh": "或者也许你知道，我不知道，你本来要上工作课程，但你注意到他们也有摄影课程。",
+      "start": 2294.96,
+      "end": 2300.41
+    },
+    {
+      "speaker": "",
+      "en": "It could be something, you know, I don't think it really matters.",
+      "zh": "它可以是某种东西，你知道，我不觉得真的有关系。",
+      "start": 2300.47,
+      "end": 2303.32
+    },
+    {
+      "speaker": "",
+      "en": "But what you want to do there is you want to inquire.",
+      "zh": "但你想在那里做的是询问。",
+      "start": 2303.78,
+      "end": 2306.4
+    },
+    {
+      "speaker": "",
+      "en": "So you probably want to, as always, add details.",
+      "zh": "所以你大概想，和往常一样，加入细节。",
+      "start": 2306.52,
+      "end": 2309.97
+    },
+    {
+      "speaker": "",
+      "en": "You know, I see in your brochure that you offer courses on photography.",
+      "zh": "你知道，我在你们手册中看到你们提供摄影课程。",
+      "start": 2310.21,
+      "end": 2315.31
+    },
+    {
+      "speaker": "",
+      "en": "Photography.",
+      "zh": "摄影。",
+      "start": 2315.31,
+      "end": 2316.48
+    },
+    {
+      "speaker": "",
+      "en": "Are there still spaces on the course that begins in June?",
+      "zh": "6 月开始的课程还有名额吗？",
+      "start": 2317.56,
+      "end": 2321.83
+    },
+    {
+      "speaker": "",
+      "en": "You know, basically, you want to be asking a question.",
+      "zh": "你知道，基本上，你想提一个问题。",
+      "start": 2321.89,
+      "end": 2324.91
+    },
+    {
+      "speaker": "",
+      "en": "Is it possible to join that course?",
+      "zh": "可以加入那门课程吗？",
+      "start": 2325.05,
+      "end": 2326.68
+    },
+    {
+      "speaker": "",
+      "en": "Maybe, as you said Nick, something extra like?",
+      "zh": "也许，就像你说的 Nick，额外的东西比如？",
+      "start": 2326.82,
+      "end": 2329.28
+    },
+    {
+      "speaker": "",
+      "en": "Would you be able to send me some more details or could I speak to the tutor?",
+      "zh": "你们能给我发更多细节吗，或者我能和导师谈谈吗？",
+      "start": 2329.34,
+      "end": 2332.79
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't really matter.",
+      "zh": "真的没关系。",
+      "start": 2333.67,
+      "end": 2334.73
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 2334.79,
+      "end": 2334.95
+    },
+    {
+      "speaker": "",
+      "en": "You just want to add details, I think, and just make sure that that there's a logical reason for you booking a different course.",
+      "zh": "你只是想加入细节，我觉得，并确保你预订另一门课程有合乎逻辑的理由。",
+      "start": 2334.97,
+      "end": 2343.23
+    },
+    {
+      "speaker": "",
+      "en": "It could also be that you've noticed that the course is too easy, like i've booked on to an introduction yeah, but i actually would like something a bit more advanced.",
+      "zh": "也可能是你注意到课程太容易了，比如我预订了入门课，对，但我实际上想要更高级一点的。",
+      "start": 2345.37,
+      "end": 2354.7
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, can i book on to the um improvers course or something?",
+      "zh": "对，我可以预订进阶课程之类的吗？",
+      "start": 2355.24,
+      "end": 2359.17
+    },
+    {
+      "speaker": "",
+      "en": "Yeah good, i don't think there's anything again.",
+      "zh": "对，好，我不觉得还有什么，再说一次。",
+      "start": 2359.85,
+      "end": 2362.6
+    },
+    {
+      "speaker": "",
+      "en": "I mean, in terms of one to ten, how difficult?",
+      "zh": "我的意思是，一到十，有多难？",
+      "start": 2362.66,
+      "end": 2364.93
+    },
+    {
+      "speaker": "",
+      "en": "Are we looking here again, i think we're looking at around a four or five there.",
+      "zh": "我们再看这里，我觉得我们大概在四或五。",
+      "start": 2364.97,
+      "end": 2368.35
+    },
+    {
+      "speaker": "",
+      "en": "I don't think there's.",
+      "zh": "我不觉得有。",
+      "start": 2368.39,
+      "end": 2368.97
+    },
+    {
+      "speaker": "",
+      "en": "I think as long as you're consistent in each bullet point and you don't contradict yourself like with the other letters, then yeah, it shouldn't be terribly difficult that one, and because it's formal, then just focus on the details, like the specific details, like you know.",
+      "zh": "我觉得只要你在每个要点一致、不自相矛盾，就像其他信件一样，那么对，它不应该太难，而且因为它是正式的，就聚焦细节，比如具体细节，比如你知道。",
+      "start": 2369.51,
+      "end": 2383.95
+    },
+    {
+      "speaker": "",
+      "en": "Focus on the times, the dates, the type of course that you need to do and stuff like that.",
+      "zh": "聚焦时间、日期、你需要上的课程类型之类的。",
+      "start": 2384.77,
+      "end": 2389.22
+    },
+    {
+      "speaker": "",
+      "en": "I agree.",
+      "zh": "我同意。",
+      "start": 2390.12,
+      "end": 2390.46
+    },
+    {
+      "speaker": "",
+      "en": "Like always, the more details you can add, the more realistic your letter will feel, the higher or the better the chance you've got of scoring well for task achievement.",
+      "zh": "和往常一样，你能加入的细节越多，你的信感觉越真实，你在任务完成方面得高分的机会越高或越好。",
+      "start": 2390.92,
+      "end": 2400.96
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2400.98,
+      "end": 2401.67
+    },
+    {
+      "speaker": "",
+      "en": "And that writing to a college is really common, isn't it?",
+      "zh": "给学院写信真的很常见，不是吗？",
+      "start": 2401.67,
+      "end": 2404.95
+    },
+    {
+      "speaker": "",
+      "en": "Like cancelling a course is really common, giving feedback for a course.",
+      "zh": "比如取消课程很常见，给课程反馈。",
+      "start": 2404.97,
+      "end": 2408.61
+    },
+    {
+      "speaker": "",
+      "en": "This is something you should have done in your practice to be able to do it.",
+      "zh": "这是你应该在练习中做过、能够做到的。",
+      "start": 2408.63,
+      "end": 2412.91
+    },
+    {
+      "speaker": "",
+      "en": "So those are, we think, the questions from the new Cambridge 17.",
+      "zh": "所以那些是我们认为的新版《剑桥 17》的题目。",
+      "start": 2412.91,
+      "end": 2419.52
+    },
+    {
+      "speaker": "",
+      "en": "If you actually have purchased that book and these are not the questions, please send me photos of the real questions.",
+      "zh": "如果你实际上买了那本书，而这些不是题目，请给我发真题照片。",
+      "start": 2419.56,
+      "end": 2425.29
+    },
+    {
+      "speaker": "",
+      "en": "And Nick and I can do this again in a few weeks.",
+      "zh": "Nick 和我可以在几周后再做一次。",
+      "start": 2425.33,
+      "end": 2427.98
+    },
+    {
+      "speaker": "",
+      "en": "In any case, it's still a useful practice.",
+      "zh": "无论如何，它仍然是有用的练习。",
+      "start": 2427.98,
+      "end": 2430.32
+    },
+    {
+      "speaker": "",
+      "en": "I think what we've learned from this one is make sure your answers are consistent in the bullet.",
+      "zh": "我觉得我们从这期学到的是确保你的答案在要点中一致。",
+      "start": 2430.62,
+      "end": 2435.05
+    },
+    {
+      "speaker": "",
+      "en": "So read all the bullets before you start brainstorming, so that everything matches up, and then you've got that unity.",
+      "zh": "所以在开始头脑风暴前读所有要点，这样一切都匹配，然后你就有那种统一性。",
+      "start": 2435.07,
+      "end": 2442.19
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2443.65,
+      "end": 2443.75
+    },
+    {
+      "speaker": "",
+      "en": "Coherence and cohesion.",
+      "zh": "连贯性和衔接性。",
+      "start": 2443.77,
+      "end": 2444.41
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, but nothing as tricky as that.",
+      "zh": "对，但没有什么像那样 tricky 的。",
+      "start": 2444.78,
+      "end": 2446.78
+    },
+    {
+      "speaker": "",
+      "en": "Do you remember from Cambridge 16 that letter to Mrs Barrett, the woman who's looking for a part-time worker in her house?",
+      "zh": "你记得《剑桥 16》里给 Barrett 太太的那封信吗，那个在家里找兼职工人的女人？",
+      "start": 2446.8,
+      "end": 2453.46
+    },
+    {
+      "speaker": "",
+      "en": "Do you remember that?",
+      "zh": "你记得吗？",
+      "start": 2453.58,
+      "end": 2454.34
+    },
+    {
+      "speaker": "",
+      "en": "I don't think I remember that.",
+      "zh": "我不觉得我记得那个。",
+      "start": 2455.75,
+      "end": 2457.03
+    },
+    {
+      "speaker": "",
+      "en": "I remember the one about childcare in Australia.",
+      "zh": "我记得澳大利亚儿童照顾的那个。",
+      "start": 2457.05,
+      "end": 2459.56
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 2459.6,
+      "end": 2459.72
+    },
+    {
+      "speaker": "",
+      "en": "Or something like that.",
+      "zh": "之类的。",
+      "start": 2460.93,
+      "end": 2461.97
+    },
+    {
+      "speaker": "",
+      "en": "That was a tricky one, wasn't it?",
+      "zh": "那是 tricky 的一道，不是吗？",
+      "start": 2462.15,
+      "end": 2463.47
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, that was a tricky one.",
+      "zh": "对，那是 tricky 的。",
+      "start": 2463.49,
+      "end": 2464.84
+    },
+    {
+      "speaker": "",
+      "en": "It was indeed.",
+      "zh": "确实是。",
+      "start": 2464.92,
+      "end": 2465.52
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so that was our letters.",
+      "zh": "好的，那是我们的书信。",
+      "start": 2466.5,
+      "end": 2468.92
+    },
+    {
+      "speaker": "",
+      "en": "I hope you have a lovely week.",
+      "zh": "希望你度过愉快的一周。",
+      "start": 2470.0,
+      "end": 2471.05
+    },
+    {
+      "speaker": "",
+      "en": "Next week, I'm planning to have a podcast about adverbs, Nick.",
+      "zh": "下周，我计划做一期关于副词的播客，Nick。",
+      "start": 2471.19,
+      "end": 2475.73
+    },
+    {
+      "speaker": "",
+      "en": "So something a bit different, a bit of a grammar focus next week.",
+      "zh": "所以下周有点不同，有点语法聚焦。",
+      "start": 2476.59,
+      "end": 2479.66
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, so if you're interested in adverbs...",
+      "zh": "所以对，如果你对副词感兴趣……",
+      "start": 2479.98,
+      "end": 2482.14
+    },
+    {
+      "speaker": "",
+      "en": "And why wouldn't we all be?",
+      "zh": "我们为什么不会都感兴趣呢？",
+      "start": 2482.46,
+      "end": 2484.35
+    },
+    {
+      "speaker": "",
+      "en": "Come back next week.",
+      "zh": "下周回来。",
+      "start": 2484.37,
+      "end": 2486.29
+    },
+    {
+      "speaker": "",
+      "en": "But yeah, have a lovely week until then.",
+      "zh": "但对，在那之前度过愉快的一周。",
+      "start": 2486.67,
+      "end": 2488.86
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 2489.48,
+      "end": 2494.29
+    },
+    {
+      "speaker": "",
+      "en": "Bye-bye.",
+      "zh": "拜拜。",
+      "start": 2494.31,
+      "end": 2494.61
+    },
+    {
+      "speaker": "",
+      "en": "My IELTS Classroom Podcast is a production of My IELTS Classroom Limited.",
+      "zh": "My IELTS Classroom 播客是 My IELTS Classroom Limited 的制作。",
+      "start": 2495.59,
+      "end": 2500.4
+    },
+    {
+      "speaker": "",
+      "en": "Nick and I do not represent IELTS, and everything you heard in this episode is our own personal opinion.",
+      "zh": "Nick 和我不代表雅思，你在这期听到的所有内容都是我们个人观点。",
+      "start": 2500.94,
+      "end": 2508.64
+    },
+    {
+      "speaker": "",
+      "en": "Our theme music is by Heartbeat and our artwork is produced by David Brown.",
+      "zh": "我们的主题音乐由 Heartbeat 制作，美术由 David Brown 制作。",
+      "start": 2538.26,
+      "end": 2543.38
+    },
+    {
+      "speaker": "",
+      "en": "Have a great week.",
+      "zh": "度过愉快的一周。",
+      "start": 2544.21,
+      "end": 2545.11
+    },
+    {
+      "speaker": "",
+      "en": "Study hard.",
+      "zh": "努力学习。",
+      "start": 2545.49,
+      "end": 2546.29
+    },
+    {
+      "speaker": "",
+      "en": "And remember, this is my IELTS classroom.",
+      "zh": "记住，这是我的雅思课堂。",
+      "start": 2546.69,
+      "end": 2550.28
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 2550.83,
+      "end": 2551.55
+    },
+    {
+      "speaker": "",
+      "en": "We'll see you next week.",
+      "zh": "我们下周见。",
+      "start": 2552.03,
+      "end": 2552.95
+    }
+  ]
+}
