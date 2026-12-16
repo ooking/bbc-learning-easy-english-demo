@@ -1,0 +1,737 @@
+{
+  "id": "news-260812",
+  "pid": "p0p41ll8",
+  "title": "Europe's first solar eclipse since 1999",
+  "date": "2026-08-12",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/260812_LEFTN_rare_solar_eclipse_download.mp3",
+  "vpid": "p0p41k1g",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/260812",
+  "vocab": [
+    {
+      "term": "golden age",
+      "definition": "a particularly good or successful period of time — e.g. Scientists say we are in a golden age for cancer treatment. New medicines are being discovered all the time.",
+      "zh": "黄金时代"
+    },
+    {
+      "term": "flock",
+      "definition": "travel in large numbers to a place — e.g. Crowds flocked to the town centre to watch the parade.",
+      "zh": "蜂拥而至"
+    },
+    {
+      "term": "knock-off",
+      "definition": "fake — e.g. My friend bought some knock-off t-shirts online, but when they arrived they were terrible quality.",
+      "zh": "仿冒的；假货"
+    },
+    {
+      "definition": "when the moon passes between the sun and Earth and blocks the sun's light",
+      "term": "solar eclipse",
+      "zh": "日食"
+    },
+    {
+      "definition": "an eclipse where only part of the sun is covered",
+      "term": "partial eclipse",
+      "zh": "日偏食"
+    },
+    {
+      "definition": "a large fire that spreads quickly in nature",
+      "term": "wildfire",
+      "zh": "野火"
+    },
+    {
+      "definition": "not being able to see",
+      "term": "blindness",
+      "zh": "失明"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "From BBC Learning English, this is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 0.0,
+      "end": 5.62
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, first solar eclipse in Europe for over 25 years.",
+      "zh": "本期节目：欧洲 25 多年来首次日食。",
+      "start": 6.32,
+      "end": 11.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello, I'm Georgie.",
+      "zh": "大家好，我是 Georgie。",
+      "start": 16.01,
+      "end": 17.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 17.49,
+      "end": 17.93
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 18.33,
+      "end": 24.27
+    },
+    {
+      "speaker": "",
+      "en": "You can find all the vocabulary and headlines from this episode as well as a worksheet on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及一份练习册。",
+      "start": 24.55,
+      "end": 32.53
+    },
+    {
+      "speaker": "",
+      "en": "OK, Becca, let's hear more about this story.",
+      "zh": "好的，Becca，让我们来听听这个故事的详情。",
+      "start": 32.53,
+      "end": 35.05
+    },
+    {
+      "speaker": "",
+      "en": "Many parts of Europe will experience a solar eclipse on Wednesday evening.",
+      "zh": "欧洲许多地区将在周三晚上经历日食。",
+      "start": 41.5,
+      "end": 45.62
+    },
+    {
+      "speaker": "",
+      "en": "A solar eclipse is when the moon blocks the light from the sun.",
+      "zh": "日食是月球遮挡太阳光的时候。",
+      "start": 46.16,
+      "end": 49.34
+    },
+    {
+      "speaker": "",
+      "en": "The sun will be completely covered for people watching from parts of Spain and Iceland.",
+      "zh": "对于从西班牙和冰岛部分地区观看的人来说，太阳将被完全遮挡。",
+      "start": 50.32,
+      "end": 55.04
+    },
+    {
+      "speaker": "",
+      "en": "Other parts of Europe will get a partial eclipse.",
+      "zh": "欧洲其他地区将看到日偏食。",
+      "start": 55.82,
+      "end": 58.02
+    },
+    {
+      "speaker": "",
+      "en": "For example, in Berlin, 85% of the sun will be covered, 92% in Paris and in London, 90%.",
+      "zh": "例如，在柏林，85% 的太阳将被遮挡，巴黎 92%，伦敦 90%。",
+      "start": 58.52,
+      "end": 65.58
+    },
+    {
+      "speaker": "",
+      "en": "It will be the first solar eclipse in Europe since 1999.",
+      "zh": "这将是自 1999 年以来欧洲的首次日食。",
+      "start": 65.58,
+      "end": 69.88
+    },
+    {
+      "speaker": "",
+      "en": "Wow, Becca, are you going to be watching the eclipse?",
+      "zh": "哇，Becca，你会观看日食吗？",
+      "start": 70.22,
+      "end": 73.06
+    },
+    {
+      "speaker": "",
+      "en": "I am!",
+      "zh": "我会！",
+      "start": 73.4,
+      "end": 73.98
+    },
+    {
+      "speaker": "",
+      "en": "I'm really excited about it.",
+      "zh": "我真的很兴奋。",
+      "start": 74.28,
+      "end": 75.76
+    },
+    {
+      "speaker": "",
+      "en": "How about you, Georgie?",
+      "zh": "Georgie，你呢？",
+      "start": 75.88,
+      "end": 76.76
+    },
+    {
+      "speaker": "",
+      "en": "Well, I only heard about it this week, so I don't feel very prepared.",
+      "zh": "嗯，我这周才听说，所以我觉得还没准备好。",
+      "start": 77.08,
+      "end": 80.6
+    },
+    {
+      "speaker": "",
+      "en": "But I probably will try and watch it.",
+      "zh": "但我可能会尝试观看。",
+      "start": 81.24,
+      "end": 82.88
+    },
+    {
+      "speaker": "",
+      "en": "I just need to find a safe way to do it.",
+      "zh": "我只需要找到一种安全的方式来做这件事。",
+      "start": 83.04,
+      "end": 84.84
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, we'll talk more about that a little bit later.",
+      "zh": "是的，我们稍后会再谈谈这个。",
+      "start": 85.08,
+      "end": 87.48
+    },
+    {
+      "speaker": "",
+      "en": "So, total eclipses are rare events, and many people travel to see them.",
+      "zh": "日全食是罕见事件，许多人旅行去看它们。",
+      "start": 88.04,
+      "end": 92.06
+    },
+    {
+      "speaker": "",
+      "en": "And there's going to be a few solar eclipses in the next few years.",
+      "zh": "未来几年将有几次日食。",
+      "start": 92.06,
+      "end": 95.36
+    },
+    {
+      "speaker": "",
+      "en": "Following the eclipse this summer, there will be a total eclipse in Egypt next August and a third eclipse in Australia and New Zealand in July 2028.",
+      "zh": "继今年夏天的日食之后，明年 8 月埃及将有一次日全食，2028 年 7 月澳大利亚和新西兰将有第三次日食。",
+      "start": 95.84,
+      "end": 105.1
+    },
+    {
+      "speaker": "",
+      "en": "And our first headline is about this.",
+      "zh": "我们的第一条头条与此有关。",
+      "start": 105.74,
+      "end": 107.98
+    },
+    {
+      "speaker": "",
+      "en": "This headline is from Forbes, a global news organisation.",
+      "zh": "这条头条来自全球新闻机构《福布斯》。",
+      "start": 108.64,
+      "end": 112.04
+    },
+    {
+      "speaker": "",
+      "en": "A golden age of total solar eclipses begins. And that headline again: a golden age of total solar eclipses begins tomorrow. And that's from Forbes.",
+      "zh": "日全食的黄金时代开始了。再听一遍这条头条：日全食的黄金时代明天开始。这条来自《福布斯》。",
+      "start": 113.04,
+      "end": 122.72
+    },
+    {
+      "speaker": "",
+      "en": "This headline is about this week's solar eclipse and the eclipses that will happen around the world over the next couple of years.",
+      "zh": "这条头条讲的是本周的日食以及未来几年世界各地将发生的日食。",
+      "start": 124.1,
+      "end": 130.96
+    },
+    {
+      "speaker": "",
+      "en": "Yes, the headline says there will be a golden age of total solar eclipses, and we are looking at this expression, a golden age. Becca, what can you tell us?",
+      "zh": "是的，头条说将有一个日全食的黄金时代，我们要看的是 a golden age 这个表达。Becca，你能告诉我们吗？",
+      "start": 131.68,
+      "end": 141.0
+    },
+    {
+      "speaker": "",
+      "en": "Well, a golden age is a particularly good or successful period of time.",
+      "zh": "黄金时代是一个特别美好或成功的时期。",
+      "start": 141.36,
+      "end": 145.98
+    },
+    {
+      "speaker": "",
+      "en": "Yes, golden describes the colour of gold, the precious metal.",
+      "zh": "golden 描述的是金子的颜色，这种贵金属。",
+      "start": 146.6,
+      "end": 150.06
+    },
+    {
+      "speaker": "",
+      "en": "We use golden metaphorically to mean something is very good and valuable, for example, a golden opportunity.",
+      "zh": "我们比喻地使用 golden 来表示某物非常好和有价值，例如 golden opportunity（绝佳机会）。",
+      "start": 150.72,
+      "end": 155.96
+    },
+    {
+      "speaker": "",
+      "en": "You might hear the expression golden age used to talk about the past.",
+      "zh": "你可能听到 golden age 这个表达用来谈论过去。",
+      "start": 157.0,
+      "end": 161.04
+    },
+    {
+      "speaker": "",
+      "en": "For example, we could describe the 1800s as a golden age for manufacturing.",
+      "zh": "例如，我们可以将 19 世纪形容为制造业的黄金时代。",
+      "start": 161.6,
+      "end": 166.26
+    },
+    {
+      "speaker": "",
+      "en": "Or we could talk about the golden age of the Internet at the end of the 20th century when new technology was developing.",
+      "zh": "或者我们可以谈论 20 世纪末互联网的黄金时代，当时新技术正在发展。",
+      "start": 167.44,
+      "end": 173.54
+    },
+    {
+      "speaker": "",
+      "en": "With the expression golden age, there's a sense that the period of time we're referring to is rare and will not be repeated, that it's a particularly special time.",
+      "zh": "golden age 这个表达给人一种感觉，我们所指的时期是罕见的，不会重复，是一个特别特殊的时期。",
+      "start": 175.08,
+      "end": 183.92
+    },
+    {
+      "speaker": "",
+      "en": "Yes, to return to our headline, it says a golden age of solar eclipses is beginning.",
+      "zh": "是的，回到我们的头条，它说日食的黄金时代正在开始。",
+      "start": 184.24,
+      "end": 189.34
+    },
+    {
+      "speaker": "",
+      "en": "This is because there will be three total eclipses over the coming years for people around the world to experience.",
+      "zh": "这是因为未来几年将有三次日全食供世界各地的人们体验。",
+      "start": 189.98,
+      "end": 196.32
+    },
+    {
+      "speaker": "",
+      "en": "And it isn't common to get so many opportunities to witness this spectacular event.",
+      "zh": "有这么多机会见证这一壮观事件并不常见。",
+      "start": 196.32,
+      "end": 201.58
+    },
+    {
+      "speaker": "",
+      "en": "Becca, we could have an extra meaning here, because golden could be describing the light from the sun as well.",
+      "zh": "Becca，这里可能还有额外的含义，因为 golden 也可以描述太阳的光。",
+      "start": 202.2,
+      "end": 207.18
+    },
+    {
+      "speaker": "",
+      "en": "Ooh, that's true.",
+      "zh": "哦，确实如此。",
+      "start": 207.56,
+      "end": 208.92
+    },
+    {
+      "speaker": "",
+      "en": "We've had golden age, a particularly good or successful period of time.",
+      "zh": "我们学了 golden age：一个特别美好或成功的时期。",
+      "start": 211.75,
+      "end": 216.39
+    },
+    {
+      "speaker": "",
+      "en": "For example, scientists say that we are in a golden age for cancer treatment.",
+      "zh": "例如，科学家表示我们正处于癌症治疗的黄金时代。",
+      "start": 220.44,
+      "end": 224.72
+    },
+    {
+      "speaker": "",
+      "en": "New medicines are being discovered all the time.",
+      "zh": "新药一直在被发现。",
+      "start": 225.36,
+      "end": 227.66
+    },
+    {
+      "speaker": "",
+      "en": "This is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 227.66,
+      "end": 234.66
+    },
+    {
+      "speaker": "",
+      "en": "Today we're talking about Europe's first solar eclipse since 1999.",
+      "zh": "今天我们谈的是自 1999 年以来欧洲的首次日食。",
+      "start": 235.32,
+      "end": 239.36
+    },
+    {
+      "speaker": "",
+      "en": "As we mentioned, one of the best places to see the solar eclipse will be in northern Spain, where the sun will be completely covered by the moon.",
+      "zh": "正如我们所提到的，观看日食的最佳地点之一是西班牙北部，那里太阳将被月球完全遮挡。",
+      "start": 240.4,
+      "end": 248.34
+    },
+    {
+      "speaker": "",
+      "en": "Depending on the location, the peak of the total eclipse will be around 8.30pm local time.",
+      "zh": "根据地点，日全食的峰值将在当地时间晚上 8:30 左右。",
+      "start": 248.88,
+      "end": 254.76
+    },
+    {
+      "speaker": "",
+      "en": "Many people are travelling to Spain to experience the eclipse.",
+      "zh": "许多人正在前往西班牙体验日食。",
+      "start": 255.56,
+      "end": 258.48
+    },
+    {
+      "speaker": "",
+      "en": "Spanish authorities estimate about 1.5 million additional car journeys will be made in the region.",
+      "zh": "西班牙当局估计，该地区将增加约 150 万次汽车出行。",
+      "start": 259.2,
+      "end": 265.42
+    },
+    {
+      "speaker": "",
+      "en": "And our next headline is about this.",
+      "zh": "我们的下一条头条与此有关。",
+      "start": 266.1,
+      "end": 267.9
+    },
+    {
+      "speaker": "",
+      "en": "This one is from the Guardian, a British newspaper.",
+      "zh": "这条来自英国报纸《卫报》。",
+      "start": 268.36,
+      "end": 270.62
+    },
+    {
+      "speaker": "",
+      "en": "People flocking to Spain to view solar eclipse could spark more devastating wildfires.",
+      "zh": "蜂拥前往西班牙观看日食的人们可能引发更具破坏性的野火。",
+      "start": 271.64,
+      "end": 276.46
+    },
+    {
+      "speaker": "",
+      "en": "And that headline again from the Guardian.",
+      "zh": "再听一遍这条来自《卫报》的头条。",
+      "start": 277.74,
+      "end": 279.38
+    },
+    {
+      "speaker": "",
+      "en": "People flocking to Spain to view solar eclipse could spark more devastating wildfires.",
+      "zh": "蜂拥前往西班牙观看日食的人们可能引发更具破坏性的野火。",
+      "start": 280.18,
+      "end": 284.68
+    },
+    {
+      "speaker": "",
+      "en": "This article discusses fears about wildfires in the areas of Spain with the best views of the eclipse.",
+      "zh": "这篇文章讨论了对西班牙日食最佳观赏地区野火的担忧。",
+      "start": 285.98,
+      "end": 291.42
+    },
+    {
+      "speaker": "",
+      "en": "We're interested in this word flocking from the headline, Becca.",
+      "zh": "Becca，我们对头条中的 flocking 这个词感兴趣。",
+      "start": 292.3,
+      "end": 295.42
+    },
+    {
+      "speaker": "",
+      "en": "Yes, the verb flock means lots of people travel to the same place at the same time.",
+      "zh": "是的，动词 flock 的意思是许多人在同一时间前往同一个地方。",
+      "start": 295.84,
+      "end": 301.12
+    },
+    {
+      "speaker": "",
+      "en": "It comes from the noun flock, which means a large group of animals, such as sheep or birds.",
+      "zh": "它来自名词 flock，意思是一大群动物，如绵羊或鸟类。",
+      "start": 301.4,
+      "end": 306.64
+    },
+    {
+      "speaker": "",
+      "en": "In this story, many people will be travelling to northern Spain because of the eclipse.",
+      "zh": "在这个故事中，许多人将因日食前往西班牙北部。",
+      "start": 307.42,
+      "end": 311.64
+    },
+    {
+      "speaker": "",
+      "en": "They will be flocking to northern Spain.",
+      "zh": "他们将蜂拥前往西班牙北部。",
+      "start": 311.64,
+      "end": 314.0
+    },
+    {
+      "speaker": "",
+      "en": "Flock is quite commonly used in news stories about crowds.",
+      "zh": "flock 在关于人群的新闻报道中相当常用。",
+      "start": 314.86,
+      "end": 318.48
+    },
+    {
+      "speaker": "",
+      "en": "For example, in a heatwave, people might flock to the beach, or shoppers might flock to a particular store if there's a sale on.",
+      "zh": "例如，在热浪中，人们可能会蜂拥前往海滩，或者如果商店有促销，购物者可能会蜂拥前往某家商店。",
+      "start": 319.36,
+      "end": 327.92
+    },
+    {
+      "speaker": "",
+      "en": "We tend to use flock to talk about going to places because people want to.",
+      "zh": "我们倾向于用 flock 来谈论因为人们想去而去的地方。",
+      "start": 328.56,
+      "end": 333.24
+    },
+    {
+      "speaker": "",
+      "en": "It has a sense of excitement.",
+      "zh": "它有一种兴奋感。",
+      "start": 333.62,
+      "end": 334.58
+    },
+    {
+      "speaker": "",
+      "en": "We don't use it to talk about leaving places, so you wouldn't normally say people flocked away from something.",
+      "zh": "我们不用它来谈论离开地方，所以你通常不会说人们蜂拥离开某物。",
+      "start": 335.58,
+      "end": 341.18
+    },
+    {
+      "speaker": "",
+      "en": "We've had flock, travel in large numbers to a place.",
+      "zh": "我们学了 flock：大批前往一个地方。",
+      "start": 345.38,
+      "end": 349.4
+    },
+    {
+      "speaker": "",
+      "en": "For example, crowds flocked to the town centre to watch the parade.",
+      "zh": "例如，人群蜂拥前往市中心观看游行。",
+      "start": 352.14,
+      "end": 355.5
+    },
+    {
+      "speaker": "",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 358.4,
+      "end": 361.78
+    },
+    {
+      "speaker": "",
+      "en": "We're talking about the first solar eclipse in Europe in over 25 years.",
+      "zh": "我们正在谈论 25 多年来欧洲的首次日食。",
+      "start": 362.38,
+      "end": 366.86
+    },
+    {
+      "speaker": "",
+      "en": "So, we know lots of people will be watching the solar eclipse, but you can't actually watch it, right, Becca?",
+      "zh": "我们知道很多人会观看日食，但你实际上不能看它，对吧，Becca？",
+      "start": 367.56,
+      "end": 373.38
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 373.76,
+      "end": 373.98
+    },
+    {
+      "speaker": "",
+      "en": "Looking directly at the sun can damage your eyes even during an eclipse.",
+      "zh": "即使在日食期间，直视太阳也会损害你的眼睛。",
+      "start": 373.98,
+      "end": 379.7
+    },
+    {
+      "speaker": "",
+      "en": "You can wear special eclipse glasses which block out most of the light so you can look at the sun safely.",
+      "zh": "你可以戴特殊的日食眼镜，它能阻挡大部分光线，这样你就可以安全地看太阳。",
+      "start": 380.82,
+      "end": 386.28
+    },
+    {
+      "speaker": "",
+      "en": "Or experts say you can make something called a pinhole projector using paper or cardboard to see how the light changes during the eclipse.",
+      "zh": "或者专家表示，你可以用纸或硬纸板制作一种叫做针孔投影仪的东西，来观察日食期间光线的变化。",
+      "start": 387.02,
+      "end": 395.64
+    },
+    {
+      "speaker": "",
+      "en": "Ahead of the solar eclipse, lots of people have been buying eclipse glasses to get the best view of the event, but experts say people should check they are safe to use.",
+      "zh": "在日食之前，许多人一直在购买日食眼镜，以获得最佳观赏效果，但专家表示人们应该检查它们是否安全使用。",
+      "start": 396.34,
+      "end": 405.0
+    },
+    {
+      "speaker": "",
+      "en": "Let's have another headline.",
+      "zh": "让我们来看另一条头条。",
+      "start": 405.64,
+      "end": 406.92
+    },
+    {
+      "speaker": "",
+      "en": "This headline is from British radio station LBC.",
+      "zh": "这条头条来自英国广播电台 LBC。",
+      "start": 407.86,
+      "end": 411.06
+    },
+    {
+      "speaker": "",
+      "en": "Knock-off eclipse glasses could cause blindness, experts warn before significant solar event. And that headline again from LBC: knock-off eclipse glasses could cause blindness, experts warn before significant solar event. This headline is about the glasses being sold to help people watch the solar eclipse.",
+      "zh": "专家在重大太阳事件前警告，仿冒日食眼镜可能导致失明。再听一遍这条来自 LBC 的头条：专家在重大太阳事件前警告，仿冒日食眼镜可能导致失明。这条头条讲的是出售来帮助人们观看日食的眼镜。",
+      "start": 412.48,
+      "end": 433.04
+    },
+    {
+      "speaker": "",
+      "en": "We're interested in this word knock-off.",
+      "zh": "我们对 knock-off 这个词感兴趣。",
+      "start": 434.06,
+      "end": 436.38
+    },
+    {
+      "speaker": "",
+      "en": "Yes, a knock-off item is a fake item.",
+      "zh": "是的，仿冒品（knock-off item）是假货。",
+      "start": 436.9,
+      "end": 440.24
+    },
+    {
+      "speaker": "",
+      "en": "In this story, experts are warning about knock-off eclipse glasses that could cause blindness.",
+      "zh": "在这个故事中，专家警告仿冒日食眼镜可能导致失明。",
+      "start": 441.3,
+      "end": 447.1
+    },
+    {
+      "speaker": "",
+      "en": "These are glasses being sold which claim to be safe to use during the eclipse, but they are fake and won't protect people's eyes properly.",
+      "zh": "这些是正在出售的眼镜，声称在日食期间使用是安全的，但它们是假的，不能很好地保护人们的眼睛。",
+      "start": 448.04,
+      "end": 455.86
+    },
+    {
+      "speaker": "",
+      "en": "Knock-off products usually closely resemble the real thing, but are much cheaper because they're poor quality.",
+      "zh": "仿冒产品通常与真品非常相似，但便宜得多，因为它们质量差。",
+      "start": 456.34,
+      "end": 462.56
+    },
+    {
+      "speaker": "",
+      "en": "Yes, for example, knock-off designer clothes might look like expensive brands, but they're fake and made more cheaply.",
+      "zh": "是的，例如，仿冒设计师服装可能看起来像昂贵的品牌，但它们是假的，制作更便宜。",
+      "start": 463.38,
+      "end": 470.44
+    },
+    {
+      "speaker": "",
+      "en": "We can use the noun, a knock-off, for example, that t-shirt is a knock-off, or, like in the headline, we can use it as an adjective.",
+      "zh": "我们可以使用名词 a knock-off，例如，那件 T 恤是仿冒品，或者像头条中那样，我们可以将其用作形容词。",
+      "start": 471.4,
+      "end": 478.84
+    },
+    {
+      "speaker": "",
+      "en": "For example, I saw an advert online for some knock-off trainers, but I didn't buy them as the reviews were all terrible.",
+      "zh": "例如，我在网上看到一则仿冒运动鞋的广告，但我没有买，因为评价都很糟糕。",
+      "start": 479.48,
+      "end": 485.7
+    },
+    {
+      "speaker": "",
+      "en": "Another word you might see to describe fake products which closely resemble something more expensive is dupe.",
+      "zh": "你可能看到的另一个形容与更昂贵的东西非常相似的假产品的词是 dupe（平替）。",
+      "start": 485.7,
+      "end": 493.54
+    },
+    {
+      "speaker": "",
+      "en": "So we could say the cheap eclipse glasses are a dupe of the real thing.",
+      "zh": "所以我们可以说便宜的日食眼镜是真品的平替。",
+      "start": 494.26,
+      "end": 498.46
+    },
+    {
+      "speaker": "",
+      "en": "We've had knock-off, fake.",
+      "zh": "我们学了 knock-off：假的；仿冒的。",
+      "start": 501.14,
+      "end": 502.9
+    },
+    {
+      "speaker": "",
+      "en": "For example, my friend bought some knock-off t-shirts online, but when they arrived they were terrible quality.",
+      "zh": "例如，我的朋友在网上买了一些仿冒 T 恤，但当它们到达时质量很差。",
+      "start": 505.13,
+      "end": 511.39
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's it for this episode, Becca.",
+      "zh": "Becca，本期节目就到这里。",
+      "start": 512.79,
+      "end": 514.91
+    },
+    {
+      "speaker": "",
+      "en": "If you're in Europe, we hope that you enjoy the solar eclipse, but remember to stay safe: don't look directly at the sun.",
+      "zh": "如果你在欧洲，我们希望你享受日食，但记得保持安全：不要直视太阳。",
+      "start": 515.33,
+      "end": 521.01
+    },
+    {
+      "speaker": "",
+      "en": "Thanks, Georgie, I'll definitely be making a pinhole projector.",
+      "zh": "谢谢，Georgie，我肯定会制作一个针孔投影仪。",
+      "start": 521.63,
+      "end": 524.97
+    },
+    {
+      "speaker": "",
+      "en": "And if you do manage to see the solar eclipse, why not email us about your experience?",
+      "zh": "如果你确实设法看到了日食，为什么不给我们发电子邮件讲述你的经历呢？",
+      "start": 526.17,
+      "end": 530.55
+    },
+    {
+      "speaker": "",
+      "en": "Our email address is learningenglish@bbc.co.uk.",
+      "zh": "我们的电子邮件地址是 learningenglish@bbc.co.uk。",
+      "start": 531.15,
+      "end": 535.85
+    },
+    {
+      "speaker": "",
+      "en": "We look forward to hearing from you.",
+      "zh": "我们期待收到你的来信。",
+      "start": 536.39,
+      "end": 537.69
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye for now, bye!",
+      "zh": "暂时再见，拜拜！",
+      "start": 538.07,
+      "end": 538.99
+    }
+  ],
+  "duration": 544.99,
+  "transcriptSource": "whisper"
+}

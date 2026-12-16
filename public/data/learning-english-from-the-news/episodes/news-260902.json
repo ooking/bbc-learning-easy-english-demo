@@ -1,0 +1,744 @@
+{
+  "id": "news-260902",
+  "pid": "p0p7hlwl",
+  "title": "Nepal recovering from impact of flash floods",
+  "date": "2026-09-02",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/260902_LEFTN_Nepal_flash_floods_download.mp3",
+  "vpid": "p0p7hkwp",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/260902",
+  "vocab": [
+    {
+      "term": "not over",
+      "definition": "not finished — e.g. Firefighters are working to put out the wildfires, but it’s not over yet. The fires are still spreading.",
+      "zh": "还没结束"
+    },
+    {
+      "term": "trigger",
+      "definition": "cause something to start — e.g. Her offensive comment triggered an argument between the two colleagues.",
+      "zh": "引发；触发"
+    },
+    {
+      "term": "wipe out",
+      "definition": "completely destroy, often in a sudden way — e.g. The hurricane wiped out many of the homes along the coast.",
+      "zh": "摧毁；消灭"
+    },
+    {
+      "definition": "a sudden, powerful flood",
+      "term": "flash flood",
+      "zh": "山洪暴发"
+    },
+    {
+      "definition": "a large area of dense ice that moves slowly",
+      "term": "glacier",
+      "zh": "冰川"
+    },
+    {
+      "definition": "earth and rocks falling down a slope",
+      "term": "landslide",
+      "zh": "山体滑坡"
+    },
+    {
+      "definition": "likely to happen very soon",
+      "term": "imminent",
+      "zh": "迫在眉睫的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "From BBC Learning English, this is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 0.0,
+      "end": 6.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this programme, devastating flash floods on the Nepal-Tibet border, with a death toll of more than 1,000 people.",
+      "zh": "本期节目：尼泊尔-西藏边境发生毁灭性山洪暴发，死亡人数超过 1000 人。",
+      "start": 6.84,
+      "end": 13.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hello, I'm Phil.",
+      "zh": "大家好，我是 Phil。",
+      "start": 18.93,
+      "end": 19.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 20.33,
+      "end": 21.17
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 21.67,
+      "end": 28.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find all the vocabulary and headlines from this episode, as well as a worksheet, on our website,",
+      "zh": "你可以在我们的网站上找到本集的全部词汇和头条，以及一份练习册，",
+      "start": 28.37,
+      "end": 33.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "bbclearningenglish.com.",
+      "zh": "bbclearningenglish.com。",
+      "start": 33.73,
+      "end": 35.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, let's hear more about this story.",
+      "zh": "那么，让我们来听听这个故事的详情。",
+      "start": 36.37,
+      "end": 38.71
+    },
+    {
+      "speaker": "Georgie",
+      "en": "More than 1,000 people have been confirmed dead after last week's flash floods on the border of Nepal and Tibet, according to Nepal's disaster agency.",
+      "zh": "尼泊尔灾害机构表示，上周尼泊尔和西藏边境的山洪暴发已确认造成 1000 多人死亡。",
+      "start": 44.26,
+      "end": 53.32
+    },
+    {
+      "speaker": "",
+      "en": "Almost 4,000 people are still missing.",
+      "zh": "近 4000 人仍然失踪。",
+      "start": 53.94,
+      "end": 56.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "Rescuers are trying to reach hundreds of workers who've been trapped in a large network of tunnels at hydropower sites.",
+      "zh": "救援人员正试图接近被困在水电站大型隧道网络中的数百名工人。",
+      "start": 57.4,
+      "end": 64.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Nepalese Prime Minister Balendra Shah said on Monday that 279 people had been rescued from the sites.",
+      "zh": "尼泊尔总理巴伦德拉·沙阿（Balendra Shah）周一表示，已有 279 人从这些地点获救。",
+      "start": 64.08,
+      "end": 71.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "A key cause of the deadly floods is thought to be a glacier collapse in the Himalayas.",
+      "zh": "致命洪水的一个主要原因被认为是喜马拉雅山脉的冰川崩塌。",
+      "start": 72.18,
+      "end": 76.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "A glacier is a large area of dense ice.",
+      "zh": "冰川是一大片致密的冰。",
+      "start": 77.06,
+      "end": 79.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's have our first headline.",
+      "zh": "让我们来看第一条头条。",
+      "start": 80.62,
+      "end": 81.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This one is from Sky News, an international news organisation.",
+      "zh": "这条来自国际新闻机构天空新闻（Sky News）。",
+      "start": 82.66,
+      "end": 85.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Seven days after the disaster caused by the flash floods in Nepal.",
+      "zh": "尼泊尔山洪暴发造成的灾难发生七天后。",
+      "start": 86.6,
+      "end": 90.18
+    },
+    {
+      "speaker": "",
+      "en": "It's clearly not over.",
+      "zh": "显然还没有结束。",
+      "start": 90.74,
+      "end": 92.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "That headline again from Sky News, an international news organisation: seven days after the disaster caused by the flash floods in Nepal, it's clearly not over.",
+      "zh": "再听一遍这条来自国际新闻机构天空新闻的头条：尼泊尔山洪暴发造成的灾难发生七天后，显然还没有结束。",
+      "start": 93.0,
+      "end": 103.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So this headline quotes Sky News reporter John Sparks, who says that seven days after the floods in Nepal, it's clearly not over.",
+      "zh": "这条头条引用了天空新闻记者约翰·斯帕克斯（John Sparks）的话，他说尼泊尔洪水发生七天后，显然还没有结束。",
+      "start": 103.56,
+      "end": 111.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's look at the meaning of over in this phrase.",
+      "zh": "让我们来看看这个短语中 over 的含义。",
+      "start": 112.06,
+      "end": 114.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, over has lots of meanings, doesn't it?",
+      "zh": "Phil，over 有很多含义，不是吗？",
+      "start": 114.8,
+      "end": 116.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, over often is used as a preposition, for example, the man walked over the bridge.",
+      "zh": "是的，over 经常用作介词，例如，那个人走过了桥。",
+      "start": 116.9,
+      "end": 122.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "Here though, the meaning is similar to finished.",
+      "zh": "不过在这里，含义类似于 finished（结束）。",
+      "start": 123.78,
+      "end": 126.78
+    },
+    {
+      "speaker": "",
+      "en": "If something is not over, it's not finished.",
+      "zh": "如果某事还没有结束（not over），它就没有完成。",
+      "start": 127.42,
+      "end": 130.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, so a week has passed since the floods in Nepal, but the consequences of the floods, the destruction and the loss of life are not over.",
+      "zh": "是的，尼泊尔洪水已经过去一周了，但洪水的后果、破坏和生命损失还没有结束。",
+      "start": 130.64,
+      "end": 138.6
+    },
+    {
+      "speaker": "",
+      "en": "They haven't ended yet.",
+      "zh": "它们还没有结束。",
+      "start": 138.92,
+      "end": 139.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Rescuers are still searching for survivors and many people need help.",
+      "zh": "救援人员仍在搜寻幸存者，许多人需要帮助。",
+      "start": 140.4,
+      "end": 143.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now, of course, this is a really serious context to use over with this meaning, but you can use it in a variety of situations.",
+      "zh": "当然，这是一个非常严肃的语境来使用 over 的这个含义，但你可以在各种情况下使用它。",
+      "start": 143.98,
+      "end": 151.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, so for example, it's September now, so summer in the UK is over.",
+      "zh": "是的，例如，现在是九月，所以英国的夏天结束了。",
+      "start": 152.34,
+      "end": 157.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "People also often use it to describe relationships which have ended.",
+      "zh": "人们也经常用它来形容已经结束的关系。",
+      "start": 157.68,
+      "end": 160.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's over between them.",
+      "zh": "他们之间结束了。",
+      "start": 161.38,
+      "end": 162.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "A useful expression with the word over is over and done with.",
+      "zh": "一个有用的 over 表达是 over and done with（彻底结束）。",
+      "start": 163.02,
+      "end": 167.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "This means something is finished and no longer needs your attention.",
+      "zh": "这意味着某事已经完成，不再需要你的注意。",
+      "start": 168.3,
+      "end": 171.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "It has a sense of relief.",
+      "zh": "它有一种解脱感。",
+      "start": 172.28,
+      "end": 173.28
+    },
+    {
+      "speaker": "Phil",
+      "en": "For example, I'm so glad exam season is over and done with.",
+      "zh": "例如，我很高兴考试季彻底结束了。",
+      "start": 173.28,
+      "end": 178.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, it's also something we say when we want to stop procrastinating.",
+      "zh": "是的，这也是我们想停止拖延时说的话。",
+      "start": 178.76,
+      "end": 182.0
+    },
+    {
+      "speaker": "",
+      "en": "For example, I know you don't want to clean your bedroom, but come on, let's just get it over and done with.",
+      "zh": "例如，我知道你不想打扫卧室，但来吧，让我们把它彻底做完。",
+      "start": 182.68,
+      "end": 187.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We've had not over, not finished.",
+      "zh": "我们学了 not over：还没有结束。",
+      "start": 191.37,
+      "end": 194.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, firefighters are working to put out the wildfires, but it's not over yet.",
+      "zh": "例如，消防员正在努力扑灭野火，但还没有结束。",
+      "start": 197.34,
+      "end": 202.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The fires are still spreading.",
+      "zh": "火势仍在蔓延。",
+      "start": 203.0,
+      "end": 204.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 204.22,
+      "end": 212.72
+    },
+    {
+      "speaker": "Phil",
+      "en": "Today, we're talking about what's happened since the flash floods in Nepal last week.",
+      "zh": "今天我们谈的是上周尼泊尔山洪暴发后发生的事情。",
+      "start": 213.34,
+      "end": 218.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Flash floods and landslides on the Nepal-Tibet border have caused widespread damage, leaving more than 1,000 dead and thousands more missing.",
+      "zh": "尼泊尔-西藏边境的山洪暴发和山体滑坡造成了广泛破坏，造成 1000 多人死亡，数千人失踪。",
+      "start": 219.26,
+      "end": 227.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But what caused it?",
+      "zh": "但是什么导致了它？",
+      "start": 227.86,
+      "end": 228.58
+    },
+    {
+      "speaker": "Phil",
+      "en": "Initially, many believed that an earthquake had caused a landslide, which then caused the devastating floods.",
+      "zh": "最初，许多人认为地震导致了山体滑坡，进而导致了毁灭性的洪水。",
+      "start": 228.9,
+      "end": 234.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "However, the US",
+      "zh": "然而，美国",
+      "start": 234.98,
+      "end": 236.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Geological Survey later confirmed that the disaster was caused by a glacial collapse, when a glacier, or part of a glacier, breaks up.",
+      "zh": "地质调查局后来证实，这场灾难是由冰川崩塌造成的，即冰川或冰川的一部分破裂。",
+      "start": 236.84,
+      "end": 244.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "China has warned that there's a newly formed lake near the Nepal-Tibet border, which could cause a second flooding.",
+      "zh": "中国警告说，尼泊尔-西藏边境附近有一个新形成的湖泊，可能导致第二次洪水。",
+      "start": 245.24,
+      "end": 252.72
+    },
+    {
+      "speaker": "Phil",
+      "en": "But experts have told the BBC that it's possible that the lake could drain out naturally over time.",
+      "zh": "但专家告诉 BBC，湖泊可能会随着时间自然排水。",
+      "start": 253.4,
+      "end": 259.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Nepalese Prime Minister Balendra Shah said: this incident indicates that the risks we face in the Himalayan region are increasing alongside climate change.",
+      "zh": "尼泊尔总理巴伦德拉·沙阿表示：这一事件表明，我们在喜马拉雅地区面临的风险正随着气候变化而增加。",
+      "start": 259.12,
+      "end": 269.08
+    },
+    {
+      "speaker": "",
+      "en": "Let's have another headline.",
+      "zh": "让我们来看另一条头条。",
+      "start": 269.7,
+      "end": 270.82
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is from the Independent, a British news site.",
+      "zh": "这条来自英国新闻网站《独立报》。",
+      "start": 271.5,
+      "end": 273.72
+    },
+    {
+      "speaker": "",
+      "en": "What triggered Nepal flash floods?",
+      "zh": "什么引发了尼泊尔山洪暴发？",
+      "start": 274.66,
+      "end": 276.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "And why are experts worried a second flood is imminent?",
+      "zh": "为什么专家担心第二次洪水迫在眉睫？",
+      "start": 277.1,
+      "end": 280.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that headline again from the Independent, a British news site.",
+      "zh": "再听一遍这条来自英国新闻网站《独立报》的头条。",
+      "start": 280.96,
+      "end": 284.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What triggered Nepal flash floods?",
+      "zh": "什么引发了尼泊尔山洪暴发？",
+      "start": 284.16,
+      "end": 286.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And why are experts worried a second flood is imminent?",
+      "zh": "为什么专家担心第二次洪水迫在眉睫？",
+      "start": 286.88,
+      "end": 289.7
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, this article is about the causes of the flash floods in Nepal and asks whether a second flood is imminent.",
+      "zh": "这篇文章讲的是尼泊尔山洪暴发的原因，并询问第二次洪水是否迫在眉睫。",
+      "start": 290.48,
+      "end": 297.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Imminent means likely to happen soon.",
+      "zh": "imminent 的意思是可能很快发生。",
+      "start": 298.22,
+      "end": 300.28
+    },
+    {
+      "speaker": "",
+      "en": "But we're looking at the verb trigger here.",
+      "zh": "但我们要看的是动词 trigger。",
+      "start": 301.22,
+      "end": 303.8
+    },
+    {
+      "speaker": "",
+      "en": "What can you tell us about it, Georgie?",
+      "zh": "Georgie，你能告诉我们吗？",
+      "start": 304.14,
+      "end": 305.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, what triggered Nepal flash floods is the question in the headline.",
+      "zh": "是的，头条中的问题是：什么引发了尼泊尔山洪暴发？",
+      "start": 305.72,
+      "end": 309.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Here, trigger means cause something to start.",
+      "zh": "在这里，trigger 的意思是导致某事开始。",
+      "start": 309.92,
+      "end": 312.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It might help to think of the literal meaning of trigger.",
+      "zh": "想想 trigger 的字面意思可能会有帮助。",
+      "start": 313.16,
+      "end": 315.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, trigger as a noun is something you pull on a gun.",
+      "zh": "是的，trigger 作为名词是你在枪上扣动的东西。",
+      "start": 315.98,
+      "end": 321.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "You pull the trigger to set off the gun to shoot.",
+      "zh": "你扣动扳机来开枪射击。",
+      "start": 321.64,
+      "end": 324.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's literal.",
+      "zh": "这是字面意思。",
+      "start": 325.16,
+      "end": 325.7
+    },
+    {
+      "speaker": "Phil",
+      "en": "Metaphorically, if you trigger something, you cause it to start a bit like pulling a trigger on a gun.",
+      "zh": "比喻地，如果你触发某事，你导致它开始，有点像扣动枪的扳机。",
+      "start": 326.92,
+      "end": 333.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, scientists now think that a glacial collapse triggered the flash floods in Nepal.",
+      "zh": "所以，科学家现在认为冰川崩塌引发了尼泊尔的山洪暴发。",
+      "start": 333.96,
+      "end": 338.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The glacial collapse was the trigger.",
+      "zh": "冰川崩塌是触发因素。",
+      "start": 339.52,
+      "end": 341.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "Another example could be the financial scandal triggered the CEO's resignation.",
+      "zh": "另一个例子可能是金融丑闻引发了首席执行官的辞职。",
+      "start": 341.94,
+      "end": 347.04
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it caused him to resign.",
+      "zh": "是的，它导致他辞职。",
+      "start": 347.68,
+      "end": 349.3
+    },
+    {
+      "speaker": "",
+      "en": "We've had trigger, cause something to start.",
+      "zh": "我们学了 trigger：导致某事开始。",
+      "start": 352.8,
+      "end": 356.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, her offensive comment triggered an argument between the two colleagues.",
+      "zh": "例如，她的冒犯性评论引发了两位同事之间的争吵。",
+      "start": 357.68,
+      "end": 362.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 366.88,
+      "end": 370.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We're talking about the aftermath of the flash floods in Nepal.",
+      "zh": "我们正在谈论尼泊尔山洪暴发的后果。",
+      "start": 370.14,
+      "end": 373.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "As the search for survivors from last week's flash floods continues, the cleanup operation has also begun.",
+      "zh": "随着搜寻上周山洪暴发幸存者的工作继续，清理行动也已开始。",
+      "start": 374.56,
+      "end": 381.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Locals are coming together to clean up hospitals and schools which are covered in mud and debris after the floods.",
+      "zh": "当地人正在齐心协力清理洪水后被泥浆和碎片覆盖的医院和学校。",
+      "start": 381.78,
+      "end": 387.76
+    },
+    {
+      "speaker": "",
+      "en": "Let's have our next headline.",
+      "zh": "让我们来看下一条头条。",
+      "start": 388.34,
+      "end": 389.52
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is from Bloomberg, an international news organisation: flood-hit Nepal unsure how to rebuild with landscape wiped out.",
+      "zh": "这条来自国际新闻机构彭博社：遭受洪水袭击的尼泊尔不确定如何在地貌被摧毁的情况下重建。",
+      "start": 390.02,
+      "end": 398.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that headline again: flood-hit Nepal unsure how to rebuild with landscape wiped out. And that's from Bloomberg.",
+      "zh": "再听一遍这条头条：遭受洪水袭击的尼泊尔不确定如何在地貌被摧毁的情况下重建。这条来自彭博社。",
+      "start": 398.56,
+      "end": 405.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "This headline is about the aftermath of the floods and how Nepal will recover after so much destruction.",
+      "zh": "这条头条讲的是洪水的后果，以及尼泊尔在如此大的破坏后将如何恢复。",
+      "start": 406.7,
+      "end": 413.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "It says the landscape is wiped out.",
+      "zh": "它说地貌被摧毁了（wiped out）。",
+      "start": 414.04,
+      "end": 416.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "What does this phrasal verb wipe out mean, Georgie?",
+      "zh": "Georgie，wipe out 这个短语动词是什么意思？",
+      "start": 417.3,
+      "end": 420.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, if something is wiped out, it is completely destroyed or removed, often in quite a sudden way.",
+      "zh": "如果某物被摧毁（wiped out），它就被完全摧毁或移除，往往以相当突然的方式。",
+      "start": 420.6,
+      "end": 425.98
+    },
+    {
+      "speaker": "",
+      "en": "If a landscape has been wiped out, it's been destroyed or changed, so many buildings, roads or parts of the land are not there in the same form.",
+      "zh": "如果地貌被摧毁，它就被摧毁或改变了，所以许多建筑物、道路或土地的一部分不再以同样的形式存在。",
+      "start": 426.5,
+      "end": 434.28
+    },
+    {
+      "speaker": "Phil",
+      "en": "Wipe something out is often used to talk about environmental issues.",
+      "zh": "wipe something out 常用于谈论环境问题。",
+      "start": 434.78,
+      "end": 438.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "For example, deforestation has wiped out many species' habitats.",
+      "zh": "例如，森林砍伐摧毁了许多物种的栖息地。",
+      "start": 438.98,
+      "end": 442.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's also commonly used to talk about extinction when an entire species dies.",
+      "zh": "它也常用于谈论灭绝，即整个物种死亡。",
+      "start": 443.88,
+      "end": 448.16
+    },
+    {
+      "speaker": "",
+      "en": "For example, most scientists believe an asteroid wiped out the dinosaurs.",
+      "zh": "例如，大多数科学家认为一颗小行星消灭了恐龙。",
+      "start": 448.76,
+      "end": 452.3
+    },
+    {
+      "speaker": "",
+      "en": "Of course.",
+      "zh": "当然。",
+      "start": 452.3,
+      "end": 452.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "Wipe out can be used more generally to talk about mass destruction, so we can also use it to talk about war, for example.",
+      "zh": "wipe out 可以更普遍地用于谈论大规模破坏，所以我们也可以用它来谈论战争，例如。",
+      "start": 453.54,
+      "end": 460.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We've had wipe out, completely destroy, often in a sudden way.",
+      "zh": "我们学了 wipe out：完全摧毁，往往以突然的方式。",
+      "start": 463.48,
+      "end": 468.12
+    },
+    {
+      "speaker": "",
+      "en": "For example, the hurricane wiped out many of the homes along the coast.",
+      "zh": "例如，飓风摧毁了沿海的许多房屋。",
+      "start": 469.42,
+      "end": 473.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's it for this episode of Learning English from the News.",
+      "zh": "本期《Learning English from the News》就到这里。",
+      "start": 475.36,
+      "end": 478.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you want to learn more English to talk about climate and the weather,",
+      "zh": "如果你想学习更多关于气候和天气的英语，",
+      "start": 478.66,
+      "end": 482.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "we have a brand new series called How We Talk About Weather, and you can find the link for it in the notes under this programme.",
+      "zh": "我们有一个全新的系列叫《How We Talk About Weather》，你可以在本期节目下方的说明中找到链接。",
+      "start": 483.42,
+      "end": 490.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "暂时再见。",
+      "start": 491.18,
+      "end": 491.94
+    }
+  ],
+  "duration": 499.36,
+  "transcriptSource": "whisper"
+}

@@ -1,0 +1,667 @@
+{
+  "id": "news-260916",
+  "pid": "p0p9vzx2",
+  "title": "Humans could lose control of AI systems, AI boss says",
+  "date": "2026-09-16",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/260916_LEFTN_could_AI_kill_us_all_download.mp3",
+  "vpid": "p0p9vywg",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/260916",
+  "vocab": [
+    {
+      "term": "kill switch",
+      "definition": "emergency stop mechanism — e.g. It's good to know how to use the kill switch on your phone in case it gets stolen.",
+      "zh": "紧急关闭开关"
+    },
+    {
+      "term": "slowdown",
+      "definition": "reduction in speed — e.g. Environmentalists have called for a slowdown in production of plastics.",
+      "zh": "放缓；减速"
+    },
+    {
+      "term": "hoax",
+      "definition": "something designed to trick people — e.g. Despite all the evidence, some people still believe that the moon landings were a hoax.",
+      "zh": "骗局；恶作剧"
+    },
+    {
+      "definition": "required by law or rules; you must do it",
+      "term": "mandatory",
+      "zh": "强制性的"
+    },
+    {
+      "definition": "control something with rules",
+      "term": "regulate",
+      "zh": "监管；规范"
+    },
+    {
+      "definition": "a person or company trying to be more successful than others",
+      "term": "competitor",
+      "zh": "竞争者"
+    },
+    {
+      "definition": "power and influence over others",
+      "term": "dominance",
+      "zh": "主导地位"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "From BBC Learning English, this is Learning English from the News.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》。",
+      "start": 0.0,
+      "end": 3.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 3.84,
+      "end": 5.58
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, could AI kill us all?",
+      "zh": "本期节目：AI 会杀死我们所有人吗？",
+      "start": 6.12,
+      "end": 9.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello, I'm Georgie.",
+      "zh": "大家好，我是 Georgie。",
+      "start": 13.66,
+      "end": 15.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 15.28,
+      "end": 15.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 16.26,
+      "end": 21.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can find all the vocabulary and headlines from this episode as well as a worksheet on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及一份练习册。",
+      "start": 22.44,
+      "end": 30.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Okay Phil, let's hear more about this story.",
+      "zh": "好的，Phil，让我们来听听这个故事的详情。",
+      "start": 30.6,
+      "end": 33.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "Head of Anthropic, Dario Amodei, published an essay explaining how he feared that humans could lose control of AI systems.",
+      "zh": "Anthropic 负责人达里奥·阿莫代（Dario Amodei）发表了一篇文章，解释了他如何担心人类可能失去对 AI 系统的控制。",
+      "start": 39.68,
+      "end": 47.54
+    },
+    {
+      "speaker": "",
+      "en": "Following recent hacking incidents, Amodei said that it is possible that AI systems could attempt to take over the entire internet in future.",
+      "zh": "在最近的黑客事件之后，阿莫代表示，AI 系统未来有可能试图接管整个互联网。",
+      "start": 48.14,
+      "end": 56.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "He suggested that controls and checks should be introduced to the development process.",
+      "zh": "他建议应在开发过程中引入控制和检查。",
+      "start": 57.14,
+      "end": 61.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Heads of other rival AI companies have expressed some support for Amodei's position.",
+      "zh": "其他竞争对手 AI 公司的负责人对阿莫代的立场表示了一定支持。",
+      "start": 61.02,
+      "end": 65.7
+    },
+    {
+      "speaker": "",
+      "en": "Meanwhile, AI experts have raised fears that AI systems could decide in future to kill all humans.",
+      "zh": "与此同时，AI 专家警告称，AI 系统未来可能决定杀死所有人类。",
+      "start": 66.6,
+      "end": 73.84
+    },
+    {
+      "speaker": "Georgie",
+      "en": "These experts have said that the risks include cyber-attacks, biological warfare and disruption to economies.",
+      "zh": "这些专家表示，风险包括网络攻击、生物战和经济破坏。",
+      "start": 74.42,
+      "end": 80.6
+    },
+    {
+      "speaker": "",
+      "en": "These statements have been criticised.",
+      "zh": "这些言论受到了批评。",
+      "start": 81.2,
+      "end": 82.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "Some have said that the fears are exaggerated, while others have suggested that AI companies are overstating the potential impact of AI so that their companies maintain a high value.",
+      "zh": "一些人表示这些担忧被夸大了，而另一些人则认为 AI 公司夸大了 AI 的潜在影响，以便其公司保持高价值。",
+      "start": 83.7,
+      "end": 95.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Others have suggested that AI companies want regulators to block their competitors.",
+      "zh": "还有人认为，AI 公司希望监管机构阻止其竞争对手。",
+      "start": 95.98,
+      "end": 100.24
+    },
+    {
+      "speaker": "",
+      "en": "Jack Clark, another Anthropic co-founder, has made a specific suggestion, saying that every AI system should have a way of being shut down.",
+      "zh": "Anthropic 的另一位联合创始人杰克·克拉克（Jack Clark）提出了一个具体建议，称每个 AI 系统都应该有一种关闭方式。",
+      "start": 101.12,
+      "end": 110.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that is what our first headline is about.",
+      "zh": "这正是我们的第一条头条所讲的内容。",
+      "start": 111.0,
+      "end": 113.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This one is from BBC News.",
+      "zh": "这条来自 BBC 新闻。",
+      "start": 113.5,
+      "end": 114.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "AI kill switch may need to be mandatory.",
+      "zh": "AI 紧急关闭开关可能需要强制设置。",
+      "start": 115.84,
+      "end": 118.36
+    },
+    {
+      "speaker": "",
+      "en": "Anthropic co-founder tells BBC.",
+      "zh": "Anthropic 联合创始人告诉 BBC。",
+      "start": 119.0,
+      "end": 120.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that headline again from BBC News.",
+      "zh": "再听一遍这条来自 BBC 新闻的头条。",
+      "start": 121.46,
+      "end": 123.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "AI kill switch may need to be mandatory.",
+      "zh": "AI 紧急关闭开关可能需要强制设置。",
+      "start": 124.22,
+      "end": 126.78
+    },
+    {
+      "speaker": "Phil",
+      "en": "Anthropic co-founder tells BBC.",
+      "zh": "Anthropic 联合创始人告诉 BBC。",
+      "start": 127.26,
+      "end": 129.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Anthropic's co-founder has said that kill switches for AI should be mandatory.",
+      "zh": "Anthropic 的联合创始人表示，AI 的紧急关闭开关应该是强制性的。",
+      "start": 129.88,
+      "end": 134.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That means you have to have them.",
+      "zh": "这意味着你必须设置它们。",
+      "start": 135.62,
+      "end": 136.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Phil, what is a kill switch?",
+      "zh": "Phil，什么是紧急关闭开关（kill switch）？",
+      "start": 137.42,
+      "end": 139.18
+    },
+    {
+      "speaker": "",
+      "en": "OK, well, a physical kill switch is an emergency stop button for machinery.",
+      "zh": "好的，物理紧急关闭开关是机器的紧急停止按钮。",
+      "start": 139.84,
+      "end": 145.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "Imagine a big red button.",
+      "zh": "想象一个大红按钮。",
+      "start": 145.56,
+      "end": 147.2
+    },
+    {
+      "speaker": "",
+      "en": "It's a control that can be used to shut off power quickly for safety reasons, and they're used if the machine could become dangerous.",
+      "zh": "它是一种可以快速切断电源以确保安全的控制装置，如果机器可能变得危险，就会使用它。",
+      "start": 147.82,
+      "end": 156.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, so they can be found in factory machinery, gym equipment and some cars, trucks and boats.",
+      "zh": "是的，它们可以在工厂机器、健身器材以及一些汽车、卡车和船只中找到。",
+      "start": 156.84,
+      "end": 162.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In these examples, they are usually physical switches or buttons.",
+      "zh": "在这些例子中，它们通常是物理开关或按钮。",
+      "start": 162.74,
+      "end": 165.78
+    },
+    {
+      "speaker": "",
+      "en": "Smartphones may also have a kill switch function that can be activated remotely if they're stolen to stop the thief being able to use the phone.",
+      "zh": "智能手机也可能具有紧急关闭功能，如果被盗，可以远程激活，以阻止小偷使用手机。",
+      "start": 166.88,
+      "end": 175.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The co-founder of Anthropic is talking about a similar mechanism where humans would be able to quickly turn off an AI system that was becoming dangerous.",
+      "zh": "Anthropic 的联合创始人谈论的是一种类似机制，人类可以快速关闭变得危险的 AI 系统。",
+      "start": 175.54,
+      "end": 184.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "He says that AI systems should have a kill switch.",
+      "zh": "他说 AI 系统应该有紧急关闭开关。",
+      "start": 184.92,
+      "end": 187.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We've had kill switch, an emergency stop mechanism.",
+      "zh": "我们学了 kill switch：紧急停止机制。",
+      "start": 192.61,
+      "end": 196.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, it's good to know how to use the kill switch on your phone in case it gets stolen.",
+      "zh": "例如，了解如何使用手机上的紧急关闭开关是很好的，以防它被盗。",
+      "start": 201.97,
+      "end": 206.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 210.61,
+      "end": 214.19
+    },
+    {
+      "speaker": "",
+      "en": "We're talking about calls to regulate the development of AI systems.",
+      "zh": "我们正在谈论监管 AI 系统开发的呼吁。",
+      "start": 214.89,
+      "end": 219.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A lot of the concern around AI is that development is progressing too fast.",
+      "zh": "对 AI 的许多担忧在于开发进展太快。",
+      "start": 219.71,
+      "end": 223.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's being developed before many people have probably thought about how it can be controlled.",
+      "zh": "它正在许多人可能还没想过如何控制它之前就被开发出来。",
+      "start": 224.55,
+      "end": 228.87
+    },
+    {
+      "speaker": "",
+      "en": "The suggested regulations that industry figures are calling for could lead to development becoming slower.",
+      "zh": "业界人士呼吁的建议法规可能导致开发速度变慢。",
+      "start": 230.17,
+      "end": 236.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Some critics have questioned what the real reasons are behind these calls for regulation and slower development.",
+      "zh": "一些批评者质疑这些监管和放缓开发呼吁背后的真正原因。",
+      "start": 237.13,
+      "end": 242.75
+    },
+    {
+      "speaker": "",
+      "en": "And that's what our next headline is doing.",
+      "zh": "这正是我们的下一条头条所做的。",
+      "start": 242.75,
+      "end": 246.03
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is from Business Insider, an international business website.",
+      "zh": "这条来自国际商业网站 Business Insider。",
+      "start": 246.73,
+      "end": 250.23
+    },
+    {
+      "speaker": "",
+      "en": "The timing of AI leaders' calls for a slowdown is too convenient to ignore.",
+      "zh": "AI 领导人呼吁放缓的时机太方便了，不容忽视。",
+      "start": 251.29,
+      "end": 256.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that headline again from Business Insider: the timing of AI leaders' calls for a slowdown is too convenient to ignore.",
+      "zh": "再听一遍这条来自 Business Insider 的头条：AI 领导人呼吁放缓的时机太方便了，不容忽视。",
+      "start": 257.59,
+      "end": 264.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "This headline is suggesting that we should question the reasons why some leaders of AI companies are calling for regulation.",
+      "zh": "这条头条暗示我们应该质疑一些 AI 公司领导人呼吁监管的原因。",
+      "start": 265.63,
+      "end": 272.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The writer of the article feels that these leaders want to make it harder for competitors to catch up with them.",
+      "zh": "文章作者认为，这些领导人想让竞争对手更难赶上他们。",
+      "start": 272.89,
+      "end": 278.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now, you probably know the verb slow down, reduce the speed of something, but in this headline we have the noun, a slowdown, and that's what we're going to learn.",
+      "zh": "你可能知道动词 slow down，意思是降低某物的速度，但在这条头条中我们有名词 slowdown，这正是我们要学习的。",
+      "start": 279.01,
+      "end": 289.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, it can mean different things.",
+      "zh": "是的，它可以有不同的含义。",
+      "start": 289.67,
+      "end": 291.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this story, it is specifically about adding checks and controls to the development process of AI tools, which could slow down the pace of development.",
+      "zh": "在这个故事中，它具体指的是在 AI 工具的开发过程中增加检查和控制，这可能会减慢开发速度。",
+      "start": 291.71,
+      "end": 300.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "More generally, it means a reduction in speed.",
+      "zh": "更一般地说，它意味着速度降低。",
+      "start": 301.13,
+      "end": 303.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "If we talk about an economic slowdown, it means that bad economic conditions have made the economy grow more slowly.",
+      "zh": "如果我们谈论经济放缓（economic slowdown），意思是糟糕的经济状况使经济增长更慢。",
+      "start": 304.51,
+      "end": 310.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Particularly in American English, a slowdown can also be a form of protest.",
+      "zh": "特别是在美式英语中，slowdown 也可以是一种抗议形式。",
+      "start": 311.47,
+      "end": 315.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Workers in a company may deliberately work slowly as a protest about their pay or working conditions.",
+      "zh": "公司员工可能会故意放慢工作速度，以抗议他们的工资或工作条件。",
+      "start": 316.07,
+      "end": 321.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They may go on a slowdown.",
+      "zh": "他们可能会怠工（go on a slowdown）。",
+      "start": 322.03,
+      "end": 323.63
+    },
+    {
+      "speaker": "",
+      "en": "And just notice the pronunciation here.",
+      "zh": "请注意这里的发音。",
+      "start": 324.19,
+      "end": 326.69
+    },
+    {
+      "speaker": "Phil",
+      "en": "The verb slow down has got stress on down, whereas the noun...",
+      "zh": "动词 slow down 的重音在 down 上，而名词……",
+      "start": 327.35,
+      "end": 332.59
+    },
+    {
+      "speaker": "Phil",
+      "en": "Slowdown has the stress on slow.",
+      "zh": "slowdown 的重音在 slow 上。",
+      "start": 332.97,
+      "end": 335.37
+    },
+    {
+      "speaker": "",
+      "en": "We've had slowdown, a reduction in speed.",
+      "zh": "我们学了 slowdown：速度降低；放缓。",
+      "start": 339.78,
+      "end": 343.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, environmentalists have called for a slowdown in production of plastics.",
+      "zh": "例如，环保主义者呼吁减缓塑料生产。",
+      "start": 347.04,
+      "end": 351.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 358.25,
+      "end": 361.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We're talking about possible risks of AI.",
+      "zh": "我们正在谈论 AI 的可能风险。",
+      "start": 361.65,
+      "end": 363.73
+    },
+    {
+      "speaker": "Phil",
+      "en": "US President Donald Trump has suggested that regulation could stop US dominance in the sector.",
+      "zh": "美国总统唐纳德·特朗普表示，监管可能会阻止美国在该领域的主导地位。",
+      "start": 364.37,
+      "end": 369.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The Chinese government has also criticised proposals to regulate AI.",
+      "zh": "中国政府也批评了监管 AI 的提议。",
+      "start": 370.35,
+      "end": 374.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's have our next headline.",
+      "zh": "让我们来看下一条头条。",
+      "start": 374.67,
+      "end": 375.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "And this is from CNN, a US-based news channel.",
+      "zh": "这条来自美国新闻频道 CNN。",
+      "start": 376.21,
+      "end": 379.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "Trump dismisses AI alarms as a hoax, worrying White House officials.",
+      "zh": "特朗普将 AI 警报斥为骗局，令白宫官员担忧。",
+      "start": 380.43,
+      "end": 384.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And that headline again from CNN.",
+      "zh": "再听一遍这条来自 CNN 的头条。",
+      "start": 385.51,
+      "end": 387.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Trump dismisses AI alarms as a hoax, worrying White House officials.",
+      "zh": "特朗普将 AI 警报斥为骗局，令白宫官员担忧。",
+      "start": 387.85,
+      "end": 392.01
+    },
+    {
+      "speaker": "",
+      "en": "Donald Trump has said that worries about AI are nothing but a hoax and that's the word we're going to learn now.",
+      "zh": "唐纳德·特朗普表示，对 AI 的担忧不过是一场骗局，这正是我们现在要学习的词。",
+      "start": 393.09,
+      "end": 399.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, something that is a hoax is not true.",
+      "zh": "是的，骗局（hoax）是不真实的。",
+      "start": 399.89,
+      "end": 402.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Not only that, it's something that has been planned to deceive people.",
+      "zh": "不仅如此，它还是计划用来欺骗人们的东西。",
+      "start": 402.85,
+      "end": 406.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "President Trump is saying that he believes that the fears about AI are invented.",
+      "zh": "特朗普总统表示，他认为对 AI 的担忧是捏造的。",
+      "start": 406.67,
+      "end": 410.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "He suggested that people want to disadvantage American companies and end their dominance of the AI sector.",
+      "zh": "他认为人们想让美国公司处于不利地位，结束它们在 AI 领域的主导地位。",
+      "start": 411.21,
+      "end": 417.01
+    },
+    {
+      "speaker": "Phil",
+      "en": "A hoax could be something that's designed to steal money or create serious harm and disruption, but they can also be for attention or even entertainment.",
+      "zh": "骗局可能是旨在窃取金钱或造成严重伤害和破坏的东西，但它们也可以是为了吸引注意力甚至娱乐。",
+      "start": 417.71,
+      "end": 426.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "People have created harm and disruption through things like bomb hoaxes where someone reports that a bomb has been placed somewhere when it hasn't.",
+      "zh": "人们通过炸弹骗局等手段造成伤害和破坏，有人报告某处放置了炸弹，而实际上并没有。",
+      "start": 426.93,
+      "end": 434.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "Through history, many people have claimed discoveries of important or magical things that later turn out to have been hoaxes.",
+      "zh": "纵观历史，许多人声称发现了重要或神奇的事物，后来证明是骗局。",
+      "start": 434.59,
+      "end": 441.79
+    },
+    {
+      "speaker": "Phil",
+      "en": "Pictures of the Loch Ness Monster, which claimed to be photographs, were later proven to be hoaxes.",
+      "zh": "尼斯湖水怪的照片，声称是照片，后来被证明是骗局。",
+      "start": 442.33,
+      "end": 447.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We've had hoax, something designed to trick people.",
+      "zh": "我们学了 hoax：旨在欺骗人们的东西。",
+      "start": 450.89,
+      "end": 454.07
+    },
+    {
+      "speaker": "",
+      "en": "For example, despite all the evidence, some people still believe that the moon landings were a hoax.",
+      "zh": "例如，尽管有所有证据，一些人仍然相信登月是一场骗局。",
+      "start": 454.67,
+      "end": 460.07
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's it for this episode of Learning English from the News.",
+      "zh": "本期《Learning English from the News》就到这里。",
+      "start": 461.05,
+      "end": 463.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We'll be back next week with another news story.",
+      "zh": "我们下周将带着另一则新闻故事回来。",
+      "start": 463.89,
+      "end": 466.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you want to improve your English even more, check out our new improved homepage.",
+      "zh": "如果你想进一步提高英语水平，可以查看我们新改进的主页。",
+      "start": 466.27,
+      "end": 472.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's even easier to find the programmes you want, and that's at bbclearningenglish.com.",
+      "zh": "现在更容易找到你想要的节目了，网址是 bbclearningenglish.com。",
+      "start": 472.91,
+      "end": 477.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye for now.",
+      "zh": "暂时再见。",
+      "start": 478.15,
+      "end": 478.79
+    }
+  ],
+  "duration": 485.89,
+  "transcriptSource": "whisper"
+}
