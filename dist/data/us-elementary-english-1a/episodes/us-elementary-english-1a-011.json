@@ -1,0 +1,419 @@
+{
+  "id": "us-elementary-english-1a-011",
+  "pid": "2009534369559089152",
+  "title": "2-5 The Circus Elephant",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/d118d616-bf4b-4872-92b2-2a06e139d58c.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/d118d616-bf4b-4872-92b2-2a06e139d58c.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 176.75,
+  "vocab": [
+    {
+      "term": "circus",
+      "definition": "a show with animals and people doing tricks",
+      "zh": "马戏团"
+    },
+    {
+      "term": "elephant",
+      "definition": "a very big gray animal with a long nose",
+      "zh": "大象"
+    },
+    {
+      "term": "parade",
+      "definition": "people or animals walking together for others to watch",
+      "zh": "游行"
+    },
+    {
+      "term": "squirrel",
+      "definition": "a small animal with a long tail that eats nuts",
+      "zh": "松鼠"
+    },
+    {
+      "term": "winter",
+      "definition": "the coldest season of the year",
+      "zh": "冬天"
+    },
+    {
+      "term": "nuts",
+      "definition": "hard seeds that some animals eat",
+      "zh": "坚果"
+    },
+    {
+      "term": "drum",
+      "definition": "a musical instrument you hit",
+      "zh": "鼓"
+    },
+    {
+      "term": "run away",
+      "definition": "to leave a place quickly and secretly",
+      "zh": "逃跑"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Baby Elephant was not happy.",
+      "zh": "小象宝宝不开心。",
+      "start": 0.0,
+      "end": 6.46
+    },
+    {
+      "speaker": "",
+      "en": "I don't like the circus, he said.",
+      "zh": "“我不喜欢马戏团，”他说。",
+      "start": 7.36,
+      "end": 9.36
+    },
+    {
+      "speaker": "",
+      "en": "I don't want to put on a funny hat and do tricks for boys and girls.",
+      "zh": "我不想戴上滑稽的帽子，给男孩女孩们表演把戏。",
+      "start": 10.06,
+      "end": 14.41
+    },
+    {
+      "speaker": "",
+      "en": "I don't want to walk downtown in the parade.",
+      "zh": "我不想在游行里走过大街。",
+      "start": 15.15,
+      "end": 18.21
+    },
+    {
+      "speaker": "",
+      "en": "I don't want to stand here.",
+      "zh": "我不想站在这里。",
+      "start": 19.02,
+      "end": 20.5
+    },
+    {
+      "speaker": "",
+      "en": "I want something, he said.",
+      "zh": "“我想要点什么，”他说。",
+      "start": 20.98,
+      "end": 22.68
+    },
+    {
+      "speaker": "",
+      "en": "But I don't know what I want.",
+      "zh": "但我不知道自己想要什么。",
+      "start": 23.28,
+      "end": 25.22
+    },
+    {
+      "speaker": "",
+      "en": "Soon, everyone in the circus began to get ready for the parade.",
+      "zh": "不一会儿，马戏团里的大家都开始为游行做准备。",
+      "start": 26.12,
+      "end": 30.65
+    },
+    {
+      "speaker": "",
+      "en": "Then the big drum began to say, Come, come, come, come.",
+      "zh": "然后大鼓开始咚咚地响，好像在说：“来吧，来吧，来吧，来吧。”",
+      "start": 31.31,
+      "end": 36.9
+    },
+    {
+      "speaker": "",
+      "en": "Baby Elephant said, “Now I know what I want.”",
+      "zh": "小象宝宝说：“现在我知道我想要什么了。”",
+      "start": 36.96,
+      "end": 41.04
+    },
+    {
+      "speaker": "",
+      "en": "I want to run away.",
+      "zh": "我想逃跑。",
+      "start": 41.59,
+      "end": 43.19
+    },
+    {
+      "speaker": "",
+      "en": "So Baby Elephant ran away from the circus.",
+      "zh": "于是小象宝宝从马戏团逃跑了。",
+      "start": 43.25,
+      "end": 47.01
+    },
+    {
+      "speaker": "",
+      "en": "By and by, Baby Elephant came to the big woods.",
+      "zh": "不一会儿，小象宝宝来到了大树林。",
+      "start": 48.11,
+      "end": 52.38
+    },
+    {
+      "speaker": "",
+      "en": "There he saw a gray squirrel.",
+      "zh": "在那里，他看到了一只灰色的松鼠。",
+      "start": 52.82,
+      "end": 55.22
+    },
+    {
+      "speaker": "",
+      "en": "“Hello,” said baby elephant.",
+      "zh": "“你好，”小象说道。",
+      "start": 55.98,
+      "end": 57.76
+    },
+    {
+      "speaker": "",
+      "en": "This is a fine place to live.",
+      "zh": "这里真是个住的好地方。",
+      "start": 58.18,
+      "end": 60.08
+    },
+    {
+      "speaker": "",
+      "en": "I think I will live here too.",
+      "zh": "我想我也会住在这里。",
+      "start": 60.98,
+      "end": 62.8
+    },
+    {
+      "speaker": "",
+      "en": "The gray squirrel said, “Then you will have to hide some nuts.”",
+      "zh": "灰松鼠说：“那你得藏一些坚果。”",
+      "start": 62.87,
+      "end": 67.39
+    },
+    {
+      "speaker": "",
+      "en": "You must get ready for winter.",
+      "zh": "你必须为过冬做好准备。",
+      "start": 68.07,
+      "end": 69.91
+    },
+    {
+      "speaker": "",
+      "en": "Soon the snow will come, and then you will find nothing to eat.",
+      "zh": "雪很快就要来了，到时候你就找不到吃的了。",
+      "start": 70.71,
+      "end": 75.36
+    },
+    {
+      "speaker": "",
+      "en": "Have you thought about that?",
+      "zh": "你想过这个问题吗？",
+      "start": 76.06,
+      "end": 77.38
+    },
+    {
+      "speaker": "",
+      "en": "Baby Elephant went on.",
+      "zh": "小象宝宝继续往前走。",
+      "start": 78.62,
+      "end": 80.34
+    },
+    {
+      "speaker": "",
+      "en": "Soon he came to a pony.",
+      "zh": "很快，他遇到了一匹小马。",
+      "start": 80.76,
+      "end": 82.78
+    },
+    {
+      "speaker": "",
+      "en": "“Hello,” said Baby Elephant.",
+      "zh": "“你好，”小象宝宝说。",
+      "start": 83.3,
+      "end": 85.01
+    },
+    {
+      "speaker": "",
+      "en": "What a fine place to live!",
+      "zh": "这里真是个住的好地方！",
+      "start": 85.49,
+      "end": 87.27
+    },
+    {
+      "speaker": "",
+      "en": "I am going to live here, too.",
+      "zh": "我也要住在这里。",
+      "start": 87.31,
+      "end": 90.27
+    },
+    {
+      "speaker": "",
+      "en": "“Are you?” asked the pony.",
+      "zh": "“真的吗？”小马问。",
+      "start": 91.05,
+      "end": 92.5
+    },
+    {
+      "speaker": "",
+      "en": "Then you will have to get ready for winter.",
+      "zh": "那你得为过冬做准备了。",
+      "start": 93.0,
+      "end": 95.38
+    },
+    {
+      "speaker": "",
+      "en": "You must cut some grass.",
+      "zh": "你得割一些草存起来。",
+      "start": 96.08,
+      "end": 97.68
+    },
+    {
+      "speaker": "",
+      "en": "“Why?” asked Baby Elephant.",
+      "zh": "“为什么？”小象宝宝问道。",
+      "start": 98.46,
+      "end": 100.15
+    },
+    {
+      "speaker": "",
+      "en": "The pony said, “There is nothing to eat here in the winter.”",
+      "zh": "小马说：“冬天这里什么吃的都没有。”",
+      "start": 100.67,
+      "end": 104.37
+    },
+    {
+      "speaker": "",
+      "en": "Have you thought about that?",
+      "zh": "你想过这个问题吗？",
+      "start": 104.79,
+      "end": 106.33
+    },
+    {
+      "speaker": "",
+      "en": "Baby Elephant did not want to think about winter.",
+      "zh": "小象宝宝不想去想冬天的事。",
+      "start": 107.5,
+      "end": 110.74
+    },
+    {
+      "speaker": "",
+      "en": "So he went on and on.",
+      "zh": "于是他继续往前走。",
+      "start": 111.38,
+      "end": 113.16
+    },
+    {
+      "speaker": "",
+      "en": "By and by he met a brown bear.",
+      "zh": "后来，他遇到了一只棕熊。",
+      "start": 113.74,
+      "end": 116.21
+    },
+    {
+      "speaker": "",
+      "en": "“Hello,” said the bear.",
+      "zh": "“你好，”熊说道。",
+      "start": 116.27,
+      "end": 118.49
+    },
+    {
+      "speaker": "",
+      "en": "Did you come from a zoo?",
+      "zh": "你从动物园来的吗？",
+      "start": 118.99,
+      "end": 120.57
+    },
+    {
+      "speaker": "",
+      "en": "“Oh, no,” said Baby Elephant.",
+      "zh": "“哦，不是，”小象宝宝说。",
+      "start": 120.59,
+      "end": 123.46
+    },
+    {
+      "speaker": "",
+      "en": "I ran away from the circus.",
+      "zh": "我从马戏团逃出来了。",
+      "start": 124.04,
+      "end": 125.9
+    },
+    {
+      "speaker": "",
+      "en": "I am going to live in the woods.",
+      "zh": "我打算到森林里去生活。",
+      "start": 126.66,
+      "end": 128.85
+    },
+    {
+      "speaker": "",
+      "en": "“Well, well,” said the bear.",
+      "zh": "“好吧，好吧，”熊说。",
+      "start": 129.77,
+      "end": 131.45
+    },
+    {
+      "speaker": "",
+      "en": "You will have to dig a big hole.",
+      "zh": "你得挖个大坑。",
+      "start": 131.95,
+      "end": 134.48
+    },
+    {
+      "speaker": "",
+      "en": "“Why?” asked Baby Elephant.",
+      "zh": "“为什么？”小象宝宝问道。",
+      "start": 135.05,
+      "end": 136.93
+    },
+    {
+      "speaker": "",
+      "en": "“The snow will come very soon,” said the bear.",
+      "zh": "“雪很快就要来了，”熊说。",
+      "start": 137.59,
+      "end": 140.29
+    },
+    {
+      "speaker": "",
+      "en": "Then there will be nothing to eat in the woods.",
+      "zh": "那样的话，森林里就什么吃的都没有了。",
+      "start": 140.34,
+      "end": 143.72
+    },
+    {
+      "speaker": "",
+      "en": "So you must sleep all winter in a big hole.",
+      "zh": "所以你得在洞里睡一整个冬天。",
+      "start": 144.46,
+      "end": 147.62
+    },
+    {
+      "speaker": "",
+      "en": "Have you thought about that?",
+      "zh": "你想过这个问题吗？",
+      "start": 147.68,
+      "end": 149.53
+    },
+    {
+      "speaker": "",
+      "en": "“This is not a good place to live,” thought Baby Elephant.",
+      "zh": "“这儿可不是个住的好地方，”小象宝宝想。",
+      "start": 149.55,
+      "end": 153.95
+    },
+    {
+      "speaker": "",
+      "en": "I don't want to cut grass, I don't like nuts, and I don't want to sleep in a hole all winter.",
+      "zh": "我不想割草，不喜欢坚果，也不想整个冬天都睡在洞里。",
+      "start": 154.59,
+      "end": 161.24
+    },
+    {
+      "speaker": "",
+      "en": "Just then he heard the big drum say, Come, come, come, come.",
+      "zh": "就在这时，他听见大鼓咚咚地响，好像在说：“来吧，来吧，来吧，来吧。”",
+      "start": 161.98,
+      "end": 167.43
+    },
+    {
+      "speaker": "",
+      "en": "Baby Elephant began to run back to the circus as fast as he could go.",
+      "zh": "小象宝宝用最快的速度往马戏团跑回去。",
+      "start": 167.49,
+      "end": 173.38
+    },
+    {
+      "speaker": "",
+      "en": "He was just in time for the parade.",
+      "zh": "他刚好赶上了游行。",
+      "start": 173.4,
+      "end": 176.75
+    }
+  ]
+}

@@ -47,9 +47,12 @@ jobs:
           node scripts/fetch-englishpod.mjs
           node scripts/fetch-easy-stories-in-english.mjs
           node scripts/fetch-curious-minds.mjs
+      # Everyday Phrases textbook courses are static; refresh mirror URLs only.
+      - name: Refresh Everyday Phrases mirrors (Family/Business/US Elementary)
+        run: node scripts/fetch-everyday-phrases.mjs
       - name: Commit catalog if changed
         run: |
-          PATHS="public/data/episodes.json public/data/spotlight public/data/learning-english-stories public/data/english-in-a-minute public/data/the-english-we-speak public/data/6-minute-english public/data/learning-english-from-the-news public/data/daily-easy-english-expression public/data/englishpod public/data/easy-stories-in-english public/data/curious-minds"
+          PATHS="public/data/episodes.json public/data/spotlight public/data/learning-english-stories public/data/english-in-a-minute public/data/the-english-we-speak public/data/6-minute-english public/data/learning-english-from-the-news public/data/daily-easy-english-expression public/data/englishpod public/data/easy-stories-in-english public/data/curious-minds public/data/us-family-parent-child-english public/data/business-english-900 public/data/us-elementary-english-1a public/data/us-elementary-english-1b public/data/us-elementary-english-2a public/data/us-elementary-english-2b"
           if git diff --quiet -- $PATHS && [ -z "$(git status --porcelain -- $PATHS)" ]; then
             echo "catalog unchanged"
           else

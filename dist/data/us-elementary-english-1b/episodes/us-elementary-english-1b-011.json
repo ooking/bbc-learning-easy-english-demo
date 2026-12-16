@@ -1,0 +1,307 @@
+{
+  "id": "us-elementary-english-1b-011",
+  "pid": "2009541455433043968",
+  "title": "3-2 The Christmas Fairy",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/fc04935d-3cd1-4c7a-9680-eef8f97fe064.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/fc04935d-3cd1-4c7a-9680-eef8f97fe064.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 152.58,
+  "vocab": [
+    {
+      "term": "Christmas",
+      "definition": "a holiday on December 25 when people give gifts",
+      "zh": "圣诞节"
+    },
+    {
+      "term": "fairy",
+      "definition": "a small magical person in stories",
+      "zh": "仙女"
+    },
+    {
+      "term": "woods",
+      "definition": "an area with many trees",
+      "zh": "树林"
+    },
+    {
+      "term": "tree",
+      "definition": "a tall plant with a trunk and branches",
+      "zh": "树"
+    },
+    {
+      "term": "cones",
+      "definition": "the hard fruit of a pine tree",
+      "zh": "松果"
+    },
+    {
+      "term": "lost",
+      "definition": "not knowing where you are",
+      "zh": "迷路的"
+    },
+    {
+      "term": "light",
+      "definition": "brightness that lets you see",
+      "zh": "光"
+    },
+    {
+      "term": "frightened",
+      "definition": "afraid; scared",
+      "zh": "害怕的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "It was the day before Christmas.",
+      "zh": "那是圣诞节的前一天。",
+      "start": 0.0,
+      "end": 5.88
+    },
+    {
+      "speaker": "",
+      "en": "Two poor little children were out in the woods.",
+      "zh": "两个可怜的小孩子在树林里。",
+      "start": 6.62,
+      "end": 9.4
+    },
+    {
+      "speaker": "",
+      "en": "They wanted to find a Christmas tree.",
+      "zh": "他们想找一棵圣诞树。",
+      "start": 10.19,
+      "end": 12.41
+    },
+    {
+      "speaker": "",
+      "en": "Poor children, they had never had a Christmas tree.",
+      "zh": "可怜的孩子们，他们从来没有过圣诞树。",
+      "start": 13.35,
+      "end": 16.81
+    },
+    {
+      "speaker": "",
+      "en": "Oh, dear me, said the little girl, we have nothing to put on a tree.",
+      "zh": "“哎呀，”小女孩说，“我们没有东西可以挂在树上。”",
+      "start": 16.85,
+      "end": 22.2
+    },
+    {
+      "speaker": "",
+      "en": "The boy said, “Maybe we can find a tree with cones on it.”",
+      "zh": "男孩说：“也许我们可以找一棵长着松果的树。”",
+      "start": 22.24,
+      "end": 27.39
+    },
+    {
+      "speaker": "",
+      "en": "Cones make a tree very pretty.",
+      "zh": "松果能让树变得很漂亮。",
+      "start": 27.94,
+      "end": 30.81
+    },
+    {
+      "speaker": "",
+      "en": "The poor little children looked and looked, but they could not find any trees with cones on them.",
+      "zh": "可怜的小孩子们找啊找，可是找不到长着松果的树。",
+      "start": 30.85,
+      "end": 38.48
+    },
+    {
+      "speaker": "",
+      "en": "At last night came.",
+      "zh": "最后，夜晚来了。",
+      "start": 39.28,
+      "end": 40.5
+    },
+    {
+      "speaker": "",
+      "en": "It was dark in the big woods, and the children could not find their way home.",
+      "zh": "大树林里很黑，孩子们找不到回家的路。",
+      "start": 41.16,
+      "end": 45.61
+    },
+    {
+      "speaker": "",
+      "en": "“We are lost,” said the little boy.",
+      "zh": "“我们迷路了，”小男孩说。",
+      "start": 46.41,
+      "end": 48.21
+    },
+    {
+      "speaker": "",
+      "en": "Let us sit here under a tree and wait until morning.",
+      "zh": "我们坐在这棵树下，等到天亮吧。",
+      "start": 48.27,
+      "end": 52.34
+    },
+    {
+      "speaker": "",
+      "en": "They were very, very tired, and before long the little girl fell asleep.",
+      "zh": "他们非常非常累，没过多久，小女孩就睡着了。",
+      "start": 53.02,
+      "end": 57.68
+    },
+    {
+      "speaker": "",
+      "en": "“I must not go to sleep,” said the boy.",
+      "zh": "“我不能睡着，”男孩说。",
+      "start": 58.92,
+      "end": 61.1
+    },
+    {
+      "speaker": "",
+      "en": "I must take care of sister.",
+      "zh": "我得照顾妹妹。",
+      "start": 61.12,
+      "end": 63.47
+    },
+    {
+      "speaker": "",
+      "en": "He sat there a long, long time.",
+      "zh": "他在那里坐了很久很久。",
+      "start": 64.35,
+      "end": 66.75
+    },
+    {
+      "speaker": "",
+      "en": "All at once he saw a light.",
+      "zh": "突然，他看见了一道光。",
+      "start": 67.65,
+      "end": 69.45
+    },
+    {
+      "speaker": "",
+      "en": "It grew bigger and bigger.",
+      "zh": "光变得越来越大。",
+      "start": 70.15,
+      "end": 71.8
+    },
+    {
+      "speaker": "",
+      "en": "Look, look, little sister, he cried.",
+      "zh": "“看，看，小妹妹！”他喊道。",
+      "start": 71.82,
+      "end": 74.98
+    },
+    {
+      "speaker": "",
+      "en": "See the beautiful light.",
+      "zh": "看那美丽的光！",
+      "start": 75.48,
+      "end": 76.72
+    },
+    {
+      "speaker": "",
+      "en": "Just as the little girl woke up, the children saw a beautiful fairy in the light.",
+      "zh": "小女孩刚醒来，孩子们就看见光里有一位美丽的仙女。",
+      "start": 77.48,
+      "end": 82.87
+    },
+    {
+      "speaker": "",
+      "en": "They had never seen a fairy before and were frightened.",
+      "zh": "他们从来没见过仙女，吓坏了。",
+      "start": 83.41,
+      "end": 87.03
+    },
+    {
+      "speaker": "",
+      "en": "The fairy said, “Don't be frightened.”",
+      "zh": "仙女说：“别害怕。”",
+      "start": 87.86,
+      "end": 90.36
+    },
+    {
+      "speaker": "",
+      "en": "I am the Christmas fairy.",
+      "zh": "我是圣诞仙女。",
+      "start": 90.9,
+      "end": 92.4
+    },
+    {
+      "speaker": "",
+      "en": "The night before Christmas, I am always in the woods.",
+      "zh": "圣诞节前夜，我总是在树林里。",
+      "start": 93.32,
+      "end": 96.71
+    },
+    {
+      "speaker": "",
+      "en": "I take care of children who come here, and I find the best Christmas trees for them.",
+      "zh": "我照顾来到这里的孩子，还为他们找最好的圣诞树。",
+      "start": 97.29,
+      "end": 103.47
+    },
+    {
+      "speaker": "",
+      "en": "Come with me, said the fairy, and we will find a Christmas tree.",
+      "zh": "“跟我来，”仙女说，“我们去找一棵圣诞树。”",
+      "start": 105.38,
+      "end": 109.82
+    },
+    {
+      "speaker": "",
+      "en": "She took them to a beautiful tree that had many, many cones on it.",
+      "zh": "她带他们来到一棵美丽的树前，树上长着许许多多的松果。",
+      "start": 110.39,
+      "end": 115.3
+    },
+    {
+      "speaker": "",
+      "en": "Then the fairy said, “Little cones, light the tree!”",
+      "zh": "然后仙女说：“小松果，照亮这棵树吧。”",
+      "start": 116.06,
+      "end": 119.76
+    },
+    {
+      "speaker": "",
+      "en": "And all at once each little cone was shining like the sun.",
+      "zh": "突然，每一颗小松果都像太阳一样闪闪发光。",
+      "start": 119.8,
+      "end": 124.37
+    },
+    {
+      "speaker": "",
+      "en": "“What a beautiful Christmas tree,” said the children.",
+      "zh": "“多美的圣诞树啊！”孩子们说。",
+      "start": 125.59,
+      "end": 128.39
+    },
+    {
+      "speaker": "",
+      "en": "“This is your tree,” said the fairy.",
+      "zh": "“这是你们的树，”仙女说。",
+      "start": 129.39,
+      "end": 131.44
+    },
+    {
+      "speaker": "",
+      "en": "Take it with you, and it will give you light all the way home.",
+      "zh": "把它带走，它会照亮你们回家的路。",
+      "start": 132.1,
+      "end": 136.18
+    },
+    {
+      "speaker": "",
+      "en": "“Thank you very much, dear fairy,” said the happy children.",
+      "zh": "“非常感谢您，亲爱的仙女，”快乐的孩子们说。",
+      "start": 136.7,
+      "end": 140.09
+    },
+    {
+      "speaker": "",
+      "en": "Then they took the beautiful tree and soon found their way home.",
+      "zh": "然后他们带着那棵美丽的树，很快就找到了回家的路。",
+      "start": 140.99,
+      "end": 145.53
+    },
+    {
+      "speaker": "",
+      "en": "They put the tree in the window, and all the people saw the cones shining on Christmas Day.",
+      "zh": "他们把树放在窗前，圣诞节那天，所有人都看见了闪闪发光的松果。",
+      "start": 145.59,
+      "end": 152.58
+    }
+  ]
+}

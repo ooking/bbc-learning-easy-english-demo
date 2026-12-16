@@ -1,0 +1,958 @@
+{
+  "id": "us-elementary-english-2a-021",
+  "pid": "2009552183435071488",
+  "title": "3-6 The Fairy Shoemaker",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/aa5fea78-9bb2-4a4d-a585-3d6cb94f442f.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/aa5fea78-9bb2-4a4d-a585-3d6cb94f442f.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 469.16,
+  "vocab": [
+    {
+      "term": "shoemaker",
+      "definition": "a person who makes shoes",
+      "zh": "鞋匠"
+    },
+    {
+      "term": "elf",
+      "definition": "a small magical being in stories",
+      "zh": "小精灵"
+    },
+    {
+      "term": "hammer",
+      "definition": "a tool used for hitting nails",
+      "zh": "锤子"
+    },
+    {
+      "term": "tack",
+      "definition": "a small short nail",
+      "zh": "鞋钉；小钉子"
+    },
+    {
+      "term": "sly",
+      "definition": "clever in a tricky way",
+      "zh": "狡猾的"
+    },
+    {
+      "term": "trick",
+      "definition": "a clever plan to fool someone",
+      "zh": "把戏；诡计"
+    },
+    {
+      "term": "spade",
+      "definition": "a tool used for digging",
+      "zh": "铁锹"
+    },
+    {
+      "term": "promise",
+      "definition": "to say you will surely do something",
+      "zh": "承诺"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Tom looks for the pot of gold.",
+      "zh": "汤姆寻找那罐金子。",
+      "start": 0.0,
+      "end": 5.86
+    },
+    {
+      "speaker": "",
+      "en": "Many, many years ago, a boy said to his mother, “I am going to catch the fairy shoemaker so that we will be rich.”",
+      "zh": "许多许多年以前，一个男孩对妈妈说：“我要抓住仙女鞋匠，这样我们就会有钱了。",
+      "start": 7.04,
+      "end": 16.0
+    },
+    {
+      "speaker": "",
+      "en": "People say that he knows where there is a pot of gold in the woods.",
+      "zh": "人们说，他知道树林里哪里有一罐金子。",
+      "start": 16.98,
+      "end": 21.4
+    },
+    {
+      "speaker": "",
+      "en": "He will tell where it is if you catch him.",
+      "zh": "如果你抓住他，他就会告诉你金子在哪里。”",
+      "start": 22.07,
+      "end": 24.73
+    },
+    {
+      "speaker": "",
+      "en": "“I have heard of the fairy shoemaker, Tom,” said his mother.",
+      "zh": "“我听说过仙女鞋匠，汤姆，”他妈妈说。",
+      "start": 25.71,
+      "end": 28.98
+    },
+    {
+      "speaker": "",
+      "en": "People often try to catch him, but they can't keep their eyes on him, and he always gets away.",
+      "zh": "“人们常常想抓住他，但他们没法一直盯着他，他总是逃掉。”",
+      "start": 29.43,
+      "end": 35.98
+    },
+    {
+      "speaker": "",
+      "en": "Tom said, “If I find him, he will tell me where the gold is.”",
+      "zh": "汤姆说：“如果我找到他，他就会告诉我金子在哪里。",
+      "start": 36.78,
+      "end": 41.08
+    },
+    {
+      "speaker": "",
+      "en": "Then we shall be rich.",
+      "zh": "然后我们就会有钱了。”",
+      "start": 41.14,
+      "end": 43.31
+    },
+    {
+      "speaker": "",
+      "en": "“I hope you can catch him,” said Tom's mother.",
+      "zh": "“我希望你能抓住他，”汤姆的妈妈说。",
+      "start": 43.33,
+      "end": 46.35
+    },
+    {
+      "speaker": "",
+      "en": "But I think you will get rich sooner if you work for your gold.",
+      "zh": "“但我觉得，如果你靠劳动挣金子，会更快有钱。”",
+      "start": 46.71,
+      "end": 50.4
+    },
+    {
+      "speaker": "",
+      "en": "Every day Tom went to look for the fairy shoemaker.",
+      "zh": "汤姆每天都去找仙女鞋匠。",
+      "start": 51.28,
+      "end": 54.42
+    },
+    {
+      "speaker": "",
+      "en": "He looked in the woods and meadows, but he did not see the elf anywhere.",
+      "zh": "他在树林和草地里找，却哪里也看不见小精灵。",
+      "start": 54.86,
+      "end": 59.28
+    },
+    {
+      "speaker": "",
+      "en": "One day, when he was walking in the woods, Tom heard a strange little noise.",
+      "zh": "一天，他在树林里走时，听见一阵奇怪的小声音。",
+      "start": 60.22,
+      "end": 65.13
+    },
+    {
+      "speaker": "",
+      "en": "“That must be the fairy shoemaker's hammer,” he said to himself.",
+      "zh": "“那一定是仙女鞋匠的锤子声，”他自言自语道。",
+      "start": 65.15,
+      "end": 69.05
+    },
+    {
+      "speaker": "",
+      "en": "He ran as quickly as he could toward the noise, but he did not see anyone.",
+      "zh": "他尽可能快地朝声音跑去，却没有看见任何人。",
+      "start": 69.69,
+      "end": 74.22
+    },
+    {
+      "speaker": "",
+      "en": "Another day, when Tom was walking in the woods, he grew very tired and lay down to rest.",
+      "zh": "另一天，汤姆在树林里走时累极了，躺下来休息。",
+      "start": 75.08,
+      "end": 81.19
+    },
+    {
+      "speaker": "",
+      "en": "All at once he heard, Tick-tack, tick-tack, tick-tack, tick-tack.",
+      "zh": "突然，他听见：嗒嗒，嗒嗒，嗒嗒，嗒嗒。",
+      "start": 81.74,
+      "end": 87.25
+    },
+    {
+      "speaker": "",
+      "en": "It was the little hammer of the fairy shoemaker.",
+      "zh": "那是仙女鞋匠的小锤子声。",
+      "start": 87.89,
+      "end": 90.93
+    },
+    {
+      "speaker": "",
+      "en": "Tom listened and heard a tiny voice singing very softly.",
+      "zh": "汤姆仔细听，听见一个小小的声音在轻轻唱歌。",
+      "start": 91.91,
+      "end": 96.32
+    },
+    {
+      "speaker": "",
+      "en": "This way, that way, so we make a shoe.",
+      "zh": "“这样钉，那样钉，我们就这样做鞋。",
+      "start": 97.32,
+      "end": 100.42
+    },
+    {
+      "speaker": "",
+      "en": "Tack a toe, tack a heel, tick a tack, too.",
+      "zh": "钉鞋头，钉鞋跟，嗒嗒嗒。”",
+      "start": 100.46,
+      "end": 105.49
+    },
+    {
+      "speaker": "",
+      "en": "Tom went creeping toward the tiny voice, taking care not to make a sound.",
+      "zh": "汤姆蹑手蹑脚地朝那小小的声音走去，小心不发出一点声响。",
+      "start": 106.24,
+      "end": 111.31
+    },
+    {
+      "speaker": "",
+      "en": "All at once he saw a wee man sitting beneath a tree just a few steps away.",
+      "zh": "突然，他看见一个小小的人坐在几步外的一棵树下。",
+      "start": 112.07,
+      "end": 117.62
+    },
+    {
+      "speaker": "",
+      "en": "The strange little fellow was hard at work making a tiny shoe.",
+      "zh": "这个奇怪的小家伙正忙着做一只小小的鞋。",
+      "start": 117.68,
+      "end": 122.83
+    },
+    {
+      "speaker": "",
+      "en": "Tick-tack, tick-tack, tick-a-tack too, went the little hammer.",
+      "zh": "小锤子发出嗒嗒、嗒嗒、嗒嗒嗒的声音。",
+      "start": 122.87,
+      "end": 128.43
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it was the fairy shoemaker.",
+      "zh": "是的，那就是仙女鞋匠。",
+      "start": 128.91,
+      "end": 131.24
+    },
+    {
+      "speaker": "",
+      "en": "How glad Tom was!",
+      "zh": "汤姆多么高兴啊！",
+      "start": 132.16,
+      "end": 133.8
+    },
+    {
+      "speaker": "",
+      "en": "He would keep his eyes on the sly little elf every minute until he found the pot of gold.",
+      "zh": "他要每时每刻都盯着这个狡猾的小精灵，直到找到那罐金子。",
+      "start": 134.03,
+      "end": 139.74
+    },
+    {
+      "speaker": "",
+      "en": "“Good morning,” said Tom.",
+      "zh": "“早上好，”汤姆说。",
+      "start": 140.46,
+      "end": 141.78
+    },
+    {
+      "speaker": "",
+      "en": "The fairy shoemaker didn't say a word.",
+      "zh": "仙女鞋匠一句话也没说。",
+      "start": 141.82,
+      "end": 144.91
+    },
+    {
+      "speaker": "",
+      "en": "Tom went very close to him and asked, “Aren't you the fairy shoemaker?”",
+      "zh": "汤姆走到离他很近的地方，问：“你不是仙女鞋匠吗？”",
+      "start": 144.97,
+      "end": 150.65
+    },
+    {
+      "speaker": "",
+      "en": "The elf did not answer him.",
+      "zh": "小精灵没有回答他。",
+      "start": 151.19,
+      "end": 152.63
+    },
+    {
+      "speaker": "",
+      "en": "Tom went closer still.",
+      "zh": "汤姆走得更近了。",
+      "start": 153.23,
+      "end": 154.68
+    },
+    {
+      "speaker": "",
+      "en": "“Where is the pot of gold?” he cried.",
+      "zh": "“那罐金子在哪里？”他喊道。",
+      "start": 155.36,
+      "end": 157.7
+    },
+    {
+      "speaker": "",
+      "en": "Show it to me.",
+      "zh": "“把它指给我看。”",
+      "start": 157.74,
+      "end": 159.0
+    },
+    {
+      "speaker": "",
+      "en": "“Wait a minute,” said the tiny elf.",
+      "zh": "“等一下，”小精灵说。",
+      "start": 159.82,
+      "end": 161.66
+    },
+    {
+      "speaker": "",
+      "en": "I just dropped a tack on the ground.",
+      "zh": "“我刚把一颗鞋钉掉在地上了。",
+      "start": 162.03,
+      "end": 164.53
+    },
+    {
+      "speaker": "",
+      "en": "Help me find my tack, and then I will see what I can do for you.",
+      "zh": "帮我找到鞋钉，然后我看看能为你做些什么。”",
+      "start": 164.94,
+      "end": 169.64
+    },
+    {
+      "speaker": "",
+      "en": "“He is trying to make me look away,” thought Tom, “but I will keep my eyes on this sly fellow.”",
+      "zh": "“他想让我把目光移开，”汤姆想，“但我要盯着这个狡猾的家伙。”",
+      "start": 170.76,
+      "end": 177.07
+    },
+    {
+      "speaker": "",
+      "en": "He got down on the ground with the fairy shoemaker as if to help him look for the tack.",
+      "zh": "他和仙女鞋匠一起蹲在地上，装作帮他找鞋钉。",
+      "start": 177.13,
+      "end": 184.04
+    },
+    {
+      "speaker": "",
+      "en": "Puff! The sly elf blew dust into Tom's eyes, nose, and mouth.",
+      "zh": "噗！狡猾的小精灵把灰尘吹进汤姆的眼睛、鼻子和嘴里。",
+      "start": 184.82,
+      "end": 190.74
+    },
+    {
+      "speaker": "",
+      "en": "Ker-choo! went Tom.",
+      "zh": "“阿嚏！”汤姆打了个喷嚏。",
+      "start": 191.48,
+      "end": 193.08
+    },
+    {
+      "speaker": "",
+      "en": "Ker-choo!",
+      "zh": "“阿嚏！”",
+      "start": 193.48,
+      "end": 194.02
+    },
+    {
+      "speaker": "",
+      "en": "He had to shut his eyes, and when he opened them, the elf was gone.",
+      "zh": "他不得不闭上眼睛，等他睁开眼睛时，小精灵已经不见了。",
+      "start": 194.06,
+      "end": 199.5
+    },
+    {
+      "speaker": "",
+      "en": "When Tom got home, his mother said, What did I tell you?",
+      "zh": "汤姆到家后，妈妈说：“我跟你说什么来着？",
+      "start": 200.39,
+      "end": 204.03
+    },
+    {
+      "speaker": "",
+      "en": "See how red your eyes are?",
+      "zh": "看看你的眼睛多红？",
+      "start": 204.07,
+      "end": 206.31
+    },
+    {
+      "speaker": "",
+      "en": "The fairy shoemaker knows many sly tricks.",
+      "zh": "仙女鞋匠知道许多狡猾的把戏。",
+      "start": 206.35,
+      "end": 209.96
+    },
+    {
+      "speaker": "",
+      "en": "You had better work for your money instead of hunting for a pot of gold.",
+      "zh": "你最好靠劳动挣钱，而不是去找一罐金子。”",
+      "start": 210.72,
+      "end": 214.7
+    },
+    {
+      "speaker": "",
+      "en": "Tom tries again.",
+      "zh": "汤姆再试一次。",
+      "start": 215.66,
+      "end": 216.86
+    },
+    {
+      "speaker": "",
+      "en": "But Tom would not give up.",
+      "zh": "但汤姆不肯放弃。",
+      "start": 216.92,
+      "end": 219.21
+    },
+    {
+      "speaker": "",
+      "en": "He went on hunting for the fairy shoemaker.",
+      "zh": "他继续寻找仙女鞋匠。",
+      "start": 219.81,
+      "end": 222.17
+    },
+    {
+      "speaker": "",
+      "en": "He still hoped to find the pot of gold.",
+      "zh": "他仍然希望找到那罐金子。",
+      "start": 222.53,
+      "end": 225.09
+    },
+    {
+      "speaker": "",
+      "en": "“I found the fairy shoemaker once,” he said, “and I will find him again.”",
+      "zh": "“我找到过仙女鞋匠一次，”他说，“我还会再找到他的。”",
+      "start": 225.96,
+      "end": 230.62
+    },
+    {
+      "speaker": "",
+      "en": "So every day Tom looked for him on the hill, in the meadow, and in the woods.",
+      "zh": "于是汤姆每天都在山上、草地里和树林里找他。",
+      "start": 230.68,
+      "end": 236.59
+    },
+    {
+      "speaker": "",
+      "en": "And one day he heard the elf again near the pond in the meadow.",
+      "zh": "一天，他在草地池塘边又听见了小精灵的声音。",
+      "start": 237.39,
+      "end": 241.64
+    },
+    {
+      "speaker": "",
+      "en": "Tick-tack!",
+      "zh": "嗒嗒！",
+      "start": 242.44,
+      "end": 243.1
+    },
+    {
+      "speaker": "",
+      "en": "Tick-tack, tick-a-tack-two.",
+      "zh": "嗒嗒，嗒嗒嗒。",
+      "start": 243.44,
+      "end": 245.6
+    },
+    {
+      "speaker": "",
+      "en": "The boy listened.",
+      "zh": "男孩仔细听。",
+      "start": 245.62,
+      "end": 247.2
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it was the fairy shoemaker's hammer.",
+      "zh": "是的，那是仙女鞋匠的锤子声。",
+      "start": 247.64,
+      "end": 250.61
+    },
+    {
+      "speaker": "",
+      "en": "As Tom listened, he could hear a little voice singing.",
+      "zh": "汤姆听着，听见一个小小的声音在唱歌。",
+      "start": 252.07,
+      "end": 255.09
+    },
+    {
+      "speaker": "",
+      "en": "This way, that way, so we make a shoe.",
+      "zh": "“这样钉，那样钉，我们就这样做鞋。",
+      "start": 255.94,
+      "end": 258.58
+    },
+    {
+      "speaker": "",
+      "en": "Tack a toe, tack a heel, tick-a-tack-two.",
+      "zh": "钉鞋头，钉鞋跟，嗒嗒嗒。”",
+      "start": 258.64,
+      "end": 262.15
+    },
+    {
+      "speaker": "",
+      "en": "Tom walked quietly to the pond.",
+      "zh": "汤姆悄悄地走到池塘边。",
+      "start": 262.19,
+      "end": 264.83
+    },
+    {
+      "speaker": "",
+      "en": "The wee elf was sitting on a stone.",
+      "zh": "小精灵坐在一块石头上。",
+      "start": 265.33,
+      "end": 267.31
+    },
+    {
+      "speaker": "",
+      "en": "He was holding a little shoe and hammering tacks into it.",
+      "zh": "他拿着一只小鞋，把鞋钉钉进去。",
+      "start": 267.92,
+      "end": 271.3
+    },
+    {
+      "speaker": "",
+      "en": "His tiny hammer went tick-tack, tick-tack, tick-a-tack, too.",
+      "zh": "他的小锤子发出嗒嗒、嗒嗒、嗒嗒嗒的声音。",
+      "start": 272.11,
+      "end": 278.29
+    },
+    {
+      "speaker": "",
+      "en": "Tom crept up softly.",
+      "zh": "汤姆悄悄地走近。",
+      "start": 279.23,
+      "end": 280.65
+    },
+    {
+      "speaker": "",
+      "en": "He was very, very close before the fairy shoemaker saw him.",
+      "zh": "他已经非常非常近了，仙女鞋匠才看见他。",
+      "start": 281.21,
+      "end": 284.52
+    },
+    {
+      "speaker": "",
+      "en": "“That's a fine shoe,” said the boy.",
+      "zh": "“那是一只好鞋，”男孩说。",
+      "start": 285.22,
+      "end": 287.04
+    },
+    {
+      "speaker": "",
+      "en": "The strange little fellow looked up in surprise.",
+      "zh": "奇怪的小家伙惊讶地抬起头。",
+      "start": 287.1,
+      "end": 290.24
+    },
+    {
+      "speaker": "",
+      "en": "“Thank you, sir,” he answered.",
+      "zh": "“谢谢您，先生，”他回答。",
+      "start": 291.26,
+      "end": 292.59
+    },
+    {
+      "speaker": "",
+      "en": "“How very small it is,” said Tom.",
+      "zh": "“它多么小啊，”汤姆说。",
+      "start": 293.19,
+      "end": 295.27
+    },
+    {
+      "speaker": "",
+      "en": "It's for a fairy, isn't it?",
+      "zh": "“它是给仙女做的，对吗？”",
+      "start": 295.97,
+      "end": 297.39
+    },
+    {
+      "speaker": "",
+      "en": "“That's a secret,” said the elf.",
+      "zh": "“这是个秘密，”小精灵说。",
+      "start": 298.07,
+      "end": 299.53
+    },
+    {
+      "speaker": "",
+      "en": "Tom crept closer and closer, keeping his eyes on the elf.",
+      "zh": "汤姆越走越近，眼睛一直盯着小精灵。",
+      "start": 300.25,
+      "end": 303.7
+    },
+    {
+      "speaker": "",
+      "en": "“Why do you work so hard?” he asked.",
+      "zh": "“你为什么这么努力工作？”他问。",
+      "start": 304.58,
+      "end": 306.36
+    },
+    {
+      "speaker": "",
+      "en": "“We should all work,” answered the elf.",
+      "zh": "“我们都应该工作，”小精灵回答。",
+      "start": 306.92,
+      "end": 308.97
+    },
+    {
+      "speaker": "",
+      "en": "“You should do a little work yourself.",
+      "zh": "“你自己也应该做一点工作。",
+      "start": 309.55,
+      "end": 311.19
+    },
+    {
+      "speaker": "",
+      "en": "Look, look!",
+      "zh": "看，看！",
+      "start": 311.61,
+      "end": 312.21
+    },
+    {
+      "speaker": "",
+      "en": "The cows have broken down the fence.",
+      "zh": "牛把篱笆撞倒了。",
+      "start": 312.63,
+      "end": 314.39
+    },
+    {
+      "speaker": "",
+      "en": "They are in the cornfield.”",
+      "zh": "它们在玉米地里了！”",
+      "start": 314.93,
+      "end": 316.24
+    },
+    {
+      "speaker": "",
+      "en": "Tom had not seen any cows, and was so surprised that he almost turned to look.",
+      "zh": "汤姆没有看见任何牛，惊讶得差点转头去看。",
+      "start": 317.16,
+      "end": 321.78
+    },
+    {
+      "speaker": "",
+      "en": "Then he thought, “That's another trick to make me look away,” so he kept his eyes on the wee man.",
+      "zh": "然后他想：“那是另一个让我移开目光的把戏。”于是他继续盯着小小的人。",
+      "start": 322.38,
+      "end": 328.18
+    },
+    {
+      "speaker": "",
+      "en": "He went closer, and then—jump!",
+      "zh": "他走得更近，然后——一跳！",
+      "start": 328.92,
+      "end": 331.22
+    },
+    {
+      "speaker": "",
+      "en": "Tom caught the tiny elf in his hand.",
+      "zh": "汤姆把小精灵抓在手里。",
+      "start": 331.24,
+      "end": 333.32
+    },
+    {
+      "speaker": "",
+      "en": "Another trick!",
+      "zh": "又一个把戏！",
+      "start": 334.18,
+      "end": 334.84
+    },
+    {
+      "speaker": "",
+      "en": "“Now I have you,” said Tom.",
+      "zh": "“现在我抓住你了，”汤姆说。",
+      "start": 335.8,
+      "end": 337.21
+    },
+    {
+      "speaker": "",
+      "en": "Where is the pot of gold?",
+      "zh": "“那罐金子在哪里？",
+      "start": 337.77,
+      "end": 339.15
+    },
+    {
+      "speaker": "",
+      "en": "I won't let you go until you show me where it is.",
+      "zh": "你不指给我看，我就不放你走。”",
+      "start": 339.71,
+      "end": 342.03
+    },
+    {
+      "speaker": "",
+      "en": "“Come on, then,” said the elf.",
+      "zh": "“那就来吧，”小精灵说。",
+      "start": 342.89,
+      "end": 344.3
+    },
+    {
+      "speaker": "",
+      "en": "It is in the woods.",
+      "zh": "“它在树林里。",
+      "start": 344.96,
+      "end": 345.8
+    },
+    {
+      "speaker": "",
+      "en": "I will show you.",
+      "zh": "我指给你看。”",
+      "start": 346.14,
+      "end": 346.82
+    },
+    {
+      "speaker": "",
+      "en": "Tom started for the woods, holding the elf in his hand.",
+      "zh": "汤姆手里抓着小精灵，朝树林走去。",
+      "start": 346.88,
+      "end": 350.66
+    },
+    {
+      "speaker": "",
+      "en": "After they had gone a short way among the trees, the wee man cried, “Stop!”",
+      "zh": "他们在树间走了不远，小小的人喊道：“停！",
+      "start": 351.32,
+      "end": 356.09
+    },
+    {
+      "speaker": "",
+      "en": "Do you see that large tree?",
+      "zh": "你看见那棵大树了吗？”",
+      "start": 356.59,
+      "end": 358.05
+    },
+    {
+      "speaker": "",
+      "en": "“Yes,” answered Tom.",
+      "zh": "“看见了，”汤姆回答。",
+      "start": 358.63,
+      "end": 359.71
+    },
+    {
+      "speaker": "",
+      "en": "But where is the pot of gold?",
+      "zh": "“但那罐金子在哪里？”",
+      "start": 360.15,
+      "end": 361.56
+    },
+    {
+      "speaker": "",
+      "en": "“It is under that tree,” said the fairy shoemaker.",
+      "zh": "“它在那棵树下，”仙女鞋匠说。",
+      "start": 362.64,
+      "end": 365.04
+    },
+    {
+      "speaker": "",
+      "en": "You must dig for it.",
+      "zh": "“你必须挖才能找到它。”",
+      "start": 365.32,
+      "end": 366.49
+    },
+    {
+      "speaker": "",
+      "en": "“Well,” said Tom, “I shall have to run home for a spade.”",
+      "zh": "“好吧，”汤姆说，“我得跑回家拿铁锹。",
+      "start": 367.29,
+      "end": 370.21
+    },
+    {
+      "speaker": "",
+      "en": "But first I'll put my tie around this tree.",
+      "zh": "但首先我要把我的领带系在这棵树上。",
+      "start": 370.55,
+      "end": 372.96
+    },
+    {
+      "speaker": "",
+      "en": "Then I'll remember where to dig when I come back.",
+      "zh": "这样我回来时就记得在哪里挖了。”",
+      "start": 373.52,
+      "end": 375.94
+    },
+    {
+      "speaker": "",
+      "en": "He held the elf under his arm while he put his yellow tie around the tree.",
+      "zh": "他把小精灵夹在胳膊下，把黄领带系在树上。",
+      "start": 376.8,
+      "end": 381.1
+    },
+    {
+      "speaker": "",
+      "en": "Now aren't you going to let me go? asked the fairy shoemaker.",
+      "zh": "“现在你不打算放我走吗？”仙女鞋匠问。",
+      "start": 382.55,
+      "end": 385.63
+    },
+    {
+      "speaker": "",
+      "en": "“I will let you go,” said Tom, “but you must promise not to take my tie off the tree while I am gone for the spade.”",
+      "zh": "“我会放你走，”汤姆说，“但你必须承诺，我去拿铁锹时，你不把我的领带从树上取下来。”",
+      "start": 386.29,
+      "end": 392.62
+    },
+    {
+      "speaker": "",
+      "en": "“I promise,” said the fairy shoemaker.",
+      "zh": "“我承诺，”仙女鞋匠说。",
+      "start": 393.62,
+      "end": 395.62
+    },
+    {
+      "speaker": "",
+      "en": "I will not touch it while you are away.",
+      "zh": "“你不在时，我不会碰它。",
+      "start": 396.16,
+      "end": 397.92
+    },
+    {
+      "speaker": "",
+      "en": "Now put me down.",
+      "zh": "现在把我放下。”",
+      "start": 398.48,
+      "end": 399.34
+    },
+    {
+      "speaker": "",
+      "en": "Tom put the elf down.",
+      "zh": "汤姆把小精灵放下。",
+      "start": 399.4,
+      "end": 401.53
+    },
+    {
+      "speaker": "",
+      "en": "“All right,” he said.",
+      "zh": "“好吧，”他说。",
+      "start": 402.15,
+      "end": 402.99
+    },
+    {
+      "speaker": "",
+      "en": "Thank you for the pot of gold.",
+      "zh": "“谢谢你的那罐金子。”",
+      "start": 403.33,
+      "end": 404.73
+    },
+    {
+      "speaker": "",
+      "en": "“Goodbye,” said the fairy shoemaker.",
+      "zh": "“再见，”仙女鞋匠说。",
+      "start": 405.4,
+      "end": 407.34
+    },
+    {
+      "speaker": "",
+      "en": "Much good may the pot of gold do you when you get it.",
+      "zh": "“等你拿到那罐金子，它对你大有好处。”",
+      "start": 408.08,
+      "end": 410.81
+    },
+    {
+      "speaker": "",
+      "en": "And suddenly he was gone.",
+      "zh": "突然，他不见了。",
+      "start": 411.43,
+      "end": 412.91
+    },
+    {
+      "speaker": "",
+      "en": "Tom hurried home as fast as he could run.",
+      "zh": "汤姆尽可能快地跑回家。",
+      "start": 413.79,
+      "end": 416.11
+    },
+    {
+      "speaker": "",
+      "en": "He found the spade and carried it back into the woods where he had left his tie.",
+      "zh": "他找到铁锹，把它带回树林里他留下领带的地方。",
+      "start": 416.73,
+      "end": 421.1
+    },
+    {
+      "speaker": "",
+      "en": "When he got there, what do you think he saw?",
+      "zh": "他到那里时，你猜他看见了什么？",
+      "start": 422.2,
+      "end": 424.38
+    },
+    {
+      "speaker": "",
+      "en": "Every tree in the woods had a yellow tie around it.",
+      "zh": "树林里的每一棵树上都系着一条黄领带。",
+      "start": 425.22,
+      "end": 428.19
+    },
+    {
+      "speaker": "",
+      "en": "The elf had kept his promise.",
+      "zh": "小精灵遵守了他的承诺。",
+      "start": 428.81,
+      "end": 430.87
+    },
+    {
+      "speaker": "",
+      "en": "He had not touched the boy's tie, but where was the pot of gold?",
+      "zh": "他没有碰男孩的领带，但那罐金子在哪里呢？",
+      "start": 430.89,
+      "end": 434.72
+    },
+    {
+      "speaker": "",
+      "en": "There were so many, many trees in the woods that Tom could not dig under every one of them.",
+      "zh": "树林里的树太太多了，汤姆不可能在每一棵树下都挖。",
+      "start": 435.54,
+      "end": 440.59
+    },
+    {
+      "speaker": "",
+      "en": "He was so surprised that he dropped his spade.",
+      "zh": "他惊讶得把铁锹都掉了。",
+      "start": 441.37,
+      "end": 443.77
+    },
+    {
+      "speaker": "",
+      "en": "He rubbed his eyes.",
+      "zh": "他揉了揉眼睛。",
+      "start": 444.37,
+      "end": 445.39
+    },
+    {
+      "speaker": "",
+      "en": "For a long time he stood looking at the trees with their yellow ties.",
+      "zh": "他长时间站着，看着系着黄领带的树。",
+      "start": 445.92,
+      "end": 449.44
+    },
+    {
+      "speaker": "",
+      "en": "Then he picked up his spade and walked slowly home.",
+      "zh": "然后他捡起铁锹，慢慢走回家。",
+      "start": 449.82,
+      "end": 452.61
+    },
+    {
+      "speaker": "",
+      "en": "The fairy shoemaker had been too sly for him a second time.",
+      "zh": "仙女鞋匠第二次比他更狡猾。",
+      "start": 453.53,
+      "end": 457.06
+    },
+    {
+      "speaker": "",
+      "en": "“Mother is right,” thought Tom.",
+      "zh": "“妈妈说得对，”汤姆想。",
+      "start": 457.8,
+      "end": 459.34
+    },
+    {
+      "speaker": "",
+      "en": "The fairy shoemaker knows too many tricks.",
+      "zh": "“仙女鞋匠知道的把戏太多了。",
+      "start": 459.66,
+      "end": 461.79
+    },
+    {
+      "speaker": "",
+      "en": "I shall get rich sooner if I work for my gold instead of trying to get it from that sly old elf.",
+      "zh": "如果我靠劳动挣金子，而不是想从那个狡猾的老精灵那里得到金子，我会更快有钱。”",
+      "start": 462.69,
+      "end": 469.16
+    }
+  ]
+}

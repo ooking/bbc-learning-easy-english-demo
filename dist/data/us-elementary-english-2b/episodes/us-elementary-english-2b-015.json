@@ -1,0 +1,435 @@
+{
+  "id": "us-elementary-english-2b-015",
+  "pid": "2009558830182174720",
+  "title": "3-5 The Young Fireman",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/02db746a-8208-4904-b469-277e3a3d23c3.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/02db746a-8208-4904-b469-277e3a3d23c3.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 186.45,
+  "vocab": [
+    {
+      "term": "barn",
+      "definition": "a building for farm animals",
+      "zh": "谷仓"
+    },
+    {
+      "term": "loft",
+      "definition": "a room under the roof of a barn",
+      "zh": "阁楼"
+    },
+    {
+      "term": "circus",
+      "definition": "a show with animals and tricks",
+      "zh": "马戏"
+    },
+    {
+      "term": "ladder",
+      "definition": "steps for climbing up",
+      "zh": "梯子"
+    },
+    {
+      "term": "smoke",
+      "definition": "gray gas that rises from fire",
+      "zh": "烟"
+    },
+    {
+      "term": "fireman",
+      "definition": "a person who puts out fires",
+      "zh": "消防员"
+    },
+    {
+      "term": "brave",
+      "definition": "not afraid",
+      "zh": "勇敢的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Friday afternoon Bill and his playmates hurried to the old barn near the river.",
+      "zh": "星期五下午，比尔和他的小伙伴们匆匆赶到河边的旧谷仓。",
+      "start": 1.49,
+      "end": 8.05
+    },
+    {
+      "speaker": "",
+      "en": "They were getting ready to have a circus on Saturday.",
+      "zh": "他们准备星期六办一场马戏表演。",
+      "start": 8.95,
+      "end": 11.45
+    },
+    {
+      "speaker": "",
+      "en": "Upstairs in the barn loft the girls were all busy making dresses for the circus.",
+      "zh": "谷仓阁楼上，女孩们正忙着为马戏做裙子。",
+      "start": 12.61,
+      "end": 17.1
+    },
+    {
+      "speaker": "",
+      "en": "Jenny's little dog, Brownie, was up in the loft with them.",
+      "zh": "珍妮的小狗布朗尼也和她们一起在阁楼上。",
+      "start": 17.9,
+      "end": 21.3
+    },
+    {
+      "speaker": "",
+      "en": "Brownie was going to be in the circus, too, for he could walk on his hind legs and do other tricks.",
+      "zh": "布朗尼也要参加马戏，因为它能用后腿走路，还会做其他把戏。",
+      "start": 21.96,
+      "end": 27.41
+    },
+    {
+      "speaker": "",
+      "en": "Downstairs, the boys were hammering.",
+      "zh": "楼下，男孩们正在敲敲打打。",
+      "start": 28.09,
+      "end": 30.19
+    },
+    {
+      "speaker": "",
+      "en": "They were making a bandwagon for the circus parade.",
+      "zh": "他们在为马戏游行做一辆乐队花车。",
+      "start": 30.75,
+      "end": 33.31
+    },
+    {
+      "speaker": "",
+      "en": "Come down, girls, and we will show you our bandwagon, called George.",
+      "zh": "下来吧，女孩们，我们给你们看我们的乐队花车，乔治喊道。",
+      "start": 33.82,
+      "end": 38.0
+    },
+    {
+      "speaker": "",
+      "en": "The girls came climbing down the ladder, wearing their bright-colored circus dresses.",
+      "zh": "女孩们穿着色彩鲜艳的马戏裙子，从梯子上爬了下来。",
+      "start": 38.5,
+      "end": 42.95
+    },
+    {
+      "speaker": "",
+      "en": "What a fine bandwagon, they cried.",
+      "zh": "多漂亮的乐队花车啊！她们喊道。",
+      "start": 43.73,
+      "end": 45.97
+    },
+    {
+      "speaker": "",
+      "en": "Suddenly, Brownie began to bark.",
+      "zh": "突然，布朗尼叫了起来。",
+      "start": 46.57,
+      "end": 48.34
+    },
+    {
+      "speaker": "",
+      "en": "He does not like to be left up in the loft alone, said Jenny.",
+      "zh": "它不喜欢独自留在阁楼上，珍妮说。",
+      "start": 49.08,
+      "end": 52.4
+    },
+    {
+      "speaker": "",
+      "en": "But we can't coax him to come down the ladder.",
+      "zh": "可是我们没法哄它从梯子上下来。",
+      "start": 52.92,
+      "end": 55.38
+    },
+    {
+      "speaker": "",
+      "en": "Just then the children heard someone shout, Fire!",
+      "zh": "就在这时，孩子们听见有人喊：着火了！",
+      "start": 55.94,
+      "end": 58.9
+    },
+    {
+      "speaker": "",
+      "en": "Fire!'",
+      "zh": "着火了！",
+      "start": 59.36,
+      "end": 59.74
+    },
+    {
+      "speaker": "",
+      "en": "They looked out of the door.",
+      "zh": "他们朝门外看去。",
+      "start": 60.68,
+      "end": 61.85
+    },
+    {
+      "speaker": "",
+      "en": "A man was running toward the barn.",
+      "zh": "一个男人正朝谷仓跑来。",
+      "start": 62.39,
+      "end": 63.95
+    },
+    {
+      "speaker": "",
+      "en": "The roof is on fire! he shouted to the children.",
+      "zh": "屋顶着火了！他对孩子们喊道。",
+      "start": 64.49,
+      "end": 67.01
+    },
+    {
+      "speaker": "",
+      "en": "Get right out!",
+      "zh": "快出去！",
+      "start": 67.57,
+      "end": 68.21
+    },
+    {
+      "speaker": "",
+      "en": "Don't stop for anything!",
+      "zh": "什么都别停下来拿！",
+      "start": 68.61,
+      "end": 69.84
+    },
+    {
+      "speaker": "",
+      "en": "Quick!",
+      "zh": "快！",
+      "start": 70.22,
+      "end": 70.5
+    },
+    {
+      "speaker": "",
+      "en": "Run for help while I get a ladder!",
+      "zh": "你们跑去求救，我去拿梯子！",
+      "start": 70.9,
+      "end": 72.56
+    },
+    {
+      "speaker": "",
+      "en": "Bill ran down the street to a garage, where he telephoned for the firemen.",
+      "zh": "比尔沿着街道跑到一家车库，在那里打电话叫消防员。",
+      "start": 73.96,
+      "end": 77.83
+    },
+    {
+      "speaker": "",
+      "en": "Then he ran back to the barn.",
+      "zh": "然后他跑回谷仓。",
+      "start": 78.85,
+      "end": 80.25
+    },
+    {
+      "speaker": "",
+      "en": "Two men were on the roof throwing water on the flames, but the fire spread so fast that they had to climb down.",
+      "zh": "两个男人在屋顶上往火焰上泼水，但火蔓延得太快，他们只好爬了下来。",
+      "start": 80.87,
+      "end": 87.47
+    },
+    {
+      "speaker": "",
+      "en": "Thick smoke began to come from the barn windows and the cracks between the boards.",
+      "zh": "浓烟开始从谷仓的窗户和木板缝隙里冒出来。",
+      "start": 88.37,
+      "end": 92.35
+    },
+    {
+      "speaker": "",
+      "en": "All at once Jenny began to cry.",
+      "zh": "突然，珍妮哭了起来。",
+      "start": 93.11,
+      "end": 94.94
+    },
+    {
+      "speaker": "",
+      "en": "Oh, Bill, she said.",
+      "zh": "哦，比尔，她说。",
+      "start": 94.96,
+      "end": 96.58
+    },
+    {
+      "speaker": "",
+      "en": "Brownie is in the loft.",
+      "zh": "布朗尼在阁楼上。",
+      "start": 96.6,
+      "end": 98.14
+    },
+    {
+      "speaker": "",
+      "en": "I couldn't coax him to come down the ladder.",
+      "zh": "我没法哄它从梯子上下来。",
+      "start": 98.54,
+      "end": 100.49
+    },
+    {
+      "speaker": "",
+      "en": "Brownie!",
+      "zh": "布朗尼！",
+      "start": 100.93,
+      "end": 101.43
+    },
+    {
+      "speaker": "",
+      "en": "Brownie!",
+      "zh": "布朗尼！",
+      "start": 101.75,
+      "end": 102.25
+    },
+    {
+      "speaker": "",
+      "en": "Brownie came to the window above them and barked.",
+      "zh": "布朗尼来到他们上方的窗边，叫了起来。",
+      "start": 103.25,
+      "end": 105.67
+    },
+    {
+      "speaker": "",
+      "en": "Smoke and flames puffed out from the barn.",
+      "zh": "烟和火焰从谷仓里喷涌出来。",
+      "start": 106.11,
+      "end": 108.32
+    },
+    {
+      "speaker": "",
+      "en": "How could anyone go into the loft and get the dog?",
+      "zh": "谁能进阁楼把狗救出来呢？",
+      "start": 108.86,
+      "end": 111.44
+    },
+    {
+      "speaker": "",
+      "en": "I must save Brownie, thought Bill.",
+      "zh": "我必须救布朗尼，比尔想。",
+      "start": 112.01,
+      "end": 113.92
+    },
+    {
+      "speaker": "",
+      "en": "There was a big tree at the side of the barn near the window.",
+      "zh": "谷仓旁有一棵大树，靠近窗户。",
+      "start": 114.52,
+      "end": 117.64
+    },
+    {
+      "speaker": "",
+      "en": "Bill had often climbed up the tree to that window.",
+      "zh": "比尔以前常常爬上那棵树到那个窗户边。",
+      "start": 118.48,
+      "end": 121.36
+    },
+    {
+      "speaker": "",
+      "en": "Could he climb the tree in time to save Brownie?",
+      "zh": "他能及时爬上树救布朗尼吗？",
+      "start": 122.09,
+      "end": 124.57
+    },
+    {
+      "speaker": "",
+      "en": "He must try it.",
+      "zh": "他必须试一试。",
+      "start": 124.97,
+      "end": 125.71
+    },
+    {
+      "speaker": "",
+      "en": "Bill went up the tree as fast as he could and began creeping out toward the window.",
+      "zh": "比尔尽可能快地爬上树，开始朝窗户爬去。",
+      "start": 126.75,
+      "end": 131.28
+    },
+    {
+      "speaker": "",
+      "en": "Thick smoke was now rolling from the loft above him, and Brownie was barking with all his might.",
+      "zh": "浓烟正从他上方的阁楼滚滚冒出，布朗尼拼命叫着。",
+      "start": 132.08,
+      "end": 137.78
+    },
+    {
+      "speaker": "",
+      "en": "Closer and closer to the window, Bill crept until Brownie was just beneath him.",
+      "zh": "比尔离窗户越来越近，直到布朗尼就在他正下方。",
+      "start": 138.52,
+      "end": 143.19
+    },
+    {
+      "speaker": "",
+      "en": "He picked up the little dog with one hand and held on to the tree with the other so that he would not fall.",
+      "zh": "他用一只手抱起小狗，另一只手抓住树，免得掉下去。",
+      "start": 143.87,
+      "end": 149.38
+    },
+    {
+      "speaker": "",
+      "en": "The terrible smoke hurt Bill's eyes and he wondered how he could ever get down the tree with Brownie.",
+      "zh": "可怕的烟熏疼了比尔的眼睛，他不知道怎样才能抱着布朗尼从树上下去。",
+      "start": 150.32,
+      "end": 155.7
+    },
+    {
+      "speaker": "",
+      "en": "He looked down and saw a large crowd of people watching him.",
+      "zh": "他低头看，看见一大群人在看着他。",
+      "start": 156.44,
+      "end": 159.85
+    },
+    {
+      "speaker": "",
+      "en": "Hold on, they called to him.",
+      "zh": "坚持住！他们对他喊道。",
+      "start": 160.55,
+      "end": 161.71
+    },
+    {
+      "speaker": "",
+      "en": "Here come the firemen.",
+      "zh": "消防员来了。",
+      "start": 162.15,
+      "end": 163.25
+    },
+    {
+      "speaker": "",
+      "en": "The firemen brought a ladder to help Bill down.",
+      "zh": "消防员拿来梯子，帮助比尔下来。",
+      "start": 164.17,
+      "end": 166.56
+    },
+    {
+      "speaker": "",
+      "en": "In a minute, both the boy and the dog were safe on the ground.",
+      "zh": "一会儿，男孩和狗都安全地回到了地面。",
+      "start": 167.24,
+      "end": 170.76
+    },
+    {
+      "speaker": "",
+      "en": "A big fireman patted Bill on the back.",
+      "zh": "一个高大的消防员拍了拍比尔的背。",
+      "start": 172.19,
+      "end": 174.45
+    },
+    {
+      "speaker": "",
+      "en": "That was a brave thing to do, he said.",
+      "zh": "那真是一件勇敢的事，他说。",
+      "start": 174.81,
+      "end": 176.59
+    },
+    {
+      "speaker": "",
+      "en": "You did that like a real fireman.",
+      "zh": "你做得像个真正的消防员。",
+      "start": 177.22,
+      "end": 178.98
+    },
+    {
+      "speaker": "",
+      "en": "Jenny took Brownie in her arms.",
+      "zh": "珍妮把布朗尼抱在怀里。",
+      "start": 179.74,
+      "end": 181.26
+    },
+    {
+      "speaker": "",
+      "en": "She smiled happily and said, I think Bill is the bravest boy in the world.",
+      "zh": "她开心地笑着说：我觉得比尔是世界上最勇敢的男孩。",
+      "start": 181.7,
+      "end": 186.45
+    }
+  ]
+}

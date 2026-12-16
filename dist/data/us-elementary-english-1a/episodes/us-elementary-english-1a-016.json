@@ -1,0 +1,342 @@
+{
+  "id": "us-elementary-english-1a-016",
+  "pid": "2009536190130294784",
+  "title": "3-5 The Boy And His Goats",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/7cf856e1-d9ee-4063-a0cb-ce2a715c729c.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/7cf856e1-d9ee-4063-a0cb-ce2a715c729c.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 158.86,
+  "vocab": [
+    {
+      "term": "goats",
+      "definition": "farm animals with horns that eat grass",
+      "zh": "山羊"
+    },
+    {
+      "term": "hill",
+      "definition": "a raised area of land, smaller than a mountain",
+      "zh": "山坡"
+    },
+    {
+      "term": "grass",
+      "definition": "green plants that cover the ground",
+      "zh": "草"
+    },
+    {
+      "term": "cornfield",
+      "definition": "a field where corn grows",
+      "zh": "玉米地"
+    },
+    {
+      "term": "rabbit",
+      "definition": "a small animal with long ears that hops",
+      "zh": "兔子"
+    },
+    {
+      "term": "fox",
+      "definition": "a wild animal like a dog with red fur",
+      "zh": "狐狸"
+    },
+    {
+      "term": "bee",
+      "definition": "a flying insect that makes honey",
+      "zh": "蜜蜂"
+    },
+    {
+      "term": "stung",
+      "definition": "hurt by a bee pushing its sting into the skin",
+      "zh": "蜇了"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Once there was a boy who had three fine goats.",
+      "zh": "从前，有个男孩养了三只很好的山羊。",
+      "start": 0.0,
+      "end": 8.02
+    },
+    {
+      "speaker": "",
+      "en": "Every morning he took them up a hill to eat grass.",
+      "zh": "每天早晨，他都带它们上山吃草。",
+      "start": 8.76,
+      "end": 12.4
+    },
+    {
+      "speaker": "",
+      "en": "The goats ate the green grass all day long.",
+      "zh": "山羊们一整天都在吃青草。",
+      "start": 13.14,
+      "end": 16.15
+    },
+    {
+      "speaker": "",
+      "en": "When night came, the boy took them home again.",
+      "zh": "天黑了，男孩又把它们带回家。",
+      "start": 16.81,
+      "end": 19.97
+    },
+    {
+      "speaker": "",
+      "en": "One summer morning, the boy took his goats to the hill.",
+      "zh": "一个夏天的早晨，男孩把山羊带到山坡上。",
+      "start": 20.01,
+      "end": 24.2
+    },
+    {
+      "speaker": "",
+      "en": "They began to eat grass.",
+      "zh": "它们开始吃草。",
+      "start": 24.88,
+      "end": 26.58
+    },
+    {
+      "speaker": "",
+      "en": "The boy was tired, and he sat down under a tree.",
+      "zh": "男孩感到疲惫，便在一棵树下坐了下来。",
+      "start": 27.01,
+      "end": 30.22
+    },
+    {
+      "speaker": "",
+      "en": "Soon he fell asleep.",
+      "zh": "不久，他就睡着了。",
+      "start": 30.26,
+      "end": 32.26
+    },
+    {
+      "speaker": "",
+      "en": "When he woke up, he could not see the goats on the hill.",
+      "zh": "他醒来时，看不见山坡上的山羊了。",
+      "start": 32.9,
+      "end": 36.19
+    },
+    {
+      "speaker": "",
+      "en": "They had gone into a cornfield.",
+      "zh": "它们跑进了一片玉米地。",
+      "start": 36.23,
+      "end": 38.77
+    },
+    {
+      "speaker": "",
+      "en": "The boy soon found them, but he could not get them out of the field.",
+      "zh": "男孩很快找到了它们，可是没法把它们赶出玉米地。",
+      "start": 39.31,
+      "end": 43.42
+    },
+    {
+      "speaker": "",
+      "en": "What do you think he did then?",
+      "zh": "你觉得他当时做了什么？",
+      "start": 44.14,
+      "end": 45.7
+    },
+    {
+      "speaker": "",
+      "en": "He sat down and cried.",
+      "zh": "他坐下来，哭了。",
+      "start": 45.74,
+      "end": 48.08
+    },
+    {
+      "speaker": "",
+      "en": "Then a rabbit came along.",
+      "zh": "这时，一只兔子蹦了出来。",
+      "start": 48.14,
+      "end": 51.01
+    },
+    {
+      "speaker": "",
+      "en": "“Why are you crying, little boy?” asked the rabbit.",
+      "zh": "“小男孩，你为什么哭呀？”兔子问。",
+      "start": 51.57,
+      "end": 54.59
+    },
+    {
+      "speaker": "",
+      "en": "Oh, oh, said the boy, I am crying because I cannot get my goats out of the field.",
+      "zh": "“哦，哦，”男孩说，“我哭是因为我没法把山羊赶出玉米地。”",
+      "start": 55.13,
+      "end": 61.26
+    },
+    {
+      "speaker": "",
+      "en": "“Stop crying,” said the rabbit. “I will get them out.”",
+      "zh": "“别哭了，”兔子说，“我来把它们赶出来。”",
+      "start": 62.16,
+      "end": 65.08
+    },
+    {
+      "speaker": "",
+      "en": "Away ran the rabbit to get the goats out of the field, but he could not get them out, so he sat down and cried.",
+      "zh": "兔子跑去想把山羊赶出玉米地，可是赶不出来，于是他也坐下来哭了。",
+      "start": 66.14,
+      "end": 74.57
+    },
+    {
+      "speaker": "",
+      "en": "Soon a red fox came along.",
+      "zh": "不久，一只赤狐出现了。",
+      "start": 75.19,
+      "end": 77.65
+    },
+    {
+      "speaker": "",
+      "en": "“Good morning, little rabbit,” he said. “Why are you crying?”",
+      "zh": "“早上好，小兔子，”他说，“你为什么哭呀？”",
+      "start": 78.15,
+      "end": 81.78
+    },
+    {
+      "speaker": "",
+      "en": "The rabbit said, “I am crying because the boy is crying.”",
+      "zh": "兔子说：“我哭是因为男孩在哭。”",
+      "start": 82.16,
+      "end": 86.01
+    },
+    {
+      "speaker": "",
+      "en": "He is crying because he cannot get his goats out of the field.",
+      "zh": "他哭是因为他没法把山羊赶出玉米地。",
+      "start": 86.49,
+      "end": 90.45
+    },
+    {
+      "speaker": "",
+      "en": "The fox said, “Stop crying.”",
+      "zh": "狐狸说：“别哭了。”",
+      "start": 91.15,
+      "end": 93.47
+    },
+    {
+      "speaker": "",
+      "en": "I will get them out for you.",
+      "zh": "我来替你把它们赶出来。",
+      "start": 93.52,
+      "end": 95.4
+    },
+    {
+      "speaker": "",
+      "en": "So the fox ran after the goats.",
+      "zh": "于是，狐狸便追赶起山羊来。",
+      "start": 96.16,
+      "end": 98.28
+    },
+    {
+      "speaker": "",
+      "en": "But he could not get them out.",
+      "zh": "可是他也赶不出来。",
+      "start": 99.36,
+      "end": 101.32
+    },
+    {
+      "speaker": "",
+      "en": "Then the fox sat down too, and they all cried and cried.",
+      "zh": "于是狐狸也坐了下来，他们都哭啊哭。",
+      "start": 102.0,
+      "end": 106.87
+    },
+    {
+      "speaker": "",
+      "en": "At last a little bee flew by.",
+      "zh": "终于，一只小蜜蜂飞了过来。",
+      "start": 107.9,
+      "end": 110.5
+    },
+    {
+      "speaker": "",
+      "en": "“Why are you crying, red fox?” asked the bee.",
+      "zh": "“红狐狸，你为什么哭呀？”蜜蜂问。",
+      "start": 110.54,
+      "end": 114.19
+    },
+    {
+      "speaker": "",
+      "en": "The fox said, “I am crying because the rabbit is crying.”",
+      "zh": "狐狸说：“我哭是因为兔子在哭。”",
+      "start": 114.23,
+      "end": 119.8
+    },
+    {
+      "speaker": "",
+      "en": "The rabbit is crying because the boy is crying.",
+      "zh": "兔子哭了，是因为男孩在哭泣。",
+      "start": 120.38,
+      "end": 123.7
+    },
+    {
+      "speaker": "",
+      "en": "The boy is crying because he cannot get his goats out of the field.",
+      "zh": "男孩哭是因为他没法把山羊赶出玉米地。",
+      "start": 123.74,
+      "end": 128.89
+    },
+    {
+      "speaker": "",
+      "en": "“Stop crying,” said the bee.",
+      "zh": "“别哭了，”蜜蜂说。",
+      "start": 129.71,
+      "end": 131.53
+    },
+    {
+      "speaker": "",
+      "en": "I will get them out for you.",
+      "zh": "我来替你把它们赶出来。",
+      "start": 131.56,
+      "end": 133.72
+    },
+    {
+      "speaker": "",
+      "en": "Then they all looked at each other and laughed.",
+      "zh": "然后他们互相看着，笑了起来。",
+      "start": 134.47,
+      "end": 137.54
+    },
+    {
+      "speaker": "",
+      "en": "“How can a little bee do something that we cannot do?” asked the boy.",
+      "zh": "“小蜜蜂怎么能做到我们做不到的事呢？”男孩问。",
+      "start": 138.44,
+      "end": 143.22
+    },
+    {
+      "speaker": "",
+      "en": "“You will see,” said the bee.",
+      "zh": "“你等着瞧吧，”蜜蜂说。",
+      "start": 143.24,
+      "end": 145.85
+    },
+    {
+      "speaker": "",
+      "en": "Away it flew after the goats.",
+      "zh": "它飞过去追山羊。",
+      "start": 145.89,
+      "end": 148.67
+    },
+    {
+      "speaker": "",
+      "en": "It stung every goat.",
+      "zh": "它蜇了每一只山羊。",
+      "start": 149.19,
+      "end": 150.87
+    },
+    {
+      "speaker": "",
+      "en": "The goats ran out of the field and all the way home.",
+      "zh": "山羊们跑出玉米地，一路跑回了家。",
+      "start": 151.47,
+      "end": 155.06
+    },
+    {
+      "speaker": "",
+      "en": "The boy laughed and ran home after them.",
+      "zh": "男孩笑着追在它们后面跑回了家。",
+      "start": 155.74,
+      "end": 158.86
+    }
+  ]
+}

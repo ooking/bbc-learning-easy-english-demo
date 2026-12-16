@@ -1,0 +1,80 @@
+{
+  "id": "us-elementary-english-2b-013",
+  "pid": "2009558443953885184",
+  "title": "3-3 What The Flag Says",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/b4f68d35-6d4a-4ec6-8ed4-8e277888173d.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/b4f68d35-6d4a-4ec6-8ed4-8e277888173d.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 25.62,
+  "vocab": [
+    {
+      "term": "flag",
+      "definition": "a piece of cloth with colors that stands for a country",
+      "zh": "国旗"
+    },
+    {
+      "term": "brave",
+      "definition": "not afraid",
+      "zh": "勇敢的"
+    },
+    {
+      "term": "true",
+      "definition": "honest and loyal",
+      "zh": "真诚的；忠诚的"
+    },
+    {
+      "term": "children",
+      "definition": "young boys and girls",
+      "zh": "孩子们"
+    },
+    {
+      "term": "long ago",
+      "definition": "a long time in the past",
+      "zh": "很久以前"
+    },
+    {
+      "term": "happy",
+      "definition": "feeling glad",
+      "zh": "快乐的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "What the Flag Says.",
+      "zh": "国旗在说什么。",
+      "start": 0.0,
+      "end": 2.19
+    },
+    {
+      "speaker": "",
+      "en": "When flags are flying in wind and sun, we think of the days gone by",
+      "zh": "当国旗在风和阳光中飘扬时，我们会想起过去的岁月，",
+      "start": 2.23,
+      "end": 8.41
+    },
+    {
+      "speaker": "",
+      "en": "when men like Lincoln and Washington were children as you and I.",
+      "zh": "那时像林肯和华盛顿这样的人，也和你我一样是孩子。",
+      "start": 8.41,
+      "end": 14.32
+    },
+    {
+      "speaker": "",
+      "en": "The flag is flying and seems to say, I'm happy because I know",
+      "zh": "国旗飘扬着，仿佛在说：我很快乐，因为我知道，",
+      "start": 14.34,
+      "end": 19.84
+    },
+    {
+      "speaker": "",
+      "en": "that children are true and brave today, as children of long ago.",
+      "zh": "今天的孩子和很久以前的孩子一样真诚勇敢。",
+      "start": 19.84,
+      "end": 25.62
+    }
+  ]
+}

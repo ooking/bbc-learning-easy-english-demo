@@ -1,11 +1,12 @@
 # 听语 Listening Atlas · BBC Learning Easy English 双语精听
 
 把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
-多课程双语精听：课程库按 A1–C1 级别排列（12 门课程全部上线：Spotlight English、
+多课程双语精听：课程库按 A1–C1 级别排列（18 门课程全部上线：Spotlight English、
 VOA Let's Learn English、Daily Easy English Expression、BBC Learning Easy English /
 Stories / English in a Minute / The English We Speak / 6 Minute English /
 Learning English from the News、EnglishPod、Easy Stories in English、
-English Learning for Curious Minds），暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题，
+English Learning for Curious Minds、ListenLeap 日常用语 6 门：US Family
+Parent-Child English、Business English 900、US Elementary English 1A/1B/2A/2B），暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题，
 逐句双语对照、单句循环、点词翻译、XP/等级进度，移动端有底部导航栏。
 
 **在线地址**：https://ooking.github.io/bbc-learning-easy-english-demo/
@@ -32,6 +33,13 @@ English Learning for Curious Minds），暖纸色、衬线标题、大圆角卡�
   transcript（Easy Stories、Curious Minds），无官方稿的（Coach Shane、EnglishPod）
   为语音识别转写加人工校对；中文翻译为本站自译。音频与原文版权归各出品方所有
   （EnglishPod © Praxis Language Ltd.）；个人学习用途，非商业，如要求下架将立即移除。
+- ListenLeap「日常用语」6 门（US Family Parent-Child English 8000 Sentences、
+  Business English 900 Sentences、US Elementary School English 1A/1B/2A/2B）：
+  句子操练/分级读本教材音频，无公开 RSS，目录与音频来自 ListenLeap 公开接口，
+  MP3 不下载、不转存、不进仓库，播放走 ListenLeap 镜像 CDN
+  （static.listenleap.com）。英文稿来自 ListenLeap ASR 字幕 JSON 并经人工校对，
+  中文翻译为本站自译（参考字幕自带译文并逐句修订）。音频与原文版权归各出品方
+  所有；个人学习用途，非商业，如要求下架将立即移除。
 
 ## 当前状态
 

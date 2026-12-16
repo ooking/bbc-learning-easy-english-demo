@@ -1,0 +1,82 @@
+{
+  "id": "us-elementary-english-2a-003",
+  "pid": "2009547253626310656",
+  "title": "1-3 Little",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/cb880287-e124-4827-b88e-0115eeb64b10.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/cb880287-e124-4827-b88e-0115eeb64b10.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 18.43,
+  "vocab": [
+    {
+      "term": "sister",
+      "definition": "a girl or woman who has the same parents as you",
+      "zh": "姐姐；妹妹"
+    },
+    {
+      "term": "brother",
+      "definition": "a boy or man who has the same parents as you",
+      "zh": "哥哥；弟弟"
+    },
+    {
+      "term": "little",
+      "definition": "small in size or age",
+      "zh": "小的；年幼的"
+    },
+    {
+      "term": "doll",
+      "definition": "a toy that looks like a person",
+      "zh": "娃娃"
+    },
+    {
+      "term": "every morning",
+      "definition": "each morning",
+      "zh": "每天早上"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "I am his sister,",
+      "zh": "我是他的姐姐，",
+      "start": 0.0,
+      "end": 2.69
+    },
+    {
+      "speaker": "",
+      "en": "and he is my brother.",
+      "zh": "他是我的弟弟。",
+      "start": 2.69,
+      "end": 6.23
+    },
+    {
+      "speaker": "",
+      "en": "He is too little",
+      "zh": "他还太小，",
+      "start": 7.03,
+      "end": 8.1
+    },
+    {
+      "speaker": "",
+      "en": "for us to talk to each other.",
+      "zh": "我们还不能互相说话。",
+      "start": 8.1,
+      "end": 10.03
+    },
+    {
+      "speaker": "",
+      "en": "So every morning I show him my doll and my book,",
+      "zh": "所以每天早上我都给他看我的娃娃和书，",
+      "start": 10.78,
+      "end": 14.57
+    },
+    {
+      "speaker": "",
+      "en": "but every morning he still is too little to look.",
+      "zh": "但每天早上，他还是太小，连看都不会看。",
+      "start": 14.57,
+      "end": 18.43
+    }
+  ]
+}

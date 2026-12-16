@@ -155,6 +155,84 @@
       "cover": "covers/curious-minds.jpg",
       "catalogUrl": "data/curious-minds/episodes.json",
       "episodesDir": "data/curious-minds/episodes"
+    },
+    {
+      "id": "us-family-parent-child-english",
+      "title": "US Family Parent-Child English",
+      "provider": "ListenLeap 日常用语",
+      "level": "A1",
+      "topic": "亲子日常",
+      "description": "美国家庭亲子日常对话句型，按场景逐句跟读，先听英文再对照中文，适合零基础开口。",
+      "status": "live",
+      "hue": "#c47a3a",
+      "cover": "covers/us-family-parent-child-english.jpg",
+      "catalogUrl": "data/us-family-parent-child-english/episodes.json",
+      "episodesDir": "data/us-family-parent-child-english/episodes"
+    },
+    {
+      "id": "business-english-900",
+      "title": "Business English 900",
+      "provider": "ListenLeap 日常用语",
+      "level": "A1",
+      "topic": "商务表达",
+      "description": "900 句商务英语情景对话，从接待、会议到谈判，逐句双语精听。",
+      "status": "live",
+      "hue": "#4f7596",
+      "cover": "covers/business-english-900.jpg",
+      "catalogUrl": "data/business-english-900/episodes.json",
+      "episodesDir": "data/business-english-900/episodes"
+    },
+    {
+      "id": "us-elementary-english-1a",
+      "title": "US Elementary English 1A",
+      "provider": "ListenLeap 日常用语",
+      "level": "A1",
+      "topic": "小学读本故事",
+      "description": "美国小学英语读本 1A：短篇故事慢速朗读，逐句双语对照。",
+      "status": "live",
+      "hue": "#6a8c63",
+      "cover": "covers/us-elementary-english-1a.jpg",
+      "catalogUrl": "data/us-elementary-english-1a/episodes.json",
+      "episodesDir": "data/us-elementary-english-1a/episodes"
+    },
+    {
+      "id": "us-elementary-english-1b",
+      "title": "US Elementary English 1B",
+      "provider": "ListenLeap 日常用语",
+      "level": "A1",
+      "topic": "小学读本故事",
+      "description": "美国小学英语读本 1B：短篇故事慢速朗读，逐句双语对照。",
+      "status": "live",
+      "hue": "#7a9a52",
+      "cover": "covers/us-elementary-english-1b.jpg",
+      "catalogUrl": "data/us-elementary-english-1b/episodes.json",
+      "episodesDir": "data/us-elementary-english-1b/episodes"
+    },
+    {
+      "id": "us-elementary-english-2a",
+      "title": "US Elementary English 2A",
+      "provider": "ListenLeap 日常用语",
+      "level": "A2",
+      "topic": "小学读本故事",
+      "description": "美国小学英语读本 2A：经典童话与故事朗读，逐句双语对照。",
+      "status": "live",
+      "hue": "#a87a1c",
+      "cover": "covers/us-elementary-english-2a.jpg",
+      "catalogUrl": "data/us-elementary-english-2a/episodes.json",
+      "episodesDir": "data/us-elementary-english-2a/episodes"
+    },
+    {
+      "id": "us-elementary-english-2b",
+      "title": "US Elementary English 2B",
+      "provider": "ListenLeap 日常用语",
+      "level": "A2",
+      "topic": "小学读本故事",
+      "description": "美国小学英语读本 2B：经典童话与故事朗读，逐句双语对照。",
+      "status": "live",
+      "hue": "#b3542e",
+      "cover": "covers/us-elementary-english-2b.jpg",
+      "catalogUrl": "data/us-elementary-english-2b/episodes.json",
+      "episodesDir": "data/us-elementary-english-2b/episodes"
     }
   ]
 }

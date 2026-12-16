@@ -1,0 +1,103 @@
+{
+  "id": "us-elementary-english-2a-018",
+  "pid": "2009551542813855744",
+  "title": "3-3 The Apple Tree",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/db40c02d-1c1e-4ddd-b62b-3c0c09cfff92.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/db40c02d-1c1e-4ddd-b62b-3c0c09cfff92.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 26.92,
+  "vocab": [
+    {
+      "term": "beneath",
+      "definition": "under something",
+      "zh": "在……下面"
+    },
+    {
+      "term": "robin",
+      "definition": "a small bird with a red breast",
+      "zh": "知更鸟"
+    },
+    {
+      "term": "fairy",
+      "definition": "a small magical being in stories",
+      "zh": "小仙女"
+    },
+    {
+      "term": "tiny",
+      "definition": "very small",
+      "zh": "小小的"
+    },
+    {
+      "term": "apple tree",
+      "definition": "a tree that grows apples",
+      "zh": "苹果树"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "The Apple Tree.",
+      "zh": "苹果树。",
+      "start": 0.0,
+      "end": 2.12
+    },
+    {
+      "speaker": "",
+      "en": "I stood beneath the apple tree.",
+      "zh": "我站在苹果树下。",
+      "start": 2.14,
+      "end": 5.75
+    },
+    {
+      "speaker": "",
+      "en": "The apples were so good to see,",
+      "zh": "那些苹果真好看，",
+      "start": 5.76,
+      "end": 9.18
+    },
+    {
+      "speaker": "",
+      "en": "very high above my head.",
+      "zh": "高高地挂在我头顶上方。",
+      "start": 9.18,
+      "end": 11.82
+    },
+    {
+      "speaker": "",
+      "en": "I saw them shining round and red.",
+      "zh": "我看见它们又圆又红，闪闪发亮。",
+      "start": 11.82,
+      "end": 15.46
+    },
+    {
+      "speaker": "",
+      "en": "A robin sang a tiny song,",
+      "zh": "一只知更鸟唱了一首小小的歌，",
+      "start": 15.46,
+      "end": 18.21
+    },
+    {
+      "speaker": "",
+      "en": "and after I had waited long,",
+      "zh": "我等了很久之后，",
+      "start": 18.21,
+      "end": 21.3
+    },
+    {
+      "speaker": "",
+      "en": "a fairy in the apple tree",
+      "zh": "苹果树上的小仙女",
+      "start": 21.3,
+      "end": 24.05
+    },
+    {
+      "speaker": "",
+      "en": "threw an apple down to me.",
+      "zh": "扔了一个苹果给我。",
+      "start": 24.05,
+      "end": 26.92
+    }
+  ]
+}

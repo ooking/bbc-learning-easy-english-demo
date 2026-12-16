@@ -1,0 +1,103 @@
+{
+  "id": "us-elementary-english-2a-007",
+  "pid": "2009548153874944000",
+  "title": "1-7 My Shadow",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/6dfb59fa-8f8a-4676-9686-ae5dba654a82.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/6dfb59fa-8f8a-4676-9686-ae5dba654a82.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 24.52,
+  "vocab": [
+    {
+      "term": "shadow",
+      "definition": "the dark shape made when light is blocked",
+      "zh": "影子"
+    },
+    {
+      "term": "heel",
+      "definition": "the back part of your foot",
+      "zh": "脚跟"
+    },
+    {
+      "term": "jump",
+      "definition": "to push yourself up into the air",
+      "zh": "跳"
+    },
+    {
+      "term": "bed",
+      "definition": "furniture you sleep in",
+      "zh": "床"
+    },
+    {
+      "term": "little",
+      "definition": "small in size",
+      "zh": "小小的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "My shadow.",
+      "zh": "我的影子。",
+      "start": 0.0,
+      "end": 2.02
+    },
+    {
+      "speaker": "",
+      "en": "I have a little shadow",
+      "zh": "我有一个小影子，",
+      "start": 3.58,
+      "end": 5.68
+    },
+    {
+      "speaker": "",
+      "en": "that goes in and out with me,",
+      "zh": "它跟着我进进出出，",
+      "start": 5.68,
+      "end": 8.45
+    },
+    {
+      "speaker": "",
+      "en": "and what can be the use of him",
+      "zh": "它到底有什么用，",
+      "start": 8.45,
+      "end": 11.31
+    },
+    {
+      "speaker": "",
+      "en": "is more than I can see.",
+      "zh": "我实在看不出来。",
+      "start": 11.31,
+      "end": 13.51
+    },
+    {
+      "speaker": "",
+      "en": "He is very, very like me",
+      "zh": "它和我非常非常像，",
+      "start": 14.39,
+      "end": 16.68
+    },
+    {
+      "speaker": "",
+      "en": "from the heels up to the head,",
+      "zh": "从脚跟一直到头顶，",
+      "start": 16.68,
+      "end": 19.55
+    },
+    {
+      "speaker": "",
+      "en": "and I see him jump before me",
+      "zh": "我跳上床时，",
+      "start": 19.55,
+      "end": 22.23
+    },
+    {
+      "speaker": "",
+      "en": "when I jump into my bed.",
+      "zh": "看见它在我前面先跳。",
+      "start": 22.23,
+      "end": 24.52
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "id": "us-elementary-english-1b-001",
+  "pid": "2009538951756517376",
+  "title": "1-1 The Little Errand Girl",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/36309437-6c80-4f26-a9b3-d0f84960fd63.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/36309437-6c80-4f26-a9b3-d0f84960fd63.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 175.5,
+  "vocab": [
+    {
+      "term": "errand",
+      "definition": "a short trip to buy or do something for someone",
+      "zh": "跑腿；差事"
+    },
+    {
+      "term": "store",
+      "definition": "a place where you buy things",
+      "zh": "商店"
+    },
+    {
+      "term": "seed",
+      "definition": "a small thing a plant grows from",
+      "zh": "种子"
+    },
+    {
+      "term": "bread",
+      "definition": "food made from flour and baked",
+      "zh": "面包"
+    },
+    {
+      "term": "string",
+      "definition": "thin rope used for tying things",
+      "zh": "细绳"
+    },
+    {
+      "term": "pins",
+      "definition": "thin pointed pieces of metal used for fastening cloth",
+      "zh": "别针"
+    },
+    {
+      "term": "money",
+      "definition": "coins or paper used to buy things",
+      "zh": "钱"
+    },
+    {
+      "term": "forget",
+      "definition": "to not remember something",
+      "zh": "忘记"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Molly was a happy little girl.",
+      "zh": "莫莉是一个快乐的小女孩。",
+      "start": 0.0,
+      "end": 5.02
+    },
+    {
+      "speaker": "",
+      "en": "She had a father and a mother, a grandfather and a grandmother.",
+      "zh": "她有爸爸和妈妈，还有爷爷和奶奶。",
+      "start": 5.04,
+      "end": 9.96
+    },
+    {
+      "speaker": "",
+      "en": "Each of them had some work to do.",
+      "zh": "他们每个人都有自己的活儿要干。",
+      "start": 10.03,
+      "end": 12.65
+    },
+    {
+      "speaker": "",
+      "en": "Father and grandfather liked to work in the yard.",
+      "zh": "爸爸和爷爷喜欢在院子里干活。",
+      "start": 12.73,
+      "end": 16.36
+    },
+    {
+      "speaker": "",
+      "en": "Mother and grandmother did the work in the house.",
+      "zh": "妈妈和奶奶做家里的活儿。",
+      "start": 16.91,
+      "end": 19.8
+    },
+    {
+      "speaker": "",
+      "en": "Molly helped them all.",
+      "zh": "莫莉帮他们所有人。",
+      "start": 20.42,
+      "end": 21.76
+    },
+    {
+      "speaker": "",
+      "en": "She ran errands for them.",
+      "zh": "她替他们跑腿。",
+      "start": 22.32,
+      "end": 23.93
+    },
+    {
+      "speaker": "",
+      "en": "One day, Father said, “Oh, Molly!”",
+      "zh": "有一天，爸爸说：“哦，莫莉！”",
+      "start": 23.97,
+      "end": 28.01
+    },
+    {
+      "speaker": "",
+      "en": "Will you do an errand for me?",
+      "zh": "你能替我跑一趟腿吗？",
+      "start": 28.43,
+      "end": 29.79
+    },
+    {
+      "speaker": "",
+      "en": "Please go to the store and get some grass seed for me.",
+      "zh": "请去商店给我买一些草籽。",
+      "start": 29.83,
+      "end": 33.56
+    },
+    {
+      "speaker": "",
+      "en": "Here is the money.",
+      "zh": "这是钱。",
+      "start": 33.6,
+      "end": 35.24
+    },
+    {
+      "speaker": "",
+      "en": "Just then Mother called, “Oh, Molly, will you do another errand?”",
+      "zh": "就在这时，妈妈喊道：“哦，莫莉，你能再替我跑一趟吗？”",
+      "start": 35.3,
+      "end": 41.19
+    },
+    {
+      "speaker": "",
+      "en": "Please get me some bread.",
+      "zh": "请给我买一些面包。",
+      "start": 41.59,
+      "end": 42.88
+    },
+    {
+      "speaker": "",
+      "en": "“All right, Mother,” said Molly.",
+      "zh": "“好的，妈妈，”莫莉说。",
+      "start": 42.91,
+      "end": 45.62
+    },
+    {
+      "speaker": "",
+      "en": "As she started, she said, “Seed for Father, bread for Mother.”",
+      "zh": "她出发时念叨着：“爸爸的草籽，妈妈的面包。”",
+      "start": 45.64,
+      "end": 52.01
+    },
+    {
+      "speaker": "",
+      "en": "Just then, Grandfather saw Molly going out of the door.",
+      "zh": "就在这时，爷爷看见莫莉正要出门。",
+      "start": 52.77,
+      "end": 56.83
+    },
+    {
+      "speaker": "",
+      "en": "Here is some money, he said.",
+      "zh": "“这是钱，”他说。",
+      "start": 56.89,
+      "end": 59.62
+    },
+    {
+      "speaker": "",
+      "en": "Please get me a ball of string.",
+      "zh": "请给我买一团细绳。",
+      "start": 59.94,
+      "end": 61.68
+    },
+    {
+      "speaker": "",
+      "en": "Molly took the money.",
+      "zh": "莫莉接过钱。",
+      "start": 61.76,
+      "end": 63.6
+    },
+    {
+      "speaker": "",
+      "en": "As she started again, she said, “Seed for Father, bread for Mother, string for Grandfather.”",
+      "zh": "她再次出发时念叨着：“爸爸的草籽，妈妈的面包，爷爷的细绳。”",
+      "start": 63.64,
+      "end": 72.97
+    },
+    {
+      "speaker": "",
+      "en": "Then, Grandmother called to her.",
+      "zh": "然后，奶奶叫住了她。",
+      "start": 73.0,
+      "end": 76.36
+    },
+    {
+      "speaker": "",
+      "en": "Please get some pins for me.",
+      "zh": "请给我买一些别针。",
+      "start": 76.42,
+      "end": 79.11
+    },
+    {
+      "speaker": "",
+      "en": "Here is the money.",
+      "zh": "这是钱。",
+      "start": 79.61,
+      "end": 80.75
+    },
+    {
+      "speaker": "",
+      "en": "Don't forget.",
+      "zh": "别忘了。",
+      "start": 81.08,
+      "end": 81.98
+    },
+    {
+      "speaker": "",
+      "en": "Molly took the money and went on.",
+      "zh": "莫莉接过钱，继续往前走。",
+      "start": 82.86,
+      "end": 84.73
+    },
+    {
+      "speaker": "",
+      "en": "As she ran to the store, she said, “Seed for Father, bread for Mother, string for Grandfather, pins for Grandmother.”",
+      "zh": "她跑向商店时念叨着：“爸爸的草籽，妈妈的面包，爷爷的细绳，奶奶的别针。”",
+      "start": 85.31,
+      "end": 95.12
+    },
+    {
+      "speaker": "",
+      "en": "Soon she came to the store.",
+      "zh": "很快她就到了商店。",
+      "start": 96.28,
+      "end": 98.04
+    },
+    {
+      "speaker": "",
+      "en": "She got the seed, the bread and the ball of string, but she could not think what grandmother wanted.",
+      "zh": "她买了草籽、面包和那团细绳，可是想不起奶奶要什么了。",
+      "start": 98.84,
+      "end": 105.55
+    },
+    {
+      "speaker": "",
+      "en": "“Was it candy?” asked the man.",
+      "zh": "“是糖果吗？”店员问。",
+      "start": 105.59,
+      "end": 108.67
+    },
+    {
+      "speaker": "",
+      "en": "“Oh, no,” said Molly.",
+      "zh": "“哦，不是，”莫莉说。",
+      "start": 109.35,
+      "end": 111.41
+    },
+    {
+      "speaker": "",
+      "en": "I must sit down and try to think.",
+      "zh": "我得坐下来好好想一想。",
+      "start": 111.99,
+      "end": 114.05
+    },
+    {
+      "speaker": "",
+      "en": "So she sat down and thought.",
+      "zh": "于是她坐下来想。",
+      "start": 114.86,
+      "end": 116.82
+    },
+    {
+      "speaker": "",
+      "en": "Again and again, Molly said, “Seed for Father, bread for Mother, string for Grandfather.”",
+      "zh": "莫莉一遍又一遍地念叨：“爸爸的草籽，妈妈的面包，爷爷的细绳。”",
+      "start": 117.54,
+      "end": 125.19
+    },
+    {
+      "speaker": "",
+      "en": "What for grandmother?",
+      "zh": "奶奶的是什么呢？",
+      "start": 125.23,
+      "end": 127.01
+    },
+    {
+      "speaker": "",
+      "en": "Then all at once, Molly saw a pin on the floor.",
+      "zh": "突然，莫莉看见地板上有一根别针。",
+      "start": 127.05,
+      "end": 131.4
+    },
+    {
+      "speaker": "",
+      "en": "Up she jumped.",
+      "zh": "她一下子跳了起来。",
+      "start": 132.0,
+      "end": 133.08
+    },
+    {
+      "speaker": "",
+      "en": "Pins for grandmother, she cried.",
+      "zh": "“奶奶的别针！”她喊道。",
+      "start": 133.68,
+      "end": 136.59
+    },
+    {
+      "speaker": "",
+      "en": "Now I know what she wants.",
+      "zh": "现在我知道她要什么了。",
+      "start": 137.04,
+      "end": 138.56
+    },
+    {
+      "speaker": "",
+      "en": "So Molly got the pins and ran home.",
+      "zh": "于是莫莉买了别针，跑回了家。",
+      "start": 139.2,
+      "end": 141.81
+    },
+    {
+      "speaker": "",
+      "en": "Molly ran into the house.",
+      "zh": "莫莉跑进屋里。",
+      "start": 141.87,
+      "end": 144.35
+    },
+    {
+      "speaker": "",
+      "en": "Mother, father, grandmother, and grandfather were ready to sit down at the supper table.",
+      "zh": "妈妈、爸爸、奶奶和爷爷正要坐到晚餐桌旁。",
+      "start": 144.99,
+      "end": 150.9
+    },
+    {
+      "speaker": "",
+      "en": "“Molly, dear, you were just in time with my bread,” said Mother.",
+      "zh": "“莫莉，亲爱的，你的面包送得正是时候，”妈妈说。",
+      "start": 151.72,
+      "end": 155.84
+    },
+    {
+      "speaker": "",
+      "en": "“You got my seed,” said Father, “and my string,” said Grandfather, “and my pins,” said Grandmother.",
+      "zh": "“你买了我的草籽，”爸爸说。“还有我的细绳，”爷爷说。“还有我的别针，”奶奶说。",
+      "start": 155.9,
+      "end": 165.42
+    },
+    {
+      "speaker": "",
+      "en": "Then Grandfather took some money from his pocket and said, “Here, Molly, tomorrow you may go to the store and do an errand for Molly.”",
+      "zh": "然后爷爷从口袋里掏出一些钱，说：“给，莫莉，明天你可以去商店，替莫莉自己跑一趟腿。”",
+      "start": 165.46,
+      "end": 175.5
+    }
+  ]
+}

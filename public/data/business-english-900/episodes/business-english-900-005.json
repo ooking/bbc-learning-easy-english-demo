@@ -1,0 +1,288 @@
+{
+  "id": "business-english-900-005",
+  "pid": "2011352518919065600",
+  "title": "Track 1-5",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/ac806308-8966-40ff-b9a8-964a9427fc27.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/ac806308-8966-40ff-b9a8-964a9427fc27.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 93.88,
+  "vocab": [
+    {
+      "term": "schedule",
+      "definition": "a plan of times for activities",
+      "zh": "日程"
+    },
+    {
+      "term": "factory",
+      "definition": "a building where things are made",
+      "zh": "工厂"
+    },
+    {
+      "term": "luncheon",
+      "definition": "a formal lunch",
+      "zh": "午餐会"
+    },
+    {
+      "term": "location",
+      "definition": "a place",
+      "zh": "地点"
+    },
+    {
+      "term": "attend",
+      "definition": "to go to a meeting",
+      "zh": "参加"
+    },
+    {
+      "term": "on time",
+      "definition": "at the right time",
+      "zh": "准时"
+    },
+    {
+      "term": "lobby",
+      "definition": "the main hall of a hotel",
+      "zh": "大堂"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Let me introduce the plan for your first day, okay?",
+      "zh": "我介绍一下您第一天的安排，好吗？",
+      "start": 3.47,
+      "end": 12.49
+    },
+    {
+      "speaker": "",
+      "en": "Very well.",
+      "zh": "好。",
+      "start": 13.29,
+      "end": 13.79
+    },
+    {
+      "speaker": "",
+      "en": "I'm listening.",
+      "zh": "我在听。",
+      "start": 13.91,
+      "end": 14.53
+    },
+    {
+      "speaker": "",
+      "en": "We'll have three important things tomorrow.",
+      "zh": "明天有三件重要的事。",
+      "start": 15.17,
+      "end": 17.51
+    },
+    {
+      "speaker": "",
+      "en": "Visiting the factory, holding the meeting, and having a business luncheon.",
+      "zh": "参观工厂、开会，还有商务午餐。",
+      "start": 18.16,
+      "end": 22.94
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好的。",
+      "start": 22.98,
+      "end": 23.78
+    },
+    {
+      "speaker": "",
+      "en": "I'd like to work out a time to get together with your boss.",
+      "zh": "我想约个时间和您老板见面。",
+      "start": 23.98,
+      "end": 26.93
+    },
+    {
+      "speaker": "",
+      "en": "Shall we visit the factory at 9 a.m. tomorrow?",
+      "zh": "我们明天上午九点去参观工厂，如何？",
+      "start": 27.45,
+      "end": 30.27
+    },
+    {
+      "speaker": "",
+      "en": "The time is okay.",
+      "zh": "时间没问题。",
+      "start": 30.59,
+      "end": 31.81
+    },
+    {
+      "speaker": "",
+      "en": "And where will the meeting be held?",
+      "zh": "那么，会议将在哪里举行？",
+      "start": 31.85,
+      "end": 34.1
+    },
+    {
+      "speaker": "",
+      "en": "We have two locations for you to choose from.",
+      "zh": "有两个地点供您选。",
+      "start": 34.9,
+      "end": 37.08
+    },
+    {
+      "speaker": "",
+      "en": "One is in the hotel, and the other is in the factory.",
+      "zh": "一个在酒店，一个在工厂。",
+      "start": 38.01,
+      "end": 41.39
+    },
+    {
+      "speaker": "",
+      "en": "But the former is too small to hold everyone.",
+      "zh": "不过酒店那个太小，坐不下所有人。",
+      "start": 41.93,
+      "end": 45.2
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't matter.",
+      "zh": "没关系。",
+      "start": 45.24,
+      "end": 46.6
+    },
+    {
+      "speaker": "",
+      "en": "I'd like to have it in the factory.",
+      "zh": "我想在工厂开。",
+      "start": 47.44,
+      "end": 49.08
+    },
+    {
+      "speaker": "",
+      "en": "Have you notified everyone who should attend the meeting?",
+      "zh": "要参加会议的人都通知到了吗？",
+      "start": 49.91,
+      "end": 52.59
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I have.",
+      "zh": "通知了。",
+      "start": 53.05,
+      "end": 53.87
+    },
+    {
+      "speaker": "",
+      "en": "They will be there on time.",
+      "zh": "他们会准时到达。",
+      "start": 54.47,
+      "end": 55.98
+    },
+    {
+      "speaker": "",
+      "en": "Thank you.",
+      "zh": "谢谢。",
+      "start": 56.27,
+      "end": 56.7
+    },
+    {
+      "speaker": "",
+      "en": "After the meeting, we will have lunch.",
+      "zh": "会议结束后，我们将共进午餐。",
+      "start": 57.3,
+      "end": 59.08
+    },
+    {
+      "speaker": "",
+      "en": "I think we'll enjoy ourselves in the business luncheon.",
+      "zh": "我想这次商务午餐会很愉快。",
+      "start": 59.78,
+      "end": 62.44
+    },
+    {
+      "speaker": "",
+      "en": "Here's the schedule we've prepared.",
+      "zh": "这是我们准备的日程。",
+      "start": 64.06,
+      "end": 68.29
+    },
+    {
+      "speaker": "",
+      "en": "Oh, thank you.",
+      "zh": "哦，谢谢你。",
+      "start": 68.33,
+      "end": 69.77
+    },
+    {
+      "speaker": "",
+      "en": "Do you mind if we talk about your schedule tomorrow?",
+      "zh": "我们明天再谈日程安排，可以吗？",
+      "start": 70.37,
+      "end": 72.98
+    },
+    {
+      "speaker": "",
+      "en": "That will be best.",
+      "zh": "那样最好。",
+      "start": 73.5,
+      "end": 74.38
+    },
+    {
+      "speaker": "",
+      "en": "I'd like to have a good rest first.",
+      "zh": "我想先好好休息一下。",
+      "start": 74.98,
+      "end": 76.7
+    },
+    {
+      "speaker": "",
+      "en": "Mr. Jiang Jian from our department will take care of you.",
+      "zh": "我们部门的江建先生会负责接待您。",
+      "start": 77.38,
+      "end": 80.47
+    },
+    {
+      "speaker": "",
+      "en": "You can call him if you have anything for help.",
+      "zh": "有事您可以给他打电话。",
+      "start": 81.39,
+      "end": 83.65
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 84.32,
+      "end": 84.78
+    },
+    {
+      "speaker": "",
+      "en": "I will if I need to.",
+      "zh": "需要的话我会打的。",
+      "start": 85.57,
+      "end": 86.41
+    },
+    {
+      "speaker": "",
+      "en": "Shall we discuss the schedule in the lobby tomorrow?",
+      "zh": "我们明天在大堂谈日程，好吗？",
+      "start": 87.09,
+      "end": 89.7
+    },
+    {
+      "speaker": "",
+      "en": "No problem.",
+      "zh": "没问题。",
+      "start": 90.46,
+      "end": 91.27
+    },
+    {
+      "speaker": "",
+      "en": "See you tomorrow.",
+      "zh": "明天见。",
+      "start": 91.73,
+      "end": 92.81
+    },
+    {
+      "speaker": "",
+      "en": "See you.",
+      "zh": "再见。",
+      "start": 93.47,
+      "end": 93.88
+    }
+  ]
+}

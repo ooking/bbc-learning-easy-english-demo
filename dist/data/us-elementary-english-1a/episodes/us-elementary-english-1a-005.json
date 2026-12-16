@@ -1,0 +1,54 @@
+{
+  "id": "us-elementary-english-1a-005",
+  "pid": "2009532938827468800",
+  "title": "1-5 My See-Saw",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/e76fd373-ecdd-4a18-9d3c-65b39d77b5fc.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/e76fd373-ecdd-4a18-9d3c-65b39d77b5fc.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 18.21,
+  "vocab": [
+    {
+      "term": "pony",
+      "definition": "a small horse",
+      "zh": "小马"
+    },
+    {
+      "term": "wagon",
+      "definition": "a vehicle with wheels for carrying things",
+      "zh": "四轮马车；小货车"
+    },
+    {
+      "term": "seesaw",
+      "definition": "a board children sit on that goes up and down",
+      "zh": "跷跷板"
+    },
+    {
+      "term": "town",
+      "definition": "a place with many houses and shops, smaller than a city",
+      "zh": "城镇"
+    },
+    {
+      "term": "brown",
+      "definition": "the color of earth or wood",
+      "zh": "棕色的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Polly has a pony, a pony white and brown, and Billy has a wagon to take him into town.",
+      "zh": "波莉有一匹小马，一匹白棕相间的小马；比利有一辆小车，可以带他进城。",
+      "start": 0.0,
+      "end": 12.56
+    },
+    {
+      "speaker": "",
+      "en": "But I have made a seesaw, and it goes up and down.",
+      "zh": "可是我自己做了一个跷跷板，它能一上一下地动。",
+      "start": 13.26,
+      "end": 18.21
+    }
+  ]
+}

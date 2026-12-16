@@ -1,0 +1,531 @@
+{
+  "id": "us-elementary-english-2b-002",
+  "pid": "2009555397647667200",
+  "title": "1-2 Grandmother's Churn",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/edc0c162-043e-4713-982d-93107a565d1c.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/edc0c162-043e-4713-982d-93107a565d1c.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 301.2,
+  "vocab": [
+    {
+      "term": "churn",
+      "definition": "a container used to make butter from cream",
+      "zh": "搅乳器"
+    },
+    {
+      "term": "gingerbread",
+      "definition": "a sweet cake made with ginger",
+      "zh": "姜饼"
+    },
+    {
+      "term": "cream",
+      "definition": "the thick white part of milk",
+      "zh": "奶油"
+    },
+    {
+      "term": "sour",
+      "definition": "having a sharp, not sweet taste",
+      "zh": "酸的"
+    },
+    {
+      "term": "cellar",
+      "definition": "a room under a house",
+      "zh": "地窖"
+    },
+    {
+      "term": "barn",
+      "definition": "a building for farm animals",
+      "zh": "谷仓；牛棚"
+    },
+    {
+      "term": "oven",
+      "definition": "a box that gets hot for baking food",
+      "zh": "烤箱"
+    },
+    {
+      "term": "supper",
+      "definition": "the evening meal",
+      "zh": "晚餐"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "John, Tom and Sally were visiting grandmother and grandfather at the farm.",
+      "zh": "约翰、汤姆和萨莉正在农场看望爷爷奶奶。",
+      "start": 1.78,
+      "end": 8.72
+    },
+    {
+      "speaker": "",
+      "en": "One day when the postman came down the road, he brought the children a letter from their mother.",
+      "zh": "一天，邮递员沿着路走来，给孩子们带来一封妈妈的信。",
+      "start": 8.78,
+      "end": 15.93
+    },
+    {
+      "speaker": "",
+      "en": "Sally read the letter.",
+      "zh": "萨莉读了信。",
+      "start": 15.99,
+      "end": 17.99
+    },
+    {
+      "speaker": "",
+      "en": "Oh, listen, she cried.",
+      "zh": "哦，快听！她喊道。",
+      "start": 18.01,
+      "end": 20.62
+    },
+    {
+      "speaker": "",
+      "en": "Mother is coming.",
+      "zh": "妈妈要来了。",
+      "start": 21.06,
+      "end": 22.08
+    },
+    {
+      "speaker": "",
+      "en": "She will be here Saturday afternoon.",
+      "zh": "她星期六下午到。",
+      "start": 22.52,
+      "end": 24.78
+    },
+    {
+      "speaker": "",
+      "en": "Let's do something to surprise her, said Grandmother.",
+      "zh": "我们做点什么给她一个惊喜吧，奶奶说。",
+      "start": 25.66,
+      "end": 29.73
+    },
+    {
+      "speaker": "",
+      "en": "Can you think of something she would like?",
+      "zh": "你们能想到她会喜欢的东西吗？",
+      "start": 29.77,
+      "end": 32.65
+    },
+    {
+      "speaker": "",
+      "en": "I know something Mother likes, said Tom.",
+      "zh": "我知道妈妈喜欢什么，汤姆说。",
+      "start": 33.61,
+      "end": 36.58
+    },
+    {
+      "speaker": "",
+      "en": "She likes gingerbread with good fresh butter on it.",
+      "zh": "她喜欢涂着新鲜黄油的姜饼。",
+      "start": 37.2,
+      "end": 40.56
+    },
+    {
+      "speaker": "",
+      "en": "We all like it too.",
+      "zh": "我们也都喜欢。",
+      "start": 40.87,
+      "end": 42.15
+    },
+    {
+      "speaker": "",
+      "en": "Yes! cried Sally.",
+      "zh": "对！萨莉喊道。",
+      "start": 42.19,
+      "end": 45.53
+    },
+    {
+      "speaker": "",
+      "en": "Let's make some gingerbread when Mother comes, Grandmother said.",
+      "zh": "妈妈来的时候，我们做些姜饼吧，奶奶说。",
+      "start": 46.01,
+      "end": 51.28
+    },
+    {
+      "speaker": "",
+      "en": "I'll show you how to make gingerbread and Grandfather will get the butter in town Friday.",
+      "zh": "我教你们做姜饼，爷爷星期五去镇上买黄油。",
+      "start": 51.92,
+      "end": 57.61
+    },
+    {
+      "speaker": "",
+      "en": "Oh, Grandmother, said Tom.",
+      "zh": "哦，奶奶，汤姆说。",
+      "start": 57.63,
+      "end": 62.24
+    },
+    {
+      "speaker": "",
+      "en": "Let us children make the butter in your old churn that is down in the cellar.",
+      "zh": "让我们孩子用你放在地窖里的旧搅乳器来做黄油吧。",
+      "start": 62.72,
+      "end": 67.97
+    },
+    {
+      "speaker": "",
+      "en": "Grandmother thought for a minute.",
+      "zh": "奶奶想了一会儿。",
+      "start": 68.0,
+      "end": 70.61
+    },
+    {
+      "speaker": "",
+      "en": "You can try, she said.",
+      "zh": "你们可以试试，她说。",
+      "start": 71.35,
+      "end": 73.41
+    },
+    {
+      "speaker": "",
+      "en": "We must have sour cream to make butter.",
+      "zh": "做黄油需要酸奶油。",
+      "start": 73.45,
+      "end": 76.38
+    },
+    {
+      "speaker": "",
+      "en": "We will save the cream from the milk that the cows give tonight.",
+      "zh": "我们把今晚奶牛产的牛奶上的奶油留下来。",
+      "start": 76.75,
+      "end": 80.51
+    },
+    {
+      "speaker": "",
+      "en": "It will be sour enough to churn by Saturday morning.",
+      "zh": "到星期六早上，它就会酸得可以搅了。",
+      "start": 80.55,
+      "end": 84.36
+    },
+    {
+      "speaker": "",
+      "en": "Won't that be fun? cried Sally.",
+      "zh": "那多有趣啊！萨莉喊道。",
+      "start": 84.39,
+      "end": 88.58
+    },
+    {
+      "speaker": "",
+      "en": "It will be hard work, said Tom, but each of us can do part of it.",
+      "zh": "这活儿会很累，汤姆说，不过我们每人可以做一部分。",
+      "start": 88.62,
+      "end": 96.25
+    },
+    {
+      "speaker": "",
+      "en": "When Grandfather milked the cows that evening, the children helped him carry the milk from the barn to the house.",
+      "zh": "那天傍晚爷爷挤牛奶时，孩子们帮他把牛奶从牛棚搬到屋里。",
+      "start": 96.91,
+      "end": 104.74
+    },
+    {
+      "speaker": "",
+      "en": "Then, Grandmother put the milk into big pans.",
+      "zh": "然后，奶奶把牛奶倒进大盆里。",
+      "start": 105.06,
+      "end": 108.97
+    },
+    {
+      "speaker": "",
+      "en": "Saturday morning, every pan had thick sour cream on top.",
+      "zh": "星期六早上，每个盆上都有一层浓稠的酸奶油。",
+      "start": 109.77,
+      "end": 114.45
+    },
+    {
+      "speaker": "",
+      "en": "The children took off the cream and put it into the churn.",
+      "zh": "孩子们把奶油撇下来，放进搅乳器里。",
+      "start": 115.03,
+      "end": 118.52
+    },
+    {
+      "speaker": "",
+      "en": "Now, who will churn first? asked Grandmother.",
+      "zh": "现在，谁先搅？奶奶问。",
+      "start": 118.56,
+      "end": 123.9
+    },
+    {
+      "speaker": "",
+      "en": "Let Sally try it, said Tom.",
+      "zh": "让萨莉先试试，汤姆说。",
+      "start": 123.96,
+      "end": 127.63
+    },
+    {
+      "speaker": "",
+      "en": "So Sally began to churn.",
+      "zh": "于是萨莉开始搅。",
+      "start": 127.67,
+      "end": 130.19
+    },
+    {
+      "speaker": "",
+      "en": "At first it was easy.",
+      "zh": "起初很容易。",
+      "start": 130.25,
+      "end": 132.77
+    },
+    {
+      "speaker": "",
+      "en": "Up and down went her arms.",
+      "zh": "她的胳膊一上一下地动着。",
+      "start": 133.12,
+      "end": 135.29
+    },
+    {
+      "speaker": "",
+      "en": "In a short time Sally became tired, but she kept on working.",
+      "zh": "不一会儿萨莉累了，但她还继续干。",
+      "start": 135.85,
+      "end": 140.47
+    },
+    {
+      "speaker": "",
+      "en": "She made up this little song.",
+      "zh": "她编了这样一首小歌：",
+      "start": 141.02,
+      "end": 143.0
+    },
+    {
+      "speaker": "",
+      "en": "All the cream to butter turns as it churns, churns, churns.",
+      "zh": "所有的奶油都变成黄油，随着搅啊，搅啊，搅。",
+      "start": 143.04,
+      "end": 150.79
+    },
+    {
+      "speaker": "",
+      "en": "Let me churn now, said John.",
+      "zh": "现在让我来搅，约翰说。",
+      "start": 151.55,
+      "end": 154.02
+    },
+    {
+      "speaker": "",
+      "en": "John was too short to reach the churn.",
+      "zh": "约翰太矮，够不着搅乳器。",
+      "start": 154.74,
+      "end": 157.46
+    },
+    {
+      "speaker": "",
+      "en": "So Tom got a box for him to stand on.",
+      "zh": "于是汤姆找了个箱子让他站在上面。",
+      "start": 157.9,
+      "end": 161.14
+    },
+    {
+      "speaker": "",
+      "en": "When John began to churn, he made up a song, too.",
+      "zh": "约翰开始搅时，也编了一首歌。",
+      "start": 161.58,
+      "end": 165.13
+    },
+    {
+      "speaker": "",
+      "en": "He sang, It will turn, turn, turn as I churn, churn, churn.",
+      "zh": "他唱道：它会转啊，转啊，转，随着我搅啊，搅啊，搅。",
+      "start": 165.71,
+      "end": 174.95
+    },
+    {
+      "speaker": "",
+      "en": "Soon, Grandmother said, John, your arms must be tired.",
+      "zh": "过了一会儿，奶奶说：约翰，你的胳膊一定累了。",
+      "start": 175.61,
+      "end": 180.94
+    },
+    {
+      "speaker": "",
+      "en": "Who is next?",
+      "zh": "下一个是谁？",
+      "start": 181.42,
+      "end": 182.42
+    },
+    {
+      "speaker": "",
+      "en": "Tom took his place at the churn and worked with all his might.",
+      "zh": "汤姆接替他站在搅乳器旁，使出全身力气干活。",
+      "start": 182.92,
+      "end": 187.37
+    },
+    {
+      "speaker": "",
+      "en": "He made up a song like this.",
+      "zh": "他编了这样一首歌：",
+      "start": 187.95,
+      "end": 189.95
+    },
+    {
+      "speaker": "",
+      "en": "Hurry, hurry, little churn, and the cream to butter turn.",
+      "zh": "快点，快点，小搅乳器，让奶油变成黄油。",
+      "start": 190.85,
+      "end": 199.43
+    },
+    {
+      "speaker": "",
+      "en": "By and by, Grandmother opened the churn and showed the children little pieces of butter.",
+      "zh": "过了一阵子，奶奶打开搅乳器，给孩子们看里面小块小块的黄油。",
+      "start": 200.33,
+      "end": 206.18
+    },
+    {
+      "speaker": "",
+      "en": "The butter is coming, she said.",
+      "zh": "黄油快做成了，她说。",
+      "start": 206.82,
+      "end": 209.18
+    },
+    {
+      "speaker": "",
+      "en": "Now churn very slowly.",
+      "zh": "现在慢慢地搅。",
+      "start": 209.52,
+      "end": 212.02
+    },
+    {
+      "speaker": "",
+      "en": "Soon all the butter was in a few big pieces.",
+      "zh": "很快，所有的黄油都聚成了几大块。",
+      "start": 212.08,
+      "end": 216.48
+    },
+    {
+      "speaker": "",
+      "en": "Grandmother took it out of the churn and put it into a big bowl.",
+      "zh": "奶奶把黄油从搅乳器里取出来，放进一个大碗里。",
+      "start": 217.14,
+      "end": 221.47
+    },
+    {
+      "speaker": "",
+      "en": "Then she poured cold water over the butter and showed the children how to wash the buttermilk out of it.",
+      "zh": "然后她往黄油上浇冷水，教孩子们怎样把酪乳洗掉。",
+      "start": 221.49,
+      "end": 229.28
+    },
+    {
+      "speaker": "",
+      "en": "When mother comes, said Tom, we will ask her to guess what we made for her supper.",
+      "zh": "妈妈来了，汤姆说，我们让她猜猜我们为她的晚餐做了什么。",
+      "start": 229.92,
+      "end": 235.6
+    },
+    {
+      "speaker": "",
+      "en": "Next, the children helped Grandmother make the gingerbread.",
+      "zh": "接着，孩子们帮奶奶做姜饼。",
+      "start": 235.66,
+      "end": 240.82
+    },
+    {
+      "speaker": "",
+      "en": "They had just taken it from the oven when Grandfather called.",
+      "zh": "他们刚把姜饼从烤箱里拿出来，就听见爷爷喊道：",
+      "start": 240.86,
+      "end": 245.07
+    },
+    {
+      "speaker": "",
+      "en": "It's time to meet Mother.",
+      "zh": "该去接妈妈了。",
+      "start": 245.71,
+      "end": 247.15
+    },
+    {
+      "speaker": "",
+      "en": "At suppertime, Sally brought in the gingerbread.",
+      "zh": "晚餐时，萨莉端上了姜饼。",
+      "start": 247.17,
+      "end": 251.43
+    },
+    {
+      "speaker": "",
+      "en": "Then, John carried in a dish with a cover on it.",
+      "zh": "然后，约翰端来一个盖着盖子的盘子。",
+      "start": 251.47,
+      "end": 255.7
+    },
+    {
+      "speaker": "",
+      "en": "Now, Mother, he said, you must guess what else we made to surprise you.",
+      "zh": "妈妈，他说，你得猜猜我们还做了什么来让你惊喜。",
+      "start": 255.76,
+      "end": 262.44
+    },
+    {
+      "speaker": "",
+      "en": "It is in this dish.",
+      "zh": "它就在这个盘子里。",
+      "start": 262.46,
+      "end": 265.11
+    },
+    {
+      "speaker": "",
+      "en": "It is yellow as gold, said Sally.",
+      "zh": "它像金子一样黄，萨莉说。",
+      "start": 265.78,
+      "end": 268.9
+    },
+    {
+      "speaker": "",
+      "en": "It is good on gingerbread, said Tom.",
+      "zh": "它涂在姜饼上很好吃，汤姆说。",
+      "start": 268.94,
+      "end": 273.25
+    },
+    {
+      "speaker": "",
+      "en": "The cows helped make it, said John.",
+      "zh": "奶牛也帮了忙，约翰说。",
+      "start": 273.29,
+      "end": 277.11
+    },
+    {
+      "speaker": "",
+      "en": "Mother laughed.",
+      "zh": "妈妈笑了。",
+      "start": 277.89,
+      "end": 279.15
+    },
+    {
+      "speaker": "",
+      "en": "That's easy enough, she said.",
+      "zh": "这太容易猜了，她说。",
+      "start": 279.81,
+      "end": 282.78
+    },
+    {
+      "speaker": "",
+      "en": "It's butter.",
+      "zh": "是黄油。",
+      "start": 282.82,
+      "end": 284.4
+    },
+    {
+      "speaker": "",
+      "en": "But how did you children make butter?",
+      "zh": "可是你们孩子是怎么做出黄油的呢？",
+      "start": 284.84,
+      "end": 287.34
+    },
+    {
+      "speaker": "",
+      "en": "Then they told her how they had made the butter in Grandmother's old churn.",
+      "zh": "于是他们告诉她，他们怎样用奶奶的旧搅乳器做出了黄油。",
+      "start": 287.4,
+      "end": 293.59
+    },
+    {
+      "speaker": "",
+      "en": "Mother said with a smile, I learned to make butter in that old churn when I was a little girl.",
+      "zh": "妈妈微笑着说：我小时候就是用那个旧搅乳器学会做黄油的。",
+      "start": 293.98,
+      "end": 301.2
+    }
+  ]
+}

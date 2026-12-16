@@ -1,0 +1,96 @@
+{
+  "id": "us-elementary-english-2a-012",
+  "pid": "2009550312087621632",
+  "title": "2-4 The North Wind",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/3740ce8d-f608-42e5-83bf-b10f3768592b.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/3740ce8d-f608-42e5-83bf-b10f3768592b.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 34.36,
+  "vocab": [
+    {
+      "term": "north wind",
+      "definition": "a cold wind blowing from the north",
+      "zh": "北风"
+    },
+    {
+      "term": "robin",
+      "definition": "a small bird with a red breast",
+      "zh": "知更鸟"
+    },
+    {
+      "term": "chickadee",
+      "definition": "a small bird that stays through winter",
+      "zh": "山雀"
+    },
+    {
+      "term": "afraid",
+      "definition": "feeling fear",
+      "zh": "害怕的"
+    },
+    {
+      "term": "snow",
+      "definition": "soft white pieces of frozen water falling from the sky",
+      "zh": "雪"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "The north wind is cold, the robins say,",
+      "zh": "“北风真冷，”知更鸟说，",
+      "start": 0.0,
+      "end": 5.3
+    },
+    {
+      "speaker": "",
+      "en": "and that is why robins must fly away.",
+      "zh": "“所以知更鸟必须飞走。”",
+      "start": 5.3,
+      "end": 10.32
+    },
+    {
+      "speaker": "",
+      "en": "The north wind is cold and brings the snow,",
+      "zh": "“北风真冷，还带来雪，”",
+      "start": 10.38,
+      "end": 15.09
+    },
+    {
+      "speaker": "",
+      "en": "says Jenny Wren, and I must go.",
+      "zh": "鹪鹩珍妮说，“我必须走了。”",
+      "start": 15.09,
+      "end": 18.49
+    },
+    {
+      "speaker": "",
+      "en": "The north wind is cold, as cold can be,",
+      "zh": "“北风真冷，冷得不得了，",
+      "start": 18.51,
+      "end": 22.59
+    },
+    {
+      "speaker": "",
+      "en": "but I'm not afraid, says the chickadee.",
+      "zh": "但我不怕，”山雀说。",
+      "start": 22.59,
+      "end": 26.68
+    },
+    {
+      "speaker": "",
+      "en": "So the chickadee stays and sees the snow",
+      "zh": "于是山雀留下来看雪，",
+      "start": 27.2,
+      "end": 30.87
+    },
+    {
+      "speaker": "",
+      "en": "and likes to hear the north wind blow.",
+      "zh": "喜欢听北风呼呼地吹。",
+      "start": 30.87,
+      "end": 34.36
+    }
+  ]
+}

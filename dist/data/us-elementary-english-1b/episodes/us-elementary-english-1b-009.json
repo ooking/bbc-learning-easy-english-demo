@@ -1,0 +1,384 @@
+{
+  "id": "us-elementary-english-1b-009",
+  "pid": "2009540934915723264",
+  "title": "2-4 The Little Red Hen",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/5ef6f61a-0c6a-4155-ace8-a7d2f005a569.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/5ef6f61a-0c6a-4155-ace8-a7d2f005a569.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 140.59,
+  "vocab": [
+    {
+      "term": "hen",
+      "definition": "a female chicken",
+      "zh": "母鸡"
+    },
+    {
+      "term": "wheat",
+      "definition": "a plant whose seeds are made into flour",
+      "zh": "小麦"
+    },
+    {
+      "term": "plant",
+      "definition": "to put a seed in the ground to grow",
+      "zh": "种；栽"
+    },
+    {
+      "term": "cut",
+      "definition": "to divide something with a knife or tool",
+      "zh": "割；切"
+    },
+    {
+      "term": "thresh",
+      "definition": "to beat wheat to separate the seeds",
+      "zh": "打谷；脱粒"
+    },
+    {
+      "term": "flour",
+      "definition": "powder made from wheat, used for bread",
+      "zh": "面粉"
+    },
+    {
+      "term": "bread",
+      "definition": "food made from flour and baked",
+      "zh": "面包"
+    },
+    {
+      "term": "lazy",
+      "definition": "not wanting to work",
+      "zh": "懒惰的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "One day Little Red Hen was eating in the barnyard.",
+      "zh": "有一天，小红母鸡在谷仓院子里吃东西。",
+      "start": 0.0,
+      "end": 8.96
+    },
+    {
+      "speaker": "",
+      "en": "She found some wheat.",
+      "zh": "她找到了一些小麦。",
+      "start": 9.66,
+      "end": 12.03
+    },
+    {
+      "speaker": "",
+      "en": "“Who will plant this wheat?” she asked.",
+      "zh": "“谁来种这些小麦？”她问。",
+      "start": 12.05,
+      "end": 14.45
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the dog.",
+      "zh": "“我不种，”狗说。",
+      "start": 15.29,
+      "end": 16.95
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the cat.",
+      "zh": "“我不种，”猫说。",
+      "start": 17.61,
+      "end": 19.22
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the pig.",
+      "zh": "“我不种，”猪说。",
+      "start": 19.94,
+      "end": 21.58
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the duck.",
+      "zh": "“我不种，”鸭子说。",
+      "start": 22.4,
+      "end": 23.94
+    },
+    {
+      "speaker": "",
+      "en": "“I will then,” said Little Red Hen.",
+      "zh": "“那我来种，”小红母鸡说。",
+      "start": 24.77,
+      "end": 26.95
+    },
+    {
+      "speaker": "",
+      "en": "So she planted the wheat.",
+      "zh": "于是她种下了小麦。",
+      "start": 27.37,
+      "end": 29.21
+    },
+    {
+      "speaker": "",
+      "en": "By and by the wheat was ready to cut, and Little Red Hen asked, “Who will cut this wheat?”",
+      "zh": "不一会儿，小麦可以割了，小红母鸡问：“谁来割这些小麦？”",
+      "start": 30.91,
+      "end": 37.52
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the dog.",
+      "zh": "“我不割，”狗说。",
+      "start": 38.36,
+      "end": 39.96
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the cat.",
+      "zh": "“我不割，”猫说。",
+      "start": 40.48,
+      "end": 42.0
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the pig.",
+      "zh": "“我不割，”猪说。",
+      "start": 42.52,
+      "end": 44.15
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the duck.",
+      "zh": "“我不割，”鸭子说。",
+      "start": 44.71,
+      "end": 46.21
+    },
+    {
+      "speaker": "",
+      "en": "“I will then,” said Little Red Hen.",
+      "zh": "“那我来割，”小红母鸡说。",
+      "start": 46.77,
+      "end": 48.91
+    },
+    {
+      "speaker": "",
+      "en": "So she cut the wheat.",
+      "zh": "于是她割了小麦。",
+      "start": 49.37,
+      "end": 50.55
+    },
+    {
+      "speaker": "",
+      "en": "“Who will thresh this wheat?” asked Little Red Hen.",
+      "zh": "“谁来给这些小麦脱粒？”小红母鸡问。",
+      "start": 51.41,
+      "end": 54.44
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the dog.",
+      "zh": "“我不干，”狗说。",
+      "start": 55.24,
+      "end": 56.92
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the cat.",
+      "zh": "“我不干，”猫说。",
+      "start": 57.29,
+      "end": 59.15
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the pig.",
+      "zh": "“我不干，”猪说。",
+      "start": 59.89,
+      "end": 61.53
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the duck.",
+      "zh": "“我不干，”鸭子说。",
+      "start": 61.55,
+      "end": 63.98
+    },
+    {
+      "speaker": "",
+      "en": "“I will then,” said Little Red Hen.",
+      "zh": "“那我来干，”小红母鸡说。",
+      "start": 64.84,
+      "end": 67.12
+    },
+    {
+      "speaker": "",
+      "en": "So she began to thresh the wheat.",
+      "zh": "于是她开始给小麦脱粒。",
+      "start": 67.7,
+      "end": 70.06
+    },
+    {
+      "speaker": "",
+      "en": "Red Hen said, “Now who will take this wheat to town and have it made into flour?”",
+      "zh": "小红母鸡说：“现在谁把这些小麦送到镇上，磨成面粉？”",
+      "start": 71.57,
+      "end": 78.06
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the dog.",
+      "zh": "“我不去，”狗说。",
+      "start": 78.92,
+      "end": 80.62
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the cat.",
+      "zh": "“我不去，”猫说。",
+      "start": 81.14,
+      "end": 82.62
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the pig.",
+      "zh": "“我不去，”猪说。",
+      "start": 83.18,
+      "end": 85.08
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the duck.",
+      "zh": "“我不去，”鸭子说。",
+      "start": 85.11,
+      "end": 86.88
+    },
+    {
+      "speaker": "",
+      "en": "“I will then,” said Little Red Hen.",
+      "zh": "“那我去，”小红母鸡说。",
+      "start": 87.5,
+      "end": 89.62
+    },
+    {
+      "speaker": "",
+      "en": "Off she went with the wheat, and soon she came back with the flour.",
+      "zh": "她带着小麦出发了，很快就带着面粉回来了。",
+      "start": 90.64,
+      "end": 94.89
+    },
+    {
+      "speaker": "",
+      "en": "Then she said, “Who will make some bread with this flour?”",
+      "zh": "然后她说：“谁用这些面粉做面包？”",
+      "start": 95.49,
+      "end": 99.11
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the dog.",
+      "zh": "“我不做，”狗说。",
+      "start": 99.99,
+      "end": 101.52
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the cat.",
+      "zh": "“我不做，”猫说。",
+      "start": 102.02,
+      "end": 103.54
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the pig.",
+      "zh": "“我不做，”猪说。",
+      "start": 104.06,
+      "end": 105.62
+    },
+    {
+      "speaker": "",
+      "en": "“I will not,” said the duck.",
+      "zh": "“我不做，”鸭子说。",
+      "start": 106.2,
+      "end": 107.74
+    },
+    {
+      "speaker": "",
+      "en": "“I will then,” said Little Red Hen.",
+      "zh": "“那我来做，”小红母鸡说。",
+      "start": 108.5,
+      "end": 110.57
+    },
+    {
+      "speaker": "",
+      "en": "So she began to make the bread.",
+      "zh": "于是她开始做面包。",
+      "start": 111.21,
+      "end": 113.13
+    },
+    {
+      "speaker": "",
+      "en": "Before long the bread was done, and Little Red Hen asked, “Who will eat this bread?”",
+      "zh": "没过多久，面包做好了，小红母鸡问：“谁来吃这个面包？”",
+      "start": 113.72,
+      "end": 120.36
+    },
+    {
+      "speaker": "",
+      "en": "“I will,” said the dog.",
+      "zh": "“我吃，”狗说。",
+      "start": 120.39,
+      "end": 122.63
+    },
+    {
+      "speaker": "",
+      "en": "“I will,” said the cat.",
+      "zh": "“我吃，”猫说。",
+      "start": 122.65,
+      "end": 124.53
+    },
+    {
+      "speaker": "",
+      "en": "“I will,” said the pig.",
+      "zh": "“我吃，”猪说。",
+      "start": 125.31,
+      "end": 126.55
+    },
+    {
+      "speaker": "",
+      "en": "“I will,” said the duck.",
+      "zh": "“我吃，”鸭子说。",
+      "start": 126.59,
+      "end": 128.53
+    },
+    {
+      "speaker": "",
+      "en": "But Little Red Hen shook her head.",
+      "zh": "可是小红母鸡摇了摇头。",
+      "start": 129.07,
+      "end": 131.2
+    },
+    {
+      "speaker": "",
+      "en": "She said, “You have done no work.”",
+      "zh": "她说：“你们什么活儿也没干。”",
+      "start": 131.26,
+      "end": 133.84
+    },
+    {
+      "speaker": "",
+      "en": "You are too lazy to have any bread.",
+      "zh": "你们太懒了，不能吃面包。",
+      "start": 134.24,
+      "end": 136.52
+    },
+    {
+      "speaker": "",
+      "en": "My chickens and I will eat it.",
+      "zh": "我和我的小鸡们来吃。",
+      "start": 136.58,
+      "end": 139.08
+    },
+    {
+      "speaker": "",
+      "en": "And they did.",
+      "zh": "他们真的吃了。",
+      "start": 139.76,
+      "end": 140.59
+    }
+  ]
+}

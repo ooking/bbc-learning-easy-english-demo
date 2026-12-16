@@ -1,0 +1,286 @@
+{
+  "id": "us-family-parent-child-english-018",
+  "pid": "2009461957475831808",
+  "title": "Ch01-17 Using the Elevator / Stairs",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/b8d07642-7d9a-46b3-91b4-85d1cbf6246a.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/09/b8d07642-7d9a-46b3-91b4-85d1cbf6246a.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 133.75,
+  "vocab": [
+    {
+      "term": "elevator",
+      "definition": "a machine that carries people up and down",
+      "zh": "电梯"
+    },
+    {
+      "term": "button",
+      "definition": "a small part you press",
+      "zh": "按钮"
+    },
+    {
+      "term": "floor",
+      "definition": "a level of a building",
+      "zh": "楼层"
+    },
+    {
+      "term": "lean on",
+      "definition": "to rest against something",
+      "zh": "靠在……上"
+    },
+    {
+      "term": "goof around",
+      "definition": "to play in a silly way",
+      "zh": "胡闹"
+    },
+    {
+      "term": "stairs",
+      "definition": "steps for going up and down",
+      "zh": "楼梯"
+    },
+    {
+      "term": "handrail",
+      "definition": "a bar to hold on the stairs",
+      "zh": "扶手"
+    },
+    {
+      "term": "step",
+      "definition": "one stair",
+      "zh": "台阶"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Go and call the elevator.",
+      "zh": "去按电梯。",
+      "start": 0.0,
+      "end": 11.75
+    },
+    {
+      "speaker": "",
+      "en": "The elevator is going up.",
+      "zh": "电梯正在上行。",
+      "start": 13.98,
+      "end": 16.16
+    },
+    {
+      "speaker": "",
+      "en": "The elevator is going down.",
+      "zh": "电梯正在下行。",
+      "start": 18.38,
+      "end": 20.59
+    },
+    {
+      "speaker": "",
+      "en": "Let me push the button.",
+      "zh": "让我来按这个按钮。",
+      "start": 22.91,
+      "end": 24.37
+    },
+    {
+      "speaker": "",
+      "en": "The elevator is here.",
+      "zh": "电梯到了。",
+      "start": 24.43,
+      "end": 28.32
+    },
+    {
+      "speaker": "",
+      "en": "Hold the elevator.",
+      "zh": "麻烦等一下电梯。",
+      "start": 30.32,
+      "end": 31.52
+    },
+    {
+      "speaker": "",
+      "en": "Let's get on the elevator.",
+      "zh": "我们上电梯吧。",
+      "start": 31.56,
+      "end": 35.45
+    },
+    {
+      "speaker": "",
+      "en": "Wait until everyone gets off.",
+      "zh": "等大家都下去了再上。",
+      "start": 35.51,
+      "end": 39.65
+    },
+    {
+      "speaker": "",
+      "en": "Can you press the first floor?",
+      "zh": "能帮我按一下一楼吗？",
+      "start": 41.85,
+      "end": 43.7
+    },
+    {
+      "speaker": "",
+      "en": "What floor should we press?",
+      "zh": "我们要按哪一层？",
+      "start": 43.76,
+      "end": 47.48
+    },
+    {
+      "speaker": "",
+      "en": "Press the open button.",
+      "zh": "按开门键。",
+      "start": 49.7,
+      "end": 50.92
+    },
+    {
+      "speaker": "",
+      "en": "Press the close button.",
+      "zh": "按关门键。",
+      "start": 53.19,
+      "end": 54.51
+    },
+    {
+      "speaker": "",
+      "en": "Be calm inside here.",
+      "zh": "在电梯里安静点。",
+      "start": 56.77,
+      "end": 58.27
+    },
+    {
+      "speaker": "",
+      "en": "Don't lean on the elevator door.",
+      "zh": "别靠在电梯门上。",
+      "start": 60.31,
+      "end": 62.37
+    },
+    {
+      "speaker": "",
+      "en": "Don't goof around in the elevator.",
+      "zh": "别在电梯里胡闹。",
+      "start": 62.43,
+      "end": 66.82
+    },
+    {
+      "speaker": "",
+      "en": "Don't jump inside the elevator.",
+      "zh": "别在电梯里跳。",
+      "start": 66.88,
+      "end": 71.08
+    },
+    {
+      "speaker": "",
+      "en": "Be careful.",
+      "zh": "小心点。",
+      "start": 73.3,
+      "end": 73.98
+    },
+    {
+      "speaker": "",
+      "en": "You might get stuck in the door.",
+      "zh": "小心被门夹住。",
+      "start": 74.39,
+      "end": 76.15
+    },
+    {
+      "speaker": "",
+      "en": "This elevator moves too slowly.",
+      "zh": "这台电梯运行得太慢了。",
+      "start": 76.21,
+      "end": 81.03
+    },
+    {
+      "speaker": "",
+      "en": "Wow!",
+      "zh": "哇！",
+      "start": 81.05,
+      "end": 81.13
+    },
+    {
+      "speaker": "",
+      "en": "It's moving fast.",
+      "zh": "电梯走得好快。",
+      "start": 84.38,
+      "end": 85.76
+    },
+    {
+      "speaker": "",
+      "en": "What floor are you going to?",
+      "zh": "请问您要去几楼？",
+      "start": 87.88,
+      "end": 89.92
+    },
+    {
+      "speaker": "",
+      "en": "Let's get out.",
+      "zh": "我们下去吧。",
+      "start": 89.98,
+      "end": 93.19
+    },
+    {
+      "speaker": "",
+      "en": "Get off when the elevator is completely open.",
+      "zh": "等电梯门全开了再出去。",
+      "start": 95.43,
+      "end": 98.33
+    },
+    {
+      "speaker": "",
+      "en": "Be careful when you get off.",
+      "zh": "下电梯时小心。",
+      "start": 98.39,
+      "end": 102.28
+    },
+    {
+      "speaker": "",
+      "en": "Always look at what floor you're leaving.",
+      "zh": "下电梯时看清是几楼。",
+      "start": 104.58,
+      "end": 106.78
+    },
+    {
+      "speaker": "",
+      "en": "Let's take the stairs.",
+      "zh": "我们走楼梯吧。",
+      "start": 109.04,
+      "end": 110.44
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a race to the first floor.",
+      "zh": "我们比赛谁先到一楼。",
+      "start": 112.87,
+      "end": 115.29
+    },
+    {
+      "speaker": "",
+      "en": "Don't ever run on the stairs.",
+      "zh": "千万不要在楼梯上奔跑。",
+      "start": 117.4,
+      "end": 119.5
+    },
+    {
+      "speaker": "",
+      "en": "Don't hang on the handrail.",
+      "zh": "别吊在扶手上。",
+      "start": 121.79,
+      "end": 123.51
+    },
+    {
+      "speaker": "",
+      "en": "Go down one step at a time.",
+      "zh": "一步一步慢慢下。",
+      "start": 125.8,
+      "end": 127.74
+    },
+    {
+      "speaker": "",
+      "en": "Don't goof around on the steps.",
+      "zh": "别在台阶上打闹。",
+      "start": 130.04,
+      "end": 132.59
+    },
+    {
+      "speaker": "",
+      "en": "You might get hurt.",
+      "zh": "你可能会受伤。",
+      "start": 132.61,
+      "end": 133.75
+    }
+  ]
+}

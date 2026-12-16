@@ -337,8 +337,8 @@ function renderEpisodeList() {
       (dateFilter === 'recent' ? ep.date >= recentCutoff : ep.date.startsWith(dateFilter))) &&
     (!query || ep.title.toLowerCase().includes(query) || sceneOf(ep).includes(query)));
   shown.sort((a, b) =>
-    sortMode === 'new' ? b.date.localeCompare(a.date) :
-    sortMode === 'old' ? a.date.localeCompare(b.date) :
+    sortMode === 'new' ? b.date.localeCompare(a.date) || a.id.localeCompare(b.id) :
+    sortMode === 'old' ? a.date.localeCompare(b.date) || a.id.localeCompare(b.id) :
     sortMode === 'short' ? (a.duration ?? 9e9) - (b.duration ?? 9e9) :
     (b.duration ?? 0) - (a.duration ?? 0));
   $('#episode-count').textContent = `${shown.length} / ${catalog.length} 集`;

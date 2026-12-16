@@ -29,3 +29,15 @@ proofreading for study purposes. Chinese translations are original to
 this project. Audio and original text remain © their respective owners
 (EnglishPod © Praxis Language Ltd.). Personal, non-commercial study
 use; removal on request.
+
+## ListenLeap Everyday Phrases courses (content)
+
+US Family Parent-Child English 8000 Sentences, Business English 900
+Sentences, and US Elementary School English 1A/1B/2A/2B are
+sentence-drill / graded-reader textbook audio courses. Episode audio is
+not stored in this repository; playback uses the ListenLeap mirror CDN
+(static.listenleap.com). English text comes from ListenLeap ASR subtitle
+JSON, manually proofread; Chinese translations are original to this
+project (revised sentence by sentence from the subtitle draft). Audio
+and original text remain © their respective owners. Personal,
+non-commercial study use; removal on request.
