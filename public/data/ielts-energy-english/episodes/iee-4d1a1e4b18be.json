@@ -1,0 +1,1161 @@
+{
+  "id": "iee-4d1a1e4b18be",
+  "pid": "4d1a1e4b18bee40a4be68744c038430d",
+  "title": "IELTS Energy 1620: Why Order Matters on IELTS Reading",
+  "date": "2026-08-28",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/ALLE5668203388.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/08/31/69e8f204-429b-4f85-9877-d7cb0d6104c9.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 822,
+  "vocab": [
+    {
+      "term": "in order",
+      "definition": "appearing sequentially in the passage",
+      "zh": "按顺序出现的"
+    },
+    {
+      "term": "out of order",
+      "definition": "not following the sequence of the passage",
+      "zh": "不按顺序的"
+    },
+    {
+      "term": "matching headings",
+      "definition": "matching titles to paragraphs",
+      "zh": "段落标题匹配"
+    },
+    {
+      "term": "matching information",
+      "definition": "matching statements to paragraphs containing that information",
+      "zh": "信息匹配"
+    },
+    {
+      "term": "mental map",
+      "definition": "a remembered picture of where topics are located",
+      "zh": "心理地图"
+    },
+    {
+      "term": "skim the passage",
+      "definition": "read quickly to get the general idea",
+      "zh": "略读文章"
+    },
+    {
+      "term": "summary completion",
+      "definition": "filling gaps in a summary of part of the passage",
+      "zh": "摘要填空"
+    },
+    {
+      "term": "under time pressure",
+      "definition": "having to work quickly because time is limited",
+      "zh": "在时间压力下"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "This is an IELTS Energy Podcast, Episode 1620, Why Order Matters on IELTS Reading.",
+      "zh": "这是 IELTS Energy 播客第 1620 期：为什么顺序在雅思阅读中很重要。",
+      "start": 0.0,
+      "end": 7.79
+    },
+    {
+      "speaker": "",
+      "en": "Does it matter which questions you tackle first on the IELTS reading exam?",
+      "zh": "在雅思阅读考试中，先做哪些题重要吗？",
+      "start": 47.19,
+      "end": 51.41
+    },
+    {
+      "speaker": "",
+      "en": "Yes, it absolutely does.",
+      "zh": "是的，当然重要。",
+      "start": 51.83,
+      "end": 53.41
+    },
+    {
+      "speaker": "",
+      "en": "Today, you'll learn four reasons you should do questions with answers found in order first.",
+      "zh": "今天，你将学习四个应该先做按顺序出现的答案的理由。",
+      "start": 53.83,
+      "end": 58.86
+    },
+    {
+      "speaker": "",
+      "en": "Hello, Michelle.",
+      "zh": "你好，Michelle。",
+      "start": 93.79,
+      "end": 94.51
+    },
+    {
+      "speaker": "",
+      "en": "How are you today?",
+      "zh": "你今天怎么样？",
+      "start": 94.55,
+      "end": 95.25
+    },
+    {
+      "speaker": "",
+      "en": "Hi, Aubrey.",
+      "zh": "嗨，Aubrey。",
+      "start": 95.82,
+      "end": 96.68
+    },
+    {
+      "speaker": "",
+      "en": "I am doing well.",
+      "zh": "我很好。",
+      "start": 96.84,
+      "end": 98.14
+    },
+    {
+      "speaker": "",
+      "en": "I am excited to be on IELTS today here with you.",
+      "zh": "我很兴奋今天能在这里和你一起做 IELTS。",
+      "start": 98.22,
+      "end": 100.98
+    },
+    {
+      "speaker": "",
+      "en": "But I have a question to start off.",
+      "zh": "但我有一个问题想先问。",
+      "start": 101.0,
+      "end": 103.86
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 103.88,
+      "end": 104.2
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 104.22,
+      "end": 105.18
+    },
+    {
+      "speaker": "",
+      "en": "What is something you do that has to be done in the right order?",
+      "zh": "你做的什么事情必须按正确的顺序完成？",
+      "start": 105.86,
+      "end": 109.77
+    },
+    {
+      "speaker": "",
+      "en": "Oh, I've started making sourdough bread with a live sourdough starter.",
+      "zh": "哦，我开始用活的酸面团酵头做酸面团面包了。",
+      "start": 110.77,
+      "end": 115.39
+    },
+    {
+      "speaker": "",
+      "en": "My daughter, who's now 20, got into it and she was making sourdough and I love it.",
+      "zh": "我女儿现在 20 岁了，她开始做酸面团，我很喜欢。",
+      "start": 115.51,
+      "end": 119.75
+    },
+    {
+      "speaker": "",
+      "en": "And then she kind of was over it, but I was not over eating it all the time.",
+      "zh": "然后她有点腻了，但我还没吃腻。",
+      "start": 119.77,
+      "end": 123.81
+    },
+    {
+      "speaker": "",
+      "en": "So I had to figure out how to start making it myself.",
+      "zh": "所以我必须弄清楚如何自己开始做。",
+      "start": 124.5,
+      "end": 127.48
+    },
+    {
+      "speaker": "",
+      "en": "It kind of helped a little bit, but I accidentally made it once and forgot the salt.",
+      "zh": "这有点帮助，但我有一次不小心忘了放盐。",
+      "start": 127.5,
+      "end": 132.96
+    },
+    {
+      "speaker": "",
+      "en": "And I realized before I baked it that it didn't have salt.",
+      "zh": "我在烤之前意识到它没有盐。",
+      "start": 133.56,
+      "end": 136.82
+    },
+    {
+      "speaker": "",
+      "en": "So I tried to add the salt in after it was proofed and cold proofed and like, maybe this will still work.",
+      "zh": "所以我试图在它发酵、冷藏发酵之后把盐加进去，想着也许这样还能行。",
+      "start": 136.84,
+      "end": 143.13
+    },
+    {
+      "speaker": "",
+      "en": "I baked it.",
+      "zh": "我烤了它。",
+      "start": 143.75,
+      "end": 144.53
+    },
+    {
+      "speaker": "",
+      "en": "It did not work.",
+      "zh": "它不行。",
+      "start": 144.67,
+      "end": 145.59
+    },
+    {
+      "speaker": "",
+      "en": "No, it did not work.",
+      "zh": "不，它不行，不行。",
+      "start": 145.61,
+      "end": 147.15
+    },
+    {
+      "speaker": "",
+      "en": "There were several things, like the salt is needed for all these different reasons, and some chunks were really salty and some weren't at all.",
+      "zh": "有几个原因，比如盐是出于各种原因必需的，有些块真的很咸，有些一点也不咸。",
+      "start": 147.21,
+      "end": 153.12
+    },
+    {
+      "speaker": "",
+      "en": "It was terrible. Oh no.",
+      "zh": "太糟糕了，哦不。",
+      "start": 153.14,
+      "end": 154.98
+    },
+    {
+      "speaker": "",
+      "en": "That needs to be done in order.",
+      "zh": "这需要按顺序完成。",
+      "start": 155.5,
+      "end": 156.88
+    },
+    {
+      "speaker": "",
+      "en": "For sure. Sourdough bread is delicious, especially when it's homemade.",
+      "zh": "当然，酸面团面包很好吃，尤其是自制的。",
+      "start": 157.02,
+      "end": 161.1
+    },
+    {
+      "speaker": "",
+      "en": "My friend made some for me, and she was making a few loaves, and then just yesterday she cut half a loaf and said, I'll give you some.",
+      "zh": "我朋友为我做了一些，她做了几个面包，然后就在昨天，她切了半个面包，说我给你一些。",
+      "start": 161.16,
+      "end": 169.75
+    },
+    {
+      "speaker": "",
+      "en": "And then she gave me a whole half a loaf, and I was like, I can't eat all this.",
+      "zh": "然后她给了我整整半个面包，我说我不能……",
+      "start": 169.79,
+      "end": 172.55
+    },
+    {
+      "speaker": "",
+      "en": "And yeah, she's the best.",
+      "zh": "对，她是最棒的，如果你因为我会吃一整个……",
+      "start": 173.21,
+      "end": 176.39
+    },
+    {
+      "speaker": "",
+      "en": "Oh, we already ate it.",
+      "zh": "哦，我们已经吃完了。",
+      "start": 176.55,
+      "end": 177.71
+    },
+    {
+      "speaker": "",
+      "en": "Oh, you already ate it?",
+      "zh": "哦，你们已经吃完了？",
+      "start": 177.85,
+      "end": 178.59
+    },
+    {
+      "speaker": "",
+      "en": "That's so funny.",
+      "zh": "太好笑了。",
+      "start": 178.61,
+      "end": 179.05
+    },
+    {
+      "speaker": "",
+      "en": "I thought you were saying we can't eat all this.",
+      "zh": "我以为你在说我们吃不完这些。",
+      "start": 179.07,
+      "end": 180.52
+    },
+    {
+      "speaker": "",
+      "en": "I was like, no, I said that.",
+      "zh": "我说，不，我说过那个。",
+      "start": 180.62,
+      "end": 182.34
+    },
+    {
+      "speaker": "",
+      "en": "And then even my son was like, yeah, I texted her.",
+      "zh": "然后连我儿子都说，对，我给她发了短信。",
+      "start": 182.5,
+      "end": 185.84
+    },
+    {
+      "speaker": "",
+      "en": "I said, we destroyed that.",
+      "zh": "我说，我们把它消灭了。",
+      "start": 185.87,
+      "end": 187.27
+    },
+    {
+      "speaker": "",
+      "en": "That's really funny.",
+      "zh": "真好笑。",
+      "start": 187.76,
+      "end": 188.84
+    },
+    {
+      "speaker": "",
+      "en": "So yes, but on IELTS, as you guys know, there are some things that definitely have to be done in order.",
+      "zh": "所以对，但正如你们所知，在雅思中，有些事情绝对必须按顺序完成。",
+      "start": 189.0,
+      "end": 194.58
+    },
+    {
+      "speaker": "",
+      "en": "And it's important to know what's in order.",
+      "zh": "知道什么是有顺序的很重要。",
+      "start": 194.62,
+      "end": 196.15
+    },
+    {
+      "speaker": "",
+      "en": "We got a great question about this from Rohit on YouTube.",
+      "zh": "我们在 YouTube 上收到了 Rohit 关于这个的一个很好的问题。",
+      "start": 196.19,
+      "end": 199.89
+    },
+    {
+      "speaker": "",
+      "en": "Do you want to read that for us, Michelle?",
+      "zh": "Michelle，你想为我们读一下吗？",
+      "start": 199.91,
+      "end": 201.13
+    },
+    {
+      "speaker": "",
+      "en": "Sure.",
+      "zh": "当然。",
+      "start": 201.63,
+      "end": 201.97
+    },
+    {
+      "speaker": "",
+      "en": "Thank you, Rohit, for this question.",
+      "zh": "谢谢你，Rohit，提出这个问题。",
+      "start": 201.99,
+      "end": 203.29
+    },
+    {
+      "speaker": "",
+      "en": "Rohit says...",
+      "zh": "Rohit 说……",
+      "start": 203.35,
+      "end": 204.41
+    },
+    {
+      "speaker": "",
+      "en": "On IELTS reading, should we do in order questions first, then move to questions that aren't in order?",
+      "zh": "在雅思阅读中，我们应该先做有顺序的题目，然后再做没有顺序的题目吗？",
+      "start": 205.41,
+      "end": 212.52
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, that's a good question.",
+      "zh": "对，这是个好问题。",
+      "start": 212.74,
+      "end": 214.78
+    },
+    {
+      "speaker": "",
+      "en": "Really good question.",
+      "zh": "非常好的问题。",
+      "start": 214.84,
+      "end": 215.46
+    },
+    {
+      "speaker": "",
+      "en": "And yes, absolutely.",
+      "zh": "是的，当然。",
+      "start": 215.54,
+      "end": 217.14
+    },
+    {
+      "speaker": "",
+      "en": "And there are very specific reasons that you want to do this.",
+      "zh": "你想这样做有非常具体的原因。",
+      "start": 217.52,
+      "end": 220.28
+    },
+    {
+      "speaker": "",
+      "en": "So we're going to dive into that, first of all, because it's not enough to just say, oh, I'm going to do them first; you need to know which are in order.",
+      "zh": "所以我们要深入探讨，首先，因为仅仅说哦，我要先做是不够的，你需要知道哪些是有顺序的。",
+      "start": 220.3,
+      "end": 227.75
+    },
+    {
+      "speaker": "",
+      "en": "And you need to understand why.",
+      "zh": "你需要理解为什么。",
+      "start": 228.09,
+      "end": 229.39
+    },
+    {
+      "speaker": "",
+      "en": "Because there are things that you need to be actively doing as you answer the questions in order so that you're ready to do the questions that are out of order.",
+      "zh": "因为当你按顺序回答问题时，你需要积极地做一些事情，这样你才能准备好做没有顺序的题目。",
+      "start": 229.79,
+      "end": 237.08
+    },
+    {
+      "speaker": "",
+      "en": "So let's dive in here.",
+      "zh": "所以让我们……",
+      "start": 237.12,
+      "end": 237.48
+    },
+    {
+      "speaker": "",
+      "en": "Dive in here.",
+      "zh": "深入探讨一下。",
+      "start": 237.84,
+      "end": 238.34
+    },
+    {
+      "speaker": "",
+      "en": "Perfect.",
+      "zh": "完美。",
+      "start": 247.15,
+      "end": 247.87
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 248.63,
+      "end": 249.23
+    },
+    {
+      "speaker": "",
+      "en": "So let's talk about the reasons why this is important.",
+      "zh": "所以让我们谈谈为什么这很重要。",
+      "start": 249.25,
+      "end": 252.87
+    },
+    {
+      "speaker": "",
+      "en": "So what's the first one?",
+      "zh": "第一个是什么？",
+      "start": 252.93,
+      "end": 253.75
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 254.06,
+      "end": 254.3
+    },
+    {
+      "speaker": "",
+      "en": "First is, of course, it's faster to find answers that appear in order, right?",
+      "zh": "首先，当然，找到按顺序出现的答案更快，对吧？",
+      "start": 254.36,
+      "end": 259.41
+    },
+    {
+      "speaker": "",
+      "en": "So for many IELTS question types, the answers appear sequentially in the passage.",
+      "zh": "对于许多雅思题型，答案在文章中依次出现。",
+      "start": 259.43,
+      "end": 264.07
+    },
+    {
+      "speaker": "",
+      "en": "So for example, once you find answer three, you don't have to start over at the beginning of the passage.",
+      "zh": "比如，一旦你找到第三题的答案，你不必从文章开头重新开始。",
+      "start": 264.33,
+      "end": 268.66
+    },
+    {
+      "speaker": "",
+      "en": "You continue from where you found answer three and look for answer four.",
+      "zh": "你从找到第三题答案的地方继续，寻找第四题的答案。",
+      "start": 268.68,
+      "end": 272.22
+    },
+    {
+      "speaker": "",
+      "en": "So this prevents you from constantly jumping around the text and saves a lot of time.",
+      "zh": "这可以防止你在文本中不断跳来跳去，节省很多时间。",
+      "start": 272.6,
+      "end": 277.11
+    },
+    {
+      "speaker": "",
+      "en": "Right, exactly.",
+      "zh": "对，没错。",
+      "start": 278.07,
+      "end": 278.87
+    },
+    {
+      "speaker": "",
+      "en": "And it also reduces rereading.",
+      "zh": "它也减少了重读。",
+      "start": 278.93,
+      "end": 281.31
+    },
+    {
+      "speaker": "",
+      "en": "So if you start with matching headings or matching information first, you may scan the entire passage multiple times, right?",
+      "zh": "如果你先做段落标题匹配或信息匹配，你可能会多次扫描整篇文章，对吧？",
+      "start": 281.39,
+      "end": 290.02
+    },
+    {
+      "speaker": "",
+      "en": "So ordered questions let you progress steadily instead of repeatedly searching the same paragraphs, right?",
+      "zh": "所以有顺序的题目让你稳步推进，而不是反复搜索相同的段落，对吧？",
+      "start": 290.04,
+      "end": 297.22
+    },
+    {
+      "speaker": "",
+      "en": "Exactly right.",
+      "zh": "完全正确。",
+      "start": 297.58,
+      "end": 298.62
+    },
+    {
+      "speaker": "",
+      "en": "Those questions that are found out of order take a lot more time.",
+      "zh": "那些没有顺序的题目需要更多时间。",
+      "start": 298.68,
+      "end": 301.89
+    },
+    {
+      "speaker": "",
+      "en": "So you first want to do these quicker questions.",
+      "zh": "所以你首先想做这些更快的题目。",
+      "start": 301.91,
+      "end": 304.99
+    },
+    {
+      "speaker": "",
+      "en": "That's right.",
+      "zh": "没错。",
+      "start": 322.9,
+      "end": 323.88
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 324.06,
+      "end": 324.58
+    },
+    {
+      "speaker": "",
+      "en": "Also, the second thing is you build a mental map of the passage, right?",
+      "zh": "此外，第二点是你构建了文章的心理地图，对吧？",
+      "start": 324.82,
+      "end": 330.41
+    },
+    {
+      "speaker": "",
+      "en": "So as you move through the article in order, you naturally learn where topics are located.",
+      "zh": "当你按顺序阅读文章时，你自然会了解主题的位置。",
+      "start": 330.47,
+      "end": 336.77
+    },
+    {
+      "speaker": "",
+      "en": "And then later, out-of-order tasks like matching headings or matching information become faster because you already remember the structure.",
+      "zh": "然后，后面的无序任务，如段落标题匹配或信息匹配，就会变得更快，因为你理解……",
+      "start": 337.06,
+      "end": 344.66
+    },
+    {
+      "speaker": "",
+      "en": "Already remember the structure.",
+      "zh": "已经记住了结构。",
+      "start": 344.8,
+      "end": 346.25
+    },
+    {
+      "speaker": "",
+      "en": "Exactly, right?",
+      "zh": "没错，对吧？",
+      "start": 346.85,
+      "end": 348.05
+    },
+    {
+      "speaker": "",
+      "en": "As you're finding those in order questions, you get a really good idea of what information is where.",
+      "zh": "当你找到那些有顺序的题目时，你会对什么信息在哪里有一个很好的概念。",
+      "start": 348.23,
+      "end": 352.71
+    },
+    {
+      "speaker": "",
+      "en": "So then when you're trying to find all this stuff out of order, you already know generally where you're going to find those answers.",
+      "zh": "所以当你试图找到所有这些无序的东西时，你已经大致知道你会在哪里找到那些答案。",
+      "start": 353.1,
+      "end": 358.0
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 358.02,
+      "end": 358.74
+    },
+    {
+      "speaker": "",
+      "en": "Alright, number three is that it improves accuracy under time pressure.",
+      "zh": "好，第三点是它提高了时间压力下的准确性。",
+      "start": 359.24,
+      "end": 364.15
+    },
+    {
+      "speaker": "",
+      "en": "That's the thing is IELTS reading is a timed exam.",
+      "zh": "问题是雅思阅读是一个限时考试。",
+      "start": 364.55,
+      "end": 367.49
+    },
+    {
+      "speaker": "",
+      "en": "It is very difficult to find all 40 answers in just 60 minutes.",
+      "zh": "在短短 60 分钟内找到所有 40 个答案是非常困难的。",
+      "start": 367.95,
+      "end": 372.07
+    },
+    {
+      "speaker": "",
+      "en": "And if you follow the text from top to bottom,.",
+      "zh": "如果你从上到下跟随文本，",
+      "start": 372.63,
+      "end": 375.63
+    },
+    {
+      "speaker": "",
+      "en": "That lowers the chance of skipping lines, mixing up answers or choosing information from the wrong paragraph.",
+      "zh": "这降低了跳过行、混淆答案或从错误段落选择信息的可能性。",
+      "start": 376.13,
+      "end": 382.54
+    },
+    {
+      "speaker": "",
+      "en": "But this is what's tricky.",
+      "zh": "但这就是棘手的地方。",
+      "start": 382.94,
+      "end": 383.99
+    },
+    {
+      "speaker": "",
+      "en": "If students, or even native English speakers, just go take the test on test day without having practiced strategies for timed exams, it is extremely difficult to get a high score.",
+      "zh": "如果学生甚至以英语为母语的人，如果你只是在考试当天去参加考试，没有练习限时考试的策略。",
+      "start": 384.21,
+      "end": 392.76
+    },
+    {
+      "speaker": "",
+      "en": "It is extremely difficult to get a high score for anyone.",
+      "zh": "任何人都很难获得高分。",
+      "start": 393.34,
+      "end": 396.16
+    },
+    {
+      "speaker": "",
+      "en": "It's not a comprehension exam.",
+      "zh": "这不是理解考试。",
+      "start": 396.22,
+      "end": 397.8
+    },
+    {
+      "speaker": "",
+      "en": "You don't have time to read entire passages.",
+      "zh": "你没有时间阅读整篇文章。",
+      "start": 398.0,
+      "end": 400.26
+    },
+    {
+      "speaker": "",
+      "en": "You have to be using strategies.",
+      "zh": "你必须使用策略。",
+      "start": 400.3,
+      "end": 402.08
+    },
+    {
+      "speaker": "",
+      "en": "It's similar to the LSAT or the MCAT, all of these other exams that if you had all the time in the world, of course you could get a really good score.",
+      "zh": "它类似于 LSAT 或 MCAT，所有这些其他考试，如果你有世界上所有的时间，当然你可以获得很好的分数。",
+      "start": 402.58,
+      "end": 410.93
+    },
+    {
+      "speaker": "",
+      "en": "But when your time is limited, it becomes a lot more about strategies.",
+      "zh": "但当你的时间有限时，它就更多地关乎策略。",
+      "start": 411.26,
+      "end": 414.79
+    },
+    {
+      "speaker": "",
+      "en": "Right, right.",
+      "zh": "对，对。",
+      "start": 415.41,
+      "end": 416.43
+    },
+    {
+      "speaker": "",
+      "en": "Have you ever had to take a timed exam, Michelle?",
+      "zh": "Michelle，你参加过限时考试吗？",
+      "start": 416.83,
+      "end": 418.85
+    },
+    {
+      "speaker": "",
+      "en": "Oh, yeah.",
+      "zh": "哦，是的。",
+      "start": 420.33,
+      "end": 420.69
+    },
+    {
+      "speaker": "",
+      "en": "Not in a long time.",
+      "zh": "很久没有了。",
+      "start": 422.11,
+      "end": 423.25
+    },
+    {
+      "speaker": "",
+      "en": "Did you find that it was more about strategies?",
+      "zh": "你发现它更多地关乎策略吗？",
+      "start": 423.27,
+      "end": 426.99
+    },
+    {
+      "speaker": "",
+      "en": "Because you just have a limited amount of time.",
+      "zh": "因为你的时间有限。",
+      "start": 427.01,
+      "end": 428.85
+    },
+    {
+      "speaker": "",
+      "en": "You have to figure out how to get these answers in a short amount of time.",
+      "zh": "你必须弄清楚如何在短时间内得到这些答案。",
+      "start": 428.93,
+      "end": 431.7
+    },
+    {
+      "speaker": "",
+      "en": "Right, exactly.",
+      "zh": "对，没错。",
+      "start": 432.25,
+      "end": 433.05
+    },
+    {
+      "speaker": "",
+      "en": "So you have to really learn those strategies in order to be the most productive you can in the shortest amount of time.",
+      "zh": "所以你必须真正学习这些策略，以便在最短的时间内尽可能高效。",
+      "start": 433.07,
+      "end": 439.31
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 439.85,
+      "end": 440.49
+    },
+    {
+      "speaker": "",
+      "en": "All right, Michelle, what is the fourth reason that you absolutely need to do the in order questions first?",
+      "zh": "好，Michelle，你绝对需要先做有顺序题目的第四个理由是什么？",
+      "start": 471.36,
+      "end": 477.64
+    },
+    {
+      "speaker": "",
+      "en": "Well, it helps you stay organized.",
+      "zh": "嗯，它帮助你保持有条理。",
+      "start": 478.62,
+      "end": 480.32
+    },
+    {
+      "speaker": "",
+      "en": "So many students end up losing points because they just panic and they jump randomly through the text.",
+      "zh": "许多学生最终失分是因为他们只是惊慌失措，在文本中随机跳跃。",
+      "start": 481.36,
+      "end": 487.98
+    },
+    {
+      "speaker": "",
+      "en": "So the ordered questions create a clear workflow.",
+      "zh": "所以有顺序的题目创造了一个清晰的工作流程。",
+      "start": 489.16,
+      "end": 492.62
+    },
+    {
+      "speaker": "",
+      "en": "So it's identify the keyword, locate the section, find the answer, and move on.",
+      "zh": "就是识别、关键词、定位部分、找到答案，然后继续。",
+      "start": 492.72,
+      "end": 499.08
+    },
+    {
+      "speaker": "",
+      "en": "Exactly, right?",
+      "zh": "没错，对吧？",
+      "start": 500.42,
+      "end": 501.37
+    },
+    {
+      "speaker": "",
+      "en": "When you have that clear workflow, that clear structure, you know what to do next.",
+      "zh": "当你有那个清晰的工作流程、清晰的结构时，你知道下一步该做什么。",
+      "start": 501.43,
+      "end": 506.15
+    },
+    {
+      "speaker": "",
+      "en": "It really helps eliminate that panic that a lot of us, if you've ever taken IELTS or even during practice, sort of started panicking when you recognize that you're taking longer to find an answer than you should and you're just not going to have time to get them all.",
+      "zh": "它真的有助于消除那种恐慌，我们很多人，如果你参加过雅思甚至在练习中，当你意识到你找答案的时间比应该的长，你根本没有时间得到所有答案时，就会开始恐慌。",
+      "start": 506.31,
+      "end": 520.45
+    },
+    {
+      "speaker": "",
+      "en": "We all feel that.",
+      "zh": "我们都有这种感觉。",
+      "start": 520.49,
+      "end": 521.25
+    },
+    {
+      "speaker": "",
+      "en": "We'd kind of start panicking.",
+      "zh": "我们会……",
+      "start": 521.27,
+      "end": 521.41
+    },
+    {
+      "speaker": "",
+      "en": "Kind of start panicking, and we waste time panicking, right?",
+      "zh": "开始恐慌，我们浪费时间恐慌，对吧？",
+      "start": 521.51,
+      "end": 525.03
+    },
+    {
+      "speaker": "",
+      "en": "You need to be able to avoid that.",
+      "zh": "你需要能够避免这种情况。",
+      "start": 525.08,
+      "end": 526.42
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, yep, exactly.",
+      "zh": "对，是的，没错。",
+      "start": 527.08,
+      "end": 528.42
+    },
+    {
+      "speaker": "",
+      "en": "So here's a common high scoring strategy.",
+      "zh": "所以这里有一个常见的高分策略。",
+      "start": 528.46,
+      "end": 531.92
+    },
+    {
+      "speaker": "",
+      "en": "So the first thing is to quickly skim the passage, and then the second is to identify which questions are in order.",
+      "zh": "第一件事是快速略读文章，第二件事是识别哪些问题是有顺序的。",
+      "start": 532.22,
+      "end": 540.59
+    },
+    {
+      "speaker": "",
+      "en": "What's the third and the fourth one, Aubrey? Yeah, and so then, third, do in-order questions first.",
+      "zh": "第三和第四是什么，Aubrey？对，然后第一，或者第三，先做有顺序的题目。",
+      "start": 541.17,
+      "end": 548.07
+    },
+    {
+      "speaker": "",
+      "en": "So, as you can see, it's vital that you're able to immediately identify which questions are in order.",
+      "zh": "所以正如你所见，你必须能够立即识别哪些问题是有顺序的。",
+      "start": 548.53,
+      "end": 553.44
+    },
+    {
+      "speaker": "",
+      "en": "This should take you no time: you see the question set, you can see, okay, this is matching headings to paragraphs.",
+      "zh": "这应该不花你任何时间，你看到题组，你可以看到好，这是段落标题匹配。",
+      "start": 553.48,
+      "end": 559.35
+    },
+    {
+      "speaker": "",
+      "en": "That is out of order.",
+      "zh": "那是无序的。",
+      "start": 559.83,
+      "end": 560.79
+    },
+    {
+      "speaker": "",
+      "en": "You know, this is a summary completion that will be in order.",
+      "zh": "你知道，这是一个摘要填空，那将是有顺序的。",
+      "start": 561.19,
+      "end": 564.39
+    },
+    {
+      "speaker": "",
+      "en": "You need to just be able to look at the question set and know if it's in order or not.",
+      "zh": "你只需要能够看一下题组就知道它是否有顺序。",
+      "start": 564.49,
+      "end": 568.35
+    },
+    {
+      "speaker": "",
+      "en": "And then immediately start doing the in order questions first.",
+      "zh": "然后立即开始先做有顺序的题目。",
+      "start": 568.75,
+      "end": 572.22
+    },
+    {
+      "speaker": "",
+      "en": "And then what's your fourth step, Michelle?",
+      "zh": "Michelle，你的第四步是什么？",
+      "start": 572.66,
+      "end": 574.42
+    },
+    {
+      "speaker": "",
+      "en": "Okay, is to finish with harder tasks with answers that are not in order.",
+      "zh": "好，是以答案无序的较难任务结束。",
+      "start": 575.17,
+      "end": 579.98
+    },
+    {
+      "speaker": "",
+      "en": "So that would be like matching headings or matching information.",
+      "zh": "那就像段落标题匹配或信息匹配。",
+      "start": 580.26,
+      "end": 583.87
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 584.43,
+      "end": 585.17
+    },
+    {
+      "speaker": "",
+      "en": "So, as you can see, it is incredibly important to do the in-order questions first.",
+      "zh": "所以……",
+      "start": 585.19,
+      "end": 585.51
+    },
+    {
+      "speaker": "",
+      "en": "As you can see, it is incredibly important to do the in-order questions first.",
+      "zh": "正如你所见，先做有顺序的题目极其重要。",
+      "start": 586.25,
+      "end": 592.49
+    },
+    {
+      "speaker": "",
+      "en": "This gives you a better overall idea of the passage.",
+      "zh": "这让你对文章有更好的整体概念。",
+      "start": 592.52,
+      "end": 595.45
+    },
+    {
+      "speaker": "",
+      "en": "It gives you more information about where information is found.",
+      "zh": "它让你更多地了解信息在哪里找到。",
+      "start": 595.83,
+      "end": 599.01
+    },
+    {
+      "speaker": "",
+      "en": "So that when you're doing these questions that can be incredibly time consuming, matching keywords for an answer that could be found anywhere.",
+      "zh": "所以当你在做这些可能非常耗时的题目时，为可能在任何地方找到的答案匹配关键词。",
+      "start": 599.41,
+      "end": 605.8
+    },
+    {
+      "speaker": "",
+      "en": "And then you find an answer at the end.",
+      "zh": "然后你在末尾找到一个答案。",
+      "start": 606.2,
+      "end": 607.6
+    },
+    {
+      "speaker": "",
+      "en": "The next one could be at the beginning.",
+      "zh": "下一个可能在开头。",
+      "start": 607.9,
+      "end": 609.66
+    },
+    {
+      "speaker": "",
+      "en": "You just don't know.",
+      "zh": "你根本不知道。",
+      "start": 609.68,
+      "end": 610.48
+    },
+    {
+      "speaker": "",
+      "en": "But if you have a really good idea of how the passage is organized and where certain topics are discussed, it's going to be a lot faster to find those answers.",
+      "zh": "但如果你对文章的组织方式和某些主题的讨论位置有很好的概念，找到那些答案就会快得多。",
+      "start": 610.78,
+      "end": 619.11
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, exactly.",
+      "zh": "对，没错。",
+      "start": 619.76,
+      "end": 621.3
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 680.14,
+      "end": 680.66
+    },
+    {
+      "speaker": "",
+      "en": "And guys, just as a takeaway here, you absolutely should do the questions that are in order first on IELTS, for lots of different reasons, right?",
+      "zh": "伙计们，作为要点，你绝对应该先做雅思中有顺序的题目，原因有很多，对吧？",
+      "start": 699.26,
+      "end": 708.07
+    },
+    {
+      "speaker": "",
+      "en": "It will save you time; it will help you get more answers correct.",
+      "zh": "它会节省你的时间，帮助你答对更多答案。",
+      "start": 708.09,
+      "end": 711.57
+    },
+    {
+      "speaker": "",
+      "en": "It'll help you be more familiar with the passage before finding answers that are not in order.",
+      "zh": "它会帮助你更熟悉文章。",
+      "start": 711.85,
+      "end": 713.99
+    },
+    {
+      "speaker": "",
+      "en": "Before finding answers that are not in order.",
+      "zh": "在寻找无序的答案之前。",
+      "start": 714.31,
+      "end": 716.32
+    },
+    {
+      "speaker": "",
+      "en": "But Michelle, what is vital?",
+      "zh": "但 Michelle，什么至关重要？",
+      "start": 716.9,
+      "end": 718.66
+    },
+    {
+      "speaker": "",
+      "en": "Can we just like know these strategies and not practice it before test day?",
+      "zh": "我们能只是知道这些策略，而不在考试前练习吗？",
+      "start": 718.68,
+      "end": 722.47
+    },
+    {
+      "speaker": "",
+      "en": "No, that's not going to work.",
+      "zh": "不，那行不通。",
+      "start": 722.93,
+      "end": 724.45
+    },
+    {
+      "speaker": "",
+      "en": "You have to practice this before test day so that you can immediately recognize which question types to tackle first.",
+      "zh": "你必须在考试前练习，这样你才能立即识别先处理哪些题型。",
+      "start": 724.47,
+      "end": 732.35
+    },
+    {
+      "speaker": "",
+      "en": "And we're so excited for you to get higher scores on the IELTS reading exam after this.",
+      "zh": "我们很兴奋你在这之后能在雅思阅读考试中获得更高的分数。",
+      "start": 738.47,
+      "end": 742.75
+    },
+    {
+      "speaker": "",
+      "en": "The information in this episode, as well as that series about which questions are in order.",
+      "zh": "这一期的信息，以及关于哪些问题是有顺序的那个系列。",
+      "start": 743.05,
+      "end": 747.98
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 748.88,
+      "end": 749.4
+    },
+    {
+      "speaker": "",
+      "en": "Aubrey, I'm so glad we talked about this today.",
+      "zh": "Aubrey，我很高兴我们今天谈了这个。",
+      "start": 749.99,
+      "end": 751.93
+    },
+    {
+      "speaker": "",
+      "en": "And thank you again to Rohit for this really great question.",
+      "zh": "再次感谢 Rohit 提出这个非常好的问题。",
+      "start": 752.09,
+      "end": 755.11
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 755.65,
+      "end": 756.07
+    },
+    {
+      "speaker": "",
+      "en": "Thanks.",
+      "zh": "谢谢。",
+      "start": 756.09,
+      "end": 756.38
+    },
+    {
+      "speaker": "",
+      "en": "See you next time.",
+      "zh": "下次见。",
+      "start": 756.41,
+      "end": 757.26
+    }
+  ]
+}
