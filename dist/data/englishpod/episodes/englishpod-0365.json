@@ -1,0 +1,146 @@
+{
+  "id": "englishpod-0365",
+  "pid": "1772466286706692096",
+  "title": "Household Chores",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/778873ef-0d91-4c09-9c25-bd18119b06d4_20240326113105A357.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "mess",
+      "definition": "a dirty or untidy state",
+      "zh": "乱七八糟"
+    },
+    {
+      "term": "pigsty",
+      "definition": "a very dirty, untidy place",
+      "zh": "猪圈（形容极脏乱）"
+    },
+    {
+      "term": "grounded",
+      "definition": "not allowed to go out or do fun things as a punishment",
+      "zh": "被禁足的"
+    },
+    {
+      "term": "make your bed",
+      "definition": "to tidy the covers on your bed",
+      "zh": "整理床铺"
+    },
+    {
+      "term": "do the laundry",
+      "definition": "to wash clothes",
+      "zh": "洗衣服"
+    },
+    {
+      "term": "sweep",
+      "definition": "to clean a floor with a broom",
+      "zh": "扫（地）"
+    },
+    {
+      "term": "pull your weight",
+      "definition": "to do your fair share of work",
+      "zh": "尽自己的一份力"
+    },
+    {
+      "term": "vacuum",
+      "definition": "to clean with a vacuum cleaner",
+      "zh": "用吸尘器打扫"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "Dad",
+      "en": "Kevin, what is this mess?",
+      "zh": "Kevin，这乱七八糟的是怎么回事？",
+      "start": 7.04,
+      "end": 8.76
+    },
+    {
+      "speaker": "Dad",
+      "en": "It looks like a pigsty in here. Clean this up.",
+      "zh": "这里看起来像个猪圈。把这里收拾干净。",
+      "start": 8.86,
+      "end": 11.66
+    },
+    {
+      "speaker": "Kevin",
+      "en": "Okay, Dad. I will do it in a minute.",
+      "zh": "好的，爸爸。我一会儿就做。",
+      "start": 12.42,
+      "end": 14.26
+    },
+    {
+      "speaker": "Kevin",
+      "en": "Let me just finish this level of this game.",
+      "zh": "让我先把这一关游戏打完。",
+      "start": 14.3,
+      "end": 16.02
+    },
+    {
+      "speaker": "Dad",
+      "en": "No, I said now.",
+      "zh": "不行，我说现在。",
+      "start": 16.22,
+      "end": 17.64
+    },
+    {
+      "speaker": "Dad",
+      "en": "Plus, you are grounded. You're not allowed to play video games.",
+      "zh": "而且，你被禁足了，不许玩电子游戏。",
+      "start": 17.64,
+      "end": 20.58
+    },
+    {
+      "speaker": "Dad",
+      "en": "I want you to make your bed, do the laundry, and then come downstairs and sweep the floors.",
+      "zh": "我要你整理床铺、洗衣服，然后下楼来扫地。",
+      "start": 20.58,
+      "end": 25.18
+    },
+    {
+      "speaker": "Kevin",
+      "en": "That's so unfair.",
+      "zh": "这太不公平了。",
+      "start": 25.48,
+      "end": 26.78
+    },
+    {
+      "speaker": "Dad",
+      "en": "You have to pull your weight around here, young man.",
+      "zh": "年轻人，你得为这个家出一份力。",
+      "start": 26.78,
+      "end": 29.28
+    },
+    {
+      "speaker": "Dad",
+      "en": "My house, my rules.",
+      "zh": "我的房子，我的规矩。",
+      "start": 29.36,
+      "end": 31.02
+    },
+    {
+      "speaker": "Kevin",
+      "en": "But I already mopped the floors, dusted the furniture, and vacuumed the rugs.",
+      "zh": "可是我已经拖过地、擦过家具、吸过地毯了。",
+      "start": 31.02,
+      "end": 35.02
+    },
+    {
+      "speaker": "Dad",
+      "en": "That's great, but you still have work to do, so get to it.",
+      "zh": "那很好，但你还有活要干，快去做吧。",
+      "start": 35.26,
+      "end": 37.98
+    }
+  ],
+  "duration": 42.37,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/778873ef-0d91-4c09-9c25-bd18119b06d4_20240326113105A357.mp3"
+}

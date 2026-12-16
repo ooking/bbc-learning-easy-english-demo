@@ -141,7 +141,7 @@ function wordSpans(text: string): string {
 
 // ---------- course library (home) ----------
 const LEVEL_RANK: Record<string, number> = {
-  'A1': 1, 'A2': 2, 'A2–B1': 3, 'B1': 4, 'B1–B2': 5, 'B2': 6, 'B2–C1': 7, 'C1': 8,
+  'A1': 1, 'A1–A2': 1.5, 'A2': 2, 'A2–B1': 3, 'B1': 4, 'B1–B2': 5, 'B2': 6, 'B2–C1': 7, 'C1': 8,
 };
 const liveCourse = () => courses.find((c) => c.status === 'live') ?? null;
 const liveCourses = () => courses.filter((c) => c.status === 'live' && c.catalogUrl);

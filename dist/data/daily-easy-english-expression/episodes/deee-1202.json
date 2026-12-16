@@ -1,0 +1,628 @@
+{
+  "id": "deee-1202",
+  "pid": "1202",
+  "title": "1202 — Let Up!",
+  "date": "2026-12-15",
+  "status": "ready",
+  "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1202.mp3?dest-id=197908",
+  "pageUrl": "https://dailyeasyenglish.libsyn.com/1202-let-up-daily-easy-english-expression",
+  "vocab": [
+    {
+      "term": "let up",
+      "definition": "to become less strong or intense, or to stop completely",
+      "zh": "减弱；停歇"
+    },
+    {
+      "term": "shovel",
+      "definition": "a tool for moving snow or earth; also the verb for using it",
+      "zh": "雪铲；铲（雪）"
+    },
+    {
+      "term": "driveway",
+      "definition": "the short road from the street to a house or garage",
+      "zh": "车道（住宅前）"
+    },
+    {
+      "term": "intense",
+      "definition": "very strong or great",
+      "zh": "强烈的；紧张的"
+    },
+    {
+      "term": "pressure",
+      "definition": "stress or demands from work or life",
+      "zh": "压力"
+    },
+    {
+      "term": "predict",
+      "definition": "to say what will happen in the future",
+      "zh": "预测；预报"
+    },
+    {
+      "term": "metric system",
+      "definition": "the system of meters, centimeters, kilograms, etc.",
+      "zh": "公制；米制"
+    },
+    {
+      "term": "take it back",
+      "definition": "to say you no longer mean what you said",
+      "zh": "收回刚才的话"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Coach Shane",
+      "en": "Hello, everybody, my name is Coach Shane and welcome to Easy English Expressions.",
+      "zh": "大家好，我是 Coach Shane，欢迎来到 Easy English Expressions。",
+      "start": 0.76,
+      "end": 11.85
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Come on, let's master English.",
+      "zh": "来吧，让我们一起精通英语。",
+      "start": 12.21,
+      "end": 14.75
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Hey, everybody, Coach Shane here with e-cubed, episode 1202.",
+      "zh": "嘿，大家好，我是 Coach Shane，这是 e-cubed 第 1202 集。",
+      "start": 16.37,
+      "end": 20.75
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Here in northern Vermont, winter can mean lots of snow, and when it keeps coming and coming, sometimes you wish it would just let up.",
+      "zh": "在佛蒙特州北部，冬天意味着大量的雪；当雪一直下个不停时，有时你真希望它能停一停。",
+      "start": 21.47,
+      "end": 30.95
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's today's expression.",
+      "zh": "这就是今天的表达。",
+      "start": 30.95,
+      "end": 32.53
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But our guy in the dialogue discovers that when the snow stops, his trouble may only be beginning.",
+      "zh": "但对话里的这位男士发现，雪停了之后，他的麻烦可能才刚刚开始。",
+      "start": 33.31,
+      "end": 39.27
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "The full script is in our Let's Master English community at skool.com/lme, all lowercase.",
+      "zh": "完整脚本在我们的 Let's Master English 社区，网址 skool.com/lme，全部小写。",
+      "start": 39.93,
+      "end": 49.55
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Listen carefully.",
+      "zh": "仔细听。",
+      "start": 49.91,
+      "end": 50.61
+    },
+    {
+      "speaker": "Man",
+      "en": "Ah, I wish the snow would let up.",
+      "zh": "啊，真希望雪能停一停。",
+      "start": 53.26,
+      "end": 56.42
+    },
+    {
+      "speaker": "Wife",
+      "en": "Good news. It just did.",
+      "zh": "好消息，刚停了。",
+      "start": 56.62,
+      "end": 58.54
+    },
+    {
+      "speaker": "Man",
+      "en": "Finally, I can relax.",
+      "zh": "终于可以放松了。",
+      "start": 58.86,
+      "end": 60.94
+    },
+    {
+      "speaker": "Wife",
+      "en": "Great. Grab your shovel.",
+      "zh": "太好了。拿上你的雪铲。",
+      "start": 61.54,
+      "end": 63.02
+    },
+    {
+      "speaker": "Man",
+      "en": "My shovel?",
+      "zh": "我的雪铲？",
+      "start": 63.3,
+      "end": 64.32
+    },
+    {
+      "speaker": "Wife",
+      "en": "Well, it stopped snowing. Time to clear the driveway.",
+      "zh": "雪停了，该清理车道了。",
+      "start": 64.88,
+      "end": 68.12
+    },
+    {
+      "speaker": "Man",
+      "en": "Oh man, I take it back.",
+      "zh": "哦，天哪，我收回刚才的话。",
+      "start": 68.48,
+      "end": 71.14
+    },
+    {
+      "speaker": "Man",
+      "en": "I hope it starts snowing again.",
+      "zh": "我希望它再下起来。",
+      "start": 71.58,
+      "end": 73.38
+    },
+    {
+      "speaker": "Wife",
+      "en": "Don't worry. It will tonight. Another eight inches.",
+      "zh": "别担心，今晚还会下。再下八英寸。",
+      "start": 73.38,
+      "end": 77.92
+    },
+    {
+      "speaker": "Man",
+      "en": "Eight more inches? I'm moving to Florida.",
+      "zh": "再下八英寸？我要搬去佛罗里达了。",
+      "start": 77.92,
+      "end": 81.54
+    },
+    {
+      "speaker": "Wife",
+      "en": "You said that last winter.",
+      "zh": "你去年冬天也这么说。",
+      "start": 81.54,
+      "end": 83.4
+    },
+    {
+      "speaker": "Man",
+      "en": "Yeah, but this time I'm taking the shovel with me.",
+      "zh": "是啊，但这次我要把雪铲一起带走。",
+      "start": 84.02,
+      "end": 87.92
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "He wanted the snow to stop, until he realized he'd have to shovel the driveway.",
+      "zh": "他本来希望雪停，直到他意识到自己得去铲车道。",
+      "start": 91.28,
+      "end": 97.12
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Today's expression is let up.",
+      "zh": "今天的表达是 let up。",
+      "start": 97.94,
+      "end": 100.32
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "If something lets up, it becomes less strong, less intense, or sometimes stops completely.",
+      "zh": "如果某件事 lets up，就是它变弱了、没那么强了，有时是完全停了。",
+      "start": 100.82,
+      "end": 107.62
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "For example, I wish the rain would let up.",
+      "zh": "比如：我希望雨能停一停。",
+      "start": 108.24,
+      "end": 111.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That means you want the rain to ease or stop.",
+      "zh": "意思是你希望雨势减弱或停下来。",
+      "start": 111.66,
+      "end": 114.94
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Or, the wind still hasn't let up.",
+      "zh": "或者：风还是没有减弱。",
+      "start": 114.94,
+      "end": 118.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "The wind is still strong.",
+      "zh": "风依然很强。",
+      "start": 118.46,
+      "end": 120.34
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In our conversation, the man says, I wish this snow would let up.",
+      "zh": "在对话里，男士说：真希望这雪能停一停。",
+      "start": 121.1,
+      "end": 125.6
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "His wife announces that it has stopped, and then she tells him to grab his shovel.",
+      "zh": "他妻子宣布雪已经停了，然后叫他拿上雪铲。",
+      "start": 125.92,
+      "end": 131.02
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Notice, the snow let up might mean the snowfall became lighter, not necessarily that it stopped completely.",
+      "zh": "注意，the snow let up 可能只是雪下得小了，不一定是完全停了。",
+      "start": 131.92,
+      "end": 139.42
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In this dialogue, the wife makes it clear that the snow has stopped.",
+      "zh": "在这个对话里，妻子明确表示雪已经停了。",
+      "start": 139.78,
+      "end": 144.3
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And she predicts another eight inches of snow tonight.",
+      "zh": "她还预测今晚会再下八英寸雪。",
+      "start": 144.3,
+      "end": 148.44
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "For listeners using the metric system, eight inches is about twenty centimeters.",
+      "zh": "对使用公制的听众来说，八英寸大约是二十厘米。",
+      "start": 148.86,
+      "end": 153.16
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's a lot of new snow to clear.",
+      "zh": "那可是很多要清理的新雪。",
+      "start": 153.82,
+      "end": 155.84
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now, I live in northern Vermont, and my boys, Mikey and Jimmy, both love to help me shovel snow.",
+      "zh": "我住在佛蒙特州北部，我的两个儿子 Mikey 和 Jimmy 都喜欢帮我铲雪。",
+      "start": 156.38,
+      "end": 162.36
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "They're eight and seven years old.",
+      "zh": "他们一个八岁，一个七岁。",
+      "start": 162.66,
+      "end": 164.36
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "They really want to help Dad.",
+      "zh": "他们真的很想帮爸爸。",
+      "start": 164.54,
+      "end": 166.3
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But sometimes their sweet efforts create more work for me.",
+      "zh": "但有时他们可爱的努力反而给我增加了工作量。",
+      "start": 166.9,
+      "end": 171.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Still, I love having them out there with me.",
+      "zh": "尽管如此，我还是喜欢他们和我一起在外面铲雪。",
+      "start": 171.46,
+      "end": 175.14
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "We also use let up beyond weather.",
+      "zh": "let up 也不只用于天气。",
+      "start": 175.5,
+      "end": 177.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "The pressure at work hasn't let up.",
+      "zh": "工作上的压力还没有减轻。",
+      "start": 178.46,
+      "end": 180.4
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That means the pressure is still intense.",
+      "zh": "意思是压力依然很大。",
+      "start": 180.72,
+      "end": 183.56
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Or, the phone calls finally let up.",
+      "zh": "或者：电话终于少了。",
+      "start": 183.56,
+      "end": 186.48
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Things became less busy.",
+      "zh": "事情没那么忙了。",
+      "start": 187.0,
+      "end": 188.28
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You might hear, come on, let up.",
+      "zh": "你可能会听到：come on, let up（行了，别这样了）。",
+      "start": 188.98,
+      "end": 191.36
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That can mean stop pushing me or stop criticizing me.",
+      "zh": "这可以表示别再逼我了，或别再批评我了。",
+      "start": 191.72,
+      "end": 195.78
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "This use is more direct.",
+      "zh": "这种用法更直接。",
+      "start": 196.0,
+      "end": 197.54
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And during the winter of 2026 to 2027, people are talking about El Niño and how large-scale weather patterns may influence different regions.",
+      "zh": "而在 2026 到 2027 年的这个冬天，人们在谈论厄尔尼诺现象，以及大范围天气模式可能如何影响不同地区。",
+      "start": 197.54,
+      "end": 207.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That does not tell us exactly how much snow any one place will get.",
+      "zh": "这并不能确切告诉我们某个地方会下多少雪。",
+      "start": 208.42,
+      "end": 212.84
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "So here's my question.",
+      "zh": "所以我的问题是：",
+      "start": 213.6,
+      "end": 214.94
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Is your season normal where you live?",
+      "zh": "你住的地方，这个季节正常吗？",
+      "start": 215.66,
+      "end": 217.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "More snow than usual?",
+      "zh": "雪比平时多吗？",
+      "start": 218.34,
+      "end": 219.34
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Less snow?",
+      "zh": "雪更少吗？",
+      "start": 219.72,
+      "end": 220.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Warmer or colder?",
+      "zh": "更暖还是更冷？",
+      "start": 220.74,
+      "end": 221.98
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Maybe it's summer in your country right now.",
+      "zh": "也许你的国家现在是夏天。",
+      "start": 222.54,
+      "end": 224.82
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Tell us.",
+      "zh": "告诉我们吧。",
+      "start": 225.0,
+      "end": 225.74
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now let's listen again.",
+      "zh": "现在我们再听一遍。",
+      "start": 226.06,
+      "end": 227.42
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Hear the moment he realizes that the snow letting up doesn't mean his work is over.",
+      "zh": "注意听他意识到雪停并不意味着他的活儿结束了的那一刻。",
+      "start": 227.42,
+      "end": 233.52
+    },
+    {
+      "speaker": "Man",
+      "en": "Ah, I wish this snow would let up.",
+      "zh": "啊，真希望这雪能停一停。",
+      "start": 236.0,
+      "end": 238.94
+    },
+    {
+      "speaker": "Wife",
+      "en": "Good news. It just did.",
+      "zh": "好消息，刚停了。",
+      "start": 239.0,
+      "end": 241.08
+    },
+    {
+      "speaker": "Man",
+      "en": "Finally, I can relax.",
+      "zh": "终于可以放松了。",
+      "start": 241.8,
+      "end": 243.46
+    },
+    {
+      "speaker": "Wife",
+      "en": "Great. Grab your shovel.",
+      "zh": "太好了。拿上你的雪铲。",
+      "start": 244.06,
+      "end": 245.48
+    },
+    {
+      "speaker": "Man",
+      "en": "My shovel?",
+      "zh": "我的雪铲？",
+      "start": 246.04,
+      "end": 246.74
+    },
+    {
+      "speaker": "Wife",
+      "en": "Well, it stopped snowing.",
+      "zh": "雪停了。",
+      "start": 247.26,
+      "end": 249.06
+    },
+    {
+      "speaker": "Wife",
+      "en": "Time to clear the driveway.",
+      "zh": "该清理车道了。",
+      "start": 249.3,
+      "end": 250.22
+    },
+    {
+      "speaker": "Man",
+      "en": "Oh man, I take it back.",
+      "zh": "哦，天哪，我收回刚才的话。",
+      "start": 250.96,
+      "end": 253.6
+    },
+    {
+      "speaker": "Man",
+      "en": "I hope it starts snowing again.",
+      "zh": "我希望它再下起来。",
+      "start": 254.06,
+      "end": 255.76
+    },
+    {
+      "speaker": "Wife",
+      "en": "Don't worry, it will. Tonight. Another eight inches.",
+      "zh": "别担心，会下的。今晚。再下八英寸。",
+      "start": 256.08,
+      "end": 260.4
+    },
+    {
+      "speaker": "Man",
+      "en": "Eight more inches?",
+      "zh": "再下八英寸？",
+      "start": 260.7,
+      "end": 262.16
+    },
+    {
+      "speaker": "Man",
+      "en": "I'm moving to Florida.",
+      "zh": "我要搬去佛罗里达了。",
+      "start": 262.78,
+      "end": 263.8
+    },
+    {
+      "speaker": "Wife",
+      "en": "You said that last winter.",
+      "zh": "你去年冬天也这么说。",
+      "start": 264.06,
+      "end": 266.06
+    },
+    {
+      "speaker": "Man",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "start": 266.54,
+      "end": 267.04
+    },
+    {
+      "speaker": "Man",
+      "en": "But this time, I'm taking the shovel with me.",
+      "zh": "但这次我要把雪铲一起带走。",
+      "start": 267.68,
+      "end": 270.42
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Guys, sometimes life just doesn't let up, does it?",
+      "zh": "各位，有时候生活就是不肯松一口气，对吧？",
+      "start": 273.34,
+      "end": 277.22
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Work, family, responsibilities, and maybe a big snowstorm.",
+      "zh": "工作、家庭、责任，也许还有一场大暴风雪。",
+      "start": 277.48,
+      "end": 282.8
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But I hope you can find a little time for your English.",
+      "zh": "但我希望你能为英语留出一点时间。",
+      "start": 283.2,
+      "end": 285.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "If you enjoy real American English, come join our Let's Master English community.",
+      "zh": "如果你喜欢真实的美式英语，来加入我们的 Let's Master English 社区吧。",
+      "start": 285.96,
+      "end": 291.48
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You'll find today's complete transcript, opportunities to practice your own sentences, and adults from all around the world learning together.",
+      "zh": "你会找到今天的完整逐字稿、练习自己句子的机会，还有来自世界各地一起学习的成年学习者。",
+      "start": 291.96,
+      "end": 299.76
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And tell me, is your weather normal for this time of year?",
+      "zh": "告诉我，你那里的天气在这个时节正常吗？",
+      "start": 300.34,
+      "end": 303.66
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I'd love to hear what winter or summer is like where you live.",
+      "zh": "我很想听听你住的地方冬天或夏天是什么样的。",
+      "start": 303.92,
+      "end": 307.68
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Visit skool.com/lme, all lowercase.",
+      "zh": "访问 skool.com/lme，全部小写。",
+      "start": 308.22,
+      "end": 314.6
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Together, let's master English.",
+      "zh": "让我们一起精通英语。",
+      "start": 314.6,
+      "end": 317.48
+    }
+  ],
+  "duration": 323.0
+}

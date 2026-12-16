@@ -1,0 +1,265 @@
+{
+  "id": "englishpod-0349",
+  "pid": "1772465207201894400",
+  "title": "Chinese Medicine",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/edb05a9d-9ccb-49a8-a239-3a41f018e0d5_20240326112646A341.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "live off",
+      "definition": "to depend on something to survive",
+      "zh": "靠……维持"
+    },
+    {
+      "term": "painkiller",
+      "definition": "medicine that reduces pain",
+      "zh": "止痛药"
+    },
+    {
+      "term": "acupuncture",
+      "definition": "a Chinese treatment using thin needles in the skin",
+      "zh": "针灸"
+    },
+    {
+      "term": "poke",
+      "definition": "to push something sharp into something",
+      "zh": "扎；戳"
+    },
+    {
+      "term": "pressure point",
+      "definition": "a point on the body used in acupuncture",
+      "zh": "穴位"
+    },
+    {
+      "term": "alleviate",
+      "definition": "to make pain or a problem less severe",
+      "zh": "缓解"
+    },
+    {
+      "term": "scraping",
+      "definition": "a Chinese therapy rubbing the skin with a tool (gua sha)",
+      "zh": "刮痧"
+    },
+    {
+      "term": "cupping",
+      "definition": "a therapy using heated cups on the skin",
+      "zh": "拔罐"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "What's wrong?",
+      "zh": "你怎么了？",
+      "start": 6.73,
+      "end": 7.73
+    },
+    {
+      "speaker": "B",
+      "en": "I have a headache.",
+      "zh": "我头痛。",
+      "start": 7.97,
+      "end": 8.77
+    },
+    {
+      "speaker": "B",
+      "en": "These past few days I've been living off painkillers.",
+      "zh": "这几天我全靠止痛药撑着。",
+      "start": 9.45,
+      "end": 12.05
+    },
+    {
+      "speaker": "B",
+      "en": "Man, I feel like my head is going to explode.",
+      "zh": "天哪，我觉得头都要炸了。",
+      "start": 12.51,
+      "end": 14.83
+    },
+    {
+      "speaker": "A",
+      "en": "You should get acupuncture treatment.",
+      "zh": "你应该去做针灸治疗。",
+      "start": 15.21,
+      "end": 16.59
+    },
+    {
+      "speaker": "A",
+      "en": "My mom was always having headache issues and it was acupuncture that cured her.",
+      "zh": "我妈妈以前总头痛，就是针灸把她治好的。",
+      "start": 17.01,
+      "end": 19.96
+    },
+    {
+      "speaker": "B",
+      "en": "The results are too slow.",
+      "zh": "见效太慢了。",
+      "start": 20.17,
+      "end": 21.77
+    },
+    {
+      "speaker": "B",
+      "en": "On top of that, just the thought of smoking needles poking into my flesh frightens me.",
+      "zh": "而且，光是想到冒烟的针扎进肉里就让我害怕。",
+      "start": 22.25,
+      "end": 26.99
+    },
+    {
+      "speaker": "A",
+      "en": "They don't just randomly stick you; they find your pressure points.",
+      "zh": "他们不是乱扎的，他们会找你的穴位。",
+      "start": 27.41,
+      "end": 30.33
+    },
+    {
+      "speaker": "A",
+      "en": "The heat allows the body to immediately respond to the treatment, restoring the body's chi.",
+      "zh": "热力能让身体立刻对治疗做出反应，恢复体内的气。",
+      "start": 30.33,
+      "end": 34.8
+    },
+    {
+      "speaker": "B",
+      "en": "But I get scared the moment I see a needle.",
+      "zh": "可我一看到针就害怕。",
+      "start": 35.49,
+      "end": 37.77
+    },
+    {
+      "speaker": "B",
+      "en": "How could I stand having needles in my body for hours on end?",
+      "zh": "我怎么受得了针在身上扎好几个小时？",
+      "start": 38.45,
+      "end": 41.39
+    },
+    {
+      "speaker": "A",
+      "en": "The needles are very thin, and as long as the doctor's technique is good and the patient himself is relaxed, it won't hurt.",
+      "zh": "针非常细，只要医生手法好、病人自己放松，就不会疼。",
+      "start": 41.81,
+      "end": 47.75
+    },
+    {
+      "speaker": "A",
+      "en": "On the contrary, it will actually alleviate pain.",
+      "zh": "相反，它还能缓解疼痛。",
+      "start": 48.09,
+      "end": 50.59
+    },
+    {
+      "speaker": "A",
+      "en": "Now there are high-tech needles that are micro-thin.",
+      "zh": "现在还有高科技的超细针。",
+      "start": 51.01,
+      "end": 53.09
+    },
+    {
+      "speaker": "A",
+      "en": "They don't hurt at all.",
+      "zh": "一点都不疼。",
+      "start": 53.19,
+      "end": 54.05
+    },
+    {
+      "speaker": "A",
+      "en": "However, if you are really scared of acupuncture, scraping or cupping are also options.",
+      "zh": "不过，如果你真的怕针灸，刮痧或拔罐也是选择。",
+      "start": 54.21,
+      "end": 58.11
+    },
+    {
+      "speaker": "B",
+      "en": "Scraping is too terrifying.",
+      "zh": "刮痧太吓人了。",
+      "start": 58.11,
+      "end": 59.89
+    },
+    {
+      "speaker": "B",
+      "en": "When they finish scraping, your body is all red, as if you were just tortured.",
+      "zh": "刮完之后全身通红，就像刚受过刑一样。",
+      "start": 60.47,
+      "end": 64.13
+    },
+    {
+      "speaker": "B",
+      "en": "Cupping is the same. Your body ends up with red circles all over it.",
+      "zh": "拔罐也一样，身上最后全是红圈。",
+      "start": 64.65,
+      "end": 67.95
+    },
+    {
+      "speaker": "B",
+      "en": "It looks like someone beat you up.",
+      "zh": "看起来像被人揍了一顿。",
+      "start": 68.01,
+      "end": 69.51
+    },
+    {
+      "speaker": "A",
+      "en": "That only signifies that the toxins have left the body.",
+      "zh": "那只是说明毒素已经排出体外了。",
+      "start": 70.01,
+      "end": 72.41
+    },
+    {
+      "speaker": "A",
+      "en": "Actually, there's only discomfort during the treatment process; once it's over, you'll feel very comfortable.",
+      "zh": "其实治疗过程中只是有点不舒服，结束后会感觉非常舒服。",
+      "start": 72.53,
+      "end": 77.07
+    },
+    {
+      "speaker": "B",
+      "en": "Chinese medicine is strange.",
+      "zh": "中医真奇怪。",
+      "start": 77.69,
+      "end": 78.97
+    },
+    {
+      "speaker": "B",
+      "en": "The patients are already ill, and then the doctor makes them suffer more.",
+      "zh": "病人本来就病了，医生还要让他们更受罪。",
+      "start": 79.53,
+      "end": 82.55
+    },
+    {
+      "speaker": "A",
+      "en": "This is the only way to get at the problem.",
+      "zh": "只有这样才能真正解决问题。",
+      "start": 82.87,
+      "end": 84.69
+    },
+    {
+      "speaker": "A",
+      "en": "Anyway, if you want to relieve the pain, you are just going to have to be tough and do it.",
+      "zh": "总之，想缓解疼痛，你就得咬咬牙去做。",
+      "start": 84.69,
+      "end": 88.41
+    },
+    {
+      "speaker": "B",
+      "en": "Forget it. I don't want to inflict any more pain on myself.",
+      "zh": "算了吧，我不想再让自己受罪了。",
+      "start": 88.65,
+      "end": 91.79
+    },
+    {
+      "speaker": "B",
+      "en": "In a little while I'll go and buy some more painkillers and take a nap.",
+      "zh": "等会儿我去再买点止痛药，然后睡一觉。",
+      "start": 92.33,
+      "end": 95.19
+    }
+  ],
+  "duration": 99.68,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/edb05a9d-9ccb-49a8-a239-3a41f018e0d5_20240326112646A341.mp3"
+}

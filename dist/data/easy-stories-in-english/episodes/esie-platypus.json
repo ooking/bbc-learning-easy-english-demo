@@ -1,0 +1,1443 @@
+{
+  "id": "esie-platypus",
+  "pid": "56688ae6-b330-11ef-a00e-dfed31e8d229",
+  "title": "How the Platypus Came to Be",
+  "date": "2024-12-10",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS6186184507.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/platypus/",
+  "vocab": [
+    {
+      "term": "platypus",
+      "definition": "a strange Australian mammal with a duck's beak that lays eggs",
+      "zh": "鸭嘴兽"
+    },
+    {
+      "term": "beak",
+      "definition": "a bird's hard nose, used for picking up food",
+      "zh": "喙"
+    },
+    {
+      "term": "pester",
+      "definition": "to bother or annoy someone repeatedly",
+      "zh": "纠缠；打扰"
+    },
+    {
+      "term": "beaver",
+      "definition": "an animal with sharp teeth and a flat tail that builds dams",
+      "zh": "海狸"
+    },
+    {
+      "term": "otter",
+      "definition": "a mammal with smooth fur that lives in water",
+      "zh": "水獭"
+    },
+    {
+      "term": "dam",
+      "definition": "a wall built across a river to collect water",
+      "zh": "水坝"
+    },
+    {
+      "term": "lazy",
+      "definition": "not wanting to work or make an effort",
+      "zh": "懒惰的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "欢迎收听 Easy Stories in English，这个播客会让你的英语从“还行”变成“不错”，再从“不错”变成“出色”。",
+      "start": 89.0,
+      "end": 100.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 100.0,
+      "end": 105.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s pre-intermediate story is called How the Platypus Came to Be.",
+      "zh": "今天的准中级故事叫《鸭嘴兽的由来》。",
+      "start": 106.0,
+      "end": 113.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As always, the transcript and PDF are available at EasyStoriesInEnglish.com, and you can find the link in the description.",
+      "zh": "和往常一样，文字稿和 PDF 可以在 EasyStoriesInEnglish.com 找到，链接在简介里。",
+      "start": 113.0,
+      "end": 124.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, I come to you on a cold, dark autumn’s night to deliver this story.",
+      "zh": "所以，我在一个寒冷黑暗的秋夜来到你们面前，讲述这个故事。",
+      "start": 125.0,
+      "end": 133.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And if you’re watching on YouTube, you might notice that things are a bit more empty behind me.",
+      "zh": "如果你在 YouTube 上观看，你可能会注意到我身后有点空荡荡的。",
+      "start": 134.0,
+      "end": 142.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And if you’re very good at listening, you will notice that this room is a bit more echoey than usual.",
+      "zh": "如果你听力非常好，你会注意到这个房间比平时更有回声。",
+      "start": 142.0,
+      "end": 152.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hello, hello, hello, hello!",
+      "zh": "你好，你好，你好，你好！",
+      "start": 152.0,
+      "end": 156.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s because I’m moving house in just a few days.",
+      "zh": "那是因为我几天后就要搬家了。",
+      "start": 157.0,
+      "end": 162.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, to be fair, by the time you hear this, I will have already moved, but as I am recording this, I am just finishing packing up my things, and in just a few days, I will be moving out.",
+      "zh": "现在，公平地说，等你听到这集时，我已经搬完了，但我在录制时，刚打包完东西，再过几天就要搬出去了。",
+      "start": 163.0,
+      "end": 181.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, it’s been about one year since I moved to London, and I’m moving almost exactly a year after I moved in here.",
+      "zh": "嗯，我搬到伦敦已经大约一年了，我几乎正好在搬进来一年后搬走。",
+      "start": 183.0,
+      "end": 194.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, what has changed in this past year?",
+      "zh": "那么，过去这一年发生了什么变化呢？",
+      "start": 195.0,
+      "end": 199.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, as I’m sure you can imagine, a lot!",
+      "zh": "嗯，正如你能想象的，很多！",
+      "start": 200.0,
+      "end": 204.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Living in London has completely changed my life.",
+      "zh": "住在伦敦完全改变了我的生活。",
+      "start": 204.0,
+      "end": 209.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I don’t think it’s an exaggeration, I don’t think it’s too much to say, that this has been one of the most exciting and dramatic years of my life.",
+      "zh": "我认为这不夸张，我认为这样说不过分，这是我人生中最激动人心、最戏剧性的年份之一。",
+      "start": 209.0,
+      "end": 221.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve grown so much in independence as a person.",
+      "zh": "作为一个人，我在独立方面成长了很多。",
+      "start": 222.0,
+      "end": 226.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think I’ve created really great new work for the podcast.",
+      "zh": "我觉得我为播客创作了真正出色的新作品。",
+      "start": 226.0,
+      "end": 232.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve made amazing friends.",
+      "zh": "我交到了很棒的朋友。",
+      "start": 233.0,
+      "end": 234.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve dated so many people.",
+      "zh": "我和很多人约会过。",
+      "start": 235.0,
+      "end": 238.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Oh, I’m so busy dating people!",
+      "zh": "哦，我忙着和人约会！",
+      "start": 238.0,
+      "end": 241.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Everybody wants a piece of Ariel Goodbody, huh!",
+      "zh": "每个人都想得到 Ariel Goodbody 的一部分，哈！",
+      "start": 241.0,
+      "end": 243.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just kidding.",
+      "zh": "开玩笑的。",
+      "start": 245.0,
+      "end": 246.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Actually, that’s the problem…",
+      "zh": "实际上，这才是问题所在……",
+      "start": 246.0,
+      "end": 248.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Joking!",
+      "zh": "开玩笑啦！",
+      "start": 250.0,
+      "end": 250.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The dating is going well, OK?",
+      "zh": "约会进展顺利，好吗？",
+      "start": 251.0,
+      "end": 252.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So don’t cry for me, Lovely Learners.",
+      "zh": "所以不要为我哭泣，可爱的学习者们。",
+      "start": 253.0,
+      "end": 257.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Do you know that song?",
+      "zh": "你知道那首歌吗？",
+      "start": 257.0,
+      "end": 258.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Don’t cry for me, Argentina.",
+      "zh": "不要为我哭泣，阿根廷。",
+      "start": 259.0,
+      "end": 262.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s from the film Evita, a movie musical.",
+      "zh": "那是电影《贝隆夫人》里的，一部电影音乐剧。",
+      "start": 264.0,
+      "end": 268.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And in the film version, Evita was played by Madonna.",
+      "zh": "在电影版中，贝隆夫人由麦当娜饰演。",
+      "start": 269.0,
+      "end": 274.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Speaking of famous pop stars, and speaking of movie musicals, the new Wicked film has just come out.",
+      "zh": "说到著名的流行歌星，说到电影音乐剧，新的《魔法坏女巫》电影刚刚上映。",
+      "start": 275.0,
+      "end": 284.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you really know me well, then you will know that Wicked is one of my favourite musicals.",
+      "zh": "如果你真的很了解我，你就会知道《魔法坏女巫》是我最喜欢的音乐剧之一。",
+      "start": 285.0,
+      "end": 292.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And the book which the musical is based on, the original novel, Wicked, is my favourite book ever.",
+      "zh": "而音乐剧所 based 的书，原著小说《魔法坏女巫》，是我有史以来最喜欢的书。",
+      "start": 292.0,
+      "end": 302.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I love that book so much.",
+      "zh": "我太爱那本书了。",
+      "start": 302.0,
+      "end": 304.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, at the time of recording, I have not seen the Wicked film.",
+      "zh": "现在，在录制时，我还没有看过《魔法坏女巫》电影。",
+      "start": 304.0,
+      "end": 311.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve been too busy moving, and I am really excited to go and see the film, but I also know I’m going to have complicated thoughts about it.",
+      "zh": "我忙着搬家，我真的很兴奋想去看这部电影，但我也知道我会对它有复杂的想法。",
+      "start": 312.0,
+      "end": 324.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Because I love the musical, but every time I see the musical, I think about how much better the book is, and I wish that the film took more from the novel.",
+      "zh": "因为我爱这部音乐剧，但每次我看音乐剧，我都会想书要好多少，我希望电影能更多地取材于小说。",
+      "start": 324.0,
+      "end": 338.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I really hoped that was what they were going to do, but I’ve read a few reviews and it sounds like that’s not the case.",
+      "zh": "我真的希望他们会那样做，但我读了几篇评论，听起来情况并非如此。",
+      "start": 338.0,
+      "end": 348.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Aww, annoying!",
+      "zh": "啊，真烦人！",
+      "start": 350.0,
+      "end": 351.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Anyway, um, a lot of that was improvised, but it’s all fantastic listening practice for you.",
+      "zh": "不管怎样，嗯，其中很多是即兴发挥的，但对你来说都是极好的听力练习。",
+      "start": 352.0,
+      "end": 360.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Generally, you might be able to tell from the way I am acting, I’m a bit stressed.",
+      "zh": "一般来说，你可能从我的行为方式看出来，我有点压力。",
+      "start": 361.0,
+      "end": 369.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hmm, I wonder why?",
+      "zh": "嗯，我想知道为什么？",
+      "start": 369.0,
+      "end": 371.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "However, I am greatly looking forward to Christmas.",
+      "zh": "然而，我非常期待圣诞节。",
+      "start": 371.0,
+      "end": 375.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In fact, I don’t think I have ever looked forward to Christmas this much in my life.",
+      "zh": "事实上，我觉得我这辈子从未如此期待过圣诞节。",
+      "start": 376.0,
+      "end": 382.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, partly it’s because I’m stressed and I’m looking forward to free time, food and alcohol, but I think it’s also because I’ve been living in London and, I don’t know if it’s just years of British romantic comedies all making London look so romantic at Christmas, I don’t know if it’s the beautiful Christmas lights in the city centre, I don’t know if it’s just because I’ve left home and I get nostalgic about my childhood, but I’m really looking forward to Christmas.",
+      "zh": "现在，部分是因为我有压力，期待空闲时间、食物和酒精，但我觉得也是因为我一直住在伦敦，我不知道是不是多年的英国浪漫喜剧都让伦敦在圣诞节看起来如此浪漫，我不知道是不是市中心美丽的圣诞灯饰，我不知道是不是因为我离开了家，对童年感到怀旧，但我真的很期待圣诞节。",
+      "start": 383.0,
+      "end": 422.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And this year, my brother and my sister are going to be staying at my parents’ as well, and ugh.",
+      "zh": "今年，我的哥哥和姐姐也会住在我父母家，啊。",
+      "start": 423.0,
+      "end": 429.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I just, I’m just really excited!",
+      "zh": "我就是，我就是真的很兴奋！",
+      "start": 429.0,
+      "end": 433.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m just really in the Christmas spirit this year.",
+      "zh": "我今年真的很有圣诞精神。",
+      "start": 433.0,
+      "end": 436.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I kind of feel like I’m in the film Bridget Jones’s Diary.",
+      "zh": "我有点觉得自己在电影《BJ 单身日记》里。",
+      "start": 437.0,
+      "end": 441.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Bridget Jones’s Diary is an iconic, a very important, British romantic comedy film from the 90s and, uh, I like to think I’m a bit more successful in love than Bridget in the film, but certainly the romantic atmosphere of London at Christmas is something I love about the film.",
+      "zh": "《BJ 单身日记》是一部标志性的、非常重要的 90 年代英国浪漫喜剧电影，嗯，我喜欢认为我在爱情方面比电影中的 Bridget 更成功一点，但圣诞节伦敦的浪漫氛围肯定是我喜欢这部电影的一点。",
+      "start": 442.0,
+      "end": 467.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, these British romcoms, romantic comedies, they always show all this snow.",
+      "zh": "现在，这些英国浪漫喜剧，它们总是展示这么多雪。",
+      "start": 468.0,
+      "end": 476.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They show so much snow.",
+      "zh": "它们展示了太多的雪。",
+      "start": 477.0,
+      "end": 478.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They make people think it snows every year in the UK.",
+      "zh": "它们让人们以为英国每年都会下雪。",
+      "start": 479.0,
+      "end": 483.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I had a student who comes from a country where it doesn’t snow ask, well, when will it start snowing?",
+      "zh": "我有一个来自不下雪国家的学生问，嗯，什么时候开始下雪？",
+      "start": 483.0,
+      "end": 491.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Because we had a bit of snow the other day, but not proper snow.",
+      "zh": "因为前几天我们下了一点雪，但不是真正的雪。",
+      "start": 491.0,
+      "end": 495.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I had to tell her, um, it snows about once every three years, and it’s usually not thick enough to settle, to stay on the ground without melting.",
+      "zh": "我不得不告诉她，嗯，大约每三年下一次雪，而且通常不够厚，无法积雪，无法在不融化的情况下留在地面上。",
+      "start": 495.0,
+      "end": 509.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, you can blame Bridget Jones’s Diary for making you think that it’s going to snow in London.",
+      "zh": "所以，你可以怪《BJ 单身日记》让你以为伦敦会下雪。",
+      "start": 509.0,
+      "end": 516.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If it does snow in the UK, it’s more likely up north, especially in Scotland.",
+      "zh": "如果英国真的下雪，更可能在北方，尤其是在苏格兰。",
+      "start": 516.0,
+      "end": 523.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In fact, I think you should blame Hugh Grant especially for this myth that it snows every year in the UK.",
+      "zh": "事实上，我觉得你应该特别怪休·格兰特制造了英国每年下雪这个神话。",
+      "start": 523.0,
+      "end": 533.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s simply not true.",
+      "zh": "这根本不是真的。",
+      "start": 534.0,
+      "end": 535.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So let’s talk about today’s story so that I don’t keep on talking until the end of time.",
+      "zh": "所以让我们谈谈今天的故事，这样我就不会一直说到天荒地老。",
+      "start": 536.0,
+      "end": 544.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s story is one of my favourite kinds of stories.",
+      "zh": "今天的故事是我最喜欢的故事类型之一。",
+      "start": 545.0,
+      "end": 549.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s the story of how something came to be.",
+      "zh": "它是关于某样东西如何诞生的故事。",
+      "start": 549.0,
+      "end": 554.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When we ask how something came to be, we are asking how it began.",
+      "zh": "当我们问某样东西是如何诞生的，我们是在问它是如何开始的。",
+      "start": 554.0,
+      "end": 560.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, there are many folk tales about how certain animals came to be.",
+      "zh": "比如，有很多民间故事讲述某些动物是如何诞生的。",
+      "start": 561.0,
+      "end": 566.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In today’s story, we’re going to learn how platypuses came to be – they are such strange animals that there has to be a good story behind them!",
+      "zh": "在今天的故事中，我们将了解鸭嘴兽是如何诞生的——它们是如此奇怪的动物，背后一定有一个好故事！",
+      "start": 566.0,
+      "end": 578.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And on that note, I’ll just explain the words in the story.",
+      "zh": "说到这里，我来解释故事中的单词。",
+      "start": 579.0,
+      "end": 583.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A platypus is a very strange animal.",
+      "zh": "鸭嘴兽是一种非常奇怪的动物。",
+      "start": 584.0,
+      "end": 591.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Platypuses are mammals – animals that make milk and lay eggs.",
+      "zh": "鸭嘴兽是哺乳动物——会产奶和下蛋的动物。",
+      "start": 592.0,
+      "end": 597.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Platypuses live in Australia, and they have a mixture of different features from other animals.",
+      "zh": "鸭嘴兽生活在澳大利亚，它们混合了其他动物的不同特征。",
+      "start": 598.0,
+      "end": 605.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Platypuses have beaks like ducks.",
+      "zh": "鸭嘴兽有像鸭子一样的喙。",
+      "start": 606.0,
+      "end": 608.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beaks are birds’ noses – beaks are harder than other animals’ noses, as birds use them to pick up food.",
+      "zh": "喙是鸟的鼻子——喙比其他动物的鼻子更硬，因为鸟用它们啄食。",
+      "start": 609.0,
+      "end": 620.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In fact, the first time a platypus was seen by Europeans, they thought someone had sewn a duck’s beak onto a mammal’s body.",
+      "zh": "事实上，欧洲人第一次看到鸭嘴兽时，他们以为有人把鸭子的喙缝到了哺乳动物的身体上。",
+      "start": 621.0,
+      "end": 631.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They simply couldn’t believe that this was a real animal.",
+      "zh": "他们简直不敢相信这是一种真实的动物。",
+      "start": 631.0,
+      "end": 636.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you can’t be bothered to do something, you are too lazy to do it.",
+      "zh": "当你懒得做某事时，你就是太懒了，不想做。",
+      "start": 637.0,
+      "end": 643.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, if you get home from a long day at work, you might take off your clothes and throw them on the floor and say, ‘I can’t be bothered to pick them up!’",
+      "zh": "比如，如果你下班回家，度过了漫长的一天，你可能会脱下衣服扔在地板上，说：“我懒得把它们捡起来！”",
+      "start": 644.0,
+      "end": 656.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Often, on a Friday night after work, I can’t be bothered to cook, so I go to a restaurant instead.",
+      "zh": "经常在周五晚上 下班后，我懒得做饭，所以我去餐馆吃饭。",
+      "start": 657.0,
+      "end": 665.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Pester means to bother or annoy someone repeatedly.",
+      "zh": "pester 的意思是反复打扰或惹恼某人。",
+      "start": 667.0,
+      "end": 674.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Children are known for pestering their parents when they’re trying to do something important, for example by coming into the room and saying, ‘Mum!",
+      "zh": "众所周知，孩子们会在父母试图做重要的事情时纠缠他们，比如走进房间说：“妈妈！",
+      "start": 675.0,
+      "end": 686.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mum!",
+      "zh": "妈妈！",
+      "start": 687.33,
+      "end": 689.33
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mum!’",
+      "zh": "妈妈！”",
+      "start": 688.67,
+      "end": 690.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Cats also like to pester their owners by distracting them when they’re working and knocking things off tables.",
+      "zh": "猫也喜欢在主人工作时分散他们的注意力、把东西从桌子上打下来，以此纠缠主人。",
+      "start": 690.0,
+      "end": 699.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beavers are animals with long fur, sharp teeth and wide, flat tails.",
+      "zh": "海狸是长着长毛、锋利牙齿和宽而扁的尾巴的动物。",
+      "start": 700.0,
+      "end": 710.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A tail is the back part of an animal’s body.",
+      "zh": "尾巴是动物身体的后部。",
+      "start": 710.0,
+      "end": 716.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, dogs wag their tails, move their tails from side to side, when they are happy.",
+      "zh": "比如，狗开心时会摇尾巴，把尾巴左右摆动。",
+      "start": 716.0,
+      "end": 724.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beavers often hit their tails against water.",
+      "zh": "海狸经常用尾巴拍打水面。",
+      "start": 725.0,
+      "end": 728.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beavers mainly live in Canada.",
+      "zh": "海狸主要生活在加拿大。",
+      "start": 729.0,
+      "end": 732.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beavers use their sharp teeth to cut wood and use the wood to make dams.",
+      "zh": "海狸用锋利的牙齿砍木头，用木头筑坝。",
+      "start": 732.0,
+      "end": 739.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Dams are walls that are built on top of large rivers.",
+      "zh": "坝是建在大河之上的墙。",
+      "start": 740.0,
+      "end": 747.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Dams stop a river’s flow and collect the water, so that it can be used to provide water for an area.",
+      "zh": "坝阻止河流流动，蓄积水源，以便为一个地区供水。",
+      "start": 748.0,
+      "end": 756.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beavers build dams out of wood to make an area of water where they are protected from animals that want to eat them, and they can store their food there over winter.",
+      "zh": "海狸用木头筑坝，制造一片水域，在那里它们受到保护，免受想吃它们的动物的侵害，还可以在那里储存过冬的食物。",
+      "start": 756.0,
+      "end": 768.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "An otter is a mammal with smooth fur that lives in water.",
+      "zh": "水獭是一种毛皮光滑、生活在水中的哺乳动物。",
+      "start": 769.0,
+      "end": 777.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Otters are thin and can swim very well.",
+      "zh": "水獭很瘦，游泳游得非常好。",
+      "start": 778.0,
+      "end": 781.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Otters eat shellfish – such as molluscs – and they break them open by lying on their back, putting the shellfish on their stomach, and hitting them with a rock.",
+      "zh": "水獭吃贝类——比如软体动物——它们仰面躺着，把贝类放在肚子上，用石头砸开它们。",
+      "start": 782.0,
+      "end": 794.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "好，那就听下去，好好享受吧！",
+      "start": 797.0,
+      "end": 800.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Once upon a time, there was a very lazy duck.",
+      "zh": "从前，有一只非常懒的鸭子。",
+      "start": 809.0,
+      "end": 814.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Everyone hated the duck, because the duck never wanted to find his own food.",
+      "zh": "大家都讨厌这只鸭子，因为鸭子从来不想自己找食物。",
+      "start": 815.0,
+      "end": 821.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Although ducks can eat all kinds of food, and there were plenty of plants in the river for this duck to eat, he always asked other people for their food.",
+      "zh": "尽管鸭子可以吃各种食物，河里也有很多植物供这只鸭子吃，但他总是向别人要食物。",
+      "start": 822.0,
+      "end": 835.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "All the others found their own food, but this duck could just not be bothered.",
+      "zh": "其他所有动物都自己找食物，但这只鸭子就是懒得找。",
+      "start": 835.0,
+      "end": 842.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One day, this lazy duck was swimming along the river, looking for someone to ask for food.",
+      "zh": "一天，这只懒鸭子在河里游泳，寻找可以要食物的人。",
+      "start": 843.0,
+      "end": 850.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He had already pestered his parents, his twelve brothers and sisters and his fifty cousins, and none of them had any food to give him.",
+      "zh": "他已经纠缠过父母、十二个兄弟姐妹和五十个表亲了，他们都没有食物给他。",
+      "start": 851.0,
+      "end": 862.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Those who did have food hid it before he asked.",
+      "zh": "那些有食物的，在他开口之前就把食物藏起来了。",
+      "start": 862.0,
+      "end": 866.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the duck had to look somewhere else for his food, and the first other animal he saw was a beaver with a long, flat tail who was happily eating some wood.",
+      "zh": "所以鸭子不得不到别处找食物，他看到的第一个其他动物是一只长着长而扁尾巴的海狸，正在开心地吃木头。",
+      "start": 866.0,
+      "end": 880.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Perfect,’ thought the duck.",
+      "zh": "“太好了，”鸭子想。",
+      "start": 880.0,
+      "end": 882.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘That beaver can’t lie and say she doesn’t have any food – I can see it right there!’",
+      "zh": "“那只海狸不能撒谎说她没有食物——我明明能看到！”",
+      "start": 883.0,
+      "end": 889.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the beaver saw the duck coming, she said, ‘Oh no!",
+      "zh": "海狸看到鸭子过来时，说：“哦不！",
+      "start": 890.0,
+      "end": 896.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s that duck who can’t be bothered to find his own food so he pesters everyone else for theirs!’",
+      "zh": "是那只懒得自己找食物、就纠缠别人要食物的鸭子！”",
+      "start": 896.0,
+      "end": 903.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Hello, Ms Beaver!’",
+      "zh": "“你好，海狸女士！”",
+      "start": 904.0,
+      "end": 906.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the duck.",
+      "zh": "鸭子说。",
+      "start": 906.0,
+      "end": 907.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Say, that wood looks tasty.",
+      "zh": "“我说，那木头看起来很好吃。",
+      "start": 908.0,
+      "end": 910.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Would you mind sharing some with me?’",
+      "zh": "你介意分我一点吗？”",
+      "start": 911.0,
+      "end": 913.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Uh, this wood actually isn’t food,’ said the beaver, thinking quickly.",
+      "zh": "“呃，这木头其实不是食物，”海狸迅速思考着说。",
+      "start": 914.0,
+      "end": 920.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I’m just getting it ready so I can build a dam with it.",
+      "zh": "“我只是把它准备好，以便用它筑坝。",
+      "start": 921.0,
+      "end": 924.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I need every little piece of wood, you see.’",
+      "zh": "你看，我需要每一小块木头。”",
+      "start": 925.0,
+      "end": 927.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The beaver pointed to the water beside her, where lots of pieces of wood were floating.",
+      "zh": "海狸指了指她旁边的水面，那里漂浮着很多木块。",
+      "start": 928.0,
+      "end": 935.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What’s a dam?’",
+      "zh": "“坝是什么？”",
+      "start": 936.0,
+      "end": 937.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the duck.",
+      "zh": "鸭子说。",
+      "start": 937.0,
+      "end": 938.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s like a house,’ said the beaver.",
+      "zh": "“它就像一座房子，”海狸说。",
+      "start": 939.0,
+      "end": 941.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, but you ducks don’t live in houses, do you?",
+      "zh": "“哦，但你们鸭子不住在房子里，对吧？",
+      "start": 942.0,
+      "end": 946.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Listen, it’s very complicated.’",
+      "zh": "听着，这非常复杂。”",
+      "start": 947.0,
+      "end": 948.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The beaver hit the water with her tail.",
+      "zh": "海狸用尾巴拍打水面。",
+      "start": 949.0,
+      "end": 952.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Just know that I need all my wood to build a dam and you can’t have any.",
+      "zh": "“你只要知道，我需要我所有的木头来筑坝，你一块都不能拿。",
+      "start": 953.0,
+      "end": 958.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, I better get back to work.",
+      "zh": "现在，我最好回去工作了。",
+      "start": 958.0,
+      "end": 960.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Bye!’",
+      "zh": "再见！”",
+      "start": 961.0,
+      "end": 961.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I know what houses are!’",
+      "zh": "“我知道房子是什么！”",
+      "start": 962.0,
+      "end": 965.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the duck.",
+      "zh": "鸭子说。",
+      "start": 965.0,
+      "end": 966.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I’m not stupid!",
+      "zh": "“我不傻！”",
+      "start": 967.0,
+      "end": 968.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And the duck was so annoyed that he took one of the pieces of wood.",
+      "zh": "鸭子非常恼火，拿走了一块木头。",
+      "start": 969.0,
+      "end": 975.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Big mistake.",
+      "zh": "大错特错。",
+      "start": 976.0,
+      "end": 978.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You nasty little—!’",
+      "zh": "“你这讨厌的小——！”",
+      "start": 980.0,
+      "end": 981.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The beaver jumped on the duck and they started to fight.",
+      "zh": "海狸跳到鸭子身上，它们开始打架。",
+      "start": 982.0,
+      "end": 986.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The beaver fought with her tail and her long, sharp teeth and the duck fought with his beak.",
+      "zh": "海狸用尾巴和长而锋利的牙齿战斗，鸭子用喙战斗。",
+      "start": 986.0,
+      "end": 993.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Get off my food!’",
+      "zh": "“离我的食物远点！”",
+      "start": 994.0,
+      "end": 996.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the beaver.",
+      "zh": "海狸说。",
+      "start": 996.0,
+      "end": 997.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘So it is food!’",
+      "zh": "“所以它确实是食物！”",
+      "start": 997.0,
+      "end": 999.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the duck.",
+      "zh": "鸭子说。",
+      "start": 999.0,
+      "end": 1000.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You lied to me!’",
+      "zh": "“你对我撒谎了！”",
+      "start": 1001.0,
+      "end": 1002.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, this fighting made such a noise that soon an otter heard and came to see what was going on.",
+      "zh": "嗯，这场打斗制造了很大的噪音，很快一只水獭听到了，过来看看发生了什么。",
+      "start": 1003.0,
+      "end": 1011.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the otter saw the duck and the beaver fighting, he immediately got angry.",
+      "zh": "水獭看到鸭子和海狸打架时，立刻生气了。",
+      "start": 1011.0,
+      "end": 1016.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s that duck again!’",
+      "zh": "“又是那只鸭子！”",
+      "start": 1017.0,
+      "end": 1019.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he said.",
+      "zh": "他说。",
+      "start": 1019.0,
+      "end": 1020.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘That’s the duck who can’t be bothered to find his own food so he pesters everyone else for theirs!’",
+      "zh": "“那就是那只懒得自己找食物、就纠缠别人要食物的鸭子！”",
+      "start": 1021.0,
+      "end": 1027.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A few weeks earlier, the duck had asked the otter for a fish, and the otter had said no.",
+      "zh": "几周前，鸭子向水獭要过一条鱼，水獭拒绝了。",
+      "start": 1028.0,
+      "end": 1034.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So when the otter went for a swim, the duck stole one of his fish that he had left behind for his dinner.",
+      "zh": "所以当水獭去游泳时，鸭子偷了他留作晚餐的一条鱼。",
+      "start": 1035.0,
+      "end": 1042.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The otter was very careful with his food, and before he went for his swim, he counted ten fish.",
+      "zh": "水獭对食物非常小心，去游泳之前，他数了十条鱼。",
+      "start": 1043.0,
+      "end": 1051.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But when he got back, there were only nine fish!",
+      "zh": "但当他回来时，只剩下九条鱼了！",
+      "start": 1052.0,
+      "end": 1057.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He counted them several times and spent a long time looking for the missing fish before he realised what had happened.",
+      "zh": "他数了好几遍，花了很长时间寻找丢失的鱼，才意识到发生了什么。",
+      "start": 1058.0,
+      "end": 1068.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘And now that awful duck is attacking that poor beaver!",
+      "zh": "“现在那只可恶的鸭子在攻击那只可怜的海狸！",
+      "start": 1068.0,
+      "end": 1073.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That simply won’t do.’",
+      "zh": "这绝对不行。”",
+      "start": 1073.0,
+      "end": 1075.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the otter went and joined in the fight.",
+      "zh": "于是水獭过去加入了战斗。",
+      "start": 1076.0,
+      "end": 1079.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The otter helped the beaver fight the duck, using his sharp teeth to fight.",
+      "zh": "水獭用锋利的牙齿帮助海狸与鸭子战斗。",
+      "start": 1080.0,
+      "end": 1085.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Hey, two against one isn’t fair!’",
+      "zh": "“嘿，二对一不公平！”",
+      "start": 1087.0,
+      "end": 1089.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the duck.",
+      "zh": "鸭子说。",
+      "start": 1090.0,
+      "end": 1090.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Stealing food isn’t fair!’",
+      "zh": "“偷食物也不公平！”",
+      "start": 1091.0,
+      "end": 1093.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the beaver and the otter.",
+      "zh": "海狸和水獭说。",
+      "start": 1094.0,
+      "end": 1095.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now the fight wasn’t only making a lot of noise, but it was also shaking the water.",
+      "zh": "现在，这场打斗不仅制造了很多噪音，还震动了水面。",
+      "start": 1096.0,
+      "end": 1104.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Further down the river, a fish felt the water shaking and wondered what was going on.",
+      "zh": "在河流下游，一条鱼感觉到水在震动，想知道发生了什么。",
+      "start": 1105.0,
+      "end": 1113.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So she swam up the river and saw the duck, the beaver and the otter fighting.",
+      "zh": "于是她游上河来，看到鸭子、海狸和水獭在打架。",
+      "start": 1113.0,
+      "end": 1119.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Ah, it’s that horrible otter!’",
+      "zh": "“啊，是那只可怕的水獭！”",
+      "start": 1121.0,
+      "end": 1123.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the fish.",
+      "zh": "鱼说。",
+      "start": 1124.0,
+      "end": 1124.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A few days earlier, the otter had tried to eat the fish.",
+      "zh": "几天前，水獭曾试图吃掉这条鱼。",
+      "start": 1125.0,
+      "end": 1130.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, otters eat fish every day, but this fish very much did not want to be eaten.",
+      "zh": "当然，水獭每天都吃鱼，但这条鱼非常不想被吃掉。",
+      "start": 1130.0,
+      "end": 1137.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After she escaped, she said, ‘If I see that otter again, I’ll kill it!’",
+      "zh": "她逃脱后说：“如果我再看到那只水獭，我就杀了它！”",
+      "start": 1138.0,
+      "end": 1144.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the fish joined in the fight as well, fighting with the duck against the beaver and the otter.",
+      "zh": "于是鱼也加入了战斗，和鸭子一起对抗海狸和水獭。",
+      "start": 1145.0,
+      "end": 1152.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, fish don’t have sharp teeth or hard tails, or even beaks, so she could not do very much.",
+      "zh": "当然，鱼没有锋利的牙齿或坚硬的尾巴，甚至没有喙，所以她做不了太多。",
+      "start": 1153.0,
+      "end": 1162.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What are you doing here?’",
+      "zh": "“你在这里做什么？”",
+      "start": 1163.0,
+      "end": 1165.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the beaver.",
+      "zh": "海狸说。",
+      "start": 1165.0,
+      "end": 1166.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You’ll be killed!’",
+      "zh": "“你会被杀死的！”",
+      "start": 1167.0,
+      "end": 1168.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I’ll bring that otter down with me!’",
+      "zh": "“我要拉那只水獭和我一起下水！”",
+      "start": 1168.0,
+      "end": 1171.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the fish.",
+      "zh": "鱼说。",
+      "start": 1171.0,
+      "end": 1172.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Get ready to die!’",
+      "zh": "“准备受死吧！”",
+      "start": 1173.0,
+      "end": 1174.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, by now the fight was so big and so loud that all the animals in the river and the forest could hear it.",
+      "zh": "嗯，到现在，这场打斗已经如此之大、如此之响，以至于河里和森林里的所有动物都能听到。",
+      "start": 1175.0,
+      "end": 1185.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And it just so happened that at that moment, God looked down and saw the four animals fighting.",
+      "zh": "恰好在那一刻，上帝俯视下来，看到了四只动物在打架。",
+      "start": 1185.0,
+      "end": 1194.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Ah, it’s that duck who can’t be bothered to find his own food so he pesters everyone else for theirs,’ said God.",
+      "zh": "“啊，是那只懒得自己找食物、就纠缠别人要食物的鸭子，”上帝说。",
+      "start": 1196.0,
+      "end": 1204.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Well, what’s going on here?",
+      "zh": "“嗯，这里发生了什么？",
+      "start": 1205.0,
+      "end": 1208.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He’s fighting, and with three other animals!",
+      "zh": "他在打架，而且是和另外三只动物打！",
+      "start": 1209.0,
+      "end": 1213.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That simply won’t do.’",
+      "zh": "这绝对不行。”",
+      "start": 1213.0,
+      "end": 1215.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "God loved all four of the animals: the duck, the beaver, the otter and the fish.",
+      "zh": "上帝爱这四只动物：鸭子、海狸、水獭和鱼。",
+      "start": 1216.0,
+      "end": 1223.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He loved the duck for his beautiful beak, the beaver for her big, flat tail, the otter for his smooth hair, and the fish for her beautiful swimming.",
+      "zh": "他爱鸭子美丽的喙，爱海狸大而扁的尾巴，爱水獭光滑的毛发，爱鱼美丽的游泳姿态。",
+      "start": 1223.0,
+      "end": 1235.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘If I let this fight continue, they’ll all kill each other!",
+      "zh": "“如果我让这场打斗继续下去，它们会互相残杀！",
+      "start": 1236.0,
+      "end": 1240.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And that would be awful.",
+      "zh": "那就太可怕了。",
+      "start": 1240.0,
+      "end": 1242.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hmm…",
+      "zh": "嗯……",
+      "start": 1243.0,
+      "end": 1245.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ah!’",
+      "zh": "啊！”",
+      "start": 1244.0,
+      "end": 1245.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "God had an idea.",
+      "zh": "上帝想到了一个主意。",
+      "start": 1245.0,
+      "end": 1249.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He clapped his hands, and there was a huge clap of thunder.",
+      "zh": "他拍了拍手，一声巨大的雷鸣响起。",
+      "start": 1249.0,
+      "end": 1256.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The fight was over.",
+      "zh": "打斗结束了。",
+      "start": 1261.0,
+      "end": 1263.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Where there had been a lazy duck, a beaver, an otter and a fish, there was now just one animal.",
+      "zh": "原来有一只懒鸭子、一只海狸、一只水獭和一条鱼的地方，现在只有一只动物。",
+      "start": 1264.0,
+      "end": 1273.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It had the duck’s beak, the beaver’s tail, the otter’s hair and it could swim like a fish.",
+      "zh": "它有鸭子的喙、海狸的尾巴、水獭的毛发，还能像鱼一样游泳。",
+      "start": 1273.0,
+      "end": 1282.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was the first platypus.",
+      "zh": "它是第一只鸭嘴兽。",
+      "start": 1283.0,
+      "end": 1286.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, the platypus was confused.",
+      "zh": "当然，鸭嘴兽很困惑。",
+      "start": 1286.0,
+      "end": 1290.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just a moment ago, it had been four animals fighting.",
+      "zh": "就在刚才，它还是四只在打架的动物。",
+      "start": 1290.0,
+      "end": 1295.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But now it was a platypus, and platypuses can’t fight themselves, can they?",
+      "zh": "但现在它是一只鸭嘴兽了，鸭嘴兽不能和自己打架，对吧？",
+      "start": 1295.0,
+      "end": 1301.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So it swam off to look for food.",
+      "zh": "于是它游走去寻找食物了。",
+      "start": 1302.0,
+      "end": 1305.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And that is how the platypus came to be.",
+      "zh": "这就是鸭嘴兽的由来。",
+      "start": 1305.0,
+      "end": 1310.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thank you for listening to this episode of Easy Stories in English!",
+      "zh": "感谢你收听这一集 Easy Stories in English！",
+      "start": 1318.0,
+      "end": 1322.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you’re wondering what accent the fish had, that was a Scouse accent, an accent from Liverpool.",
+      "zh": "如果你想知道鱼是什么口音，那是利物浦口音，来自利物浦的口音。",
+      "start": 1322.0,
+      "end": 1329.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And if you’re wondering what to get your friends and family for Christmas, why not get them my book Easy Stories in English so they can really improve their English reading.",
+      "zh": "如果你在想圣诞节给朋友和家人买什么礼物，何不给他们买我的书《Easy Stories in English》，这样他们就能真正提高英语阅读能力。",
+      "start": 1330.0,
+      "end": 1341.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just go to EasyStoriesInEnglish.com/Book or look it up on Amazon.",
+      "zh": "只需去 EasyStoriesInEnglish.com/Book，或者在亚马逊上查找。",
+      "start": 1342.0,
+      "end": 1347.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Happy Christmas shopping!",
+      "zh": "圣诞购物愉快！",
+      "start": 1348.0,
+      "end": 1350.0
+    }
+  ],
+  "duration": 1357,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2024/12/10/f33cc444-dd45-471d-a87b-1e9831e7c5a5.mp3"
+}

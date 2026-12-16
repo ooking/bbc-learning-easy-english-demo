@@ -1,0 +1,141 @@
+{
+  "id": "englishpod-0350",
+  "pid": "1772465297085829120",
+  "title": "Talking About Relatives",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/3541e845-a5e4-4b08-a88c-3f6560686bd0_20240326112708A342.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "brother-in-law",
+      "definition": "the brother of your husband or wife, or the husband of your sister",
+      "zh": "姐夫；妹夫；大舅子等"
+    },
+    {
+      "term": "get-together",
+      "definition": "an informal meeting or party",
+      "zh": "小聚会"
+    },
+    {
+      "term": "cousin",
+      "definition": "the child of your aunt or uncle",
+      "zh": "表亲；堂亲"
+    },
+    {
+      "term": "great-uncle",
+      "definition": "the brother of your grandparent",
+      "zh": "叔公；舅公"
+    },
+    {
+      "term": "stepson",
+      "definition": "the son of your husband or wife from an earlier relationship",
+      "zh": "继子"
+    },
+    {
+      "term": "ex-wife",
+      "definition": "a woman who was once your wife",
+      "zh": "前妻"
+    },
+    {
+      "term": "You lost me.",
+      "definition": "I no longer understand what you are saying",
+      "zh": "我被你绕晕了；我没跟上"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "What are you doing this weekend?",
+      "zh": "你这个周末有什么安排？",
+      "start": 5.72,
+      "end": 6.9
+    },
+    {
+      "speaker": "B",
+      "en": "My brother-in-law is having a small get-together at his house and he invited me.",
+      "zh": "我姐夫要在他家办个小聚会，邀请了我。",
+      "start": 7.32,
+      "end": 10.44
+    },
+    {
+      "speaker": "A",
+      "en": "Is it a family thing or just friends?",
+      "zh": "是家庭聚会还是只有朋友？",
+      "start": 11.12,
+      "end": 13.1
+    },
+    {
+      "speaker": "B",
+      "en": "A bit of both.",
+      "zh": "都有。",
+      "start": 13.3,
+      "end": 14.1
+    },
+    {
+      "speaker": "B",
+      "en": "Some cousins, aunts, and uncles will be there, but also some friends from the neighborhood.",
+      "zh": "会有一些表亲、姑姨和叔伯，也有一些邻居朋友。",
+      "start": 14.3,
+      "end": 18.26
+    },
+    {
+      "speaker": "A",
+      "en": "Is your great-uncle Rick going to be there?",
+      "zh": "你的叔公 Rick 也会去吗？",
+      "start": 19.2,
+      "end": 20.7
+    },
+    {
+      "speaker": "A",
+      "en": "He is really funny.",
+      "zh": "他特别搞笑。",
+      "start": 21.0,
+      "end": 21.84
+    },
+    {
+      "speaker": "B",
+      "en": "Yeah, he's going to be there with his stepson and his ex-wife.",
+      "zh": "会，他会带着他的继子和前妻一起去。",
+      "start": 22.28,
+      "end": 25.26
+    },
+    {
+      "speaker": "A",
+      "en": "You mean your sister?",
+      "zh": "你是说你姐姐？",
+      "start": 25.68,
+      "end": 26.68
+    },
+    {
+      "speaker": "B",
+      "en": "No. Rick is actually my great-uncle, so he's my grandmother's brother.",
+      "zh": "不是。Rick 其实是我的叔公，也就是我祖母的兄弟。",
+      "start": 27.0,
+      "end": 30.5
+    },
+    {
+      "speaker": "A",
+      "en": "You lost me.",
+      "zh": "我被你绕晕了。",
+      "start": 31.06,
+      "end": 32.02
+    },
+    {
+      "speaker": "B",
+      "en": "I'll explain later. Let's go.",
+      "zh": "我回头再解释。走吧。",
+      "start": 32.02,
+      "end": 33.26
+    }
+  ],
+  "duration": 37.2,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/3541e845-a5e4-4b08-a88c-3f6560686bd0_20240326112708A342.mp3"
+}

@@ -1,0 +1,237 @@
+{
+  "id": "englishpod-0353",
+  "pid": "1772465526526840832",
+  "title": "College Life",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/c4ce2c3a-6f52-452b-a570-9a493972c5c4_20240326112804A345.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "orientation",
+      "definition": "an introduction program for new students",
+      "zh": "迎新活动"
+    },
+    {
+      "term": "settle into",
+      "definition": "to become comfortable in a new place or routine",
+      "zh": "适应"
+    },
+    {
+      "term": "pledge",
+      "definition": "to join a fraternity or sorority",
+      "zh": "加入（兄弟会/姐妹会）"
+    },
+    {
+      "term": "frat house",
+      "definition": "the house where fraternity members live",
+      "zh": "兄弟会宿舍"
+    },
+    {
+      "term": "cliché",
+      "definition": "an idea that is overused and unoriginal",
+      "zh": "老套的说法"
+    },
+    {
+      "term": "commute",
+      "definition": "to travel regularly between home and school or work",
+      "zh": "通勤"
+    },
+    {
+      "term": "prerequisite",
+      "definition": "a course you must take before another",
+      "zh": "先修课程"
+    },
+    {
+      "term": "sophomore year",
+      "definition": "the second year of college",
+      "zh": "大学二年级"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "Hey, Jordan, is that you? Long time no see.",
+      "zh": "嘿，Jordan，是你吗？好久不见。",
+      "start": 6.5,
+      "end": 9.52
+    },
+    {
+      "speaker": "B",
+      "en": "Oh, hey, no kidding. I haven't seen you since orientation three months ago.",
+      "zh": "哦，嘿，可不是嘛。自从三个月前迎新活动之后就没见过你。",
+      "start": 9.67,
+      "end": 13.69
+    },
+    {
+      "speaker": "A",
+      "en": "So, how have you been? Settling into college life okay?",
+      "zh": "最近怎么样？适应大学生活了吗？",
+      "start": 13.73,
+      "end": 17.57
+    },
+    {
+      "speaker": "B",
+      "en": "Yeah, I think so.",
+      "zh": "嗯，我觉得还行。",
+      "start": 17.7,
+      "end": 18.7
+    },
+    {
+      "speaker": "B",
+      "en": "I pledged Phi Iota Alpha, so I'm living at the frat house now.",
+      "zh": "我加入了 Phi Iota Alpha 兄弟会，现在住在兄弟会宿舍里。",
+      "start": 19.02,
+      "end": 22.78
+    },
+    {
+      "speaker": "A",
+      "en": "Oh, so you're a frat boy now, huh?",
+      "zh": "哦，所以你现在是兄弟会小子了，嗯？",
+      "start": 23.54,
+      "end": 25.65
+    },
+    {
+      "speaker": "B",
+      "en": "Yeah, yeah, I know. It's totally cliché, but really, I think it's been a good decision.",
+      "zh": "是啊是啊，我知道，这听起来很老套，但说真的，我觉得这是个好决定。",
+      "start": 25.65,
+      "end": 30.12
+    },
+    {
+      "speaker": "B",
+      "en": "I got a lot of support and good suggestions from the guys.",
+      "zh": "我从兄弟们那里得到了很多支持和好建议。",
+      "start": 30.59,
+      "end": 33.09
+    },
+    {
+      "speaker": "B",
+      "en": "What about you? What have you been up to?",
+      "zh": "你呢？最近在忙什么？",
+      "start": 33.58,
+      "end": 35.62
+    },
+    {
+      "speaker": "A",
+      "en": "Well, not much. I'm still living at home and commuting to school.",
+      "zh": "没什么特别的。我还住在家里，每天通勤去学校。",
+      "start": 35.62,
+      "end": 39.75
+    },
+    {
+      "speaker": "A",
+      "en": "I ended up dropping that metalworking class I was so excited about.",
+      "zh": "我最后退掉了那门我曾经特别期待的金属加工课。",
+      "start": 39.77,
+      "end": 43.96
+    },
+    {
+      "speaker": "A",
+      "en": "It just wasn't as interesting as I'd hoped.",
+      "zh": "它没有我想象的那么有意思。",
+      "start": 43.98,
+      "end": 46.61
+    },
+    {
+      "speaker": "A",
+      "en": "The guidance counselor suggested that I focus on my prerequisite courses so that I can make sure the credits count.",
+      "zh": "升学顾问建议我专注于先修课程，确保学分能算数。",
+      "start": 46.61,
+      "end": 52.73
+    },
+    {
+      "speaker": "B",
+      "en": "That sounds smart, but kind of boring.",
+      "zh": "听起来很明智，就是有点无聊。",
+      "start": 53.31,
+      "end": 56.01
+    },
+    {
+      "speaker": "A",
+      "en": "Yeah, it is a little bit.",
+      "zh": "是啊，是有点。",
+      "start": 56.01,
+      "end": 57.69
+    },
+    {
+      "speaker": "A",
+      "en": "I joined the Great Outdoors Club, though, which has been a lot of fun.",
+      "zh": "不过我加入了户外俱乐部，特别有意思。",
+      "start": 57.73,
+      "end": 61.69
+    },
+    {
+      "speaker": "A",
+      "en": "We've gone on two camping trips already, and I've made some good friends.",
+      "zh": "我们已经去露营两次了，我还交到了几个好朋友。",
+      "start": 62.35,
+      "end": 66.1
+    },
+    {
+      "speaker": "B",
+      "en": "That's cool. Hey, so have you decided on your major yet?",
+      "zh": "不错啊。嘿，那你决定好专业了吗？",
+      "start": 66.1,
+      "end": 69.2
+    },
+    {
+      "speaker": "A",
+      "en": "Definitely pre-med. What about you?",
+      "zh": "肯定是医学预科。你呢？",
+      "start": 69.5,
+      "end": 71.65
+    },
+    {
+      "speaker": "B",
+      "en": "I still have no clue.",
+      "zh": "我还完全没头绪。",
+      "start": 71.7,
+      "end": 73.22
+    },
+    {
+      "speaker": "B",
+      "en": "But we don't have to declare a major until our sophomore year, so I've got time.",
+      "zh": "不过我们到大二才需要定专业，所以我还有时间。",
+      "start": 74.03,
+      "end": 77.72
+    },
+    {
+      "speaker": "A",
+      "en": "Oops! I'm late for class. Gotta run.",
+      "zh": "哎呀！我要迟到了，得赶紧跑。",
+      "start": 77.76,
+      "end": 80.15
+    },
+    {
+      "speaker": "B",
+      "en": "Okay, take care.",
+      "zh": "好，保重。",
+      "start": 80.15,
+      "end": 80.98
+    },
+    {
+      "speaker": "A",
+      "en": "Hey, nice running into you.",
+      "zh": "嘿，很高兴碰到你。",
+      "start": 81.67,
+      "end": 82.74
+    },
+    {
+      "speaker": "B",
+      "en": "Yeah, you too.",
+      "zh": "我也是。",
+      "start": 83.1,
+      "end": 83.85
+    }
+  ],
+  "duration": 89.03,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/c4ce2c3a-6f52-452b-a570-9a493972c5c4_20240326112804A345.mp3"
+}

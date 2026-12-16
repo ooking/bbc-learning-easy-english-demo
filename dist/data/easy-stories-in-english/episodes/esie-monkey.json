@@ -1,0 +1,1450 @@
+{
+  "id": "esie-monkey",
+  "pid": "82e0b7a8-54be-11f0-a464-33cbc5a1f204",
+  "title": "The Monkey's Heart",
+  "date": "2025-07-08",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS4269446789.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/monkey/",
+  "vocab": [
+    {
+      "term": "fig",
+      "definition": "a soft fruit, purple outside and red inside",
+      "zh": "无花果"
+    },
+    {
+      "term": "nimble",
+      "definition": "quick and good at moving",
+      "zh": "敏捷的"
+    },
+    {
+      "term": "toss",
+      "definition": "to throw lightly",
+      "zh": "轻轻扔"
+    },
+    {
+      "term": "graceful",
+      "definition": "elegant and smooth in movement",
+      "zh": "优雅的"
+    },
+    {
+      "term": "ordeal",
+      "definition": "a long and unpleasant experience",
+      "zh": "折磨；苦难"
+    },
+    {
+      "term": "nap",
+      "definition": "a short sleep",
+      "zh": "小睡"
+    },
+    {
+      "term": "shark",
+      "definition": "a large sea fish with sharp teeth",
+      "zh": "鲨鱼"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hello, my Lovely Learners and welcome to Easy Stories in English!",
+      "zh": "你好，我可爱的学习者们，欢迎收听 Easy Stories in English！",
+      "start": 57.24,
+      "end": 62.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s episode is sort of a rerun.",
+      "zh": "今天这集有点像是重播。",
+      "start": 63.32,
+      "end": 67.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m basically going to present you a story from several years ago that I put on the Patreon.",
+      "zh": "我基本上要给你们讲一个几年前我放在 Patreon 上的故事。",
+      "start": 67.28,
+      "end": 75.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you don’t know, I used to run a Patreon for Easy Stories in English.",
+      "zh": "如果你不知道，我曾经为 Easy Stories in English 运营一个 Patreon。",
+      "start": 75.38,
+      "end": 80.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s basically a website where you can create member content, you can create exclusive content for people who support you financially.",
+      "zh": "那基本上是一个网站，你可以在上面创建会员内容，为在经济上支持你的人创建独家内容。",
+      "start": 80.46,
+      "end": 90.32
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I stopped doing the Patreon, but when I did it, I did a bonus episode once a month only for Patreon members, and this story was originally one of those episodes.",
+      "zh": "我停止做 Patreon 了，但当我做的时候，我每月做一集只为 Patreon 会员的奖励集，这个故事最初就是其中之一。",
+      "start": 90.7,
+      "end": 103.36
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s called The Monkey’s Heart, and it’s a cute little story, so hopefully you’ll enjoy it.",
+      "zh": "它叫《猴子的心脏》，是一个可爱的小故事，希望你们会喜欢。",
+      "start": 103.76,
+      "end": 110.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m using this episode today because I’m so busy.",
+      "zh": "我今天用这一集，是因为我太忙了。",
+      "start": 110.66,
+      "end": 116.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m so tired.",
+      "zh": "我太累了。",
+      "start": 116.28,
+      "end": 117.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You know, I’m getting ready to go to China.",
+      "zh": "你知道，我正在准备去中国。",
+      "start": 118.34,
+      "end": 121.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m actually going into the Visa office tomorrow to hand in, I think, hopefully the last document.",
+      "zh": "我明天实际上要去签证处递交，我想，希望是最后一份文件。",
+      "start": 121.56,
+      "end": 130.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I just started a new job two weeks ago, which is going well, but it’s, you know, stressful.",
+      "zh": "我两周前刚开始一份新工作，进展顺利，但你知道，很有压力。",
+      "start": 131.4,
+      "end": 137.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve just been in Cambridge for a May Ball, which are these really big parties that happen at the different colleges in the summer.",
+      "zh": "我刚在剑桥参加了一个五月舞会，那是夏天在不同学院举行的大型派对。",
+      "start": 138.02,
+      "end": 146.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m visiting my parents as I record this.",
+      "zh": "我录制这个的时候，正在拜访父母。",
+      "start": 146.5,
+      "end": 149.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s why it’s recorded on my phone, by the way.",
+      "zh": "顺便说一下，这就是为什么它是用我的手机录的。",
+      "start": 149.88,
+      "end": 152.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sorry about that.",
+      "zh": "抱歉。",
+      "start": 152.76,
+      "end": 153.9
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I meant to bring my microphone to my parents’ house and I completely forgot.",
+      "zh": "我本来打算把麦克风带到父母家，但我完全忘了。",
+      "start": 153.9,
+      "end": 158.32
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s how busy and tired and frazzled I’ve been.",
+      "zh": "这就是我有多忙、多累、多疲惫。",
+      "start": 158.32,
+      "end": 163.52
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And next week I’m going to my cousin’s wedding in Edinburgh, and then I have my Japanese exam the day afterwards.",
+      "zh": "下周我要去爱丁堡参加表亲的婚礼，然后第二天我有日语考试。",
+      "start": 164.4,
+      "end": 171.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then after the exam, I have a week at the school where I work not only of teaching in the mornings, but also running the social program activities in the afternoons.",
+      "zh": "考试之后，我在我工作的学校有一周时间，不仅早上教课，下午还要负责社交活动项目。",
+      "start": 172.12,
+      "end": 183.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then three weeks after that, I’m moving out of my current accommodation and moving in with a friend for the last two weeks before I move to China.",
+      "zh": "然后三周后，我要搬出我现在的住处，在搬去中国前的最后两周和朋友一起住。",
+      "start": 184.04,
+      "end": 192.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I’m just really busy and I didn’t have time to record a full episode of Easy Stories in English.",
+      "zh": "所以我真的很忙，没有时间录制一整集 Easy Stories in English。",
+      "start": 192.96,
+      "end": 202.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So hopefully you enjoy this episode.",
+      "zh": "所以希望你们喜欢这一集。",
+      "start": 202.6,
+      "end": 205.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I will put up a transcript as well, and I hope you’re all having a lovely time.",
+      "zh": "我也会放上文字稿，希望你们都过得愉快。",
+      "start": 205.26,
+      "end": 212.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s very, very hot here in the UK.",
+      "zh": "英国这里非常非常热。",
+      "start": 212.72,
+      "end": 215.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s set to be 33 degrees tomorrow in London, which is going to be quite infernal, quite hellish.",
+      "zh": "明天伦敦预计有 33 度，这将相当地狱般、相当难熬。",
+      "start": 215.78,
+      "end": 223.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In fact, I’m set to do hot yoga in the evening.",
+      "zh": "事实上，我打算晚上做高温瑜伽。",
+      "start": 223.74,
+      "end": 228.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You’re supposed to do a hot yoga at 47 degrees, and normally our yoga studio can’t get that hot, but maybe today will be the day.",
+      "zh": "你应该在 47 度下做高温瑜伽，通常我们的瑜伽馆达不到那么热，但也许今天就是那一天。",
+      "start": 228.22,
+      "end": 238.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you don’t hear from me, I might have melted into a puddle.",
+      "zh": "如果你们没有我的消息，我可能已经融化成一滩水了。",
+      "start": 238.96,
+      "end": 244.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Anyway, thank you for listening, and I’ll see you soon!",
+      "zh": "不管怎样，感谢收听，我们很快见！",
+      "start": 244.54,
+      "end": 249.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "欢迎收听 Easy Stories in English，这个播客会让你的英语从“还行”变成“不错”，再从“不错”变成“出色”。",
+      "start": 265.28,
+      "end": 273.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 273.74,
+      "end": 276.9
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This is an exclusive Patreon story for intermediate learners.",
+      "zh": "这是一个为中级学习者准备的 Patreon 独家故事。",
+      "start": 277.16,
+      "end": 282.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The name of the story is The Monkey’s Heart.",
+      "zh": "故事的名字叫《猴子的心脏》。",
+      "start": 282.46,
+      "end": 285.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can find a transcript of the episode at Patreon.com/EasyStoriesInEnglish.",
+      "zh": "你可以在 Patreon.com/EasyStoriesInEnglish 找到本集的文字稿。",
+      "start": 286.2,
+      "end": 290.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, I’ll just explain some words that are in today’s story.",
+      "zh": "好，我先解释今天故事里的几个词。",
+      "start": 294.5,
+      "end": 297.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A fig is a soft, dry fruit.",
+      "zh": "fig 是一种柔软的干果。",
+      "start": 297.72,
+      "end": 303.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is purple on the outside and red on the inside, and has many small seeds.",
+      "zh": "它外表是紫色的，里面是红色的，有很多小籽。",
+      "start": 303.4,
+      "end": 308.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can grow figs pretty much everywhere now, and they taste very good.",
+      "zh": "现在几乎到处都可以种植无花果，它们味道非常好。",
+      "start": 308.86,
+      "end": 313.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There is a certain type of insect, a wasp, that lives inside figs.",
+      "zh": "有一种昆虫，黄蜂，生活在无花果里面。",
+      "start": 313.26,
+      "end": 318.52
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Figs are often eaten on their own or used in cooking desserts.",
+      "zh": "无花果经常单独吃，或者用于烹饪甜点。",
+      "start": 318.76,
+      "end": 322.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you are nimble, it means you are very quick and good at moving.",
+      "zh": "如果你 nimble，意味着你行动非常敏捷、擅长移动。",
+      "start": 325.54,
+      "end": 333.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Acrobats, dancers and gymnasts are all nimble, at least, if they are good then they are nimble!",
+      "zh": "杂技演员、舞者和体操运动员都很敏捷，至少，如果他们出色，他们就很敏捷！",
+      "start": 334.08,
+      "end": 340.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Toss means to throw, but you are not throwing it hard, just lightly.",
+      "zh": "toss 的意思是扔，但你不是用力扔，只是轻轻地扔。",
+      "start": 343.14,
+      "end": 350.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So when you are playing sports, you throw a ball because you care about where it is going, but if you get home you might lazily toss your keys onto the table.",
+      "zh": "所以当你运动时，你扔球是因为你在乎它去哪里，但如果你回到家，你可能会懒洋洋地把钥匙扔到桌子上。",
+      "start": 350.44,
+      "end": 360.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "“X and Y don’t mix” means that two things never go together.",
+      "zh": "“X 和 Y 不合”意味着两样东西永远不合拍。",
+      "start": 363.9,
+      "end": 368.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, I could say, ‘Ariel and beer don’t mix,’ meaning that I don’t react well to beer.",
+      "zh": "比如，我可以说“Ariel 和啤酒不合”，意思是啤酒对我反应不好。",
+      "start": 369.22,
+      "end": 376.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Another example is, ‘Cats and cucumbers don’t mix,’ because there are lots of videos online of cats being scared by cucumbers.",
+      "zh": "另一个例子是“猫和黄瓜不合”，因为网上有很多猫被黄瓜吓到的视频。",
+      "start": 376.56,
+      "end": 385.14
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s weird, I don’t know why!",
+      "zh": "这很奇怪，我不知道为什么！",
+      "start": 385.56,
+      "end": 387.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Halfway means half of the way between two things.",
+      "zh": "halfway 的意思是两样东西之间一半的路程。",
+      "start": 390.86,
+      "end": 397.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So let’s say I’m getting the train from Bath to London, which is about 115 miles.",
+      "zh": "比如说我坐火车从巴斯到伦敦，大约 115 英里。",
+      "start": 398.12,
+      "end": 404.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When I have ridden 57.5 miles, I will be halfway to London.",
+      "zh": "当我行驶了 57.5 英里时，我就到伦敦的一半路程了。",
+      "start": 404.66,
+      "end": 409.9
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you are graceful, you are elegant, you have grace.",
+      "zh": "如果你 graceful，你就很优雅，你有风度。",
+      "start": 412.58,
+      "end": 420.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You move smoothly and carefully.",
+      "zh": "你行动流畅而小心。",
+      "start": 420.34,
+      "end": 422.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ballet dancers are graceful, swans are graceful but I am not graceful.",
+      "zh": "芭蕾舞者很优雅，天鹅很优雅，但我不优雅。",
+      "start": 423.4,
+      "end": 428.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I always fall over and drop things!",
+      "zh": "我总是摔倒、掉东西！",
+      "start": 428.88,
+      "end": 431.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you are indifferent towards something, you do not care about it either way.",
+      "zh": "如果你对某事 indifferent，你对它毫不在意。",
+      "start": 433.76,
+      "end": 443.62
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, some people feel very strongly about Coke and Diet Coke: they strongly prefer one over the over.",
+      "zh": "比如，有些人对可口可乐和健怡可乐有强烈的感觉：他们强烈偏好其中一种胜过另一种。",
+      "start": 443.82,
+      "end": 451.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m indifferent.",
+      "zh": "我无所谓。",
+      "start": 452.0,
+      "end": 453.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have no strong opinion.",
+      "zh": "我没有强烈的意见。",
+      "start": 453.28,
+      "end": 454.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I like both equally, more or less.",
+      "zh": "我或多或少同样喜欢两者。",
+      "start": 455.02,
+      "end": 457.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But Coke Zero?",
+      "zh": "但零度可乐呢？",
+      "start": 457.64,
+      "end": 459.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s the best.",
+      "zh": "那是最好的。",
+      "start": 459.58,
+      "end": 460.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "An ordeal is a very long and unpleasant experience.",
+      "zh": "ordeal 是一段非常漫长而不愉快的经历。",
+      "start": 463.18,
+      "end": 470.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, getting a new passport can be a long ordeal.",
+      "zh": "比如，办理新护照可能是一段漫长的折磨。",
+      "start": 471.08,
+      "end": 475.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You have to fill out lots of paperwork and stand in long queues.",
+      "zh": "你必须填写很多文件，排很长的队。",
+      "start": 475.28,
+      "end": 479.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you have a nap, you go to sleep for a short time.",
+      "zh": "当你 nap 时，你短暂地睡一觉。",
+      "start": 482.06,
+      "end": 487.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Naps are usually 10 minutes to an hour in length.",
+      "zh": "小睡通常持续 10 分钟到一小时。",
+      "start": 487.62,
+      "end": 490.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In some countries, like Spain, it is traditional to have a nap after lunch.",
+      "zh": "在一些国家，比如西班牙，午饭后小睡是传统。",
+      "start": 490.98,
+      "end": 495.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Personally, I rarely have naps, although I did go through a period of napping every day.",
+      "zh": "就我个人而言，我很少小睡，尽管我确实经历过每天小睡的时期。",
+      "start": 496.34,
+      "end": 501.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If your friend says, ‘I’m going to see Linda later,’ and you haven’t seen Linda in a long time and want your friend to say hello to her from you, you can say, ‘Send her my wishes!’",
+      "zh": "如果你的朋友说“我稍后要去见琳达”，而你很久没见琳达了，想让朋友替你向她问好，你可以说“替我向她致意！”",
+      "start": 503.96,
+      "end": 515.62
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Basically, it means that your friend, if they’re a good friend, will say to Linda, ‘Ariel sends her wishes!’",
+      "zh": "基本上，这意味着你的朋友，如果他们是好朋友，会对琳达说“Ariel 向你致意！”",
+      "start": 516.18,
+      "end": 522.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "or ‘Ariel says hello!’",
+      "zh": "或者“Ariel 说你好！”",
+      "start": 522.94,
+      "end": 524.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s just a nice way of passing on a hello to someone.",
+      "zh": "这只是一种向某人转达问候的友好方式。",
+      "start": 525.36,
+      "end": 528.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So if any of you want to send your wishes to my dragon, Alejandro, do let me know!",
+      "zh": "所以如果你们中有人想向我的龙 Alejandro 致意，请告诉我！",
+      "start": 528.8,
+      "end": 535.48
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "好，那就听下去，好好享受吧！",
+      "start": 538.0,
+      "end": 541.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Once upon a time, long ago and far away, there was a village that stood by the sea.",
+      "zh": "从前，很久以前，在遥远的地方，有一个靠海的村庄。",
+      "start": 553.24,
+      "end": 559.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, the people had carefully built their houses so that they were not affected by the high tide, but on the edge of the town there grew a great fig tree that hung over both the houses and sea.",
+      "zh": "当然，人们小心地建造了房子，以免受涨潮影响，但在城镇边缘长着一棵巨大的无花果树，悬在房子和大海之上。",
+      "start": 559.5,
+      "end": 571.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the water below the tree, sharks liked to come up and splash about, and the humans kept well away for safety.",
+      "zh": "在树下的水中，鲨鱼喜欢上来嬉戏，人类为了安全离得远远的。",
+      "start": 572.32,
+      "end": 579.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But not all were so careful, and every morning a small grey monkey could be found swinging from branch to branch, picking figs and snacking on them as he went.",
+      "zh": "但并非所有人都那么小心，每天早上都能看到一只小灰猴在树枝间荡来荡去，摘无花果吃。",
+      "start": 580.14,
+      "end": 591.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He was nimble and clever, and never fell into the water.",
+      "zh": "他敏捷而聪明，从未掉进水里。",
+      "start": 591.66,
+      "end": 595.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Once he had finished his breakfast, the little creature climbed down the tree and found a nice spot in the shade to relax, and one day, he noticed a shark watching him from the water.",
+      "zh": "吃完早餐后，这个小家伙爬下树，在阴凉处找了个好地方放松，一天，他注意到一条鲨鱼在水里看着他。",
+      "start": 596.02,
+      "end": 606.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Can I help you, friend?’",
+      "zh": "“我能帮你吗，朋友？”",
+      "start": 607.7,
+      "end": 609.36
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "the monkey asked politely.",
+      "zh": "猴子礼貌地问。",
+      "start": 609.62,
+      "end": 611.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh!",
+      "zh": "“哦！",
+      "start": 611.98,
+      "end": 612.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Dear monkey, I would be ever so grateful if you could toss me down some of those things in the tree.",
+      "zh": "亲爱的猴子，如果你能扔给我一些树上的那些东西，我将感激不尽。",
+      "start": 612.54,
+      "end": 619.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have never tasted them, and for fifty years I have only eaten salty fish, which I am oh so tired of.’",
+      "zh": "我从未尝过它们，五十年里我只吃咸鱼，我已经吃腻了。”",
+      "start": 619.5,
+      "end": 627.9
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Very well!’",
+      "zh": "“好吧！”",
+      "start": 628.9,
+      "end": 629.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the monkey.",
+      "zh": "猴子说。",
+      "start": 629.94,
+      "end": 630.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I can’t imagine eating salty food for that long, either.",
+      "zh": "“我也无法想象吃那么久的咸食物。",
+      "start": 631.06,
+      "end": 634.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just be a good shark and wait there with your mouth open, and I’ll throw you down some nice juicy figs.’",
+      "zh": "做一条好鲨鱼，张着嘴在那里等着，我会扔给你一些美味多汁的无花果。”",
+      "start": 635.2,
+      "end": 641.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So he pulled down a branch from above his head and picked off some figs, but when he tried to throw them into the shark’s mouth, he found it was not as easy as he thought.",
+      "zh": "于是他拉下头顶上方的一根树枝，摘下一些无花果，但当他试图把它们扔进鲨鱼嘴里时，他发现这并不像他想的那么容易。",
+      "start": 642.02,
+      "end": 652.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Some landed in the water, some on the ground, and a few even bounced off the shark’s teeth.",
+      "zh": "有些落入水中，有些落在地上，还有几个甚至从鲨鱼的牙齿上弹开了。",
+      "start": 652.46,
+      "end": 658.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But eventually he hit the target and the shark greedily chewed on the fruit.",
+      "zh": "但最终他击中了目标，鲨鱼贪婪地咀嚼着果实。",
+      "start": 658.76,
+      "end": 663.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Mmm, delicious!’",
+      "zh": "“嗯，美味！”",
+      "start": 664.7,
+      "end": 665.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the sea creature.",
+      "zh": "海洋生物说。",
+      "start": 666.36,
+      "end": 667.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Another one, another one!’",
+      "zh": "“再来一个，再来一个！”",
+      "start": 668.12,
+      "end": 669.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the monkey climbed all over the tree, picking figs and throwing them into the shark’s mouth.",
+      "zh": "于是猴子爬遍了整棵树，摘无花果扔进鲨鱼嘴里。",
+      "start": 670.3,
+      "end": 675.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They passed most of the day this way, but the monkey’s patience ran out much faster than the shark’s hunger.",
+      "zh": "他们这样度过了大半天，但猴子的耐心比鲨鱼的饥饿消耗得快得多。",
+      "start": 675.8,
+      "end": 682.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It is getting late,’ said the monkey, ‘so I must go home to my children.’",
+      "zh": "“天色已晚，”猴子说，“所以我必须回家去看我的孩子们了。”",
+      "start": 683.24,
+      "end": 688.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In reality, he had no children, but he wanted to get away from this creature, with his four rows of sharp teeth.",
+      "zh": "实际上，他没有孩子，但他想远离这个长着四排锋利牙齿的生物。",
+      "start": 688.64,
+      "end": 695.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘If you come at the same time tomorrow, I’ll toss you some more figs.’",
+      "zh": "“如果你明天同一时间来，我会再扔给你一些无花果。”",
+      "start": 696.26,
+      "end": 700.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, thank you, thank you!’",
+      "zh": "“哦，谢谢你，谢谢你！”",
+      "start": 700.94,
+      "end": 703.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the shark, showing off his frightening teeth.",
+      "zh": "鲨鱼喊道，露出了他可怕的牙齿。",
+      "start": 703.24,
+      "end": 706.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You have made me so happy, and I look forward to our meeting tomorrow with great enthusiasm!’",
+      "zh": "“你让我太开心了，我满怀热情地期待我们明天的见面！”",
+      "start": 706.48,
+      "end": 712.94
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For several weeks the monkey and the shark continued on in this way, sharing their breakfast of figs and chatting, and given the shark’s enormous hunger, it was amazing that the tree had any fruit left for them.",
+      "zh": "几个星期以来，猴子和鲨鱼就这样继续着，分享他们的无花果早餐，聊天，考虑到鲨鱼巨大的饥饿，树上还有果实留给他们真是太神奇了。",
+      "start": 714.46,
+      "end": 727.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They became good friends, and the monkey found himself unable to dislike the shark, although he made sure to mix in some lies with the information about himself.",
+      "zh": "他们成了好朋友，猴子发现自己无法讨厌鲨鱼，尽管他在关于自己的信息中掺杂了一些谎言。",
+      "start": 727.18,
+      "end": 736.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After all, sea creatures and land creatures rarely made good friends.",
+      "zh": "毕竟，海洋生物和陆地生物很少能成为好朋友。",
+      "start": 737.26,
+      "end": 742.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One thing that the monkey greatly enjoyed about this arrangement was hearing the shark talk about life under the sea.",
+      "zh": "猴子非常喜欢这种安排的一点是，听鲨鱼讲述海底生活。",
+      "start": 742.68,
+      "end": 749.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He described the strange plants, beautiful fish and brilliant colours, and the monkey was filled with a desire to visit this world himself.",
+      "zh": "他描述了奇怪的植物、美丽的鱼和绚丽的色彩，猴子充满了亲自去参观这个世界的渴望。",
+      "start": 749.68,
+      "end": 758.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The shark, realising this, told even greater stories of the wonders of the deep blue, and the monkey grew more and more excited by the idea of going there.",
+      "zh": "鲨鱼意识到这一点，讲述了更多关于深蓝奇观的更精彩的故事，猴子对去那里的想法越来越兴奋。",
+      "start": 758.66,
+      "end": 768.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But it was not to be, as monkeys and water did not mix.",
+      "zh": "但这是不可能的，因为猴子和水不合。",
+      "start": 768.86,
+      "end": 773.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "However, one day, after finishing their breakfast, the shark said, ‘My dear friend, I have thought long and hard about how best to thank you for your kindness these past weeks.",
+      "zh": "然而，一天，吃完早餐后，鲨鱼说：“我亲爱的朋友，我一直在认真思考如何最好地感谢你这几周的善意。",
+      "start": 774.42,
+      "end": 785.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have nothing here to offer you in return for the figs, but perhaps you would like to come and visit my home and choose something you like?’",
+      "zh": "我在这里没有什么可以回报你的无花果，但也许你想来参观我的家，挑选一些你喜欢的东西？”",
+      "start": 786.3,
+      "end": 795.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I would love to!’",
+      "zh": "“我很乐意！”",
+      "start": 796.28,
+      "end": 797.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the monkey.",
+      "zh": "猴子说。",
+      "start": 798.0,
+      "end": 798.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But how could I get there?",
+      "zh": "“但我怎么能去那里呢？",
+      "start": 799.12,
+      "end": 801.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The thought of swimming makes me sick!",
+      "zh": "一想到游泳我就恶心！",
+      "start": 801.28,
+      "end": 803.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Monkeys and water don’t mix.’",
+      "zh": "猴子和水不合。”",
+      "start": 804.0,
+      "end": 806.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, that is no problem at all!’",
+      "zh": "“哦，那根本不是问题！”",
+      "start": 806.74,
+      "end": 809.14
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "replied the shark.",
+      "zh": "鲨鱼回答。",
+      "start": 809.4,
+      "end": 810.48
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Jump on my back and I will make sure that not a single drop of water touches you.’",
+      "zh": "“跳到我背上来，我会确保没有一滴水碰到你。”",
+      "start": 810.82,
+      "end": 816.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the next day after breakfast the shark came up to the shore and the monkey jumped on his back, his feet safely away from the water.",
+      "zh": "于是第二天早餐后，鲨鱼来到岸边，猴子跳到他背上，双脚安全地远离水面。",
+      "start": 817.28,
+      "end": 825.34
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They began to ride into the ocean, and once the monkey had gotten over his initial fear, he did indeed feel a sense of wonder at it, and began to ask all kinds of questions—what fish was that cutting through the water there, and what was that strange seaweed and those strange objects that floated below the surface?",
+      "zh": "他们开始游向海洋，一旦猴子克服了最初的恐惧，他确实感到一种惊奇，开始问各种问题——那条在水中穿梭的鱼是什么，那奇怪的海草是什么，那些漂浮在水面下的奇怪物体是什么？",
+      "start": 825.48,
+      "end": 845.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The shark patiently answered his questions, making up answers when he was not sure of the response himself.",
+      "zh": "鲨鱼耐心地回答他的问题，当他自己不确定答案时就编造答案。",
+      "start": 845.56,
+      "end": 852.32
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After all, it was a shark’s job to eat fish, not to study them.",
+      "zh": "毕竟，鲨鱼的工作是吃鱼，而不是研究它们。",
+      "start": 852.78,
+      "end": 857.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As they swam, the shark began to sink ever so slightly into the water, but whenever it came close to touching the monkey’s toes, the little creature cleared his throat and the shark lifted up again.",
+      "zh": "他们游泳时，鲨鱼开始微微沉入水中，但每当水快要碰到猴子的脚趾时，这个小家伙就会清清嗓子，鲨鱼又会浮起来。",
+      "start": 858.12,
+      "end": 873.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After many hours of this, the shark interrupted the monkey’s questioning to say, ‘My dear friend, I have news both good and bad.",
+      "zh": "这样过了很多小时后，鲨鱼打断了猴子的提问，说：“我亲爱的朋友，我有好消息也有坏消息。",
+      "start": 873.4,
+      "end": 884.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "First, we are halfway there already.’",
+      "zh": "首先，我们已经到一半路程了。”",
+      "start": 884.4,
+      "end": 887.36
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘And what is the bad news?’",
+      "zh": "“坏消息是什么？”",
+      "start": 888.42,
+      "end": 890.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the monkey suspiciously.",
+      "zh": "猴子怀疑地问。",
+      "start": 891.14,
+      "end": 893.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You sound so serious.’",
+      "zh": "“你听起来很严肃。”",
+      "start": 893.42,
+      "end": 895.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Ah, it is not so important!",
+      "zh": "“啊，这不是那么重要！",
+      "start": 897.04,
+      "end": 899.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Only that, before I left to visit you today, I found out that the King of my country is very ill, and the only thing that can cure him is a monkey’s heart.’",
+      "zh": "只是，在我今天离开来拜访你之前，我发现我国的国王病得很重，唯一能治好他的是猴子的心脏。”",
+      "start": 899.7,
+      "end": 911.52
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And at that very moment, the monkey’s heart began to beat quickly in his chest, but he did a brilliant job of hiding his fear.",
+      "zh": "就在那一刻，猴子的心脏开始在胸腔里快速跳动，但他出色地掩饰了恐惧。",
+      "start": 912.32,
+      "end": 920.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What a poor man!",
+      "zh": "“多么可怜的人啊！",
+      "start": 921.28,
+      "end": 922.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And what a poor country that must worry about its king!",
+      "zh": "多么可怜的国家，必须为国王担心！",
+      "start": 922.7,
+      "end": 926.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I must say, dear friend, that it was quite foolish of you not to tell me this before we left the shore.’",
+      "zh": "但我必须说，亲爱的朋友，你在我们离开海岸之前没有告诉我这件事，真是太愚蠢了。”",
+      "start": 926.94,
+      "end": 933.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What do you mean?’",
+      "zh": "“你是什么意思？”",
+      "start": 934.7,
+      "end": 935.82
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "asked the shark.",
+      "zh": "鲨鱼问。",
+      "start": 936.24,
+      "end": 937.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The monkey paused, thinking quickly, and then said, ‘You see, I did not bring my heart with me today.’",
+      "zh": "猴子停顿了一下，迅速思考，然后说：“你看，我今天没有把心脏带来。”",
+      "start": 937.26,
+      "end": 945.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For a brief second the shark slowed down, and then said, ‘You did not bring your heart!",
+      "zh": "鲨鱼短暂地慢了下来，然后说：“你没有带心脏！",
+      "start": 946.58,
+      "end": 952.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Surely this is a joke, my friend?",
+      "zh": "这肯定是个玩笑吧，我的朋友？",
+      "start": 953.12,
+      "end": 955.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "All creatures carry their hearts around in their chest.’",
+      "zh": "所有生物都把心脏带在胸腔里。”",
+      "start": 955.64,
+      "end": 958.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Ah, but we land creatures are quite different from you sea creatures, and we monkeys are the most different of all.",
+      "zh": "“啊，但我们陆地生物和你们海洋生物很不一样，而我们猴子是最不一样的。",
+      "start": 959.66,
+      "end": 967.32
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Every day we swing from branch to branch, shouting and dancing, and if we kept our hearts in our chest, do you not think they would suffer greatly?",
+      "zh": "我们每天在树枝间荡来荡去，大喊大叫，跳舞，如果我们把心脏放在胸腔里，你不觉得它们会遭受很大的痛苦吗？",
+      "start": 967.64,
+      "end": 977.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We cannot all be as smooth and graceful as you, my friend.",
+      "zh": "我们不能都像你一样流畅优雅，我的朋友。",
+      "start": 977.94,
+      "end": 981.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "No, we hang up our hearts in the trees on which we swing, and if you wish me to give my heart to your king—and believe me, I would like nothing more than to help you!",
+      "zh": "不，我们把心脏挂在我们荡的树上，如果你希望我把心脏给你的国王——相信我，我最想帮助你了！",
+      "start": 982.46,
+      "end": 993.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "—then I am afraid it will not be possible without it.’",
+      "zh": "——那么恐怕没有它是不可能的。”",
+      "start": 994.06,
+      "end": 997.52
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The monkey spoke in such a calm way that the shark believed him entirely, even though the monkey’s heart beat loudly in his own ears like a heavy drum.",
+      "zh": "猴子说话如此平静，以至于鲨鱼完全相信了他，尽管猴子的心脏在自己耳边像重鼓一样大声跳动。",
+      "start": 998.2,
+      "end": 1007.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The shark considered the situation carefully and then said, ‘Well, then, I suppose there is no point in us going on if your heart is not with you.",
+      "zh": "鲨鱼仔细考虑了情况，然后说：“好吧，那么，我想如果你的心脏不在你身边，我们继续走就没有意义了。",
+      "start": 1008.58,
+      "end": 1019.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We had better turn back so you can fetch it.’",
+      "zh": "我们最好返回，这样你就可以去取它了。”",
+      "start": 1019.38,
+      "end": 1022.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Are you sure?’",
+      "zh": "“你确定吗？”",
+      "start": 1023.14,
+      "end": 1024.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the monkey, not wanting to seem too eager.",
+      "zh": "猴子说，不想显得太急切。",
+      "start": 1024.48,
+      "end": 1027.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It is such a long way…",
+      "zh": "“路途这么远……",
+      "start": 1027.94,
+      "end": 1030.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "but I suppose it is the only way I can help.’",
+      "zh": "但我想这是我能帮忙的唯一方法。”",
+      "start": 1030.22,
+      "end": 1033.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Of course!’",
+      "zh": "“当然！”",
+      "start": 1033.9,
+      "end": 1034.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the shark.",
+      "zh": "鲨鱼说。",
+      "start": 1035.14,
+      "end": 1036.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I will swim at double speed.’",
+      "zh": "“我会以双倍速度游泳。”",
+      "start": 1036.24,
+      "end": 1038.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And so they swam quickly to shore, and the salty sea water splashed onto the monkey’s feet and felt horrible, but he did not complain once.",
+      "zh": "于是他们迅速游向岸边，咸海水溅到猴子的脚上，感觉很糟糕，但他一次也没有抱怨。",
+      "start": 1038.76,
+      "end": 1048.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As soon as they were within safe distance of land, the monkey jumped off the shark’s back and climbed up the tree.",
+      "zh": "一旦他们到了离陆地安全距离的地方，猴子就从鲨鱼背上跳下来，爬上了树。",
+      "start": 1048.4,
+      "end": 1055.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Wait for me here!",
+      "zh": "“在这里等我！",
+      "start": 1056.06,
+      "end": 1057.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I will just have a little snack and then go and find my heart.’",
+      "zh": "我先吃点小吃，然后去找我的心脏。”",
+      "start": 1057.32,
+      "end": 1061.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then he climbed up high in the branches where the shark couldn’t see him and lay down to have a nap.",
+      "zh": "然后他爬到鲨鱼看不见的高高的树枝上，躺下小睡。",
+      "start": 1061.9,
+      "end": 1068.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The whole ordeal had tired him greatly.",
+      "zh": "整个折磨让他非常疲惫。",
+      "start": 1068.54,
+      "end": 1071.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The shark swam patiently around, but after an hour had passed, he grew impatient and cried out, ‘My dear friend!",
+      "zh": "鲨鱼耐心地游来游去，但一小时后，他变得不耐烦了，喊道：“我亲爱的朋友！",
+      "start": 1071.22,
+      "end": 1080.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Are you up there?’",
+      "zh": "你在上面吗？”",
+      "start": 1080.48,
+      "end": 1081.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The monkey yawned and sat up in the tree.",
+      "zh": "猴子打了个哈欠，在树上坐起来。",
+      "start": 1082.06,
+      "end": 1084.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Yes, I am here!",
+      "zh": "“是的，我在这里！",
+      "start": 1086.14,
+      "end": 1087.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "What do you want?",
+      "zh": "你想要什么？",
+      "start": 1088.0,
+      "end": 1089.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I was having such a nice nap.’",
+      "zh": "我正睡得很香呢。”",
+      "start": 1089.24,
+      "end": 1091.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Have you found it?",
+      "zh": "“你找到了吗？",
+      "start": 1092.58,
+      "end": 1093.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We should leave now if we want to arrive before sunset.’",
+      "zh": "如果我们想在日落前到达，我们现在就应该出发。”",
+      "start": 1093.74,
+      "end": 1097.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Leave to where?’",
+      "zh": "“出发去哪里？”",
+      "start": 1098.26,
+      "end": 1099.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, you have such a good sense of humour!",
+      "zh": "“哦，你的幽默感真好！",
+      "start": 1099.28,
+      "end": 1103.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You know where we are going, to meet my King!",
+      "zh": "你知道我们要去哪里，去见我的国王！",
+      "start": 1103.34,
+      "end": 1106.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Surely you remember?’",
+      "zh": "你肯定记得吧？”",
+      "start": 1106.86,
+      "end": 1108.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The monkey stuck his head out of the tree and laughed.",
+      "zh": "猴子把头探出树外，笑了。",
+      "start": 1108.9,
+      "end": 1112.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘My dear friend, I think I have had quite enough of the sea, actually.’",
+      "zh": "“我亲爱的朋友，我想我其实已经受够了大海。”",
+      "start": 1114.26,
+      "end": 1120.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Don’t be so silly,’ said the shark, deadly serious.",
+      "zh": "“别这么傻，”鲨鱼非常严肃地说。",
+      "start": 1121.92,
+      "end": 1125.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You promised you would bring me your heart!",
+      "zh": "“你答应过会把你的心脏带给我！",
+      "start": 1125.92,
+      "end": 1128.34
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The King is waiting.’",
+      "zh": "国王在等着。”",
+      "start": 1128.34,
+      "end": 1129.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I am sure there is no such king.",
+      "zh": "“我确信没有这样的国王。",
+      "start": 1130.44,
+      "end": 1133.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You only wish the heart for yourself.",
+      "zh": "你只是想自己要这颗心脏。",
+      "start": 1133.6,
+      "end": 1135.62
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It would make quite a nice little snack, wouldn’t it, a monkey’s heart?",
+      "zh": "猴子的心脏会是一顿不错的小吃，不是吗？",
+      "start": 1136.04,
+      "end": 1140.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Even tastier than a fig.",
+      "zh": "甚至比无花果还美味。",
+      "start": 1141.02,
+      "end": 1143.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I’m afraid you won’t find the heart on this tree or anywhere else.",
+      "zh": "但恐怕你在这棵树上或任何其他地方都找不到这颗心脏。",
+      "start": 1143.52,
+      "end": 1148.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You see, it’s hidden quite safe and sound, right here!’",
+      "zh": "你看，它藏得很安全，就在这里！”",
+      "start": 1148.22,
+      "end": 1153.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And with that, the monkey beat his chest.",
+      "zh": "说着，猴子拍了拍胸脯。",
+      "start": 1153.22,
+      "end": 1156.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The shark snarled.",
+      "zh": "鲨鱼咆哮道。",
+      "start": 1157.04,
+      "end": 1158.82
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You lied to me!’",
+      "zh": "“你对我撒谎了！”",
+      "start": 1159.14,
+      "end": 1161.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The monkey yawned and said, ‘I’m feeling quite tired after all that swimming today.",
+      "zh": "猴子打了个哈欠，说：“今天游了那么多泳，我觉得很累。",
+      "start": 1161.68,
+      "end": 1169.14
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s almost time for supper, and I have so many figs to eat, now that we won’t be sharing…",
+      "zh": "快到晚饭时间了，我有这么多无花果要吃，既然我们不会分享了……",
+      "start": 1169.24,
+      "end": 1175.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As you said, you better get going or else it’ll be sunset before you get back to the King!",
+      "zh": "正如你所说，你最好出发，否则在你回到国王那里之前太阳就落山了！",
+      "start": 1175.92,
+      "end": 1182.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I do hope he gets better soon.",
+      "zh": "我希望他能很快好起来。",
+      "start": 1182.4,
+      "end": 1185.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Send him my wishes.’",
+      "zh": "替我向他致意。”",
+      "start": 1185.42,
+      "end": 1186.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The shark was so angry that he did not say another word, only splashed about in the water with his tail, before sinking back into the ocean, never to return again.",
+      "zh": "鲨鱼非常生气，一句话也没说，只是用尾巴在水里扑腾，然后沉回海洋，再也没有回来。",
+      "start": 1187.44,
+      "end": 1199.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thanks for listening to this episode of Easy Stories in English.",
+      "zh": "感谢收听这一集 Easy Stories in English。",
+      "start": 1204.06,
+      "end": 1207.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Have a great week and I’ll see you next time!",
+      "zh": "祝你一周愉快，下次见！",
+      "start": 1208.58,
+      "end": 1212.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Buh-bye.",
+      "zh": "拜拜。",
+      "start": 1212.44,
+      "end": 1212.94
+    }
+  ],
+  "duration": 1214,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2025/07/09/a97ca1dc-43ec-4a85-93f3-3ec221e64134.mp3"
+}

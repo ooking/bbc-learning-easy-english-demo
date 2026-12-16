@@ -1,0 +1,139 @@
+{
+  "id": "englishpod-0361",
+  "pid": "1772466070179942400",
+  "title": "Fast Food",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/4166f77e-95b4-43ce-b2bd-36d647cd38da_20240326113010A353.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "order",
+      "definition": "to ask for food or goods to be brought to you",
+      "zh": "点（餐）；订购"
+    },
+    {
+      "term": "sundae",
+      "definition": "ice cream with sauce and toppings",
+      "zh": "圣代"
+    },
+    {
+      "term": "junk food",
+      "definition": "unhealthy food with lots of fat, salt or sugar",
+      "zh": "垃圾食品"
+    },
+    {
+      "term": "clog up",
+      "definition": "to block something so nothing can pass",
+      "zh": "堵塞"
+    },
+    {
+      "term": "artery",
+      "definition": "a tube that carries blood from the heart",
+      "zh": "动脉"
+    },
+    {
+      "term": "cholesterol",
+      "definition": "a fatty substance in blood and some foods",
+      "zh": "胆固醇"
+    },
+    {
+      "term": "gain weight",
+      "definition": "to become heavier",
+      "zh": "长胖；增重"
+    },
+    {
+      "term": "a lost cause",
+      "definition": "someone or something that cannot be helped",
+      "zh": "没救了"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "I'm hungry. Let's order up something to eat.",
+      "zh": "我饿了，我们点点吃的吧。",
+      "start": 6.97,
+      "end": 9.75
+    },
+    {
+      "speaker": "B",
+      "en": "Okay, maybe we can order a soup and a salad from the restaurant down the street.",
+      "zh": "好啊，也许可以从街那头那家餐厅点份汤和沙拉。",
+      "start": 10.15,
+      "end": 13.89
+    },
+    {
+      "speaker": "A",
+      "en": "I was thinking of getting a hamburger, fries, and a chocolate sundae.",
+      "zh": "我想吃汉堡、薯条和巧克力圣代。",
+      "start": 14.21,
+      "end": 17.67
+    },
+    {
+      "speaker": "B",
+      "en": "You eat too much junk food.",
+      "zh": "你垃圾食品吃太多了。",
+      "start": 18.19,
+      "end": 19.47
+    },
+    {
+      "speaker": "B",
+      "en": "That sort of stuff clogs up your arteries and is very high in cholesterol.",
+      "zh": "那种东西会堵塞动脉，胆固醇还特别高。",
+      "start": 19.79,
+      "end": 23.09
+    },
+    {
+      "speaker": "A",
+      "en": "Well, I never seem to gain weight, so I don't mind.",
+      "zh": "可我好像从来不长胖，所以我不在乎。",
+      "start": 23.63,
+      "end": 25.63
+    },
+    {
+      "speaker": "B",
+      "en": "It's not only about getting fat or not, it's about being healthy.",
+      "zh": "这不只是胖不胖的问题，是健不健康的问题。",
+      "start": 25.87,
+      "end": 28.85
+    },
+    {
+      "speaker": "B",
+      "en": "You could really have some health problems later on.",
+      "zh": "你以后真可能出健康问题。",
+      "start": 29.47,
+      "end": 31.85
+    },
+    {
+      "speaker": "A",
+      "en": "How about pizza? Maybe some fried chicken.",
+      "zh": "披萨怎么样？或者来点炸鸡。",
+      "start": 31.85,
+      "end": 34.97
+    },
+    {
+      "speaker": "A",
+      "en": "Better yet, let's order some hot dogs.",
+      "zh": "更好的是，我们点热狗吧。",
+      "start": 35.39,
+      "end": 37.31
+    },
+    {
+      "speaker": "B",
+      "en": "You're a lost cause.",
+      "zh": "你没救了。",
+      "start": 37.49,
+      "end": 38.73
+    }
+  ],
+  "duration": 43.76,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/4166f77e-95b4-43ce-b2bd-36d647cd38da_20240326113010A353.mp3"
+}

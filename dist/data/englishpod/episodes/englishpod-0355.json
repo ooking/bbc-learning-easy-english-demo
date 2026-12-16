@@ -1,0 +1,113 @@
+{
+  "id": "englishpod-0355",
+  "pid": "1772465659809239040",
+  "title": "Lending Money",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/5ee4db65-90b4-45fe-a874-ca9dfc632f1b_20240326112835A347.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "borrow",
+      "definition": "to take something and return it later",
+      "zh": "借入"
+    },
+    {
+      "term": "buck",
+      "definition": "an informal word for a dollar",
+      "zh": "美元（口语）"
+    },
+    {
+      "term": "pay back",
+      "definition": "to return money you borrowed",
+      "zh": "还钱"
+    },
+    {
+      "term": "lend",
+      "definition": "to give something to someone for a time",
+      "zh": "借出"
+    },
+    {
+      "term": "repay in full",
+      "definition": "to pay back the whole amount",
+      "zh": "全额偿还"
+    },
+    {
+      "term": "collateral",
+      "definition": "something valuable kept until a loan is repaid",
+      "zh": "抵押品"
+    },
+    {
+      "term": "nothing personal",
+      "definition": "not meant as a personal attack",
+      "zh": "不是针对你个人"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "Can I borrow five bucks?",
+      "zh": "能借我五块钱吗？",
+      "start": 7.94,
+      "end": 9.26
+    },
+    {
+      "speaker": "B",
+      "en": "No.",
+      "zh": "不行。",
+      "start": 9.66,
+      "end": 10.18
+    },
+    {
+      "speaker": "A",
+      "en": "Come on. I'll pay you back on Tuesday.",
+      "zh": "拜托啦，我周二就还你。",
+      "start": 10.42,
+      "end": 12.22
+    },
+    {
+      "speaker": "B",
+      "en": "Last time I lent you money, you never paid me back.",
+      "zh": "上次我借你钱，你根本没还。",
+      "start": 12.9,
+      "end": 15.32
+    },
+    {
+      "speaker": "A",
+      "en": "I promise if you lend me five dollars today, I will repay you in full next week.",
+      "zh": "我保证，如果你今天借我五美元，我下周全额还你。",
+      "start": 15.76,
+      "end": 20.2
+    },
+    {
+      "speaker": "B",
+      "en": "Okay, but I'm taking your skateboard as collateral.",
+      "zh": "好吧，不过我要拿你的滑板当抵押。",
+      "start": 20.78,
+      "end": 23.46
+    },
+    {
+      "speaker": "A",
+      "en": "Fine. I can't believe you don't trust me.",
+      "zh": "行吧。真不敢相信你不信任我。",
+      "start": 23.96,
+      "end": 26.04
+    },
+    {
+      "speaker": "B",
+      "en": "It's nothing personal, just business.",
+      "zh": "这不是针对你，只是生意。",
+      "start": 26.14,
+      "end": 28.1
+    }
+  ],
+  "duration": 33.1,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/5ee4db65-90b4-45fe-a874-ca9dfc632f1b_20240326112835A347.mp3"
+}

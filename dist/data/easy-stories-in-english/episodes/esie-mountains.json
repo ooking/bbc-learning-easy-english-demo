@@ -1,0 +1,1576 @@
+{
+  "id": "esie-mountains",
+  "pid": "b22106b4-23e2-11f1-b6d3-4f3898defbd7",
+  "title": "Herding Mountains to Make a Forest",
+  "date": "2026-03-24",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS5036852703.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/mountains/",
+  "vocab": [
+    {
+      "term": "herd",
+      "definition": "a group of animals; to move animals together",
+      "zh": "兽群；放牧"
+    },
+    {
+      "term": "bucket",
+      "definition": "a round container used to carry water",
+      "zh": "水桶"
+    },
+    {
+      "term": "spirit",
+      "definition": "a ghost-like being",
+      "zh": "灵魂；神灵"
+    },
+    {
+      "term": "whip",
+      "definition": "a long object used to hit animals from far away",
+      "zh": "鞭子"
+    },
+    {
+      "term": "dam",
+      "definition": "a wall built across a river to collect water",
+      "zh": "水坝"
+    },
+    {
+      "term": "rooster",
+      "definition": "a male chicken",
+      "zh": "公鸡"
+    },
+    {
+      "term": "freeze",
+      "definition": "to become very cold and hard; to stop moving suddenly",
+      "zh": "结冰；僵住"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hello my Lovely Learners, and welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "你好，我可爱的学习者们，欢迎收听 Easy Stories in English，这个播客会让你的英语从“还行”变成“不错”，再从“不错”变成“出色”。",
+      "start": 70.87,
+      "end": 87.03
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 87.05,
+      "end": 89.83
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s pre-intermediate story is called Herding Mountains to Make a Forest.",
+      "zh": "今天的准中级故事叫《赶山造林》。",
+      "start": 90.51,
+      "end": 97.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As always, the transcript and PDF are available at EasyStoriesInEnglish.com, and you can find the link in the description.",
+      "zh": "和往常一样，文字稿和 PDF 可以在 EasyStoriesInEnglish.com 找到，链接在简介里。",
+      "start": 98.01,
+      "end": 106.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So today’s story comes from the Sani people in China.",
+      "zh": "所以今天的故事来自中国的撒尼人。",
+      "start": 107.66,
+      "end": 113.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the Sani are a subset, they are a smaller part of the Yi – Y-I – YI ethnic minority.",
+      "zh": "撒尼人是彝族——Y-I——彝族的一个子集，他们是更小的一部分。",
+      "start": 114.28,
+      "end": 123.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There are 55 officially recognised ethnic minorities in China.",
+      "zh": "中国有 55 个官方认可的少数民族。",
+      "start": 124.35,
+      "end": 130.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the majority of Chinese citizens are Han, but you also have Dai, He [sorry, this one doesn’t actually exist], Jino, some you might have heard of like Kazakh, Uzbek, Korean and so on.",
+      "zh": "所以大多数中国公民是汉族，但你也有傣族、何族[抱歉，这个实际上不存在]、基诺族，一些你可能听说过的，比如哈萨克族、乌孜别克族、朝鲜族等等。",
+      "start": 131.3,
+      "end": 146.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And this story comes from the Sani people who come from Yunnan in Western China.",
+      "zh": "这个故事来自撒尼人，他们来自中国西部的云南。",
+      "start": 146.72,
+      "end": 154.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So before I tell the story, I want to give a bit of the background about how I found this story because it was kind of a full circle moment for me.",
+      "zh": "所以在讲故事之前，我想介绍一下我如何找到这个故事的背景，因为对我来说这有点像一个圆满的时刻。",
+      "start": 154.7,
+      "end": 166.81
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So a full circle moment is when you have an experience that kind of finishes a story, it ties everything together.",
+      "zh": "圆满的时刻是当你有一种体验，某种程度上完成了一个故事，把一切联系在一起。",
+      "start": 166.99,
+      "end": 175.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I found this story in Stone Forest, or in Chinese Shilin, which is a tourist attraction in Yunnan.",
+      "zh": "我在石林找到这个故事，中文叫石林，这是云南的一个旅游景点。",
+      "start": 175.22,
+      "end": 185.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is a, um, well it’s a forest made of stone!",
+      "zh": "它是一个，嗯，它是一片由石头组成的森林！",
+      "start": 186.24,
+      "end": 190.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s an area of karst mountain where basically certain geological conditions caused the rocks to make these very distinct, kind of sharp, um, tree-like shapes, and it’s very beautiful and you can go and visit it.",
+      "zh": "它是一片喀斯特山地，基本上某些地质条件导致岩石形成了这些非常独特、有点尖锐、树状的形状，它非常美丽，你可以去参观。",
+      "start": 191.02,
+      "end": 210.82
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So why was going to Stone Forest a full circle moment for me?",
+      "zh": "那么为什么去石林对我来说是一个圆满的时刻呢？",
+      "start": 211.34,
+      "end": 216.07
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, I started studying Chinese in 2010.",
+      "zh": "嗯，我在 2010 年开始学习中文。",
+      "start": 216.63,
+      "end": 219.99
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ooh, that’s a long time ago!",
+      "zh": "哦，那是很久以前了！",
+      "start": 220.01,
+      "end": 222.73
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "16 years.",
+      "zh": "16 年。",
+      "start": 222.75,
+      "end": 223.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When I first went to university, I went to Oxford to study Chinese, and there were various aspects of the course I didn’t like.",
+      "zh": "当我第一次上大学时，我去牛津学习中文，课程的各个方面我都不喜欢。",
+      "start": 224.56,
+      "end": 234.15
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I didn’t like how old fashioned it was.",
+      "zh": "我不喜欢它有多老式。",
+      "start": 234.41,
+      "end": 237.11
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I didn’t like that it focused so heavily on like classical Chinese and Chinese history, and then the modern Chinese was taught, in my opinion, very poorly.",
+      "zh": "我不喜欢它如此专注于古典中文和中国历史，然后现代中文，在我看来，教得非常差。",
+      "start": 238.01,
+      "end": 250.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Like it was the most kind of traditional, boring grammar exercises, translation, you know, using an outdated textbook where everyone still called each other comrade.",
+      "zh": "就像最传统、无聊的语法练习、翻译，你知道，使用过时的教科书，每个人还互相称呼同志。",
+      "start": 250.62,
+      "end": 265.31
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was just a very uninspired and honestly ineffective way of teaching a language.",
+      "zh": "这是一种非常缺乏灵感、老实说无效的语言教学方式。",
+      "start": 265.59,
+      "end": 272.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So after studying there for a year, I decided to drop out.",
+      "zh": "所以在那里学习一年后，我决定退学。",
+      "start": 272.55,
+      "end": 276.61
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I decided to leave Oxford University to go and study linguistics.",
+      "zh": "我决定离开牛津大学，去学习语言学。",
+      "start": 276.87,
+      "end": 281.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I did consider changing courses at Oxford, but um, they only offer linguistics with a language and I wasn’t sure that I wanted to do that.",
+      "zh": "我确实考虑过在牛津换课程，但嗯，他们只提供语言学与一门语言的结合，我不确定我想那样做。",
+      "start": 282.3,
+      "end": 292.15
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I kind of wanted to just do linguistics by itself, so I took a year out to reapply and I ended up going to Cambridge to study linguistics.",
+      "zh": "我有点想只学习语言学本身，所以我休学一年重新申请，最终去了剑桥学习语言学。",
+      "start": 292.29,
+      "end": 302.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I did okay because in the end I can say that I studied at both Oxford and Cambridge.",
+      "zh": "所以我做得还不错，因为最终我可以说我在牛津和剑桥都学习过。",
+      "start": 302.2,
+      "end": 307.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But anyway, this experience left me with some complicated feelings about Chinese because I pretty much stopped studying Chinese after I dropped out.",
+      "zh": "但不管怎样，这段经历让我对中文有一些复杂的感情，因为我退学后基本上停止了学习中文。",
+      "start": 308.17,
+      "end": 319.45
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And later on I maybe had some regrets.",
+      "zh": "后来我可能有一些遗憾。",
+      "start": 320.27,
+      "end": 323.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I thought there was something that was left unresolved.",
+      "zh": "我觉得有些事情没有解决。",
+      "start": 324.26,
+      "end": 328.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Cause it wasn’t like I had no interest in studying Chinese or Chinese culture, but it just wasn’t the right time and style and place for me to be doing it.",
+      "zh": "因为并不是我对学习中文或中国文化没有兴趣，只是那不是适合我做这件事的时间、风格和地点。",
+      "start": 328.46,
+      "end": 341.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And also to be honest, I at that point really needed to just make that decision for myself because I didn’t really choose what I wanted to do at university, or rather, I was very undecided, and I slightly felt like I was just pushed into making that decision.",
+      "zh": "而且老实说，在那个时候，我真的需要为自己做那个决定，因为我并没有真正选择我想在大学做什么，或者更确切地说，我非常犹豫不决，我有点觉得我是被推着做那个决定的。",
+      "start": 342.02,
+      "end": 362.25
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I was going to do Japanese at university, but all of the university courses were ab inicio, which means starting from scratch, starting from zero, and I already spoke really good Japanese, so it seemed really stupid to study a language from scratch when I already spoke it, right?",
+      "zh": "我本来要在大学学习日语，但所有大学课程都是从零开始的，意思是白手起家，从零开始，我已经说得一口很好的日语了，所以学习一门从零开始的语言似乎真的很愚蠢，对吧？",
+      "start": 362.27,
+      "end": 380.48
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So people said, oh, you should just do Chinese.",
+      "zh": "所以人们说，哦，你应该学中文。",
+      "start": 381.28,
+      "end": 383.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You already speak Japanese.",
+      "zh": "你已经会说日语了。",
+      "start": 383.76,
+      "end": 385.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You’re good at languages, you should do Chinese.",
+      "zh": "你擅长语言，你应该学中文。",
+      "start": 385.8,
+      "end": 387.77
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I kind of just did what people told me.",
+      "zh": "所以我有点就做了人们告诉我的事。",
+      "start": 388.03,
+      "end": 390.11
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then later on I was like, no, I wanna make this decision for myself!",
+      "zh": "然后后来我觉得，不，我想为自己做这个决定！",
+      "start": 390.13,
+      "end": 394.78
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Which is why I dropped out and ended up doing linguistics.",
+      "zh": "这就是为什么我退学，最终学习了语言学。",
+      "start": 395.28,
+      "end": 399.34
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So anyway, I was left with these complicated feelings about Chinese.",
+      "zh": "所以不管怎样，我对中文留下了这些复杂的感情。",
+      "start": 399.36,
+      "end": 403.75
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I didn’t really study it or I studied it like a tiny bit after that.",
+      "zh": "我没有真正学习它，或者之后只学了一点点。",
+      "start": 404.19,
+      "end": 408.94
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But then, in 2023, I went to the Agen Workshop, which is a language teaching conference in the south of France.",
+      "zh": "但后来，在 2023 年，我去了 Agen 研讨会，这是在法国南部举行的语言教学会议。",
+      "start": 409.38,
+      "end": 419.23
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s a conference for people who teach languages using storytelling such as me, and at this conference they do language labs.",
+      "zh": "这是一个为像我这样用讲故事教语言的人举办的会议，在这个会议上他们有语言实验室。",
+      "start": 419.49,
+      "end": 427.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So every morning you go and observe classes from another teacher in a variety of languages.",
+      "zh": "所以每天早上你去观察另一位老师用各种语言授课。",
+      "start": 427.46,
+      "end": 433.95
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I went to a Chinese language lab where Diane Neubauer was teaching.",
+      "zh": "所以我去了一个中文语言实验室，Diane Neubauer 在那里教学。",
+      "start": 434.67,
+      "end": 440.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So Diane Neubauer is a fantastic American teacher of Chinese, and I observed her Chinese language lab.",
+      "zh": "Diane Neubauer 是一位出色的美国中文老师，我观察了她的中文语言实验室。",
+      "start": 440.94,
+      "end": 450.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And it was just a lovely experience because I got to learn Chinese in a good way, like taught really well, taught in a very warm, approachable, patient and fun way.",
+      "zh": "这是一次愉快的经历，因为我以一种好的方式学习中文，像教得真的很好，以非常温暖、平易近人、耐心和有趣的方式教学。",
+      "start": 451.35,
+      "end": 466.29
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And the whole course that Diane did was based around the Stone Forest and the Sani people because she had lived in Yunnan, China.",
+      "zh": "Diane 做的整个课程都是围绕石林和撒尼人，因为她曾住在中国云南。",
+      "start": 466.35,
+      "end": 476.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So it was a really different approach because obviously most information about China just focuses on the Han people who are the ethnic majority in the country, and we don’t really hear much about the ethnic minorities.",
+      "zh": "所以这是一种非常不同的方法，因为显然大多数关于中国的信息只关注汉族，他们是该国的民族多数，我们真的没有听到太多关于少数民族的信息。",
+      "start": 476.65,
+      "end": 491.07
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So it was a lovely different way to learn about Chinese culture.",
+      "zh": "所以这是一种愉快的不同方式来了解中国文化。",
+      "start": 491.57,
+      "end": 495.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was lovely to learn about Stone Forest, and it just really left me with this feeling of, oh, one day I would like to go to Yunnan.",
+      "zh": "了解石林很愉快，它真的让我有一种感觉，哦，有一天我想去云南。",
+      "start": 495.72,
+      "end": 505.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And guess what happened?",
+      "zh": "猜猜发生了什么？",
+      "start": 506.78,
+      "end": 507.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That day came!",
+      "zh": "那一天到来了！",
+      "start": 508.4,
+      "end": 509.62
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I’m getting a bit ahead of myself.",
+      "zh": "但我有点超前了。",
+      "start": 510.28,
+      "end": 512.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After I did that course, it revived my interest in Chinese.",
+      "zh": "上完那个课程后，它恢复了我对中文的兴趣。",
+      "start": 513.24,
+      "end": 517.93
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It made me interested in learning Chinese again.",
+      "zh": "它让我对再次学习中文感兴趣。",
+      "start": 518.09,
+      "end": 520.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I did an online course with Diane Neubauer.",
+      "zh": "我和 Diane Neubauer 上了一门在线课程。",
+      "start": 520.41,
+      "end": 524.13
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I started doing self-study through watching YouTube videos, listening to podcasts, reading, and then finally, last year I moved to China, so that certainly, um, made my Chinese study a bit more intense!",
+      "zh": "我开始通过看 YouTube 视频、听播客、阅读来自学，然后最后，去年我搬到了中国，所以那肯定，嗯，让我的中文学习变得更紧张了！",
+      "start": 524.15,
+      "end": 540.78
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But yeah, as I said, I knew I wanted to go to Yunnan at some point and then a month ago I was planning on going to Cambodia with my parents, and the best flight option was to fly to Kunming, which is in Yunnan, stay a day there, and then fly to Siem Reap in Cambodia.",
+      "zh": "但，是的，正如我所说，我知道我想在某个时候去云南，然后一个月前我计划和父母去柬埔寨，最好的航班选择是飞到云南的昆明，在那里住一天，然后飞到柬埔寨的暹粒。",
+      "start": 542.18,
+      "end": 562.81
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So it was perfect because I had a day in Kunming and I could go to the Stone Forest, which is about an hour-and-a-half by taxi from the city.",
+      "zh": "所以这很完美，因为我在昆明有一天，我可以去石林，从城市坐出租车大约一个半小时。",
+      "start": 563.03,
+      "end": 573.35
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So it was actually the ideal situation.",
+      "zh": "所以这实际上是理想的情况。",
+      "start": 573.67,
+      "end": 577.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Obviously I would love to visit Kunming again and spend more time there and visit more of Yunnan.",
+      "zh": "显然，我很想再次访问昆明，在那里花更多时间，参观更多云南的地方。",
+      "start": 577.46,
+      "end": 583.41
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is the area with the highest diversity of mushrooms in the world, and I find that very exciting as someone who loves food and mushrooms.",
+      "zh": "它是世界上蘑菇多样性最高的地区，作为一个热爱食物和蘑菇的人，我觉得这非常令人兴奋。",
+      "start": 583.83,
+      "end": 592.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Stone Forest was a lot busier than I expected.",
+      "zh": "石林比我预期的要繁忙得多。",
+      "start": 593.22,
+      "end": 597.87
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Tourism is very boisterous in China and it’s very developed.",
+      "zh": "中国的旅游业非常热闹，非常发达。",
+      "start": 598.35,
+      "end": 602.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, you know, I think I had this image that it would be like these nature sites in the UK where there might be like a car park and maybe some food stores and some toilets, but that’s it.",
+      "zh": "所以，你知道，我想我有这样一个印象，它会像英国的这些自然景点，那里可能有一个停车场，也许有一些食品店和一些厕所，但仅此而已。",
+      "start": 602.96,
+      "end": 615.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But no, it was like, oh, there’s a big tourist information center.",
+      "zh": "但不，它就像，哦，有一个大型游客信息中心。",
+      "start": 615.3,
+      "end": 619.95
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You get a bus in, then there’s a bunch of stalls and loads of food places.",
+      "zh": "你坐公交车进去，然后有一堆摊位和很多食物场所。",
+      "start": 620.01,
+      "end": 626.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then when you come back, there’s a whole like massive corridor of like restaurants and shops.",
+      "zh": "当你回来时，有一整条巨大的走廊，里面有餐馆和商店。",
+      "start": 626.66,
+      "end": 632.29
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then the bus drives you back to another place where there are like all of these shops and buildings and…",
+      "zh": "然后公交车把你带回另一个地方，那里有所有这些商店和建筑物，还有……",
+      "start": 632.69,
+      "end": 639.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I found it a bit over touristy.",
+      "zh": "我觉得它有点过度旅游化。",
+      "start": 639.6,
+      "end": 643.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was also surprisingly busy.",
+      "zh": "它也出奇地繁忙。",
+      "start": 643.86,
+      "end": 645.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I went on Lunar New Year’s Day, so the first day of the Year of the Horse, and I think I thought it would be less busy ’cause I guess I thought people would be spending time with their family, but I guess people, local people, were looking for something to do, so there were a lot of people there.",
+      "zh": "我在农历新年那天去的，也就是马年的第一天，我想我以为它会不那么繁忙，因为我猜我以为人们会和家人共度时光，但我猜人们，当地人，在寻找事情做，所以那里有很多人。",
+      "start": 645.96,
+      "end": 666.94
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Still, it was very beautiful.",
+      "zh": "尽管如此，它非常美丽。",
+      "start": 667.46,
+      "end": 669.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was interesting to see that all the local tour guides – there were a lot of local Sani tour guides and they all wear their traditional clothes as they guide people around.",
+      "zh": "看到所有当地导游很有趣——有很多当地撒尼导游，他们在带人们参观时都穿着传统服装。",
+      "start": 669.16,
+      "end": 682.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "While at the Stone Forest, I learned that the name actually comes from a Chinese governor.",
+      "zh": "在石林时，我了解到这个名字实际上来自一位中国省长。",
+      "start": 683.44,
+      "end": 691.09
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the 1930s, the Chinese provincial governor of Yunnan was travelling the province and he came to Stone Forest and thought it was beautiful.",
+      "zh": "在 20 世纪 30 年代，云南的中国省长在省内旅行，他来到石林，觉得它很美。",
+      "start": 691.41,
+      "end": 701.17
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So he named it and he asked them to carve the characters for Stone Forest into one of the rocks, which is kind of funny.",
+      "zh": "所以他给它命名，并要求他们把“石林”这两个字刻在其中一块岩石上，这有点有趣。",
+      "start": 701.65,
+      "end": 710.87
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s, it’s a very colonial, um, kind of way of doing things.",
+      "zh": "这是一种非常殖民主义的做事方式。",
+      "start": 710.89,
+      "end": 716.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But, uh, yeah, so originally I think it was a kind of sacred or important site for the Sani people, but it didn’t have this kind of named status, shall we say?",
+      "zh": "但，嗯，是的，所以最初我认为它对撒尼人来说是一个神圣或重要的地点，但它没有这种命名的地位，可以这么说？",
+      "start": 717.39,
+      "end": 729.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "While wandering the Stone Forest I also discovered the origin story.",
+      "zh": "在石林漫步时，我也发现了起源故事。",
+      "start": 730.37,
+      "end": 735.87
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the Sani people have a lovely myth about how this forest came to be, and that’s exactly the story we’re doing today.",
+      "zh": "撒尼人有一个关于这片森林如何形成的 lovely 神话，这正是我们今天要讲的故事。",
+      "start": 736.12,
+      "end": 745.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I do recommend you visit the Stone Forest if you happen to go to Yunnan.",
+      "zh": "如果你恰好去云南，我确实推荐你参观石林。",
+      "start": 745.33,
+      "end": 750.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think it’s a cool place if you like cool rock formations, and who doesn’t love a cool rock formation?",
+      "zh": "如果你喜欢酷炫的岩石构造，我觉得它是一个很酷的地方，谁不喜欢酷炫的岩石构造呢？",
+      "start": 750.28,
+      "end": 758.25
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s definitely worth visiting, but to try to avoid the peak season.",
+      "zh": "它绝对值得参观，但尽量避开旺季。",
+      "start": 758.95,
+      "end": 762.94
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Fortunately, one of the best things about Yunnan is it basically has good weather all year round.",
+      "zh": "幸运的是，云南最好的事情之一是它基本上全年天气都很好。",
+      "start": 763.72,
+      "end": 769.99
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Kunming is known as the City of Eternal Spring.",
+      "zh": "昆明被称为春城。",
+      "start": 770.39,
+      "end": 772.99
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It ranges from 20 to 25 degrees all year.",
+      "zh": "它全年气温在 20 到 25 度之间。",
+      "start": 773.28,
+      "end": 777.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So you can go at basically any time.",
+      "zh": "所以你基本上可以在任何时间去。",
+      "start": 777.86,
+      "end": 779.97
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So although the Stone Forest wasn’t this beautiful, magical moment that I had maybe hoped it would be, it did feel like a full circle moment to have the reason I got back into studying Chinese with Diane Neubauer.",
+      "zh": "所以尽管石林不是我可能希望的那种美丽、神奇的时刻，但拥有让我重新开始和 Diane Neubauer 学习中文的原因，确实感觉像一个圆满的时刻。",
+      "start": 780.69,
+      "end": 797.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "To have this experience it kind of brought it all together.",
+      "zh": "拥有这种体验，它某种程度上把一切联系在一起。",
+      "start": 797.83,
+      "end": 801.71
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Like, look at me!",
+      "zh": "就像，看看我！",
+      "start": 801.81,
+      "end": 803.41
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I live in China now!",
+      "zh": "我现在住在中国！",
+      "start": 803.43,
+      "end": 805.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ha!",
+      "zh": "哈！",
+      "start": 805.54,
+      "end": 805.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And as my friend said, who I studied with way back in Oxford in the day, me coming to China is a bit like me doing the year abroad that I would’ve done if I had stayed studying that degree.",
+      "zh": "正如我的朋友所说，我以前在牛津和他一起学习，我来中国有点像我做我如果继续学习那个学位会做的出国留学年。",
+      "start": 805.62,
+      "end": 819.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I don’t know, not to get too emotional about it, I really did have a lot of shame based around China, learning Chinese, dropping out of university.",
+      "zh": "我不知道，不要太情绪化，我真的有很多围绕中国、学习中文、从大学退学的羞耻感。",
+      "start": 820.28,
+      "end": 833.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was something I carried around for a long time.",
+      "zh": "这是我携带了很长时间的东西。",
+      "start": 833.26,
+      "end": 836.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So coming to China was a really difficult decision.",
+      "zh": "所以来中国是一个非常艰难的决定。",
+      "start": 836.72,
+      "end": 840.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Like it really took me a lot of courage to say, no, I am gonna do this even though I dropped out before, when, of course, actually that doesn’t matter.",
+      "zh": "就像我真的需要很大的勇气说，不，我要这样做，即使我以前退学了，当然，实际上那并不重要。",
+      "start": 840.77,
+      "end": 850.65
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You know, whether I studied Chinese at university before or didn’t, whether I had dropped out or finished, this decision is a completely separate thing that I’m enjoying very, very much!",
+      "zh": "你知道，无论我以前是否在大学学习中文，是否退学或完成，这个决定完全是另一回事，我非常非常享受！",
+      "start": 850.69,
+      "end": 863.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, yes.",
+      "zh": "所以，是的。",
+      "start": 864.37,
+      "end": 865.94
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, I’ll just explain some words in today’s story.",
+      "zh": "好，我先解释今天故事里的几个词。",
+      "start": 865.96,
+      "end": 870.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A herd is a group of animals: a herd of sheep, a herd of pigs, a herd of cows and so on.",
+      "zh": "herd 是一群动物：一群羊、一群猪、一群牛等等。",
+      "start": 871.08,
+      "end": 878.53
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you herd animals, you move them together in a group.",
+      "zh": "当你放牧动物时，你把它们成群地移动。",
+      "start": 879.03,
+      "end": 883.62
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, shepherds herd sheep.",
+      "zh": "比如，牧羊人放牧羊群。",
+      "start": 883.64,
+      "end": 886.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Shepherds use a special dog called a German shepherd to help herd the sheep.",
+      "zh": "牧羊人使用一种叫做德国牧羊犬的特殊狗来帮助放牧羊群。",
+      "start": 887.61,
+      "end": 893.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They herd the sheep and move them around different fields so they can eat all the different grass.",
+      "zh": "他们放牧羊群，把它们移动到不同的田野，这样它们就可以吃所有不同的草。",
+      "start": 893.83,
+      "end": 900.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A bucket is a round thing that you use to carry water.",
+      "zh": "bucket 是你用来装水的圆形东西。",
+      "start": 902.09,
+      "end": 906.91
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Buckets are about the size of rubbish bins.",
+      "zh": "桶大约和垃圾桶一样大。",
+      "start": 907.45,
+      "end": 910.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You fill the bucket up with water, or maybe sand, or milk or something like that, and then you pick up the handle of the bucket and carry it.",
+      "zh": "你把桶装满水，或者也许是沙子，或者牛奶之类的东西，然后你提起桶的把手，提着它。",
+      "start": 910.83,
+      "end": 920.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We also use buckets when we go to the beach to build a sandcastle.",
+      "zh": "我们去海滩建造沙堡时也使用桶。",
+      "start": 920.58,
+      "end": 924.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A spirit is like a ghost.",
+      "zh": "spirit 就像鬼魂。",
+      "start": 925.87,
+      "end": 928.13
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In some cultures, they believe that spirits live inside us.",
+      "zh": "在一些文化中，他们相信灵魂住在我们体内。",
+      "start": 928.67,
+      "end": 932.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "With magic, our spirits can leave our bodies and fly around.",
+      "zh": "通过魔法，我们的灵魂可以离开身体，飞来飞去。",
+      "start": 933.3,
+      "end": 938.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In some cultures people believe that when you die, your spirit leaves your body.",
+      "zh": "在一些文化中，人们相信当你死时，你的灵魂离开你的身体。",
+      "start": 938.41,
+      "end": 944.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And in some cultures spirits live in rocks, trees, rivers and so on.",
+      "zh": "在一些文化中，灵魂住在岩石、树木、河流等等里面。",
+      "start": 945.32,
+      "end": 951.97
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "An order is when you tell someone to do something.",
+      "zh": "order 是当你告诉某人做某事时。",
+      "start": 953.13,
+      "end": 957.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, your boss might order you to write a report.",
+      "zh": "比如，你的老板可能会命令你写一份报告。",
+      "start": 957.7,
+      "end": 962.29
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Orders can be written or spoken.",
+      "zh": "命令可以是书面的或口头的。",
+      "start": 963.25,
+      "end": 965.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A written order is usually quite formal.",
+      "zh": "书面命令通常相当正式。",
+      "start": 966.2,
+      "end": 969.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A whip, W-H-I-P, is a long object that you use to hit animals with from far away.",
+      "zh": "whip，W-H-I-P，是你用来从远处打动物的长物体。",
+      "start": 970.96,
+      "end": 979.27
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You swing a whip around in the air and then strike the thing you want to hit with it.",
+      "zh": "你在空中挥舞鞭子，然后击打你想击中的东西。",
+      "start": 979.84,
+      "end": 985.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Whips make a sound like WHAPISH!",
+      "zh": "鞭子发出像 WHAPISH 的声音！",
+      "start": 986.89,
+      "end": 988.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Indiana Jones uses a whip to swing across big gaps and to get objects from far away, but that’s not normally the way whips are used.",
+      "zh": "印第安纳·琼斯使用鞭子荡过大缝隙，从远处获取物体，但那不是鞭子的正常使用方式。",
+      "start": 992.14,
+      "end": 1002.81
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you’re holding a whip but not using it, it’s usually rolled up, but when you want to use the whip, you unfurl it – spread it out.",
+      "zh": "当你拿着鞭子但不使用它时，它通常是卷起来的，但当你想使用鞭子时，你展开它——把它铺开。",
+      "start": 1004.18,
+      "end": 1014.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You have to unfurl the whip so you can swing it in the air.",
+      "zh": "你必须展开鞭子，这样你才能在空中挥舞它。",
+      "start": 1015.38,
+      "end": 1020.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Dams are walls that are built on top of large rivers.",
+      "zh": "坝是建在大河之上的墙。",
+      "start": 1020.59,
+      "end": 1025.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Dams stop a river’s flow and collect the water, so that it can be used to provide water for an area.",
+      "zh": "坝阻止河流流动，蓄积水源，以便为一个地区供水。",
+      "start": 1026.13,
+      "end": 1033.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beavers build dams out of wood to make an area of water where they are protected from animals that want to eat them, and they can store their food there over winter.",
+      "zh": "海狸用木头筑坝，制造一片水域，在那里它们受到保护，免受想吃它们的动物的侵害，还可以在那里储存过冬的食物。",
+      "start": 1034.18,
+      "end": 1045.34
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A rooster is a male chicken.",
+      "zh": "rooster 是雄性鸡。",
+      "start": 1047.14,
+      "end": 1049.41
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Roosters are larger and more colourful than hens, female chickens.",
+      "zh": "公鸡比母鸡更大、更色彩鲜艳。",
+      "start": 1049.72,
+      "end": 1054.63
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Roosters also crow, call out loudly, in the morning.",
+      "zh": "公鸡也会在早上啼叫，大声呼叫。",
+      "start": 1055.42,
+      "end": 1059.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Cock-a-doodle-do!",
+      "zh": "喔喔喔！",
+      "start": 1063.28,
+      "end": 1065.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Freeze, and the past tense is froze, is what happens when something goes very cold.",
+      "zh": "freeze，过去式是 froze，是当某样东西变得非常冷时发生的事情。",
+      "start": 1067.05,
+      "end": 1074.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When water gets very cold, it freezes.",
+      "zh": "当水变得非常冷时，它会结冰。",
+      "start": 1075.2,
+      "end": 1077.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If a river or a lake freezes, you can walk on it.",
+      "zh": "如果河流或湖泊结冰，你可以在上面行走。",
+      "start": 1078.48,
+      "end": 1081.75
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If the weather is very cold outside, you can say, ‘It’s freezing!’",
+      "zh": "如果外面天气非常冷，你可以说：“太冷了！”",
+      "start": 1082.61,
+      "end": 1088.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you are moving and then you suddenly stop moving, you freeze.",
+      "zh": "如果你正在移动，然后突然停止移动，你就僵住了。",
+      "start": 1088.18,
+      "end": 1093.59
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, when the police want to catch someone, they say, ‘Freeze!",
+      "zh": "比如，当警察想抓某人时，他们说：“不许动！",
+      "start": 1093.9,
+      "end": 1098.81
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s the police!’",
+      "zh": "是警察！”",
+      "start": 1099.19,
+      "end": 1099.97
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "好，那就听下去，好好享受吧！",
+      "start": 1101.45,
+      "end": 1105.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Once, a long time ago, the Sani people were very poor.",
+      "zh": "曾经，很久以前，撒尼人非常贫穷。",
+      "start": 1114.59,
+      "end": 1120.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When it rained, they caught the rain in buckets and drank the water.",
+      "zh": "下雨时，他们用水桶接雨水，喝水。",
+      "start": 1120.95,
+      "end": 1126.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But when it didn’t rain, their buckets went empty, and the people went thirsty.",
+      "zh": "但不下雨时，他们的水桶空了，人们口渴。",
+      "start": 1126.84,
+      "end": 1132.31
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sometimes, they were so thirsty that they could not move.",
+      "zh": "有时，他们口渴得无法移动。",
+      "start": 1133.29,
+      "end": 1138.25
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Among the Sani was a hero, a man named Jinfenroga.",
+      "zh": "撒尼人中有一位英雄，一个名叫金芬若嘎的人。",
+      "start": 1139.65,
+      "end": 1144.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Jinfenroga was not only strong, but also clever.",
+      "zh": "金芬若嘎不仅强壮，而且聪明。",
+      "start": 1146.44,
+      "end": 1150.35
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He had never lost a fight, and he had never lost an argument, either.",
+      "zh": "他从未输过一场战斗，也从未输过一场争论。",
+      "start": 1151.15,
+      "end": 1155.93
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One day, after a long period of hot, dry weather, Jinfenroga looked at the empty buckets and said, ‘My people!",
+      "zh": "一天，在一段漫长的炎热干燥天气之后，金芬若嘎看着空桶说：“我的人民！",
+      "start": 1157.12,
+      "end": 1166.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We cannot go on waiting for the rain like this.",
+      "zh": "我们不能再这样等待雨水了。",
+      "start": 1167.23,
+      "end": 1170.33
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If the water will not come to us, then I will bring it to us.’",
+      "zh": "如果水不来找我们，那么我将把水带给我们。”",
+      "start": 1171.27,
+      "end": 1176.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So Jinfenroga waited for night, and then set off.",
+      "zh": "于是金芬若嘎等到夜晚，然后出发了。",
+      "start": 1177.9,
+      "end": 1182.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "First, he went to the caves, where strange spirits lived.",
+      "zh": "首先，他去了洞穴，那里住着奇怪的灵魂。",
+      "start": 1183.05,
+      "end": 1187.49
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He went quietly inside, because the spirits were sleeping, and stole two valuable objects: the Mountain Moving Order and the Mountain Herding Whip.",
+      "zh": "他悄悄地进去，因为灵魂在睡觉，偷了两件宝贵的东西：移山令牌和赶山鞭。",
+      "start": 1188.23,
+      "end": 1201.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The spirits used these to hide from the Sani.",
+      "zh": "灵魂用这些来躲避撒尼人。",
+      "start": 1201.48,
+      "end": 1204.9
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the Sani came near, the spirits would move the mountains so that the Sani could not see them, and when the Sani left, the spirits would return the mountains to their usual places.",
+      "zh": "当撒尼人靠近时，灵魂会移动山脉，这样撒尼人就看不到它们，当撒尼人离开时，灵魂会把山脉送回它们通常的位置。",
+      "start": 1205.42,
+      "end": 1217.82
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But Jinfenroga did not plan on using the magic objects for that.",
+      "zh": "但金芬若嘎不打算把魔法物品用于那个目的。",
+      "start": 1218.48,
+      "end": 1223.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Instead, he walked to a place with many long, tall mountains.",
+      "zh": "相反，他走到一个有许多长而高山脉的地方。",
+      "start": 1224.53,
+      "end": 1230.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He held up the Mountain Moving Order and began to read it.",
+      "zh": "他举起移山令牌，开始读它。",
+      "start": 1231.24,
+      "end": 1237.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Jinfenroga was one of the few in the Sani who knew how to read, and he knew how powerful reading could be.",
+      "zh": "金芬若嘎是撒尼人中少数知道如何阅读的人之一，他知道阅读有多强大。",
+      "start": 1238.25,
+      "end": 1247.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Tick-a-tack tack, arrack, arrack!",
+      "zh": "“Tick-a-tack tack, arrack, arrack!",
+      "start": 1248.16,
+      "end": 1250.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Montini dontini stilli willi!",
+      "zh": "Montini dontini stilli willi!",
+      "start": 1249.23,
+      "end": 1251.23
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hillzo willzo moovoo yoovoo!",
+      "zh": "Hillzo willzo moovoo yoovoo!",
+      "start": 1250.29,
+      "end": 1252.29
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Wackily, wackily, wack!’",
+      "zh": "Wackily, wackily, wack!”",
+      "start": 1251.36,
+      "end": 1252.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As he read the magic words, the mountains began to move.",
+      "zh": "当他读魔法咒语时，山脉开始移动。",
+      "start": 1252.43,
+      "end": 1272.52
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "At first, they only shook slightly, like a child waking from a deep sleep.",
+      "zh": "起初，它们只是轻微摇晃，像一个从沉睡中醒来的孩子。",
+      "start": 1273.44,
+      "end": 1278.69
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But slowly, they began to jump and run, as if they had grown feet and were in a hurry to get somewhere.",
+      "zh": "但慢慢地，它们开始跳跃奔跑，仿佛它们长了脚，急着去某个地方。",
+      "start": 1279.29,
+      "end": 1286.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But before the mountains could run away, Jinfenroga unfurled the Mountain Herding Whip and swung it with all his strength.",
+      "zh": "但在山脉逃跑之前，金芬若嘎展开了赶山鞭，用尽全力挥舞它。",
+      "start": 1287.64,
+      "end": 1297.35
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "WHASH!",
+      "zh": "WHASH！",
+      "start": 1298.86,
+      "end": 1300.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The whip struck the ground and all the mountains screamed in fear.",
+      "zh": "鞭子击中地面，所有山脉都恐惧地尖叫。",
+      "start": 1300.37,
+      "end": 1306.16
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or they would have, if mountains could talk.",
+      "zh": "或者如果山脉能说话，它们会的。",
+      "start": 1307.24,
+      "end": 1309.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They all moved into one group, some so scared they were shaking, and waited to hear what Jinfenroga had to say.",
+      "zh": "它们都移动成一个群体，有些害怕得发抖，等待听金芬若嘎要说什么。",
+      "start": 1310.5,
+      "end": 1319.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Mountains, my people have been thirsty for too long!",
+      "zh": "“山脉，我的人民口渴太久了！",
+      "start": 1320.64,
+      "end": 1325.07
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am going to build a dam, and you are going to help me.",
+      "zh": "我要筑坝，你们要帮助我。",
+      "start": 1326.15,
+      "end": 1330.36
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You will come with me to the river and lie down, so that I can dam the water and my people will always have something to drink.",
+      "zh": "你们将和我一起去河边躺下，这样我就可以拦住水，我的人民将永远有东西喝。",
+      "start": 1330.93,
+      "end": 1340.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Understood?’",
+      "zh": "明白吗？”",
+      "start": 1341.36,
+      "end": 1341.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If the mountains had heads, they would have been nodding them furiously.",
+      "zh": "如果山脉有头，它们会疯狂地点头。",
+      "start": 1341.9,
+      "end": 1347.25
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So Jinfenroga set off with the mountains.",
+      "zh": "于是金芬若嘎带着山脉出发了。",
+      "start": 1348.1,
+      "end": 1352.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They walked through the hills, up and down, straight and around.",
+      "zh": "它们穿过丘陵，上上下下，直行绕行。",
+      "start": 1352.1,
+      "end": 1357.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When a mountain was too slow.",
+      "zh": "当一座山太慢时。",
+      "start": 1357.62,
+      "end": 1359.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Jinfenroga opened the Mountain Moving Order and said some magic words (‘Hurry uppus!’)",
+      "zh": "金芬若嘎打开移山令牌，说了一些魔法咒语（“Hurry uppus!”）",
+      "start": 1360.85,
+      "end": 1366.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": ", and when a mountain moved away from the group, he unfurled the Mountain Herding Whip and swung at them.",
+      "zh": "，当一座山离开群体时，他展开赶山鞭，向它们挥舞。",
+      "start": 1367.82,
+      "end": 1374.65
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Soon, all the mountains were moving quickly and orderly.",
+      "zh": "很快，所有山脉都快速有序地移动。",
+      "start": 1375.63,
+      "end": 1380.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "None of the spirits seemed to be following them, either.",
+      "zh": "似乎也没有灵魂在跟随它们。",
+      "start": 1381.2,
+      "end": 1384.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But as they passed through a certain field, the sun was starting to rise.",
+      "zh": "但当它们穿过某个田野时，太阳开始升起。",
+      "start": 1385.57,
+      "end": 1390.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In this field lived a magic rooster.",
+      "zh": "在这片田野里住着一只魔法公鸡。",
+      "start": 1391.82,
+      "end": 1394.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Every morning, the rooster crowed to wake up the spirits.",
+      "zh": "每天早上，公鸡啼叫唤醒灵魂。",
+      "start": 1395.54,
+      "end": 1399.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This morning was no different.",
+      "zh": "今天早上也不例外。",
+      "start": 1400.67,
+      "end": 1403.13
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The magic rooster held his head high and crowed loudly.",
+      "zh": "魔法公鸡高高抬起头，大声啼叫。",
+      "start": 1403.15,
+      "end": 1408.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mountains, hearing this, were so surprised that they froze in place.",
+      "zh": "山脉听到这个，如此惊讶，以至于它们僵在原地。",
+      "start": 1411.05,
+      "end": 1416.52
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Jinfenroga tried reading from the Mountain Moving Order (‘Lazy, lazy, lackadaisy!’)",
+      "zh": "金芬若嘎试图从移山令牌中阅读（“Lazy, lazy, lackadaisy!”）",
+      "start": 1418.28,
+      "end": 1422.53
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": ", and he unfurled and swung the Mountain Herding Whip a dozen times, but it was no use.",
+      "zh": "，他展开并挥舞了赶山鞭十几次，但没有用。",
+      "start": 1423.59,
+      "end": 1431.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mountains were well and truly frozen.",
+      "zh": "山脉真的完全僵住了。",
+      "start": 1431.76,
+      "end": 1435.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And that is why today, in a certain area of Yunnan province, you will not find a dam, but a stone forest.",
+      "zh": "这就是为什么今天，在云南省的某个地区，你不会找到水坝，而是一片石林。",
+      "start": 1436.41,
+      "end": 1445.09
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the morning, you will hear the crow of a rooster, loud and impossible to miss, and if you listen closely, you might even hear Jinfenroga shouting at the stones and swinging his whip.",
+      "zh": "早上，你会听到公鸡的啼叫，响亮而无法错过，如果你仔细听，你甚至可能听到金芬若嘎对着石头大喊，挥舞他的鞭子。",
+      "start": 1445.87,
+      "end": 1461.85
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, I hope you enjoyed today’s story.",
+      "zh": "嗯，我希望你喜欢今天的故事。",
+      "start": 1467.26,
+      "end": 1470.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You know me, I love a good origin story.",
+      "zh": "你了解我，我喜欢一个好的起源故事。",
+      "start": 1470.1,
+      "end": 1474.61
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I love a myth that tells us why something is the way it is, why something exists.",
+      "zh": "我喜欢一个神话，告诉我们为什么某样东西是这样的，为什么某样东西存在。",
+      "start": 1474.63,
+      "end": 1481.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So when I saw this story, I was like, yes, give me that!",
+      "zh": "所以当我看到这个故事时，我就想，是的，给我那个！",
+      "start": 1481.44,
+      "end": 1485.78
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m going to put that on the podcast.",
+      "zh": "我要把它放在播客上。",
+      "start": 1485.88,
+      "end": 1487.57
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ah!",
+      "zh": "啊！",
+      "start": 1488.35,
+      "end": 1489.13
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And in other news, I am back.",
+      "zh": "其他消息，我回来了。",
+      "start": 1489.13,
+      "end": 1492.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The last few episodes I recorded batched.",
+      "zh": "我录制的最后几集是批量录制的。",
+      "start": 1492.28,
+      "end": 1495.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I recorded them back to back.",
+      "zh": "我连续录制了它们。",
+      "start": 1495.86,
+      "end": 1497.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So like I recorded them a really long time ago because I was on holiday, but I’m back from holiday now.",
+      "zh": "所以就像我很久以前录制了它们，因为我在度假，但我现在度假回来了。",
+      "start": 1497.68,
+      "end": 1503.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I went to Cambodia with my parents.",
+      "zh": "我和父母去了柬埔寨。",
+      "start": 1503.41,
+      "end": 1506.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was really great.",
+      "zh": "那真的很棒。",
+      "start": 1506.72,
+      "end": 1507.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve started at work again.",
+      "zh": "我又开始工作了。",
+      "start": 1508.3,
+      "end": 1510.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s semester two.",
+      "zh": "这是第二学期。",
+      "start": 1510.58,
+      "end": 1512.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve been doing lots of exercise.",
+      "zh": "我一直在做很多运动。",
+      "start": 1512.27,
+      "end": 1513.49
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Everything’s going very well, but you’ll hear lots more about that next week when I do a conversational episode!",
+      "zh": "一切进展顺利，但下周我做对话集时，你会听到更多关于那方面的内容！",
+      "start": 1516.05,
+      "end": 1522.01
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Blah, blah, blah, blah, blah, blah, blah, blah, blah, blah, blah, blah, blah.",
+      "zh": "blah blah blah blah blah blah blah blah blah blah blah blah。",
+      "start": 1522.19,
+      "end": 1525.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I know that’s what you all love to hear.",
+      "zh": "我知道那是你们都喜欢听的。",
+      "start": 1526.14,
+      "end": 1528.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You love to hear me just talk and talk and talk.",
+      "zh": "你们喜欢听我一直说说说。",
+      "start": 1528.1,
+      "end": 1531.41
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Anyway, thank you for listening to today’s episode.",
+      "zh": "不管怎样，感谢收听今天的这一集。",
+      "start": 1533.51,
+      "end": 1536.45
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Have a wonderful day and see you soon!",
+      "zh": "祝你有美好的一天，很快见！",
+      "start": 1537.01,
+      "end": 1542.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 1542.26,
+      "end": 1542.46
+    }
+  ],
+  "duration": 1542,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/25/ed2dbfe1-fd8e-4738-b28b-8803907fa4f2.mp3"
+}

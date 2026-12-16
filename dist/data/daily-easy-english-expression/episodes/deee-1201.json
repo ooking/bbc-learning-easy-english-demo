@@ -1,0 +1,608 @@
+{
+  "id": "deee-1201",
+  "pid": "1201",
+  "title": "1201 — Cat Got Your Tongue?",
+  "date": "2026-12-14",
+  "status": "ready",
+  "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1201.mp3?dest-id=197908",
+  "pageUrl": "https://dailyeasyenglish.libsyn.com/1201-cat-got-your-tongue-daily-easy-english-expression",
+  "vocab": [
+    {
+      "term": "cat got your tongue?",
+      "definition": "said when someone suddenly becomes quiet and does not answer",
+      "zh": "怎么不说话了？（猫叼走你的舌头了？）"
+    },
+    {
+      "term": "go blank",
+      "definition": "to suddenly be unable to think of anything",
+      "zh": "（脑子）一片空白"
+    },
+    {
+      "term": "trick question",
+      "definition": "a question designed to catch you out or with a hidden difficulty",
+      "zh": "陷阱问题；刁钻的问题"
+    },
+    {
+      "term": "playfully",
+      "definition": "in a fun, joking way, not seriously",
+      "zh": "开玩笑地；打趣地"
+    },
+    {
+      "term": "pounce",
+      "definition": "to jump suddenly onto something to catch it",
+      "zh": "猛扑；扑向"
+    },
+    {
+      "term": "tease",
+      "definition": "to joke about someone in a friendly or slightly unkind way",
+      "zh": "逗弄；取笑"
+    },
+    {
+      "term": "genuinely",
+      "definition": "really; truly",
+      "zh": "真正地；确实"
+    },
+    {
+      "term": "pause",
+      "definition": "a short silence before speaking again",
+      "zh": "停顿"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Coach Shane",
+      "en": "Hello, everybody, my name is Coach Shane and welcome to Easy English Expressions.",
+      "zh": "大家好，我是 Coach Shane，欢迎来到 Easy English Expressions。",
+      "start": 4.24,
+      "end": 10.82
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Come on, let's master English.",
+      "zh": "来吧，让我们一起精通英语。",
+      "start": 11.34,
+      "end": 13.72
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Hey, everybody.",
+      "zh": "嘿，大家好。",
+      "start": 15.56,
+      "end": 16.58
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Coach Shane here with e-cubed, episode 1201.",
+      "zh": "我是 Coach Shane，这是 e-cubed 第 1201 集。",
+      "start": 17.04,
+      "end": 20.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You know that feeling when someone asks you a question and your mind suddenly goes blank?",
+      "zh": "你知道那种感觉吗？有人问你一个问题，你的脑子突然一片空白。",
+      "start": 21.16,
+      "end": 27.26
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Today's expression is, cat got your tongue?",
+      "zh": "今天的表达是：cat got your tongue?（怎么不说话了？）",
+      "start": 28.16,
+      "end": 31.62
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Why would a cat have anything to do with talking?",
+      "zh": "猫和说话有什么关系呢？",
+      "start": 31.88,
+      "end": 35.0
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You can follow the complete transcript in our Let's Master English community at skool.com/lme, all lowercase.",
+      "zh": "你可以在我们的 Let's Master English 社区看完整逐字稿，网址是 skool.com/lme，全部小写。",
+      "start": 35.96,
+      "end": 46.84
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Listen first, I'll explain the joke afterward.",
+      "zh": "先听对话，之后我再解释这个笑话。",
+      "start": 47.02,
+      "end": 50.18
+    },
+    {
+      "speaker": "Woman",
+      "en": "Hey, can I ask you something?",
+      "zh": "嘿，我能问你件事吗？",
+      "start": 51.12,
+      "end": 53.68
+    },
+    {
+      "speaker": "Man",
+      "en": "Sure, anything.",
+      "zh": "当然，什么都可以。",
+      "start": 54.16,
+      "end": 55.34
+    },
+    {
+      "speaker": "Woman",
+      "en": "Do you think I'm a good cook?",
+      "zh": "你觉得我做饭好吃吗？",
+      "start": 56.0,
+      "end": 57.38
+    },
+    {
+      "speaker": "Man",
+      "en": "Well, I mean, your cooking is, um...",
+      "zh": "嗯，我是说，你做的菜嘛，呃……",
+      "start": 59.22,
+      "end": 64.5
+    },
+    {
+      "speaker": "Woman",
+      "en": "What's the matter? Cat got your tongue?",
+      "zh": "怎么了？猫叼走你的舌头了？",
+      "start": 64.52,
+      "end": 67.04
+    },
+    {
+      "speaker": "Man",
+      "en": "Can I ask you something?",
+      "zh": "我能问你件事吗？",
+      "start": 67.48,
+      "end": 68.84
+    },
+    {
+      "speaker": "Woman",
+      "en": "What?",
+      "zh": "什么？",
+      "start": 69.24,
+      "end": 69.64
+    },
+    {
+      "speaker": "Man",
+      "en": "Is this a trick question?",
+      "zh": "这是个陷阱问题吗？",
+      "start": 70.18,
+      "end": 71.64
+    },
+    {
+      "speaker": "Woman",
+      "en": "Only if you answer it wrong.",
+      "zh": "只有你答错的时候才是。",
+      "start": 72.18,
+      "end": 74.0
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Poor guy.",
+      "zh": "可怜的家伙。",
+      "start": 79.06,
+      "end": 80.02
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "He's in trouble.",
+      "zh": "他有麻烦了。",
+      "start": 80.58,
+      "end": 81.48
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Today's expression is, cat got your tongue.",
+      "zh": "今天的表达是 cat got your tongue。",
+      "start": 82.34,
+      "end": 85.42
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "We might say this when someone suddenly becomes quiet and doesn't answer, especially if we expected them to speak.",
+      "zh": "当有人突然安静下来、不回答时，我们可能会这样说，尤其是我们本以为他会开口的时候。",
+      "start": 85.42,
+      "end": 93.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In other words, why aren't you saying anything?",
+      "zh": "换句话说：你怎么不说话？",
+      "start": 94.7,
+      "end": 97.28
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It's often said playfully, but it can sound a little sharp depending on the situation.",
+      "zh": "这句话通常是开玩笑说的，但根据场合不同，也可能听起来有点尖锐。",
+      "start": 97.92,
+      "end": 102.96
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But why a cat?",
+      "zh": "但为什么是猫呢？",
+      "start": 103.6,
+      "end": 105.08
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Why would a cat have your tongue?",
+      "zh": "猫为什么会叼走你的舌头？",
+      "start": 105.7,
+      "end": 107.36
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Think about cats.",
+      "zh": "想想猫。",
+      "start": 107.96,
+      "end": 108.98
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "They love chasing things that move.",
+      "zh": "它们喜欢追逐会动的东西。",
+      "start": 109.3,
+      "end": 111.66
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "A mouse runs past, pounce.",
+      "zh": "一只老鼠跑过——扑！",
+      "start": 112.12,
+      "end": 113.9
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "A piece of string moves, pounce.",
+      "zh": "一根绳子动了——扑！",
+      "start": 113.9,
+      "end": 116.62
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now think about your tongue.",
+      "zh": "现在想想你的舌头。",
+      "start": 117.32,
+      "end": 118.66
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "When you speak, your tongue moves very quickly.",
+      "zh": "你说话时，舌头动得非常快。",
+      "start": 119.04,
+      "end": 122.16
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Imagine a cat notices that moving tongue and, pounce, catches it.",
+      "zh": "想象一只猫注意到了那条动的舌头，猛扑过去，把它抓住了。",
+      "start": 122.64,
+      "end": 127.46
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now you can't talk, the cat has your tongue.",
+      "zh": "现在你没法说话了，猫叼着你的舌头。",
+      "start": 127.62,
+      "end": 130.6
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Guys, that's a funny picture to help us remember the expression.",
+      "zh": "各位，这是一个有趣的画面，能帮我们记住这个表达。",
+      "start": 131.2,
+      "end": 135.04
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "It is not a proven history of the saying.",
+      "zh": "这并不是这个说法已被证实的历史来源。",
+      "start": 135.42,
+      "end": 138.1
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Nobody knows for certain exactly why the original expression mentions a cat.",
+      "zh": "没有人确切知道这个表达最初为什么会提到猫。",
+      "start": 138.1,
+      "end": 143.8
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now, the woman asks, do you think I'm a good cook?",
+      "zh": "对话里，女人问：你觉得我做饭好吃吗？",
+      "start": 144.78,
+      "end": 147.9
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And the man suddenly has no answer.",
+      "zh": "男人突然答不上来。",
+      "start": 148.46,
+      "end": 150.64
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Maybe he's worried he'll hurt her feelings.",
+      "zh": "也许他担心会伤害她的感情。",
+      "start": 151.16,
+      "end": 153.34
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Maybe he thinks there's no safe answer.",
+      "zh": "也许他觉得怎么回答都不安全。",
+      "start": 153.94,
+      "end": 156.06
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "We don't actually know what he thinks about the food.",
+      "zh": "我们其实不知道他对这些菜到底怎么想。",
+      "start": 156.66,
+      "end": 159.38
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "He asks, is this a trick question?",
+      "zh": "他问：这是个陷阱问题吗？",
+      "start": 159.92,
+      "end": 162.52
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "A trick question is designed to catch you out or has a hidden difficulty.",
+      "zh": "陷阱问题就是故意让你中招、或暗藏难点的问题。",
+      "start": 162.52,
+      "end": 167.82
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And she says, only if you answer it wrong. She's teasing him.",
+      "zh": "她说：只有你答错的时候才是。她在逗他。",
+      "start": 168.66,
+      "end": 173.44
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "There is an answer she wants to hear and he better be careful.",
+      "zh": "有一个她想听到的答案，他最好小心点。",
+      "start": 173.76,
+      "end": 177.56
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "If someone is genuinely anxious, embarrassed, or struggling with English, cat got your tongue may sound rude or impatient.",
+      "zh": "如果一个人真的很焦虑、很尴尬，或者英语说得很吃力，说 cat got your tongue 可能会显得粗鲁或不耐烦。",
+      "start": 179.48,
+      "end": 188.12
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "With a close friend, it can be a joke.",
+      "zh": "对亲近的朋友说，它可以是个玩笑。",
+      "start": 188.5,
+      "end": 190.88
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Choose your moment.",
+      "zh": "要选对时机。",
+      "start": 190.88,
+      "end": 193.04
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Try this sentence.",
+      "zh": "试试这个句子。",
+      "start": 193.84,
+      "end": 194.56
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I was so surprised, I didn't know what to say.",
+      "zh": "我太惊讶了，不知道该说什么。",
+      "start": 195.16,
+      "end": 198.14
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Remember the expression, but use it kindly.",
+      "zh": "记住这个表达，但要用得友善。",
+      "start": 198.8,
+      "end": 201.52
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Okay, here's the conversation again.",
+      "zh": "好，我们再听一遍对话。",
+      "start": 202.2,
+      "end": 204.44
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Listen for that long, uncomfortable pause before she asks her question.",
+      "zh": "注意听她问出那句话之前那段漫长又尴尬的停顿。",
+      "start": 204.84,
+      "end": 209.22
+    },
+    {
+      "speaker": "Woman",
+      "en": "Hey, can I ask you something?",
+      "zh": "嘿，我能问你件事吗？",
+      "start": 210.54,
+      "end": 212.68
+    },
+    {
+      "speaker": "Man",
+      "en": "Sure, anything.",
+      "zh": "当然，什么都可以。",
+      "start": 213.08,
+      "end": 214.48
+    },
+    {
+      "speaker": "Woman",
+      "en": "Do you think I'm a good cook?",
+      "zh": "你觉得我做饭好吃吗？",
+      "start": 214.94,
+      "end": 216.7
+    },
+    {
+      "speaker": "Man",
+      "en": "Uh... well... I mean, your cooking is... um...",
+      "zh": "呃……嗯……我是说，你做的菜嘛……呃……",
+      "start": 218.62,
+      "end": 223.56
+    },
+    {
+      "speaker": "Woman",
+      "en": "What's the matter?",
+      "zh": "怎么了？",
+      "start": 223.56,
+      "end": 224.5
+    },
+    {
+      "speaker": "Woman",
+      "en": "Cat got your tongue?",
+      "zh": "猫叼走你的舌头了？",
+      "start": 224.9,
+      "end": 226.06
+    },
+    {
+      "speaker": "Man",
+      "en": "Can I ask you something?",
+      "zh": "我能问你件事吗？",
+      "start": 226.56,
+      "end": 227.96
+    },
+    {
+      "speaker": "Woman",
+      "en": "What?",
+      "zh": "什么？",
+      "start": 228.26,
+      "end": 228.72
+    },
+    {
+      "speaker": "Man",
+      "en": "Is this a trick question?",
+      "zh": "这是个陷阱问题吗？",
+      "start": 229.26,
+      "end": 230.7
+    },
+    {
+      "speaker": "Woman",
+      "en": "Only if you answer it wrong.",
+      "zh": "只有你答错的时候才是。",
+      "start": 231.26,
+      "end": 233.0
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Guys, let me ask you something.",
+      "zh": "各位，让我问你们一件事。",
+      "start": 236.29,
+      "end": 238.01
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Have you ever been speaking English and suddenly someone asks you a question?",
+      "zh": "你有没有过正在说英语，突然有人问你一个问题？",
+      "start": 238.43,
+      "end": 243.11
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You know what you want to say.",
+      "zh": "你知道自己想说什么。",
+      "start": 243.93,
+      "end": 245.63
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You know the words, but nothing comes out!",
+      "zh": "你也知道那些词，但就是说不出来！",
+      "start": 245.91,
+      "end": 249.15
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Your brain just stops.",
+      "zh": "你的大脑就这么停住了。",
+      "start": 249.15,
+      "end": 251.95
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's the kind of situation where someone might say, cat got your tongue?",
+      "zh": "在这种情况下，有人可能会说：cat got your tongue?",
+      "start": 252.83,
+      "end": 257.39
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Not necessarily to an English learner.",
+      "zh": "不一定是对英语学习者说。",
+      "start": 258.11,
+      "end": 259.97
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And remember, it can sound teasing.",
+      "zh": "记住，这句话听起来可能带点取笑意味。",
+      "start": 260.21,
+      "end": 262.39
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's one reason we practice speaking in our Let's Master English community.",
+      "zh": "这也是我们在 Let's Master English 社区练习口语的原因之一。",
+      "start": 262.87,
+      "end": 267.15
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In PIRF, we work on pronunciation, intonation, rhythm and flow, with chances to practice alongside other adults from around the world.",
+      "zh": "在 PIRF 里，我们练习发音、语调、节奏和流畅度，还有机会和世界各地的成年学习者一起练习。",
+      "start": 267.75,
+      "end": 276.75
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You don't have to speak perfectly.",
+      "zh": "你不需要说得完美。",
+      "start": 276.75,
+      "end": 278.99
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You need to start using your English.",
+      "zh": "你需要开始使用你的英语。",
+      "start": 279.59,
+      "end": 281.65
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Come join us at skool.com/lme.",
+      "zh": "来 skool.com/lme 加入我们吧。",
+      "start": 282.23,
+      "end": 287.71
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "All lowercase.",
+      "zh": "全部小写。",
+      "start": 287.79,
+      "end": 288.71
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Together, let's master English.",
+      "zh": "让我们一起精通英语。",
+      "start": 289.65,
+      "end": 291.57
+    }
+  ],
+  "duration": 297.01,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/16/5e16f0f6-207f-4fc2-8337-92d338cbbfc7.mp3"
+}

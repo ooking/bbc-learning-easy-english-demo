@@ -1,0 +1,2493 @@
+{
+  "id": "esie-hansel",
+  "pid": "e09fa79a-e506-11f0-81a9-db883cc9b12d",
+  "title": "Hansel and Gretel",
+  "date": "2025-12-31",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS1044804787.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/hansel/",
+  "vocab": [
+    {
+      "term": "gingerbread",
+      "definition": "a sweet biscuit made with ginger, often shaped like a house or person",
+      "zh": "姜饼"
+    },
+    {
+      "term": "witch",
+      "definition": "a woman with magic powers, often evil in stories",
+      "zh": "女巫"
+    },
+    {
+      "term": "breadcrumb",
+      "definition": "a small piece of bread",
+      "zh": "面包屑"
+    },
+    {
+      "term": "oven",
+      "definition": "the hot part of a cooker used for baking",
+      "zh": "烤箱"
+    },
+    {
+      "term": "cage",
+      "definition": "a box with bars used to keep animals or people inside",
+      "zh": "笼子"
+    },
+    {
+      "term": "forest",
+      "definition": "a large area full of trees",
+      "zh": "森林"
+    },
+    {
+      "term": "stepmother",
+      "definition": "the wife of your father who is not your mother",
+      "zh": "继母"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Two children are left in the forest by their parents, and end up finding a witch’s house made of sweets.",
+      "zh": "两个孩子被父母留在森林里，最终找到一座由糖果制成的女巫房子。",
+      "start": 60.35,
+      "end": 68.92
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You know the story.",
+      "zh": "你知道这个故事。",
+      "start": 69.84,
+      "end": 70.83
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But what if the witch was Chinese?",
+      "zh": "但如果女巫是中国人呢？",
+      "start": 71.85,
+      "end": 74.15
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That would change everything.",
+      "zh": "那将改变一切。",
+      "start": 74.42,
+      "end": 77.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Keep listening to learn English!",
+      "zh": "继续收听学习英语！",
+      "start": 78.19,
+      "end": 81.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hello my Lovely Learners, and welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "你好，我可爱的学习者们，欢迎收听 Easy Stories in English，这个播客会让你的英语从“还行”变成“不错”，再从“不错”变成“很棒”。",
+      "start": 98.6,
+      "end": 110.03
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 110.97,
+      "end": 115.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s pre-intermediate story is called Hansel and Gretel.",
+      "zh": "今天的准中级故事叫《Hansel 和 Gretel》。",
+      "start": 115.76,
+      "end": 122.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As always, the transcript and PDF are available at EasyStoriesInEnglish.com, and you can find the link in the description.",
+      "zh": "一如既往，文字稿和 PDF 可以在 EasyStoriesInEnglish.com 找到，你可以在简介中找到链接。",
+      "start": 122.41,
+      "end": 133.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So Hansel and Gretel is a really classic fairytale, at least in Europe.",
+      "zh": "Hansel 和 Gretel 是一个非常经典的童话，至少在欧洲是这样。",
+      "start": 134.3,
+      "end": 142.25
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is one of the first stories that your parents tell you when you are a child.",
+      "zh": "它是你小时候父母告诉你的第一个故事之一。",
+      "start": 143.24,
+      "end": 148.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It doesn’t seem to be so popular over here.",
+      "zh": "它在这边似乎不那么受欢迎。",
+      "start": 149.29,
+      "end": 152.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So this version of the story is actually based on some homework I made for my students here in China.",
+      "zh": "所以这个版本的故事实际上基于我为中国学生制作的一些家庭作业。",
+      "start": 152.55,
+      "end": 161.35
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The version I gave them was much simpler and broken into multiple parts.",
+      "zh": "我给他们的版本简单得多，分成多个部分。",
+      "start": 161.39,
+      "end": 167.47
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But essentially I wanted to give them the classic story of Hansel and Gretel with a little Chinese twist.",
+      "zh": "但本质上，我想给他们 Hansel 和 Gretel 的经典故事，带一点中国 twist（转折）。",
+      "start": 167.94,
+      "end": 175.91
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "However, I discovered upon asking them that many of them were not familiar with the original story, so there you go.",
+      "zh": "然而，我在问他们时发现，他们中许多人不熟悉原版故事，所以就是这样。",
+      "start": 176.58,
+      "end": 186.07
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I guess it’s probably because there hasn’t been a Disney version of it.",
+      "zh": "我想大概是因为没有迪士尼版。",
+      "start": 186.09,
+      "end": 190.97
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So in the classic version of the story, these two children have very poor parents and their parents decide to abandon them in the woods three times, it happens.",
+      "zh": "在经典版故事中，这两个孩子有非常贫穷的父母，他们的父母决定在森林里 abandon（抛弃）他们三次，事情发生了。",
+      "start": 192.24,
+      "end": 205.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The first time they get back by following a trail of rocks or string or, you know, they drop something on the ground to lead them home.",
+      "zh": "第一次他们通过跟随石头或绳子的踪迹回来，或者，你知道，他们在地上掉下东西来引导他们回家。",
+      "start": 205.09,
+      "end": 217.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The second time they do the same thing, but the third time they use breadcrumbs, uh, which I’ll talk about later.",
+      "zh": "第二次他们做同样的事情，但第三次他们使用 breadcrumbs（面包屑），嗯，我稍后会谈到。",
+      "start": 217.41,
+      "end": 226.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or, you know what, let me talk about it now, so you know what I’m talking about.",
+      "zh": "或者，你知道吗，让我现在谈谈，这样你就知道我在说什么。",
+      "start": 226.69,
+      "end": 231.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That would be useful, huh?",
+      "zh": "那会有用，对吧？",
+      "start": 231.56,
+      "end": 233.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So a crumb is a small piece of bread, cake or biscuit.",
+      "zh": "Crumb 是面包、蛋糕或饼干的小块。",
+      "start": 234.18,
+      "end": 241.11
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you eat bread, little bits of the bread break off and fall on your plate.",
+      "zh": "当你吃面包时，面包的小块脱落掉在你的盘子上。",
+      "start": 241.61,
+      "end": 246.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "These are crumbs.",
+      "zh": "这些是 crumbs（碎屑）。",
+      "start": 247.46,
+      "end": 248.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Breadcrumbs are often used in cooking.",
+      "zh": "Breadcrumbs（面包屑）经常用于烹饪。",
+      "start": 249.0,
+      "end": 251.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, you might dip a piece of meat in egg, then coat it in breadcrumbs, and then deep fry it.",
+      "zh": "比如，你可能会把一块肉蘸鸡蛋，然后裹上 breadcrumbs（面包屑），然后油炸。",
+      "start": 252.25,
+      "end": 261.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mm, delicious!",
+      "zh": "嗯，美味！",
+      "start": 263.08,
+      "end": 263.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So anyway, the third time, Hansel and Gretel’s parents try to leave them in the forest.",
+      "zh": "总之，第三次，Hansel 和 Gretel 的父母试图把他们留在森林里。",
+      "start": 264.36,
+      "end": 270.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They use breadcrumbs to get back, but it doesn’t work because birds eat all the breadcrumbs.",
+      "zh": "他们使用 breadcrumbs（面包屑）回来，但这不起作用，因为鸟吃掉了所有 breadcrumbs。",
+      "start": 270.75,
+      "end": 276.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Oh no!",
+      "zh": "哦不！",
+      "start": 277.58,
+      "end": 278.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then they go and find a house that’s made of sweets, like cake, chocolate, candy.",
+      "zh": "然后他们去找到一座由糖果制成的房子，比如蛋糕、巧克力、candy（糖果）。",
+      "start": 278.33,
+      "end": 284.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you’re American, candy.",
+      "zh": "如果你是美国人，candy。",
+      "start": 284.93,
+      "end": 287.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And they are like, oh my God, a house made of sweets!",
+      "zh": "他们像，哦我的天，一座由糖果制成的房子！",
+      "start": 287.59,
+      "end": 292.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We are children, we love sweets.",
+      "zh": "我们是孩子，我们爱糖果。",
+      "start": 292.64,
+      "end": 294.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And they go omnomnom and they eat the sweets.",
+      "zh": "他们 omnomnom（大口吃）吃糖果。",
+      "start": 294.69,
+      "end": 297.59
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then the witch says, oh, come inside children.",
+      "zh": "然后女巫说，哦，进来吧孩子们。",
+      "start": 298.09,
+      "end": 302.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But then she puts Hansel in a cage.",
+      "zh": "但然后她把 Hansel 放进笼子。",
+      "start": 302.4,
+      "end": 305.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She traps him and keeps giving him food so he gets fatter and fatter and she plans on eating Hansel, but then when she opens the oven to put Hansel inside, Gretel pushes her in the oven and she dies.",
+      "zh": "她困住他，不断给他食物，让他越来越胖，她计划吃掉 Hansel，但当她打开烤箱把 Hansel 放进去时，Gretel 把她推进烤箱，她死了。",
+      "start": 306.17,
+      "end": 323.85
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s the classic version of the fairytale, but as always, my version has a little twist, and it does have quite a horrible ending.",
+      "zh": "那是童话的经典版，但一如既往，我的版本有一点 twist（转折），它确实有一个相当可怕的结局。",
+      "start": 324.65,
+      "end": 335.79
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, the original story dies with a witch being burned alive in her own oven.",
+      "zh": "现在，原版故事以女巫在自己的烤箱里被活活烧死而结束。",
+      "start": 336.08,
+      "end": 342.13
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s pretty gruesome.",
+      "zh": "那相当 gruesome（恐怖）。",
+      "start": 342.63,
+      "end": 344.25
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s pretty violent.",
+      "zh": "那相当暴力。",
+      "start": 344.35,
+      "end": 345.69
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But my version has an even more horrible ending.",
+      "zh": "但我的版本有更可怕的结局。",
+      "start": 346.06,
+      "end": 352.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Um.",
+      "zh": "嗯。",
+      "start": 352.55,
+      "end": 353.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So just maybe be careful about listening with young children.",
+      "zh": "所以也许要小心和年幼的孩子一起听。",
+      "start": 353.02,
+      "end": 358.13
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think maybe any child from the age of 10 onwards will be okay, but I would say with younger children, maybe, maybe don’t listen to this episode or maybe listen yourself first and make sure it’s suitable for your child.",
+      "zh": "我认为也许任何 10 岁以上的孩子都可以，但我会说对于更年幼的孩子，也许，也许不要听这一集，或者先自己听，确保它适合你的孩子。",
+      "start": 358.53,
+      "end": 377.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Maybe you like telling your child really violent, gruesome stories.",
+      "zh": "也许你喜欢给你的孩子讲非常暴力、gruesome（恐怖）的故事。",
+      "start": 377.54,
+      "end": 382.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I certainly know if I was a parent, I would tell my children horrible stories all the time.",
+      "zh": "我肯定知道，如果我是父亲，我会一直给我的孩子讲可怕的故事。",
+      "start": 383.19,
+      "end": 389.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I would give them so many nightmares.",
+      "zh": "我会给他们这么多噩梦。",
+      "start": 389.78,
+      "end": 392.9
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s probably a good thing I’m not a father!",
+      "zh": "我不是父亲可能是件好事！",
+      "start": 394.6,
+      "end": 396.99
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, I’ll just explain some words that are in today’s story.",
+      "zh": "好，我来解释一下今天故事里的一些单词。",
+      "start": 398.95,
+      "end": 403.09
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A woodcutter is a person whose job it is to cut down trees and cut up wood.",
+      "zh": "Woodcutter 是工作是砍树和砍木头的人。",
+      "start": 403.58,
+      "end": 410.31
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "These days, woodcutters use big machines to cut down trees, and we usually use machines to cut wood into pieces, but in the past, woodcutters would use axes to cut down trees, and cutting up wood was a normal job because people made fires in their homes.",
+      "zh": "如今，woodcutters（樵夫）使用大型机器砍树，我们通常使用机器把木头切成块，但过去，woodcutters 会用斧头砍树，砍木头是正常的工作，因为人们在家里生火。",
+      "start": 411.03,
+      "end": 430.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you have a sweet tooth, you love sweet food.",
+      "zh": "如果你有 sweet tooth，你爱甜食。",
+      "start": 432.49,
+      "end": 437.53
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you’ve been listening to the podcast for a while, it will not surprise you to learn that I have a sweet tooth.",
+      "zh": "如果你听播客有一段时间了，你不会惊讶地得知我有 sweet tooth（爱吃甜食）。",
+      "start": 438.15,
+      "end": 445.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Cake, sweets, chocolate – I love it all.",
+      "zh": "蛋糕、糖果、巧克力——我都爱。",
+      "start": 446.24,
+      "end": 449.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One type of sweet that you might know is a bonbon.",
+      "zh": "一种你可能知道的糖果是 bonbon。",
+      "start": 449.76,
+      "end": 453.63
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Bonbon’ really just means any small, usually round, sweet or candy.",
+      "zh": "“Bonbon”真的只是指任何小而通常圆的糖果。",
+      "start": 454.41,
+      "end": 460.33
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I particularly liked soft, chewy apple bonbons when I was a child.",
+      "zh": "我小时候特别喜欢柔软、有嚼劲的苹果 bonbons。",
+      "start": 460.84,
+      "end": 467.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, in this story, I talk about two people having a sweet tooth, and I wasn’t sure what plural to use.",
+      "zh": "现在，在这个故事中，我谈到两个人有 sweet tooth，我不确定用什么复数。",
+      "start": 467.1,
+      "end": 475.41
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Normally, we say ‘two teeth’ – ‘tooth’ has an irregular plural.",
+      "zh": "通常，我们说“two teeth”——“tooth”有不规则复数。",
+      "start": 475.85,
+      "end": 480.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But because ‘sweet tooth’ isn’t a literal tooth but a metaphor, maybe it can take a regular plural?",
+      "zh": "但因为“sweet tooth”不是字面的牙齿，而是比喻，也许它可以采用规则复数？",
+      "start": 481.16,
+      "end": 488.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I had to Google this and I found out that the correct form is in fact ‘sweet tooths’ because it is not referring to literal teeth, but people.",
+      "zh": "我不得不 Google 这个，我发现正确的形式实际上是“sweet tooths”，因为它指的不是字面的牙齿，而是人。",
+      "start": 488.95,
+      "end": 499.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So there you go!",
+      "zh": "所以就是这样！",
+      "start": 500.16,
+      "end": 501.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Even for me as a native speaker, I sometimes am not quite sure what the correct English is.",
+      "zh": "即使对我这个母语者来说，我有时也不太确定正确的英语是什么。",
+      "start": 501.16,
+      "end": 508.57
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A twig is a small piece of wood.",
+      "zh": "Twig 是小块木头。",
+      "start": 508.59,
+      "end": 515.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Trees have long branches, and when the end of a branch breaks, it becomes a twig.",
+      "zh": "树有长树枝，当树枝末端断裂时，它成为 twig（细枝）。",
+      "start": 515.21,
+      "end": 522.15
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can find twigs on the ground in the forest.",
+      "zh": "你可以在森林的地上找到 twigs（细枝）。",
+      "start": 522.78,
+      "end": 526.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you abandon something, you leave it somewhere forever.",
+      "zh": "当你 abandon 某物时，你永远把它留在某处。",
+      "start": 527.12,
+      "end": 534.11
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, if your car breaks down in the middle of nowhere, you might have to abandon it and walk until you can find help.",
+      "zh": "比如，如果你的车在荒无人烟的地方抛锚，你可能不得不 abandon（抛弃）它，步行直到找到帮助。",
+      "start": 534.71,
+      "end": 543.04
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or, you might start a project, get bored and then abandon it.",
+      "zh": "或者，你可能开始一个项目，感到无聊，然后 abandon（放弃）它。",
+      "start": 543.98,
+      "end": 548.53
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sometimes, parents abandon their children, and the child is adopted by someone else.",
+      "zh": "有时，父母 abandon（抛弃）他们的孩子，孩子被其他人收养。",
+      "start": 549.17,
+      "end": 555.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A quitter is someone who quits, who gives up.",
+      "zh": "Quitter 是 quits（放弃）的人，give up（放弃）的人。",
+      "start": 556.34,
+      "end": 560.09
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Usually, we use this in the expression ‘Don’t be a quitter!’",
+      "zh": "通常，我们在表达“Don't be a quitter!”（不要做逃兵！）中使用它",
+      "start": 560.87,
+      "end": 564.99
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "or ‘My mother didn’t raise a quitter’, which you say to mean ‘I’m not going to give up!",
+      "zh": "或者“My mother didn't raise a quitter”（我母亲没有养育逃兵），你这样说意味着“我不会放弃！",
+      "start": 565.24,
+      "end": 571.03
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m going to keep trying!’",
+      "zh": "我将继续尝试！”",
+      "start": 571.27,
+      "end": 572.81
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, there are also things that are good to quit, like cigarettes or drugs.",
+      "zh": "当然，也有一些好东西可以 quit（戒掉），比如香烟或毒品。",
+      "start": 572.83,
+      "end": 579.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you trust someone, but they do something to hurt you, then they have betrayed you.",
+      "zh": "当你信任某人，但他们做伤害你的事时，那么他们 betrayed（背叛）了你。",
+      "start": 580.98,
+      "end": 587.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, if you tell your friend a secret, and then they tell that secret to your enemy, they have betrayed you.",
+      "zh": "比如，如果你告诉朋友一个秘密，然后他们把那个秘密告诉你的敌人，他们 betrayed（背叛）了你。",
+      "start": 588.31,
+      "end": 597.75
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you are fighting in the army, and your friend shoots you in the back, he is betraying you.",
+      "zh": "如果你在军队打仗，你的朋友从背后射你，他 is betraying（背叛）你。",
+      "start": 597.79,
+      "end": 604.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The noun form is betrayal.",
+      "zh": "名词形式是 betrayal（背叛）。",
+      "start": 606.76,
+      "end": 609.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We can talk about betrayal more generally.",
+      "zh": "我们可以更广泛地谈论 betrayal（背叛）。",
+      "start": 613.33,
+      "end": 616.03
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, when I saw a buy-one-get-one-free offer on bags of bonbons at the shop, I got two bags, but when I went to pay, they said the offer wasn’t on anymore.",
+      "zh": "比如，当我在商店看到 bonbons 袋买一送一的优惠时，我拿了两袋，但当我去付款时，他们说优惠不再有了。",
+      "start": 616.51,
+      "end": 629.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "What a betrayal!",
+      "zh": "多么 betrayal（背叛）！",
+      "start": 630.24,
+      "end": 631.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You probably know this one by now, but: a witch is an evil woman who does magic.",
+      "zh": "你现在可能知道这个了，但：witch 是做魔法的邪恶女人。",
+      "start": 631.86,
+      "end": 640.17
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Witches go [cackle].",
+      "zh": "Witches（女巫）发出[cackle（咯咯笑）]。",
+      "start": 640.81,
+      "end": 642.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They have black cats as pets, they wear big black hats and they fly on broomsticks.",
+      "zh": "她们有黑猫作为宠物，她们戴大黑帽子，骑扫帚飞行。",
+      "start": 644.61,
+      "end": 650.41
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Belly is an informal word for stomach.",
+      "zh": "Belly 是 stomach（肚子）的非正式词。",
+      "start": 651.67,
+      "end": 655.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We use it a lot when talking about the outside of the body.",
+      "zh": "我们在谈论身体外部时经常使用它。",
+      "start": 655.96,
+      "end": 660.11
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, if someone drinks a lot of beer, they might get a beer belly, a big round belly.",
+      "zh": "比如，如果有人喝很多啤酒，他们可能会得到 beer belly（啤酒肚），一个大圆 belly（肚子）。",
+      "start": 660.73,
+      "end": 668.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you jump into a swimming pool with your arms stretched out, it’s called a belly flop, because your belly hits the water first – and it usually hurts a lot!",
+      "zh": "如果你伸直手臂跳进游泳池，这叫 belly flop（肚皮拍水），因为你的 belly（肚子）先撞到水——通常很痛！",
+      "start": 669.07,
+      "end": 680.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A bar is a long, thin piece of wood or metal.",
+      "zh": "Bar 是长而薄的木头或金属块。",
+      "start": 681.17,
+      "end": 685.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In prisons, prisoners go behind bars.",
+      "zh": "在监狱里，囚犯 go behind bars（入狱）。",
+      "start": 686.3,
+      "end": 690.01
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They sit in cells where one of the walls is a series of metal bars – prison bars.",
+      "zh": "他们坐在牢房里，其中一面墙是一系列金属 bars——prison bars（监狱铁栏）。",
+      "start": 690.53,
+      "end": 697.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In many famous films, people find ways to bend or break prison bars to get out.",
+      "zh": "在许多著名电影中，人们找到弯曲或打破 prison bars（监狱铁栏）出去的方法。",
+      "start": 698.48,
+      "end": 705.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "好，那就听下去，享受吧！",
+      "start": 707.91,
+      "end": 710.78
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Once upon a time, there was a young boy called Hansel, and a young girl called Gretel.",
+      "zh": "从前，有一个叫 Hansel 的小男孩，和一个叫 Gretel 的小女孩。",
+      "start": 718.82,
+      "end": 726.11
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel and Gretel lived in a small village by the woods with their parents.",
+      "zh": "Hansel 和 Gretel 与父母住在森林边的小村庄里。",
+      "start": 726.83,
+      "end": 732.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Their mother was a schoolteacher, and their father was a woodcutter.",
+      "zh": "他们的母亲是学校老师，他们的父亲是 woodcutter（樵夫）。",
+      "start": 733.13,
+      "end": 737.76
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Everyone in the village loved them, but every year, the village got smaller.",
+      "zh": "村里每个人都爱他们，但每年，村庄都变得更小。",
+      "start": 738.86,
+      "end": 745.71
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Many people moved away.",
+      "zh": "许多人搬走了。",
+      "start": 746.21,
+      "end": 748.53
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They moved to towns and big cities.",
+      "zh": "他们搬到城镇和大城市。",
+      "start": 749.25,
+      "end": 752.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So Hansel and Gretel’s parents had less and less work, and less and less money.",
+      "zh": "所以 Hansel 和 Gretel 的父母工作越来越少，钱越来越少。",
+      "start": 753.58,
+      "end": 760.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Eventually, there was only a handful of people left in the village, and things got truly miserable for the small family.",
+      "zh": "最终，村里只剩下 handful（少数）人，这个小家庭的生活变得 truly miserable（真正悲惨）。",
+      "start": 761.52,
+      "end": 770.59
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "At dinner, they often had nothing but dry bread to eat.",
+      "zh": "晚餐时，他们经常只有干面包吃。",
+      "start": 771.27,
+      "end": 776.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When this happened, Hansel and Gretel never cried or complained.",
+      "zh": "当这种情况发生时，Hansel 和 Gretel 从不哭泣或抱怨。",
+      "start": 777.14,
+      "end": 782.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They were good, clever children, and they always did what their parents told them.",
+      "zh": "他们是好、聪明的孩子，他们总是做父母告诉他们的事情。",
+      "start": 782.78,
+      "end": 788.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But there was one thing that could turn them into little monsters: sweets.",
+      "zh": "但有一件事可以把他们变成小怪物：糖果。",
+      "start": 789.51,
+      "end": 796.62
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They had sweet tooths bigger than their heads – or is it ‘sweet teeth’?",
+      "zh": "他们有比头还大的 sweet tooths——还是“sweet teeth”？",
+      "start": 797.68,
+      "end": 804.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "– and if they had the choice between a three-course meal and a single bonbon, they would pick the bonbon every time.",
+      "zh": "——如果他们在三道菜大餐和一颗 bonbon 之间选择，他们每次都会选择 bonbon。",
+      "start": 805.92,
+      "end": 815.47
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Every Saturday, Hansel and Gretel would ask, ‘Mum, Dad, can we have some sweets today?’",
+      "zh": "每个星期六，Hansel 和 Gretel 都会问：“妈妈，爸爸，我们今天可以吃一些糖果吗？”",
+      "start": 816.92,
+      "end": 824.86
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the past, when the family had had money, they went into town every Saturday and bought big, heavy bags of sweets.",
+      "zh": "过去，当家庭有钱时，他们每个星期六进城，买大而重的糖果袋。",
+      "start": 824.88,
+      "end": 836.75
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The children would spend hours eating the sweets, sitting under the tree in the garden.",
+      "zh": "孩子们会花几个小时吃糖果，坐在花园的树下。",
+      "start": 836.77,
+      "end": 843.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For a while, they didn’t have the money to go and buy sweets, but their mother could at least make cakes at home, or put bits of sugar on their bread.",
+      "zh": "有一段时间，他们没有钱去买糖果，但他们的母亲至少可以在家里做蛋糕，或者在面包上放糖块。",
+      "start": 844.41,
+      "end": 855.15
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But now, they had no money for sweets or sugar, and the children spent every Saturday complaining, instead.",
+      "zh": "但现在，他们没有钱买糖果或糖，孩子们每个星期六都在抱怨。",
+      "start": 856.27,
+      "end": 865.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One night, Hansel was so hungry he couldn’t sleep.",
+      "zh": "一天晚上，Hansel 饿得睡不着。",
+      "start": 866.92,
+      "end": 871.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He got up in the night to look for food, and he heard his parents talking through their bedroom door.",
+      "zh": "他半夜起来寻找食物，他听到父母透过卧室门谈话。",
+      "start": 871.83,
+      "end": 878.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I told you we should’ve left this village a long time ago,’ said his mother.",
+      "zh": "“我告诉过你我们应该很久以前就离开这个村庄，”他的母亲说。",
+      "start": 879.86,
+      "end": 885.07
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I won’t go and stay with your family.",
+      "zh": "“我不会去和你的家人住在一起。",
+      "start": 886.23,
+      "end": 888.71
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s embarrassing.’",
+      "zh": "这很尴尬。”",
+      "start": 888.73,
+      "end": 890.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s me or the children.’",
+      "zh": "“要么是我，要么是孩子们。”",
+      "start": 890.24,
+      "end": 892.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But how can you say that?’",
+      "zh": "“但你怎么能那样说？”",
+      "start": 892.76,
+      "end": 895.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Hansel’s father.",
+      "zh": "Hansel 的父亲说。",
+      "start": 896.0,
+      "end": 897.17
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘They’re our children!’",
+      "zh": "“他们是我们的孩子！”",
+      "start": 898.51,
+      "end": 899.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I never wanted them.",
+      "zh": "“我从来不想要他们。",
+      "start": 900.02,
+      "end": 901.57
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You said we would have a good life in this village.",
+      "zh": "你说我们会在这个村庄过上好生活。",
+      "start": 902.29,
+      "end": 905.23
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Look at us now.",
+      "zh": "看看我们现在。",
+      "start": 905.99,
+      "end": 906.83
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve heard of other people doing the same thing.",
+      "zh": "我听说其他人也做同样的事情。",
+      "start": 908.39,
+      "end": 911.48
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If we’re lucky, they’ll be eaten by a witch and nobody will ask any questions.’",
+      "zh": "如果我们幸运，他们会被 witch（女巫）吃掉，没有人会问任何问题。”",
+      "start": 911.52,
+      "end": 918.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The next morning, Hansel and Gretel’s parents told them they were going into the woods to look for nuts and berries.",
+      "zh": "第二天早上，Hansel 和 Gretel 的父母告诉他们，他们要去森林里寻找坚果和浆果。",
+      "start": 919.71,
+      "end": 926.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But Hansel knew what their plan was.",
+      "zh": "但 Hansel 知道他们的计划是什么。",
+      "start": 927.7,
+      "end": 930.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the night, he had collected twigs, and as they went deeper and deeper into the forest, he dropped the twigs along the path.",
+      "zh": "夜里，他收集了 twigs（细枝），当他们深入森林时，他沿着小路丢下 twigs。",
+      "start": 931.61,
+      "end": 941.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Finally, their mother said, ‘We are just going to get some water, children.",
+      "zh": "最后，他们的母亲说：“我们只是去取一些水，孩子们。",
+      "start": 941.86,
+      "end": 947.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We will be right back.’",
+      "zh": "我们马上回来。”",
+      "start": 947.46,
+      "end": 948.62
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Their parents left them in the forest.",
+      "zh": "他们的父母把他们留在森林里。",
+      "start": 949.71,
+      "end": 952.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel and Gretel played and ate the nuts and berries they had found.",
+      "zh": "Hansel 和 Gretel 玩耍，吃他们找到的坚果和浆果。",
+      "start": 952.69,
+      "end": 957.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Five minutes passed.",
+      "zh": "五分钟过去了。",
+      "start": 958.88,
+      "end": 961.59
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ten minutes passed.",
+      "zh": "十分钟过去了。",
+      "start": 961.61,
+      "end": 964.07
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then fifteen…",
+      "zh": "然后十五分钟……",
+      "start": 964.09,
+      "end": 965.47
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘When are they coming back?’",
+      "zh": "“他们什么时候回来？”",
+      "start": 966.51,
+      "end": 967.77
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Gretel.",
+      "zh": "Gretel 说。",
+      "start": 968.48,
+      "end": 969.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel sighed.",
+      "zh": "Hansel 叹了口气。",
+      "start": 970.52,
+      "end": 971.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I wanted to tell you about this last night, but you were sound asleep.’",
+      "zh": "“我想昨晚告诉你这个，但你睡得很沉。”",
+      "start": 974.16,
+      "end": 978.65
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel explained their parents’ plan to abandon them in the forest, and how he had collected and dropped the twigs.",
+      "zh": "Hansel 解释了父母 abandon（抛弃）他们在森林里的计划，以及他如何收集和丢下 twigs（细枝）。",
+      "start": 979.81,
+      "end": 987.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Come on!’",
+      "zh": "“来吧！”",
+      "start": 989.16,
+      "end": 989.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he said.",
+      "zh": "他说。",
+      "start": 990.28,
+      "end": 990.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They followed the twigs, and after walking for a long time, they came home.",
+      "zh": "他们跟随 twigs（细枝），走了很长时间后，他们回到了家。",
+      "start": 991.66,
+      "end": 997.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Their father was outside cutting wood, and he looked very surprised to see them.",
+      "zh": "他们的父亲在外面砍木头，他看到他们非常惊讶。",
+      "start": 998.35,
+      "end": 1003.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, you’re back!’",
+      "zh": "“哦，你们回来了！”",
+      "start": 1004.9,
+      "end": 1006.14
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he said.",
+      "zh": "他说。",
+      "start": 1007.08,
+      "end": 1007.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘How wonderful.",
+      "zh": "“多 wonderful（美妙）。",
+      "start": 1008.45,
+      "end": 1009.35
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We got lost, you see.",
+      "zh": "我们迷路了，你看。",
+      "start": 1010.13,
+      "end": 1011.69
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We were going to go and look for you…’",
+      "zh": "我们正要去找你们……”",
+      "start": 1011.73,
+      "end": 1014.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel and Gretel laughed and asked when lunch was.",
+      "zh": "Hansel 和 Gretel 笑了，问午餐什么时候。",
+      "start": 1014.5,
+      "end": 1019.14
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They thought that this was the end of things.",
+      "zh": "他们认为事情就这样结束了。",
+      "start": 1019.94,
+      "end": 1022.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Surely all parents try to abandon their children sometimes?",
+      "zh": "肯定所有父母有时都试图 abandon（抛弃）他们的孩子？",
+      "start": 1023.33,
+      "end": 1027.33
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After all, they had tried running away from home before, and that was just as unsuccessful.",
+      "zh": "毕竟，他们以前试图离家出走，那同样不成功。",
+      "start": 1028.44,
+      "end": 1034.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But that night, when Gretel got up to go to the toilet, she overheard their parents talking.",
+      "zh": "但那天晚上，当 Gretel 起来去厕所时，她无意中听到父母谈话。",
+      "start": 1035.82,
+      "end": 1041.91
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘We’ll try again,’ said their mother.",
+      "zh": "“我们再试一次，”他们的母亲说。",
+      "start": 1043.05,
+      "end": 1045.53
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘They just got out by good luck.",
+      "zh": "“他们只是靠运气逃脱了。",
+      "start": 1046.41,
+      "end": 1049.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We’ll go really deep into the forest this time.’",
+      "zh": "这次我们将深入森林。”",
+      "start": 1049.28,
+      "end": 1052.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Yes, dear.’",
+      "zh": "“是的，亲爱的。”",
+      "start": 1054.19,
+      "end": 1054.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So Gretel went and collected rocks, and filled her pockets with them.",
+      "zh": "所以 Gretel 去收集岩石，把口袋装满。",
+      "start": 1056.31,
+      "end": 1060.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The next morning, their parents took them into the woods, and just like the day before, Gretel dropped rocks along the path.",
+      "zh": "第二天早上，他们的父母带他们进入森林，就像前一天一样，Gretel 沿着小路丢下岩石。",
+      "start": 1061.43,
+      "end": 1069.21
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel was worried that their parents might see her, so he asked his parents lots of questions, following each answer with, ‘Why?",
+      "zh": "Hansel 担心父母可能会看到她，所以他问父母很多问题，每个回答后都跟着“为什么？",
+      "start": 1070.05,
+      "end": 1079.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Why?",
+      "zh": "为什么？",
+      "start": 1079.76,
+      "end": 1079.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Why?’",
+      "zh": "为什么？”",
+      "start": 1079.86,
+      "end": 1081.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Again, their parents abandoned them, saying they were big children now and could look for nuts and berries by themselves.",
+      "zh": "再次，他们的父母 abandoned（抛弃）他们，说他们现在是大孩子了，可以自己寻找坚果和浆果。",
+      "start": 1081.34,
+      "end": 1092.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel and Gretel waited for a while, and then followed the rocks back home.",
+      "zh": "Hansel 和 Gretel 等了一会儿，然后跟随岩石回家。",
+      "start": 1093.1,
+      "end": 1097.74
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This time, they found the door locked, and they had to bang on it for a long time before their mother opened it.",
+      "zh": "这次，他们发现门锁着，他们必须敲很长时间，母亲才打开它。",
+      "start": 1098.77,
+      "end": 1105.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You are such intelligent children,’ she said coldly.",
+      "zh": "“你们是如此聪明的孩子，”她冷冷地说。",
+      "start": 1107.1,
+      "end": 1111.14
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Dinner was quiet that night.",
+      "zh": "那天晚上晚餐很安静。",
+      "start": 1112.51,
+      "end": 1114.83
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They only had dry bread to eat.",
+      "zh": "他们只有干面包吃。",
+      "start": 1115.38,
+      "end": 1117.79
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Gretel didn’t eat hers – she was far too scared.",
+      "zh": "Gretel 没有吃她的——她太害怕了。",
+      "start": 1118.63,
+      "end": 1122.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She felt that something bad was going to happen.",
+      "zh": "她觉得有什么坏事要发生。",
+      "start": 1123.34,
+      "end": 1126.57
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So she hid the bread in her pocket, saving it for the morning.",
+      "zh": "所以她把面包藏在口袋里，留到早上。",
+      "start": 1127.55,
+      "end": 1131.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was just as well, because their mother kept watch during the night to make sure they didn’t go outside, and the next morning, they found no twigs, rocks, or anything near the house.",
+      "zh": "幸好如此，因为他们的母亲在夜里守夜，确保他们不出去，第二天早上，他们在房子附近找不到 twigs（细枝）、岩石或任何东西。",
+      "start": 1132.12,
+      "end": 1145.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Their mother had got up before them and cleared everything away.",
+      "zh": "他们的母亲在他们之前起床，清理了一切。",
+      "start": 1145.92,
+      "end": 1149.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What are we going to do, Gretel?!’",
+      "zh": "“我们该怎么办，Gretel？！”",
+      "start": 1149.61,
+      "end": 1152.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Hansel.",
+      "zh": "Hansel 说。",
+      "start": 1153.2,
+      "end": 1153.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Don’t worry, Hansel,’ said Gretel.",
+      "zh": "“别担心，Hansel，”Gretel 说。",
+      "start": 1154.84,
+      "end": 1157.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I have my bread from last night.",
+      "zh": "“我有昨晚的面包。",
+      "start": 1157.9,
+      "end": 1159.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We can drop breadcrumbs instead of twigs and rocks.",
+      "zh": "我们可以用 breadcrumbs（面包屑）代替 twigs（细枝）和岩石。",
+      "start": 1160.47,
+      "end": 1163.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They’re smaller, but it will work.’",
+      "zh": "它们更小，但会起作用。”",
+      "start": 1164.22,
+      "end": 1166.78
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So as they walked along the path, Gretel pulled breadcrumbs out of her pocket and dropped them.",
+      "zh": "所以当他们沿着小路走时，Gretel 从口袋里掏出 breadcrumbs（面包屑）丢下。",
+      "start": 1167.62,
+      "end": 1174.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Their mother was watching them carefully, but the breadcrumbs were too small for her to notice.",
+      "zh": "他们的母亲仔细看着他们，但 breadcrumbs（面包屑）太小，她没有注意到。",
+      "start": 1174.41,
+      "end": 1179.77
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This time they walked for hours, until the trees stood close together and it was hard to move.",
+      "zh": "这次他们走了几个小时，直到树木紧密地站在一起，很难移动。",
+      "start": 1180.91,
+      "end": 1187.78
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And still, they walked more.",
+      "zh": "他们仍然走得更远。",
+      "start": 1188.47,
+      "end": 1191.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Finally, their father said, ‘Go and look over there, children,’ and abandoned them again.",
+      "zh": "最后，他们的父亲说：“去那边看看，孩子们，”再次 abandoned（抛弃）他们。",
+      "start": 1191.95,
+      "end": 1198.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel and Gretel didn’t wait long – they didn’t want to be in this scary forest.",
+      "zh": "Hansel 和 Gretel 没有等太久——他们不想在这个可怕的森林里。",
+      "start": 1198.46,
+      "end": 1204.75
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But when they tried following the breadcrumbs, they found that the breadcrumbs were gone.",
+      "zh": "但当他们试图跟随 breadcrumbs（面包屑）时，他们发现 breadcrumbs 不见了。",
+      "start": 1205.93,
+      "end": 1212.36
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I’m sure I dropped one here…’",
+      "zh": "“我确信我在这里丢了一个……”",
+      "start": 1213.86,
+      "end": 1215.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Gretel.",
+      "zh": "Gretel 说。",
+      "start": 1215.94,
+      "end": 1216.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They walked for a while, and then saw a bird eating some of the breadcrumbs.",
+      "zh": "他们走了一会儿，然后看到一只鸟在吃一些 breadcrumbs（面包屑）。",
+      "start": 1217.2,
+      "end": 1223.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Shoo, shoo!’",
+      "zh": "“嘘，嘘！”",
+      "start": 1223.45,
+      "end": 1224.27
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Hansel.",
+      "zh": "Hansel 说。",
+      "start": 1224.91,
+      "end": 1225.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh no, Gretel!",
+      "zh": "“哦不，Gretel！",
+      "start": 1226.83,
+      "end": 1228.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s why we can’t find the breadcrumbs.",
+      "zh": "这就是为什么我们找不到 breadcrumbs（面包屑）。",
+      "start": 1228.12,
+      "end": 1230.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The birds have eaten them all!’",
+      "zh": "鸟把它们都吃光了！”",
+      "start": 1231.58,
+      "end": 1233.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So that was that.",
+      "zh": "就这样。",
+      "start": 1235.26,
+      "end": 1236.31
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They had been abandoned by their parents, and they were truly lost in the woods.",
+      "zh": "他们被父母 abandoned（抛弃）了，他们真的在森林里迷路了。",
+      "start": 1237.07,
+      "end": 1243.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But Hansel and Gretel were not quitters, and they were not weak.",
+      "zh": "但 Hansel 和 Gretel 不是 quitters（逃兵），他们不软弱。",
+      "start": 1244.71,
+      "end": 1249.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Perhaps having a mother who was a schoolteacher taught them not to be quitters – she always said to her students, ‘Don’t be a quitter!’",
+      "zh": "也许有一个学校老师母亲教他们不要做 quitters——她总是对学生说：“Don't be a quitter!”（不要做逃兵！）",
+      "start": 1249.88,
+      "end": 1258.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And having a father who was a woodcutter taught them to be strong, as they often helped him cut wood.",
+      "zh": "有一个 woodcutter（樵夫）父亲教他们强壮，因为他们经常帮他砍木头。",
+      "start": 1259.25,
+      "end": 1265.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, although their parents had abandoned them, they had also taught them how to keep going.",
+      "zh": "所以，尽管父母 abandoned（抛弃）了他们，他们也教他们如何继续前进。",
+      "start": 1266.04,
+      "end": 1272.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel and Gretel walked for a while in the woods, and then Hansel said, ‘Look, Gretel!",
+      "zh": "Hansel 和 Gretel 在森林里走了一会儿，然后 Hansel 说：“看，Gretel！",
+      "start": 1273.43,
+      "end": 1280.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There is smoke coming from over there!’",
+      "zh": "那边有烟冒出来！”",
+      "start": 1280.42,
+      "end": 1282.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was true – there was smoke coming from somewhere in the distance, and where there is smoke, there is fire.",
+      "zh": "这是真的——远处某处有烟冒出来，有烟的地方就有火。",
+      "start": 1282.3,
+      "end": 1291.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the children followed the smoke.",
+      "zh": "所以孩子们跟随烟。",
+      "start": 1292.82,
+      "end": 1294.9
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As they walked, it felt like time went on forever.",
+      "zh": "当他们走时，感觉时间永远持续。",
+      "start": 1295.84,
+      "end": 1300.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They could’ve been walking for years, although the sun stayed high in the sky.",
+      "zh": "他们可能已经走了几年，尽管太阳高悬在天空中。",
+      "start": 1300.97,
+      "end": 1306.14
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There was something strange about that forest, something magical.",
+      "zh": "那片森林有什么奇怪的东西，某种 magical（魔法）的东西。",
+      "start": 1307.58,
+      "end": 1312.23
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The air felt…",
+      "zh": "空气感觉……",
+      "start": 1312.87,
+      "end": 1313.65
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "different as they walked.",
+      "zh": "当他们走时不同。",
+      "start": 1314.61,
+      "end": 1316.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Warmer, more humid.",
+      "zh": "更温暖，更潮湿。",
+      "start": 1316.98,
+      "end": 1319.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Finally, they found where the smoke was coming from: it was a small house.",
+      "zh": "最后，他们找到了烟的来源：那是一座小房子。",
+      "start": 1320.28,
+      "end": 1325.65
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This was no ordinary house, however.",
+      "zh": "然而，这不是普通的房子。",
+      "start": 1326.04,
+      "end": 1328.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was a house made of cake!",
+      "zh": "它是一座由蛋糕制成的房子！",
+      "start": 1330.0,
+      "end": 1332.08
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It had soft brown cakey walls, and the smoke was coming from an oven inside.",
+      "zh": "它有柔软的棕色蛋糕墙，烟从里面的烤箱冒出来。",
+      "start": 1332.1,
+      "end": 1338.27
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Maybe someone was baking more cake, or maybe someone was baking more house!",
+      "zh": "也许有人在烤更多蛋糕，或者也许有人在烤更多房子！",
+      "start": 1339.23,
+      "end": 1344.36
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Either way, the children were so hungry that they didn’t think twice.",
+      "zh": "无论哪种方式，孩子们都太饿了，他们没有多想。",
+      "start": 1345.44,
+      "end": 1349.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They ran to the house and stuck their teeth into it.",
+      "zh": "他们跑到房子，把牙齿咬进它。",
+      "start": 1349.91,
+      "end": 1352.95
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But, as they soon discovered, it wasn’t sweet at all!",
+      "zh": "但正如他们很快发现的，它一点也不甜！",
+      "start": 1354.33,
+      "end": 1358.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘This cake is strange!’",
+      "zh": "“这个蛋糕很奇怪！”",
+      "start": 1359.24,
+      "end": 1360.72
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Gretel.",
+      "zh": "Gretel 说。",
+      "start": 1361.2,
+      "end": 1361.88
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s not sweet!’",
+      "zh": "“它不甜！”",
+      "start": 1362.39,
+      "end": 1363.47
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I know!’",
+      "zh": "“我知道！”",
+      "start": 1364.51,
+      "end": 1365.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Hansel.",
+      "zh": "Hansel 说。",
+      "start": 1365.11,
+      "end": 1366.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Every bite, I hope it’ll be sweeter, but it’s not!’",
+      "zh": "“每一口，我都希望它更甜，但它不是！”",
+      "start": 1367.23,
+      "end": 1371.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Normally, they would not complain – after all, food is food when you’re starving.",
+      "zh": "通常，他们不会抱怨——毕竟，当你饿死时，食物就是食物。",
+      "start": 1372.34,
+      "end": 1377.49
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But for someone with a sweet tooth, to see something that looks sweet, but is in fact not, is a greater betrayal than being abandoned by your mother and father.",
+      "zh": "但对于有 sweet tooth 的人来说，看到看起来甜但实际上不甜的东西，是比被父母 abandoned（抛弃）更大的 betrayal（背叛）。",
+      "start": 1378.09,
+      "end": 1389.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or at least, for Hansel and Gretel it was.",
+      "zh": "至少对 Hansel 和 Gretel 来说是这样。",
+      "start": 1389.21,
+      "end": 1392.27
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Gretel screamed.",
+      "zh": "Gretel 尖叫。",
+      "start": 1393.31,
+      "end": 1394.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel turned around and saw an old woman standing at the door of the house.",
+      "zh": "Hansel 转过身，看到一个老妇人站在房子门口。",
+      "start": 1396.16,
+      "end": 1401.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She had old, worn clothes, and an ugly, dirty face.",
+      "zh": "她穿着旧的、破旧的衣服，有一张丑陋、肮脏的脸。",
+      "start": 1402.33,
+      "end": 1407.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s a witch!’",
+      "zh": "“是 witch（女巫）！”",
+      "start": 1408.13,
+      "end": 1408.99
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried Gretel.",
+      "zh": "Gretel 喊道。",
+      "start": 1409.65,
+      "end": 1410.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ugly old women who lived alone in the woods were always witches, after all.",
+      "zh": "毕竟，独自住在森林里的丑陋老妇人总是 witches（女巫）。",
+      "start": 1411.1,
+      "end": 1416.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘别怕，孩子们啊。要不要进屋来，吃点真正的饭菜呢？’",
+      "zh": "“别怕，孩子们啊。要不要进屋来，吃点真正的饭菜呢？”",
+      "start": 1417.11,
+      "end": 1418.22
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Ah, she’s speaking some kind of witch language!’",
+      "zh": "“啊，她在说某种女巫语言！”",
+      "start": 1418.22,
+      "end": 1428.49
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Hansel.",
+      "zh": "Hansel 说。",
+      "start": 1429.09,
+      "end": 1429.85
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And the two children ran away.",
+      "zh": "两个孩子跑掉了。",
+      "start": 1430.27,
+      "end": 1432.36
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘等等，回来吧!’",
+      "zh": "“等等，回来吧!”",
+      "start": 1434.51,
+      "end": 1436.51
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But the children were already far away.",
+      "zh": "但孩子们已经走远了。",
+      "start": 1436.67,
+      "end": 1439.63
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was a shame, too.",
+      "zh": "这也是一种 shame（遗憾）。",
+      "start": 1439.65,
+      "end": 1441.87
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The old woman was not a witch, but a lonely old woman who would have loved to have children.",
+      "zh": "老妇人不是 witch（女巫），而是一个孤独的老妇人，她本会喜欢有孩子。",
+      "start": 1442.55,
+      "end": 1448.26
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The ‘witch language’ she was speaking was, in fact, Chinese, and that was the same reason the cake house was not sweet enough.",
+      "zh": "她说的“女巫语言”实际上是中文，这也是蛋糕房子不够甜的同一原因。",
+      "start": 1449.0,
+      "end": 1457.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In good, traditional Chinese cooking, sweets should not be too sweet, and the old woman liked cooking the traditional way.",
+      "zh": "在好的、传统的中国烹饪中，甜食不应该太甜，老妇人喜欢传统方式烹饪。",
+      "start": 1458.55,
+      "end": 1466.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If the children had come inside, she could have given them so much delicious food.",
+      "zh": "如果孩子们进来，她本可以给他们这么多美味的食物。",
+      "start": 1467.68,
+      "end": 1473.03
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hansel and Gretel ran until they reached the end of the forest.",
+      "zh": "Hansel 和 Gretel 跑到森林尽头。",
+      "start": 1473.89,
+      "end": 1478.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And, to their luck, they could see in the distance a city.",
+      "zh": "幸运的是，他们可以在远处看到一座城市。",
+      "start": 1479.41,
+      "end": 1483.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And not just any city, but the city of Wuxi.",
+      "zh": "不仅仅是任何城市，而是无锡市。",
+      "start": 1484.6,
+      "end": 1488.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Something magical had happened in the forest, and somehow, the children had arrived in China.",
+      "zh": "森林里发生了某种 magical（魔法）的事情，不知何故，孩子们到达了中国。",
+      "start": 1489.55,
+      "end": 1496.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They saw the city of Wuxi, and thought of food and somewhere to sleep.",
+      "zh": "他们看到无锡市，想到了食物和睡觉的地方。",
+      "start": 1496.72,
+      "end": 1501.71
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "On the road, they walked past people carrying things into the city to sell.",
+      "zh": "在路上，他们走过把东西带进城市出售的人。",
+      "start": 1502.59,
+      "end": 1507.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the humid air, they smelled sugar, but when they tried to talk to the people, they all spoke the same strange language as the old woman.",
+      "zh": "在潮湿的空气中，他们闻到了糖，但当他们试图与人们交谈时，他们都说与老妇人相同的奇怪语言。",
+      "start": 1508.66,
+      "end": 1518.4
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If Hansel and Gretel had spoken Chinese, and asked about the city, perhaps someone would have said this:",
+      "zh": "如果 Hansel 和 Gretel 会说中文，询问这座城市，也许有人会这样说：",
+      "start": 1519.26,
+      "end": 1526.91
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, the city of Wuxi!",
+      "zh": "“哦，无锡市！",
+      "start": 1528.09,
+      "end": 1530.57
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Our city is famous for sugar.",
+      "zh": "我们的城市以糖闻名。",
+      "start": 1531.47,
+      "end": 1534.25
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sugar on our lips, sugar on our tongues, sugar in our bellies.",
+      "zh": "糖在我们的嘴唇上，糖在我们的舌头上，糖在我们的 bellies（肚子）里。",
+      "start": 1534.97,
+      "end": 1541.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "To a man from Wuxi, a pile of sugar is a pile of gems!",
+      "zh": "对无锡人来说，一堆糖是一堆宝石！",
+      "start": 1541.86,
+      "end": 1547.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We put sugar in our noodles, on our meat, on our fish.",
+      "zh": "我们把糖放在面条里，放在肉上，放在鱼上。",
+      "start": 1548.32,
+      "end": 1552.87
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the winter, it snows sugar, and in the autumn, it rains sugar.",
+      "zh": "冬天，下糖雪，秋天，下糖雨。",
+      "start": 1553.75,
+      "end": 1558.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In Wuxi, when you clean the floor, you find not dust, but sugar on your cloth!",
+      "zh": "在无锡，当你清理地板时，你发现的不是灰尘，而是布上的糖！",
+      "start": 1559.56,
+      "end": 1566.39
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Yes, this is the perfect city for any child with a sweet tooth…’",
+      "zh": "是的，这是任何有 sweet tooth 的孩子的完美城市……”",
+      "start": 1567.67,
+      "end": 1573.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But the children didn’t have to wait long to find out themselves.",
+      "zh": "但孩子们不必等太久就能自己发现。",
+      "start": 1574.37,
+      "end": 1578.18
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When they reached the city, they simply followed the smell of sugar into a restaurant, and then used the universal language of pointing at things to order food.",
+      "zh": "当他们到达城市时，他们只是跟随糖的香味进入一家餐厅，然后使用指东西的通用语言点菜。",
+      "start": 1578.86,
+      "end": 1589.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Soon, a feast had arrived in front of the children!",
+      "zh": "很快，一场盛宴出现在孩子们面前！",
+      "start": 1590.87,
+      "end": 1595.09
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And if giving food that looks sweet but isn’t is a betrayal to someone with a sweet tooth, then giving them food that looks normal but is actually sweet is the most wonderful thing.",
+      "zh": "如果给看起来甜但不甜的食物对有 sweet tooth 的人是 betrayal（背叛），那么给他们看起来正常但实际上甜的食物是最 wonderful（美妙）的事情。",
+      "start": 1595.49,
+      "end": 1609.44
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the children ate their noodles, fish and beef, and found that they were as sweet as cake, sweets and chocolate, they were thrilled!",
+      "zh": "当孩子们吃面条、鱼和牛肉，发现它们像蛋糕、糖果和巧克力一样甜时，他们兴奋极了！",
+      "start": 1609.46,
+      "end": 1620.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, I could eat this all day!’",
+      "zh": "“哦，我可以整天吃这个！”",
+      "start": 1621.3,
+      "end": 1623.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Gretel.",
+      "zh": "Gretel 说。",
+      "start": 1623.68,
+      "end": 1624.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I don’t know where we are,’ said Hansel, ‘but I never want to leave!’",
+      "zh": "“我不知道我们在哪里，”Hansel 说，“但我永远不想离开！”",
+      "start": 1625.64,
+      "end": 1630.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But when they finished their meal, and the waiter brought over the bill, they were not so happy.",
+      "zh": "但当他们吃完饭，服务员带来账单时，他们不那么高兴了。",
+      "start": 1630.49,
+      "end": 1637.93
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Er, Gretel, how are we going to pay for this?’",
+      "zh": "“呃，Gretel，我们怎么付这个？”",
+      "start": 1639.94,
+      "end": 1644.24
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, we are just poor children!’",
+      "zh": "“哦，我们只是可怜的孩子！”",
+      "start": 1646.08,
+      "end": 1649.06
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Gretel.",
+      "zh": "Gretel 说。",
+      "start": 1649.1,
+      "end": 1650.83
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘We have no money!’",
+      "zh": "“我们没有钱！”",
+      "start": 1651.43,
+      "end": 1653.49
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She opened her pockets and showed them that they were empty.",
+      "zh": "她打开口袋，向他们展示口袋是空的。",
+      "start": 1653.57,
+      "end": 1658.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The waiter did not look happy, but he left.",
+      "zh": "服务员看起来不高兴，但他离开了。",
+      "start": 1659.36,
+      "end": 1662.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Great, now let’s run!’",
+      "zh": "“太好了，现在让我们跑！”",
+      "start": 1663.47,
+      "end": 1664.81
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Hansel.",
+      "zh": "Hansel 说。",
+      "start": 1664.87,
+      "end": 1666.17
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But they were so heavy from all the food that they could not run fast, and they were only a few metres down the street when two large hands grabbed them.",
+      "zh": "但他们因为所有食物太重，跑不快，他们只在街上走了几米，两只大手就抓住了他们。",
+      "start": 1666.83,
+      "end": 1678.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘跟我走！’",
+      "zh": "“跟我走！”",
+      "start": 1679.2,
+      "end": 1679.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And before they knew what was happening, a big man had picked them up and carried them away.",
+      "zh": "在他们知道发生了什么之前，一个大个子男人把他们抱起来带走了。",
+      "start": 1679.98,
+      "end": 1686.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He took them to the town prison and threw them inside, locking them behind bars.",
+      "zh": "他把他们带到镇监狱，把他们扔进去，把他们锁在 bars（铁栏）后面。",
+      "start": 1687.31,
+      "end": 1693.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Wait, you can’t put us in prison!’",
+      "zh": "“等等，你不能把我们放进监狱！”",
+      "start": 1694.62,
+      "end": 1696.8
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Gretel.",
+      "zh": "Gretel 说。",
+      "start": 1696.86,
+      "end": 1698.28
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘We’re just kids!’",
+      "zh": "“我们只是孩子！”",
+      "start": 1698.82,
+      "end": 1699.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But naturally, the Chinese policeman did not understand, and he certainly didn’t care.",
+      "zh": "但自然，中国警察不理解，他肯定也不在乎。",
+      "start": 1700.94,
+      "end": 1706.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That night, Hansel and Gretel hugged each other and cried.",
+      "zh": "那天晚上，Hansel 和 Gretel 互相拥抱哭泣。",
+      "start": 1708.09,
+      "end": 1712.6
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They were not cold – it was hot and humid in that city – but they felt sick from all the sugar, and their teeth hurt.",
+      "zh": "他们不冷——那个城市又热又潮湿——但他们因为所有糖感到恶心，牙齿疼痛。",
+      "start": 1713.44,
+      "end": 1721.69
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The next day, they woke up hungry, but fortunately, there was a kind old woman waiting on the other side of the prison bars.",
+      "zh": "第二天，他们醒来饿了，但幸运的是，有一个善良的老妇人在 prison bars（监狱铁栏）另一边等着。",
+      "start": 1722.68,
+      "end": 1731.59
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Unlike the ‘witch’ they’d met in the forest, this woman was beautiful.",
+      "zh": "与他们在森林里遇到的“witch（女巫）”不同，这个女人很美丽。",
+      "start": 1732.71,
+      "end": 1737.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She had red silk clothes, a clean face, and long black hair.",
+      "zh": "她穿着红色丝绸衣服，干净的脸，长长的黑发。",
+      "start": 1737.96,
+      "end": 1743.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She smiled like their mother.",
+      "zh": "她像他们的母亲一样微笑。",
+      "start": 1744.71,
+      "end": 1746.47
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘来，孩子们，吃这个吧。要把身子养壮一点啊。’",
+      "zh": "“来，孩子们，吃这个吧。要把身子养壮一点啊。”",
+      "start": 1748.91,
+      "end": 1750.91
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She passed some rice cakes through the prison bars, and the children didn’t think twice before eating them.",
+      "zh": "她透过 prison bars（监狱铁栏）递过一些米糕，孩子们没有多想就吃了它们。",
+      "start": 1751.35,
+      "end": 1761.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "How lucky they were!",
+      "zh": "他们多幸运啊！",
+      "start": 1761.95,
+      "end": 1763.47
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Over the next few weeks, the children stayed in prison, but the kind old woman came three times a day to give them food.",
+      "zh": "在接下来的几周里，孩子们留在监狱里，但善良的老妇人每天来三次给他们食物。",
+      "start": 1763.51,
+      "end": 1773.1
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "With no way of doing exercise, the children got fatter and fatter, but they were happy there.",
+      "zh": "没有办法锻炼，孩子们越来越胖，但他们在那里很快乐。",
+      "start": 1774.11,
+      "end": 1780.96
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The food was good.",
+      "zh": "食物很好。",
+      "start": 1781.71,
+      "end": 1782.45
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Through the window of the prison, they could see smoke outside – smoke from an oven, perhaps, where the old woman was cooking?",
+      "zh": "透过监狱的窗户，他们可以看到外面的烟——也许是烤箱的烟，老妇人在那里烹饪？",
+      "start": 1783.35,
+      "end": 1792.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘We’ll escape tomorrow,’ they would say, but the next day the old woman’s food was so good that they quickly forgot about escaping.",
+      "zh": "“我们明天逃跑，”他们会说，但第二天老妇人的食物太好了，他们很快就忘记了逃跑。",
+      "start": 1792.9,
+      "end": 1802.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Their mother had raised them to not be quitters, but there was one thing they would never quit: sugar.",
+      "zh": "他们的母亲养育他们不要做 quitters（逃兵），但有一件事他们永远不会 quit（放弃）：糖。",
+      "start": 1803.32,
+      "end": 1810.27
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, you probably know how this story ends.",
+      "zh": "嗯，你可能知道这个故事如何结束。",
+      "start": 1812.29,
+      "end": 1816.02
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It isn’t pretty.",
+      "zh": "它不漂亮。",
+      "start": 1816.92,
+      "end": 1817.7
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A witch is a witch, whether beautiful or ugly, European or Chinese.",
+      "zh": "Witch 就是 witch，无论美丽还是丑陋，欧洲人还是中国人。",
+      "start": 1817.74,
+      "end": 1823.98
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "On one particular day, the smoke outside the prison grew twice as big, and the prison finally became empty.",
+      "zh": "在某一天，监狱外面的烟变得两倍大，监狱终于变空了。",
+      "start": 1824.02,
+      "end": 1834.63
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "On that day, the witch ate a delicious meal.",
+      "zh": "那天，witch（女巫）吃了一顿美味的饭。",
+      "start": 1836.12,
+      "end": 1840.12
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And she didn’t even have to add sugar to her meat.",
+      "zh": "她甚至不必在肉里加糖。",
+      "start": 1841.12,
+      "end": 1844.09
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was already full of it.",
+      "zh": "它已经充满了糖。",
+      "start": 1845.33,
+      "end": 1847.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thank you for listening to this story.",
+      "zh": "谢谢收听这个故事。",
+      "start": 1852.84,
+      "end": 1856.58
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I hope you enjoyed it.",
+      "zh": "希望你喜欢它。",
+      "start": 1856.6,
+      "end": 1859.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I don’t know if Wuxi is really like that.",
+      "zh": "我不知道无锡是否真的像那样。",
+      "start": 1859.74,
+      "end": 1864.15
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I do know that Wuxi is well known for its sugary cuisine.",
+      "zh": "我确实知道无锡以其含糖菜肴而闻名。",
+      "start": 1864.43,
+      "end": 1869.13
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They are probably not so dramatic about it.",
+      "zh": "他们可能没有那么 dramatic（夸张）。",
+      "start": 1869.81,
+      "end": 1872.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I also imagine Wuxi does not have beautiful witches who feed children sweets.",
+      "zh": "我也想象无锡没有美丽的 witches（女巫）喂孩子糖果。",
+      "start": 1873.26,
+      "end": 1879.79
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But then again, I’ve never been there.",
+      "zh": "但话说回来，我从未去过那里。",
+      "start": 1880.45,
+      "end": 1882.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Maybe it does.",
+      "zh": "也许它有。",
+      "start": 1883.17,
+      "end": 1884.01
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In China, anything is possible.",
+      "zh": "在中国，一切皆有可能。",
+      "start": 1884.71,
+      "end": 1886.89
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When I asked my students about Wuxi, many of them did not know where it was, so I don’t think it’s even like that famous within China.",
+      "zh": "当我问我的学生关于无锡时，他们中许多人不知道它在哪里，所以我不认为它在中国甚至那么有名。",
+      "start": 1887.45,
+      "end": 1897.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But the idea of a city where all the food is really sugary kind of amuses me.",
+      "zh": "但一个所有食物都非常含糖的城市的想法有点让我觉得好笑。",
+      "start": 1897.92,
+      "end": 1903.53
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think that’s just very funny.",
+      "zh": "我认为那非常有趣。",
+      "start": 1903.55,
+      "end": 1905.31
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s a fun idea.",
+      "zh": "这是一个有趣的想法。",
+      "start": 1905.45,
+      "end": 1906.83
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It certainly works well in a fairytale.",
+      "zh": "它在童话中肯定效果很好。",
+      "start": 1906.85,
+      "end": 1909.05
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Anyway, if you enjoyed this story and you want to support me and you want to get some bonus content, you should join Easy Stories in English Premium, the special magical No Witches version of the podcast where you also get no advertisements.",
+      "zh": "总之，如果你喜欢这个故事，你想支持我，你想获得一些 bonus 内容，你应该加入 Easy Stories in English Premium，播客的特殊魔法无女巫版，你也可以没有广告。",
+      "start": 1910.47,
+      "end": 1928.68
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Oh my God!",
+      "zh": "哦我的天！",
+      "start": 1929.22,
+      "end": 1929.84
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This episode is coming out just before New Year’s Eve, and I normally do a special episode for New Year’s Eve, but I was lacking inspiration for a New Year’s-themed story this month.",
+      "zh": "这一集在除夕前推出，我通常为除夕做一集特别节目，但我这个月缺乏新年主题故事的灵感。",
+      "start": 1929.88,
+      "end": 1944.19
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "However, I am going to do a bonus episode where I reflect on the whole year of 2025 and I go through my Spotify Wrapped.",
+      "zh": "然而，我将做一集 bonus，我回顾整个 2025 年，我过我的 Spotify Wrapped。",
+      "start": 1944.87,
+      "end": 1955.17
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So you know how Spotify makes this report called Wrapped that tells you about all of your listening for the year?",
+      "zh": "你知道 Spotify 如何制作这个叫 Wrapped 的报告，告诉你你全年的所有收听？",
+      "start": 1956.16,
+      "end": 1962.43
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, for us podcasters, we also get a Spotify Wrapped for our podcast telling us about how many people listened, where they’re listening from, what the most popular episode was and so on.",
+      "zh": "嗯，对于我们播客主来说，我们也得到我们播客的 Spotify Wrapped，告诉我们有多少人收听，他们从哪里收听，最受欢迎的剧集是什么等等。",
+      "start": 1962.99,
+      "end": 1976.49
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So in this bonus episode, I am going to go through my Spotify Wrapped and talk about it with you because it’s interesting, but it’s maybe not super important to like everyone on the podcast.",
+      "zh": "所以在这集 bonus 中，我将过我的 Spotify Wrapped 并与你谈论它，因为它有趣，但它可能对播客上的每个人来说不是超级重要。",
+      "start": 1976.76,
+      "end": 1990.17
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s maybe a bit more technical, and as I said, I will reflect on the whole year of 2025 in this bonus episode because, oh my God, 2025 has been a crazy year!",
+      "zh": "它可能有点更技术性，正如我所说，我将在这集 bonus 中回顾整个 2025 年，因为，哦我的天，2025 年是疯狂的一年！",
+      "start": 1990.19,
+      "end": 2002.55
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I moved to China for one thing.",
+      "zh": "我搬到了中国，这是一件事。",
+      "start": 2002.57,
+      "end": 2005.54
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So there we go.",
+      "zh": "所以就是这样。",
+      "start": 2005.78,
+      "end": 2006.66
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thanks again for listening and if you want to join Easy Stories in English Premium and get ad-free episodes and this bonus content, just go to EasyStoriesInEnglish.com/Support, S-U-P-P-O-R-T.",
+      "zh": "再次感谢收听，如果你想加入 Easy Stories in English Premium，获得无广告剧集和这个 bonus 内容，只需去 EasyStoriesInEnglish.com/Support，S-U-P-P-O-R-T。",
+      "start": 2006.68,
+      "end": 2021.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s EasyStoriesInEnglish.com/Support, S-U-P-P-O-R-T, or just find the link in the description below.",
+      "zh": "那是 EasyStoriesInEnglish.com/Support，S-U-P-P-O-R-T，或者只在下面的简介中找到链接。",
+      "start": 2022.96,
+      "end": 2033.38
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s much easier.",
+      "zh": "那容易得多。",
+      "start": 2033.4,
+      "end": 2034.56
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Woo!",
+      "zh": "哇！",
+      "start": 2035.1,
+      "end": 2035.42
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am recording this before work and I’m in such a crazy mood.",
+      "zh": "我在上班前录这个，我心情如此疯狂。",
+      "start": 2035.8,
+      "end": 2039.73
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m going to go to work and, mm, make all the kids cry or go ‘Ah!’",
+      "zh": "我要去上班，嗯，让所有孩子哭或发出“啊！”",
+      "start": 2039.77,
+      "end": 2047.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One of the two.",
+      "zh": "两者之一。",
+      "start": 2047.44,
+      "end": 2048.07
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One of the two.",
+      "zh": "两者之一。",
+      "start": 2048.11,
+      "end": 2049.37
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I will cause the children to have a strong emotional reaction.",
+      "zh": "我将引起孩子们强烈的情绪反应。",
+      "start": 2049.39,
+      "end": 2053.64
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Maybe positive, maybe negative.",
+      "zh": "也许积极，也许消极。",
+      "start": 2054.07,
+      "end": 2056.3
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We will see.",
+      "zh": "我们将看到。",
+      "start": 2056.8,
+      "end": 2057.46
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Okay, bye!",
+      "zh": "好的，拜拜！",
+      "start": 2058.12,
+      "end": 2058.78
+    }
+  ],
+  "duration": 2105,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/01/7f268cdc-61a4-45af-80b8-c4f76af47b05.mp3"
+}

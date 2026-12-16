@@ -41,9 +41,15 @@ jobs:
           node scripts/fetch-the-english-we-speak.mjs
           node scripts/fetch-6-minute-english.mjs
           node scripts/fetch-learning-english-from-the-news.mjs
+      - name: Fetch latest episodes (DEEE/EnglishPod/Easy Stories/Curious Minds)
+        run: |
+          node scripts/fetch-daily-easy-english-expression.mjs
+          node scripts/fetch-englishpod.mjs
+          node scripts/fetch-easy-stories-in-english.mjs
+          node scripts/fetch-curious-minds.mjs
       - name: Commit catalog if changed
         run: |
-          PATHS="public/data/episodes.json public/data/spotlight public/data/learning-english-stories public/data/english-in-a-minute public/data/the-english-we-speak public/data/6-minute-english public/data/learning-english-from-the-news"
+          PATHS="public/data/episodes.json public/data/spotlight public/data/learning-english-stories public/data/english-in-a-minute public/data/the-english-we-speak public/data/6-minute-english public/data/learning-english-from-the-news public/data/daily-easy-english-expression public/data/englishpod public/data/easy-stories-in-english public/data/curious-minds"
           if git diff --quiet -- $PATHS && [ -z "$(git status --porcelain -- $PATHS)" ]; then
             echo "catalog unchanged"
           else

@@ -1,0 +1,1665 @@
+{
+  "id": "cm-644",
+  "pid": "39a319b2d32b6fabc2fd9ed2bafe433d",
+  "title": "#644 | The Science of Memory",
+  "date": "2026-11-20",
+  "status": "ready",
+  "audioUrl": "https://p.podderapp.com/7325297561/dts.podtrac.com/redirect.mp3/media.transistor.fm/4827f65b/82a6f947.mp3",
+  "pageUrl": "https://www.leonardoenglish.com/podcasts/science-of-memory",
+  "vocab": [
+    {
+      "definition": "a sudden attack of illness, often involving uncontrolled movements",
+      "term": "seizure",
+      "zh": "癫痫发作；痉挛"
+    },
+    {
+      "definition": "a memory of something from the past",
+      "term": "recollection",
+      "zh": "回忆；记忆"
+    },
+    {
+      "definition": "a very small sign or amount left behind",
+      "term": "trace",
+      "zh": "痕迹"
+    },
+    {
+      "definition": "to store something in an organised way for later use",
+      "term": "file away",
+      "zh": "归档；存入记忆"
+    },
+    {
+      "definition": "the point at which something starts to happen or have an effect",
+      "term": "threshold",
+      "zh": "阈值；临界点"
+    },
+    {
+      "definition": "someone who saw an event happen and can describe it",
+      "term": "eyewitness",
+      "zh": "目击者"
+    },
+    {
+      "definition": "clear, strong and easy to picture in the mind",
+      "term": "vivid",
+      "zh": "生动的；鲜明的"
+    },
+    {
+      "definition": "trying to learn a lot in a very short time before an exam",
+      "term": "cramming",
+      "zh": "临时抱佛脚；填鸭式学习"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alastair Budge",
+      "en": "Hello, hello, hello, and welcome to English Learning for Curious Minds, by Leonardo English, the show where you can listen to fascinating stories and learn weird and wonderful things about the world at the same time as improving your English.",
+      "zh": "你好，你好，你好，欢迎收听 Leonardo English 的《English Learning for Curious Minds》，在这里你可以一边听引人入胜的故事、了解世界上奇妙有趣的事，一边提高英语。",
+      "start": 5.59,
+      "end": 20.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, and today we are going to be talking about the science of memory.",
+      "zh": "我是 Alastair Budge，今天我们要谈记忆的科学。",
+      "start": 21.11,
+      "end": 26.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "We'll meet a man who lost the ability to remember, find out why your brain is built to forget, ask whether you can really train your memory, and look at how that might apply, or might not apply, to learning a new language.",
+      "zh": "我们将认识一个失去记忆能力的人，了解为什么你的大脑生来就会遗忘，询问你是否真的能训练记忆，并看看这如何适用于、或可能不适用于学习一门新语言。",
+      "start": 27.31,
+      "end": 42.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK then, let's not waste a minute and get right into it.",
+      "zh": "好了，不要浪费一分钟，我们直接开始。",
+      "start": 81.31,
+      "end": 85.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is September of 1953, and in a hospital in Hartford, Connecticut, a young man is being prepared for brain surgery.",
+      "zh": "1953年9月，在康涅狄格州哈特福德的一家医院，一名年轻人正在为脑部手术做准备。",
+      "start": 86.65,
+      "end": 97.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His name is Henry Molaison.",
+      "zh": "他的名字是亨利·莫莱森。",
+      "start": 97.96,
+      "end": 99.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He is 27 years old, polite, good with numbers, and desperately ill.",
+      "zh": "他27岁，彬彬有礼，擅长数字，病得很重。",
+      "start": 100.62,
+      "end": 105.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry has severe epilepsy.",
+      "zh": "亨利患有严重的癫痫。",
+      "start": 107.08,
+      "end": 109.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He has suffered from seizures since he was a boy, and by now they are so frequent and so violent that he cannot live any semblance of a normal life.",
+      "zh": "他从小就遭受癫痫发作，到现在发作如此频繁、如此剧烈，以至于他无法过任何像样的正常生活。",
+      "start": 110.3,
+      "end": 121.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He has tried medication, but it has done almost nothing.",
+      "zh": "他试过药物，但几乎没有效果。",
+      "start": 122.03,
+      "end": 126.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So his surgeon, a confident man named William Scoville, proposes something radical.",
+      "zh": "所以他的外科医生，一位自信的威廉·斯科维尔医生，提出了一个激进的方案。",
+      "start": 126.98,
+      "end": 133.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He will open Henry's skull and remove the part of the brain where he believes the seizures begin.",
+      "zh": "他将打开亨利的头骨，移除他认为癫痫发作开始的大脑部分。",
+      "start": 134.17,
+      "end": 142.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Specifically, he will remove a small, curved structure that sits deep inside each side of the brain.",
+      "zh": "具体来说，他将移除大脑两侧深处的一个小而弯曲的结构。",
+      "start": 143.34,
+      "end": 149.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is called the hippocampus, from the Greek word for seahorse, because that is roughly what it looks like.",
+      "zh": "它叫海马体，源自希腊语“海马”，因为它大致长得像海马。",
+      "start": 150.61,
+      "end": 157.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What the hippocampus does, back then at least, was a bit of a mystery.",
+      "zh": "至少在当时，海马体的作用有点神秘。",
+      "start": 159.03,
+      "end": 163.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Still, in 1953, this is not considered reason enough to leave it alone.",
+      "zh": "尽管如此，在1953年，这不被认为是放过它的充分理由。",
+      "start": 164.05,
+      "end": 169.5
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The operation, in one sense, works.",
+      "zh": "手术在某种意义上成功了。",
+      "start": 170.66,
+      "end": 173.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The doctor opens up young Henry, removes the hippocampus, and sews everything back together.",
+      "zh": "医生打开年轻的亨利，移除海马体，把一切缝合回去。",
+      "start": 173.64,
+      "end": 179.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry recovers well, he can walk and talk, his intelligence is untouched, and his personality is the same as ever.",
+      "zh": "亨利恢复得很好，他能走能说，智力未受影响，性格和以往一样。",
+      "start": 181.06,
+      "end": 189.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And importantly, the seizures become much less severe.",
+      "zh": "重要的是，癫痫发作变得轻微得多。",
+      "start": 190.24,
+      "end": 194.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But it soon becomes clear that something is terribly wrong.",
+      "zh": "但很快就清楚了，有些事情严重不对劲。",
+      "start": 195.19,
+      "end": 199.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry can remember his childhood.",
+      "zh": "亨利能记得他的童年。",
+      "start": 200.4,
+      "end": 202.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He can remember his parents, the Great Depression, and the war.",
+      "zh": "他能记得他的父母、大萧条和战争。",
+      "start": 202.82,
+      "end": 206.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What he cannot do is make a single new memory.",
+      "zh": "他不能做的是形成任何新的记忆。",
+      "start": 207.54,
+      "end": 212.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A doctor comes into his room, introduces herself, chats with him for half an hour, and leaves.",
+      "zh": "一位医生走进他的房间，自我介绍，与他聊半小时，然后离开。",
+      "start": 213.24,
+      "end": 219.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Five minutes later she returns, and for Henry, it is the first time they have ever met.",
+      "zh": "五分钟后她回来，对亨利来说，这是他们第一次见面。",
+      "start": 220.04,
+      "end": 225.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry can still hold a conversation.",
+      "zh": "亨利仍然能交谈。",
+      "start": 226.7,
+      "end": 229.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He can keep a number in his head for about half a minute, as long as he keeps repeating it to himself.",
+      "zh": "只要他不断对自己重复，他能在脑中保持一个数字约半分钟。",
+      "start": 229.67,
+      "end": 235.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The moment his attention moves on, it is gone.",
+      "zh": "他的注意力一转移，它就消失了。",
+      "start": 236.47,
+      "end": 239.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He reads the same magazines again and again, because he has no recollection of ever having read them.",
+      "zh": "他一遍又一遍地读同样的杂志，因为他不记得曾经读过它们。",
+      "start": 241.08,
+      "end": 247.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He eats lunch, and twenty minutes later not only can he not tell you what he had for lunch, he cannot say for certain whether he has even had it.",
+      "zh": "他吃午餐，二十分钟后他不仅不能告诉你他午餐吃了什么，他甚至不能确定他是否吃过。",
+      "start": 248.49,
+      "end": 257.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Every time he is told that his uncle has died, he breaks down in tears as if hearing it for the first time.",
+      "zh": "每次被告知叔叔去世，他都会泪流满面，好像第一次听到。",
+      "start": 258.99,
+      "end": 266.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry Molaison lived like this for the next 55 years.",
+      "zh": "亨利·莫莱森这样生活了接下来55年。",
+      "start": 267.6,
+      "end": 271.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Scientists studied him for the rest of his life, and he could not remember any of them.",
+      "zh": "科学家们研究了他余生，他不记得他们中的任何一个。",
+      "start": 272.5,
+      "end": 277.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When he died in 2008, the world finally learnt his full name: he had been known in hundreds of scientific papers simply as H.M.",
+      "zh": "2008年他去世时，世界终于得知他的全名：他在数百篇科学论文中只被称为 H.M.。",
+      "start": 278.95,
+      "end": 289.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It sounds like a tragedy, and it was.",
+      "zh": "这听起来像悲剧，确实是悲剧。",
+      "start": 291.04,
+      "end": 294.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But what happened to Henry probably taught us more about memory than almost any other experiment in history.",
+      "zh": "但亨利身上发生的事情可能比历史上几乎任何其他实验都教会我们更多关于记忆的知识。",
+      "start": 295.01,
+      "end": 302.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Before Henry, many scientists believed that memory was spread evenly throughout the brain, like a song sung by a choir.",
+      "zh": "在亨利之前，许多科学家相信记忆均匀分布在整个大脑中，像合唱团唱的歌。",
+      "start": 303.47,
+      "end": 313.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Every singer knows every song.",
+      "zh": "每个歌手都知道每首歌。",
+      "start": 314.0,
+      "end": 315.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Take away a few singers, and you can still hear every song, just a little more faintly.",
+      "zh": "带走几个歌手，你仍然能听到每首歌，只是稍微微弱一点。",
+      "start": 315.88,
+      "end": 321.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Remove a bit of the brain, and you would lose a bit of everything.",
+      "zh": "移除大脑的一部分，你会失去一切的一部分。",
+      "start": 322.48,
+      "end": 325.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry proved this was wrong.",
+      "zh": "亨利证明这是错的。",
+      "start": 327.1,
+      "end": 329.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Memory depended on specific structures, and the hippocampus was clearly one of the most important.",
+      "zh": "记忆依赖于特定结构，海马体显然是最重要的之一。",
+      "start": 330.44,
+      "end": 337.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Without it, new experiences simply could not be turned into lasting memories.",
+      "zh": "没有它，新的体验无法转化为持久记忆。",
+      "start": 338.65,
+      "end": 343.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And there was a second, stranger discovery.",
+      "zh": "还有第二个更奇怪的发现。",
+      "start": 345.62,
+      "end": 349.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A young researcher called Brenda Milner gave Henry a drawing task.",
+      "zh": "一位名叫布伦达·米尔纳的年轻研究员给亨利一个绘画任务。",
+      "start": 350.0,
+      "end": 355.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had to trace a star shape while looking only at his hand in the mirror.",
+      "zh": "他必须只看着镜子中的手描摹星形。",
+      "start": 356.69,
+      "end": 361.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It might sound easy, but it's surprisingly difficult.",
+      "zh": "这听起来可能容易，但出乎意料地难。",
+      "start": 362.77,
+      "end": 365.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I promise.",
+      "zh": "我保证。",
+      "start": 366.19,
+      "end": 366.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I tried it because I too thought it sounded easy, but it really isn't.",
+      "zh": "我试过，因为我也以为听起来容易，但真的不是。",
+      "start": 366.89,
+      "end": 370.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry was terrible at it, as everyone is in the beginning.",
+      "zh": "亨利做得很糟，就像每个人一开始一样。",
+      "start": 371.94,
+      "end": 375.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But day after day, he got better, at exactly the rate a healthy person would.",
+      "zh": "但日复一日，他进步了，恰好以健康人的速度。",
+      "start": 376.74,
+      "end": 382.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And every single day, he insisted he had never seen the task before in his life.",
+      "zh": "每一天，他坚持说他一生从未见过这个任务。",
+      "start": 383.26,
+      "end": 389.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His hands had learnt the skill, but he had no memory of learning it.",
+      "zh": "他的手学会了技能，但他没有学习它的记忆。",
+      "start": 390.14,
+      "end": 395.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, this tells us something important: memory is not one single thing.",
+      "zh": "这告诉我们一件重要的事：记忆不是单一的东西。",
+      "start": 396.64,
+      "end": 402.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There is the memory for facts and events, the kind Henry Molaison lost.",
+      "zh": "有对事实和事件的记忆，亨利·莫莱森失去的那种。",
+      "start": 403.11,
+      "end": 408.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And there is the memory for skills, for riding a bicycle or typing or tracing a star in the mirror, which lives in different parts of the brain entirely.",
+      "zh": "还有对技能的记忆，骑自行车或打字或在镜子中描摹星星，它位于大脑完全不同的部分。",
+      "start": 408.93,
+      "end": 419.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, let's talk about what is actually happening in your head when you remember something.",
+      "zh": "现在，让我们谈谈当你记住某事时，你头脑中实际发生什么。",
+      "start": 421.02,
+      "end": 426.86
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When you experience something, your brain does not file it away like a video recording.",
+      "zh": "当你经历某事时，你的大脑不会像视频录像一样把它存档。",
+      "start": 428.02,
+      "end": 434.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Instead, groups of brain cells, called neurons, fire together in a particular pattern.",
+      "zh": "相反，被称为神经元的脑细胞群以特定模式一起放电。",
+      "start": 435.01,
+      "end": 441.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Remembering is, roughly speaking, the brain recreating that pattern later on.",
+      "zh": "粗略地说，回忆是大脑后来重建那个模式。",
+      "start": 442.53,
+      "end": 448.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The hippocampus acts as a kind of director.",
+      "zh": "海马体扮演某种导演的角色。",
+      "start": 449.83,
+      "end": 453.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It binds together the sights, sounds and feelings of an experience, and then, over time, it helps transfer the important bits into long-term storage across the brain.",
+      "zh": "它把体验的景象、声音和感受结合在一起，然后随着时间推移，帮助把重要部分转移到大脑各处的长期存储中。",
+      "start": 453.45,
+      "end": 465.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A lot of that transfer happens while you sleep.",
+      "zh": "许多转移发生在你睡觉时。",
+      "start": 466.21,
+      "end": 469.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When you sleep, your brain replays the day's experiences, strengthening some connections and letting others fade.",
+      "zh": "当你睡觉时，你的大脑重播一天的经历，强化一些连接，让其他连接消退。",
+      "start": 469.92,
+      "end": 477.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This is one reason, it's thought, why students who sleep well before an exam tend to do better than students who stay up all night studying.",
+      "zh": "据认为，这是为什么考试前睡得好的学生往往比整夜学习的学生表现更好的原因之一。",
+      "start": 478.46,
+      "end": 488.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And here is the remarkable thing: this system physically changes shape depending on how you use it.",
+      "zh": "非凡之处在于：这个系统会根据你如何使用它而物理地改变形状。",
+      "start": 490.04,
+      "end": 498.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The best evidence for this comes from London taxi drivers.",
+      "zh": "最好的证据来自伦敦出租车司机。",
+      "start": 499.4,
+      "end": 503.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To drive a traditional black cab in London, not your run-of-the-mill Uber, you must pass a test called The Knowledge.",
+      "zh": "要在伦敦驾驶传统的黑色出租车，不是普通的优步，你必须通过一个叫“知识”的测试。",
+      "start": 504.68,
+      "end": 512.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This requires you to memorise around 25,000 streets and thousands of landmarks.",
+      "zh": "这要求你记住约25,000条街道和数千个地标。",
+      "start": 514.07,
+      "end": 521.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It typically takes three to four years of study, and many people fail.",
+      "zh": "通常需要三到四年学习，许多人失败。",
+      "start": 522.48,
+      "end": 527.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the year 2000, researchers at University College London scanned the brains of these taxi drivers.",
+      "zh": "2000年，伦敦大学学院的研究人员扫描了这些出租车司机的大脑。",
+      "start": 528.1,
+      "end": 535.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The back part of their hippocampus was larger than average.",
+      "zh": "他们海马体的后部比平均大。",
+      "start": 536.2,
+      "end": 540.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the longer a driver had been doing the job, the larger it was.",
+      "zh": "司机做这份工作的时间越长，它越大。",
+      "start": 541.02,
+      "end": 545.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But that raised an obvious question.",
+      "zh": "但这提出了一个明显的问题。",
+      "start": 546.89,
+      "end": 549.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Perhaps people with a larger hippocampus were simply better at learning the map, and more likely to become taxi drivers in the first place.",
+      "zh": "也许海马体较大的人更擅长学习地图，一开始更有可能成为出租车司机。",
+      "start": 549.78,
+      "end": 558.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So in 2011, the same team followed a group of trainees over the years they spent studying.",
+      "zh": "所以在2011年，同一团队在学员学习的几年里跟踪了一组学员。",
+      "start": 559.49,
+      "end": 567.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The ones who passed The Knowledge showed growth in their hippocampus.",
+      "zh": "通过“知识”的人海马体显示出增长。",
+      "start": 568.86,
+      "end": 573.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The ones who failed, or gave up, did not.",
+      "zh": "失败或放弃的人没有。",
+      "start": 574.18,
+      "end": 577.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Their brains had grown to fit the map, in the same way that someone who lifts weights every day gets bigger biceps.",
+      "zh": "他们的大脑已经长大以适应地图，就像每天举重的人二头肌变大一样。",
+      "start": 578.25,
+      "end": 586.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So if memory is this powerful, and this adaptable, why does it so often fail us?",
+      "zh": "如果记忆如此强大、如此适应，为什么它如此经常让我们失望？",
+      "start": 588.37,
+      "end": 594.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Why do you walk into a room and forget why you came in?",
+      "zh": "为什么你走进一个房间却忘记为什么进来？",
+      "start": 595.26,
+      "end": 598.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Why can you not remember the name of someone you met an hour ago?",
+      "zh": "为什么你记不住一小时前见过的人的名字？",
+      "start": 599.31,
+      "end": 602.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The first person to study this scientifically was a late 19th-century German psychologist called Hermann Ebbinghaus.",
+      "zh": "第一个科学研究这个问题的人是19世纪末德国心理学家赫尔曼·艾宾浩斯。",
+      "start": 604.28,
+      "end": 612.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Ebbinghaus had no laboratory and no volunteers, so he experimented on himself.",
+      "zh": "艾宾浩斯没有实验室和志愿者，所以他在自己身上做实验。",
+      "start": 614.11,
+      "end": 620.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He invented thousands of nonsense syllables, meaningless combinations of letters like \"ZOF\" and \"KEB\", and he memorised list after list of them, then tested himself at different intervals.",
+      "zh": "他发明了数千个无意义音节，像“ZOF”和“KEB”这样无意义的字母组合，他记住一列又一列，然后在不同间隔测试自己。",
+      "start": 621.92,
+      "end": 637.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was possibly the most boring research project ever conducted.",
+      "zh": "这可能是有史以来最无聊的研究项目。",
+      "start": 638.47,
+      "end": 642.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was also one of the most important.",
+      "zh": "它也是最重要的之一。",
+      "start": 643.69,
+      "end": 645.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Ebbinghaus found that forgetting follows a curve.",
+      "zh": "艾宾浩斯发现遗忘遵循一条曲线。",
+      "start": 647.27,
+      "end": 651.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You lose a huge amount very quickly, more than half within the first day, and then the curve flattens out.",
+      "zh": "你很快失去大量，第一天内超过一半，然后曲线变平。",
+      "start": 652.33,
+      "end": 659.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What survives the first few days tends to stick around much longer.",
+      "zh": "存活过最初几天的内容往往能保持更久。",
+      "start": 660.47,
+      "end": 665.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He also found that reviewing helps, especially when the reviews are spread out.",
+      "zh": "他还发现复习有帮助，尤其是当复习分散时。",
+      "start": 666.38,
+      "end": 671.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Each time you go back over something, the memory comes back stronger, and fades more slowly the next time.",
+      "zh": "每次你回顾某事，记忆回来时更强，下次消退得更慢。",
+      "start": 672.96,
+      "end": 679.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Review it a few days later, then a week, then a month, and eventually it becomes almost permanent.",
+      "zh": "几天后复习，然后一周，然后一个月，最终它变得几乎永久。",
+      "start": 680.58,
+      "end": 687.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If you've ever used a flashcard app to learn English vocabulary, and the app mysteriously decides when to show you each word, that is the ghost of Hermann Ebbinghaus, still setting the schedule almost a century and a half later.",
+      "zh": "如果你曾经用闪卡应用学习英语词汇，应用神秘地决定何时向你展示每个单词，那是赫尔曼·艾宾浩斯的幽灵，近一个半世纪后仍在设定时间表。",
+      "start": 688.28,
+      "end": 704.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, it's tempting to see forgetting as a design fault, a bug, but scientists who study memory generally see it the other way around.",
+      "zh": "把遗忘看作设计缺陷、一个很诱人，但研究记忆的科学家通常反过来看。",
+      "start": 705.27,
+      "end": 716.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Your brain is bombarded with information every waking second: every face on the bus, every word of every conversation, every parked car on the street.",
+      "zh": "你的大脑在清醒的每一秒都被信息轰炸：公交车上的每张脸、每次对话的每个词、街上每辆停着的车。",
+      "start": 718.3,
+      "end": 728.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If you kept all of it, finding the useful parts would be like finding one particular grain of sand on a beach.",
+      "zh": "如果你保留全部，找到有用部分就像在海滩上找一粒特定的沙子。",
+      "start": 729.85,
+      "end": 737.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Forgetting is the filter.",
+      "zh": "遗忘是过滤器。",
+      "start": 738.32,
+      "end": 740.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The brain keeps what seems important, what is repeated, what carries emotion, and then it just discards the rest.",
+      "zh": "大脑保留似乎重要的、重复的、带有情感的，然后丢弃其余的。",
+      "start": 741.36,
+      "end": 750.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There are, as you may know, a small number of people with a condition that lets them remember almost every day of their lives in detail, with a sort of perfect diary of their own lives.",
+      "zh": "如你所知，有少数人患有一种病，让他们能详细记住一生中几乎每一天，有某种自己生活的完美日记。",
+      "start": 751.57,
+      "end": 763.5
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You might expect them to be extraordinarily happy or extraordinarily successful.",
+      "zh": "你可能期望他们异常幸福或异常成功。",
+      "start": 764.74,
+      "end": 769.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In interviews, many describe their memory as exhausting; old arguments and embarrassments stay as fresh and as painful as the day they happened.",
+      "zh": "在采访中，许多人描述他们的记忆令人疲惫；旧争吵和尴尬保持新鲜和痛苦，就像发生那天一样。",
+      "start": 770.62,
+      "end": 780.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Forgetting, these people remind us, is a kind of mercy.",
+      "zh": "这些人提醒我们，遗忘是一种仁慈。",
+      "start": 781.89,
+      "end": 785.48
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Even the most annoying memory failures usually have a sensible explanation.",
+      "zh": "即使最恼人的记忆失败通常也有合理的解释。",
+      "start": 786.66,
+      "end": 792.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For example, you might sometimes walk into a room and forget why you came in.",
+      "zh": "例如，你有时走进一个房间，忘记为什么进来。",
+      "start": 793.3,
+      "end": 798.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Psychologists have actually studied this, and the answer seems to be the doorway itself.",
+      "zh": "心理学家实际上研究过这个，答案似乎是门本身。",
+      "start": 799.48,
+      "end": 806.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In experiments, people carrying out simple tasks became more forgetful the moment they passed through a door, even in a virtual building on a computer screen.",
+      "zh": "在实验中，执行简单任务的人在穿过一扇门的瞬间变得更健忘，即使在电脑屏幕上的虚拟建筑中也是如此。",
+      "start": 807.6,
+      "end": 819.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The brain appears to treat each room as a separate scene, filing away the old one as you cross the threshold, ready for whatever the new one brings.",
+      "zh": "大脑似乎把每个房间当作独立场景，当你跨过门槛时把旧的存档，为新的做好准备。",
+      "start": 820.35,
+      "end": 831.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So when you stand in the kitchen wondering what you came for, your memory has not failed.",
+      "zh": "所以当你站在厨房里想你来干什么时，你的记忆没有失败。",
+      "start": 832.23,
+      "end": 837.86
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It has just tidied up slightly too enthusiastically, like a waiter taking your plate before you have finished.",
+      "zh": "它只是整理得稍微太热情了，像服务员在你吃完前拿走你的盘子。",
+      "start": 838.4,
+      "end": 845.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There is one gap in your memory, by the way, that nothing can fill.",
+      "zh": "顺便说一句，你记忆中有一个缺口，什么都填补不了。",
+      "start": 846.92,
+      "end": 851.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Almost nobody can remember anything from before the age of about three, and the years up to six or seven survive only in fragments.",
+      "zh": "几乎没人能记得大约三岁之前的任何事，六七岁之前的岁月只以碎片形式存活。",
+      "start": 852.22,
+      "end": 862.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Scientists call this infantile amnesia.",
+      "zh": "科学家称之为婴儿期遗忘。",
+      "start": 863.69,
+      "end": 866.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The leading explanation is that the hippocampus, our director of memories, is still under construction, in development, in those years, and that without language, experiences are hard to file in a form that the adult mind can find again.",
+      "zh": "主要解释是海马体，我们记忆的导演，在那些年仍在建设中、发育中，没有语言，体验很难以成年心智能再次找到的形式存档。",
+      "start": 868.05,
+      "end": 885.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A study published in 2025, however, suggests there may be more to it.",
+      "zh": "然而，2025年发表的一项研究表明可能还有更多。",
+      "start": 886.43,
+      "end": 889.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Researchers at Yale scanned the brains of babies as young as one, and found that the hippocampus was already storing memories.",
+      "zh": "耶鲁大学的研究人员扫描了年仅一岁的婴儿的大脑，发现海马体已经在存储记忆。",
+      "start": 894.0,
+      "end": 903.39
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So what this suggests is that the memories may be made, but just become impossible to find.",
+      "zh": "这表明记忆可能被形成，但只是变得不可能找到。",
+      "start": 904.13,
+      "end": 910.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Whatever the cause, your first steps, your first words, the moment you first saw your parents: of course all of it happened, but you have no memory of it.",
+      "zh": "无论原因如何，你的第一步、你的第一句话、你第一次看到父母的时刻：当然一切都发生了，但你没有它的记忆。",
+      "start": 911.21,
+      "end": 921.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK, so far we have talked about memories fading.",
+      "zh": "到目前为止我们谈了记忆消退。",
+      "start": 922.96,
+      "end": 925.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What is perhaps more unsettling is how memories change.",
+      "zh": "也许更令人不安的是记忆如何改变。",
+      "start": 926.12,
+      "end": 930.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Remember that your brain does not store recordings; it recreates patterns.",
+      "zh": "记住你的大脑不存储录像；它重建模式。",
+      "start": 931.29,
+      "end": 936.34
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And every time you recall a memory, you are rebuilding it, and the rebuilt version can pick up errors.",
+      "zh": "每次你回忆一段记忆，你都在重建它，重建的版本可能拾取错误。",
+      "start": 937.14,
+      "end": 945.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Details get borrowed from other memories, from photographs, from stories other people have told you.",
+      "zh": "细节从其他记忆、照片、别人告诉你的故事中借来。",
+      "start": 946.14,
+      "end": 952.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then, to continue the analogy, the edited version gets saved in place of the original.",
+      "zh": "然后，继续这个类比，编辑后的版本被保存来代替原版。",
+      "start": 953.56,
+      "end": 959.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, every time you remember something, you are most probably remembering it slightly differently.",
+      "zh": "换句话说，每次你记住某事，你很可能记得略有不同。",
+      "start": 961.12,
+      "end": 968.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The scientist who has done a lot of work to prove this is an American psychologist called Elizabeth Loftus.",
+      "zh": "做大量工作证明这一点的科学家是一位名叫伊丽莎白·洛夫特斯的美国心理学家。",
+      "start": 970.0,
+      "end": 977.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In one famous experiment in the 1970s, Loftus showed people films of car accidents and then asked them questions.",
+      "zh": "在20世纪70年代一个著名的实验中，洛夫特斯向人们展示车祸影片，然后问他们问题。",
+      "start": 979.02,
+      "end": 988.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some were asked how fast the cars were going when they \"hit\" each other.",
+      "zh": "有些人被问汽车“撞”在一起时速度多快。",
+      "start": 989.1,
+      "end": 994.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Others were asked how fast the cars were going when they \"smashed into\" each other.",
+      "zh": "其他人被问汽车“猛撞”在一起时速度多快。",
+      "start": 995.33,
+      "end": 1000.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As you probably know, the word \"smash\" has an implication of high speed, whereas \"hit\" doesn't; it just means to come into contact with something else.",
+      "zh": "你大概知道，“猛撞”一词暗示高速，而“撞”没有；它只是意味着与别的东西接触。",
+      "start": 1002.16,
+      "end": 1012.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So the people were shown the same film, but asked with one different word in the question.",
+      "zh": "人们被展示同一部影片，但问题中有一个词不同。",
+      "start": 1013.45,
+      "end": 1019.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The \"smashed\" group estimated higher speeds, and a week later, they were far more likely to remember seeing broken glass in the film.",
+      "zh": "“猛撞”组估计速度更高，一周后，他们更有可能记得在影片中看到碎玻璃。",
+      "start": 1020.98,
+      "end": 1030.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was no broken glass.",
+      "zh": "没有碎玻璃。",
+      "start": 1031.75,
+      "end": 1033.25
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Loftus then went further.",
+      "zh": "洛夫特斯然后更进一步。",
+      "start": 1034.55,
+      "end": 1036.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In a study in the 1990s, she and her colleagues convinced adult volunteers that, as children, they had once been lost in a shopping centre and rescued by a kind stranger.",
+      "zh": "在20世纪90年代的一项研究中，她和同事说服成年志愿者，他们小时候曾在购物中心迷路，被一位好心的陌生人救了。",
+      "start": 1037.23,
+      "end": 1049.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The event was invented; the researchers had checked with the volunteers' families.",
+      "zh": "事件是编造的；研究人员已向志愿者的家人核实。",
+      "start": 1050.45,
+      "end": 1055.25
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "About one in four participants came to remember it anyway.",
+      "zh": "约四分之一参与者还是记住了它。",
+      "start": 1056.62,
+      "end": 1060.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some added their own details: the old man's flannel shirt, the feeling of panic, the telling-off from their mother afterwards.",
+      "zh": "有些人添加了自己的细节：老人的法兰绒衬衫、恐慌的感觉、之后母亲的责骂。",
+      "start": 1061.61,
+      "end": 1070.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They were not lying, they were not knowingly telling something false.",
+      "zh": "他们没有撒谎，他们没有明知地讲述虚假的事情。",
+      "start": 1071.48,
+      "end": 1075.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They could see it.",
+      "zh": "他们能看到它。",
+      "start": 1075.7,
+      "end": 1076.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The memory felt exactly like a real one, because, as far as their brains were concerned, it was one.",
+      "zh": "记忆感觉完全像真实的，因为就他们大脑而言，它是真实的。",
+      "start": 1076.98,
+      "end": 1083.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Loftus had a reason for this research.",
+      "zh": "洛夫特斯做这项研究有原因。",
+      "start": 1085.05,
+      "end": 1087.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the 1990s, some therapists were using techniques to help patients \"recover\" memories of childhood abuse, and some of those memories led to court cases.",
+      "zh": "20世纪90年代，一些治疗师使用技术帮助患者“恢复”童年虐待的记忆，其中一些记忆导致了法庭案件。",
+      "start": 1089.38,
+      "end": 1101.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Her work showed how easily a false memory could be created, which, as you might imagine, made her one of the most controversial psychologists of her time.",
+      "zh": "她的工作显示虚假记忆多么容易被创造，这，正如你可能想象的，使她成为她时代最具争议的心理学家之一。",
+      "start": 1103.76,
+      "end": 1112.03
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Even the people we met earlier, the ones who can remember almost every day of their lives, are open to this.",
+      "zh": "即使我们早些时候遇到的那些能记住一生中几乎每一天的人，也对此开放。",
+      "start": 1113.6,
+      "end": 1119.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When researchers tried similar experiments on them in 2013, they formed false memories at about the same rate as everyone else.",
+      "zh": "2013年研究人员对他们尝试类似实验时，他们形成虚假记忆的比率与所有其他人大致相同。",
+      "start": 1120.73,
+      "end": 1130.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And if you are thinking that this only applies to small, forgettable events, psychologists have tested that too.",
+      "zh": "如果你认为这只适用于小而易忘的事件，心理学家也测试过。",
+      "start": 1131.75,
+      "end": 1139.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The day after the space shuttle Challenger exploded in 1986, a researcher named Ulric Neisser asked his students to write down exactly where they were when they heard the news: who told them, what they were doing, how they felt, and so on.",
+      "zh": "1986年挑战者号航天飞机爆炸的第二天，一位名叫乌尔里克·奈瑟的研究员让他的学生准确写下他们听到消息时在哪里：谁告诉他们、他们在做什么、他们感觉如何等等。",
+      "start": 1141.07,
+      "end": 1157.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Two and a half years later, he asked them the same questions.",
+      "zh": "两年半后，他问他们同样的问题。",
+      "start": 1159.09,
+      "end": 1162.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The students were describing what are called flashbulb memories, the vivid, photograph-like memories of shocking events, the kind people describe as \"burned in\" forever.",
+      "zh": "学生们描述的是所谓的闪光灯记忆，震惊事件的生动、照片般的记忆，人们描述为永远“烙印”的那种。",
+      "start": 1163.45,
+      "end": 1175.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The students' new answers were full of confidence and full of errors.",
+      "zh": "学生们的新答案充满信心，也充满错误。",
+      "start": 1176.92,
+      "end": 1181.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some had changed the place, the messenger, even who they were with.",
+      "zh": "有些人改变了地点、传信者，甚至他们和谁在一起。",
+      "start": 1182.48,
+      "end": 1186.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One student, when she was shown her own handwritten account from the day after the disaster, she looked closely at it.",
+      "zh": "一位学生，当她被展示灾难后第二天她自己的手写叙述时，她仔细看了。",
+      "start": 1188.14,
+      "end": 1195.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She agreed that it was her handwriting, but insisted that this was not what had happened.",
+      "zh": "她同意那是她的笔迹，但坚持这不是发生的事情。",
+      "start": 1196.2,
+      "end": 1201.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She trusted the memory over the evidence.",
+      "zh": "她信任记忆胜过证据。",
+      "start": 1202.49,
+      "end": 1205.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And this, of course, has consequences far beyond the laboratory, and beyond the world of the theoretical.",
+      "zh": "这当然有远超实验室、远超理论世界的后果。",
+      "start": 1207.33,
+      "end": 1214.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In a court of law, for example, most legal systems put a premium on the testimony of a confident eyewitness.",
+      "zh": "例如，在法庭上，大多数法律体系重视自信目击者的证词。",
+      "start": 1215.6,
+      "end": 1223.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A witness points at the defendant and says, \"That is the man.",
+      "zh": "证人指着被告说：“就是那个人。",
+      "start": 1224.39,
+      "end": 1227.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I will never forget his face.\"",
+      "zh": "我永远不会忘记他的脸。”",
+      "start": 1228.03,
+      "end": 1229.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The jury believes them, and the defendant is sent down, at least partly on the strength of this testimony.",
+      "zh": "陪审团相信他们，被告被判刑，至少部分基于这份证词的力量。",
+      "start": 1230.17,
+      "end": 1237.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For a long time, eyewitnesses were the best evidence.",
+      "zh": "很长一段时间，目击者是最好的证据。",
+      "start": 1238.97,
+      "end": 1242.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But then along came DNA.",
+      "zh": "但然后 DNA 来了。",
+      "start": 1242.86,
+      "end": 1244.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And since the late 1980s, DNA evidence has been used to re-examine old convictions in the United States, and hundreds of innocent people have been released from prison.",
+      "zh": "自20世纪80年代末以来，DNA 证据被用来重新审查美国的旧定罪，数百名无辜者从监狱获释。",
+      "start": 1246.43,
+      "end": 1260.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In around seven out of ten of those cases, mistaken eyewitness evidence had played a part in the original conviction.",
+      "zh": "在那些案件约十分之七中，错误的目击者证据在原定罪中起了作用。",
+      "start": 1261.6,
+      "end": 1269.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Those witnesses were rarely dishonest.",
+      "zh": "那些证人很少不诚实。",
+      "start": 1270.98,
+      "end": 1274.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They were confident, and sincere, and wrong.",
+      "zh": "他们自信、真诚，而且错了。",
+      "start": 1274.41,
+      "end": 1277.25
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Their memories had been gradually rewritten over time, by stress, by photographs of suspects, and by the pressures of the investigation itself.",
+      "zh": "他们的记忆随着时间被压力、嫌疑人照片和调查本身的压力逐渐重写。",
+      "start": 1278.25,
+      "end": 1288.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Researchers now think that a witness's very first identification is often fairly reliable, as long as it is made quickly and without pressure.",
+      "zh": "研究人员现在认为，证人的第一次辨认通常相当可靠，只要它迅速且无压力地进行。",
+      "start": 1290.3,
+      "end": 1299.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The trouble comes afterwards.",
+      "zh": "麻烦在之后出现。",
+      "start": 1300.45,
+      "end": 1302.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Every time a witness is told they picked the right person, or goes over their story again before a trial, their confidence grows.",
+      "zh": "每次证人被告知他们选对了人，或在审判前再次回顾他们的故事，他们的信心就增长。",
+      "start": 1303.1,
+      "end": 1311.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By the time they reach the courtroom, they may be far more certain than they were on the day.",
+      "zh": "到他们到达法庭时，他们可能比那天确定得多。",
+      "start": 1312.06,
+      "end": 1317.39
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, your memory fades, and changes into something that might not have ever happened in the first place.",
+      "zh": "所以，你的记忆消退，并变成可能一开始从未发生过的事情。",
+      "start": 1318.3,
+      "end": 1324.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And this brings us to perhaps the most obvious question: can we do anything about it?",
+      "zh": "这把我们带到也许最明显的问题：我们能对此做点什么吗？",
+      "start": 1325.69,
+      "end": 1331.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Can memory be trained?",
+      "zh": "记忆能被训练吗？",
+      "start": 1332.41,
+      "end": 1334.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The ancient Greeks certainly thought so.",
+      "zh": "古希腊人认为可以。",
+      "start": 1335.65,
+      "end": 1337.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The story goes that in the 5th century BC, a poet named Simonides was performing at a banquet when he was called outside.",
+      "zh": "故事说，公元前5世纪，一位名叫西摩尼得斯的诗人在宴会上表演时被叫到外面。",
+      "start": 1338.9,
+      "end": 1347.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When he was out of the room, the roof collapsed, killing everyone inside and crushing the guests so badly that their own families could not identify the bodies.",
+      "zh": "当他在房间外时，屋顶坍塌，杀死了里面所有人，把客人压得如此严重，以至于他们自己的家人无法辨认尸体。",
+      "start": 1348.69,
+      "end": 1359.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But Simonides found he could name every victim, because he could picture exactly where each guest had been sitting.",
+      "zh": "但西摩尼得斯发现他能说出每个受害者的名字，因为他能准确想象每个客人坐在哪里。",
+      "start": 1360.16,
+      "end": 1369.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "From this grim discovery, he is said to have invented a technique which the Romans later called the method of loci, and which we know today as the memory palace.",
+      "zh": "据说，从这个的发现中，他发明了一种技术，罗马人后来称之为位置法，我们今天知道的记忆宫殿。",
+      "start": 1370.55,
+      "end": 1382.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The idea is simple: the human brain is not great at remembering abstract information, but superb at remembering places and images.",
+      "zh": "想法很简单：人类大脑不擅长记住抽象信息，但擅长记住地点和图像。",
+      "start": 1383.99,
+      "end": 1394.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So you convert the things you want to remember into vivid images, and place them, in your imagination, along a route you know well, like the rooms of your house.",
+      "zh": "所以你把想记住的东西转化为生动的图像，把它们放在你的想象中，沿着你熟悉的路线，比如你房子的房间。",
+      "start": 1395.17,
+      "end": 1406.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If this sounds like an ancient curiosity, it might surprise you to find out that almost every modern memory champion uses it.",
+      "zh": "如果这听起来像古代奇闻，你可能会惊讶地发现几乎每个现代记忆冠军都使用它。",
+      "start": 1407.9,
+      "end": 1416.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As you may know, there are international memory championships, where competitors memorise the order of a shuffled pack of cards in under 30 seconds, or hundreds of random numbers.",
+      "zh": "你可能知道，有国际记忆锦标赛，参赛者在30秒内记住一副洗牌的顺序，或数百个随机数字。",
+      "start": 1417.84,
+      "end": 1429.03
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Brain scans of these champions show nothing unusual about their brains.",
+      "zh": "这些冠军的脑部扫描显示他们的大脑没有任何不寻常之处。",
+      "start": 1430.21,
+      "end": 1435.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What the scans do show is that while memorising, they activate the parts of the brain associated with places and navigation.",
+      "zh": "扫描确实显示，在记忆时，他们激活了与地点和导航相关的大脑部分。",
+      "start": 1435.9,
+      "end": 1445.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They are not remembering numbers.",
+      "zh": "他们不是在记数字。",
+      "start": 1446.51,
+      "end": 1448.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They are walking through imaginary buildings, filled with strange pictures.",
+      "zh": "他们在走过充满奇怪图片的想象建筑。",
+      "start": 1448.57,
+      "end": 1453.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 2005, an American journalist named Joshua Foer went to report on one of these competitions, the US Memory Championship.",
+      "zh": "2005年，一位名叫乔舒亚·福尔的美国记者去报道其中一场比赛，美国记忆锦标赛。",
+      "start": 1454.8,
+      "end": 1464.48
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The competitors told him that memory was a skill, not a gift, and that anyone could do what they did.",
+      "zh": "参赛者告诉他，记忆是一种技能，不是天赋，任何人都能做他们做的事。",
+      "start": 1465.5,
+      "end": 1471.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He decided to test the claim on himself, and spent a year training with the memory palace technique.",
+      "zh": "他决定在自己身上测试这个说法，花了一年时间用记忆宫殿技术训练。",
+      "start": 1472.91,
+      "end": 1479.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The following year, he returned to the competition.",
+      "zh": "第二年，他回到比赛。",
+      "start": 1480.56,
+      "end": 1483.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And he didn't just take part; he won the US Memory Championship.",
+      "zh": "他不只是参加；他赢得了美国记忆锦标赛。",
+      "start": 1484.0,
+      "end": 1488.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Research backs this up.",
+      "zh": "研究支持这一点。",
+      "start": 1490.07,
+      "end": 1491.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In a 2017 study, ordinary volunteers practised the memory palace technique for six weeks.",
+      "zh": "在2017年的一项研究中，普通志愿者练习记忆宫殿技术六周。",
+      "start": 1491.97,
+      "end": 1498.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Their scores on memory tests more than doubled, most of the improvement was still there four months later, and their brain activity had started to look more like that of the champions.",
+      "zh": "他们在记忆测试中的分数翻了一倍多，大部分改进四个月后仍在，他们的大脑活动开始看起来更像冠军的。",
+      "start": 1499.88,
+      "end": 1511.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, if you're thinking, \"OK, great, maybe I can just use this memory palace technique for all of those English words I keep on forgetting\", it can help, but only up to a point.",
+      "zh": "如果你在想，“好吧，太好了，也许我可以用这个记忆宫殿技术来记所有我一直忘记的英语单词”，它能帮助，但只到一定程度。",
+      "start": 1512.86,
+      "end": 1524.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "These techniques are wonderful for lists, speeches, numbers and names.",
+      "zh": "这些技术对列表、演讲、数字和名字。",
+      "start": 1525.68,
+      "end": 1531.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Turning a new word into a vivid picture can help you learn it in the first place.",
+      "zh": "把新单词变成生动图片可以帮助你一开始学习它。",
+      "start": 1532.27,
+      "end": 1537.19
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "On its own, though, it will not keep the word in your head for long.",
+      "zh": "但单独使用，它不会让单词在你脑中停留很久。",
+      "start": 1538.04,
+      "end": 1541.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For making words stick, the research points somewhere less glamorous.",
+      "zh": "为了让单词粘住，研究指向不那么的地方。",
+      "start": 1542.95,
+      "end": 1547.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It points, in fact, straight back to Ebbinghaus, the 19th-century German psychologist.",
+      "zh": "事实上，它直指艾宾浩斯，19世纪德国心理学家。",
+      "start": 1548.73,
+      "end": 1555.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Space out your reviews rather than cramming.",
+      "zh": "分散你的复习，而不是。",
+      "start": 1556.18,
+      "end": 1559.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Spaced repetition, you might have heard it called.",
+      "zh": "间隔重复，你可能听说过它叫这个。",
+      "start": 1559.86,
+      "end": 1561.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Test yourself, because the effort of pulling a word out of your memory strengthens it far more than reading it again.",
+      "zh": "测试自己，因为从记忆中拉出单词的努力比再次阅读它更能强化它。",
+      "start": 1562.6,
+      "end": 1570.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Connect new words to vivid images or stories.",
+      "zh": "把新单词与生动图像或故事联系起来。",
+      "start": 1571.45,
+      "end": 1575.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And of course remembering a word’s meaning is only part of learning it.",
+      "zh": "当然，记住单词的意思只是学习它的一部分。",
+      "start": 1576.1,
+      "end": 1580.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You also need to recognise it in speech and find it quickly when you want to say something.",
+      "zh": "你还需要在言语中识别它，并在想说什么时快速找到它。",
+      "start": 1581.05,
+      "end": 1586.03
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A memory palace can help you make the first connection; but you still need to practise using the word.",
+      "zh": "记忆宫殿可以帮助你建立第一次联系；但你仍然需要练习使用这个词。",
+      "start": 1586.93,
+      "end": 1592.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And lest I forget, get enough good sleep, because that is when the day's learning is stitched into place.",
+      "zh": "以免我忘记，获得足够好的睡眠，因为那是一天的学习被缝合到位的时候。",
+      "start": 1593.93,
+      "end": 1600.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It's not magic, but it works.",
+      "zh": "这不是魔法，但它有效。",
+      "start": 1601.53,
+      "end": 1603.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When Henry Molaison went into surgery in 1953, nobody knew what the hippocampus did.",
+      "zh": "1953年亨利·莫莱森接受手术时，没人知道海马体做什么。",
+      "start": 1605.14,
+      "end": 1611.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Today, scientists can watch memories forming in the brains of mice, and they have even switched individual memories on and off in the laboratory.",
+      "zh": "今天，科学家可以观看老鼠大脑中记忆形成，他们甚至在实验室中开关单个记忆。",
+      "start": 1612.41,
+      "end": 1622.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "We know far more than we did even ten years ago, and vastly more than anyone knew a century ago.",
+      "zh": "我们知道的远比十年前多，远比一个世纪前任何人知道的多。",
+      "start": 1623.53,
+      "end": 1630.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And yet, a great deal about memory remains a mystery.",
+      "zh": "然而，关于记忆的许多仍然是谜。",
+      "start": 1631.35,
+      "end": 1635.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nobody can yet say exactly what a single memory is made of, or precisely where it is kept.",
+      "zh": "没人能确切说单个记忆由什么组成，或确切它保存在哪里。",
+      "start": 1636.25,
+      "end": 1643.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nobody fully understands why some memories last a lifetime while others are gone in minutes.",
+      "zh": "没人完全理解为什么有些记忆持续一生，而其他在几分钟内消失。",
+      "start": 1644.48,
+      "end": 1651.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And despite decades of research, there is, sadly, still no way to stop the memory loss caused by Alzheimer's disease.",
+      "zh": "尽管几十年研究，遗憾的是，仍然没有办法阻止阿尔茨海默病引起的记忆丧失。",
+      "start": 1652.21,
+      "end": 1660.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Every one of us carries a lifetime of memories around in our heads, and science cannot fully explain how it is done.",
+      "zh": "我们每个人都在头脑中携带一生的记忆，科学无法完全解释它是如何做到的。",
+      "start": 1662.49,
+      "end": 1670.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Henry Molaison never remembered any of the scientists who studied him.",
+      "zh": "亨利·莫莱森从未记得研究他的任何科学家。",
+      "start": 1672.12,
+      "end": 1676.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "After his death, his brain was carefully cut into more than two thousand thin slices, and it is still being studied today.",
+      "zh": "他死后，他的大脑被仔细切成两千多片薄片，今天仍在被研究。",
+      "start": 1677.51,
+      "end": 1686.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Who knows what secrets it may yet contain...",
+      "zh": "谁知道它可能还包含什么秘密……",
+      "start": 1687.41,
+      "end": 1690.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK, then, that is it for today's episode on the science of memory.",
+      "zh": "好了，今天关于记忆科学的这一集就到这里。",
+      "start": 1692.82,
+      "end": 1696.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I hope it's been an interesting one and that you've learnt something new.",
+      "zh": "我希望它很有趣，你学到了一些新东西。",
+      "start": 1697.32,
+      "end": 1700.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As always, I would love to know what you thought of this episode.",
+      "zh": "和往常一样，我很想知道你对这一集的看法。",
+      "start": 1701.08,
+      "end": 1703.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Let me know in the comments below, if you're listening to this somewhere where you can comment, and for the members among you, you can head right into our community forum, which is at community.",
+      "zh": "在下面的评论中告诉我，如果你在一个可以评论的地方听这个，对于你们中的会员，你们可以前往我们的社区论坛，地址是 community.",
+      "start": 1704.14,
+      "end": 1712.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "leonardoenglish.",
+      "zh": "leonardoenglish.",
+      "start": 1712.71,
+      "end": 1715.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "com and get chatting away to other curious minds.",
+      "zh": "com，与其他好奇的心聊天。",
+      "start": 1715.15,
+      "end": 1717.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You've been listening to English Learning for Curious Minds by Leonardo English.",
+      "zh": "你一直在收听 Leonardo English 的《English Learning for Curious Minds》。",
+      "start": 1735.43,
+      "end": 1739.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, you stay safe, and I'll catch you in the next episode.",
+      "zh": "我是 Alastair Budge，保重，我们下一集见。",
+      "start": 1740.22,
+      "end": 1745.21
+    }
+  ],
+  "duration": 1745.21,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/21/1eee88b6-3e32-491d-9150-f15d62539746.mp3"
+}

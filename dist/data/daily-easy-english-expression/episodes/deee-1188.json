@@ -1,0 +1,643 @@
+{
+  "id": "deee-1188",
+  "pid": "1188",
+  "title": "1188 — Fender Bender!",
+  "date": "2026-11-24",
+  "status": "ready",
+  "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1187.mp3?dest-id=197908",
+  "pageUrl": "https://dailyeasyenglish.libsyn.com/1188-fender-bender-daily-easy-english-expression",
+  "vocab": [
+    {
+      "term": "fender bender",
+      "definition": "a minor car accident with little damage",
+      "zh": "小碰撞；轻微追尾"
+    },
+    {
+      "term": "fender",
+      "definition": "the part of a car body over the wheels",
+      "zh": "挡泥板；翼子板"
+    },
+    {
+      "term": "collision",
+      "definition": "an accident in which two vehicles hit each other",
+      "zh": "碰撞；相撞"
+    },
+    {
+      "term": "dent",
+      "definition": "a hollow mark made by hitting something",
+      "zh": "凹痕"
+    },
+    {
+      "term": "scratch",
+      "definition": "a thin mark or cut on a surface",
+      "zh": "划痕"
+    },
+    {
+      "term": "barely",
+      "definition": "only just; almost not",
+      "zh": "几乎不；勉强"
+    },
+    {
+      "term": "borrow",
+      "definition": "to use something that belongs to someone else for a time",
+      "zh": "借用"
+    },
+    {
+      "term": "minor",
+      "definition": "small and not serious",
+      "zh": "轻微的；小的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Coach Shane",
+      "en": "Hello, everybody, my name is Coach Shane and welcome to Easy English Expressions.",
+      "zh": "大家好，我是 Coach Shane，欢迎来到 Easy English Expressions。",
+      "start": 4.3,
+      "end": 10.86
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Come on, let's master English.",
+      "zh": "来吧，让我们一起精通英语。",
+      "start": 11.38,
+      "end": 13.72
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Hello, everybody, welcome back to e-cubed, Daily Easy English Expression.",
+      "zh": "大家好，欢迎回到 e-cubed，Daily Easy English Expression。",
+      "start": 15.3,
+      "end": 20.74
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "I'm your coach, Coach Shane.",
+      "zh": "我是你们的教练，Coach Shane。",
+      "start": 21.08,
+      "end": 22.82
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Have you ever heard someone say, it was just a little fender bender?",
+      "zh": "你有没有听人说过：it was just a little fender bender（只是一次小碰撞）？",
+      "start": 23.36,
+      "end": 27.44
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "A fender? Bender?",
+      "zh": "fender？bender？",
+      "start": 28.8,
+      "end": 30.72
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Huh, is somebody bending something? Or did something go wrong?",
+      "zh": "嗯，有人在掰什么东西吗？还是出了什么问题？",
+      "start": 31.48,
+      "end": 36.98
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In today's dialogue, one guy is late, and he has a very interesting explanation for his friend.",
+      "zh": "在今天的对话里，一个家伙迟到了，他给朋友一个非常有趣的解释。",
+      "start": 38.06,
+      "end": 45.36
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "By the way, the complete script for this episode is available in our Let's Master English community at skool.com/lme.",
+      "zh": "顺便说一下，这集的完整脚本在我们的 Let's Master English 社区，网址 skool.com/lme。",
+      "start": 46.12,
+      "end": 55.22
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's lowercase lme.",
+      "zh": "lme 是小写。",
+      "start": 55.58,
+      "end": 57.62
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "All right, listen carefully.",
+      "zh": "好，仔细听。",
+      "start": 58.38,
+      "end": 59.6
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Can you figure out what fender bender means? Here we go.",
+      "zh": "你能弄明白 fender bender 是什么意思吗？开始。",
+      "start": 60.12,
+      "end": 64.2
+    },
+    {
+      "speaker": "Man",
+      "en": "Hey, sorry I'm late.",
+      "zh": "嘿，抱歉我迟到了。",
+      "start": 65.58,
+      "end": 67.42
+    },
+    {
+      "speaker": "Friend",
+      "en": "Late? I've been waiting forty minutes. Where were you?",
+      "zh": "迟到？我等了四十分钟。你去哪儿了？",
+      "start": 68.22,
+      "end": 72.22
+    },
+    {
+      "speaker": "Man",
+      "en": "Well, I had a little fender bender.",
+      "zh": "嗯，我出了一次小碰撞。",
+      "start": 72.62,
+      "end": 75.94
+    },
+    {
+      "speaker": "Friend",
+      "en": "Are you okay?",
+      "zh": "你没事吧？",
+      "start": 77.26,
+      "end": 77.98
+    },
+    {
+      "speaker": "Man",
+      "en": "I'm fine. Everybody's fine.",
+      "zh": "我没事。大家都没事。",
+      "start": 78.38,
+      "end": 80.68
+    },
+    {
+      "speaker": "Friend",
+      "en": "Good. And the car?",
+      "zh": "好。那车呢？",
+      "start": 81.08,
+      "end": 83.6
+    },
+    {
+      "speaker": "Man",
+      "en": "Well, your car? Not so fine.",
+      "zh": "嗯，你的车？不太好。",
+      "start": 84.68,
+      "end": 87.66
+    },
+    {
+      "speaker": "Friend",
+      "en": "My car?",
+      "zh": "我的车？",
+      "start": 88.34,
+      "end": 89.14
+    },
+    {
+      "speaker": "Man",
+      "en": "Good news, the other car barely has a scratch.",
+      "zh": "好消息是，另一辆车几乎没有划痕。",
+      "start": 89.14,
+      "end": 93.32
+    },
+    {
+      "speaker": "Friend",
+      "en": "That's your good news?",
+      "zh": "这就是你的好消息？",
+      "start": 94.02,
+      "end": 95.5
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Oh man, borrowing your friend's car is one thing.",
+      "zh": "哦，天哪，借朋友的车是一回事。",
+      "start": 99.33,
+      "end": 103.17
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Bringing it back damaged? That is not good news.",
+      "zh": "把它撞坏了还回来？那可不是好消息。",
+      "start": 103.85,
+      "end": 107.47
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Okay, today's expression is fender bender.",
+      "zh": "好，今天的表达是 fender bender。",
+      "start": 108.41,
+      "end": 111.81
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "A fender bender is a minor car accident.",
+      "zh": "fender bender 是轻微的汽车事故。",
+      "start": 112.75,
+      "end": 115.59
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In other words, a small collision, usually with relatively little damage and no serious injuries.",
+      "zh": "换句话说，一次小碰撞，通常损坏相对较小，也没有严重受伤。",
+      "start": 116.19,
+      "end": 123.13
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Imagine two cars in a parking lot.",
+      "zh": "想象停车场里的两辆车。",
+      "start": 124.03,
+      "end": 126.39
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "One driver backs up and bumps another car.",
+      "zh": "一位司机倒车，撞上了另一辆车。",
+      "start": 126.85,
+      "end": 130.21
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Maybe there's a dent or a scratch.",
+      "zh": "也许有一处凹痕或划痕。",
+      "start": 130.79,
+      "end": 132.73
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You might say, I had a little fender bender.",
+      "zh": "你可以说：我出了一次小碰撞。",
+      "start": 133.33,
+      "end": 136.07
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Notice the word little.",
+      "zh": "注意 little 这个词。",
+      "start": 137.15,
+      "end": 138.73
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "We often say a little fender bender to make the accident sound less serious.",
+      "zh": "我们常说 a little fender bender，让事故听起来没那么严重。",
+      "start": 139.35,
+      "end": 144.81
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "But be careful, even a minor crash is worth taking seriously.",
+      "zh": "但要小心，即使是轻微的碰撞也值得认真对待。",
+      "start": 145.55,
+      "end": 150.43
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You shouldn't call it a fender bender if someone was badly hurt.",
+      "zh": "如果有人受了重伤，你就不应该称它为 fender bender。",
+      "start": 151.11,
+      "end": 154.93
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "In our dialogue, one man is late.",
+      "zh": "在对话里，一个男人迟到了。",
+      "start": 155.61,
+      "end": 157.61
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "He says, I had a little fender bender.",
+      "zh": "他说：我出了一次小碰撞。",
+      "start": 157.89,
+      "end": 160.21
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "His friend immediately asks, are you okay?",
+      "zh": "他朋友立刻问：你没事吧？",
+      "start": 160.83,
+      "end": 163.81
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's a natural reaction.",
+      "zh": "这是自然的反应。",
+      "start": 164.39,
+      "end": 165.87
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Then comes the surprise.",
+      "zh": "然后惊喜来了。",
+      "start": 166.67,
+      "end": 168.35
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "The late guy was driving his friend's car.",
+      "zh": "迟到的家伙开的是他朋友的车。",
+      "start": 169.01,
+      "end": 172.05
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "\"Your car?\" \"Not so fine.\"",
+      "zh": "“你的车？”“不太好。”",
+      "start": 172.65,
+      "end": 175.05
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Oh no, that is not the answer you want to hear.",
+      "zh": "哦不，那可不是你想听到的回答。",
+      "start": 175.63,
+      "end": 179.83
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Here are some natural examples.",
+      "zh": "这里有一些自然的例子。",
+      "start": 179.83,
+      "end": 182.11
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Traffic was terrible. There was a fender bender near the exit.",
+      "zh": "交通糟透了。出口附近有一次小碰撞。",
+      "start": 183.05,
+      "end": 186.59
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Or, I got into a fender bender this morning, so I was late to work.",
+      "zh": "或者：我今早出了一次小碰撞，所以上班迟到了。",
+      "start": 187.51,
+      "end": 191.89
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Pronunciation. Fender bender. Two words.",
+      "zh": "发音。fender bender。两个词。",
+      "start": 192.83,
+      "end": 198.47
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Listen. Fender bender.",
+      "zh": "听。fender bender。",
+      "start": 198.95,
+      "end": 200.79
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Nice and rhythmic. Fender bender.",
+      "zh": "很有节奏感。fender bender。",
+      "start": 201.35,
+      "end": 204.55
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You might also hear minor accident or small collision.",
+      "zh": "你也可能听到 minor accident 或 small collision。",
+      "start": 205.09,
+      "end": 209.03
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Those mean nearly the same thing, but fender bender sounds more casual and especially American.",
+      "zh": "它们的意思几乎相同，但 fender bender 听起来更随意，而且特别美式。",
+      "start": 209.03,
+      "end": 216.41
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Your turn, finish this sentence: I was late because...",
+      "zh": "轮到你了，完成这个句子：I was late because...（我迟到是因为……）",
+      "start": 216.79,
+      "end": 221.03
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Could you use fender bender?",
+      "zh": "你能用 fender bender 吗？",
+      "start": 222.15,
+      "end": 223.95
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You might say, I was late because there was a fender bender on the highway.",
+      "zh": "你可以说：我迟到是因为高速公路上有一场小碰撞。",
+      "start": 224.59,
+      "end": 228.55
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Excellent!",
+      "zh": "太棒了！",
+      "start": 229.37,
+      "end": 229.91
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Now listen to the exact same dialogue one more time.",
+      "zh": "现在把同一段对话再听一遍。",
+      "start": 230.63,
+      "end": 234.17
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "This time, enjoy the joke!",
+      "zh": "这次，享受这个笑话吧！",
+      "start": 234.45,
+      "end": 236.35
+    },
+    {
+      "speaker": "Man",
+      "en": "Hey! Sorry I'm late.",
+      "zh": "嘿！抱歉我迟到了。",
+      "start": 237.57,
+      "end": 239.99
+    },
+    {
+      "speaker": "Friend",
+      "en": "Late? I've been waiting forty minutes. Where were you?",
+      "zh": "迟到？我等了四十分钟。你去哪儿了？",
+      "start": 240.69,
+      "end": 244.71
+    },
+    {
+      "speaker": "Man",
+      "en": "Well, I had a little fender bender.",
+      "zh": "嗯，我出了一次小碰撞。",
+      "start": 245.11,
+      "end": 248.57
+    },
+    {
+      "speaker": "Friend",
+      "en": "What? Are you okay?",
+      "zh": "什么？你没事吧？",
+      "start": 249.03,
+      "end": 250.57
+    },
+    {
+      "speaker": "Man",
+      "en": "I'm fine. Everybody's fine.",
+      "zh": "我没事。大家都没事。",
+      "start": 251.03,
+      "end": 253.35
+    },
+    {
+      "speaker": "Friend",
+      "en": "Oh, good. And the car?",
+      "zh": "哦，好。那车呢？",
+      "start": 253.71,
+      "end": 256.25
+    },
+    {
+      "speaker": "Man",
+      "en": "Well, your car? Not so fine.",
+      "zh": "嗯，你的车？不太好。",
+      "start": 256.65,
+      "end": 260.23
+    },
+    {
+      "speaker": "Friend",
+      "en": "My car?",
+      "zh": "我的车？",
+      "start": 260.99,
+      "end": 261.85
+    },
+    {
+      "speaker": "Man",
+      "en": "Good news. The other car barely has a scratch.",
+      "zh": "好消息。另一辆车几乎没有划痕。",
+      "start": 261.85,
+      "end": 265.89
+    },
+    {
+      "speaker": "Friend",
+      "en": "That's your good news?",
+      "zh": "这就是你的好消息？",
+      "start": 266.71,
+      "end": 267.87
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "All right everybody.",
+      "zh": "好，各位。",
+      "start": 271.04,
+      "end": 271.92
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Today's expression was fender bender, a small, minor car accident.",
+      "zh": "今天的表达是 fender bender，一次小的、轻微的汽车事故。",
+      "start": 272.36,
+      "end": 277.56
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And remember our poor friend in the dialogue.",
+      "zh": "记住对话里我们可怜的朋友。",
+      "start": 278.12,
+      "end": 280.42
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Everybody was okay, but the borrowed car? Uh oh.",
+      "zh": "大家都没事，但借来的车呢？哦哦。",
+      "start": 280.84,
+      "end": 284.3
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Here's your challenge.",
+      "zh": "这是你们的挑战。",
+      "start": 285.18,
+      "end": 286.02
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Make one natural sentence with fender bender.",
+      "zh": "用 fender bender 造一个自然的句子。",
+      "start": 286.46,
+      "end": 289.49
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You can imagine a traffic delay, a parking lot accident, or something that happened in real life.",
+      "zh": "你可以想象一次交通延误、停车场事故，或真实生活中发生的事。",
+      "start": 289.49,
+      "end": 295.73
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Post your sentence in our Skool community.",
+      "zh": "把你的句子发在我们的 Skool 社区。",
+      "start": 296.55,
+      "end": 298.55
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And yes, the entire transcript of this e-cubed episode is available inside Let's Master English on Skool.",
+      "zh": "是的，这集 e-cubed 的完整逐字稿在 Skool 上的 Let's Master English 里。",
+      "start": 299.05,
+      "end": 306.43
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "You can read every word, review the dialogue, and practice your English with other learners.",
+      "zh": "你可以读每一个字、复习对话，并和其他学习者一起练习英语。",
+      "start": 306.87,
+      "end": 311.87
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "We also have programs for understanding fast, real American English, improving your speaking, learning real business English, and using AI to help you learn.",
+      "zh": "我们还有帮助你听懂快速真实美式英语、提高口语、学习真实商务英语，以及用 AI 帮助学习的项目。",
+      "start": 312.53,
+      "end": 323.11
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Live classes and more intensive training are available through different membership options.",
+      "zh": "直播课和更密集的培训可通过不同的会员选项获得。",
+      "start": 323.71,
+      "end": 328.39
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Membership starts at just $5 a month.",
+      "zh": "会员费每月仅 5 美元起。",
+      "start": 329.05,
+      "end": 331.81
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Join us at skool.com/lme. All lowercase letters.",
+      "zh": "在 skool.com/lme 加入我们。全部小写字母。",
+      "start": 331.91,
+      "end": 340.07
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "That's S-K-O-O-L dot com slash L-M-E.",
+      "zh": "就是 S-K-O-O-L 点 com 斜杠 L-M-E。",
+      "start": 340.55,
+      "end": 343.99
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "Thanks so much for listening. I'm your coach, Coach Shane.",
+      "zh": "非常感谢收听。我是你们的教练，Coach Shane。",
+      "start": 343.99,
+      "end": 348.63
+    },
+    {
+      "speaker": "Coach Shane",
+      "en": "And together, let's master English!",
+      "zh": "让我们一起精通英语！",
+      "start": 349.11,
+      "end": 351.67
+    }
+  ],
+  "duration": 358.01,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/01/3c33e45e-5981-48be-be71-4ac60b6e8b8d.mp3"
+}

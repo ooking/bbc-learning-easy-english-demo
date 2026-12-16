@@ -1,0 +1,1436 @@
+{
+  "id": "esie-elephantl3",
+  "pid": "cc4b5b6c-209c-11ee-a0c3-eff7023792c6",
+  "title": "The Elephant and the Hare",
+  "date": "2023-08-01",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS8416360255.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/elephantl3/",
+  "vocab": [
+    {
+      "term": "herd",
+      "definition": "a group of animals",
+      "zh": "兽群"
+    },
+    {
+      "term": "savanna",
+      "definition": "large flat grassland in hot countries, mainly Africa",
+      "zh": "稀树草原"
+    },
+    {
+      "term": "sack",
+      "definition": "a large bag used to carry or store something",
+      "zh": "大袋子"
+    },
+    {
+      "term": "hare",
+      "definition": "an animal like a rabbit, but bigger with longer ears",
+      "zh": "野兔"
+    },
+    {
+      "term": "crush",
+      "definition": "to squash something completely flat",
+      "zh": "压扁"
+    },
+    {
+      "term": "wily",
+      "definition": "clever in a way that tricks people",
+      "zh": "狡猾的"
+    },
+    {
+      "term": "trunk",
+      "definition": "an elephant's long nose",
+      "zh": "象鼻"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "欢迎收听 Easy Stories in English，这个播客会让你的英语从“还行”变成“不错”，再从“不错”变成“出色”。",
+      "start": 16.0,
+      "end": 24.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 24.0,
+      "end": 28.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s story is for intermediate learners.",
+      "zh": "今天的故事是为中级学习者准备的。",
+      "start": 29.0,
+      "end": 31.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The name of the story is The Elephant and the Hare.",
+      "zh": "故事的名字叫《大象和野兔》。",
+      "start": 31.0,
+      "end": 35.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can find a transcript of the episode at EasyStoriesInEnglish.com/ElephantL3.",
+      "zh": "你可以在 EasyStoriesInEnglish.com/ElephantL3 找到本集的文字稿。",
+      "start": 36.0,
+      "end": 39.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s EasyStoriesInEnglish.com/ElephantL3.",
+      "zh": "网址是 EasyStoriesInEnglish.com/ElephantL3。",
+      "start": 44.0,
+      "end": 45.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There, you can also download the episode as a PDF.",
+      "zh": "在那里，你还可以把本集下载为 PDF。",
+      "start": 55.0,
+      "end": 59.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This is a levelled-up version of a beginner-level story.",
+      "zh": "这是初级故事的升级版。",
+      "start": 59.0,
+      "end": 63.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can listen to the beginner-level version of The Elephant and the Hare at EasyStoriesInEnglish.com/Elephant.",
+      "zh": "你可以在 EasyStoriesInEnglish.com/Elephant 收听初级版的《大象和野兔》。",
+      "start": 63.0,
+      "end": 75.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I hope you’ve all been doing well recently.",
+      "zh": "希望你们最近都过得不错。",
+      "start": 76.0,
+      "end": 79.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have to say I’ve been pretty tired.",
+      "zh": "我得说，我一直挺累的。",
+      "start": 80.0,
+      "end": 82.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Me and my girlfriend have done a lot of travelling over the past few months and I’ve done loads of travelling this year, but in particular we’ve been getting ready to move house.",
+      "zh": "过去几个月，我和女朋友旅行了很多，我今年也旅行了很多，但尤其是，我们一直在准备搬家。",
+      "start": 83.0,
+      "end": 96.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s right, we’re moving to London!",
+      "zh": "没错，我们要搬到伦敦去了！",
+      "start": 96.0,
+      "end": 99.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ah!",
+      "zh": "啊！",
+      "start": 100.0,
+      "end": 101.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you’ve listened to the podcast for a while, you might know that I’ve wanted to move to London for a really long time.",
+      "zh": "如果你听这个播客有一段时间了，你可能知道，我想搬到伦敦已经很久了。",
+      "start": 101.0,
+      "end": 109.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, London is very expensive.",
+      "zh": "当然，伦敦非常贵。",
+      "start": 110.0,
+      "end": 113.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s one of the most expensive cities in the world.",
+      "zh": "它是世界上最昂贵的城市之一。",
+      "start": 113.0,
+      "end": 116.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, um, yeah, moving together is going to make things a lot easier and I’m so excited that it’s finally happening.",
+      "zh": "所以，嗯，是的，一起搬家会让事情容易很多，我太兴奋了，这终于要发生了。",
+      "start": 119.0,
+      "end": 127.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But of course there’s also a lot of stress because where we live now, my girlfriend owns the house, she has a mortgage.",
+      "zh": "但当然也有很多压力，因为我们现在住的地方，房子是我女朋友的，她有房贷。",
+      "start": 127.0,
+      "end": 135.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So a mortgage is when you pay a certain amount monthly to pay for your house over a long period of time, so we need to sell the house and then we need to find a new place to live in London, move all our things, all of that stuff.",
+      "zh": "房贷就是你每月支付一定金额，在很长一段时间里偿还房款，所以我们需要卖掉房子，然后在伦敦找个新住处，搬走所有东西，诸如此类。",
+      "start": 135.0,
+      "end": 152.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Anyway, things are moving because recently the estate agents came round.",
+      "zh": "不管怎样，事情在推进，因为最近房产中介来过了。",
+      "start": 153.0,
+      "end": 159.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the estate agents are the people who help sell your house or buy a new house and they took lots of pictures of our house so they could put it online and people can have a look at it.",
+      "zh": "房产中介就是帮你卖房或买房的人，他们拍了很多我们房子的照片，这样就可以放到网上，让人们看看。",
+      "start": 159.0,
+      "end": 171.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And they use some pretty fancy technology, actually.",
+      "zh": "而且他们用了相当高级的技术，真的。",
+      "start": 172.0,
+      "end": 175.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They had this special camera that took lots of pictures of all the rooms and then it uses that to generate a floor plan, so basically just a picture that shows where all the rooms are, how big they are, and so on.",
+      "zh": "他们有一台特殊的相机，拍下所有房间的很多照片，然后用它生成平面图，基本上就是一张显示所有房间在哪里、有多大等等的图片。",
+      "start": 176.0,
+      "end": 190.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But not only that, it allows people to do a 360-degree virtual tour of the house.",
+      "zh": "但不仅如此，它还允许人们对房子进行 360 度虚拟参观。",
+      "start": 190.0,
+      "end": 198.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So you know when you go on Google Street View and you can just click to move along the street and you can look around in every direction?",
+      "zh": "你知道当你使用谷歌街景时，你可以点击沿着街道移动，朝各个方向看吗？",
+      "start": 199.0,
+      "end": 206.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "People will be able to do that for the inside of our house.",
+      "zh": "人们将能够对我们房子的内部做同样的事。",
+      "start": 207.0,
+      "end": 210.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Pretty crazy, right?",
+      "zh": "挺疯狂的，对吧？",
+      "start": 211.0,
+      "end": 212.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Uh, the less fun part was getting ready for the photos.",
+      "zh": "呃，不那么有趣的部分是为拍照做准备。",
+      "start": 213.0,
+      "end": 217.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We had to do a lot of decluttering.",
+      "zh": "我们不得不做很多断舍离。",
+      "start": 217.0,
+      "end": 221.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Decluttering is getting rid of clutter and clutter is basically just items, things that collect over time and take up space and maybe don’t look so nice.",
+      "zh": "断舍离就是清理杂物，杂物基本上就是随着时间积累、占用空间、看起来可能不太好看的物品。",
+      "start": 221.0,
+      "end": 233.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So we got rid of furniture, books, lots of things we didn’t need or want anymore.",
+      "zh": "所以我们处理掉了家具、书籍，很多我们不再需要或想要的东西。",
+      "start": 233.0,
+      "end": 240.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, moving house is a great excuse to declutter, to clean, to get rid of things you completely forgot about that have been sitting in the back of a cupboard for months or even years.",
+      "zh": "当然，搬家是断舍离、打扫、处理掉那些你完全忘记了、在橱柜后面放了几个月甚至几年的东西的绝佳借口。",
+      "start": 241.0,
+      "end": 254.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And we gave a lot of our things away to charity shops.",
+      "zh": "我们把很多东西捐给了慈善商店。",
+      "start": 256.0,
+      "end": 260.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So charity shops are very popular in the UK.",
+      "zh": "慈善商店在英国非常受欢迎。",
+      "start": 260.0,
+      "end": 263.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Basically, they’re shops where people give second hand goods, so things that they’ve used that they don’t want anymore.",
+      "zh": "基本上，它们是人们捐赠二手物品的商店，就是他们用过、不再想要的东西。",
+      "start": 263.0,
+      "end": 271.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The charity shops sell them at a lower price and then the money goes to charity.",
+      "zh": "慈善商店以较低的价格出售它们，钱则捐给慈善机构。",
+      "start": 271.0,
+      "end": 277.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So it’s a really fantastic system.",
+      "zh": "所以这真是一个很棒的系统。",
+      "start": 277.0,
+      "end": 279.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We had brought so many of our things to the local charity shop that we were sure they were getting annoyed at us.",
+      "zh": "我们给当地的慈善商店带去了太多东西，以至于我们确信他们开始对我们感到厌烦了。",
+      "start": 279.0,
+      "end": 286.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Because, like, we were bringing them, like, five bags a week.",
+      "zh": "因为，我们每周给他们带去大约五袋东西。",
+      "start": 286.0,
+      "end": 290.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But just the other day, we got a letter saying that the money they’ve made from all of the things that they’ve sold, that we gave them, was over 150 pounds!",
+      "zh": "但就在前几天，我们收到一封信，说他们从我们捐赠的所有已售物品中赚到的钱，超过了 150 英镑！",
+      "start": 291.0,
+      "end": 301.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So actually, I feel like we’ve done something really good for charity.",
+      "zh": "所以实际上，我觉得我们为慈善做了一件真正的好事。",
+      "start": 302.0,
+      "end": 305.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, that’s nice.",
+      "zh": "所以，这很好。",
+      "start": 306.0,
+      "end": 307.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And now, of course, after all the stress of the decluttering and tidying, the house looks nicer than it ever has.",
+      "zh": "现在，当然，在断舍离和整理的压力之后，房子看起来比以往任何时候都漂亮。",
+      "start": 308.0,
+      "end": 316.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I guess that’s just the way of things.",
+      "zh": "我想事情就是这样。",
+      "start": 317.0,
+      "end": 319.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s always just before you leave that you realise, oh, actually, if we move all of that clutter out of the living room, it looks really nice!",
+      "zh": "总是在你离开之前，你才意识到，哦，实际上，如果我们把所有杂物都搬出客厅，它看起来真的很漂亮！",
+      "start": 319.0,
+      "end": 328.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, I’ll just explain some words that are in today’s story.",
+      "zh": "好，我先解释今天故事里的几个词。",
+      "start": 330.0,
+      "end": 334.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A herd is a group of animals: a herd of sheep, a herd of pigs, a herd of cows and so on.",
+      "zh": "herd 是一群动物：一群羊、一群猪、一群牛等等。",
+      "start": 334.0,
+      "end": 344.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A savanna is a type of land that you find in hot countries, mainly in Africa.",
+      "zh": "savanna 是你在炎热国家发现的一种土地，主要在非洲。",
+      "start": 345.0,
+      "end": 353.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Savannas are very big, flat areas of land with grass on them.",
+      "zh": "稀树草原是非常大、平坦的长满草的土地。",
+      "start": 355.0,
+      "end": 359.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They have very few trees.",
+      "zh": "它们的树很少。",
+      "start": 359.0,
+      "end": 361.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Animals such as zebras, elephants, rhinos, lions and gazelles live on savannas.",
+      "zh": "斑马、大象、犀牛、狮子和瞪羚等动物生活在稀树草原上。",
+      "start": 362.0,
+      "end": 368.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A sack is a large bag used to carry or store something.",
+      "zh": "sack 是用来装或存放东西的大袋子。",
+      "start": 370.0,
+      "end": 376.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, you might buy a kilogram of potatoes in a thick sack.",
+      "zh": "比如，你可能会买一公斤装在厚袋子里的土豆。",
+      "start": 377.0,
+      "end": 382.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or you might buy a sack of apples.",
+      "zh": "或者你可能会买一袋苹果。",
+      "start": 382.0,
+      "end": 384.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sacks usually have a drawstring – instead of using a zip or a buckle, you close a drawstring by pulling a string.",
+      "zh": "袋子通常有抽绳——不用拉链或搭扣，你拉一根绳子就能关上抽绳袋。",
+      "start": 385.0,
+      "end": 394.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A hare is an animal like a rabbit, but hares are much bigger than rabbits.",
+      "zh": "hare 是一种像兔子的动物，但野兔比兔子大得多。",
+      "start": 394.0,
+      "end": 402.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hares also have longer ears than rabbits.",
+      "zh": "野兔的耳朵也比兔子长。",
+      "start": 403.0,
+      "end": 406.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A hop is a small jump.",
+      "zh": "hop 是一次小跳。",
+      "start": 407.0,
+      "end": 410.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So rabbits and frogs don’t jump, they hop, because they are very small.",
+      "zh": "所以兔子和青蛙不跳跃，它们蹦跳，因为它们非常小。",
+      "start": 410.0,
+      "end": 416.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you hurt one of your feet, you might hop up and down on the other leg.",
+      "zh": "如果你伤了一只脚，你可能会用另一条腿蹦上蹦下。",
+      "start": 416.0,
+      "end": 422.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you crush something, you squash it, make it completely flat.",
+      "zh": "当你 crush 某样东西时，你把它压扁，让它完全变平。",
+      "start": 423.0,
+      "end": 431.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You usually crush things with your hand or your foot.",
+      "zh": "你通常用手或脚压碎东西。",
+      "start": 431.0,
+      "end": 435.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, after you finish drinking a can of Coke, you might crush it for fun.",
+      "zh": "比如，喝完一罐可乐后，你可能会为了好玩把它压扁。",
+      "start": 435.0,
+      "end": 441.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or if you are very cruel, you might enjoy crushing insects.",
+      "zh": "或者如果你非常残忍，你可能会喜欢碾死昆虫。",
+      "start": 441.0,
+      "end": 446.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When cooking, you often need to crush garlic with a knife.",
+      "zh": "烹饪时，你经常需要用刀把大蒜压碎。",
+      "start": 446.0,
+      "end": 450.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A wily person is someone who is very clever, but they use it to trick people.",
+      "zh": "wily 的人非常聪明，但他们用聪明来欺骗别人。",
+      "start": 451.0,
+      "end": 460.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We often think of foxes as wily, as they are very good at tricking other animals and stealing food.",
+      "zh": "我们经常认为狐狸很狡猾，因为它们非常擅长欺骗其他动物和偷食物。",
+      "start": 460.0,
+      "end": 468.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m not very wily, personally, because I don’t like to trick people.",
+      "zh": "我个人不太狡猾，因为我不喜欢骗人。",
+      "start": 469.0,
+      "end": 474.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Elephants have long noses, and these are called trunks.",
+      "zh": "大象有长鼻子，这些叫做 trunk（象鼻）。",
+      "start": 475.0,
+      "end": 479.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Elephants can move their trunks in every direction, and they use them to pick things up and pat each other.",
+      "zh": "大象可以朝各个方向移动象鼻，用它们捡东西、拍打彼此。",
+      "start": 480.0,
+      "end": 486.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They also can blow their trunks, which makes a sound like [trumpeting].",
+      "zh": "它们还可以吹象鼻，发出像号角一样的声音。",
+      "start": 487.0,
+      "end": 491.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Skin means to remove the skin from something.",
+      "zh": "skin 的意思是去除某样东西的皮。",
+      "start": 495.0,
+      "end": 500.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you hunt an animal, like a rabbit, you need to skin it before you can eat it.",
+      "zh": "如果你猎杀一只动物，比如兔子，你需要先剥皮才能吃它。",
+      "start": 501.0,
+      "end": 506.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you skin it well, you can keep the skin and use it to make clothes or blankets.",
+      "zh": "如果你剥得好，你可以保留皮，用它做衣服或毯子。",
+      "start": 507.0,
+      "end": 513.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "However, these days most people have no idea how to skin an animal.",
+      "zh": "然而，如今大多数人根本不知道如何给动物剥皮。",
+      "start": 514.0,
+      "end": 519.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I certainly don’t!",
+      "zh": "我肯定不知道！",
+      "start": 519.0,
+      "end": 520.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you spit, you throw water or saliva out of your mouth.",
+      "zh": "当你 spit 时，你把水或唾液从嘴里吐出来。",
+      "start": 522.0,
+      "end": 528.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the UK, it is very rude to spit outside, but in the past, people used to chew tobacco and spit it out.",
+      "zh": "在英国，在外面吐痰非常粗鲁，但过去，人们常常嚼烟草然后吐出来。",
+      "start": 529.0,
+      "end": 537.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you eat some very bad food, you might spit it out.",
+      "zh": "如果你吃了非常难吃的食物，你可能会把它吐出来。",
+      "start": 537.0,
+      "end": 541.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you talk very angrily, you spit out your words: like this!",
+      "zh": "如果你非常生气地说话，你会把话喷出来：像这样！",
+      "start": 542.0,
+      "end": 546.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "好，那就听下去，好好享受吧！",
+      "start": 547.0,
+      "end": 551.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Once upon a time, a herd of elephants lived out on the African savanna.",
+      "zh": "从前，一群大象生活在非洲稀树草原上。",
+      "start": 559.0,
+      "end": 563.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They were a friendly bunch, and often travelled to visit their relatives, who liked rare gifts.",
+      "zh": "它们是一群友善的家伙，经常旅行去拜访亲戚，亲戚们喜欢稀有的礼物。",
+      "start": 564.0,
+      "end": 570.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One fine day, the elephants managed to trick some bees into giving them honey, and they thought it was such a wonderful reward that they should bring it as a present to their family.",
+      "zh": "一个晴朗的日子，大象们设法骗了一些蜜蜂给它们蜂蜜，它们觉得这是如此美妙的奖赏，应该把它作为礼物带给家人。",
+      "start": 570.0,
+      "end": 582.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So off they went.",
+      "zh": "于是它们出发了。",
+      "start": 582.0,
+      "end": 584.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One of the elephants was stronger than the others, and had never suffered from aches or illness, so they loaded the honey into sacks and hung them on his back for him to carry.",
+      "zh": "其中一头大象比其他大象强壮，从未遭受过疼痛或疾病，所以它们把蜂蜜装进袋子里，挂在它背上让它驮着。",
+      "start": 584.0,
+      "end": 594.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After a few hours of walking, they passed a hare, who sat in the shade by a river.",
+      "zh": "走了几个小时后，它们经过了一只野兔，她坐在河边的阴凉处。",
+      "start": 595.0,
+      "end": 600.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the hare saw them, she jumped up.",
+      "zh": "野兔看到它们时，跳了起来。",
+      "start": 601.0,
+      "end": 603.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Oh, kind elephants!’",
+      "zh": "“哦，善良的大象们！”",
+      "start": 603.0,
+      "end": 605.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "she said.",
+      "zh": "她说。",
+      "start": 605.0,
+      "end": 606.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’I wish to cross this river, but the water is too deep for my poor little legs.",
+      "zh": "“我想过这条河，但水对我可怜的小腿来说太深了。",
+      "start": 606.0,
+      "end": 612.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You there, Mr. Elephant, you must be very strong if you’re carrying those sacks.",
+      "zh": "那边的大象先生，你驮着那些袋子，一定非常强壮。",
+      "start": 612.0,
+      "end": 618.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Surely a little hare wouldn’t be too much extra weight for you to carry?’",
+      "zh": "一只小野兔对你来说肯定不会是太重的额外负担吧？”",
+      "start": 618.0,
+      "end": 622.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The elephant gave a kind smile and said, ’Of course, little hare.",
+      "zh": "大象友善地笑了笑，说：“当然可以，小野兔。",
+      "start": 623.0,
+      "end": 628.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hop on my back and I’ll take you across the river, and further, if you’d like.’",
+      "zh": "跳到我背上来，我带你过河，如果你愿意，还可以带你走得更远。”",
+      "start": 628.0,
+      "end": 633.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The hare climbed onto the elephant’s back, and the great animals swam through the water.",
+      "zh": "野兔爬上了大象的背，庞大的动物们游过了水面。",
+      "start": 634.0,
+      "end": 639.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The hare was curious as to what the elephant had in the sacks, so she leant over and smelt them.",
+      "zh": "野兔很好奇大象袋子里装的是什么，于是她探过身子闻了闻。",
+      "start": 640.0,
+      "end": 645.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When she realised that they contained honey, she was thrilled!",
+      "zh": "当她意识到里面装的是蜂蜜时，她兴奋极了！",
+      "start": 646.0,
+      "end": 649.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And two whole bags as well!",
+      "zh": "而且还是整整两袋！",
+      "start": 649.0,
+      "end": 652.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The hare hadn’t eaten all day, and suddenly her stomach felt quite empty.",
+      "zh": "野兔一整天没吃东西，突然觉得肚子很空。",
+      "start": 653.0,
+      "end": 658.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She looked around to see if any of the other elephants were watching, but they were all too focussed on swimming, so she dipped a paw into one of the sacks and took out a big piece of honey to eat.",
+      "zh": "她环顾四周，看其他大象有没有在看，但它们都太专注于游泳了，于是她把一只爪子伸进一个袋子里，拿出一大块蜂蜜吃。",
+      "start": 659.0,
+      "end": 671.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’This must be the sweetest honey I’ve ever tasted!’",
+      "zh": "“这一定是我尝过最甜的蜂蜜！”",
+      "start": 672.0,
+      "end": 675.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "thought the hare.",
+      "zh": "野兔想。",
+      "start": 675.0,
+      "end": 676.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’But I should try some more, just to be sure.’",
+      "zh": "“但我应该再尝一些，以防万一。”",
+      "start": 676.0,
+      "end": 680.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the hare took another piece, and then another, until she was emptying out the last remains of the sack.",
+      "zh": "于是野兔又拿了一块，然后又一块，直到她把袋子里最后剩下的都掏空了。",
+      "start": 680.0,
+      "end": 687.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Suddenly, she realised what she’d done, and she feared how the elephants would react when they found out.",
+      "zh": "突然，她意识到自己做了什么，她害怕大象们发现后会有什么反应。",
+      "start": 688.0,
+      "end": 694.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They could crush her under their feet like a piece of fruit!",
+      "zh": "它们可以像踩一块水果一样把她踩在脚下！",
+      "start": 694.0,
+      "end": 697.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They were coming out of the water now, and one of them only needed to turn their head to see what had happened.",
+      "zh": "它们现在正从水里出来，其中一头只需要转过头就能看到发生了什么。",
+      "start": 698.0,
+      "end": 704.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Fortunately, the hare was wily, and she thought of a perfect way to work herself out of this situation.",
+      "zh": "幸运的是，野兔很狡猾，她想到了一个完美的方法来摆脱这种局面。",
+      "start": 705.0,
+      "end": 712.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Oh, Mr. Elephant!’",
+      "zh": "“哦，大象先生！”",
+      "start": 713.0,
+      "end": 714.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the hare.",
+      "zh": "野兔说。",
+      "start": 714.0,
+      "end": 716.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’I am quite bored up here.",
+      "zh": "“我在上面很无聊。",
+      "start": 716.0,
+      "end": 718.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Could you give me a stone to play with?’",
+      "zh": "你能给我一块石头玩吗？”",
+      "start": 718.0,
+      "end": 720.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The elephant nodded, picked up a stone with his trunk and threw it to the hare.",
+      "zh": "大象点了点头，用象鼻捡起一块石头，扔给了野兔。",
+      "start": 721.0,
+      "end": 725.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She dropped the stone into the empty bag of honey, and then said, ’Mr. Elephant, may I have another stone?",
+      "zh": "她把石头扔进空蜂蜜袋里，然后说：“大象先生，我可以再要一块石头吗？",
+      "start": 725.0,
+      "end": 733.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You see, I dropped the first one, and I want to throw it at the birds.’",
+      "zh": "你看，我把第一块弄丢了，我想用它打鸟。”",
+      "start": 734.0,
+      "end": 738.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the elephant threw her another stone, and she dropped it in the bag.",
+      "zh": "于是大象又扔给她一块石头，她把石头扔进了袋子里。",
+      "start": 739.0,
+      "end": 743.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She continued this way, filling up the whole sack with stones to replace the honey.",
+      "zh": "她就这样继续，把整个袋子装满石头来代替蜂蜜。",
+      "start": 744.0,
+      "end": 748.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She should have stopped there and got off the elephant’s back, and perhaps they would have forgiven her, but this hare was too wily.",
+      "zh": "她本应该就此停手，从大象背上下来，也许它们会原谅她，但这只野兔太狡猾了。",
+      "start": 749.0,
+      "end": 758.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She never knew when to stop!",
+      "zh": "她从来不知道什么时候该停！",
+      "start": 759.0,
+      "end": 760.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So she ate up the second bag of honey, and then asked for more stones to replace it.",
+      "zh": "于是她吃光了第二袋蜂蜜，然后要了更多石头来代替。",
+      "start": 761.0,
+      "end": 766.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Well, Mr. Elephant,’ said the hare, rubbing her stomach.",
+      "zh": "“好了，大象先生，”野兔揉着肚子说。",
+      "start": 767.0,
+      "end": 771.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’It looks like we’ve reached my stop.",
+      "zh": "“看来我们到我的站了。",
+      "start": 771.0,
+      "end": 773.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thanks again for the ride.",
+      "zh": "再次感谢你载我。",
+      "start": 774.0,
+      "end": 776.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Goodbye!’",
+      "zh": "再见！”",
+      "start": 776.0,
+      "end": 777.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And the hare hopped off the elephant’s back and ran away.",
+      "zh": "野兔从大象背上跳下来，跑掉了。",
+      "start": 777.0,
+      "end": 780.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The elephants waved goodbye with their trunks, unaware of the trick that had just been played on them.",
+      "zh": "大象们用象鼻挥手告别，完全没意识到刚刚有人对它们耍了花招。",
+      "start": 781.0,
+      "end": 787.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "However, when they reached their destination and found that the bags were full of stones, it did not take them long to realise what had happened.",
+      "zh": "然而，当它们到达目的地，发现袋子里装满了石头时，它们没花多久就意识到发生了什么。",
+      "start": 788.0,
+      "end": 796.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’It was that damn hare!’",
+      "zh": "“是那只该死的野兔！”",
+      "start": 797.0,
+      "end": 799.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the elephant.",
+      "zh": "大象说。",
+      "start": 799.0,
+      "end": 800.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’She stole my honey!",
+      "zh": "“她偷了我的蜂蜜！",
+      "start": 801.0,
+      "end": 802.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ll get her for this!’",
+      "zh": "我要找她算账！”",
+      "start": 803.0,
+      "end": 804.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the elephant chased after the hare.",
+      "zh": "于是大象追赶野兔。",
+      "start": 805.0,
+      "end": 807.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Although he was strong and muscular, he was surprisingly fast, and he caught up to the hare within minutes.",
+      "zh": "虽然他强壮有力，但他出奇地快，几分钟内就追上了野兔。",
+      "start": 807.0,
+      "end": 814.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She had stopped for a rest in the shade, and when she saw him coming, it was already too late.",
+      "zh": "她停下来在阴凉处休息，当她看到他过来时，已经太晚了。",
+      "start": 815.0,
+      "end": 820.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’You nasty little hare!’",
+      "zh": "“你这讨厌的小野兔！”",
+      "start": 822.0,
+      "end": 822.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the elephant.",
+      "zh": "大象喊道。",
+      "start": 823.0,
+      "end": 824.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He grabbed her tail with his trunk and pulled on it so hard that he ripped the skin off.",
+      "zh": "他用象鼻抓住她的尾巴，使劲拉扯，把皮都撕了下来。",
+      "start": 824.0,
+      "end": 830.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The hare took the opportunity to run away, leaving her tail fur lying on the savanna.",
+      "zh": "野兔趁机逃跑，把尾巴上的毛留在了稀树草原上。",
+      "start": 830.0,
+      "end": 835.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Not so fast!’",
+      "zh": "“别跑那么快！”",
+      "start": 836.0,
+      "end": 837.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the elephant.",
+      "zh": "大象喊道。",
+      "start": 837.0,
+      "end": 838.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’I’m going to get you!’",
+      "zh": "“我要抓住你！”",
+      "start": 839.0,
+      "end": 840.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The hare dashed madly, desperate to escape from the angry elephant.",
+      "zh": "野兔疯狂地奔跑，拼命想逃离愤怒的大象。",
+      "start": 841.0,
+      "end": 845.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As she ran, she passed by some farmers.",
+      "zh": "她跑着跑着，经过了一些农民。",
+      "start": 845.0,
+      "end": 848.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Hey, you farmers!’",
+      "zh": "“嘿，你们这些农民！”",
+      "start": 848.0,
+      "end": 850.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "she cried.",
+      "zh": "她喊道。",
+      "start": 850.0,
+      "end": 851.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Do you see that elephant over there?",
+      "zh": "“你们看到那边那头大象了吗？",
+      "start": 851.0,
+      "end": 853.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You better get going, because he’s running after you.’",
+      "zh": "你们最好快走，因为他在追你们。”",
+      "start": 853.0,
+      "end": 856.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, along with the hare, the farmers ran away.",
+      "zh": "于是，农民们和野兔一起跑掉了。",
+      "start": 857.0,
+      "end": 859.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the elephant saw them, he thought that they must be running after the hare, and ran after them.",
+      "zh": "大象看到他们时，以为他们一定是在追野兔，便追了上去。",
+      "start": 859.0,
+      "end": 865.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Hey, you farmers,’ he panted.",
+      "zh": "“嘿，你们这些农民，”他喘着气说。",
+      "start": 866.0,
+      "end": 869.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Have you seen a wily little hare with a skinned tail around here?’",
+      "zh": "“你们在附近见过一只尾巴被剥了皮的狡猾小野兔吗？”",
+      "start": 870.0,
+      "end": 874.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Relieved, the farmers pointed and said, ’She went that way.’",
+      "zh": "农民们松了口气，指着说：“她往那边去了。”",
+      "start": 875.0,
+      "end": 878.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the elephant ran off in that direction.",
+      "zh": "于是大象朝那个方向跑去。",
+      "start": 878.0,
+      "end": 881.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Meanwhile, the hare passed by some women cooking outside their houses.",
+      "zh": "与此同时，野兔经过了一些在屋外做饭的妇女。",
+      "start": 882.0,
+      "end": 886.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Hey, you cooking women!’",
+      "zh": "“嘿，你们这些做饭的妇女！”",
+      "start": 887.0,
+      "end": 888.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "she cried.",
+      "zh": "她喊道。",
+      "start": 889.0,
+      "end": 889.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Do you see that elephant over there?",
+      "zh": "“你们看到那边那头大象了吗？",
+      "start": 890.0,
+      "end": 891.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You should get going, because he’s running after you.’",
+      "zh": "你们应该快走，因为他在追你们。”",
+      "start": 892.0,
+      "end": 895.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the women dropped their spoons and ran inside, hiding in the dark.",
+      "zh": "于是妇女们扔下勺子，跑进屋里，躲在黑暗中。",
+      "start": 895.0,
+      "end": 899.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The elephant saw them doing this, however, and thought they must have caught the hare.",
+      "zh": "然而，大象看到了她们这样做，以为她们一定抓住了野兔。",
+      "start": 900.0,
+      "end": 904.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Hey, you lovely women,’ he said.",
+      "zh": "“嘿，你们这些可爱的妇女，”他说。",
+      "start": 905.0,
+      "end": 908.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Have you seen a wily little hare with a skinned tail around here?’",
+      "zh": "“你们在附近见过一只尾巴被剥了皮的狡猾小野兔吗？”",
+      "start": 908.0,
+      "end": 913.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Relieved, the women pointed and said, ’She went that way.’",
+      "zh": "妇女们松了口气，指着说：“她往那边去了。”",
+      "start": 913.0,
+      "end": 917.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So once again, the elephant chased the hare.",
+      "zh": "于是大象再次追赶野兔。",
+      "start": 918.0,
+      "end": 920.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Meanwhile, the hare ran across a herd of antelopes, who were lazily eating grass in the afternoon sun.",
+      "zh": "与此同时，野兔跑过了一群羚羊，它们正在午后的阳光下懒洋洋地吃草。",
+      "start": 921.0,
+      "end": 928.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Hey, you antelopes,’ she said.",
+      "zh": "“嘿，你们这些羚羊，”她说。",
+      "start": 928.0,
+      "end": 931.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Do you see that elephant over there?",
+      "zh": "“你们看到那边那头大象了吗？",
+      "start": 931.0,
+      "end": 933.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You should get going, because he’s running after you.’",
+      "zh": "你们应该快走，因为他在追你们。”",
+      "start": 933.0,
+      "end": 937.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The antelopes spat out their grass and ran, and it took the elephant a good while to catch up to them.",
+      "zh": "羚羊们吐出草，跑了起来，大象花了好一会儿才追上它们。",
+      "start": 937.0,
+      "end": 944.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Hey, you elegant antelopes,’ he said.",
+      "zh": "“嘿，你们这些优雅的羚羊，”他说。",
+      "start": 945.0,
+      "end": 949.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’You run very fast!",
+      "zh": "“你们跑得真快！",
+      "start": 950.0,
+      "end": 952.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But have you seen a wily little hare with a skinned tail around here?’",
+      "zh": "但你们在附近见过一只尾巴被剥了皮的狡猾小野兔吗？”",
+      "start": 952.0,
+      "end": 958.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Relieved, the antelopes nodded their heads in the direction of the hare.",
+      "zh": "羚羊们松了口气，朝野兔的方向点了点头。",
+      "start": 958.0,
+      "end": 963.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Finally, the hare arrived at a group of hares.",
+      "zh": "最后，野兔来到了一群野兔中间。",
+      "start": 964.0,
+      "end": 967.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Hey, my fellow hares!’",
+      "zh": "“嘿，我的野兔同伴们！”",
+      "start": 967.0,
+      "end": 969.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "she said.",
+      "zh": "她说。",
+      "start": 969.0,
+      "end": 970.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Do you see that elephant over there?",
+      "zh": "“你们看到那边那头大象了吗？",
+      "start": 970.0,
+      "end": 972.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You should all skin your tails right away, because he’s looking for a hare with skin on its tail, and if he finds one, he’ll crush them like a piece of fruit!’",
+      "zh": "你们都应该立刻剥掉尾巴上的皮，因为他在找一只尾巴上有皮的野兔，如果他找到一只，他会像踩水果一样把它们压扁！”",
+      "start": 973.0,
+      "end": 984.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the hares hopped around madly, skinning each other’s tails until there was a great big pile of fur on the ground.",
+      "zh": "于是野兔们疯狂地蹦来蹦去，互相剥尾巴上的皮，直到地上堆起一大堆毛。",
+      "start": 984.0,
+      "end": 993.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the elephant arrived, he looked around and said, ’Hey, you clever little hares.",
+      "zh": "大象到达时，他环顾四周，说：“嘿，你们这些聪明的小野兔。",
+      "start": 993.0,
+      "end": 1000.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am looking for one of your kind, a wily little hare that likes to play tricks on people.",
+      "zh": "我在找你们当中的一个，一只喜欢捉弄人的狡猾小野兔。",
+      "start": 1001.0,
+      "end": 1006.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She has a skinned tail, which should make her easy to find.’",
+      "zh": "她的尾巴被剥了皮，这应该让她很容易被找到。”",
+      "start": 1007.0,
+      "end": 1010.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But in response, the hares simply turned around and raised their tails in the air, revealing that they were all skinned.",
+      "zh": "但作为回应，野兔们只是转过身，把尾巴翘到空中，露出它们全都被剥了皮。",
+      "start": 1011.0,
+      "end": 1020.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now the elephant didn’t know what to do.",
+      "zh": "现在大象不知道该怎么办了。",
+      "start": 1021.0,
+      "end": 1023.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He was sure that the honey thief was hiding among the hares, but he had no way of telling her apart from the others.",
+      "zh": "他确信偷蜂蜜的贼就藏在野兔中间，但他没有办法把她和其他野兔区分开来。",
+      "start": 1024.0,
+      "end": 1030.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’Damn hares!’",
+      "zh": "“该死的野兔！”",
+      "start": 1031.0,
+      "end": 1032.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the elephant.",
+      "zh": "大象喊道。",
+      "start": 1033.0,
+      "end": 1034.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "’I should crush you all for such a nasty trick.",
+      "zh": "“我应该因为这么恶劣的把戏把你们全压扁。",
+      "start": 1034.0,
+      "end": 1037.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But luckily for you, I am not the violent type.’",
+      "zh": "但你们运气好，我不是暴力型的人。”",
+      "start": 1039.0,
+      "end": 1043.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And so the elephant headed home, his family visit ruined.",
+      "zh": "于是大象回家了，他的探亲之旅被毁了。",
+      "start": 1044.0,
+      "end": 1048.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And from that day on, he never helped a hare again.",
+      "zh": "从那天起，他再也不帮助野兔了。",
+      "start": 1048.0,
+      "end": 1053.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Did you know that you can find all the stories from the podcast sorted by level?",
+      "zh": "你知道吗，你可以找到播客中按级别分类的所有故事？",
+      "start": 1061.0,
+      "end": 1066.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That way, you can listen to all the beginner episodes, or all the intermediate episodes, for example.",
+      "zh": "这样，你就可以听所有初级集，或者所有中级集，比如说。",
+      "start": 1066.0,
+      "end": 1072.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just go to EasyStoriesInEnglish.com and use the tab ’Stories’ at the top to choose the level you’re interested in.",
+      "zh": "只需去 EasyStoriesInEnglish.com，使用顶部的“Stories”标签选择你感兴趣的级别。",
+      "start": 1072.0,
+      "end": 1080.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then you’ll get a list of all the stories from that level.",
+      "zh": "然后你会得到该级别所有故事的列表。",
+      "start": 1080.0,
+      "end": 1084.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Happy listening!",
+      "zh": "祝收听愉快！",
+      "start": 1091.0,
+      "end": 1091.2
+    }
+  ],
+  "duration": 1100,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/05/21/c1042b63-7c71-4855-a243-e4db821d91f8.mp3"
+}

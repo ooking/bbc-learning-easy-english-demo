@@ -1,0 +1,1434 @@
+{
+  "id": "cm-619",
+  "pid": "a7209037750493b5b390da614099b965",
+  "title": "#619 | Wyatt Earp | The Man Behind the Legend (English Listening Practice)",
+  "date": "2026-07-03",
+  "status": "ready",
+  "audioUrl": "https://p.podderapp.com/7325297561/dts.podtrac.com/redirect.mp3/media.transistor.fm/dee61ff3/3c91778b.mp3",
+  "pageUrl": "https://www.leonardoenglish.com/podcasts/wyatt-earp",
+  "vocab": [
+    {
+      "definition": "a bar in the American Old West",
+      "term": "saloon",
+      "zh": "酒馆（旧西部）"
+    },
+    {
+      "definition": "a criminal who is hiding from the law",
+      "term": "outlaw",
+      "zh": "亡命之徒；法外之徒"
+    },
+    {
+      "definition": "the edge of settled land, especially in the American West",
+      "term": "frontier",
+      "zh": "边疆；拓荒地区"
+    },
+    {
+      "definition": "a long, bitter argument or fight between families or groups",
+      "term": "feud",
+      "zh": "世仇；长期争斗"
+    },
+    {
+      "definition": "a local law or rule made by a city or town",
+      "term": "ordinance",
+      "zh": "地方法规；条例"
+    },
+    {
+      "definition": "a long campaign to harm or punish someone in revenge",
+      "term": "vendetta",
+      "zh": "复仇；世仇"
+    },
+    {
+      "definition": "attacked suddenly from a hidden position",
+      "term": "ambushed",
+      "zh": "遭伏击的"
+    },
+    {
+      "definition": "a famous story or person from the past, often partly invented",
+      "term": "legend",
+      "zh": "传奇；传说人物"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alastair Budge",
+      "en": "Hello, hello, hello, and welcome to English Learning for Curious Minds, by Leonardo English, the show where you can listen to fascinating stories and learn weird and wonderful things about the world at the same time as improving your English.",
+      "zh": "你好，你好，你好，欢迎收听 Leonardo English 的《English Learning for Curious Minds》，在这里你可以一边听引人入胜的故事、了解世界上奇妙有趣的事，一边提高英语。",
+      "start": 4.67,
+      "end": 20.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I’m Alastair Budge, and today we are going to start a three-part mini-series called Tales from the Wild West.",
+      "zh": "我是 Alastair Budge，今天我们开启三集迷你系列《狂野西部故事》。",
+      "start": 21.93,
+      "end": 29.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Instead of talking about the history of the Wild West, we’re going to learn about it through the stories of three famous historical characters.",
+      "zh": "我们不谈狂野西部历史，而是通过三个著名历史人物故事了解它。",
+      "start": 30.7,
+      "end": 39.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In this episode, part one, it’ll be Wyatt Earp: a man who, to quote his Wikipedia page, was at various points a Lawman, a buffalo hunter, a saloon keeper, a miner, a brothel keeper, and a boxing referee, which is a kind of resume you just don’t see nowadays.",
+      "zh": "在这一集，第一部分，是怀亚特·厄普：引用他的维基百科页面，他在不同时期是执法者、水牛猎人、酒馆老板、矿工、妓院老板和拳击裁判，这种简历现在看不到。",
+      "start": 39.87,
+      "end": 60.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Next up it’ll be Bass Reeves: a man born into slavery who went on to become one of the most feared and successful lawmen in American history.",
+      "zh": "接下来是巴斯·里夫斯：出生奴隶，后来成为美国历史上最令人畏惧、最成功执法者之一。",
+      "start": 60.43,
+      "end": 71.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in part three, it’ll be Geronimo: the Native American leader whose life and surrender tell a very different story about the reality of life in the Wild West.",
+      "zh": "第三部分是杰罗尼莫：美洲原住民领袖，他的生活和投降讲述狂野西部生活现实非常不同故事。",
+      "start": 71.61,
+      "end": 83.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK then, let’s not waste a minute, and get right into it.",
+      "zh": "好了，不要浪费一分钟，我们直接开始。",
+      "start": 108.86,
+      "end": 112.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It is the 26th of October, 1881.",
+      "zh": "1881年10月26日。",
+      "start": 114.17,
+      "end": 116.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The time is around half past two in the afternoon.",
+      "zh": "时间下午两点半左右。",
+      "start": 116.82,
+      "end": 122.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In a narrow vacant lot beside a photography studio in Tombstone, Arizona, eight men are standing close together.",
+      "zh": "亚利桑那州墓碑镇摄影工作室旁狭窄空地，八个男人站得很近。",
+      "start": 123.27,
+      "end": 132.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Close enough to touch.",
+      "zh": "近到能触摸。",
+      "start": 133.17,
+      "end": 134.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some are pointing their guns.",
+      "zh": "一些人指枪。",
+      "start": 135.87,
+      "end": 137.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Others have not yet drawn their weapons.",
+      "zh": "其他人尚未拔武器。",
+      "start": 138.58,
+      "end": 141.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Thirty seconds later, it is over.",
+      "zh": "三十秒后，结束。",
+      "start": 142.49,
+      "end": 144.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One man has disappeared into a nearby photography studio.",
+      "zh": "一个男人消失进附近摄影工作室。",
+      "start": 145.48,
+      "end": 150.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Three men are dead on the ground.",
+      "zh": "三个男人死在地上。",
+      "start": 150.29,
+      "end": 152.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Three others are wounded.",
+      "zh": "另外三个受伤。",
+      "start": 153.49,
+      "end": 154.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One man, Wyatt Earp, is standing without a scratch.",
+      "zh": "一个男人，怀亚特·厄普，站着毫发无损。",
+      "start": 155.52,
+      "end": 160.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This is the story of the gunfight at the OK Corral, which has gone down as perhaps the most iconic scene in the history of the Wild West.",
+      "zh": "这是 OK Corral 枪战故事，已成为狂野西部历史也许最标志性场景。",
+      "start": 161.44,
+      "end": 172.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If you have seen one of the film adaptations of it, like Tombstone or the Wyatt Earp film, the scene will be familiar.",
+      "zh": "如果你看过电影改编，如《墓碑镇》或怀亚特·厄普电影，场景熟悉。",
+      "start": 173.68,
+      "end": 183.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But even if you haven’t, you can probably picture something like it.",
+      "zh": "即使你没看过，你大概能想象类似。",
+      "start": 183.68,
+      "end": 187.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A long dusty street.",
+      "zh": "长尘土街道。",
+      "start": 188.75,
+      "end": 190.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Two groups of men walking slowly toward each other in the afternoon heat.",
+      "zh": "两组男人在下午炎热中慢慢走向彼此。",
+      "start": 191.25,
+      "end": 196.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Flies buzzing around.",
+      "zh": "苍蝇嗡嗡。",
+      "start": 196.88,
+      "end": 198.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The clink of spurs.",
+      "zh": "马刺叮当。",
+      "start": 198.7,
+      "end": 201.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A sheriff’s badge glinting in the sun.",
+      "zh": "警长徽章阳光闪烁。",
+      "start": 201.87,
+      "end": 205.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This is the Hollywood version.",
+      "zh": "这是好莱坞版本。",
+      "start": 206.33,
+      "end": 208.41
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The real version was somewhat different, as we’ll come to discover.",
+      "zh": "真实版本有些不同，我们将发现。",
+      "start": 209.43,
+      "end": 213.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, before we get to the story of Wyatt Earp, we need some background.",
+      "zh": "在讲怀亚特·厄普故事前，我们需要背景。",
+      "start": 214.32,
+      "end": 220.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Let’s start with the phrase.",
+      "zh": "让我们从短语开始。",
+      "start": 221.83,
+      "end": 223.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The phrase “Wild West” probably conjures up a very specific image.",
+      "zh": "“狂野西部”短语大概唤起非常具体形象。",
+      "start": 224.21,
+      "end": 229.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Cattle.",
+      "zh": "牛。",
+      "start": 230.09,
+      "end": 230.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Saloons.",
+      "zh": "酒馆。",
+      "start": 231.07,
+      "end": 231.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Outlaws and sheriffs.",
+      "zh": "亡命徒和警长。",
+      "start": 232.27,
+      "end": 233.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Everyone looking like they wouldn’t say no to a hot bath.",
+      "zh": "每个人看起来不会拒绝热水澡。",
+      "start": 234.41,
+      "end": 238.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Wild West, as historians generally use the term, refers to a specific period in American history: roughly from the end of the Civil War in 1865 to the early 1890s, although some people have it starting earlier and finishing later.",
+      "zh": "狂野西部，历史学家通常使用术语，指美国历史特定时期：大约1865年内战结束到19世纪90年代初，尽管一些人让它更早开始更晚结束。",
+      "start": 238.98,
+      "end": 257.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This was the period when the United States was expanding westward at a ferocious pace, pushing into territories that had been home to Native American peoples for centuries, and absorbing land that had until recently belonged to Mexico.",
+      "zh": "这美国以凶猛速度向西扩张时期，推进几个世纪美洲原住民家园领土，吸收直到最近属于墨西哥土地。",
+      "start": 258.86,
+      "end": 277.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What made it “wild”, from the perspective of the Americans arriving there, was the absence of established institutions.",
+      "zh": "从到达美国人视角，使它“狂野”是既定机构缺失。",
+      "start": 278.5,
+      "end": 287.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There were no courts.",
+      "zh": "没有法院。",
+      "start": 287.45,
+      "end": 288.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "No reliable police forces.",
+      "zh": "没有可靠警察。",
+      "start": 289.14,
+      "end": 291.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "No prisons.",
+      "zh": "没有监狱。",
+      "start": 291.4,
+      "end": 292.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "No property registries.",
+      "zh": "没有财产登记。",
+      "start": 292.52,
+      "end": 293.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nothing.",
+      "zh": "什么都没有。",
+      "start": 294.67,
+      "end": 294.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was, essentially, a free-for-all.",
+      "zh": "本质上，自由混战。",
+      "start": 295.45,
+      "end": 298.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Towns appeared almost overnight, and were typically built near to places where silver had been discovered [called silver strikes ], or along cattle routes, or where new railway track had been laid.",
+      "zh": "城镇几乎一夜出现，通常建在发现银地方附近，或牛路线沿线，或新铁路铺设地方。",
+      "start": 298.74,
+      "end": 313.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the men who came to these places tended to be labourers, gamblers, former soldiers, and what we might call “ drifters ”: men who moved from place to place without settling anywhere.",
+      "zh": "来到这些地方男人往往劳动者、赌徒、前士兵，我们可能叫漂泊者：从地方到地方移动不安顿男人。",
+      "start": 314.07,
+      "end": 329.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Wyatt Earp was one of them.",
+      "zh": "怀亚特·厄普是其中之一。",
+      "start": 330.44,
+      "end": 332.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was born in 1848, in Monmouth, Illinois, a small town in the American Midwest.",
+      "zh": "他出生1848年，伊利诺伊州蒙茅斯，美国中西部小镇。",
+      "start": 333.58,
+      "end": 340.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was the fourth of five brothers, and the family moved often during his childhood: Illinois to Iowa to Missouri to California and back again.",
+      "zh": "他是五兄弟第四，家庭童年经常搬家：伊利诺伊到爱荷华到密苏里到加利福尼亚再回来。",
+      "start": 341.57,
+      "end": 353.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "History remembers him as a legendary lawman, a man who stood up for good in the face of lawlessness, but the reality is a little more complicated.",
+      "zh": "历史记住他传奇执法者，面对无法无天站出来维护善男人，但现实稍复杂。",
+      "start": 354.37,
+      "end": 365.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In his twenties, he worked as a buffalo hunter on the Kansas plains, when the vast herds that had roamed the great plains for centuries were being systematically slaughtered for their hides.",
+      "zh": "二十多岁，他在堪萨斯平原做水牛猎人，当几个世纪漫游大平原庞大兽群被系统屠杀取皮。",
+      "start": 366.67,
+      "end": 380.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then, he drove stagecoaches: horse-drawn vehicles that carried passengers and mail across long distances before the railways reached everywhere.",
+      "zh": "然后他驾驶驿站马车：铁路到达各地前长距离载乘客邮件马拉车辆。",
+      "start": 380.8,
+      "end": 390.32
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was a taxi driver, essentially.",
+      "zh": "本质上，他是出租车司机。",
+      "start": 391.32,
+      "end": 393.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1871, he was arrested on a charge of horse theft, which was a serious crime at the time, and for which execution wasn’t an uncommon sentence.",
+      "zh": "1871年，他因盗马指控被捕，当时严重犯罪，处决不是不常见刑罚。",
+      "start": 395.1,
+      "end": 405.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Luckily for him, and for our story, he managed to escape from jail, and skipped town.",
+      "zh": "幸运对他和我们故事，他设法逃出监狱，离开城镇。",
+      "start": 407.34,
+      "end": 413.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And again, fortunately for our story, the 1870s was not a time of extensive background checks and synchronised criminal databases, so Earp was able to get various jobs as a lawman, a sort of police officer.",
+      "zh": "再次，幸运我们故事，19世纪70年代不是广泛背景调查同步犯罪数据库时代，所以厄普能得到各种执法者工作，某种警察。",
+      "start": 414.48,
+      "end": 429.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "First in Wichita and then in Dodge City, both in Kansas, where he served as a deputy marshal.",
+      "zh": "先威奇托然后道奇城，都堪萨斯，他担任副警长。",
+      "start": 430.7,
+      "end": 438.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, he has had what we might call a “ portfolio career ” so far: buffalo hunter, stagecoach driver, horse thief, and now deputy marshal.",
+      "zh": "他有我们可能叫组合职业迄今：水牛猎人、驿站马车司机、盗马贼、现在副警长。",
+      "start": 438.77,
+      "end": 449.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was also, it would appear, involved in prostitution, and was arrested several times for running a brothel.",
+      "zh": "他也似乎涉及卖淫，多次因经营妓院被捕。",
+      "start": 450.91,
+      "end": 460.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And, to complete the picture, he was a frequent gambler, spending much of his time in saloons and playing a card game called faro.",
+      "zh": "完整画面，他频繁赌徒，花许多时间酒馆玩叫法罗纸牌游戏。",
+      "start": 460.37,
+      "end": 470.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was actually quite good, he would later claim, and made more money through gambling than he did through his official job as a lawman.",
+      "zh": "他实际上相当好，他后来声称，通过赌博赚比官方执法者工作更多钱。",
+      "start": 470.71,
+      "end": 479.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By 1879, he had made his way to a town called Tombstone, in Arizona, along with three of his five brothers.",
+      "zh": "1879年，他来到亚利桑那州墓碑镇，与五兄弟三人一起。",
+      "start": 480.77,
+      "end": 490.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One brother, Virgil, was already there, and had taken up the position of town marshal, the local law enforcement chief.",
+      "zh": "一个兄弟维吉尔已经在那里，担任镇警长，当地执法首长。",
+      "start": 491.36,
+      "end": 501.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Virgil had not just arrived first; he had effectively sent for his brothers.",
+      "zh": "维吉尔不只是先到达；他实际上叫兄弟来。",
+      "start": 502.4,
+      "end": 507.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As town marshal, he could appoint deputies, and he hired family.",
+      "zh": "作为镇警长，他能任命副手，他雇家人。",
+      "start": 508.25,
+      "end": 513.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was nepotism, essentially, but it was also practical: in a town with no reliable law enforcement, men who would take a bullet for you were worth more than qualified strangers.",
+      "zh": "本质裙带关系，但也实际：没有可靠执法城镇，愿意为你挡子弹男人比合格陌生人更值。",
+      "start": 514.37,
+      "end": 528.98
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "James, the oldest of the four, who was quieter and more reserved than the others, he worked in a saloon.",
+      "zh": "詹姆斯，四人最年长，比其他人更安静保守，他在酒馆工作。",
+      "start": 529.91,
+      "end": 537.58
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Another, Morgan, arrived around the same time as Wyatt.",
+      "zh": "另一个摩根，与怀亚特大约同时到达。",
+      "start": 538.49,
+      "end": 542.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And Warren, the youngest, came later.",
+      "zh": "沃伦，最年轻，后来来。",
+      "start": 542.92,
+      "end": 545.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Tombstone had struck silver in 1877, and by 1881 it was one of the most prosperous cities in the area, with a population of several thousand people.",
+      "zh": "墓碑镇1877年发现银，到1881年是该地区最繁荣城市之一，人口数千。",
+      "start": 547.0,
+      "end": 559.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It had newspapers.",
+      "zh": "它有报纸。",
+      "start": 560.58,
+      "end": 562.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "An opera house.",
+      "zh": "歌剧院。",
+      "start": 562.43,
+      "end": 563.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A telegraph office.",
+      "zh": "电报局。",
+      "start": 563.59,
+      "end": 564.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was pretty big by frontier standards.",
+      "zh": "按边疆标准相当大。",
+      "start": 565.13,
+      "end": 567.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It also had a serious problem.",
+      "zh": "它也有严重问题。",
+      "start": 568.18,
+      "end": 570.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The problem was the Cowboys.",
+      "zh": "问题牛仔帮。",
+      "start": 571.08,
+      "end": 573.84
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Cowboys, which is what they were actually called, they were a loose network of cattle thieves and smugglers who operated out of the surrounding hills and valleys.",
+      "zh": "牛仔帮，他们实际这样叫，是松散偷牛走私网络，在周围山丘山谷行动。",
+      "start": 574.3,
+      "end": 585.32
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They stole livestock in Mexico and sold it on the American side of the border.",
+      "zh": "他们在墨西哥偷牲畜在美国边境侧出售。",
+      "start": 586.0,
+      "end": 591.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They robbed stagecoaches.",
+      "zh": "他们抢驿站马车。",
+      "start": 591.71,
+      "end": 593.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They intimidated people.",
+      "zh": "他们恐吓人。",
+      "start": 593.71,
+      "end": 595.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They were not organised in any formal sense, but they had numbers, and local political support.",
+      "zh": "他们没有正式组织，但有数量、当地政治支持。",
+      "start": 596.06,
+      "end": 603.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And as you might imagine, they hated the Earp brothers, and had a running feud that had been building for months.",
+      "zh": "你可以想象，他们恨厄普兄弟，持续数月争斗。",
+      "start": 605.06,
+      "end": 613.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The tension was about money and power and political allegiance.",
+      "zh": "紧张关于钱、权力和政治忠诚。",
+      "start": 614.11,
+      "end": 619.25
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The county sheriff, a man named Johnny Behan, was sympathetic to the Cowboys.",
+      "zh": "县警长，名叫约翰尼·贝汉的男人，同情牛仔帮。",
+      "start": 619.53,
+      "end": 625.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had grown up among ranching people and shared their wariness of the Earp brothers, who he saw as outsiders with their own agenda, which they were, really.",
+      "zh": "他在牧场人中长大，分享他们对厄普兄弟的警惕，他看他们是有自己议程的外来者，他们确实是。",
+      "start": 625.88,
+      "end": 637.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Virgil Earp, as Tombstone’s town marshal, was not sympathetic to the Cowboys at all.",
+      "zh": "维吉尔·厄普，墓碑镇警长，根本不同情牛仔帮。",
+      "start": 638.16,
+      "end": 644.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And Wyatt Earp had ambitions to become county sheriff himself.",
+      "zh": "怀亚特·厄普有野心自己成为县警长。",
+      "start": 645.54,
+      "end": 649.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, he had his sights on Behan’s job.",
+      "zh": "换句话说，他盯贝汉工作。",
+      "start": 650.39,
+      "end": 654.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was also a personal dimension.",
+      "zh": "也有个人维度。",
+      "start": 654.58,
+      "end": 657.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Johnny Behan and Wyatt Earp had been involved with the same woman, Josephine Marcus, a theatre performer who had been briefly engaged to Behan before she broke it off.",
+      "zh": "约翰尼·贝汉和怀亚特·厄普涉及同一女人，约瑟芬·马库斯，剧院表演者曾短暂与贝汉订婚然后解除。",
+      "start": 657.65,
+      "end": 671.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By the autumn of 1881, the feud between the Earps and the Cowboys had been simmering for long enough.",
+      "zh": "到1881年秋天，厄普与牛仔帮争斗酝酿足够久。",
+      "start": 671.17,
+      "end": 679.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "On the morning of October 26th, Virgil Earp received word that several Cowboys were in town and visibly armed, which technically violated Tombstone’s ordinance, its local law, against carrying firearms within the city limits.",
+      "zh": "10月26日上午，维吉尔·厄普收到消息几个牛仔帮在镇明显武装，技术违反墓碑镇条例，当地法律，禁止市界内携带枪支。",
+      "start": 680.67,
+      "end": 699.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Virgil assembled a small group: Wyatt, Morgan, and their friend Doc Holliday, a gambler and gunfighter who was one of the most feared men on the frontier.",
+      "zh": "维吉尔组小团体：怀亚特、摩根、朋友道克·霍利迪，赌徒枪手边疆最令人畏惧男人之一。",
+      "start": 700.64,
+      "end": 712.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The four of them walked toward the vacant lot where they had heard the Cowboys were.",
+      "zh": "四人走向听说牛仔帮在空地。",
+      "start": 713.79,
+      "end": 719.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What happened next is disputed in almost every account.",
+      "zh": "接下来发生几乎每叙述争议。",
+      "start": 720.98,
+      "end": 724.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Who fired first?",
+      "zh": "谁先开枪？",
+      "start": 726.07,
+      "end": 727.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Was there a verbal warning?",
+      "zh": "有口头警告吗？",
+      "start": 727.96,
+      "end": 729.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Were the Cowboys trying to surrender?",
+      "zh": "牛仔帮试图投降吗？",
+      "start": 730.1,
+      "end": 731.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Were the Cowboys even armed?",
+      "zh": "牛仔帮甚至武装吗？",
+      "start": 732.43,
+      "end": 734.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Virgil Earp later said he told them to give up their weapons.",
+      "zh": "维吉尔·厄普后来说告诉放弃武器。",
+      "start": 735.02,
+      "end": 738.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Cowboys’ side said no such offer was made.",
+      "zh": "牛仔帮方说没有提出这样的要求。",
+      "start": 739.59,
+      "end": 743.34
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What everyone agrees on is this: it lasted roughly thirty seconds.",
+      "zh": "每个人同意：持续约三十秒。",
+      "start": 744.74,
+      "end": 749.83
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "On the Cowboys’ side, three were killed outright.",
+      "zh": "牛仔帮方，三人当场杀。",
+      "start": 750.65,
+      "end": 754.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "On the other side, Virgil and Morgan Earp were both wounded.",
+      "zh": "另一方，维吉尔摩根·厄普都受伤。",
+      "start": 754.83,
+      "end": 758.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Doc Holliday was grazed.",
+      "zh": "道克·霍利迪擦伤。",
+      "start": 759.36,
+      "end": 761.03
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Wyatt walked away without injury.",
+      "zh": "怀亚特毫发无损离开。",
+      "start": 761.81,
+      "end": 764.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There were no celebrations among the town’s residents.",
+      "zh": "镇居民没有庆祝。",
+      "start": 765.68,
+      "end": 768.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Earps and Holliday were charged with murder.",
+      "zh": "厄普霍利迪被控谋杀。",
+      "start": 769.38,
+      "end": 773.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was a trial, which ultimately ruled in their favour, finding that Virgil had been acting in his capacity as town marshal and that the shootings were justified.",
+      "zh": "审判，最终裁决有利于他们，发现维吉尔以镇警长身份行动，枪击正当。",
+      "start": 774.12,
+      "end": 785.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the community was divided.",
+      "zh": "社区分裂。",
+      "start": 786.68,
+      "end": 789.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Half of Tombstone saw the Earps as law enforcers.",
+      "zh": "墓碑镇一半看厄普执法者。",
+      "start": 789.83,
+      "end": 794.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The other half saw them as men who had used their badges to settle a private score.",
+      "zh": "另一半看他们是用徽章解决私人恩怨的男人。",
+      "start": 794.57,
+      "end": 800.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There were elements of truth to both arguments.",
+      "zh": "两论点都有真实成分。",
+      "start": 801.97,
+      "end": 804.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Virgil Earp was the town marshal, and the Cowboys were breaking the rules about carrying weapons inside the town.",
+      "zh": "维吉尔·厄普镇警长，牛仔帮违反镇内携带武器规则。",
+      "start": 805.39,
+      "end": 812.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the Earps had spent months feuding with the Cowboys.",
+      "zh": "厄普花数月与牛仔帮争斗。",
+      "start": 813.63,
+      "end": 818.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the badge gave them the authority to do something about it.",
+      "zh": "徽章给他们做事权威。",
+      "start": 818.56,
+      "end": 822.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And this shootout was just the start of a bitter tit-for-tat vendetta.",
+      "zh": "枪战只是痛苦以牙还牙复仇开始。",
+      "start": 823.92,
+      "end": 830.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Two months later, in December 1881, Virgil Earp was ambushed outside a saloon late at night.",
+      "zh": "两个月后，1881年12月，维吉尔·厄普深夜酒馆外遭伏击。",
+      "start": 831.47,
+      "end": 839.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Shotgun blasts hit his left arm.",
+      "zh": "霰弹击左臂。",
+      "start": 840.42,
+      "end": 843.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He survived, but his arm was permanently disabled.",
+      "zh": "幸存，手臂永久残疾。",
+      "start": 843.41,
+      "end": 846.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Three months after that, in March 1882, Morgan Earp was shot through a window while playing billiards in a saloon.",
+      "zh": "三个月后，1882年3月，摩根·厄普酒馆打台球时被透过窗户射中。",
+      "start": 847.8,
+      "end": 856.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Two bullets hit him.",
+      "zh": "两子弹击。",
+      "start": 857.93,
+      "end": 858.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He died within the hour, on the floor, in his brother Wyatt’s arms.",
+      "zh": "一小时内死，地板，兄弟怀亚特怀里。",
+      "start": 859.6,
+      "end": 864.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And what followed was not due legal process, it was revenge, pure and simple.",
+      "zh": "随之而来不是正当法律程序，是复仇，纯粹简单。",
+      "start": 865.77,
+      "end": 872.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Wyatt Earp, with a small group of men that included Doc Holliday, Warren Earp, and several others, rode out in pursuit of the men they held responsible.",
+      "zh": "怀亚特·厄普，小团体包括道克·霍利迪、沃伦·厄普、几个其他，骑马追赶他们认为负责男人。",
+      "start": 873.68,
+      "end": 884.34
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Over the following three weeks, they hunted and killed at least four of them; at a railway station, in the hills, and at a water source.",
+      "zh": "接下来三周，他们猎杀至少四人；在火车站、山丘、水源。",
+      "start": 885.65,
+      "end": 896.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "These were not arrests.",
+      "zh": "这些不是逮捕。",
+      "start": 896.97,
+      "end": 898.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There was no due process.",
+      "zh": "没有正当程序。",
+      "start": 898.85,
+      "end": 900.83
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "No trial.",
+      "zh": "没有审判。",
+      "start": 900.93,
+      "end": 902.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This was the “Wild” West, but even here, this crossed a line.",
+      "zh": "这是“狂野”西部，即使这里，也越线。",
+      "start": 902.59,
+      "end": 907.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A warrant was issued for Wyatt Earp’s arrest on charges of murder.",
+      "zh": "发出怀亚特·厄普谋杀指控逮捕令。",
+      "start": 909.14,
+      "end": 913.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He fled Arizona Territory, rode north into Colorado and never returned to Arizona.",
+      "zh": "逃离亚利桑那领地，北骑科罗拉多从未返回亚利桑那。",
+      "start": 914.83,
+      "end": 920.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He bounced from place to place, chasing the next opportunity.",
+      "zh": "从地方到地方，追逐下一机会。",
+      "start": 922.16,
+      "end": 926.01
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Colorado, then Texas.",
+      "zh": "科罗拉多，然后得克萨斯。",
+      "start": 926.52,
+      "end": 928.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "San Diego in the late 1880s, where he ran saloons and became a property speculator.",
+      "zh": "19世纪80年代末圣迭戈，他经营酒馆成为房地产投机者。",
+      "start": 928.9,
+      "end": 934.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He made good money, then lost most of it when the land boom collapsed.",
+      "zh": "赚好钱，土地繁荣崩溃失去大部分。",
+      "start": 935.48,
+      "end": 940.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1896, he made the news after refereeing a heavyweight boxing championship fight in San Francisco.",
+      "zh": "1896年，他在旧金山裁判重量级拳击冠军赛后上新闻。",
+      "start": 940.96,
+      "end": 948.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The bout ended controversially, with Earp awarding the match to the fighter who appeared to be losing, and the national newspapers accused him of fixing the result.",
+      "zh": "比赛争议结束，厄普判给似乎输拳手，全国报纸指控操纵结果。",
+      "start": 948.98,
+      "end": 959.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then came Alaska during the gold rush of 1897, where he ran a saloon and reportedly made the equivalent of several million dollars in today’s money.",
+      "zh": "然后1897年淘金热阿拉斯加，他经营酒馆据报道赚相当于今天数百万美元。",
+      "start": 960.52,
+      "end": 971.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then it was Nevada, still gambling.",
+      "zh": "然后内华达，仍赌博。",
+      "start": 971.83,
+      "end": 974.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And finally Los Angeles.",
+      "zh": "最后洛杉矶。",
+      "start": 974.96,
+      "end": 976.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And it would be in Los Angeles that he would find himself remade, turned into something that he never was.",
+      "zh": "洛杉矶他发现自己被重塑，变成从未是东西。",
+      "start": 977.53,
+      "end": 985.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Los Angeles, of course, is the home of Hollywood, which was, by the 1910s and 1920s, the centre of the American film industry.",
+      "zh": "洛杉矶当然好莱坞家，到1910和1920年代，美国电影业中心。",
+      "start": 986.75,
+      "end": 997.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The dominant genre was the Western.",
+      "zh": "主导类型西部片。",
+      "start": 998.14,
+      "end": 1000.48
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Cowboys and sheriffs and open plains.",
+      "zh": "牛仔警长开阔平原。",
+      "start": 1001.04,
+      "end": 1003.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Clear moral lines.",
+      "zh": "清楚道德界线。",
+      "start": 1004.47,
+      "end": 1005.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The good man with the gun.",
+      "zh": "持枪好人。",
+      "start": 1006.16,
+      "end": 1007.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, Earp had been thinking about fame and how it worked for a long time.",
+      "zh": "厄普长期思考名声如何运作。",
+      "start": 1008.83,
+      "end": 1014.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A generation earlier, he’d seen how Wild West figures had become household names through dime novels, the cheap, sensational books sold for about ten cents.",
+      "zh": "一代前，他看到狂野西部人物如何通过廉价小说成为家喻户晓名字，廉价 耸人听闻 书卖约十美分。",
+      "start": 1014.47,
+      "end": 1026.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A man who got written up in the right way could become famous across the country, have his name outlast him.",
+      "zh": "以正确方式被写男人能全国出名，名字比他长久。",
+      "start": 1027.39,
+      "end": 1035.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Earp had watched it happen to others and wanted it to happen to him.",
+      "zh": "厄普看它发生别人想发生自己。",
+      "start": 1036.17,
+      "end": 1040.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And now Hollywood was doing the same thing, albeit on a far larger scale.",
+      "zh": "现在好莱坞做同一事，尽管规模 大得多。",
+      "start": 1041.64,
+      "end": 1048.74
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And importantly, Earp had something that almost nobody else on those film sets had: real-life experience.",
+      "zh": "重要，厄普有电影片场几乎没人有东西：真实生活经验。",
+      "start": 1049.8,
+      "end": 1058.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was actually there.",
+      "zh": "他 确实 在那里。",
+      "start": 1058.88,
+      "end": 1060.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They were making movies about a period he had lived through.",
+      "zh": "他们制作他经历时期电影。",
+      "start": 1060.68,
+      "end": 1064.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He became a regular visitor to Western sets, and got to know some of the biggest stars of the era, not just because he enjoyed it, but because he understood what Hollywood could do.",
+      "zh": "成为西部片场常客，认识时代一些最大明星，不只因为享受，因为理解好莱坞能做什么。",
+      "start": 1065.92,
+      "end": 1078.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "These were the people who would decide whose story got told.",
+      "zh": "这些人决定谁故事被讲述。",
+      "start": 1078.94,
+      "end": 1084.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He advised them on how to carry themselves, how to hold a pistol, how a real lawman moved.",
+      "zh": "他建议如何举止、如何握手枪、真实执法者如何移动。",
+      "start": 1086.07,
+      "end": 1092.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And all the while, he was making a case for himself as a quintessential hero of the Wild West.",
+      "zh": "同时，他为自己 典型 狂野西部英雄辩护。",
+      "start": 1093.77,
+      "end": 1101.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But he had a problem.",
+      "zh": "问题。",
+      "start": 1102.46,
+      "end": 1104.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The record as it existed was not the one he wanted told.",
+      "zh": "存在记录不是他想讲述。",
+      "start": 1104.8,
+      "end": 1109.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the newspapers of the Southwest, he had been reported as a murderer: a man who had used his badge to pursue a private vendetta and then fled justice.",
+      "zh": "西南报纸，他被报道谋杀者：用徽章追求私人复仇然后逃避正义男人。",
+      "start": 1110.42,
+      "end": 1121.85
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The boxing scandal had brought his name to a national audience, but for the wrong reasons.",
+      "zh": "拳击丑闻把名字带全国观众，错误原因。",
+      "start": 1122.59,
+      "end": 1129.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In other words, the name Wyatt Earp was associated with crime, match-fixing, and general skulduggery, dodgy dealing; he wanted to be remembered as a hero.",
+      "zh": "换句话说，怀亚特·厄普名字与犯罪、操纵比赛、一般诡计、不正当交易相关；他想被记住英雄。",
+      "start": 1129.74,
+      "end": 1143.38
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, he got to work trying to change the historical record.",
+      "zh": "他开始工作试图改变历史记录。",
+      "start": 1144.14,
+      "end": 1148.83
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He tried first with a writer named John Flood, who spent years working on a manuscript about Earp’s life.",
+      "zh": "先试作家约翰·弗拉德，花多年写厄普生活手稿。",
+      "start": 1149.81,
+      "end": 1158.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Flood was reportedly a terrible writer, and the book was rejected by every publisher it was sent to.",
+      "zh": "弗拉德据报道 糟糕作家，书被送每出版商拒绝。",
+      "start": 1158.14,
+      "end": 1165.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then, in the last years of his life, Earp found a journalist named Stuart Lake.",
+      "zh": "然后，生命最后几年，厄普找到记者斯图尔特·莱克。",
+      "start": 1166.85,
+      "end": 1173.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Lake was ambitious, a gifted writer, and willing to sit with the old man and take down everything he said.",
+      "zh": "莱克 雄心勃勃、有天赋作家、愿意与老人坐记下他说一切。",
+      "start": 1174.6,
+      "end": 1182.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Earp talked.",
+      "zh": "厄普说话。",
+      "start": 1182.75,
+      "end": 1185.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Lake listened and took notes.",
+      "zh": "莱克听记笔记。",
+      "start": 1185.17,
+      "end": 1187.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Between them, they worked for the definitive account: the one that would fix his reputation for good.",
+      "zh": "他们之间，致力权威叙述：永久修复声誉那个。",
+      "start": 1187.86,
+      "end": 1195.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Earp died on the 13th of January, 1929, before the book was finished.",
+      "zh": "厄普1929年1月13日去世，书完成前。",
+      "start": 1196.84,
+      "end": 1202.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was eighty years old.",
+      "zh": "八十岁。",
+      "start": 1203.69,
+      "end": 1204.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By this time, the gunfight at the OK Corral was almost fifty years in the past and barely remembered.",
+      "zh": "此时，OK Corral 枪战几乎五十年前 几乎被遗忘。",
+      "start": 1206.09,
+      "end": 1213.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But two years later, he and the gunfight would be brought back to life.",
+      "zh": "两年后，他枪战 复活。",
+      "start": 1214.88,
+      "end": 1221.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Lake published his book: Wyatt Earp: Frontier Marshal.",
+      "zh": "莱克出版书：《怀亚特·厄普：边疆警长》。",
+      "start": 1221.81,
+      "end": 1227.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Earp of this book, a book that was presented as an accurate biography, was not the gambling, drifting, horse-thieving, pimping, revenge-killing, complicated man of the historical record.",
+      "zh": "这书厄普，书呈现准确传记，不是赌博、漂泊、盗马、拉皮条、复仇杀人、复杂历史记录男人。",
+      "start": 1227.45,
+      "end": 1242.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was a hero.",
+      "zh": "英雄。",
+      "start": 1242.45,
+      "end": 1244.1
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A symbol.",
+      "zh": "象征。",
+      "start": 1244.72,
+      "end": 1245.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The embodiment of law and order in a lawless land.",
+      "zh": "无法无天土地法律秩序化身。",
+      "start": 1245.82,
+      "end": 1250.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The book was a bestseller.",
+      "zh": "书畅销。",
+      "start": 1251.65,
+      "end": 1253.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was adapted for film almost immediately, and the adaptations kept coming.",
+      "zh": "几乎立即改编电影，改编不断来。",
+      "start": 1254.19,
+      "end": 1259.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "John Ford’s My Darling Clementine in 1946.",
+      "zh": "约翰·福特1946年《My Darling Clementine（侠骨柔情）》。",
+      "start": 1260.32,
+      "end": 1263.73
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Gunfight at the O.K. Corral in 1957.",
+      "zh": "1957年《Gunfight at the O.K. Corral（OK Corral 枪战）》。",
+      "start": 1264.23,
+      "end": 1267.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then, in 1993 and 1994, two major Hollywood films, Tombstone and Wyatt Earp, brought the story to yet another generation.",
+      "zh": "然后1993和1994年，两部 好莱坞大片，《Tombstone（墓碑镇）》和《Wyatt Earp（怀亚特·厄普）》，把故事带给又一代。",
+      "start": 1268.22,
+      "end": 1279.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "With each retelling, the thirty-second argument over a town firearms ordinance became a defining battle between civilisation and lawlessness.",
+      "zh": "每次 重述，三十秒镇枪支条例争论成为文明无法无天 决定性战斗。",
+      "start": 1280.27,
+      "end": 1291.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A drifting gambler with a chequered past became the man who tamed the West.",
+      "zh": "有 复杂过去 漂泊赌徒成为驯服西部男人。",
+      "start": 1292.21,
+      "end": 1297.32
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, to wrap things up, Wyatt Earp died in 1929 without ever clearing his name, without ever seeing his book published, without ever appearing on a cinema screen.",
+      "zh": "总结，怀亚特·厄普1929年去世 从未洗清名字、从未看到书出版、从未出现在电影银幕。",
+      "start": 1298.07,
+      "end": 1310.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Within a few years of his death, he was one of the most famous figures of the American West.",
+      "zh": "去世几年内，他是美国西部最著名人物之一。",
+      "start": 1311.32,
+      "end": 1317.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Wild West had found its hero.",
+      "zh": "狂野西部找到英雄。",
+      "start": 1318.24,
+      "end": 1320.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The only problem was that he’d never really existed.",
+      "zh": "唯一问题他 从未真正存在。",
+      "start": 1321.35,
+      "end": 1325.03
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK, then, that is it for today’s episode: the first part of our three-part mini-series on Tales from the Wild West.",
+      "zh": "好了，今天剧集就到这里：我们三集迷你系列《狂野西部故事》第一部分。",
+      "start": 1327.79,
+      "end": 1335.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Next up, we’ll meet Bass Reeves: born into slavery, three thousand arrests to his name, but was almost forgotten to history.",
+      "zh": "接下来，我们将认识巴斯·里夫斯：出生奴隶，三千逮捕名下，但几乎被历史遗忘。",
+      "start": 1336.34,
+      "end": 1345.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in part three, we’ll look at the Wild West from an entirely different angle: through the story of the Apache leader Geronimo.",
+      "zh": "第三部分，我们将从完全不同角度看狂野西部：通过阿帕奇领袖杰罗尼莫故事。",
+      "start": 1345.57,
+      "end": 1354.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You’ve been listening to English Learning for Curious Minds by Leonardo English.",
+      "zh": "你一直在收听 Leonardo English《English Learning for Curious Minds》。",
+      "start": 1373.76,
+      "end": 1377.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I’m Alastair Budge, you stay safe, and I’ll catch you in the next episode.",
+      "zh": "我是 Alastair Budge，保重，下一集见。",
+      "start": 1378.99,
+      "end": 1383.3
+    }
+  ],
+  "duration": 1383.3,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/07/04/49ae0994-d8a5-4e63-b837-362983f28158.mp3"
+}

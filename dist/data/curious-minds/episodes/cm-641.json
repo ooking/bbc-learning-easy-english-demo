@@ -1,0 +1,1392 @@
+{
+  "id": "cm-641",
+  "pid": "f58c877b47ee29b85a3c0be7d2e0709e",
+  "title": "#641 | Nelson and Lady Hamilton | Part 1: The Life of Horatio Nelson",
+  "date": "2026-11-06",
+  "status": "ready",
+  "audioUrl": "https://p.podderapp.com/7325297561/dts.podtrac.com/redirect.mp3/media.transistor.fm/42b7c32d/23b1fbba.mp3",
+  "pageUrl": "https://www.leonardoenglish.com/podcasts/nelson",
+  "vocab": [
+    {
+      "definition": "often ill and weak in health",
+      "term": "sickly",
+      "zh": "体弱多病的"
+    },
+    {
+      "definition": "a male priest or minister in the Christian church",
+      "term": "clergyman",
+      "zh": "牧师；神职人员"
+    },
+    {
+      "definition": "surrounding a place to force the people inside to surrender",
+      "term": "siege",
+      "zh": "围攻"
+    },
+    {
+      "definition": "small metal balls fired together from a cannon",
+      "term": "grapeshot",
+      "zh": "霰弹；葡萄弹"
+    },
+    {
+      "definition": "cut off, especially an arm or leg, for medical reasons",
+      "term": "amputated",
+      "zh": "被截肢的"
+    },
+    {
+      "definition": "the ship from which a naval commander controls a fleet",
+      "term": "flagship",
+      "zh": "旗舰"
+    },
+    {
+      "definition": "preventing ships or goods from entering or leaving a place",
+      "term": "blockade",
+      "zh": "封锁"
+    },
+    {
+      "definition": "the part of a ship's upper deck near the back, where officers stand",
+      "term": "quarterdeck",
+      "zh": "后甲板"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Alastair Budge",
+      "en": "Hello, hello, hello, and welcome to English Learning for Curious Minds, by Leonardo English, the show where you can listen to fascinating stories and learn weird and wonderful things about the world at the same time as improving your English.",
+      "zh": "你好，你好，你好，欢迎收听 Leonardo English 的《English Learning for Curious Minds》，在这里你可以一边听引人入胜的故事、了解世界上奇妙有趣的事，一边提高英语。",
+      "start": 48.49,
+      "end": 64.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, and today it's the start of another three-part mini-series, this time on the great naval hero, Horatio Nelson, Lady Hamilton, and the love affair that scandalised Britain.",
+      "zh": "我是 Alastair Budge，今天我们开启另一个三集迷你系列，讲伟大的海军英雄霍雷肖·纳尔逊、汉密尔顿夫人，以及那段震惊英国的恋情。",
+      "start": 64.72,
+      "end": 78.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In today's episode, we will follow the life of Horatio Nelson, the sickly clergyman 's son who gave an eye, an arm, and finally his life to become Britain's greatest naval hero.",
+      "zh": "在今天这一集，我们将追随霍雷肖·纳尔逊的一生，这个体弱多病的牧师之子献出了一只眼睛、一条手臂，最终献出生命，成为英国最伟大的海军英雄。",
+      "start": 79.7,
+      "end": 93.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In parts two and three, we'll tell his story from the other side, from the perspective of Emma Hamilton, the woman born in poverty who reinvented herself and became the most famous woman in Europe.",
+      "zh": "在第二和第三集中，我们将从另一面讲述他的故事，从艾玛·汉密尔顿的视角，她出生贫寒，重塑自己，成为欧洲最著名的女人。",
+      "start": 94.67,
+      "end": 109.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And, yes, Nelson's lover.",
+      "zh": "是的，纳尔逊的情人。",
+      "start": 109.71,
+      "end": 111.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK then, let's not waste a minute and get right into it.",
+      "zh": "好了，不要浪费一分钟，我们直接开始。",
+      "start": 155.84,
+      "end": 159.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There is an expression in English you may know: \"don't judge a book by its cover\".",
+      "zh": "英语中有一个你可能知道的表达：“不要以封面判断一本书”。",
+      "start": 160.9,
+      "end": 166.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Most languages have a similar type of expression.",
+      "zh": "大多数语言都有类似的表达。",
+      "start": 167.37,
+      "end": 170.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It means that appearance can be deceptive; just because someone looks a certain way, their character and behaviour may be different.",
+      "zh": "它的意思是外表可能具有欺骗性；仅仅因为某人看起来某种样子，他们的性格和行为可能不同。",
+      "start": 171.15,
+      "end": 182.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And if you were to go to the village of Burnham Thorpe on the windswept coast of Norfolk, in the east of England, in the 1760s, and poke your nose into the vicar 's house, you would find a boy.",
+      "zh": "如果你在1760年代去英格兰东部诺福克（多风）海岸的伯纳姆索普村，探头进牧师的房子，你会发现一个男孩。",
+      "start": 184.32,
+      "end": 199.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was a small boy, and not a healthy one.",
+      "zh": "他是个小男孩，不健康。",
+      "start": 200.51,
+      "end": 203.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "All his life he would suffer from seasickness, fevers, and a fragile constitution.",
+      "zh": "他一生都遭受晕船、发烧和脆弱的体质。",
+      "start": 204.59,
+      "end": 211.23
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If you lined him up next to the other boys in the village, and had to choose which one was most likely to become not just a British war hero, but probably the greatest military leader in British history, you wouldn't have picked the small, ill-looking one called Horatio Nelson.",
+      "zh": "如果你把他与村里其他男孩排在一起，必须选择哪一个最有可能成为不仅是英国战争英雄，而且可能是英国历史上最伟大的军事领袖，你不会选那个小小的、看起来病弱的霍雷肖·纳尔逊。",
+      "start": 212.33,
+      "end": 233.87
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But he had two things going for him.",
+      "zh": "但他有两个优势。",
+      "start": 234.67,
+      "end": 237.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had an uncle who was a captain in the Royal Navy.",
+      "zh": "他有一个在皇家海军当舰长的叔叔。",
+      "start": 238.6,
+      "end": 241.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And he had, buried somewhere inside that small, sickly body, a limitless supply of ambition and courage.",
+      "zh": "他在那个小小的、病弱的身体里某处，埋藏着无限的野心和勇气。",
+      "start": 242.36,
+      "end": 251.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At the age of twelve, he asked to go to sea with his uncle.",
+      "zh": "12岁时，他要求与叔叔一起出海。",
+      "start": 253.45,
+      "end": 256.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His uncle's reply has become famous.",
+      "zh": "他叔叔的回复已成为名言。",
+      "start": 258.4,
+      "end": 260.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "What has poor Horatio done, he asked, that he, so weak, should be sent to rough it out at sea?",
+      "zh": "他问，可怜的霍雷肖做了什么，以至于他如此虚弱，应该被送到海上吃苦？",
+      "start": 261.36,
+      "end": 269.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But he took the boy on, and Nelson joined the navy, and essentially never left.",
+      "zh": "但他收下了男孩，纳尔逊加入海军，基本上再也没有离开。",
+      "start": 270.27,
+      "end": 276.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To his uncle's surprise, his nephew turned out to be fearless.",
+      "zh": "令叔叔惊讶的是，他的侄子原来无所畏惧。",
+      "start": 278.03,
+      "end": 283.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "There is a story from an expedition to the Arctic, when Nelson was fifteen.",
+      "zh": "有一个纳尔逊15岁时北极探险的故事。",
+      "start": 284.9,
+      "end": 289.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One night, he slipped away from his ship and walked out across the ice.",
+      "zh": "一天晚上，他溜出船，走到冰面上。",
+      "start": 291.73,
+      "end": 296.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He came across a polar bear that, of course, tried to attack him.",
+      "zh": "他遇到一头北极熊，当然，它试图攻击他。",
+      "start": 297.98,
+      "end": 302.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His gun misfired, so he turned it around and started beating the bear with the butt, the end you press on your shoulder.",
+      "zh": "他的枪（哑火），所以他把它转过来，开始用枪托——你压在肩上的那端——打熊。",
+      "start": 303.56,
+      "end": 312.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When he was finally hauled back on board and asked what on earth he had been thinking, he explained that he had wanted the bear's skin, as a present for his father.",
+      "zh": "当他终于被拖回船上，被问到底在想什么时，他解释说他想要熊皮，作为给父亲的礼物。",
+      "start": 313.49,
+      "end": 323.51
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The story may well have grown in the telling.",
+      "zh": "这个故事在讲述中很可能被夸大了。",
+      "start": 325.11,
+      "end": 328.17
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But it was the kind of story people told about Nelson, and would tell about him all his life.",
+      "zh": "但这是人们讲述纳尔逊的那种故事，他一生都会被这样讲述。",
+      "start": 328.43,
+      "end": 335.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He rose astonishingly quickly, thanks partly to his uncle's connections and partly to sheer ability.",
+      "zh": "他晋升得惊人地快，部分归功于叔叔的关系，部分归功于纯粹的能力。",
+      "start": 336.83,
+      "end": 345.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was a lieutenant at eighteen and a captain at twenty, commanding ships and men while barely more than a boy himself.",
+      "zh": "他18岁是中尉，20岁是舰长，在自己比男孩大一点时指挥船只和人员。",
+      "start": 345.92,
+      "end": 353.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And curiously, for one of the greatest sailors who ever lived, he suffered from terrible seasickness all his life.",
+      "zh": "奇怪的是，作为有史以来最伟大的水手之一，他一生遭受严重的晕船。",
+      "start": 355.14,
+      "end": 362.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He served in the West Indies, in the Caribbean, where he made himself unpopular by rigidly enforcing British trade laws against American merchants.",
+      "zh": "他在西印度群岛、加勒比地区服役，在那里他因严格执行英国贸易法对抗美国商人而不得人心。",
+      "start": 363.45,
+      "end": 372.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was there, on the small island of Nevis, that he met a young widow called Frances Nisbet, known to everyone as Fanny.",
+      "zh": "正是在那里，在小岛尼维斯，他遇到了一个名叫弗朗西斯·尼斯贝特的年轻寡妇，大家叫她范妮。",
+      "start": 373.01,
+      "end": 382.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She was gentle, sensible, and quickly devoted to him.",
+      "zh": "她温柔、明智，很快对他忠诚。",
+      "start": 383.6,
+      "end": 388.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "They married in 1787, and the future King William the Fourth, then a young naval officer himself, gave the bride away.",
+      "zh": "他们于1787年结婚，未来的国王威廉四世，当时自己是年轻海军军官，把新娘送出。",
+      "start": 389.48,
+      "end": 399.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Fanny, for better or worse, will pop up throughout this mini-series, and unfortunately history has not been kind to her.",
+      "zh": "范妮，无论好坏，将贯穿这个迷你系列，不幸的是历史对她并不仁慈。",
+      "start": 400.23,
+      "end": 408.86
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, Nelson is a newly-married rising star in the British navy, and an ambitious one at that.",
+      "zh": "纳尔逊是英国海军新婚的（新星），而且雄心勃勃。",
+      "start": 409.75,
+      "end": 417.53
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But the problem was that there wasn't much fighting to be done.",
+      "zh": "但问题是没有多少仗可打。",
+      "start": 418.48,
+      "end": 422.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Britain was at peace, and a navy at peace has little use for ambitious young captains.",
+      "zh": "英国处于和平状态，和平的海军对雄心勃勃的年轻舰长没什么用。",
+      "start": 422.9,
+      "end": 430.26
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson was sent home on half pay, and he spent those years back in Norfolk with Fanny, digging his father's garden, arguing with the neighbours, and writing letters begging his superiors for a ship.",
+      "zh": "纳尔逊被以半薪送回家，他在诺福克与范妮度过那些年，挖父亲的花园，与邻居争吵，写信乞求上级给他一艘船。",
+      "start": 431.07,
+      "end": 444.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then, in 1793, revolutionary France declared war on Britain, and everything changed.",
+      "zh": "然后，1793年，革命的法国向英国宣战，一切改变了。",
+      "start": 445.94,
+      "end": 454.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson got his ship, a sixty-four-gun warship called the Agamemnon, and he got a war that would last, with one short break, for the rest of his life.",
+      "zh": "纳尔逊得到了他的船，一艘64门炮的战舰阿伽门农号，他得到了一场战争，除了短暂间断，将持续他余生。",
+      "start": 454.99,
+      "end": 466.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "One of his first missions took him to the Bay of Naples, in the south of Italy, to ask the Kingdom of Naples for soldiers.",
+      "zh": "他的首批任务之一带他到意大利南部的那不勒斯湾，向那不勒斯王国请求士兵。",
+      "start": 468.39,
+      "end": 476.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He stayed a few days.",
+      "zh": "他待了几天。",
+      "start": 477.88,
+      "end": 479.04
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He dined with the British ambassador, Sir William Hamilton, an old and cultured man he greatly admired.",
+      "zh": "他与英国大使威廉·汉密尔顿爵士共进晚餐，一位他非常钦佩的年长而有文化的人。",
+      "start": 479.5,
+      "end": 486.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He also met the ambassador's wife, a dazzlingly beautiful young woman called Lady Hamilton.",
+      "zh": "他还遇到了大使的妻子，一位美丽的年轻女子，汉密尔顿夫人。",
+      "start": 486.74,
+      "end": 492.91
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, her story is so colourful that the entire next two episodes will be dedicated to it, but for the purposes of today's episode, we just need to know that she was young, charming, but married to another man.",
+      "zh": "她的故事如此丰富多彩，接下来两集将专门讲它，但就今天这一集而言，我们只需要知道她年轻、迷人，但嫁给了另一个男人。",
+      "start": 493.57,
+      "end": 508.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson wrote home to Fanny that he had had a satisfactory time in Naples, even describing the ambassador's wife as a young lady of \" amiable manners who did honour to her station\".",
+      "zh": "纳尔逊写信回家给范妮，说他在那不勒斯度过了满意的时光，甚至描述大使的妻子为“举止、为她的地位增光的年轻女士”。",
+      "start": 510.53,
+      "end": 522.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then he sailed away, and, to the best of our knowledge, thought little more about the beautiful ambassador's wife.",
+      "zh": "然后他乘船离开，据我们所知，没再多想那位美丽的大使妻子。",
+      "start": 523.2,
+      "end": 530.56
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson spent the next years fighting the French up and down the Mediterranean, and the war began to consume him, quite literally, piece by piece.",
+      "zh": "纳尔逊接下来几年在地中海上下与法国人作战，战争开始一块一块地吞噬他。",
+      "start": 532.08,
+      "end": 542.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In 1794, during the siege of Calvi, on the island of Corsica, a French cannonball smashed into the ground in front of him and sprayed his face with sand and gravel.",
+      "zh": "1794年，在科西嘉岛卡尔维围攻期间，一颗法国炮弹砸在他面前的地上，把沙子和碎石喷到他脸上。",
+      "start": 544.61,
+      "end": 557.15
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He lost most of the sight in his right eye.",
+      "zh": "他右眼失去了大部分视力。",
+      "start": 558.13,
+      "end": 560.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He shrugged it off.",
+      "zh": "他耸耸肩不以为然。",
+      "start": 561.91,
+      "end": 562.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In his letters, he seemed almost proud of it, and he never wore an eyepatch.",
+      "zh": "在他的信中，他似乎几乎为此自豪，他从未戴眼罩。",
+      "start": 563.5,
+      "end": 568.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Then, in February 1797, came the battle that made his name.",
+      "zh": "然后，1797年2月，来了使他成名的战斗。",
+      "start": 570.15,
+      "end": 575.72
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Off Cape St Vincent, on the coast of Portugal, a British fleet of fifteen ships met a Spanish fleet of twenty-seven.",
+      "zh": "在葡萄牙海岸圣文森特角外，一支15艘船的英国舰队遇到一支27艘船的西班牙舰队。",
+      "start": 577.26,
+      "end": 585.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the middle of the battle, Nelson saw that the Spanish ships were about to escape, and he did something that simply was not done in the Royal Navy.",
+      "zh": "在战斗中，纳尔逊看到西班牙船即将逃走，他做了一件在皇家海军不做的事情。",
+      "start": 588.16,
+      "end": 597.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He pulled his ship out of the line of battle, without orders, and threw it directly into the path of the Spanish fleet.",
+      "zh": "他未经命令把船拉出战斗线，直接扔到西班牙舰队的路径上。",
+      "start": 598.79,
+      "end": 606.86
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His ship was battered half to pieces.",
+      "zh": "他的船被打得半碎。",
+      "start": 608.09,
+      "end": 610.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And then Nelson personally led a boarding party onto one enemy ship, captured it, and used it as a stepping stone to capture a second, larger one, scrambling from deck to deck with his sword drawn.",
+      "zh": "然后纳尔逊亲自带领登船队登上一艘敌舰，俘获它，并用它作为踏脚石俘获第二艘更大的，从甲板到甲板攀爬，剑已拔出。",
+      "start": 611.28,
+      "end": 627.37
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For a captain to leave the line without orders was, technically, a court-martial offence, an offence that could have seen him put on trial by the navy.",
+      "zh": "舰长未经命令离开战线，技术上是军事法庭罪行，一种可能使他被海军审判的罪行。",
+      "start": 628.6,
+      "end": 638.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Instead, Britain made him a national hero, a knight, and an admiral.",
+      "zh": "相反，英国使他成为民族英雄、骑士和海军上将。",
+      "start": 639.5,
+      "end": 644.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "That was the thing about Nelson.",
+      "zh": "这就是纳尔逊的特点。",
+      "start": 646.64,
+      "end": 648.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He gambled, again and again, with his ships, with his men, and with his own body.",
+      "zh": "他一次又一次赌博，用他的船、他的人和他自己的身体。",
+      "start": 648.97,
+      "end": 654.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the gambles kept paying off.",
+      "zh": "赌博不断得到回报。",
+      "start": 655.47,
+      "end": 658.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Well, not always...",
+      "zh": "嗯，不总是……",
+      "start": 658.92,
+      "end": 660.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Five months later, he led a night attack on a Spanish port in Tenerife, in the Canary Islands.",
+      "zh": "五个月后，他带领夜间袭击加那利群岛特内里费的一个西班牙港口。",
+      "start": 662.03,
+      "end": 669.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was a disaster.",
+      "zh": "那是一场灾难。",
+      "start": 670.1,
+      "end": 671.5
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As Nelson stepped out of his boat, a piece of grapeshot shattered his right arm above the elbow.",
+      "zh": "当纳尔逊走出他的船时，一块霰弹打碎了他肘部以上的右臂。",
+      "start": 672.64,
+      "end": 679.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The arm was amputated that night, by lamplight, in the surgeon's cabin of his ship.",
+      "zh": "手臂当晚在船外科医生舱里借着灯光被截肢。",
+      "start": 680.86,
+      "end": 686.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Within half an hour, it was said, Nelson was giving orders again.",
+      "zh": "据说，半小时内纳尔逊又在发号施令。",
+      "start": 687.63,
+      "end": 691.86
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He came home to England depressed, in constant pain, and convinced his career was over.",
+      "zh": "他回到英格兰，抑郁、持续疼痛，确信他的职业生涯结束了。",
+      "start": 692.96,
+      "end": 699.47
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A one-eyed, one-armed admiral, he wrote, would never be useful to his country again.",
+      "zh": "他写道，一个独眼、独臂的海军上将再也不会对他的国家有用。",
+      "start": 700.17,
+      "end": 705.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Back home, he was nursed back to health by his dutiful wife, Fanny, who patiently dressed the wound every day until it finally healed.",
+      "zh": "回到家，他被尽职的妻子范妮护理恢复健康，她每天耐心地包扎伤口，直到它最终愈合。",
+      "start": 706.87,
+      "end": 715.68
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And as for his prediction that his career was over, well, he couldn't have been more wrong.",
+      "zh": "至于他职业生涯结束的预测，他大错特错了。",
+      "start": 716.87,
+      "end": 722.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the spring of 1798, a huge French fleet slipped out of the port of Toulon, carrying an army commanded by a young general called Napoleon Bonaparte.",
+      "zh": "1798年春天，一支庞大的法国舰队溜出土伦港，载着一支由年轻将军拿破仑·波拿巴指挥的军队。",
+      "start": 724.28,
+      "end": 736.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nobody knew where it was going.",
+      "zh": "没人知道它要去哪里。",
+      "start": 737.86,
+      "end": 739.46
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson was sent into the Mediterranean to find it, and for two exhausting months, he chased shadows.",
+      "zh": "纳尔逊被派到地中海寻找它，两个月，他追逐影子。",
+      "start": 740.48,
+      "end": 748.06
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The French, it turned out, had gone to Egypt.",
+      "zh": "原来法国人去了埃及。",
+      "start": 749.0,
+      "end": 752.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Napoleon had a dream of conquering the East.",
+      "zh": "拿破仑梦想征服东方。",
+      "start": 752.94,
+      "end": 756.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And on the evening of the 1st of August, 1798, Nelson finally found the French fleet, anchored in a line at the mouth of the river Nile.",
+      "zh": "1798年8月1日晚上，纳尔逊终于找到法国舰队，停泊在尼罗河口一线。",
+      "start": 757.37,
+      "end": 769.33
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was late in the day.",
+      "zh": "那天已经很晚了。",
+      "start": 770.73,
+      "end": 772.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The safe, sensible choice was to wait until morning and then engage.",
+      "zh": "安全、明智的选择是等到早上再交战。",
+      "start": 772.93,
+      "end": 777.39
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson attacked immediately.",
+      "zh": "纳尔逊立即攻击。",
+      "start": 779.35,
+      "end": 781.93
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Some of his ships did something the French thought was impossible: they sailed between the anchored French ships and the shore, where there was barely enough water, so the French found themselves attacked from both sides at once.",
+      "zh": "他的一些船做了法国人认为不可能的事：他们在停泊的法国船和海岸之间航行，那里有足够的水，所以法国人发现自己同时受到两侧攻击。",
+      "start": 782.86,
+      "end": 798.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "At around ten o'clock that night, the French flagship, a giant vessel called L'Orient, caught fire and exploded.",
+      "zh": "那天晚上约十点，法国旗舰，一艘叫东方号的巨舰，起火爆炸。",
+      "start": 799.92,
+      "end": 808.77
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The blast was so enormous that, for several minutes afterwards, the battle simply stopped.",
+      "zh": "爆炸如此巨大，之后几分钟，战斗停止了。",
+      "start": 809.69,
+      "end": 816.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Sailors on both sides stood in silence, staring.",
+      "zh": "双方水手站在沉默中，凝视。",
+      "start": 816.78,
+      "end": 820.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By morning, the French Mediterranean fleet had ceased to exist.",
+      "zh": "到早上，法国地中海舰队不复存在。",
+      "start": 822.37,
+      "end": 827.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Napoleon's army was cut off, with no ships to take them home.",
+      "zh": "拿破仑的军队被切断，没有船带他们回家。",
+      "start": 828.78,
+      "end": 833.08
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was one of the most complete victories in the history of naval warfare, and it turned Nelson from a British hero into a European celebrity.",
+      "zh": "这是海战史上最完整的胜利之一，它使纳尔逊从英国英雄变成欧洲名人。",
+      "start": 834.12,
+      "end": 845.27
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Medals were struck.",
+      "zh": "勋章被铸造。",
+      "start": 846.23,
+      "end": 847.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Poems were written.",
+      "zh": "诗歌被写出。",
+      "start": 847.87,
+      "end": 848.69
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Sultan of the Ottoman Empire sent him a diamond ornament for his hat.",
+      "zh": "奥斯曼帝国苏丹送给他帽子的钻石饰品。",
+      "start": 849.09,
+      "end": 854.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Britain made him a baron: Lord Nelson of the Nile.",
+      "zh": "英国使他成为男爵：尼罗河的纳尔逊勋爵。",
+      "start": 855.12,
+      "end": 859.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He must have been thrilled, you might have thought.",
+      "zh": "你可能以为他一定很兴奋。",
+      "start": 860.52,
+      "end": 862.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In fact, he was annoyed.",
+      "zh": "事实上，他很恼火。",
+      "start": 863.61,
+      "end": 865.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A baron was the lowest rank of the aristocracy, and Nelson felt he deserved better.",
+      "zh": "男爵是贵族最低等级，纳尔逊觉得他值得更好。",
+      "start": 866.17,
+      "end": 872.52
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For all his brilliance, he had an almost childlike hunger for praise, for medals, for recognition.",
+      "zh": "尽管他，他对赞扬、勋章、认可有几乎孩子般的渴望。",
+      "start": 873.72,
+      "end": 882.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And part of it, to be fair, was about money as well as glory.",
+      "zh": "公平地说，部分也是关于金钱和荣耀。",
+      "start": 883.51,
+      "end": 887.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Unlike other military leaders, Nelson had no great family fortune behind him; everything he had came from his pay and his prize money, and he never quite lost the feeling that his country rewarded him less generously than he deserved.",
+      "zh": "与其他军事领袖不同，纳尔逊没有伟大的家族财富支持；他的一切来自他的薪水和奖金，他从未完全失去他的国家奖励他不如他应得的慷慨的感觉。",
+      "start": 889.14,
+      "end": 906.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, after the Battle of the Nile, Nelson was a hero, but physically, he was in a very bad way indeed.",
+      "zh": "尼罗河战役后，纳尔逊是英雄，但身体上，他状况非常糟糕。",
+      "start": 907.38,
+      "end": 917.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He had been wounded in the head during the battle, his ships were battered, and he was utterly exhausted.",
+      "zh": "他在战斗中头部受伤，他的船被打坏，他筋疲力尽。",
+      "start": 918.12,
+      "end": 924.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He needed a friendly port.",
+      "zh": "他需要一个友好的港口。",
+      "start": 926.12,
+      "end": 927.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And so, in September 1798, he sailed into the Bay of Naples.",
+      "zh": "1798年9月，他驶入那不勒斯湾。",
+      "start": 928.44,
+      "end": 934.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Waiting for him on the quayside was Emma, Lady Hamilton, the woman he had met for a few days five years earlier.",
+      "zh": "在码头等他的是艾玛，汉密尔顿夫人，他五年前见过几天的女人。",
+      "start": 936.29,
+      "end": 945.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She had organised a hero's welcome the likes of which even kings rarely received.",
+      "zh": "她组织了一场英雄欢迎，连国王都很少得到。",
+      "start": 946.38,
+      "end": 951.7
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And here the two stories of this mini-series meet.",
+      "zh": "这个迷你系列的两个故事在这里相遇。",
+      "start": 952.9,
+      "end": 956.55
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Emma had started life about as poor as it was possible to be, the daughter of a blacksmith who died when she was a baby.",
+      "zh": "艾玛出身尽可能贫穷，是一个在她还是婴儿时去世的铁匠的女儿。",
+      "start": 957.83,
+      "end": 965.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By 1798 she was the wife of the British ambassador, the closest friend of the Queen of Naples, and one of the most famous women in Europe.",
+      "zh": "到1798年她是英国大使的妻子，那不勒斯王后最亲密的朋友，欧洲最著名的女人之一。",
+      "start": 966.68,
+      "end": 976.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She had even played a part in Nelson's great victory.",
+      "zh": "她甚至在纳尔逊的伟大胜利中发挥了作用。",
+      "start": 977.62,
+      "end": 980.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When his thirsty, hungry fleet needed supplies in Sicily, and neutral Naples could not officially help them, it was Emma's friendship with the Queen that helped quietly open the door.",
+      "zh": "当他口渴、饥饿的舰队在西西里需要补给，而中立的那不勒斯不能正式帮助他们时，是艾玛与王后的友谊帮助悄悄打开了大门。",
+      "start": 982.01,
+      "end": 994.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson was dazzled by her.",
+      "zh": "纳尔逊被她。",
+      "start": 996.03,
+      "end": 998.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "She was dazzled by him.",
+      "zh": "她被他迷住了。",
+      "start": 999.03,
+      "end": 1000.76
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And over the following two years, in Naples and then Sicily, they fell in love: he a married national hero, she the wife of the man he most admired.",
+      "zh": "接下来两年，在那不勒斯然后西西里，他们相爱了：他是已婚民族英雄，她是他最钦佩的人的妻子。",
+      "start": 1001.72,
+      "end": 1015.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson stayed in the Mediterranean far longer than he should have, his superiors in London grew more and more irritated, and when he finally came home to England in 1800, he did not come home to Fanny.",
+      "zh": "纳尔逊在地中海停留远比他应该的长，他在伦敦的上级越来越恼火，当他最终1800年回到英格兰时，他没有回家找范妮。",
+      "start": 1017.24,
+      "end": 1030.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He came home with the Hamiltons, with Sir William and the, shock horror, heavily pregnant Lady Hamilton.",
+      "zh": "他与汉密尔顿夫妇一起回家，与威廉爵士和，，怀孕的汉密尔顿夫人。",
+      "start": 1031.71,
+      "end": 1040.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The father of the child was kept a secret, but the clue was in her name: Horatia.",
+      "zh": "孩子的父亲被保密，但线索在她的名字里：霍拉蒂亚。",
+      "start": 1041.32,
+      "end": 1048.25
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was a scandal, a scandal we will go into in much more detail in parts two and three.",
+      "zh": "这是一个丑闻，我们将在第二和第三部分更详细地讲述。",
+      "start": 1049.59,
+      "end": 1055.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The public adored him too much to care.",
+      "zh": "公众太崇拜他，不在乎。",
+      "start": 1056.11,
+      "end": 1058.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The establishment cared very much indeed.",
+      "zh": "体制非常在乎。",
+      "start": 1059.8,
+      "end": 1062.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And his private life had become the most famous scandal in Britain.",
+      "zh": "他的私生活成为英国最著名的丑闻。",
+      "start": 1063.62,
+      "end": 1067.94
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Professionally, though, he remained untouchable, and in 1801 he proved it again at the Battle of Copenhagen, where Britain attacked the Danish fleet to break up an alliance of neutral countries that threatened British trade.",
+      "zh": "然而在职业上，他仍然，1801年他在哥本哈根战役再次证明，英国攻击丹麦舰队以打破威胁英国贸易的中立国家联盟。",
+      "start": 1069.51,
+      "end": 1084.92
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was a brutal, close-range fight, and halfway through, with the fighting at its fiercest, his commanding officer raised a signal flag ordering him to withdraw.",
+      "zh": "那是一场的近距离战斗，战斗到一半，战斗最激烈时，他的指挥官升起信号旗命令他撤退。",
+      "start": 1085.71,
+      "end": 1098.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson ignored this order and, according to the story told afterwards, lifted his telescope to his blind eye.",
+      "zh": "纳尔逊无视这个命令，据后来讲述的故事，把望远镜举到他的盲眼。",
+      "start": 1099.91,
+      "end": 1108.4
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "\"I really do not see the signal\", he said.",
+      "zh": "“我真的看不到信号”，他说。",
+      "start": 1109.62,
+      "end": 1111.66
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He fought on, and he won.",
+      "zh": "他继续战斗，他赢了。",
+      "start": 1113.24,
+      "end": 1115.16
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "By 1805, Napoleon ruled most of Europe and was preparing to invade Britain, or at least, that's what most people in Britain thought.",
+      "zh": "到1805年，拿破仑统治欧洲大部分地区，准备入侵英国，或者至少，英国大多数人这样认为。",
+      "start": 1117.0,
+      "end": 1126.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Only one thing stood in his way: the Royal Navy.",
+      "zh": "只有一个东西挡在他路上：皇家海军。",
+      "start": 1127.85,
+      "end": 1132.22
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And in October of that year, the combined fleets of France and Spain came out of the port of Cadiz, in southern Spain.",
+      "zh": "那年10月，法国和西班牙联合舰队从西班牙南部加的斯港出来。",
+      "start": 1133.41,
+      "end": 1142.49
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Their fleet was a combined thirty-three ships, almost 30,000 men, and 2,600 guns.",
+      "zh": "他们的舰队联合33艘船，近30,000人，2,600门炮。",
+      "start": 1143.53,
+      "end": 1147.71
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Off a cape in southwest Spain called Trafalgar, Nelson was waiting for them.",
+      "zh": "在西班牙西南部一个叫特拉法尔加的海角外，纳尔逊在等他们。",
+      "start": 1154.69,
+      "end": 1160.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His fleet had twenty-seven ships, 17,000 men and just over 2,000 guns.",
+      "zh": "他的舰队有27艘船，17,000人和2,000多门炮。",
+      "start": 1161.25,
+      "end": 1168.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "On paper, the numbers favoured the enemy.",
+      "zh": "纸面上，数字有利于敌人。",
+      "start": 1170.1,
+      "end": 1173.28
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In reality, almost everything else favoured Britain.",
+      "zh": "实际上，几乎其他一切有利于英国。",
+      "start": 1174.56,
+      "end": 1177.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Royal Navy of 1805 was probably the finest fighting force in the world.",
+      "zh": "1805年的皇家海军可能是世界上最精良的战斗力量。",
+      "start": 1179.03,
+      "end": 1184.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Years of blockade duty meant that British crews were constantly at sea, sailing and drilling in all weathers, while the French and Spanish crews largely sat in port.",
+      "zh": "多年的封锁意味着英国船员不断在海上，在所有天气航行和训练，而法国和西班牙船员坐在港口。",
+      "start": 1185.63,
+      "end": 1197.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "A well-trained British gun crew could fire two or even three times in the time it took their opponents to fire one.",
+      "zh": "训练有素的英国炮组能在对手开一炮的时间里开两炮甚至三炮。",
+      "start": 1198.97,
+      "end": 1207.14
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson knew all this.",
+      "zh": "纳尔逊知道这一切。",
+      "start": 1208.62,
+      "end": 1210.54
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was the foundation that everything else was built on.",
+      "zh": "这是其他一切建立的基础。",
+      "start": 1211.1,
+      "end": 1213.82
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "As the fleets closed in on each other, on the morning of the 21st of October, he ordered a signal to be run up the masts of his flagship, HMS Victory, a message to every sailor in the fleet.",
+      "zh": "当舰队在10月21日上午接近彼此时，他命令在旗舰胜利号桅杆上升起信号，给舰队每个水手的信息。",
+      "start": 1215.0,
+      "end": 1229.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "England expects that every man will do his duty.",
+      "zh": "英格兰期望每个人都尽职。",
+      "start": 1230.77,
+      "end": 1234.96
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The men cheered.",
+      "zh": "男人们欢呼。",
+      "start": 1236.1,
+      "end": 1237.57
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson had that effect, it seemed, on the people who served under him.",
+      "zh": "纳尔逊似乎对在他手下服役的人有这种影响。",
+      "start": 1238.49,
+      "end": 1243.02
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His captains called themselves his band of brothers, and sailors who had never exchanged a word with him would boast, for the rest of their lives, that they had fought alongside Nelson.",
+      "zh": "他的舰长称自己为他的兄弟连，从未与他说过话的水手会夸耀余生他们与纳尔逊并肩作战。",
+      "start": 1243.72,
+      "end": 1255.24
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Now, I don't want to get too bogged down in the intricacies of these naval battles, but it is important to understand a little bit about how they tended to work.",
+      "zh": "我不想太在这些海战的中，但理解它们倾向于如何运作有点重要。",
+      "start": 1256.38,
+      "end": 1267.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "These ships were, essentially, huge floating fortresses.",
+      "zh": "这些船本质上是巨大的漂浮堡垒。",
+      "start": 1269.37,
+      "end": 1274.62
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Most battles would involve the ships lining up against each other and blasting each other with cannon shot from close distance until one side surrendered.",
+      "zh": "大多数战斗涉及船只彼此排成一线，从近距离用炮弹彼此，直到一方投降。",
+      "start": 1275.85,
+      "end": 1285.81
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson's plan for this battle was different.",
+      "zh": "纳尔逊这场战斗的计划不同。",
+      "start": 1287.73,
+      "end": 1290.6
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Instead of forming a traditional line, his ships would sail straight at the enemy in two columns and smash their line into pieces.",
+      "zh": "他的船不会形成传统战线，而是以两列直接驶向敌人，把他们的战线成碎片。",
+      "start": 1291.99,
+      "end": 1302.78
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This would mean they would be forced to accept terrible damage on the attack, because the ships could only fire side-on.",
+      "zh": "这意味着他们将被迫在攻击中接受损害，因为船只能侧面开火。",
+      "start": 1304.46,
+      "end": 1311.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But once they broke through, it would do three things.",
+      "zh": "但一旦他们突破，它将做三件事。",
+      "start": 1313.23,
+      "end": 1317.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Firstly, it would cut the Franco-Spanish fleet in half, allowing the British to focus their attack.",
+      "zh": "首先，它将把法西舰队切成两半，允许英国集中攻击。",
+      "start": 1318.85,
+      "end": 1325.95
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Secondly, by firing from a ninety degree angle, as opposed to side by side, the British ships could fire their cannons at the poorly protected fronts and backs of the enemy ships, with cannonballs smashing down the whole length of their gun decks.",
+      "zh": "其次，通过以90度角开火，而不是并排，英国船可以向敌舰受保护的前部和后部开炮，炮弹整个炮甲板长度。",
+      "start": 1327.14,
+      "end": 1345.11
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And thirdly, it would create an atmosphere of chaos which gave the British a serious advantage.",
+      "zh": "第三，它将创造混乱气氛，给英国优势。",
+      "start": 1346.37,
+      "end": 1353.3
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The British sailors were better trained, they could reload and fire faster, and in a state of confusion, they had the upper hand.",
+      "zh": "英国水手训练更好，他们能更快重新装弹和开火，在混乱状态下，他们占上风。",
+      "start": 1354.2,
+      "end": 1363.29
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson, of course, would lead one of the ships that would sail straight at the enemy, straight into a hail of bullets and cannon fire.",
+      "zh": "当然，纳尔逊将领导一艘直接驶向敌人、直接进入子弹和炮火的船。",
+      "start": 1364.95,
+      "end": 1376.31
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To state the obvious, it was an incredibly dangerous strategy, and Nelson knew that his chances of surviving the battle were slim.",
+      "zh": "说的话，这是一个危险的策略，纳尔逊知道他生存的机会。",
+      "start": 1376.33,
+      "end": 1384.97
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This was especially so because officers did not duck down.",
+      "zh": "尤其是因为军官不。",
+      "start": 1386.42,
+      "end": 1391.42
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Ordinary sailors could at least crouch behind the ship's wooden sides when the fire grew heavy.",
+      "zh": "普通水手至少能在火力变重时在船木侧后面。",
+      "start": 1393.02,
+      "end": 1398.45
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Officers were expected not to do this.",
+      "zh": "军官被期望不这样做。",
+      "start": 1399.34,
+      "end": 1402.12
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Custom demanded that a commander stand upright on the open deck, calm and apparently unbothered, while the air around him filled with flying metal.",
+      "zh": "习俗要求指挥官站在开放甲板上，平静且，而他周围空气充满金属。",
+      "start": 1403.0,
+      "end": 1414.07
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "This required almost indescribable bravery.",
+      "zh": "这需要几乎的勇气。",
+      "start": 1415.39,
+      "end": 1419.13
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And Nelson, Britain's most famous naval commander, was the epitome, the perfect example, of this.",
+      "zh": "纳尔逊，英国最著名的海军指挥官，是这个的，完美例子。",
+      "start": 1420.2,
+      "end": 1427.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He never sheltered below deck in his cabin; he would stand on deck in his finest uniform, wearing every star and medal he owned, as the cannonballs began to strike home around him.",
+      "zh": "他从不在甲板下船舱；他会穿着最制服站在甲板上，佩戴他拥有的每颗星和勋章，当炮弹开始在他周围。",
+      "start": 1428.71,
+      "end": 1440.63
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And this was what he did at Trafalgar, facing the full might of the superior in numbers Franco-Spanish fleet.",
+      "zh": "这就是他在特拉法尔加做的，面对法西舰队的。",
+      "start": 1441.9,
+      "end": 1449.89
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But this time, lady luck was not with him.",
+      "zh": "但这次，幸运女神不在他身边。",
+      "start": 1451.41,
+      "end": 1454.67
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And at the height of the battle, as the Victory lay locked against a French ship, a marksman in the enemy rigging looked down at the British quarterdeck and, through the smoke, saw a small man in an admiral 's coat, glittering with stars and medals, medals his officers had advised him not to wear so as not to draw attention to himself.",
+      "zh": "在战斗高潮，当胜利号与一艘法国船时，敌方中的俯视英国，透过烟雾，看到一个穿海军上将外套的小个子男人，着星和勋章，他的军官建议他不要佩戴以免到自己。",
+      "start": 1456.13,
+      "end": 1479.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The Frenchman fired.",
+      "zh": "法国人开枪了。",
+      "start": 1480.82,
+      "end": 1482.44
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The bullet struck Nelson in the shoulder and passed down through his spine.",
+      "zh": "子弹击中纳尔逊肩膀，穿过他的脊柱。",
+      "start": 1483.2,
+      "end": 1488.88
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He was carried below decks, to the dark, crowded space beneath the waterline where the wounded lay.",
+      "zh": "他被抬到甲板下，到水线下黑暗拥挤的空间，伤者躺在那里。",
+      "start": 1490.58,
+      "end": 1496.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He told the doctor, \"You can do nothing for me.",
+      "zh": "他告诉医生，“你对我无能为力。",
+      "start": 1497.99,
+      "end": 1500.59
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I have but a short time to live.",
+      "zh": "我只有短暂时间活。",
+      "start": 1501.03,
+      "end": 1502.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "My back is shot through\".",
+      "zh": "我的背被射穿了”。",
+      "start": 1502.83,
+      "end": 1504.21
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "The doctor could not disagree.",
+      "zh": "医生不能不同意。",
+      "start": 1505.66,
+      "end": 1507.64
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Nelson was dying, but he clung onto life for another three hours, as if he could not die before learning the result of the battle.",
+      "zh": "纳尔逊正在死去，但他生命又三小时，好像他不能在得知战斗结果前死。",
+      "start": 1508.82,
+      "end": 1517.61
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "When he heard the cheers of his sailors above deck, he knew that his strategy had worked perfectly.",
+      "zh": "当他听到甲板上水手的欢呼时，他知道他的策略完美奏效。",
+      "start": 1518.91,
+      "end": 1525.09
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Of the thirty-three French and Spanish ships, eighteen were captured or destroyed.",
+      "zh": "33艘法国和西班牙船中，18艘被俘或摧毁。",
+      "start": 1526.46,
+      "end": 1531.99
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Britain lost none.",
+      "zh": "英国没有损失。",
+      "start": 1532.81,
+      "end": 1534.35
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "He asked his old friend Captain Hardy to kiss him, and Hardy knelt down and kissed his cheek.",
+      "zh": "他请老朋友哈迪舰长吻他，哈迪跪下吻他的脸颊。",
+      "start": 1535.83,
+      "end": 1542.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Among his final words was the simple sentence: thank God, I have done my duty.",
+      "zh": "他最后的话中有简单句子：感谢上帝，我尽了职责。",
+      "start": 1543.4,
+      "end": 1548.75
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Britain gave Nelson the greatest funeral in its history.",
+      "zh": "英国给了纳尔逊历史上最伟大的葬礼。",
+      "start": 1549.99,
+      "end": 1553.05
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "His body was brought home preserved in a barrel of brandy, and tens of thousands of people lined the streets of London in silence as the coffin was carried to St Paul's Cathedral.",
+      "zh": "他的尸体被保存在一桶白兰地中带回家，数万人沉默地伦敦街道，当棺材被抬到圣保罗大教堂时。",
+      "start": 1553.89,
+      "end": 1565.36
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And the mourning never really stopped.",
+      "zh": "哀悼从未真正停止。",
+      "start": 1566.94,
+      "end": 1569.43
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If you go to London today, you can stand in a square named after his final battle: Trafalgar Square, right in the centre of the city.",
+      "zh": "如果你今天去伦敦，你可以站在以他最后战斗命名的广场：特拉法尔加广场，城市正中心。",
+      "start": 1570.28,
+      "end": 1579.39
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "In the middle of it, on top of a column more than fifty metres tall, stands a statue of a small, one-armed man, gazing out towards the sea.",
+      "zh": "在它中间，在一根50多米高的柱子顶上，站着一个小小的、独臂男人的雕像，凝视大海。",
+      "start": 1580.59,
+      "end": 1590.65
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "That man is Horatio Nelson.",
+      "zh": "那个人是霍雷肖·纳尔逊。",
+      "start": 1591.79,
+      "end": 1593.9
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "OK, then, that is it for today's episode — the first part of our three-part series on Nelson and Lady Hamilton.",
+      "zh": "好了，今天这一集就到这里——我们关于纳尔逊和汉密尔顿夫人三集系列的第一部分。",
+      "start": 1596.55,
+      "end": 1602.79
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Next up, in parts two and three, we will be telling the amazing story of Emma Hamilton, the woman who rose from poverty to become an ambassador's wife, the most famous woman in Europe, and yes, the lover of Britain's greatest naval hero.",
+      "zh": "接下来，在第二和第三部分，我们将讲述艾玛·汉密尔顿的故事，这个从贫困上升成为大使妻子、欧洲最著名女人，是的，英国最伟大海军英雄情人的女人。",
+      "start": 1603.23,
+      "end": 1618.18
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "You've been listening to English Learning for Curious Minds by Leonardo English.",
+      "zh": "你一直在收听 Leonardo English 的《English Learning for Curious Minds》。",
+      "start": 1639.53,
+      "end": 1643.8
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I'm Alastair Budge, you stay safe, and I'll catch you in the next episode.",
+      "zh": "我是 Alastair Budge，保重，我们下一集见。",
+      "start": 1644.56,
+      "end": 1649.46
+    }
+  ],
+  "duration": 1649.46,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/07/e6c9757d-c261-455a-98fe-2a08bc95ce22.mp3"
+}

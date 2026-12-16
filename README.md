@@ -1,8 +1,11 @@
 # 听语 Listening Atlas · BBC Learning Easy English 双语精听
 
 把 BBC Learning Easy English 的全部播客做成一个双语精听网站。
-多课程双语精听：课程库按 A1–C1 级别排列（当前上线 Spotlight English（A1）与
-BBC Learning Easy English（A2），其余课程规划中占位），暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题，
+多课程双语精听：课程库按 A1–C1 级别排列（12 门课程全部上线：Spotlight English、
+VOA Let's Learn English、Daily Easy English Expression、BBC Learning Easy English /
+Stories / English in a Minute / The English We Speak / 6 Minute English /
+Learning English from the News、EnglishPod、Easy Stories in English、
+English Learning for Curious Minds），暖纸色、衬线标题、大圆角卡片、陶土/赭石/鼠尾草配色、深浅双主题，
 逐句双语对照、单句循环、点词翻译、XP/等级进度，移动端有底部导航栏。
 
 **在线地址**：https://ooking.github.io/bbc-learning-easy-english-demo/
@@ -23,6 +26,12 @@ BBC Learning Easy English（A2），其余课程规划中占位），暖纸色�
   MP3 不下载、不转存、不进仓库；Spreaker 国内不可达，播放默认走
   ListenLeap 镜像 CDN（static.listenleap.com），失败回退 Spreaker 直链。音频与英文稿
   版权归 Spotlight 所有；个人学习用途，非商业，如要求下架将立即移除。
+- 新增 4 门（Daily Easy English Expression / EnglishPod / Easy Stories in English /
+  English Learning for Curious Minds）：MP3 不下载、不转存、不进仓库，播放默认走
+  ListenLeap 镜像 CDN（static.listenleap.com），失败回退官方直链。英文稿优先官方
+  transcript（Easy Stories、Curious Minds），无官方稿的（Coach Shane、EnglishPod）
+  为语音识别转写加人工校对；中文翻译为本站自译。音频与原文版权归各出品方所有
+  （EnglishPod © Praxis Language Ltd.）；个人学习用途，非商业，如要求下架将立即移除。
 
 ## 当前状态
 
