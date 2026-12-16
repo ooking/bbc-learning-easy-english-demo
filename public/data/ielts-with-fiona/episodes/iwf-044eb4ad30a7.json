@@ -1,0 +1,1506 @@
+{
+  "id": "iwf-044eb4ad30a7",
+  "pid": "044eb4ad30a77a88e0f0306e8d50b898",
+  "title": "How many IELTS Reading question types are there? (Tips on how to tackle different questions in the IELTS Reading test)",
+  "date": "2023-03-11",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/d3dbf0/podcast/play/66328217/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2Fexports%2Fd3dbf0%2F66328217%2F117e534f9a58f48202de493268a1eb4f.m4a",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/602e58d4-6c94-4382-a22b-71c086f8d135.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1295,
+  "vocab": [
+    {
+      "term": "distractor",
+      "definition": "a wrong option designed to mislead",
+      "zh": "干扰项"
+    },
+    {
+      "term": "identifying information",
+      "definition": "finding whether statements match a text",
+      "zh": "识别信息"
+    },
+    {
+      "term": "matching headings",
+      "definition": "choosing headings for paragraphs",
+      "zh": "标题匹配"
+    },
+    {
+      "term": "categorise",
+      "definition": "put into groups",
+      "zh": "分类"
+    },
+    {
+      "term": "sentence completion",
+      "definition": "filling gaps in sentences",
+      "zh": "句子填空"
+    },
+    {
+      "term": "diagram label completion",
+      "definition": "labelling parts of a diagram",
+      "zh": "图表标签填空"
+    },
+    {
+      "term": "short answer questions",
+      "definition": "questions requiring brief answers",
+      "zh": "简答题"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hi guys, this is Fiona from IELTS.",
+      "zh": "大家好，我是 Fiona，来自 IELTS",
+      "start": 0.0,
+      "end": 3.4
+    },
+    {
+      "speaker": "",
+      "en": "With Fiona, and in today's podcast I'm going to be answering the question I got recently, which was about the different IELTS reading question types.",
+      "zh": "with Fiona，今天的播客我来回答最近收到的问题，关于雅思阅读的不同题型。",
+      "start": 3.44,
+      "end": 16.24
+    },
+    {
+      "speaker": "",
+      "en": "It wasn't so much a question.",
+      "zh": "与其说是问题，",
+      "start": 17.04,
+      "end": 18.75
+    },
+    {
+      "speaker": "",
+      "en": "It was more somebody looking at my reading course syllabus and saying that I wasn't addressing all of the question types.",
+      "zh": "不如说有人看了我的阅读课大纲，说我没涵盖所有题型。",
+      "start": 18.82,
+      "end": 27.98
+    },
+    {
+      "speaker": "",
+      "en": "Well, I had to answer this question or respond to it because, of course, I cover all the question types.",
+      "zh": "我必须回答或回应，因为我当然涵盖所有题型。",
+      "start": 28.45,
+      "end": 37.61
+    },
+    {
+      "speaker": "",
+      "en": "It's just that people have different words for different question types, and that's what I'm going to go through today, and with some tips for each different type.",
+      "zh": "只是人们对不同题型有不同叫法，今天我就来讲，并给每种题型一些技巧。",
+      "start": 37.63,
+      "end": 49.73
+    },
+    {
+      "speaker": "",
+      "en": "So When I made my most recent course, I took books 17, 16 and 15 the Cambridge practice tests and I went through them thoroughly and made sure that I was totally up to date with recent IELTS question types.",
+      "zh": "我做最新课程时，拿了剑桥雅思 17、16、15 的练习题，仔细过了一遍，确保完全跟上近期雅思题型。",
+      "start": 49.75,
+      "end": 70.55
+    },
+    {
+      "speaker": "",
+      "en": "And in the course I always want to start with easy texts and easy questions so that people feel they can do them and they can gradually get better.",
+      "zh": "在课程里，我总想从简单文章和简单题目开始，让人们觉得能做，逐渐进步。",
+      "start": 71.47,
+      "end": 85.0
+    },
+    {
+      "speaker": "",
+      "en": "So I what I did was I took all of the part one texts and found well which question was the most common, And I used that for my first lesson, for example.",
+      "zh": "我拿了所有 Part 1 文章，找出最常见的题型，用作第一课，比如。",
+      "start": 85.94,
+      "end": 101.81
+    },
+    {
+      "speaker": "",
+      "en": "And then I looked at other question types, going in order of difficulty of the texts, if that makes sense.",
+      "zh": "然后按文章难度顺序看其他题型，如果这说得通。",
+      "start": 102.29,
+      "end": 110.78
+    },
+    {
+      "speaker": "",
+      "en": "So I didn't kind of say, OK, let's look at text one and this question type.",
+      "zh": "我没有说：好，看文章一和这个题型。",
+      "start": 111.53,
+      "end": 118.09
+    },
+    {
+      "speaker": "",
+      "en": "I looked at question types and applied them to the different parts of the test.",
+      "zh": "我看题型，并把它们应用到考试不同部分。",
+      "start": 118.69,
+      "end": 126.53
+    },
+    {
+      "speaker": "",
+      "en": "So the course starts easy and it gets gradually more difficult, and I did notice some things from that process.",
+      "zh": "课程从易到难，我在过程中确实注意到一些事。",
+      "start": 127.06,
+      "end": 135.15
+    },
+    {
+      "speaker": "",
+      "en": "I did notice the types of questions that came up in say, passage three compared to passage one, and I'll talk about that in the podcast today.",
+      "zh": "我注意到 Passage 3 与 Passage 1 出现的题型，今天播客会讲。",
+      "start": 135.22,
+      "end": 149.58
+    },
+    {
+      "speaker": "",
+      "en": "And the other thing was that I do have another skills course and it does go into each question in a lot more detail with a lot more examples.",
+      "zh": "另一件事是，我还有另一门技能课，确实更详细地讲每种题，有更多例子。",
+      "start": 151.03,
+      "end": 163.81
+    },
+    {
+      "speaker": "",
+      "en": "I agree there.",
+      "zh": "这点我同意。",
+      "start": 164.15,
+      "end": 165.27
+    },
+    {
+      "speaker": "",
+      "en": "What I tried to do was keep it really simple and just say, look, here's this question in this text.",
+      "zh": "我努力保持简单：看，这篇文章里有这道题。",
+      "start": 165.37,
+      "end": 172.4
+    },
+    {
+      "speaker": "",
+      "en": "And now here's this question in a more difficult text.",
+      "zh": "现在更难的文章里有这道题。",
+      "start": 172.62,
+      "end": 176.02
+    },
+    {
+      "speaker": "",
+      "en": "So I kept it simple and I just limited the number of texts that I use, so that you would be focusing on the strategies and not worry too much about the text themselves and how difficult they are.",
+      "zh": "我保持简单，限制使用的文章数量，让你专注策略，不用太担心文章本身多难。",
+      "start": 176.09,
+      "end": 195.45
+    },
+    {
+      "speaker": "",
+      "en": "I was really focusing on how you can make a difficult text easy, time management strategies and understanding the different types of texts.",
+      "zh": "我专注于如何让难文章变容易、时间管理策略和理解不同文章类型。",
+      "start": 195.91,
+      "end": 210.24
+    },
+    {
+      "speaker": "",
+      "en": "That was my goal.",
+      "zh": "这是我的目标。",
+      "start": 210.7,
+      "end": 212.04
+    },
+    {
+      "speaker": "",
+      "en": "Now I have to say almost the opposite of that, now that it doesn't matter how many question types there are, if your reading skills are not good, then you'll find them all difficult.",
+      "zh": "现在我得说几乎相反的话：不管有多少题型，如果阅读技能不好，你会觉得全都难。",
+      "start": 212.08,
+      "end": 228.55
+    },
+    {
+      "speaker": "",
+      "en": "So The main thing you should be developing is your reading skills and actually worry less about the question types.",
+      "zh": "所以你主要应培养阅读技能，少担心题型。",
+      "start": 229.25,
+      "end": 238.09
+    },
+    {
+      "speaker": "",
+      "en": "You know, a good reader can handle any question type.",
+      "zh": "好的阅读者能应对任何题型。",
+      "start": 238.9,
+      "end": 243.04
+    },
+    {
+      "speaker": "",
+      "en": "This is the thing.",
+      "zh": "就是这样。",
+      "start": 243.38,
+      "end": 244.38
+    },
+    {
+      "speaker": "",
+      "en": "It's like driving a car.",
+      "zh": "就像开车。",
+      "start": 244.48,
+      "end": 245.93
+    },
+    {
+      "speaker": "",
+      "en": "If you're driving is good.",
+      "zh": "如果驾驶技术好，",
+      "start": 246.43,
+      "end": 247.55
+    },
+    {
+      "speaker": "",
+      "en": "You can drive it anywhere on the motorway, on country lanes, in busy cities.",
+      "zh": "你能到处开：高速公路、乡村小路、繁忙城市。",
+      "start": 247.59,
+      "end": 252.28
+    },
+    {
+      "speaker": "",
+      "en": "If you've passed that level of being a capable driver then no, you should be able to drive anywhere.",
+      "zh": "如果你达到能干司机的水平，你应该能到处开。",
+      "start": 253.2,
+      "end": 260.6
+    },
+    {
+      "speaker": "",
+      "en": "So you get some people that say oh, I never drive on the motorway because I don't have motorway driving skills.",
+      "zh": "有些人说：我从不上高速，因为我没有高速驾驶技能。",
+      "start": 260.66,
+      "end": 267.97
+    },
+    {
+      "speaker": "",
+      "en": "But you might have to.",
+      "zh": "但你可能不得不上。",
+      "start": 268.47,
+      "end": 270.6
+    },
+    {
+      "speaker": "",
+      "en": "So you've got to be prepared.",
+      "zh": "所以必须做好准备。",
+      "start": 270.63,
+      "end": 272.48
+    },
+    {
+      "speaker": "",
+      "en": "Your level of reading has to be good enough.",
+      "zh": "阅读水平必须足够好。",
+      "start": 272.52,
+      "end": 275.86
+    },
+    {
+      "speaker": "",
+      "en": "And the only way you can do that is to read a lot.",
+      "zh": "唯一办法是多读。",
+      "start": 275.96,
+      "end": 280.19
+    },
+    {
+      "speaker": "",
+      "en": "That's all.",
+      "zh": "仅此而已。",
+      "start": 280.95,
+      "end": 281.47
+    },
+    {
+      "speaker": "",
+      "en": "Read a lot.",
+      "zh": "多读。",
+      "start": 281.73,
+      "end": 282.47
+    },
+    {
+      "speaker": "",
+      "en": "Improve your vocabulary.",
+      "zh": "提高词汇。",
+      "start": 283.23,
+      "end": 284.83
+    },
+    {
+      "speaker": "",
+      "en": "Become a reader practice check your answers and try to understand answers, any answers that you got wrong.",
+      "zh": "成为阅读者，练习，检查答案，理解错题。",
+      "start": 285.12,
+      "end": 295.61
+    },
+    {
+      "speaker": "",
+      "en": "And it's called the three main IELTS reading question types because I believe there are only three.",
+      "zh": "它叫“雅思阅读三大题型”，因为我认为只有三种。",
+      "start": 308.37,
+      "end": 316.08
+    },
+    {
+      "speaker": "",
+      "en": "Number one, you have to match things.",
+      "zh": "第一，匹配。",
+      "start": 317.64,
+      "end": 319.94
+    },
+    {
+      "speaker": "",
+      "en": "Number two, you fill in gaps.",
+      "zh": "第二，填空。",
+      "start": 321.42,
+      "end": 323.23
+    },
+    {
+      "speaker": "",
+      "en": "And number three, you choose from a list.",
+      "zh": "第三，从列表中选择。",
+      "start": 324.31,
+      "end": 326.49
+    },
+    {
+      "speaker": "",
+      "en": "That's it.",
+      "zh": "仅此而已。",
+      "start": 326.97,
+      "end": 327.47
+    },
+    {
+      "speaker": "",
+      "en": "In more detail.",
+      "zh": "更详细地说。",
+      "start": 328.67,
+      "end": 329.51
+    },
+    {
+      "speaker": "",
+      "en": "Matching things.",
+      "zh": "匹配。",
+      "start": 329.71,
+      "end": 330.49
+    },
+    {
+      "speaker": "",
+      "en": "You could be matching headings statements, sentence endings people, dates and filling in gaps.",
+      "zh": "你可以匹配标题、陈述、句子结尾、人物、日期；填空则有……",
+      "start": 330.53,
+      "end": 341.23
+    },
+    {
+      "speaker": "",
+      "en": "What do you have?",
+      "zh": "有什么？",
+      "start": 342.83,
+      "end": 343.47
+    },
+    {
+      "speaker": "",
+      "en": "Summaries, notes, tables, flowcharts, sentences, diagrams.",
+      "zh": "摘要、笔记、表格、流程图、句子、图表。",
+      "start": 343.63,
+      "end": 348.28
+    },
+    {
+      "speaker": "",
+      "en": "It's all the same strategy.",
+      "zh": "策略都一样。",
+      "start": 349.02,
+      "end": 350.94
+    },
+    {
+      "speaker": "",
+      "en": "It's all find the right word.",
+      "zh": "都是找正确的词。",
+      "start": 351.24,
+      "end": 353.25
+    },
+    {
+      "speaker": "",
+      "en": "It's just a different way to present information.",
+      "zh": "只是呈现信息的方式不同。",
+      "start": 353.93,
+      "end": 357.05
+    },
+    {
+      "speaker": "",
+      "en": "That's all.",
+      "zh": "仅此而已。",
+      "start": 357.11,
+      "end": 357.85
+    },
+    {
+      "speaker": "",
+      "en": "And finally, choosing from a list.",
+      "zh": "最后，从列表中选择。",
+      "start": 359.01,
+      "end": 361.0
+    },
+    {
+      "speaker": "",
+      "en": "Multiple choice.",
+      "zh": "选择题。",
+      "start": 361.64,
+      "end": 362.78
+    },
+    {
+      "speaker": "",
+      "en": "You've got four choices.",
+      "zh": "四个选项。",
+      "start": 363.0,
+      "end": 364.28
+    },
+    {
+      "speaker": "",
+      "en": "True, false, not given.",
+      "zh": "True、False、Not Given。",
+      "start": 364.34,
+      "end": 365.9
+    },
+    {
+      "speaker": "",
+      "en": "You've got three choices.",
+      "zh": "三个选项。",
+      "start": 366.16,
+      "end": 367.36
+    },
+    {
+      "speaker": "",
+      "en": "Yes, no, not given.",
+      "zh": "Yes、No、Not Given。",
+      "start": 367.46,
+      "end": 368.56
+    },
+    {
+      "speaker": "",
+      "en": "Three choices.",
+      "zh": "三个选项。",
+      "start": 368.6,
+      "end": 369.52
+    },
+    {
+      "speaker": "",
+      "en": "It's choosing from a list.",
+      "zh": "就是从列表中选择。",
+      "start": 369.62,
+      "end": 371.67
+    },
+    {
+      "speaker": "",
+      "en": "And very often the matching things is choosing from a list, because you've got maybe a list of five things and you have to choose two.",
+      "zh": "匹配题经常也是从列表中选择，因为可能有五个选项，你要选两个。",
+      "start": 372.23,
+      "end": 380.74
+    },
+    {
+      "speaker": "",
+      "en": "So it's all the same.",
+      "zh": "所以都一样。",
+      "start": 380.8,
+      "end": 383.62
+    },
+    {
+      "speaker": "",
+      "en": "And that applies to the strategies too.",
+      "zh": "策略也适用。",
+      "start": 385.32,
+      "end": 388.12
+    },
+    {
+      "speaker": "",
+      "en": "So I used IELTS.org as my guidance.",
+      "zh": "我以 IELTS.org 为指导。",
+      "start": 388.26,
+      "end": 394.85
+    },
+    {
+      "speaker": "",
+      "en": "I used that as my guidance when I created the course.",
+      "zh": "我创建课程时以它为指导。",
+      "start": 396.37,
+      "end": 399.77
+    },
+    {
+      "speaker": "",
+      "en": "They say 11 different types.",
+      "zh": "他们说有 11 种不同题型。",
+      "start": 410.59,
+      "end": 413.17
+    },
+    {
+      "speaker": "",
+      "en": "And today I'm going to go through those 11 types so you're clear about what some people call them and what they actually are.",
+      "zh": "今天我来过这 11 种，让你清楚人们怎么叫、它们实际是什么。",
+      "start": 413.55,
+      "end": 424.7
+    },
+    {
+      "speaker": "",
+      "en": "For example, well, let's do the first one.",
+      "zh": "比如，先讲第一种。",
+      "start": 425.86,
+      "end": 427.71
+    },
+    {
+      "speaker": "",
+      "en": "The first one is really easy.",
+      "zh": "第一种很简单。",
+      "start": 427.73,
+      "end": 429.35
+    },
+    {
+      "speaker": "",
+      "en": "It's multiple choice questions, MCQs.",
+      "zh": "选择题，MCQ。",
+      "start": 429.37,
+      "end": 432.41
+    },
+    {
+      "speaker": "",
+      "en": "And in its most basic form, you just choose one correct answer, A, B, C or D.",
+      "zh": "最基本形式，你只需选一个正确答案，A、B、C 或 D。",
+      "start": 432.97,
+      "end": 440.44
+    },
+    {
+      "speaker": "",
+      "en": "Again, you might have to match a sentence and choose from five.",
+      "zh": "你也可能要匹配句子，从五个中选。",
+      "start": 441.89,
+      "end": 446.09
+    },
+    {
+      "speaker": "",
+      "en": "That could be called a matching activity.",
+      "zh": "这可以叫匹配活动。",
+      "start": 447.05,
+      "end": 450.26
+    },
+    {
+      "speaker": "",
+      "en": "It could be called a choosing from a list activity.",
+      "zh": "也可以叫从列表选择活动。",
+      "start": 450.32,
+      "end": 453.42
+    },
+    {
+      "speaker": "",
+      "en": "But it's generally a multiple choice question, because you have a list and you choose one sentence ending that matches.",
+      "zh": "但一般是选择题，因为你有列表，选一个匹配的句子结尾。",
+      "start": 454.54,
+      "end": 463.31
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, maybe try not to worry so much about these labels.",
+      "zh": "所以别太担心这些标签。",
+      "start": 463.89,
+      "end": 468.52
+    },
+    {
+      "speaker": "",
+      "en": "The difficulties with all multiple choice type questions are distractors.",
+      "zh": "所有选择题的难点是干扰项（distractors）。",
+      "start": 470.24,
+      "end": 475.83
+    },
+    {
+      "speaker": "",
+      "en": "Of course, if there are four choices, only one is correct.",
+      "zh": "当然，四个选项只有一个正确。",
+      "start": 476.27,
+      "end": 479.79
+    },
+    {
+      "speaker": "",
+      "en": "So the three other ones will trick you and they will look kind of similar to the correct answer.",
+      "zh": "其他三个会骗你，看起来和正确答案相似。",
+      "start": 480.23,
+      "end": 488.13
+    },
+    {
+      "speaker": "",
+      "en": "So my tip is to ignore the ones that use the same words as the text.",
+      "zh": "我的技巧是忽略使用原文相同词的选项。",
+      "start": 488.97,
+      "end": 494.44
+    },
+    {
+      "speaker": "",
+      "en": "The correct answers are usually synonyms.",
+      "zh": "正确答案通常是同义词。",
+      "start": 495.11,
+      "end": 498.31
+    },
+    {
+      "speaker": "",
+      "en": "So in my course, the multiple choice example was a part two about reading habits.",
+      "zh": "在我的课程里，选择题例子是 Part 2 关于阅读习惯的文章。",
+      "start": 522.29,
+      "end": 530.5
+    },
+    {
+      "speaker": "",
+      "en": "So I definitely cover that.",
+      "zh": "我确实涵盖了。",
+      "start": 533.0,
+      "end": 534.59
+    },
+    {
+      "speaker": "",
+      "en": "The number two.",
+      "zh": "第二种。",
+      "start": 536.63,
+      "end": 538.08
+    },
+    {
+      "speaker": "",
+      "en": "The second type of question, according to the official guidelines, is identifying information.",
+      "zh": "根据官方指南，第二种题型是 identifying information（识别信息）。",
+      "start": 538.55,
+      "end": 545.36
+    },
+    {
+      "speaker": "",
+      "en": "Now, if you read the guidelines, this is true false, not given.",
+      "zh": "如果你读指南，这就是 True、False、Not Given。",
+      "start": 545.4,
+      "end": 550.21
+    },
+    {
+      "speaker": "",
+      "en": "They've just given it a different label, but they actually say that this is true false, not given.",
+      "zh": "他们只是给了不同标签，但实际说这就是 True、False、Not Given。",
+      "start": 550.25,
+      "end": 557.5
+    },
+    {
+      "speaker": "",
+      "en": "And what's difficult about this?",
+      "zh": "难点是什么？",
+      "start": 557.52,
+      "end": 559.94
+    },
+    {
+      "speaker": "",
+      "en": "Well, Lots of people don't like this question because it involves so much thinking.",
+      "zh": "很多人不喜欢这题，因为涉及很多思考。",
+      "start": 559.98,
+      "end": 566.2
+    },
+    {
+      "speaker": "",
+      "en": "You have to find the information.",
+      "zh": "你要找到信息。",
+      "start": 566.26,
+      "end": 567.92
+    },
+    {
+      "speaker": "",
+      "en": "You have to analyze the information, understand it and then possibly look for something that's not there.",
+      "zh": "你要分析、理解信息，然后可能找不存在的东西。",
+      "start": 567.94,
+      "end": 575.77
+    },
+    {
+      "speaker": "",
+      "en": "And it's tricky.",
+      "zh": "这很 tricky。",
+      "start": 576.17,
+      "end": 577.25
+    },
+    {
+      "speaker": "",
+      "en": "So my advice for this is always to turn the statements into questions.",
+      "zh": "我的建议是始终把陈述变成问题。",
+      "start": 577.99,
+      "end": 583.22
+    },
+    {
+      "speaker": "",
+      "en": "And try to answer those questions in the text.",
+      "zh": "并尝试在原文中回答这些问题。",
+      "start": 583.65,
+      "end": 587.4
+    },
+    {
+      "speaker": "",
+      "en": "I'm not going to go into too much detail today.",
+      "zh": "今天我不讲太细。",
+      "start": 591.07,
+      "end": 593.47
+    },
+    {
+      "speaker": "",
+      "en": "So number three, IELTS.org, they say identifying writers' views or claims is the third type.",
+      "zh": "第三种，IELTS.org 说是 identifying writers' views or claims（识别作者观点或主张）。",
+      "start": 595.11,
+      "end": 604.73
+    },
+    {
+      "speaker": "",
+      "en": "But this is yes, no, not given type. you probably recognise that.",
+      "zh": "但这就是 Yes、No、Not Given 题型，你大概认得。",
+      "start": 604.95,
+      "end": 609.98
+    },
+    {
+      "speaker": "",
+      "en": "You maybe don't recognise the official name for it, identifying writer's views or claims.",
+      "zh": "你可能不认得官方名称：识别作者观点或主张。",
+      "start": 610.02,
+      "end": 616.27
+    },
+    {
+      "speaker": "",
+      "en": "And the difficulties are exactly the same as for true, false, not given.",
+      "zh": "难点与 True、False、Not Given 完全相同。",
+      "start": 617.48,
+      "end": 621.8
+    },
+    {
+      "speaker": "",
+      "en": "The only difference is that these tend to be about opinions because it's the writer's views, whereas true false, not given are usually facts.",
+      "zh": "唯一区别是这些往往关于观点，因为是作者看法，而 True、False、Not Given 通常是事实。",
+      "start": 621.86,
+      "end": 632.56
+    },
+    {
+      "speaker": "",
+      "en": "So in my course, there are two examples.",
+      "zh": "我的课程里有两个例子。",
+      "start": 633.3,
+      "end": 636.08
+    },
+    {
+      "speaker": "",
+      "en": "There's the Henry Moore, history of Henry Moore and Roman tunnels.",
+      "zh": "Henry Moore 的历史和罗马隧道。",
+      "start": 636.14,
+      "end": 642.89
+    },
+    {
+      "speaker": "",
+      "en": "And there's true, false, not given in both of those.",
+      "zh": "两篇都有 True、False、Not Given。",
+      "start": 643.07,
+      "end": 645.66
+    },
+    {
+      "speaker": "",
+      "en": "And then there's yes, no, not given in the part two changes in reading habits.",
+      "zh": "Part 2 阅读习惯变化里有 Yes、No、Not Given。",
+      "start": 645.72,
+      "end": 652.62
+    },
+    {
+      "speaker": "",
+      "en": "So all of those questions are addressed in the course.",
+      "zh": "所以这些题课程都涵盖了。",
+      "start": 653.93,
+      "end": 657.55
+    },
+    {
+      "speaker": "",
+      "en": "Number four, they say, is matching information.",
+      "zh": "第四种，他们说是 matching information（信息匹配）。",
+      "start": 659.74,
+      "end": 665.23
+    },
+    {
+      "speaker": "",
+      "en": "Some teachers call this matching statements or matching paragraph information.",
+      "zh": "有些老师叫 matching statements 或 matching paragraph information。",
+      "start": 665.29,
+      "end": 672.06
+    },
+    {
+      "speaker": "",
+      "en": "I tend to call it matching statements.",
+      "zh": "我倾向叫 matching statements。",
+      "start": 672.3,
+      "end": 674.75
+    },
+    {
+      "speaker": "",
+      "en": "And I've got an example in the course, which is driverless cars.",
+      "zh": "课程里例子是无人驾驶汽车。",
+      "start": 675.73,
+      "end": 679.69
+    },
+    {
+      "speaker": "",
+      "en": "It's a part two reading.",
+      "zh": "是 Part 2 阅读。",
+      "start": 680.25,
+      "end": 681.84
+    },
+    {
+      "speaker": "",
+      "en": "So matching information is difficult.",
+      "zh": "信息匹配很难。",
+      "start": 683.18,
+      "end": 687.72
+    },
+    {
+      "speaker": "",
+      "en": "You're given a list of statements and if you've got a long text and a short time, it's quite hard to find those statements in the text.",
+      "zh": "给你一组陈述，如果文章长、时间短，很难在文中找到这些陈述。",
+      "start": 688.23,
+      "end": 698.38
+    },
+    {
+      "speaker": "",
+      "en": "So some people recommend that you do this question type last in that passage because if you've got other questions and you do those first, that will help you do the matching statements more quickly because you will be more familiar with the text.",
+      "zh": "有些人建议这篇里最后做这种题，因为先做其他题会帮你更快做匹配陈述，因为你更熟悉文章。",
+      "start": 699.06,
+      "end": 717.74
+    },
+    {
+      "speaker": "",
+      "en": "A similar activity.",
+      "zh": "类似活动。",
+      "start": 720.06,
+      "end": 721.28
+    },
+    {
+      "speaker": "",
+      "en": "Number five is matching headings and I cover this in the course with the desalinator text and it's a part two text.",
+      "zh": "第五种是 matching headings（标题匹配），课程里用海水淡化器文章讲，是 Part 2 文章。",
+      "start": 721.34,
+      "end": 730.2
+    },
+    {
+      "speaker": "",
+      "en": "Matching headings, very similar to matching information.",
+      "zh": "标题匹配与信息匹配很相似。",
+      "start": 731.87,
+      "end": 735.65
+    },
+    {
+      "speaker": "",
+      "en": "You just need to get the main idea of each paragraph, and that's difficult, especially if the paragraph is long.",
+      "zh": "你只需抓住每段主旨，这很难，尤其段落长时。",
+      "start": 735.71,
+      "end": 744.53
+    },
+    {
+      "speaker": "",
+      "en": "My tip is that the first line often, so often just sums it up.",
+      "zh": "我的技巧是第一行经常、非常经常就概括了。",
+      "start": 745.25,
+      "end": 750.68
+    },
+    {
+      "speaker": "",
+      "en": "Number six, they call it matching features, but this is a really broad category.",
+      "zh": "第六种，他们叫 matching features（特征匹配），但这是很宽泛的类别。",
+      "start": 753.47,
+      "end": 760.61
+    },
+    {
+      "speaker": "",
+      "en": "Some teachers call it categorising features.",
+      "zh": "有些老师叫 categorising features。",
+      "start": 761.19,
+      "end": 764.68
+    },
+    {
+      "speaker": "",
+      "en": "Some call it name matching, because you often have to match people, usually researchers or experts, with their opinions or their theories or discoveries.",
+      "zh": "有些叫 name matching，因为经常要把人物，通常是研究者或专家，与其观点、理论或发现匹配。",
+      "start": 765.32,
+      "end": 778.51
+    },
+    {
+      "speaker": "",
+      "en": "And or it could be matching an event with a date.",
+      "zh": "或者匹配事件与日期。",
+      "start": 780.1,
+      "end": 783.54
+    },
+    {
+      "speaker": "",
+      "en": "That's a simpler one.",
+      "zh": "那个更简单。",
+      "start": 784.16,
+      "end": 785.3
+    },
+    {
+      "speaker": "",
+      "en": "The opinions are quite difficult because very often they mention a lot of researchers.",
+      "zh": "观点题很难，因为经常提到很多研究者。",
+      "start": 785.84,
+      "end": 791.73
+    },
+    {
+      "speaker": "",
+      "en": "So you've got to cross out the ones that they don't mention in the text.",
+      "zh": "你要划掉原文没提到的。",
+      "start": 792.31,
+      "end": 801.07
+    },
+    {
+      "speaker": "",
+      "en": "And sorry, I mean.",
+      "zh": "抱歉，我意思是……",
+      "start": 801.09,
+      "end": 803.37
+    },
+    {
+      "speaker": "",
+      "en": "Usually there's maybe three researchers you have to find, but there are six in the text.",
+      "zh": "通常可能要找三个研究者，但文中有六个。",
+      "start": 803.47,
+      "end": 808.95
+    },
+    {
+      "speaker": "",
+      "en": "So just go and find those three that you need to find and try to understand what is their main opinion or theory, and then find a statement to match.",
+      "zh": "只找需要的那三个，理解他们的主要观点或理论，再找陈述匹配。",
+      "start": 809.49,
+      "end": 821.27
+    },
+    {
+      "speaker": "",
+      "en": "So you're almost working backwards in a way.",
+      "zh": "所以你几乎是在逆向工作。",
+      "start": 821.75,
+      "end": 824.97
+    },
+    {
+      "speaker": "",
+      "en": "The category seven, they call it matching sentence endings.",
+      "zh": "第七类，他们叫 matching sentence endings（句子结尾匹配）。",
+      "start": 831.82,
+      "end": 837.0
+    },
+    {
+      "speaker": "",
+      "en": "I think that's pretty straightforward and clear.",
+      "zh": "我觉得这很直截了当、清楚。",
+      "start": 837.7,
+      "end": 840.59
+    },
+    {
+      "speaker": "",
+      "en": "You've got maybe five sentences and they give you the first half and you match them with the second half.",
+      "zh": "可能有五个句子，给你前半句，你匹配后半句。",
+      "start": 840.61,
+      "end": 848.0
+    },
+    {
+      "speaker": "",
+      "en": "It's similar to choosing from a list because you choose the right answer from a list.",
+      "zh": "它类似从列表选择，因为从列表选正确答案。",
+      "start": 848.42,
+      "end": 854.44
+    },
+    {
+      "speaker": "",
+      "en": "It's difficult because sometimes all the sentences seem to match each other.",
+      "zh": "难在有时所有句子似乎都能互相匹配。",
+      "start": 854.46,
+      "end": 860.49
+    },
+    {
+      "speaker": "",
+      "en": "The theme is, of course, the same, but you can easily eliminate the ones that are wrong, either because they're grammatically wrong or they don't make sense.",
+      "zh": "主题当然相同，但你可以轻易排除错误的，要么语法错，要么意思不通。",
+      "start": 860.55,
+      "end": 871.61
+    },
+    {
+      "speaker": "",
+      "en": "So make sure you understand the first half of the sentence and then go to the text to try and locate it and understand what they are looking for in the second half.",
+      "zh": "确保理解句子前半部分，再去原文定位，理解后半部分要找什么。",
+      "start": 872.17,
+      "end": 888.35
+    },
+    {
+      "speaker": "",
+      "en": "And in my course, matching sentence endings is fairy tales are scary tales and matching features is driverless cars.",
+      "zh": "在我的课程里，句子结尾匹配是“童话是恐怖故事”，特征匹配是无人驾驶汽车。",
+      "start": 889.79,
+      "end": 900.68
+    },
+    {
+      "speaker": "",
+      "en": "And what is exploration and matching headings is the desalinator.",
+      "zh": "“什么是探索”和标题匹配是海水淡化器。",
+      "start": 901.5,
+      "end": 906.9
+    },
+    {
+      "speaker": "",
+      "en": "Sorry, I mentioned that before.",
+      "zh": "抱歉，我之前提过。",
+      "start": 907.0,
+      "end": 908.47
+    },
+    {
+      "speaker": "",
+      "en": "Sentence completion.",
+      "zh": "句子填空。",
+      "start": 909.46,
+      "end": 910.84
+    },
+    {
+      "speaker": "",
+      "en": "Ah, right, the next one.",
+      "zh": "啊对，下一题。",
+      "start": 910.86,
+      "end": 912.56
+    },
+    {
+      "speaker": "",
+      "en": "So, we've covered those types of matching and multiple choice.",
+      "zh": "我们讲了匹配和选择题类型。",
+      "start": 912.58,
+      "end": 919.33
+    },
+    {
+      "speaker": "",
+      "en": "Now is the last group.",
+      "zh": "现在是最后一组。",
+      "start": 919.73,
+      "end": 922.24
+    },
+    {
+      "speaker": "",
+      "en": "It's the gap fill and so many different ways of doing gap fill.",
+      "zh": "填空，有很多种填空方式。",
+      "start": 922.3,
+      "end": 926.36
+    },
+    {
+      "speaker": "",
+      "en": "The first one they call sentence completion.",
+      "zh": "第一种他们叫 sentence completion（句子填空）。",
+      "start": 927.78,
+      "end": 930.59
+    },
+    {
+      "speaker": "",
+      "en": "And it is what it says.",
+      "zh": "顾名思义。",
+      "start": 931.83,
+      "end": 934.27
+    },
+    {
+      "speaker": "",
+      "en": "They give you a sentence with a gap.",
+      "zh": "给你一个带空的句子。",
+      "start": 934.88,
+      "end": 936.48
+    },
+    {
+      "speaker": "",
+      "en": "My example is the reading habits, passage two.",
+      "zh": "我的例子是阅读习惯，Passage 2。",
+      "start": 937.27,
+      "end": 940.57
+    },
+    {
+      "speaker": "",
+      "en": "And the advice for all types of gap fill is the same.",
+      "zh": "所有填空题的建议都一样。",
+      "start": 940.61,
+      "end": 947.2
+    },
+    {
+      "speaker": "",
+      "en": "Even when you read the IELTS.org blog, they keep saying the same thing and again and again.",
+      "zh": "即使读 IELTS.org 博客，他们也一遍遍说同样的话。",
+      "start": 948.58,
+      "end": 954.41
+    },
+    {
+      "speaker": "",
+      "en": "Check the instructions.",
+      "zh": "看指令。",
+      "start": 955.15,
+      "end": 956.33
+    },
+    {
+      "speaker": "",
+      "en": "Check the number of words you're allowed.",
+      "zh": "看允许的词数。",
+      "start": 956.71,
+      "end": 959.19
+    },
+    {
+      "speaker": "",
+      "en": "Copy the words exactly as the text.",
+      "zh": "完全按原文抄词。",
+      "start": 959.75,
+      "end": 961.96
+    },
+    {
+      "speaker": "",
+      "en": "Check your spelling.",
+      "zh": "检查拼写。",
+      "start": 962.17,
+      "end": 963.28
+    },
+    {
+      "speaker": "",
+      "en": "Use capital letters if you want to, and they all come in the same order as the text.",
+      "zh": "想用大写就用，它们都按原文顺序出现。",
+      "start": 964.13,
+      "end": 970.66
+    },
+    {
+      "speaker": "",
+      "en": "My extra tip would be to always try to guess that type of word.",
+      "zh": "我的额外技巧是始终试着猜词的类型。",
+      "start": 972.06,
+      "end": 976.63
+    },
+    {
+      "speaker": "",
+      "en": "Guess if you need a verb or a noun or an adjective and even guess using your common sense.",
+      "zh": "猜需要动词、名词还是形容词，甚至用常识猜。",
+      "start": 977.05,
+      "end": 983.76
+    },
+    {
+      "speaker": "",
+      "en": "You can often guess what kind is going to be a negative word, a positive word.",
+      "zh": "你经常能猜出是负面词还是正面词。",
+      "start": 984.66,
+      "end": 990.11
+    },
+    {
+      "speaker": "",
+      "en": "And then you'll find it more easily in the text.",
+      "zh": "然后更容易在文中找到。",
+      "start": 990.32,
+      "end": 993.35
+    },
+    {
+      "speaker": "",
+      "en": "So for number nine, this is where they put these four things together.",
+      "zh": "第九种，他们把四样东西放在一起。",
+      "start": 997.07,
+      "end": 1002.62
+    },
+    {
+      "speaker": "",
+      "en": "They call this a summary, a note or notes, I think, table or flow chart completion.",
+      "zh": "叫 summary、note/notes、table 或 flow-chart completion（摘要/笔记/表格/流程图填空）。",
+      "start": 1002.64,
+      "end": 1013.73
+    },
+    {
+      "speaker": "",
+      "en": "Some teachers separate those as four different things, but they're not.",
+      "zh": "有些老师把它们分开成四种，但不是。",
+      "start": 1015.38,
+      "end": 1020.21
+    },
+    {
+      "speaker": "",
+      "en": "They're just gap fills.",
+      "zh": "只是填空。",
+      "start": 1020.49,
+      "end": 1022.19
+    },
+    {
+      "speaker": "",
+      "en": "They're just ways of presenting information.",
+      "zh": "只是呈现信息的方式。",
+      "start": 1022.81,
+      "end": 1025.39
+    },
+    {
+      "speaker": "",
+      "en": "And the examples I use are, again, Thomas More, the desalinator.",
+      "zh": "我用的例子又是 Thomas More、海水淡化器。",
+      "start": 1026.86,
+      "end": 1033.1
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, one way of doing this is just following the logic of the text.",
+      "zh": "一种做法是遵循文章逻辑。",
+      "start": 1045.19,
+      "end": 1051.74
+    },
+    {
+      "speaker": "",
+      "en": "Even if you don't understand all of the words, you can usually kind of slot them in like a jigsaw puzzle or a mathematical equation, if you know what you're doing.",
+      "zh": "即使不懂所有词，通常也能像拼图或数学等式一样把它们填进去，如果你知道在做什么。",
+      "start": 1052.04,
+      "end": 1063.18
+    },
+    {
+      "speaker": "",
+      "en": "And obviously, if your vocabulary is good, you'll be able to recognise the synonyms and work out what word they're looking for more easily.",
+      "zh": "显然，词汇好，你就能认出同义词，更容易推断要找的词。",
+      "start": 1063.92,
+      "end": 1073.91
+    },
+    {
+      "speaker": "",
+      "en": "Question 10 and 11.",
+      "zh": "第 10 和 11 种。",
+      "start": 1075.73,
+      "end": 1078.12
+    },
+    {
+      "speaker": "",
+      "en": "Well, 10 is diagram label completion.",
+      "zh": "10 是 diagram label completion（图表标签填空）。",
+      "start": 1078.2,
+      "end": 1081.84
+    },
+    {
+      "speaker": "",
+      "en": "So my lesson relates to Roman tunnels.",
+      "zh": "我的课讲罗马隧道。",
+      "start": 1082.52,
+      "end": 1086.14
+    },
+    {
+      "speaker": "",
+      "en": "It's a passage one where they've got a diagram of these tunnels.",
+      "zh": "是 Passage 1，有这些隧道的图表。",
+      "start": 1086.31,
+      "end": 1089.65
+    },
+    {
+      "speaker": "",
+      "en": "And, by the way, I'm telling you this just because, if you want to do this yourself online, You can just find these reading texts and do them yourself, without my help.",
+      "zh": "顺便说，我告诉你这些是因为，如果你想自己在线做，你可以找到这些阅读文章自己做，不用我帮忙。",
+      "start": 1091.43,
+      "end": 1102.13
+    },
+    {
+      "speaker": "",
+      "en": "So that's why I'm telling you what's there.",
+      "zh": "所以我告诉你有什么。",
+      "start": 1102.98,
+      "end": 1105.22
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, diagram label completion.",
+      "zh": "图表标签填空。",
+      "start": 1106.4,
+      "end": 1110.21
+    },
+    {
+      "speaker": "",
+      "en": "And then 11, the last one is called short answer questions.",
+      "zh": "第 11 种，最后一种叫 short answer questions（简答题）。",
+      "start": 1115.72,
+      "end": 1121.22
+    },
+    {
+      "speaker": "",
+      "en": "It's another gap fill.",
+      "zh": "又是填空。",
+      "start": 1121.48,
+      "end": 1122.81
+    },
+    {
+      "speaker": "",
+      "en": "And.",
+      "zh": "和。",
+      "start": 1123.73,
+      "end": 1124.13
+    },
+    {
+      "speaker": "",
+      "en": "They ask you a question, you read the text and there's a one word answer.",
+      "zh": "他们问问题，你读文章，答案是一个词。",
+      "start": 1124.6,
+      "end": 1128.42
+    },
+    {
+      "speaker": "",
+      "en": "Follow the same instructions as for all gap fill exercises.",
+      "zh": "遵循所有填空练习的相同指令。",
+      "start": 1128.48,
+      "end": 1135.49
+    },
+    {
+      "speaker": "",
+      "en": "I've put a final question.",
+      "zh": "我放了最后一个问题。",
+      "start": 1142.72,
+      "end": 1144.02
+    },
+    {
+      "speaker": "",
+      "en": "Are there any other question types that you think I've missed?",
+      "zh": "你觉得我漏了其他题型吗？",
+      "start": 1144.2,
+      "end": 1148.52
+    },
+    {
+      "speaker": "",
+      "en": "I've looked at loads of blogs.",
+      "zh": "我看了很多博客。",
+      "start": 1149.51,
+      "end": 1151.89
+    },
+    {
+      "speaker": "",
+      "en": "And as I said, many of them separate flowcharts, diagrams, summaries into different question types.",
+      "zh": "如我所说，许多把流程图、图表、摘要分成不同题型。",
+      "start": 1152.29,
+      "end": 1163.63
+    },
+    {
+      "speaker": "",
+      "en": "IELTS Liz talks about choosing a title.",
+      "zh": "IELTS Liz 讲 choosing a title（选标题）。",
+      "start": 1163.71,
+      "end": 1167.63
+    },
+    {
+      "speaker": "",
+      "en": "Now, I haven't seen this in recent tests.",
+      "zh": "我没在近期考试见过这个。",
+      "start": 1168.07,
+      "end": 1171.62
+    },
+    {
+      "speaker": "",
+      "en": "If you've seen that maybe in the general training, then please do let me know.",
+      "zh": "如果你在培训类见过，请告诉我。",
+      "start": 1174.28,
+      "end": 1178.45
+    },
+    {
+      "speaker": "",
+      "en": "I have an extra lesson called the overall or the question 40.",
+      "zh": "我有一节额外课程叫 overall 或第 40 题。",
+      "start": 1179.36,
+      "end": 1185.24
+    },
+    {
+      "speaker": "",
+      "en": "Question 40 is often like a summary question.",
+      "zh": "第 40 题经常像摘要题。",
+      "start": 1186.05,
+      "end": 1189.09
+    },
+    {
+      "speaker": "",
+      "en": "And maybe this is similar to what Liz is talking about, like choosing the best title for the paragraph.",
+      "zh": "这可能类似 Liz 说的，为段落选最佳标题。",
+      "start": 1189.11,
+      "end": 1196.6
+    },
+    {
+      "speaker": "",
+      "en": "But actually, the official IELTS.org site does not mention these.",
+      "zh": "但官方 IELTS.org 网站没提这些。",
+      "start": 1200.16,
+      "end": 1206.95
+    },
+    {
+      "speaker": "",
+      "en": "And IELTS IDP official site does not mention these either.",
+      "zh": "IELTS IDP 官方网站也没提。",
+      "start": 1207.42,
+      "end": 1212.49
+    },
+    {
+      "speaker": "",
+      "en": "Also, IELTS podcast blog doesn't mention these.",
+      "zh": "IELTS Podcast 博客也没提。",
+      "start": 1213.59,
+      "end": 1217.42
+    },
+    {
+      "speaker": "",
+      "en": "So I'm not sure that they still exist.",
+      "zh": "所以我不确定它们是否还存在。",
+      "start": 1218.14,
+      "end": 1222.48
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 1222.89,
+      "end": 1225.85
+    },
+    {
+      "speaker": "",
+      "en": "In conclusion, I really hope that this has helped you understand a little bit about the different reading types and not to get too worried about them, because the strategies are the same.",
+      "zh": "总之，我真希望这帮你理解不同阅读题型，不要太担心，因为策略相同。",
+      "start": 1226.18,
+      "end": 1240.0
+    },
+    {
+      "speaker": "",
+      "en": "And if you improve your reading skills you read every day, do practice tests and build your vocabulary then that is the way to get a better score.",
+      "zh": "如果你提高阅读技能、每天阅读、做练习题、积累词汇，这才是提高分数的方法。",
+      "start": 1240.02,
+      "end": 1252.32
+    },
+    {
+      "speaker": "",
+      "en": "To be honest, whether the blog says that there's 15 question types or three question types,",
+      "zh": "老实说，不管博客说有 15 种题型还是 3 种，",
+      "start": 1252.98,
+      "end": 1260.99
+    },
+    {
+      "speaker": "",
+      "en": "The main thing is if your reading is good, you can deal with any question type.",
+      "zh": "关键是阅读好，你就能应对任何题型。",
+      "start": 1261.06,
+      "end": 1266.68
+    },
+    {
+      "speaker": "",
+      "en": "So thanks for listening.",
+      "zh": "谢谢收听。",
+      "start": 1268.18,
+      "end": 1269.24
+    },
+    {
+      "speaker": "",
+      "en": "Do leave your comments on the blog if you can.",
+      "zh": "能的话在博客留言。",
+      "start": 1269.28,
+      "end": 1273.23
+    },
+    {
+      "speaker": "",
+      "en": "That would be interesting.",
+      "zh": "那会很有意思。",
+      "start": 1273.29,
+      "end": 1274.35
+    },
+    {
+      "speaker": "",
+      "en": "Maybe put a link to something if I've missed anything.",
+      "zh": "如果我漏了什么，也许放个链接。",
+      "start": 1274.51,
+      "end": 1279.51
+    },
+    {
+      "speaker": "",
+      "en": "But I have honestly done my research.",
+      "zh": "但我确实做了研究。",
+      "start": 1280.02,
+      "end": 1282.8
+    },
+    {
+      "speaker": "",
+      "en": "I do the work so that you don't have to.",
+      "zh": "我做这些工作，你就不必做了。",
+      "start": 1283.2,
+      "end": 1285.65
+    },
+    {
+      "speaker": "",
+      "en": "And yeah, let me know if you've got any questions and we'll chat soon.",
+      "zh": "有问题告诉我，我们很快聊。",
+      "start": 1285.69,
+      "end": 1292.24
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "谢谢收听。",
+      "start": 1292.28,
+      "end": 1293.59
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 1294.49,
+      "end": 1294.99
+    }
+  ]
+}

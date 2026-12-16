@@ -1,0 +1,1987 @@
+{
+  "id": "iwf-ad759b11e3a1",
+  "pid": "ad759b11e3a1b8d76df3275d7a7a796e",
+  "title": "Pronunciation for IELTS Listening - how to understand fast speech",
+  "date": "2023-02-11",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/d3dbf0/podcast/play/64874797/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-1-11%2F312256976-44100-2-d9408b0eb8308.m4a",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/5f8da058-27e0-41fc-8cd2-d4719a9ce1e9.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1583,
+  "vocab": [
+    {
+      "term": "connected speech",
+      "definition": "how sounds change in fluent speech",
+      "zh": "连读"
+    },
+    {
+      "term": "decode",
+      "definition": "work out the meaning of something heard",
+      "zh": "解码；听懂"
+    },
+    {
+      "term": "linking R",
+      "definition": "an R sound linking two words",
+      "zh": "连接R音"
+    },
+    {
+      "term": "intrusive sound",
+      "definition": "an extra sound inserted between words",
+      "zh": "侵入音"
+    },
+    {
+      "term": "weak form",
+      "definition": "an unstressed pronunciation of a word",
+      "zh": "弱读形式"
+    },
+    {
+      "term": "schwa",
+      "definition": "the weak vowel sound /ə/",
+      "zh": "中央元音"
+    },
+    {
+      "term": "homophone",
+      "definition": "a word sounding the same as another",
+      "zh": "同音词"
+    },
+    {
+      "term": "consonant cluster",
+      "definition": "a group of consonants together",
+      "zh": "辅音丛"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hi there.",
+      "zh": "大家好。",
+      "start": 0.0,
+      "end": 2.02
+    },
+    {
+      "speaker": "",
+      "en": "This is Fiona from IELTS.",
+      "zh": "我是 Fiona，来自 IELTS",
+      "start": 2.14,
+      "end": 3.82
+    },
+    {
+      "speaker": "",
+      "en": "With Fiona and this week I'm talking about fast speech fast fluent, connected speech for the listening test and how you can improve your ability to decode fast speech.",
+      "zh": "with Fiona，这周我讲快读、快速流利的连读，针对听力考试，以及如何提高解码快读的能力。",
+      "start": 3.84,
+      "end": 20.37
+    },
+    {
+      "speaker": "",
+      "en": "Decode means basically break it down to its original meaning.",
+      "zh": "decode 基本意思是分解还原原意。",
+      "start": 20.87,
+      "end": 25.38
+    },
+    {
+      "speaker": "",
+      "en": "I decided to write this blog because I got a message.",
+      "zh": "我决定写这篇博客，因为收到一条消息。",
+      "start": 26.42,
+      "end": 30.91
+    },
+    {
+      "speaker": "",
+      "en": "I'm not sure what your name was.",
+      "zh": "我不确定你的名字。",
+      "start": 31.33,
+      "end": 33.39
+    },
+    {
+      "speaker": "",
+      "en": "You didn't leave your name, sorry.",
+      "zh": "你没留名字，抱歉。",
+      "start": 33.45,
+      "end": 34.76
+    },
+    {
+      "speaker": "",
+      "en": "But I got a message on my daily tips and it said, I have difficulty with hearing the accent.",
+      "zh": "但我在每日技巧收到消息，说：我听口音有困难。",
+      "start": 34.8,
+      "end": 41.54
+    },
+    {
+      "speaker": "",
+      "en": "I'm getting it when the audio is slow, but I get lost when it becomes fast.",
+      "zh": "音频慢时我能听懂，快时就跟丢了。",
+      "start": 41.56,
+      "end": 48.63
+    },
+    {
+      "speaker": "",
+      "en": "I decided to go through my two pronunciation courses and find things which would be useful specifically for listening.",
+      "zh": "我决定翻我的两门发音课，找对听力特别有用的东西。",
+      "start": 49.09,
+      "end": 58.98
+    },
+    {
+      "speaker": "",
+      "en": "Now the two pronunciation courses are all about obviously sounds, silent letters, weak sounds, things like that.",
+      "zh": "两门发音课当然关于音、不发音字母、弱读音之类。",
+      "start": 59.0,
+      "end": 67.86
+    },
+    {
+      "speaker": "",
+      "en": "And the kind of common words that people mispronounce.",
+      "zh": "以及人们常误读的常见词。",
+      "start": 68.64,
+      "end": 72.01
+    },
+    {
+      "speaker": "",
+      "en": "But what I've done is apply that to what you might misunderstand because of things that happen in fast speech.",
+      "zh": "我把这些应用到快读中可能误解的东西。",
+      "start": 73.07,
+      "end": 83.04
+    },
+    {
+      "speaker": "",
+      "en": "Now, I don't expect you to adopt all the features of fast speech for your own speaking.",
+      "zh": "我不指望你在口语中采用快读的所有特征。",
+      "start": 84.08,
+      "end": 92.71
+    },
+    {
+      "speaker": "",
+      "en": "That is quite difficult, but it is quite easy to recognise them when you know that they exist and why they exist.",
+      "zh": "那很难，但知道它们存在及原因后，识别它们很容易。",
+      "start": 93.43,
+      "end": 103.1
+    },
+    {
+      "speaker": "",
+      "en": "So I find this quite fascinating because, as you know, I've got a Welsh accent.",
+      "zh": "我觉得这很迷人，因为你知道，我有威尔士口音。",
+      "start": 103.78,
+      "end": 109.15
+    },
+    {
+      "speaker": "",
+      "en": "So I don't have a perfect received pronunciation accent by any means.",
+      "zh": "我绝没有完美的标准发音（Received Pronunciation）口音。",
+      "start": 109.47,
+      "end": 115.98
+    },
+    {
+      "speaker": "",
+      "en": "And because I've lived in England for the last 15 years...",
+      "zh": "因为我在英格兰住了 15 年……",
+      "start": 116.52,
+      "end": 120.49
+    },
+    {
+      "speaker": "",
+      "en": "See, my Welsh accent would say you, but I've had to adapt it, or I don't know if I've adapted it, or just you know.",
+      "zh": "看，我的威尔士口音会说 you（威尔士音），但我不得不适应，或不知道是否适应了。",
+      "start": 120.96,
+      "end": 130.09
+    },
+    {
+      "speaker": "",
+      "en": "When you live surrounded by an accent, your accent changes.",
+      "zh": "当你生活在某种口音包围中，你的口音会变。",
+      "start": 130.11,
+      "end": 134.31
+    },
+    {
+      "speaker": "",
+      "en": "But it fascinates me.",
+      "zh": "但这让我着迷。",
+      "start": 135.02,
+      "end": 136.72
+    },
+    {
+      "speaker": "",
+      "en": "It really fascinates me.",
+      "zh": "真的让我着迷。",
+      "start": 136.74,
+      "end": 138.16
+    },
+    {
+      "speaker": "",
+      "en": "So things that I might say, like I would say music in Welsh with a Welsh accent, would be music in south of england, where I live, and I've been watching a lot of Dr Geoff Lindsey's videos on youtube.",
+      "zh": "我可能会说 music（威尔士口音），在英格兰南部我住的地方会说 music（南方音），我一直在 YouTube 看 Dr Geoff Lindsey 的视频。",
+      "start": 138.3,
+      "end": 158.69
+    },
+    {
+      "speaker": "",
+      "en": "Just don't miss them.",
+      "zh": "别错过它们。",
+      "start": 158.75,
+      "end": 159.97
+    },
+    {
+      "speaker": "",
+      "en": "I've learned so much about pronunciation from him.",
+      "zh": "我从他那里学了很多发音。",
+      "start": 160.05,
+      "end": 163.67
+    },
+    {
+      "speaker": "",
+      "en": "In fact he's got a video called why I say youtube.",
+      "zh": "他有个视频叫 Why I say YouTube。",
+      "start": 164.09,
+      "end": 169.1
+    },
+    {
+      "speaker": "",
+      "en": "A lot of people say youtube because of the T and Y sounds.",
+      "zh": "很多人说 YouTube（带 CH 音），因为 T 和 Y 音。",
+      "start": 169.12,
+      "end": 174.81
+    },
+    {
+      "speaker": "",
+      "en": "I think that's fascinating.",
+      "zh": "我觉得很迷人。",
+      "start": 175.23,
+      "end": 176.53
+    },
+    {
+      "speaker": "",
+      "en": "He said Americans tend to say YouTube without the Y, without the tube.",
+      "zh": "他说美国人倾向说 YouTube 不带 Y，不带 tube 的 Y 音。",
+      "start": 176.88,
+      "end": 182.58
+    },
+    {
+      "speaker": "",
+      "en": "And he said Welsh people never adopted that U sound from music.",
+      "zh": "他说威尔士人从未采用 music 里的 U 音。",
+      "start": 183.22,
+      "end": 190.25
+    },
+    {
+      "speaker": "",
+      "en": "So they will say music and tube.",
+      "zh": "他们会说 music 和 tube（威尔士音）。",
+      "start": 190.67,
+      "end": 194.03
+    },
+    {
+      "speaker": "",
+      "en": "And that's exactly what I say.",
+      "zh": "我正是这样说。",
+      "start": 194.73,
+      "end": 196.38
+    },
+    {
+      "speaker": "",
+      "en": "So I find it really fascinating, but also how easy it is to adapt your pronunciation if you just copy the sounds.",
+      "zh": "我觉得很迷人，而且只要模仿声音，适应发音多容易。",
+      "start": 196.84,
+      "end": 206.44
+    },
+    {
+      "speaker": "",
+      "en": "So I know I still sound very Welsh, but I know I can say tube and year instead of tube and year and so on.",
+      "zh": "我知道我听起来仍很威尔士，但我能说 tube 和 year（南方音）而不是 tube 和 year（威尔士音）等。",
+      "start": 206.64,
+      "end": 217.83
+    },
+    {
+      "speaker": "",
+      "en": "So, I think it's fascinating because I'm coming at it from the position of a learner.",
+      "zh": "我觉得迷人，因为我从学习者角度出发。",
+      "start": 217.89,
+      "end": 225.53
+    },
+    {
+      "speaker": "",
+      "en": "And I would say learner in Welsh.",
+      "zh": "我会说 learner（威尔士音）。",
+      "start": 225.55,
+      "end": 228.2
+    },
+    {
+      "speaker": "",
+      "en": "I know around here they say learner.",
+      "zh": "我知道这里他们说 learner（南方音）。",
+      "start": 228.66,
+      "end": 230.76
+    },
+    {
+      "speaker": "",
+      "en": "So, yeah, that's what I did.",
+      "zh": "是的，这就是我做的。",
+      "start": 231.98,
+      "end": 234.5
+    },
+    {
+      "speaker": "",
+      "en": "And I spent the last week writing a complete guide to this.",
+      "zh": "我花上周写了完整指南。",
+      "start": 234.54,
+      "end": 239.35
+    },
+    {
+      "speaker": "",
+      "en": "So I did a lot of research.",
+      "zh": "我做了很多研究。",
+      "start": 239.57,
+      "end": 240.97
+    },
+    {
+      "speaker": "",
+      "en": "I watched all of Dr Lindsey's YouTube videos online and a lot of other ones, but I try to simplify it so it's only relevant to the IELTS listening test.",
+      "zh": "我看了 Dr Lindsey 所有 YouTube 视频和很多其他视频，但我简化到只与雅思听力相关。",
+      "start": 241.4,
+      "end": 256.3
+    },
+    {
+      "speaker": "",
+      "en": "So there's a lot more obviously about fast speech, but it almost won't affect you in the IELTS listening test because there are those three levels of fast speech, or three levels of, let's say, English fast learning, fast speech.",
+      "zh": "快读当然还有很多，但几乎不会影响雅思听力，因为快读有三个层次，或英语快读三个层次。",
+      "start": 257.06,
+      "end": 276.84
+    },
+    {
+      "speaker": "",
+      "en": "And another expert talks about this and calls it the garden.",
+      "zh": "另一位专家讲这个，称之为花园——",
+      "start": 277.6,
+      "end": 284.21
+    },
+    {
+      "speaker": "",
+      "en": "No, the greenhouse English, the garden English and the jungle English.",
+      "zh": "不，温室英语、花园英语和丛林英语。",
+      "start": 284.25,
+      "end": 289.88
+    },
+    {
+      "speaker": "",
+      "en": "And I love that.",
+      "zh": "我爱这个说法。",
+      "start": 290.59,
+      "end": 291.49
+    },
+    {
+      "speaker": "",
+      "en": "And it says if you go to the dictionary dictionary both okay, you'll find the greenhouse, the perfectly protected you know.",
+      "zh": "它说如果你查词典，两种都可以，你会找到温室版，完美受保护的……",
+      "start": 291.57,
+      "end": 304.6
+    },
+    {
+      "speaker": "",
+      "en": "Received pronunciation.",
+      "zh": "标准发音。",
+      "start": 304.76,
+      "end": 306.12
+    },
+    {
+      "speaker": "",
+      "en": "And then if you use course books, you'll find they've been graded and scripted for you.",
+      "zh": "如果你用教材，它们为你分级并写好脚本。",
+      "start": 306.18,
+      "end": 313.05
+    },
+    {
+      "speaker": "",
+      "en": "So they're the garden version.",
+      "zh": "它们是花园版。",
+      "start": 313.07,
+      "end": 315.17
+    },
+    {
+      "speaker": "",
+      "en": "They're a bit more difficult because they could be you know, higher level, but they're still graded.",
+      "zh": "稍难，因为可能水平更高，但仍分级。",
+      "start": 315.21,
+      "end": 321.27
+    },
+    {
+      "speaker": "",
+      "en": "They're not completely natural fast speech.",
+      "zh": "不是完全自然的快读。",
+      "start": 321.29,
+      "end": 324.64
+    },
+    {
+      "speaker": "",
+      "en": "And that's what IELTS is.",
+      "zh": "雅思就是这样。",
+      "start": 324.98,
+      "end": 326.4
+    },
+    {
+      "speaker": "",
+      "en": "And then the jungle is real life.",
+      "zh": "丛林是真实生活。",
+      "start": 326.42,
+      "end": 329.4
+    },
+    {
+      "speaker": "",
+      "en": "When you, you know, watch YouTube videos movies podcasts, people speaking naturally in the street, that will sound completely different from the greenhouse variety or even the garden variety.",
+      "zh": "当你看 YouTube 视频、电影、播客、街上人自然说话，听起来与温室版甚至花园版完全不同。",
+      "start": 329.76,
+      "end": 344.81
+    },
+    {
+      "speaker": "",
+      "en": "So, with IELTS, of course, it's really carefully scripted.",
+      "zh": "雅思当然精心写脚本。",
+      "start": 345.61,
+      "end": 350.28
+    },
+    {
+      "speaker": "",
+      "en": "They will never have the speech so fast that it's incomprehensible.",
+      "zh": "他们永远不会让语速快到听不懂。",
+      "start": 350.34,
+      "end": 355.37
+    },
+    {
+      "speaker": "",
+      "en": "And my bet is that they will carefully and clearly and over they'll over pronounce words and phrases so that you don't miss them.",
+      "zh": "我打赌他们会仔细清楚地过度发音词句，让你不错过。",
+      "start": 355.87,
+      "end": 370.61
+    },
+    {
+      "speaker": "",
+      "en": "So, To a certain extent, you don't need to worry too much from that point of view.",
+      "zh": "某种程度上，你不用太担心。",
+      "start": 371.73,
+      "end": 377.3
+    },
+    {
+      "speaker": "",
+      "en": "There are accents.",
+      "zh": "有口音。",
+      "start": 377.8,
+      "end": 379.24
+    },
+    {
+      "speaker": "",
+      "en": "Of course, they've got a variety of Australian, New Zealand, South African, Scottish.",
+      "zh": "当然，他们有澳大利亚、新西兰、南非、苏格兰等各种口音。",
+      "start": 379.52,
+      "end": 384.75
+    },
+    {
+      "speaker": "",
+      "en": "They do use accents.",
+      "zh": "他们确实使用口音。",
+      "start": 385.89,
+      "end": 387.01
+    },
+    {
+      "speaker": "",
+      "en": "But again, the accent isn't going to interfere with your comprehension.",
+      "zh": "但口音不会干扰理解。",
+      "start": 387.07,
+      "end": 393.98
+    },
+    {
+      "speaker": "",
+      "en": "Well, it shouldn't.",
+      "zh": "不应该。",
+      "start": 394.02,
+      "end": 395.61
+    },
+    {
+      "speaker": "",
+      "en": "It really shouldn't, because then it would be unfair to And the IELTS exam has to be fair to everyone, no matter where you live in the world.",
+      "zh": "真的不应该，因为那不公平，雅思考试必须对世界各地每个人公平。",
+      "start": 396.49,
+      "end": 405.18
+    },
+    {
+      "speaker": "",
+      "en": "It has to produce a reliable standard of.",
+      "zh": "它必须产生可靠的标准。",
+      "start": 406.56,
+      "end": 410.99
+    },
+    {
+      "speaker": "",
+      "en": "Mark Hancock calls it teacherese, which I like because there's that kind of language that mothers use with their babies.",
+      "zh": "Mark Hancock 称之为 teacherese，我喜欢，因为有母亲对婴儿用的语言。",
+      "start": 412.11,
+      "end": 420.72
+    },
+    {
+      "speaker": "",
+      "en": "It's called motherese.",
+      "zh": "叫 motherese。",
+      "start": 420.84,
+      "end": 422.08
+    },
+    {
+      "speaker": "",
+      "en": "It's that way of speaking to babies and children and children.",
+      "zh": "那是 对婴儿孩子说话的方式。",
+      "start": 422.26,
+      "end": 426.13
+    },
+    {
+      "speaker": "",
+      "en": "He says teacherese is the way that teachers kind of slow down and make their speech a bit more comprehensible.",
+      "zh": "他说 teacherese 是教师放慢、让讲话更易懂的方式。",
+      "start": 426.38,
+      "end": 436.05
+    },
+    {
+      "speaker": "",
+      "en": "I try not to do that.",
+      "zh": "我尽量不这样。",
+      "start": 436.57,
+      "end": 438.11
+    },
+    {
+      "speaker": "",
+      "en": "I try to keep it as natural as possible.",
+      "zh": "我尽量保持自然。",
+      "start": 438.45,
+      "end": 441.32
+    },
+    {
+      "speaker": "",
+      "en": "But I think it's inevitable that, depending on what level of learners you're teaching, you are going to grade your language and slow down.",
+      "zh": "但不可避免，取决于学习者水平，你会分级语言并放慢。",
+      "start": 442.62,
+      "end": 451.69
+    },
+    {
+      "speaker": "",
+      "en": "So, let's get back to the blog.",
+      "zh": "回到博客。",
+      "start": 452.75,
+      "end": 455.44
+    },
+    {
+      "speaker": "",
+      "en": "The blog is brand new.",
+      "zh": "博客是全新的。",
+      "start": 455.58,
+      "end": 457.98
+    },
+    {
+      "speaker": "",
+      "en": "It's February the 10th.",
+      "zh": "2 月 10 日。",
+      "start": 458.36,
+      "end": 459.34
+    },
+    {
+      "speaker": "",
+      "en": "I wrote it on my birthday and there are seven aspects of connected speech that I talk about.",
+      "zh": "我在生日写的，有七个连读方面我来讲。",
+      "start": 459.38,
+      "end": 469.46
+    },
+    {
+      "speaker": "",
+      "en": "So, if you're just picking this up for the first time, let's have a look at those seven things that you need to develop a better understanding of in order to increase your listening score.",
+      "zh": "如果你第一次接触，看这七件你需要更好理解以提高听力分数的事。",
+      "start": 490.0,
+      "end": 504.03
+    },
+    {
+      "speaker": "",
+      "en": "And the first one is a huge category.",
+      "zh": "第一件是很大的类别。",
+      "start": 505.11,
+      "end": 507.21
+    },
+    {
+      "speaker": "",
+      "en": "It's the features of connected speech.",
+      "zh": "连读特征。",
+      "start": 507.5,
+      "end": 510.1
+    },
+    {
+      "speaker": "",
+      "en": "It's what happens when people talk fast.",
+      "zh": "人们说快时发生什么。",
+      "start": 510.36,
+      "end": 514.02
+    },
+    {
+      "speaker": "",
+      "en": "What happens to the sounds that you are familiar with from your learning and they change.",
+      "zh": "你学习熟悉的音发生什么变化。",
+      "start": 514.1,
+      "end": 521.13
+    },
+    {
+      "speaker": "",
+      "en": "So I've got the five key changes.",
+      "zh": "我有五个关键变化。",
+      "start": 522.25,
+      "end": 525.12
+    },
+    {
+      "speaker": "",
+      "en": "Number one, I've said is dropped sounds.",
+      "zh": "第一，我说是 dropped sounds（脱落音）。",
+      "start": 525.16,
+      "end": 528.66
+    },
+    {
+      "speaker": "",
+      "en": "So people are lazy.",
+      "zh": "人们懒。",
+      "start": 528.68,
+      "end": 529.81
+    },
+    {
+      "speaker": "",
+      "en": "They streamline their speech.",
+      "zh": "他们简化讲话。",
+      "start": 530.45,
+      "end": 532.19
+    },
+    {
+      "speaker": "",
+      "en": "They try to get their message across quickly, as easily as possible, so they will drop sounds if they don't need them.",
+      "zh": "他们试图快速、尽可能容易传达信息，所以不需要的音会脱落。",
+      "start": 532.29,
+      "end": 541.17
+    },
+    {
+      "speaker": "",
+      "en": "So yesterday I was shopping and my husband said, I need some white wine, white wine, white wine.",
+      "zh": "昨天购物，我丈夫说：我需要些 white wine，white wine，white wine。",
+      "start": 541.73,
+      "end": 548.76
+    },
+    {
+      "speaker": "",
+      "en": "It's very hard to say white wine.",
+      "zh": "white wine 很难说。",
+      "start": 548.82,
+      "end": 551.74
+    },
+    {
+      "speaker": "",
+      "en": "So the T is dropped and that happens with so many words.",
+      "zh": "所以 T 脱落，很多词都这样。",
+      "start": 551.76,
+      "end": 557.33
+    },
+    {
+      "speaker": "",
+      "en": "I'm clicking between my blog and my guide at the moment because in the guide It's got a lot more examples.",
+      "zh": "我现在在博客和指南间切换，因为指南有更多例子。",
+      "start": 557.37,
+      "end": 564.56
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so dropping letters.",
+      "zh": "是的，脱落字母。",
+      "start": 566.02,
+      "end": 568.28
+    },
+    {
+      "speaker": "",
+      "en": "Let me find, like, don't you say goodbye?",
+      "zh": "让我找，比如 don't you say goodbye？",
+      "start": 569.83,
+      "end": 571.37
+    },
+    {
+      "speaker": "",
+      "en": "You don't say goodbye and don't forget.",
+      "zh": "你不说 goodbye（完整）和 don't forget。",
+      "start": 571.67,
+      "end": 575.62
+    },
+    {
+      "speaker": "",
+      "en": "You don't say don't forget.",
+      "zh": "你不说 don't forget（完整）。",
+      "start": 576.06,
+      "end": 577.94
+    },
+    {
+      "speaker": "",
+      "en": "And it's often the T and the D sounds which are dropped.",
+      "zh": "经常是 T 和 D 音脱落。",
+      "start": 578.0,
+      "end": 582.21
+    },
+    {
+      "speaker": "",
+      "en": "If you say used to, you know, I used to smoke.",
+      "zh": "如果你说 used to，我 used to smoke。",
+      "start": 583.15,
+      "end": 585.73
+    },
+    {
+      "speaker": "",
+      "en": "You don't say I used to.",
+      "zh": "你不说 I used to（完整）。",
+      "start": 585.97,
+      "end": 587.88
+    },
+    {
+      "speaker": "",
+      "en": "It's impossible.",
+      "zh": "不可能。",
+      "start": 588.26,
+      "end": 589.16
+    },
+    {
+      "speaker": "",
+      "en": "So that dropping of sounds is important for listening, but also important for you to develop natural sounding speech.",
+      "zh": "脱落音对听力重要，对培养自然口语也重要。",
+      "start": 589.51,
+      "end": 599.24
+    },
+    {
+      "speaker": "",
+      "en": "The second thing is extra sounds.",
+      "zh": "第二件是额外音。",
+      "start": 601.28,
+      "end": 604.43
+    },
+    {
+      "speaker": "",
+      "en": "This is quite hard.",
+      "zh": "这很难。",
+      "start": 605.57,
+      "end": 606.55
+    },
+    {
+      "speaker": "",
+      "en": "It was really hard for me with my Welsh accent to hear these sounds.",
+      "zh": "对有威尔士口音的我来说，听这些音真的很难。",
+      "start": 606.57,
+      "end": 612.42
+    },
+    {
+      "speaker": "",
+      "en": "So if you...",
+      "zh": "如果你……",
+      "start": 613.26,
+      "end": 617.42
+    },
+    {
+      "speaker": "",
+      "en": "Imagine that... How can I explain?",
+      "zh": "想象……我怎么解释？",
+      "start": 617.86,
+      "end": 621.48
+    },
+    {
+      "speaker": "",
+      "en": "Let's see.",
+      "zh": "让我想想。",
+      "start": 621.66,
+      "end": 621.98
+    },
+    {
+      "speaker": "",
+      "en": "OK, I've got an example here.",
+      "zh": "好，我有个例子。",
+      "start": 622.28,
+      "end": 623.62
+    },
+    {
+      "speaker": "",
+      "en": "So, in British English, you are becomes your, your.",
+      "zh": "英式英语中，you are 变成 you're，you're。",
+      "start": 623.71,
+      "end": 630.77
+    },
+    {
+      "speaker": "",
+      "en": "There's no your, it's your.",
+      "zh": "没有 R 音的 you're，是 you're。",
+      "start": 631.77,
+      "end": 634.24
+    },
+    {
+      "speaker": "",
+      "en": "There's no R sound.",
+      "zh": "没有 R 音。",
+      "start": 634.28,
+      "end": 636.24
+    },
+    {
+      "speaker": "",
+      "en": "But if it's followed by a vowel, then you need the R to make the smooth link.",
+      "zh": "但如果后面跟元音，需要 R 使连接平滑。",
+      "start": 637.16,
+      "end": 644.07
+    },
+    {
+      "speaker": "",
+      "en": "So if you want to say you're a band eight, you might say you're an eight.",
+      "zh": "如果你想说 you're a Band 8，你可能说 you're an eight。",
+      "start": 644.45,
+      "end": 651.92
+    },
+    {
+      "speaker": "",
+      "en": "But that will come out, you're an eight, you're an eight.",
+      "zh": "但会说成 you're an eight，you're an eight（带 R）。",
+      "start": 652.99,
+      "end": 655.73
+    },
+    {
+      "speaker": "",
+      "en": "The R will reappear.",
+      "zh": "R 会重新出现。",
+      "start": 656.17,
+      "end": 659.46
+    },
+    {
+      "speaker": "",
+      "en": "It's the linking R.",
+      "zh": "这是连接 R（linking R）。",
+      "start": 659.62,
+      "end": 660.72
+    },
+    {
+      "speaker": "",
+      "en": "So I heard this the other day and somebody said, or the captions said, you're an eight, because it picked up the R.",
+      "zh": "我前几天听到，有人说，或字幕说 you're an eight，因为它捕捉到 R。",
+      "start": 661.32,
+      "end": 671.05
+    },
+    {
+      "speaker": "",
+      "en": "And this causes so many problems.",
+      "zh": "这造成很多问题。",
+      "start": 671.47,
+      "end": 674.07
+    },
+    {
+      "speaker": "",
+      "en": "And there are three called intrusive sounds.",
+      "zh": "有三种叫 intrusive sounds（侵入音）。",
+      "start": 674.23,
+      "end": 678.04
+    },
+    {
+      "speaker": "",
+      "en": "So there's the R. And that just appears when there isn't one in the spelling.",
+      "zh": "有 R，它在拼写没有 R 时出现。",
+      "start": 678.06,
+      "end": 683.44
+    },
+    {
+      "speaker": "",
+      "en": "So, for example, law and order becomes law and order.",
+      "zh": "比如 law and order 变成 law-r-and order。",
+      "start": 683.9,
+      "end": 688.47
+    },
+    {
+      "speaker": "",
+      "en": "And there's a W sound and a Y sound as well.",
+      "zh": "还有 W 音和 Y 音。",
+      "start": 689.57,
+      "end": 694.27
+    },
+    {
+      "speaker": "",
+      "en": "So that causes all kinds of problems.",
+      "zh": "这造成各种问题。",
+      "start": 695.21,
+      "end": 699.32
+    },
+    {
+      "speaker": "",
+      "en": "Number three is the moving sound.",
+      "zh": "第三是移动音。",
+      "start": 700.14,
+      "end": 703.03
+    },
+    {
+      "speaker": "",
+      "en": "So if you think about a word like a nice cream and a nice cream, it's impossible to hear the difference between those two.",
+      "zh": "想想 a nice cream 和 an ice cream，不可能听出区别。",
+      "start": 703.43,
+      "end": 713.75
+    },
+    {
+      "speaker": "",
+      "en": "A nice cream, a nice cream.",
+      "zh": "a nice cream，an ice cream。",
+      "start": 713.76,
+      "end": 716.13
+    },
+    {
+      "speaker": "",
+      "en": "It's impossible because the N from the N moves to the ice, and that happens frequently with all vowel sounds when the N comes before them.",
+      "zh": "不可能，因为 an 的 N 移到 ice，这在 N 在元音前时经常发生。",
+      "start": 716.17,
+      "end": 730.89
+    },
+    {
+      "speaker": "",
+      "en": "And the N sound also causes problems if it comes before difficult sounds like a D or a B.",
+      "zh": "N 音在 D 或 B 等难音前也造成问题。",
+      "start": 733.21,
+      "end": 743.57
+    },
+    {
+      "speaker": "",
+      "en": "So handbag is impossible to say quickly.",
+      "zh": "handbag 不可能快速说。",
+      "start": 744.27,
+      "end": 748.27
+    },
+    {
+      "speaker": "",
+      "en": "So the N becomes hambag, hambag.",
+      "zh": "所以 N 变成 hambag，hambag。",
+      "start": 748.31,
+      "end": 753.32
+    },
+    {
+      "speaker": "",
+      "en": "H-A-M.",
+      "zh": "H-A-M。",
+      "start": 753.89,
+      "end": 754.71
+    },
+    {
+      "speaker": "",
+      "en": "And of course, that's hard to hear.",
+      "zh": "当然，这很难听。",
+      "start": 754.77,
+      "end": 757.53
+    },
+    {
+      "speaker": "",
+      "en": "And then finally, what happens when things are stressed and unstressed?",
+      "zh": "最后，重读和非重读时发生什么？",
+      "start": 757.57,
+      "end": 763.98
+    },
+    {
+      "speaker": "",
+      "en": "It's about when we say, are you?",
+      "zh": "关于我们说 are you？",
+      "start": 768.25,
+      "end": 770.47
+    },
+    {
+      "speaker": "",
+      "en": "In fast speech, you would say, are you?",
+      "zh": "快读中，你会说 are you（弱读）？",
+      "start": 770.49,
+      "end": 773.6
+    },
+    {
+      "speaker": "",
+      "en": "But then the answer might be, yes, we are. full form.",
+      "zh": "但回答可能是 Yes, we are，完整形式。",
+      "start": 774.5,
+      "end": 778.77
+    },
+    {
+      "speaker": "",
+      "en": "So the weak form, the unstressed forms and the stressed forms are really important.",
+      "zh": "所以弱读形式、非重读形式和重读形式很重要。",
+      "start": 779.31,
+      "end": 784.31
+    },
+    {
+      "speaker": "",
+      "en": "So this brings us really to the second feature, which is weak sounds.",
+      "zh": "这带我们到第二个特征，弱读音。",
+      "start": 784.45,
+      "end": 789.38
+    },
+    {
+      "speaker": "",
+      "en": "The first feature was all about dropping sounds, extra sounds, moving sounds, changing sounds.",
+      "zh": "第一个特征关于脱落音、额外音、移动音、变化音。",
+      "start": 789.84,
+      "end": 796.16
+    },
+    {
+      "speaker": "",
+      "en": "The second one is what happens with weak sounds.",
+      "zh": "第二个是弱读音发生什么。",
+      "start": 797.0,
+      "end": 800.05
+    },
+    {
+      "speaker": "",
+      "en": "Now you, you recognize a lot of these.",
+      "zh": "你认得很多这些。",
+      "start": 801.45,
+      "end": 804.55
+    },
+    {
+      "speaker": "",
+      "en": "You, you know people say I wanna instead of I want to.",
+      "zh": "人们说 I wanna 而不是 I want to。",
+      "start": 804.57,
+      "end": 808.21
+    },
+    {
+      "speaker": "",
+      "en": "So the to often becomes just a like I'm gonna um of.",
+      "zh": "to 经常变成弱音，像 I'm gonna；of，",
+      "start": 808.93,
+      "end": 814.34
+    },
+    {
+      "speaker": "",
+      "en": "You know, a cup of tea is a cup of tea, so the of often becomes a and the and.",
+      "zh": "a cup of tea 变成 a cuppa tea，of 经常变成弱音，and 也是。",
+      "start": 815.08,
+      "end": 822.8
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, fish and chips, the and usually becomes n or n.",
+      "zh": "fish and chips，and 通常变成 'n'。",
+      "start": 823.24,
+      "end": 827.9
+    },
+    {
+      "speaker": "",
+      "en": "So that's when they're in phrases.",
+      "zh": "这是短语中。",
+      "start": 829.12,
+      "end": 831.34
+    },
+    {
+      "speaker": "",
+      "en": "But also the words like comfortable, which when you're learning you might say it as comfortable.",
+      "zh": "还有 comfortable，学习时你可能读成 comfortable（完整）。",
+      "start": 831.38,
+      "end": 840.32
+    },
+    {
+      "speaker": "",
+      "en": "It's a really commonly mispronounced word because we know table or able.",
+      "zh": "这是常误读词，因为我们知道 table 或 able。",
+      "start": 840.36,
+      "end": 845.83
+    },
+    {
+      "speaker": "",
+      "en": "So we say comfortable, but we need the weak sound, comfortable.",
+      "zh": "我们说 comfortable（完整），但需要弱音 comfortable。",
+      "start": 846.55,
+      "end": 851.03
+    },
+    {
+      "speaker": "",
+      "en": "And the same for chocolate.",
+      "zh": "chocolate 同样。",
+      "start": 851.5,
+      "end": 853.74
+    },
+    {
+      "speaker": "",
+      "en": "People say chocolate because of the eight late.",
+      "zh": "人们说 chocolate（完整），因为 ate/late。",
+      "start": 854.93,
+      "end": 857.98
+    },
+    {
+      "speaker": "",
+      "en": "We know late at the end.",
+      "zh": "我们知道结尾 late。",
+      "start": 858.04,
+      "end": 859.62
+    },
+    {
+      "speaker": "",
+      "en": "So we need that schwa, the weak sound.",
+      "zh": "需要 schwa，弱音。",
+      "start": 859.66,
+      "end": 862.21
+    },
+    {
+      "speaker": "",
+      "en": "And then if you if you say comfortable, imagine it comes up in the listening test and it does.",
+      "zh": "如果你说 comfortable（完整），想象它出现在听力中，它确实出现。",
+      "start": 863.01,
+      "end": 868.72
+    },
+    {
+      "speaker": "",
+      "en": "You can see it and you hear comfortable.",
+      "zh": "你看到它，听到 comfortable（弱读）。",
+      "start": 870.72,
+      "end": 873.1
+    },
+    {
+      "speaker": "",
+      "en": "You won't have any idea what that word is.",
+      "zh": "你不知道那是什么词。",
+      "start": 873.96,
+      "end": 877.25
+    },
+    {
+      "speaker": "",
+      "en": "Until you've practiced all of these, what happens with weak sounds.",
+      "zh": "直到你练习所有弱读音变化。",
+      "start": 877.84,
+      "end": 881.96
+    },
+    {
+      "speaker": "",
+      "en": "And I've also got a video of the words that end in ut, like separate.",
+      "zh": "我还有以 -ate 结尾词的视频，如 separate。",
+      "start": 882.0,
+      "end": 885.87
+    },
+    {
+      "speaker": "",
+      "en": "Could be, looks like separate, but graduate.",
+      "zh": "看起来像 separate（完整），但 graduate，",
+      "start": 887.61,
+      "end": 890.98
+    },
+    {
+      "speaker": "",
+      "en": "But it's separate, graduate.",
+      "zh": "是 separate、graduate（弱读）。",
+      "start": 891.92,
+      "end": 893.36
+    },
+    {
+      "speaker": "",
+      "en": "And so on.",
+      "zh": "等等。",
+      "start": 894.22,
+      "end": 894.76
+    },
+    {
+      "speaker": "",
+      "en": "And function words are hard to hear because they're not so important.",
+      "zh": "功能词难听，因为不那么重要。",
+      "start": 895.58,
+      "end": 900.43
+    },
+    {
+      "speaker": "",
+      "en": "So you might learn.",
+      "zh": "你可能学……",
+      "start": 900.59,
+      "end": 902.63
+    },
+    {
+      "speaker": "",
+      "en": "Shall we learn, go?",
+      "zh": "Shall we go？",
+      "start": 902.77,
+      "end": 904.51
+    },
+    {
+      "speaker": "",
+      "en": "But somebody said this to me the other day should we go, should we go?",
+      "zh": "但前几天有人对我说 should we go，should we go？",
+      "start": 904.53,
+      "end": 908.22
+    },
+    {
+      "speaker": "",
+      "en": "They don't pronounce shall at all, they just say should we go.",
+      "zh": "他们根本不读 shall，只说 should we go（弱读）。",
+      "start": 908.26,
+      "end": 912.65
+    },
+    {
+      "speaker": "",
+      "en": "So dropping those kind of weak function words is important to get used to hearing that.",
+      "zh": "脱落弱功能词，习惯听这个很重要。",
+      "start": 912.69,
+      "end": 919.69
+    },
+    {
+      "speaker": "",
+      "en": "The third point is spelling sound confusions.",
+      "zh": "第三点是拼写-发音混淆。",
+      "start": 921.69,
+      "end": 924.64
+    },
+    {
+      "speaker": "",
+      "en": "And this, again, comes from the way people learn.",
+      "zh": "这又来自学习方式。",
+      "start": 925.1,
+      "end": 927.84
+    },
+    {
+      "speaker": "",
+      "en": "They usually learn at school from a course book and they're just reading it and they're not often hearing the sounds.",
+      "zh": "他们通常在学校从教材学，只读，不常听音。",
+      "start": 927.88,
+      "end": 934.63
+    },
+    {
+      "speaker": "",
+      "en": "So I can't cover everything here.",
+      "zh": "我不能在这里涵盖一切。",
+      "start": 944.06,
+      "end": 946.59
+    },
+    {
+      "speaker": "",
+      "en": "But the main things are silent letters.",
+      "zh": "主要是 silent letters（不发音字母）。",
+      "start": 947.31,
+      "end": 949.45
+    },
+    {
+      "speaker": "",
+      "en": "So things like knowledge.",
+      "zh": "比如 knowledge。",
+      "start": 950.05,
+      "end": 953.38
+    },
+    {
+      "speaker": "",
+      "en": "You might say it knowledge.",
+      "zh": "你可能读 knowledge（带 K）。",
+      "start": 954.14,
+      "end": 955.54
+    },
+    {
+      "speaker": "",
+      "en": "So then you don't recognize knowledge or answer.",
+      "zh": "然后你认不出 knowledge 或 answer。",
+      "start": 955.86,
+      "end": 959.18
+    },
+    {
+      "speaker": "",
+      "en": "People say answer.",
+      "zh": "人们读 answer（带 W）。",
+      "start": 960.15,
+      "end": 961.03
+    },
+    {
+      "speaker": "",
+      "en": "Homophones, exactly the same sound.",
+      "zh": "同音词，完全相同声音。",
+      "start": 962.45,
+      "end": 965.29
+    },
+    {
+      "speaker": "",
+      "en": "Aloud, allowed, double L-O-W and A-L-O-U-D.",
+      "zh": "aloud、allowed，double L-O-W 和 A-L-O-U-D。",
+      "start": 966.66,
+      "end": 973.49
+    },
+    {
+      "speaker": "",
+      "en": "Exactly the same sound, guessed, source.",
+      "zh": "完全相同声音，guessed、source（同音混淆）。",
+      "start": 973.9,
+      "end": 977.49
+    },
+    {
+      "speaker": "",
+      "en": "In fact, can you try to guess those spellings before you see my blog?",
+      "zh": "事实上，在看我博客前，你能猜拼写吗？",
+      "start": 977.67,
+      "end": 982.64
+    },
+    {
+      "speaker": "",
+      "en": "Contractions.",
+      "zh": "缩略形式。",
+      "start": 983.94,
+      "end": 984.7
+    },
+    {
+      "speaker": "",
+      "en": "I always encourage my students to use contractions in their speaking test.",
+      "zh": "我总鼓励学生在口语用缩略。",
+      "start": 985.32,
+      "end": 990.53
+    },
+    {
+      "speaker": "",
+      "en": "And they really feel uncomfortable using them.",
+      "zh": "他们用起来很不舒服。",
+      "start": 991.29,
+      "end": 995.16
+    },
+    {
+      "speaker": "",
+      "en": "Again, if you're not used to it, then you won't hear it.",
+      "zh": "如果你不习惯，就听不出来。",
+      "start": 996.06,
+      "end": 998.58
+    },
+    {
+      "speaker": "",
+      "en": "So he will becomes he'll.",
+      "zh": "he will 变成 he'll。",
+      "start": 999.82,
+      "end": 1001.89
+    },
+    {
+      "speaker": "",
+      "en": "Or he'll even in really fast speech.",
+      "zh": "甚至快读中 he'll（更弱）。",
+      "start": 1002.46,
+      "end": 1005.12
+    },
+    {
+      "speaker": "",
+      "en": "He'll come.",
+      "zh": "He'll come。",
+      "start": 1005.2,
+      "end": 1006.4
+    },
+    {
+      "speaker": "",
+      "en": "It changes from he will.",
+      "zh": "它从 he will 变。",
+      "start": 1007.7,
+      "end": 1009.87
+    },
+    {
+      "speaker": "",
+      "en": "And if you've learned future tenses will, then you'll never hear he'll when they're testing you on those distractors.",
+      "zh": "如果你学将来时 will，当他们用干扰项考时，你永远听不出 he'll。",
+      "start": 1009.92,
+      "end": 1017.83
+    },
+    {
+      "speaker": "",
+      "en": "About the tenses.",
+      "zh": "关于时态。",
+      "start": 1017.91,
+      "end": 1020.42
+    },
+    {
+      "speaker": "",
+      "en": "There's the third person plurals.",
+      "zh": "第三人称复数（单数 S）。",
+      "start": 1022.76,
+      "end": 1024.64
+    },
+    {
+      "speaker": "",
+      "en": "When you say he knows. then that produces N-O-S-E, nose.",
+      "zh": "当你说 he knows，产生 N-O-S-E，nose。",
+      "start": 1025.74,
+      "end": 1030.46
+    },
+    {
+      "speaker": "",
+      "en": "And the most common mistake I correct is the third form, the S.",
+      "zh": "我纠正最常见错误是第三人称 S。",
+      "start": 1031.18,
+      "end": 1036.97
+    },
+    {
+      "speaker": "",
+      "en": "So if you don't use the S and you say he know, then when you suddenly hear he knows, you'll think it's the nose on your face, if you see what I mean.",
+      "zh": "如果你不用 S，说 he know，突然听到 he knows，你会以为是脸上的 nose，你懂我意思。",
+      "start": 1037.45,
+      "end": 1046.7
+    },
+    {
+      "speaker": "",
+      "en": "You can see how that causes confusion.",
+      "zh": "你能看到这如何造成混淆。",
+      "start": 1046.78,
+      "end": 1048.64
+    },
+    {
+      "speaker": "",
+      "en": "And then there are problems with things like past tenses.",
+      "zh": "还有过去时问题。",
+      "start": 1049.57,
+      "end": 1052.77
+    },
+    {
+      "speaker": "",
+      "en": "So...",
+      "zh": "所以……",
+      "start": 1053.61,
+      "end": 1054.55
+    },
+    {
+      "speaker": "",
+      "en": "Oh, I've just noticed I've misspelt it.",
+      "zh": "哦，我刚注意到拼错了。",
+      "start": 1055.82,
+      "end": 1058.68
+    },
+    {
+      "speaker": "",
+      "en": "Sorry.",
+      "zh": "抱歉。",
+      "start": 1058.76,
+      "end": 1059.18
+    },
+    {
+      "speaker": "",
+      "en": "S-E-E-N is seen.",
+      "zh": "S-E-E-N 是 seen（看见）。",
+      "start": 1059.86,
+      "end": 1062.88
+    },
+    {
+      "speaker": "",
+      "en": "And then you've got a scene from a movie.",
+      "zh": "电影的 scene（场景）。",
+      "start": 1063.48,
+      "end": 1065.49
+    },
+    {
+      "speaker": "",
+      "en": "S-C-E-N-E.",
+      "zh": "S-C-E-N-E。",
+      "start": 1065.81,
+      "end": 1067.51
+    },
+    {
+      "speaker": "",
+      "en": "And, you know, exactly the same sound.",
+      "zh": "完全相同声音。",
+      "start": 1067.57,
+      "end": 1069.91
+    },
+    {
+      "speaker": "",
+      "en": "So that's spelling sound confusion.",
+      "zh": "这是拼写-发音混淆。",
+      "start": 1070.15,
+      "end": 1072.08
+    },
+    {
+      "speaker": "",
+      "en": "Number four is short and long vowels.",
+      "zh": "第四是短元音和长元音。",
+      "start": 1080.01,
+      "end": 1083.3
+    },
+    {
+      "speaker": "",
+      "en": "In the blog, I don't talk about this too much.",
+      "zh": "博客里我没多讲。",
+      "start": 1083.36,
+      "end": 1085.86
+    },
+    {
+      "speaker": "",
+      "en": "I just give you the one example.",
+      "zh": "只给一个例子。",
+      "start": 1085.92,
+      "end": 1087.62
+    },
+    {
+      "speaker": "",
+      "en": "And basically it's because some languages don't have the short I or the short A or even the short E, And if you don't have those sounds, then you'll substitute them.",
+      "zh": "基本上因为有些语言没有短 I、短 A 甚至短 E，如果你没有这些音，就会替代。",
+      "start": 1087.66,
+      "end": 1103.37
+    },
+    {
+      "speaker": "",
+      "en": "So words like head and had, end, and, men, man, you might say them the same.",
+      "zh": "head 和 had、end 和 and、men 和 man，你可能读得相同。",
+      "start": 1104.27,
+      "end": 1114.36
+    },
+    {
+      "speaker": "",
+      "en": "So if you say them the same, you'll hear them the same.",
+      "zh": "如果你读得相同，就会听得相同。",
+      "start": 1114.46,
+      "end": 1117.16
+    },
+    {
+      "speaker": "",
+      "en": "So the answer in the test could be man, but you might hear men or vice versa.",
+      "zh": "考试答案可能是 man，但你可能听成 men，反之亦然。",
+      "start": 1118.27,
+      "end": 1126.58
+    },
+    {
+      "speaker": "",
+      "en": "And that is going to cause problems with like gap fills.",
+      "zh": "这会造成填空问题。",
+      "start": 1126.88,
+      "end": 1130.83
+    },
+    {
+      "speaker": "",
+      "en": "And that brings us to number five, accents.",
+      "zh": "这带我们到第五，口音。",
+      "start": 1132.63,
+      "end": 1134.71
+    },
+    {
+      "speaker": "",
+      "en": "Again, accents are not right or wrong.",
+      "zh": "口音没有对错。",
+      "start": 1134.87,
+      "end": 1137.84
+    },
+    {
+      "speaker": "",
+      "en": "They're just different.",
+      "zh": "只是不同。",
+      "start": 1137.88,
+      "end": 1139.54
+    },
+    {
+      "speaker": "",
+      "en": "So I've got a video on the blog there about the New Zealand accent.",
+      "zh": "博客有关于新西兰口音的视频。",
+      "start": 1140.18,
+      "end": 1144.65
+    },
+    {
+      "speaker": "",
+      "en": "The Prime Minister, Jacinda Ardern, saying bid instead of bed.",
+      "zh": "总理 Jacinda Ardern 说 bid 而不是 bed。",
+      "start": 1144.69,
+      "end": 1149.65
+    },
+    {
+      "speaker": "",
+      "en": "I would say bed.",
+      "zh": "我会说 bed。",
+      "start": 1150.05,
+      "end": 1150.84
+    },
+    {
+      "speaker": "",
+      "en": "She says bid, not wrong or right.",
+      "zh": "她说 bid，不对不错。",
+      "start": 1150.93,
+      "end": 1152.8
+    },
+    {
+      "speaker": "",
+      "en": "But if you live in Australia or New Zealand...",
+      "zh": "但如果你住澳大利亚或新西兰……",
+      "start": 1153.38,
+      "end": 1156.88
+    },
+    {
+      "speaker": "",
+      "en": "You might hear that all around you and then suddenly in the IELTS test you hear it differently, and that causes confusion.",
+      "zh": "你周围都听那个，突然雅思听力听到不同，造成混淆。",
+      "start": 1157.03,
+      "end": 1164.56
+    },
+    {
+      "speaker": "",
+      "en": "The problem with the American accent.",
+      "zh": "美式口音问题。",
+      "start": 1165.66,
+      "end": 1167.82
+    },
+    {
+      "speaker": "",
+      "en": "The more I look into this, the more fascinating and interesting this is.",
+      "zh": "我越研究，越迷人有趣。",
+      "start": 1167.94,
+      "end": 1171.91
+    },
+    {
+      "speaker": "",
+      "en": "So Dr Geoff Lindsey, and so I've confirmed it with him that the American accent doesn't use the short or",
+      "zh": "Dr Geoff Lindsey，我向他确认，美式口音不用短 O 音，",
+      "start": 1171.95,
+      "end": 1180.46
+    },
+    {
+      "speaker": "",
+      "en": "It's called the lot vowel or. they would have more of an R, a lot, sound.",
+      "zh": "叫 lot 元音，他们有更多 R 音，lot 的音。",
+      "start": 1181.72,
+      "end": 1189.42
+    },
+    {
+      "speaker": "",
+      "en": "So, that causes all kinds of problems.",
+      "zh": "这造成各种问题。",
+      "start": 1192.09,
+      "end": 1194.37
+    },
+    {
+      "speaker": "",
+      "en": "In America, they would say, I've written here, they're awesome.",
+      "zh": "在美国，他们会说，我写在这里，they're awesome。",
+      "start": 1194.43,
+      "end": 1199.86
+    },
+    {
+      "speaker": "",
+      "en": "I would say awesome, but because they would say they're awesome.",
+      "zh": "我会说 awesome，但他们说 they're awesome（美式）。",
+      "start": 1199.98,
+      "end": 1204.78
+    },
+    {
+      "speaker": "",
+      "en": "To me it sounds like there are some.",
+      "zh": "对我听起来像 there are some。",
+      "start": 1205.66,
+      "end": 1208.67
+    },
+    {
+      "speaker": "",
+      "en": "Now maybe look at the blog so you can see all of these spellings, but they're Completely different meaning.",
+      "zh": "也许看博客看拼写，但意思完全不同。",
+      "start": 1208.85,
+      "end": 1214.53
+    },
+    {
+      "speaker": "",
+      "en": "But in American English there are some.",
+      "zh": "但美式英语 there are some，",
+      "start": 1215.39,
+      "end": 1217.77
+    },
+    {
+      "speaker": "",
+      "en": "Sounds like there are some to me, to a British speaker.",
+      "zh": "对我、对英国人听起来像 there are some。",
+      "start": 1219.13,
+      "end": 1223.82
+    },
+    {
+      "speaker": "",
+      "en": "And another phenomenon which I have noticed in the IELTS test is the difference in north and south of the UK.",
+      "zh": "我注意到的另一现象是英国南北差异。",
+      "start": 1225.52,
+      "end": 1235.31
+    },
+    {
+      "speaker": "",
+      "en": "So I say luck.",
+      "zh": "我说 luck。",
+      "start": 1236.41,
+      "end": 1239.22
+    },
+    {
+      "speaker": "",
+      "en": "L-U-C-K, good luck.",
+      "zh": "L-U-C-K，good luck。",
+      "start": 1239.79,
+      "end": 1242.57
+    },
+    {
+      "speaker": "",
+      "en": "But my husband would say look, so he'd say good look.",
+      "zh": "我丈夫会说 look，他说 good look。",
+      "start": 1242.59,
+      "end": 1245.73
+    },
+    {
+      "speaker": "",
+      "en": "And of course, look and luck, different words, but he pronounces them the same.",
+      "zh": "look 和 luck，不同词，但他读得相同。",
+      "start": 1246.98,
+      "end": 1252.92
+    },
+    {
+      "speaker": "",
+      "en": "And that pronunciation has come up again in the IELTS listening test.",
+      "zh": "那个发音在雅思听力出现过。",
+      "start": 1253.0,
+      "end": 1260.05
+    },
+    {
+      "speaker": "",
+      "en": "I've got a video of it as well.",
+      "zh": "我也有视频。",
+      "start": 1260.07,
+      "end": 1261.71
+    },
+    {
+      "speaker": "",
+      "en": "Point number six is about voiced and unvoiced sounds.",
+      "zh": "第六点关于浊音和清音。",
+      "start": 1265.26,
+      "end": 1270.52
+    },
+    {
+      "speaker": "",
+      "en": "Now, this is really a lot to do with your first language.",
+      "zh": "这与母语很大关系。",
+      "start": 1270.6,
+      "end": 1275.91
+    },
+    {
+      "speaker": "",
+      "en": "Again, whether you have maybe the sounds like ch and j or ch and sh.",
+      "zh": "你是否有 ch 和 j 或 ch 和 sh 等音。",
+      "start": 1276.57,
+      "end": 1282.84
+    },
+    {
+      "speaker": "",
+      "en": "So, search for me might sound like surge.",
+      "zh": "search 对我可能听起来像 surge。",
+      "start": 1283.68,
+      "end": 1290.01
+    },
+    {
+      "speaker": "",
+      "en": "So, the voiced j and the unvoiced ch.",
+      "zh": "浊音 j 和清音 ch。",
+      "start": 1290.59,
+      "end": 1294.18
+    },
+    {
+      "speaker": "",
+      "en": "It's quite difficult to help my students with those two sounds if they can't hear it.",
+      "zh": "如果学生听不出，很难帮他们这两个音。",
+      "start": 1294.51,
+      "end": 1299.7
+    },
+    {
+      "speaker": "",
+      "en": "And then there's chair and share, ch and sh.",
+      "zh": "还有 chair 和 share，ch 和 sh。",
+      "start": 1300.82,
+      "end": 1305.42
+    },
+    {
+      "speaker": "",
+      "en": "But also consonants like b and p for my Arabic students.",
+      "zh": "还有 b 和 p 辅音，对阿拉伯学生。",
+      "start": 1306.46,
+      "end": 1310.69
+    },
+    {
+      "speaker": "",
+      "en": "So they might confuse pig and big.",
+      "zh": "他们可能混淆 pig 和 big。",
+      "start": 1310.75,
+      "end": 1313.67
+    },
+    {
+      "speaker": "",
+      "en": "And also things like loose with the unvoiced and lose with the voiced Z, And so people who might say usually would find that Z sound.",
+      "zh": "还有 loose 清音和 lose 浊音 Z，人们可能说 usually 会发现 Z 音。",
+      "start": 1315.13,
+      "end": 1333.6
+    },
+    {
+      "speaker": "",
+      "en": "They might say usually, which actually my uncle from North Wales says.",
+      "zh": "他们可能说 usually（清音），我北威尔士叔叔就这样说。",
+      "start": 1334.3,
+      "end": 1338.21
+    },
+    {
+      "speaker": "",
+      "en": "He says usually.",
+      "zh": "他说 usually（清音）。",
+      "start": 1338.29,
+      "end": 1339.17
+    },
+    {
+      "speaker": "",
+      "en": "And so the Z sound, if you don't have it, then it'll be difficult to hear.",
+      "zh": "Z 音，如果你没有，就难听。",
+      "start": 1340.43,
+      "end": 1347.72
+    },
+    {
+      "speaker": "",
+      "en": "And finally, and this really prompted, was prompted by that question that I got.",
+      "zh": "最后，这真的是由我收到的问题引发的。",
+      "start": 1349.34,
+      "end": 1355.85
+    },
+    {
+      "speaker": "",
+      "en": "He said, I have difficulty hearing the accent.",
+      "zh": "他说：我听口音有困难。",
+      "start": 1356.19,
+      "end": 1359.13
+    },
+    {
+      "speaker": "",
+      "en": "He actually wrote accent, A-double-S-E-N-T.",
+      "zh": "他实际写 accent，A-S-S-E-N-T。",
+      "start": 1361.09,
+      "end": 1365.32
+    },
+    {
+      "speaker": "",
+      "en": "Now my guess is that's a consonant cluster problem, because he said A lot of learners have trouble saying accent because of the consonant, two consonants coming together the accent.",
+      "zh": "我猜这是辅音丛问题，因为很多学习者说 accent 困难，因为两个辅音连在一起，accent。",
+      "start": 1365.34,
+      "end": 1384.89
+    },
+    {
+      "speaker": "",
+      "en": "So this you might recognise in yourself.",
+      "zh": "你可能在自己身上认出。",
+      "start": 1384.91,
+      "end": 1388.87
+    },
+    {
+      "speaker": "",
+      "en": "Instead of success, you might say success or access might become assess.",
+      "zh": "success 可能说成 success（简化），access 可能变成 assess。",
+      "start": 1389.39,
+      "end": 1396.62
+    },
+    {
+      "speaker": "",
+      "en": "And sixty, maybe sisty.",
+      "zh": "sixty 可能 sisty。",
+      "start": 1398.14,
+      "end": 1400.31
+    },
+    {
+      "speaker": "",
+      "en": "Banks.",
+      "zh": "banks。",
+      "start": 1400.74,
+      "end": 1401.24
+    },
+    {
+      "speaker": "",
+      "en": "Maybe banks.",
+      "zh": "可能 banks（简化）。",
+      "start": 1403.02,
+      "end": 1404.85
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 1405.11,
+      "end": 1405.49
+    },
+    {
+      "speaker": "",
+      "en": "I heard a student the other day, see you next week.",
+      "zh": "前几天听学生说 see you next week。",
+      "start": 1406.07,
+      "end": 1408.49
+    },
+    {
+      "speaker": "",
+      "en": "Next week.",
+      "zh": "next week。",
+      "start": 1408.95,
+      "end": 1409.75
+    },
+    {
+      "speaker": "",
+      "en": "And it was perfectly understandable.",
+      "zh": "完全可理解。",
+      "start": 1410.41,
+      "end": 1412.42
+    },
+    {
+      "speaker": "",
+      "en": "But I wondered why she dropped the k next week and not the t.",
+      "zh": "但我奇怪为什么她脱落 k（next week）而不是 t。",
+      "start": 1412.46,
+      "end": 1419.23
+    },
+    {
+      "speaker": "",
+      "en": "I listened to YouTube clips and I heard all accents American, British and they dropped the t.",
+      "zh": "我听 YouTube 片段，所有口音美式英式，他们脱落 t。",
+      "start": 1419.83,
+      "end": 1427.32
+    },
+    {
+      "speaker": "",
+      "en": "So they would say Nesweek.",
+      "zh": "他们会说 Nesweek。",
+      "start": 1427.77,
+      "end": 1429.24
+    },
+    {
+      "speaker": "",
+      "en": "See Nesweek?",
+      "zh": "See Nesweek？",
+      "start": 1429.36,
+      "end": 1430.18
+    },
+    {
+      "speaker": "",
+      "en": "No, sorry, wrong way around.",
+      "zh": "不，抱歉，反了。",
+      "start": 1431.0,
+      "end": 1432.1
+    },
+    {
+      "speaker": "",
+      "en": "They would say Necksweek, Necksweek, Necksweek.",
+      "zh": "他们会说 Necksweek，Necksweek，Necksweek。",
+      "start": 1432.14,
+      "end": 1438.31
+    },
+    {
+      "speaker": "",
+      "en": "So they drop the T, but this student dropped the K, And that's important to know, because you can drop sounds, but which sounds do you drop, isn't it?",
+      "zh": "他们脱落 T，但这个学生脱落 K，知道这很重要，因为你可以脱落音，但脱落哪些音，不是吗？",
+      "start": 1438.33,
+      "end": 1449.09
+    },
+    {
+      "speaker": "",
+      "en": "So there you go.",
+      "zh": "就这样。",
+      "start": 1450.66,
+      "end": 1451.44
+    },
+    {
+      "speaker": "",
+      "en": "I've gone through in a very fast way fashion, a very fast fashion my seven pronunciation tips for the IELTS listening test.",
+      "zh": "我非常快速地过了七个雅思听力发音技巧。",
+      "start": 1451.58,
+      "end": 1464.67
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "谢谢收听。",
+      "start": 1578.52,
+      "end": 1579.46
+    },
+    {
+      "speaker": "",
+      "en": "Have a great weekend.",
+      "zh": "周末愉快。",
+      "start": 1579.58,
+      "end": 1580.92
+    },
+    {
+      "speaker": "",
+      "en": "Speak to you soon.",
+      "zh": "很快和你聊。",
+      "start": 1581.24,
+      "end": 1582.04
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 1582.74,
+      "end": 1583.16
+    }
+  ]
+}

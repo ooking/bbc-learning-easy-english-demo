@@ -1,0 +1,1714 @@
+{
+  "id": "iwf-38f0c05bbf8e",
+  "pid": "38f0c05bbf8eb8ba4049266f36cbf6a8",
+  "title": "IELTS Writing Task 2: How to write a Band 9 essay [Introductions]",
+  "date": "2022-09-06",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/d3dbf0/podcast/play/57121815/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-5%2F284153800-44100-2-3e07a855a5b99.m4a",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/02d56c63-2b0c-499a-a22d-d8fec9d78c05.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1251,
+  "vocab": [
+    {
+      "term": "paraphrase",
+      "definition": "rewrite in different words",
+      "zh": "改述；释义"
+    },
+    {
+      "term": "template introduction",
+      "definition": "a memorised formula for an introduction",
+      "zh": "模板式引言"
+    },
+    {
+      "term": "distribution of charity",
+      "definition": "how charitable aid is shared out",
+      "zh": "慈善分配"
+    },
+    {
+      "term": "overseas aid budgets",
+      "definition": "money set aside for aid to other countries",
+      "zh": "海外援助预算"
+    },
+    {
+      "term": "deprive of",
+      "definition": "take away something needed",
+      "zh": "剥夺"
+    },
+    {
+      "term": "generalisations",
+      "definition": "broad statements that may not be true in all cases",
+      "zh": "概括；以偏概全"
+    },
+    {
+      "term": "modal verb",
+      "definition": "a verb like can, could or might expressing possibility",
+      "zh": "情态动词"
+    },
+    {
+      "term": "natural calamities",
+      "definition": "disasters such as earthquakes or tsunamis",
+      "zh": "自然灾害"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hello there, this is Fiona, from IELTS with Fiona, and we're on day five of our September IELTS challenge today.",
+      "zh": "大家好，这是 Fiona，来自 IELTS with Fiona，今天我们在 September IELTS challenge 第五天。",
+      "start": 0.0,
+      "end": 9.55
+    },
+    {
+      "speaker": "",
+      "en": "I recommend today that you do writing task two.",
+      "zh": "我推荐你今天做 Writing Task 2。",
+      "start": 10.38,
+      "end": 14.62
+    },
+    {
+      "speaker": "",
+      "en": "You did task one a couple of days ago, so you had a bit of a chance for a break, maybe on Sunday.",
+      "zh": "你几天前做 Task 1，所以你有机会休息，也许周日。",
+      "start": 15.1,
+      "end": 22.71
+    },
+    {
+      "speaker": "",
+      "en": "Today's Monday, and I feel refreshed and ready to tackle what I think is the most difficult part of the IELTS test, which is writing task two.",
+      "zh": "今天周一，我感觉 refreshed，准备 tackle 我认为 IELTS 考试最难部分，Writing Task 2。",
+      "start": 22.84,
+      "end": 34.62
+    },
+    {
+      "speaker": "",
+      "en": "And not only is it the most difficult part of the test, but also it's the part where teachers and tutors and trainers often really disagree about how you should write a band nine test.",
+      "zh": "它不仅是考试最难部分，也是老师、tutor、trainer 常真的 disagree 如何写 Band 9 考试的部分。",
+      "start": 35.34,
+      "end": 51.54
+    },
+    {
+      "speaker": "",
+      "en": "How you should write an IELTS essay.",
+      "zh": "你应该如何写 IELTS 作文。",
+      "start": 51.99,
+      "end": 55.5
+    },
+    {
+      "speaker": "",
+      "en": "I'm looking at my blog and it's called How to Write a Band 9 IELTS Essay and How Not to.",
+      "zh": "我看我的博客，它叫 How to Write a Band 9 IELTS Essay and How Not to。",
+      "start": 55.58,
+      "end": 62.66
+    },
+    {
+      "speaker": "",
+      "en": "I chose this essay today because I actually got a comment on it, and it was a really useful one from Lynn.",
+      "zh": "我选这篇作文今天，因为我收到评论，来自 Lynn 真的有用评论。",
+      "start": 67.48,
+      "end": 75.97
+    },
+    {
+      "speaker": "",
+      "en": "Please do send me your questions.",
+      "zh": "请发给我你的问题。",
+      "start": 76.47,
+      "end": 78.46
+    },
+    {
+      "speaker": "",
+      "en": "Don't be shy.",
+      "zh": "不要 shy。",
+      "start": 78.54,
+      "end": 79.62
+    },
+    {
+      "speaker": "",
+      "en": "I never mind or care if you think you're telling me that I'm wrong.",
+      "zh": "如果你觉得你在告诉我我错，我从不 mind 或 care。",
+      "start": 79.64,
+      "end": 86.73
+    },
+    {
+      "speaker": "",
+      "en": "I don't mind, because I'm confident that I've got enough evidence to support my reasons why I think this is the best way to write an IELTS essay.",
+      "zh": "我不 mind，因为我 confident 我有足够证据支持我为什么认为这是写 IELTS 作文最好方式的理由。",
+      "start": 87.13,
+      "end": 101.75
+    },
+    {
+      "speaker": "",
+      "en": "It's not just from the fact that I've been an examiner and I've been through many, many years of standardisation and being observed as an examiner and getting feedback on my examining.",
+      "zh": "它不只来自我曾是 examiner、经历多年 standardisation、被观察为 examiner、得到 examining 反馈的事实。",
+      "start": 103.07,
+      "end": 119.04
+    },
+    {
+      "speaker": "",
+      "en": "It's not just my connection with the IELTS world.",
+      "zh": "它不只我与 IELTS 世界的联系。",
+      "start": 119.22,
+      "end": 122.97
+    },
+    {
+      "speaker": "",
+      "en": "It's also that I teach academic writing skills, and academic writing skills are skills of how to write well, how to write academic essays.",
+      "zh": "也我教 academic writing skills，academic writing skills 是如何写好、如何写 academic essays 的技能。",
+      "start": 123.65,
+      "end": 135.08
+    },
+    {
+      "speaker": "",
+      "en": "So whether you're writing an IELTS essay or a different kind of formal essay, it doesn't matter that the skills are the same throughout.",
+      "zh": "无论你写 IELTS 作文或不同 kind 正式作文，不重要，技能 throughout 相同。",
+      "start": 136.09,
+      "end": 145.48
+    },
+    {
+      "speaker": "",
+      "en": "They are the general good writing skills that you will learn and need for university.",
+      "zh": "它们是你将为大学学、需要的一般好写作技能。",
+      "start": 146.22,
+      "end": 153.41
+    },
+    {
+      "speaker": "",
+      "en": "And that's why I think so much of the online advice is bad.",
+      "zh": "那就是我为什么认为很多在线建议 bad。",
+      "start": 153.77,
+      "end": 159.2
+    },
+    {
+      "speaker": "",
+      "en": "And I'm going to show you that today.",
+      "zh": "我今天给你看那个。",
+      "start": 159.96,
+      "end": 162.11
+    },
+    {
+      "speaker": "",
+      "en": "So let's go back to the start.",
+      "zh": "让我们回到开始。",
+      "start": 163.85,
+      "end": 165.59
+    },
+    {
+      "speaker": "",
+      "en": "The question I had was about introductions.",
+      "zh": "我有的问题关于 introductions。",
+      "start": 165.62,
+      "end": 169.44
+    },
+    {
+      "speaker": "",
+      "en": "Now, we can't focus on everything at the same time.",
+      "zh": "我们不能同时专注一切。",
+      "start": 169.94,
+      "end": 172.89
+    },
+    {
+      "speaker": "",
+      "en": "So let's just focus on introductions today.",
+      "zh": "让我们今天只专注 introductions。",
+      "start": 172.93,
+      "end": 176.26
+    },
+    {
+      "speaker": "",
+      "en": "The question was, let me find it on my blog.",
+      "zh": "问题是，让我找我的博客。",
+      "start": 176.3,
+      "end": 181.99
+    },
+    {
+      "speaker": "",
+      "en": "So the blog.",
+      "zh": "博客。",
+      "start": 182.21,
+      "end": 182.87
+    },
+    {
+      "speaker": "",
+      "en": "And I go through each essay and I say why they are band nine.",
+      "zh": "我过每篇作文，我说为什么它们 Band 9。",
+      "start": 195.8,
+      "end": 200.34
+    },
+    {
+      "speaker": "",
+      "en": "And I also look at essays which are online, which are not band nine.",
+      "zh": "我也看在线作文，不是 Band 9。",
+      "start": 200.78,
+      "end": 208.33
+    },
+    {
+      "speaker": "",
+      "en": "And there are hundreds of these, millions, as you know, I'm sure.",
+      "zh": "有数百、数百万，如你知道，我确信。",
+      "start": 208.69,
+      "end": 211.94
+    },
+    {
+      "speaker": "",
+      "en": "The question was from Lynn and she said, she said this.",
+      "zh": "问题来自 Lynn，她说，她说这个。",
+      "start": 213.24,
+      "end": 220.59
+    },
+    {
+      "speaker": "",
+      "en": "She said, thank you for providing the sample to this essay.",
+      "zh": "她说，谢谢提供这篇作文 sample。",
+      "start": 222.88,
+      "end": 227.79
+    },
+    {
+      "speaker": "",
+      "en": "However, I am a bit confused as to why this is a band nine.",
+      "zh": "然而，我有点 confused 为什么这是 Band 9。",
+      "start": 228.61,
+      "end": 233.5
+    },
+    {
+      "speaker": "",
+      "en": "I read in your other blog post that we should avoid the three part template essay option in the introduction.",
+      "zh": "我在你的另一博客帖读我们应避免引言三部分 template essay option。",
+      "start": 233.51,
+      "end": 246.97
+    },
+    {
+      "speaker": "",
+      "en": "OK.",
+      "zh": "好。",
+      "start": 246.99,
+      "end": 248.43
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 249.06,
+      "end": 249.7
+    },
+    {
+      "speaker": "",
+      "en": "So then she puts a link, how to write an introduction.",
+      "zh": "然后她放链接，how to write an introduction。",
+      "start": 249.72,
+      "end": 252.88
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 253.4,
+      "end": 253.64
+    },
+    {
+      "speaker": "",
+      "en": "Now, in that how to write an introduction, I said avoid the things that I see people doing online.",
+      "zh": "在那个 how to write an introduction，我说避免我看到人们在线做的事。",
+      "start": 254.16,
+      "end": 266.57
+    },
+    {
+      "speaker": "",
+      "en": "Now, I call that a template option.",
+      "zh": "我叫那个 template option。",
+      "start": 267.31,
+      "end": 270.52
+    },
+    {
+      "speaker": "",
+      "en": "Template, template, pronunciation.",
+      "zh": "Template、template，发音。",
+      "start": 271.1,
+      "end": 274.0
+    },
+    {
+      "speaker": "",
+      "en": "It's this awful thing that I see people teach, which is that you should just paraphrase the question and say I will give my opinion.",
+      "zh": "这是我看到人们教的 awful 事，你应只 paraphrase 问题，说我会给我的观点。",
+      "start": 274.33,
+      "end": 284.05
+    },
+    {
+      "speaker": "",
+      "en": "Or, you know, that kind of template is really bad.",
+      "zh": "你知道，那种 template 真的 bad。",
+      "start": 284.79,
+      "end": 289.36
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to show you examples and explain a little bit more.",
+      "zh": "我给你看例子，解释更多。",
+      "start": 289.38,
+      "end": 292.46
+    },
+    {
+      "speaker": "",
+      "en": "So I talk a lot about this.",
+      "zh": "我谈很多这个。",
+      "start": 293.04,
+      "end": 297.63
+    },
+    {
+      "speaker": "",
+      "en": "Don't paraphrase the question.",
+      "zh": "不要 paraphrase 问题。",
+      "start": 297.95,
+      "end": 299.75
+    },
+    {
+      "speaker": "",
+      "en": "Don't.",
+      "zh": "不要。",
+      "start": 299.88,
+      "end": 300.8
+    },
+    {
+      "speaker": "",
+      "en": "It's not a good idea.",
+      "zh": "它不是好主意。",
+      "start": 301.08,
+      "end": 302.5
+    },
+    {
+      "speaker": "",
+      "en": "Nobody can paraphrase well.",
+      "zh": "没人能 paraphrase 好。",
+      "start": 302.52,
+      "end": 304.32
+    },
+    {
+      "speaker": "",
+      "en": "Even I can't.",
+      "zh": "即使我不能。",
+      "start": 304.79,
+      "end": 305.89
+    },
+    {
+      "speaker": "",
+      "en": "I don't mean even I can't, but lots of my high level students at university can't paraphrase.",
+      "zh": "我不是说即使我不能，但我大学很多高水平学生不能 paraphrase。",
+      "start": 306.13,
+      "end": 314.41
+    },
+    {
+      "speaker": "",
+      "en": "It's a really difficult skill to do well.",
+      "zh": "它是真的难做好的技能。",
+      "start": 314.91,
+      "end": 318.16
+    },
+    {
+      "speaker": "",
+      "en": "So how can you expect to just be able to rewrite the question in a sophisticated way?",
+      "zh": "你如何期待能以 sophisticated 方式重写问题？",
+      "start": 318.98,
+      "end": 327.13
+    },
+    {
+      "speaker": "",
+      "en": "That's one reason.",
+      "zh": "那是一个原因。",
+      "start": 327.19,
+      "end": 328.93
+    },
+    {
+      "speaker": "",
+      "en": "I don't like it.",
+      "zh": "我不喜欢它。",
+      "start": 329.25,
+      "end": 330.17
+    },
+    {
+      "speaker": "",
+      "en": "And then the other reason is why does the examiner need to see the question again?",
+      "zh": "其他原因是为什么 examiner 需要再次看到问题？",
+      "start": 330.65,
+      "end": 335.95
+    },
+    {
+      "speaker": "",
+      "en": "The examiner knows what the question is.",
+      "zh": "Examiner 知道问题是什么。",
+      "start": 336.01,
+      "end": 338.5
+    },
+    {
+      "speaker": "",
+      "en": "Seriously, this makes me really angry when I see people telling you to do this.",
+      "zh": "说真的，当我看到人们告诉你做这个，我真的 angry。",
+      "start": 338.54,
+      "end": 344.75
+    },
+    {
+      "speaker": "",
+      "en": "And honestly, examiners, when they see that kind of introduction, they kind of flinch or twitch.",
+      "zh": "说实话，examiners，当他们看到那种引言，他们 flinch 或 twitch。",
+      "start": 345.35,
+      "end": 353.4
+    },
+    {
+      "speaker": "",
+      "en": "They just go, oh, no, please, no.",
+      "zh": "他们只说，哦，不，请，不。",
+      "start": 353.44,
+      "end": 355.94
+    },
+    {
+      "speaker": "",
+      "en": "It gives a really bad impression.",
+      "zh": "它给真的 bad 印象。",
+      "start": 356.57,
+      "end": 359.23
+    },
+    {
+      "speaker": "",
+      "en": "So maybe, Lynn, I'm not explaining it well.",
+      "zh": "也许，Lynn，我没解释好。",
+      "start": 359.29,
+      "end": 364.01
+    },
+    {
+      "speaker": "",
+      "en": "Maybe I'm not explaining it very clearly.",
+      "zh": "也许我没解释很清楚。",
+      "start": 365.69,
+      "end": 368.0
+    },
+    {
+      "speaker": "",
+      "en": "So I'm going to try and put that right for you today.",
+      "zh": "我今天试着为你 put that right。",
+      "start": 368.76,
+      "end": 371.58
+    },
+    {
+      "speaker": "",
+      "en": "So I do recommend a three part introduction, but not the three part template introductions that I see.",
+      "zh": "我确实推荐三部分引言，但不是我看到的三部分 template 引言。",
+      "start": 371.64,
+      "end": 383.77
+    },
+    {
+      "speaker": "",
+      "en": "If you look on the website, you'll see I've asked Lynn a question.",
+      "zh": "如果你看网站，你会看到我问 Lynn 问题。",
+      "start": 386.44,
+      "end": 391.54
+    },
+    {
+      "speaker": "",
+      "en": "I've asked Lynn to compare the Band 9 model that I've given with the template introduction that I advise against.",
+      "zh": "我问 Lynn 比较我给的 Band 9 model 与我 advise against 的 template 引言。",
+      "start": 391.62,
+      "end": 402.69
+    },
+    {
+      "speaker": "",
+      "en": "Okay, let me show you both and see if you can see what's wrong.",
+      "zh": "好，让我给你看两者，看你是否能看到什么错。",
+      "start": 403.25,
+      "end": 407.76
+    },
+    {
+      "speaker": "",
+      "en": "This is the question, okay?",
+      "zh": "这是问题，好？",
+      "start": 407.86,
+      "end": 409.56
+    },
+    {
+      "speaker": "",
+      "en": "The question is Some people believe charities should help people, no matter where they are in the world.",
+      "zh": "问题是有些人相信 charities 应帮助人们，无论他们在世界哪里。",
+      "start": 410.14,
+      "end": 418.42
+    },
+    {
+      "speaker": "",
+      "en": "Others so the other side of the question feel charities should only serve the people in the country where they are based.",
+      "zh": "其他人，所以问题另一面，觉得 charities 只应服务他们所在国家人们。",
+      "start": 419.94,
+      "end": 428.95
+    },
+    {
+      "speaker": "",
+      "en": "Discuss both sides and give your own view.",
+      "zh": "Discuss both sides and give your own view。",
+      "start": 430.23,
+      "end": 433.68
+    },
+    {
+      "speaker": "",
+      "en": "So it's an OK question.",
+      "zh": "它是 OK 问题。",
+      "start": 434.0,
+      "end": 436.06
+    },
+    {
+      "speaker": "",
+      "en": "It's just agree or disagree, give your opinion.",
+      "zh": "它只是 agree or disagree，给你的观点。",
+      "start": 436.2,
+      "end": 439.64
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 440.57,
+      "end": 440.85
+    },
+    {
+      "speaker": "",
+      "en": "Now, the template option that I don't like.",
+      "zh": "现在，我不喜欢的 template option。",
+      "start": 441.53,
+      "end": 445.58
+    },
+    {
+      "speaker": "",
+      "en": "Here it is.",
+      "zh": "这里是。",
+      "start": 445.62,
+      "end": 446.22
+    },
+    {
+      "speaker": "",
+      "en": "Charity is a controversial topic.",
+      "zh": "Charity is a controversial topic。",
+      "start": 447.02,
+      "end": 449.64
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 450.67,
+      "end": 450.87
+    },
+    {
+      "speaker": "",
+      "en": "Now, why is that a template option?",
+      "zh": "为什么那是 template option？",
+      "start": 450.93,
+      "end": 453.83
+    },
+    {
+      "speaker": "",
+      "en": "Well, they've just put any word.",
+      "zh": "他们只放任何词。",
+      "start": 454.11,
+      "end": 456.6
+    },
+    {
+      "speaker": "",
+      "en": "Any word is a controversial topic.",
+      "zh": "任何词 is a controversial topic。",
+      "start": 456.94,
+      "end": 459.86
+    },
+    {
+      "speaker": "",
+      "en": "So, immediately, no.",
+      "zh": "立刻，不。",
+      "start": 459.92,
+      "end": 461.25
+    },
+    {
+      "speaker": "",
+      "en": "Then they've tried to paraphrase the question and they're using bad paraphrasing.",
+      "zh": "然后他们试 paraphrase 问题，他们用 bad paraphrasing。",
+      "start": 462.62,
+      "end": 467.81
+    },
+    {
+      "speaker": "",
+      "en": "Many individuals wrong word.",
+      "zh": "Many individuals 错词。",
+      "start": 468.38,
+      "end": 471.18
+    },
+    {
+      "speaker": "",
+      "en": "Many individuals express their opinion.",
+      "zh": "Many individuals express their opinion。",
+      "start": 471.64,
+      "end": 474.55
+    },
+    {
+      "speaker": "",
+      "en": "Express their opinion wrong word.",
+      "zh": "Express their opinion 错词。",
+      "start": 474.85,
+      "end": 476.85
+    },
+    {
+      "speaker": "",
+      "en": "That charitable groups OK, should help underprivileged people OK, beyond national boundaries.",
+      "zh": "That charitable groups OK，应帮助 underprivileged people OK，beyond national boundaries。",
+      "start": 477.63,
+      "end": 485.09
+    },
+    {
+      "speaker": "",
+      "en": "Whereas others put forward the view.",
+      "zh": "Whereas others put forward the view。",
+      "start": 486.05,
+      "end": 488.55
+    },
+    {
+      "speaker": "",
+      "en": "So what they did there was that they just paraphrased the question.",
+      "zh": "他们在那里做的只是 paraphrase 问题。",
+      "start": 488.69,
+      "end": 492.18
+    },
+    {
+      "speaker": "",
+      "en": "Whereas others put forward the view that they ought to help only those who live in their base country.",
+      "zh": "Whereas others put forward the view that they ought to help only those who live in their base country。",
+      "start": 492.66,
+      "end": 498.34
+    },
+    {
+      "speaker": "",
+      "en": "You've just told me exactly what the question was.",
+      "zh": "你只告诉我问题到底是什么。",
+      "start": 498.38,
+      "end": 500.95
+    },
+    {
+      "speaker": "",
+      "en": "You haven't given any of your own thoughts here.",
+      "zh": "你没给任何你自己的想法这里。",
+      "start": 501.47,
+      "end": 506.05
+    },
+    {
+      "speaker": "",
+      "en": "Finally, this essay will discuss both points of view.",
+      "zh": "最后，this essay will discuss both points of view。",
+      "start": 507.15,
+      "end": 510.86
+    },
+    {
+      "speaker": "",
+      "en": "Now, that's the template option, OK?",
+      "zh": "那是 template option，好？",
+      "start": 511.16,
+      "end": 513.42
+    },
+    {
+      "speaker": "",
+      "en": "Background, charity is controversial.",
+      "zh": "背景，charity is controversial。",
+      "start": 514.01,
+      "end": 516.83
+    },
+    {
+      "speaker": "",
+      "en": "Paraphrase the question, say exactly the same thing and then say this essay will discuss both points of view.",
+      "zh": "Paraphrase 问题，说完全相同事，然后说 this essay will discuss both points of view。",
+      "start": 517.93,
+      "end": 524.52
+    },
+    {
+      "speaker": "",
+      "en": "So no opinion.",
+      "zh": "所以没观点。",
+      "start": 524.8,
+      "end": 525.96
+    },
+    {
+      "speaker": "",
+      "en": "Now, this is the one that I offered as a band nine.",
+      "zh": "现在，这是我作为 Band 9 提供的。",
+      "start": 527.24,
+      "end": 531.75
+    },
+    {
+      "speaker": "",
+      "en": "And just be careful.",
+      "zh": "小心。",
+      "start": 532.23,
+      "end": 533.31
+    },
+    {
+      "speaker": "",
+      "en": "You know, when we say band nine, it applies to the whole essay, not just the introduction.",
+      "zh": "你知道，当我们说 Band 9，它适用于整篇作文，不只引言。",
+      "start": 533.37,
+      "end": 539.6
+    },
+    {
+      "speaker": "",
+      "en": "So, yes, there may be something in the introduction that isn't quite what you would like.",
+      "zh": "是的，引言可能有 something 不是你想要的。",
+      "start": 539.98,
+      "end": 545.28
+    },
+    {
+      "speaker": "",
+      "en": "OK, but the rest of the essay is.",
+      "zh": "好，但作文其余是。",
+      "start": 545.5,
+      "end": 547.73
+    },
+    {
+      "speaker": "",
+      "en": "So it's band nine.",
+      "zh": "所以它 Band 9。",
+      "start": 547.79,
+      "end": 548.87
+    },
+    {
+      "speaker": "",
+      "en": "So this is the band nine option.",
+      "zh": "这是 Band 9 option。",
+      "start": 549.75,
+      "end": 552.25
+    },
+    {
+      "speaker": "",
+      "en": "The distribution of charity is often a matter of controversy.",
+      "zh": "The distribution of charity is often a matter of controversy。",
+      "start": 552.45,
+      "end": 556.91
+    },
+    {
+      "speaker": "",
+      "en": "OK, I agree.",
+      "zh": "好，我同意。",
+      "start": 557.05,
+      "end": 558.38
+    },
+    {
+      "speaker": "",
+      "en": "That could be considered template.",
+      "zh": "那可被认为 template。",
+      "start": 558.84,
+      "end": 561.22
+    },
+    {
+      "speaker": "",
+      "en": "However, the template one said charity is a controversial topic.",
+      "zh": "然而，template 说 charity is a controversial topic。",
+      "start": 561.32,
+      "end": 567.12
+    },
+    {
+      "speaker": "",
+      "en": "Well, OK.",
+      "zh": "好。",
+      "start": 567.62,
+      "end": 567.95
+    },
+    {
+      "speaker": "",
+      "en": "No, it's not really, but the distribution of charity is.",
+      "zh": "不，它真的不是，但 charity 分配是。",
+      "start": 568.23,
+      "end": 572.03
+    },
+    {
+      "speaker": "",
+      "en": "So it's a bit more specific and being more specific is linked to at least Band 7.",
+      "zh": "它有点更 specific，更 specific 与至少 Band 7 联系。",
+      "start": 572.08,
+      "end": 580.31
+    },
+    {
+      "speaker": "",
+      "en": "So it's really addressed the question, how do we distribute charity in that first line?",
+      "zh": "它真的 addressed 问题，我们如何分配 charity 在第一行？",
+      "start": 580.47,
+      "end": 587.08
+    },
+    {
+      "speaker": "",
+      "en": "And it is genuinely a matter of controversy.",
+      "zh": "它真的是 controversy matter。",
+      "start": 587.64,
+      "end": 590.54
+    },
+    {
+      "speaker": "",
+      "en": "Should you give it to desperate people or should you keep it for your own country?",
+      "zh": "你应给 desperate 人们还是为自己国家保留？",
+      "start": 590.6,
+      "end": 596.21
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 596.76,
+      "end": 598.39
+    },
+    {
+      "speaker": "",
+      "en": "Then band nine.",
+      "zh": "然后 Band 9。",
+      "start": 598.41,
+      "end": 599.33
+    },
+    {
+      "speaker": "",
+      "en": "Many argue in favour of cutting overseas aid budgets.",
+      "zh": "Many argue in favour of cutting overseas aid budgets。",
+      "start": 599.89,
+      "end": 604.73
+    },
+    {
+      "speaker": "",
+      "en": "Now, that's completely different from what we did before.",
+      "zh": "那完全不同于我们以前做的。",
+      "start": 604.75,
+      "end": 608.84
+    },
+    {
+      "speaker": "",
+      "en": "It's not saying many argue in favour of giving money to those who need.",
+      "zh": "它不说 many argue in favour of giving money to those who need。",
+      "start": 609.18,
+      "end": 613.88
+    },
+    {
+      "speaker": "",
+      "en": "That's the question.",
+      "zh": "那是问题。",
+      "start": 613.9,
+      "end": 614.87
+    },
+    {
+      "speaker": "",
+      "en": "No, this one is saying something more specific.",
+      "zh": "不，这个说 something 更 specific。",
+      "start": 615.25,
+      "end": 618.55
+    },
+    {
+      "speaker": "",
+      "en": "Many argue in favour of cutting overseas aid budgets, claiming that the money is required to cover expenditure at home.",
+      "zh": "Many argue in favour of cutting overseas aid budgets, claiming that the money is required to cover expenditure at home。",
+      "start": 619.03,
+      "end": 630.11
+    },
+    {
+      "speaker": "",
+      "en": "So this writer has done so much more than just paraphrase the question.",
+      "zh": "这个作者做了比只 paraphrase 问题多得多。",
+      "start": 630.99,
+      "end": 635.92
+    },
+    {
+      "speaker": "",
+      "en": "They've kind of summarised the argument there.",
+      "zh": "他们总结了论点那里。",
+      "start": 636.28,
+      "end": 639.78
+    },
+    {
+      "speaker": "",
+      "en": "The main argue in favour of not sending money abroad is that we need the money to cover problems at home.",
+      "zh": "反对送钱国外的主要论点是我们需要钱覆盖国内问题。",
+      "start": 640.36,
+      "end": 650.71
+    },
+    {
+      "speaker": "",
+      "en": "That's gone really beyond the question.",
+      "zh": "那真的 beyond 问题。",
+      "start": 651.03,
+      "end": 654.09
+    },
+    {
+      "speaker": "",
+      "en": "However, opponents of such a policy think it is immoral to deprive poor and needy people of necessary financial support.",
+      "zh": "然而，opponents of such a policy think it is immoral to deprive poor and needy people of necessary financial support。",
+      "start": 655.39,
+      "end": 668.13
+    },
+    {
+      "speaker": "",
+      "en": "So it's introduced another very precise argument.",
+      "zh": "它引入另一个非常 precise 论点。",
+      "start": 668.23,
+      "end": 673.41
+    },
+    {
+      "speaker": "",
+      "en": "Why do people disagree?",
+      "zh": "为什么人们 disagree？",
+      "start": 673.53,
+      "end": 675.13
+    },
+    {
+      "speaker": "",
+      "en": "Because they think it is immoral to keep charity for yourself, your own country.",
+      "zh": "因为他们认为为自己、自己国家保留 charity immoral。",
+      "start": 675.67,
+      "end": 682.54
+    },
+    {
+      "speaker": "",
+      "en": "So, again, it's gone beyond the question.",
+      "zh": "再次，它 beyond 问题。",
+      "start": 683.06,
+      "end": 686.1
+    },
+    {
+      "speaker": "",
+      "en": "And the third part.",
+      "zh": "第三部分。",
+      "start": 687.36,
+      "end": 688.4
+    },
+    {
+      "speaker": "",
+      "en": "This essay will consider both opinions.",
+      "zh": "This essay will consider both opinions。",
+      "start": 688.42,
+      "end": 691.37
+    },
+    {
+      "speaker": "",
+      "en": "Okay, that could be template and conclude that charity should be shared among all deserving causes.",
+      "zh": "好，那可能是 template and conclude that charity should be shared among all deserving causes。",
+      "start": 691.89,
+      "end": 701.88
+    },
+    {
+      "speaker": "",
+      "en": "It's given their opinion very precisely, very specifically, and it has answered the question already.",
+      "zh": "它非常 precisely、specific 给观点，它已经回答问题。",
+      "start": 702.46,
+      "end": 712.83
+    },
+    {
+      "speaker": "",
+      "en": "It hasn't said, I will discuss both points of view and conclude at the end.",
+      "zh": "它没说，我会 discuss both points of view and conclude at the end。",
+      "start": 712.87,
+      "end": 717.96
+    },
+    {
+      "speaker": "",
+      "en": "It's completely different from what I consider to be a template introduction.",
+      "zh": "它完全不同于我认为 template 引言。",
+      "start": 718.96,
+      "end": 724.16
+    },
+    {
+      "speaker": "",
+      "en": "And I think on this page, as I scroll through, I think there is one that I didn't like for some reason.",
+      "zh": "我觉得在这个页面，当我 scroll，我觉得有一个我出于某种原因不喜欢。",
+      "start": 725.25,
+      "end": 733.12
+    },
+    {
+      "speaker": "",
+      "en": "Here it is.",
+      "zh": "这里是。",
+      "start": 733.22,
+      "end": 733.74
+    },
+    {
+      "speaker": "",
+      "en": "Listen to this.",
+      "zh": "听这个。",
+      "start": 734.26,
+      "end": 734.9
+    },
+    {
+      "speaker": "",
+      "en": "So this is problem one of why it's difficult to get or why this person isn't getting band nine.",
+      "zh": "这是问题一为什么难得到或为什么这个人没得到 Band 9。",
+      "start": 735.6,
+      "end": 744.97
+    },
+    {
+      "speaker": "",
+      "en": "Listen to this.",
+      "zh": "听这个。",
+      "start": 746.43,
+      "end": 747.16
+    },
+    {
+      "speaker": "",
+      "en": "Many personages express their opinion that charitable groups should help underprivileged people beyond national boundaries, Whereas others put forward the view Sorry, I've just read this.",
+      "zh": "Many personages express their opinion that charitable groups should help underprivileged people beyond national boundaries, Whereas others put forward the view 抱歉，我刚读这个。",
+      "start": 748.0,
+      "end": 761.45
+    },
+    {
+      "speaker": "",
+      "en": "Okay, it changed slightly.",
+      "zh": "好，它稍微变。",
+      "start": 761.55,
+      "end": 762.97
+    },
+    {
+      "speaker": "",
+      "en": "But things like many personages or many individuals.",
+      "zh": "但像 many personages 或 many individuals。",
+      "start": 763.03,
+      "end": 768.64
+    },
+    {
+      "speaker": "",
+      "en": "And that one about opine.",
+      "zh": "那个关于 opine。",
+      "start": 768.96,
+      "end": 771.96
+    },
+    {
+      "speaker": "",
+      "en": "Opine is just a crazy word.",
+      "zh": "Opine 只是 crazy 词。",
+      "start": 772.12,
+      "end": 774.71
+    },
+    {
+      "speaker": "",
+      "en": "Don't use it.",
+      "zh": "不要用它。",
+      "start": 775.07,
+      "end": 775.97
+    },
+    {
+      "speaker": "",
+      "en": "People put it instead of think.",
+      "zh": "人们放它代替 think。",
+      "start": 776.05,
+      "end": 778.31
+    },
+    {
+      "speaker": "",
+      "en": "It's not a good word to use.",
+      "zh": "它不是好用词。",
+      "start": 778.33,
+      "end": 780.19
+    },
+    {
+      "speaker": "",
+      "en": "I have never ever in 30 years... of reading academic journals, seeing anybody use the word opine.",
+      "zh": "我在 30 年读 academic journals，从未看到任何人用 opine 这个词。",
+      "start": 780.29,
+      "end": 790.58
+    },
+    {
+      "speaker": "",
+      "en": "I know it exists.",
+      "zh": "我知道它存在。",
+      "start": 792.0,
+      "end": 793.42
+    },
+    {
+      "speaker": "",
+      "en": "Do not use it.",
+      "zh": "不要用它。",
+      "start": 794.44,
+      "end": 795.62
+    },
+    {
+      "speaker": "",
+      "en": "It sounds ridiculous.",
+      "zh": "它听起来 ridiculous。",
+      "start": 795.75,
+      "end": 797.11
+    },
+    {
+      "speaker": "",
+      "en": "So I hope Lynn, that that answered your question about why I absolutely can't bear people trying to paraphrase the question with really bad synonyms And then actually not saying anything at all.",
+      "zh": "我希望 Lynn，那回答你的问题关于为什么我绝对不能 bear 人们试用真的 bad synonyms paraphrase 问题，然后其实什么都不说。",
+      "start": 797.79,
+      "end": 814.03
+    },
+    {
+      "speaker": "",
+      "en": "It's a six.",
+      "zh": "它是 six。",
+      "start": 814.89,
+      "end": 815.53
+    },
+    {
+      "speaker": "",
+      "en": "OK, it might be OK.",
+      "zh": "好，它可能 OK。",
+      "start": 815.99,
+      "end": 817.21
+    },
+    {
+      "speaker": "",
+      "en": "It's safe for a six.",
+      "zh": "它对 six 安全。",
+      "start": 817.31,
+      "end": 818.85
+    },
+    {
+      "speaker": "",
+      "en": "But if you want anything above six, then it's not good enough.",
+      "zh": "但如果你想要 six 以上，它不够好。",
+      "start": 819.37,
+      "end": 823.42
+    },
+    {
+      "speaker": "",
+      "en": "OK, so what else?",
+      "zh": "好，其他什么？",
+      "start": 827.42,
+      "end": 829.41
+    },
+    {
+      "speaker": "",
+      "en": "What else?",
+      "zh": "其他什么？",
+      "start": 829.47,
+      "end": 830.73
+    },
+    {
+      "speaker": "",
+      "en": "If you look there are actually there are 10 things on this blog.",
+      "zh": "如果你看其实这个博客有 10 事。",
+      "start": 830.75,
+      "end": 835.48
+    },
+    {
+      "speaker": "",
+      "en": "I'm not sure am I going to talk about all of them today, or shall I just ask you to go and read them?",
+      "zh": "我不确定我今天谈所有它们，还是我只让你去读它们？",
+      "start": 835.54,
+      "end": 840.67
+    },
+    {
+      "speaker": "",
+      "en": "Um yeah, okay.",
+      "zh": "嗯对，好。",
+      "start": 842.27,
+      "end": 845.62
+    },
+    {
+      "speaker": "",
+      "en": "So the original said for a start and that's really informal and a bad linking word uh, the original said Okay and yeah, so I'll go through each of them.",
+      "zh": "原版说 for a start，那真的 informal 和 bad linking word，原版说 Okay 和 yeah，所以我过每个它们。",
+      "start": 845.66,
+      "end": 863.32
+    },
+    {
+      "speaker": "",
+      "en": "So, problem two is that there's an unclear use of fact versus opinion.",
+      "zh": "问题二 fact versus opinion 使用 unclear。",
+      "start": 863.46,
+      "end": 874.53
+    },
+    {
+      "speaker": "",
+      "en": "So the original said for a start, charitable organisations should extend their activities to any nation and people in need.",
+      "zh": "原版说 for a start, charitable organisations should extend their activities to any nation and people in need。",
+      "start": 875.07,
+      "end": 885.06
+    },
+    {
+      "speaker": "",
+      "en": "Well, That's not a topic sentence.",
+      "zh": "那不是 topic sentence。",
+      "start": 885.14,
+      "end": 887.7
+    },
+    {
+      "speaker": "",
+      "en": "That's an opinion.",
+      "zh": "那是观点。",
+      "start": 887.74,
+      "end": 888.86
+    },
+    {
+      "speaker": "",
+      "en": "Try to start your topic sentences with there are many reasons why charitable organisations should extend.",
+      "zh": "试着以 there are many reasons why charitable organisations should extend 开始 topic sentences。",
+      "start": 888.92,
+      "end": 899.19
+    },
+    {
+      "speaker": "",
+      "en": "Say there are many reasons.",
+      "zh": "说 there are many reasons。",
+      "start": 899.61,
+      "end": 901.16
+    },
+    {
+      "speaker": "",
+      "en": "Don't put it as your opinion.",
+      "zh": "不要把它放你的观点。",
+      "start": 901.3,
+      "end": 903.14
+    },
+    {
+      "speaker": "",
+      "en": "Remember, you're giving the balanced argument here.",
+      "zh": "记住，你在这里给 balanced argument。",
+      "start": 903.76,
+      "end": 906.54
+    },
+    {
+      "speaker": "",
+      "en": "There are many reasons why they should help other nations.",
+      "zh": "有很多原因他们应帮助其他国家。",
+      "start": 906.57,
+      "end": 910.31
+    },
+    {
+      "speaker": "",
+      "en": "First of all, and not for a start, Firstly, or first of all, it could help build better relations.",
+      "zh": "First of all，不 for a start，Firstly，或 first of all，它 could help build better relations。",
+      "start": 910.99,
+      "end": 919.63
+    },
+    {
+      "speaker": "",
+      "en": "It could.",
+      "zh": "It could。",
+      "start": 919.75,
+      "end": 920.29
+    },
+    {
+      "speaker": "",
+      "en": "It's a modal verb.",
+      "zh": "它是 modal verb。",
+      "start": 920.33,
+      "end": 921.98
+    },
+    {
+      "speaker": "",
+      "en": "It's possible.",
+      "zh": "它可能。",
+      "start": 922.15,
+      "end": 923.14
+    },
+    {
+      "speaker": "",
+      "en": "Not it will.",
+      "zh": "不 it will。",
+      "start": 923.7,
+      "end": 924.52
+    },
+    {
+      "speaker": "",
+      "en": "Problem three, too many generalisations.",
+      "zh": "问题三，太多 generalisations。",
+      "start": 924.58,
+      "end": 932.53
+    },
+    {
+      "speaker": "",
+      "en": "So the original said it will help build harmonious relations, thereby removing obstacles in the way of world peace.",
+      "zh": "原版说 it will help build harmonious relations, thereby removing obstacles in the way of world peace。",
+      "start": 933.05,
+      "end": 942.12
+    },
+    {
+      "speaker": "",
+      "en": "So just by giving to charity, you will remove obstacles to world peace.",
+      "zh": "只给 charity，你将移除世界和平障碍。",
+      "start": 943.24,
+      "end": 948.45
+    },
+    {
+      "speaker": "",
+      "en": "I find that very general and unsupported.",
+      "zh": "我发现那很 general、unsupported。",
+      "start": 948.67,
+      "end": 954.58
+    },
+    {
+      "speaker": "",
+      "en": "So try to focus on specific outcomes, maybe outcomes.",
+      "zh": "试专注 specific outcomes，也许 outcomes。",
+      "start": 954.62,
+      "end": 959.99
+    },
+    {
+      "speaker": "",
+      "en": "The aid will go to where it is most needed.",
+      "zh": "Aid 将去最需要地方。",
+      "start": 960.66,
+      "end": 963.92
+    },
+    {
+      "speaker": "",
+      "en": "Those in urgent need can be better targeted.",
+      "zh": "urgent need 人们可更好 targeted。",
+      "start": 963.94,
+      "end": 968.81
+    },
+    {
+      "speaker": "",
+      "en": "More people could be helped.",
+      "zh": "更多人 could 被帮助。",
+      "start": 969.25,
+      "end": 970.97
+    },
+    {
+      "speaker": "",
+      "en": "These are more specific and less generalised, less idealistic.",
+      "zh": "这些更 specific、less generalised、less idealistic。",
+      "start": 971.53,
+      "end": 977.26
+    },
+    {
+      "speaker": "",
+      "en": "Problem four is that there's no evidence for claims.",
+      "zh": "问题四 claims 没证据。",
+      "start": 978.93,
+      "end": 983.17
+    },
+    {
+      "speaker": "",
+      "en": "So this original said Domestic charities eradicate poverty, which will in turn drop the crime rate in the neighbourhood.",
+      "zh": "原版说 Domestic charities eradicate poverty, which will in turn drop the crime rate in the neighbourhood。",
+      "start": 983.5,
+      "end": 993.57
+    },
+    {
+      "speaker": "",
+      "en": "Well, that's not true.",
+      "zh": "那不真。",
+      "start": 994.43,
+      "end": 995.51
+    },
+    {
+      "speaker": "",
+      "en": "Domestic charities don't eradicate poverty and this doesn't stop crime rates.",
+      "zh": "Domestic charities 不 eradicate poverty，这不停止 crime rates。",
+      "start": 995.53,
+      "end": 1000.96
+    },
+    {
+      "speaker": "",
+      "en": "So better to say something like evidence has shown that investing in deprived communities is can, not will can modal verb significantly improve their quality of life.",
+      "zh": "更好说 something 像 evidence has shown that investing in deprived communities is can，不 will can modal verb significantly improve their quality of life。",
+      "start": 1001.6,
+      "end": 1016.85
+    },
+    {
+      "speaker": "",
+      "en": "It won't solve everything, but it can improve their quality of life, which might have an impact on crime rates might.",
+      "zh": "它不会解决一切，但它 can improve their quality of life，可能 impact crime rates might。",
+      "start": 1016.91,
+      "end": 1026.54
+    },
+    {
+      "speaker": "",
+      "en": "Modal verb.",
+      "zh": "Modal verb。",
+      "start": 1026.74,
+      "end": 1027.52
+    },
+    {
+      "speaker": "",
+      "en": "You can't eradicate or drop the crime rate by giving money to charity.",
+      "zh": "你不能通过给钱 charity eradicate 或 drop crime rate。",
+      "start": 1027.8,
+      "end": 1033.77
+    },
+    {
+      "speaker": "",
+      "en": "It it's too, you need evidence for your claims.",
+      "zh": "你需要 claims 证据。",
+      "start": 1033.79,
+      "end": 1038.38
+    },
+    {
+      "speaker": "",
+      "en": "Problem five in this example was the linking was very mechanical, just using moreover, what is more, furthermore, besides.",
+      "zh": "问题五在这个例子 linking 很 mechanical，只用 moreover、what is more、furthermore、besides。",
+      "start": 1040.36,
+      "end": 1048.86
+    },
+    {
+      "speaker": "",
+      "en": "And so we know it's much better to use internal links to add variety, and there's a link you can look at there.",
+      "zh": "我们知道用 internal links 增加 variety 更好，有链接你能看那里。",
+      "start": 1050.44,
+      "end": 1058.39
+    },
+    {
+      "speaker": "",
+      "en": "Problem six with The example I'm examining is that they use a lot of idioms.",
+      "zh": "问题六我 examine 例子他们用很多 idioms。",
+      "start": 1059.99,
+      "end": 1064.72
+    },
+    {
+      "speaker": "",
+      "en": "Like you know, politicians.",
+      "zh": "像你知道，politicians。",
+      "start": 1064.8,
+      "end": 1067.08
+    },
+    {
+      "speaker": "",
+      "en": "What did it say?",
+      "zh": "它说什么？",
+      "start": 1068.04,
+      "end": 1068.78
+    },
+    {
+      "speaker": "",
+      "en": "Line your pocket, spread your wings.",
+      "zh": "Line your pocket、spread your wings。",
+      "start": 1071.53,
+      "end": 1074.25
+    },
+    {
+      "speaker": "",
+      "en": "Again, try to avoid those idioms, so that the funds do not get wasted or find their way into the pockets of corrupt politicians, possibly.",
+      "zh": "再次，试避免那些 idioms，让 funds 不浪费或 find their way into pockets of corrupt politicians，可能。",
+      "start": 1075.19,
+      "end": 1086.9
+    },
+    {
+      "speaker": "",
+      "en": "Actually I'm not going to go through all of these now, but if you go and have a look at that model answer, then you'll see examples of peel paragraphs.",
+      "zh": "其实我现在不过所有这些，但如果你去看那个 model answer，你会看到 PEEL 段落例子。",
+      "start": 1089.3,
+      "end": 1102.43
+    },
+    {
+      "speaker": "",
+      "en": "And this is really important, a really important thing to practice.",
+      "zh": "这真的重要的、真的重要的事练习。",
+      "start": 1102.79,
+      "end": 1106.41
+    },
+    {
+      "speaker": "",
+      "en": "So, for example.",
+      "zh": "例如。",
+      "start": 1107.39,
+      "end": 1108.41
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look at paragraph three, it says.",
+      "zh": "让我们看第三段，它说。",
+      "start": 1108.47,
+      "end": 1114.78
+    },
+    {
+      "speaker": "",
+      "en": "On the other hand, there is a strong argument in favour of sending funds to other countries.",
+      "zh": "On the other hand, there is a strong argument in favour of sending funds to other countries。",
+      "start": 1115.23,
+      "end": 1120.86
+    },
+    {
+      "speaker": "",
+      "en": "So that's the topic sentence.",
+      "zh": "那是 topic sentence。",
+      "start": 1120.92,
+      "end": 1122.66
+    },
+    {
+      "speaker": "",
+      "en": "There will always be countries whose needs are far greater than our own.",
+      "zh": "总会有需求远大于我们自己的国家。",
+      "start": 1123.87,
+      "end": 1129.1
+    },
+    {
+      "speaker": "",
+      "en": "That's the point, that these countries need it more than we do.",
+      "zh": "那是要点，这些国家比我们更需要它。",
+      "start": 1129.2,
+      "end": 1132.52
+    },
+    {
+      "speaker": "",
+      "en": "Then the E for example.",
+      "zh": "然后 E for example。",
+      "start": 1133.3,
+      "end": 1135.05
+    },
+    {
+      "speaker": "",
+      "en": "For instance, countries who are at war or those suffering from natural calamities such as earthquakes or tsunamis.",
+      "zh": "For instance, countries who are at war or those suffering from natural calamities such as earthquakes or tsunamis。",
+      "start": 1135.65,
+      "end": 1143.65
+    },
+    {
+      "speaker": "",
+      "en": "That's the extension.",
+      "zh": "那是 extension。",
+      "start": 1143.85,
+      "end": 1146.07
+    },
+    {
+      "speaker": "",
+      "en": "And the so what?",
+      "zh": "So what？",
+      "start": 1147.21,
+      "end": 1148.2
+    },
+    {
+      "speaker": "",
+      "en": "Sentence.",
+      "zh": "Sentence。",
+      "start": 1148.36,
+      "end": 1148.92
+    },
+    {
+      "speaker": "",
+      "en": "The link back to the question provided that all aid is carefully managed to ensure it reaches the people who need it.",
+      "zh": "联系回问题 provided that all aid is carefully managed to ensure it reaches the people who need it。",
+      "start": 1149.02,
+      "end": 1157.89
+    },
+    {
+      "speaker": "",
+      "en": "The long term benefits of supporting poorer countries will be felt across the world.",
+      "zh": "支持 poorer 国家 long term benefits 将在世界感受到。",
+      "start": 1158.25,
+      "end": 1166.36
+    },
+    {
+      "speaker": "",
+      "en": "So it, there's a so what?",
+      "zh": "它有 so what？",
+      "start": 1167.7,
+      "end": 1170.76
+    },
+    {
+      "speaker": "",
+      "en": "Sentence which links it back to why we should actually share the money out more fairly.",
+      "zh": "Sentence 联系回为什么我们应更公平分享钱。",
+      "start": 1170.82,
+      "end": 1178.75
+    },
+    {
+      "speaker": "",
+      "en": "So.",
+      "zh": "所以。",
+      "start": 1181.01,
+      "end": 1181.35
+    },
+    {
+      "speaker": "",
+      "en": "Go and have a look at that.",
+      "zh": "去看那个。",
+      "start": 1181.75,
+      "end": 1182.95
+    },
+    {
+      "speaker": "",
+      "en": "There is a summary.",
+      "zh": "有 summary。",
+      "start": 1182.97,
+      "end": 1183.98
+    },
+    {
+      "speaker": "",
+      "en": "Actually, there are 12 points about why this is a band nine model essay.",
+      "zh": "其实，有 12 点关于为什么这是 Band 9 model essay。",
+      "start": 1184.06,
+      "end": 1189.82
+    },
+    {
+      "speaker": "",
+      "en": "But if you've got anything that you think no, it's not, then please please, do just comment on that post.",
+      "zh": "但如果你有任何你觉得不，它不是，请 comment 那个帖。",
+      "start": 1190.24,
+      "end": 1198.29
+    },
+    {
+      "speaker": "",
+      "en": "I really try to answer.",
+      "zh": "我真的试回答。",
+      "start": 1198.51,
+      "end": 1200.06
+    },
+    {
+      "speaker": "",
+      "en": "Well, I do answer everybody's.",
+      "zh": "我回答每个人的。",
+      "start": 1200.14,
+      "end": 1201.84
+    },
+    {
+      "speaker": "",
+      "en": "It's just recently I noticed that my website, because of the data protection thing, it actually wasn't showing my responses, which is crazy.",
+      "zh": "只是最近我注意到我网站，因为 data protection 事，它其实没显示我的回复，crazy。",
+      "start": 1202.58,
+      "end": 1213.17
+    },
+    {
+      "speaker": "",
+      "en": "I think for the last five years I've been answering people and I didn't realize that they can't actually see my answers.",
+      "zh": "我觉得过去五年我回答人们，我没意识他们不能看到我的答案。",
+      "start": 1213.19,
+      "end": 1221.68
+    },
+    {
+      "speaker": "",
+      "en": "So I'm trying to fix that now.",
+      "zh": "我现在试 fix 那个。",
+      "start": 1222.12,
+      "end": 1223.82
+    },
+    {
+      "speaker": "",
+      "en": "So if you leave a comment, I promise I will reply.",
+      "zh": "如果你留 comment，我保证我回复。",
+      "start": 1223.84,
+      "end": 1228.47
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "谢谢收听。",
+      "start": 1230.22,
+      "end": 1231.0
+    },
+    {
+      "speaker": "",
+      "en": "I hope your writing task two goes well today.",
+      "zh": "我希望你 Writing Task 2 今天顺利。",
+      "start": 1231.04,
+      "end": 1233.64
+    },
+    {
+      "speaker": "",
+      "en": "Tomorrow we'll be looking at speaking.",
+      "zh": "明天我们看 speaking。",
+      "start": 1233.7,
+      "end": 1236.05
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "暂时拜拜。",
+      "start": 1237.67,
+      "end": 1238.21
+    },
+    {
+      "speaker": "",
+      "en": "Thank you.",
+      "zh": "谢谢。",
+      "start": 1249.85,
+      "end": 1250.35
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 1250.37,
+      "end": 1251.35
+    }
+  ]
+}

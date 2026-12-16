@@ -1,0 +1,2022 @@
+{
+  "id": "iwf-1850f4a66204",
+  "pid": "1850f4a662047202363f4aad8f4fe6ea",
+  "title": "IELTS Listening: A Science Experiment",
+  "date": "2024-10-16",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/d3dbf0/podcast/play/93083138/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-15%2F4310edff-2b40-84eb-29c7-9105928fe3b4.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/ff339e09-f8ae-4a2a-85cf-1ce61b46f760.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1581,
+  "vocab": [
+    {
+      "term": "distractor",
+      "definition": "a wrong option designed to mislead",
+      "zh": "干扰项"
+    },
+    {
+      "term": "lack of interest / no real engagement",
+      "definition": "not being interested or involved",
+      "zh": "缺乏兴趣 / 没有真正参与"
+    },
+    {
+      "term": "difficult to obtain",
+      "definition": "formal version of 'not easy to get'",
+      "zh": "难以获得"
+    },
+    {
+      "term": "confidentiality",
+      "definition": "keeping private information secret",
+      "zh": "保密性"
+    },
+    {
+      "term": "straightforward",
+      "definition": "simple and easy, opposite of complicated",
+      "zh": "直接简单的"
+    },
+    {
+      "term": "apply to humans",
+      "definition": "to be true or relevant for people",
+      "zh": "适用于人类"
+    },
+    {
+      "term": "a red herring",
+      "definition": "something misleading that distracts from the answer",
+      "zh": "红鲱鱼；误导性线索"
+    },
+    {
+      "term": "work out the average",
+      "definition": "informal version of calculate the average",
+      "zh": "算出平均值"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hi there, this is Fiona from IELTS with Fiona and the Members Academy.",
+      "zh": "大家好，我是 IELTS with Fiona 和 Members Academy 的 Fiona。",
+      "start": 0.0,
+      "end": 4.98
+    },
+    {
+      "speaker": "",
+      "en": "Now I had a request this week from somebody in my Bronze Academy, which is my website blog, and they asked for more practice with multiple choice questions in the listening test.",
+      "zh": "本周我收到 Bronze Academy 一位成员的请求，那是我的网站博客，他们要求更多练习听力考试的多项选择题。",
+      "start": 5.46,
+      "end": 21.8
+    },
+    {
+      "speaker": "",
+      "en": "So one benefit of multiple choice in the listening test is that there are only three options, which makes it a little easier.",
+      "zh": "听力考试多项选择的一个好处是只有三个选项，这使它稍微容易一点。",
+      "start": 22.15,
+      "end": 31.19
+    },
+    {
+      "speaker": "",
+      "en": "And of course you've got all of those strategies like underlining the key words and dismissing distractors and all of that test day strategy involved.",
+      "zh": "当然，你有所有那些策略，比如划关键词、排除干扰项，以及所有考试日策略。",
+      "start": 31.23,
+      "end": 46.17
+    },
+    {
+      "speaker": "",
+      "en": "But that's no use to you if you don't really understand what they're saying.",
+      "zh": "但如果你真的不理解他们在说什么，那对你没用。",
+      "start": 46.74,
+      "end": 54.01
+    },
+    {
+      "speaker": "",
+      "en": "So the focus of this lesson is: I'm going to look at five different strategies that the test writers use when they're writing these multiple-choice questions.",
+      "zh": "这节课的重点是我看考试出题者在写这些多项选择题时使用的五种不同策略。",
+      "start": 54.03,
+      "end": 70.97
+    },
+    {
+      "speaker": "",
+      "en": "The first one.",
+      "zh": "第一个。",
+      "start": 71.75,
+      "end": 72.58
+    },
+    {
+      "speaker": "",
+      "en": "You'll know, it'll probably be the most common tip that people give you, which is about synonyms.",
+      "zh": "你会知道，它大概是人们给你最常见的贴士，关于同义词。",
+      "start": 72.64,
+      "end": 81.08
+    },
+    {
+      "speaker": "",
+      "en": "And then the rest, I think, Nobody tells you.",
+      "zh": "其余的，我觉得没人告诉你。",
+      "start": 81.62,
+      "end": 85.41
+    },
+    {
+      "speaker": "",
+      "en": "And I'm going to show you how it applies to one specific listening called 'A science experiment for Year 12 students'.",
+      "zh": "我向你展示它如何适用于一个具体的听力，叫为 12 年级学生准备的科学实验。",
+      "start": 85.47,
+      "end": 98.49
+    },
+    {
+      "speaker": "",
+      "en": "So, it's two trainee teachers talking about setting up this science experiment.",
+      "zh": "这是两位实习教师谈论设置这个科学实验。",
+      "start": 99.63,
+      "end": 106.3
+    },
+    {
+      "speaker": "",
+      "en": "And the first set of questions is multiple choice.",
+      "zh": "第一组题是多项选择。",
+      "start": 106.43,
+      "end": 111.94
+    },
+    {
+      "speaker": "",
+      "en": "Question 21 says: how does Claire — that's the female teacher — feel about the students in her Year 12 science class?",
+      "zh": "第 21 题说 Claire——女教师——对她 12 年级科学班的学生感觉如何？",
+      "start": 113.36,
+      "end": 124.94
+    },
+    {
+      "speaker": "",
+      "en": "They're all negative feelings for A, B and C. A, she's worried that they're not making progress.",
+      "zh": "A、B、C 都是消极感受，学生 A，她担心他们没有进步。",
+      "start": 126.2,
+      "end": 134.78
+    },
+    {
+      "speaker": "",
+      "en": "B She's challenged by their poor behaviour in class.",
+      "zh": "B，她因他们在课堂上的不良行为感到挑战。",
+      "start": 135.46,
+      "end": 140.47
+    },
+    {
+      "speaker": "",
+      "en": "C She's frustrated at their lack of interest in the subject.",
+      "zh": "C，她因他们对学科缺乏兴趣感到沮丧。",
+      "start": 141.32,
+      "end": 148.42
+    },
+    {
+      "speaker": "",
+      "en": "So you might think that the answers are in the synonyms.",
+      "zh": "你可能认为答案在同义词中。",
+      "start": 148.42,
+      "end": 152.8
+    },
+    {
+      "speaker": "",
+      "en": "How does she feel?",
+      "zh": "她感觉如何？",
+      "start": 153.08,
+      "end": 154.02
+    },
+    {
+      "speaker": "",
+      "en": "Is she worried?",
+      "zh": "她担心吗？",
+      "start": 154.08,
+      "end": 154.96
+    },
+    {
+      "speaker": "",
+      "en": "Is she challenged?",
+      "zh": "她感到挑战吗？",
+      "start": 155.02,
+      "end": 155.86
+    },
+    {
+      "speaker": "",
+      "en": "Is she frustrated?",
+      "zh": "她沮丧吗？",
+      "start": 155.94,
+      "end": 157.04
+    },
+    {
+      "speaker": "",
+      "en": "But actually they're not.",
+      "zh": "但实际上不是。",
+      "start": 157.71,
+      "end": 159.17
+    },
+    {
+      "speaker": "",
+      "en": "The answers are in the synonyms for each one of those problems.",
+      "zh": "答案在每个问题本身的同义词中。",
+      "start": 159.57,
+      "end": 167.58
+    },
+    {
+      "speaker": "",
+      "en": "So let me just read you what she says.",
+      "zh": "让我读她说的话。",
+      "start": 168.46,
+      "end": 171.72
+    },
+    {
+      "speaker": "",
+      "en": "She's talking to her colleague, Jake.",
+      "zh": "她在和同事 Jake 说话。",
+      "start": 172.7,
+      "end": 175.79
+    },
+    {
+      "speaker": "",
+      "en": "And he says, how are you getting on?",
+      "zh": "他说，你进展如何？",
+      "start": 176.0,
+      "end": 178.65
+    },
+    {
+      "speaker": "",
+      "en": "And she says, it's not brilliant.",
+      "zh": "她说，不太好。",
+      "start": 178.69,
+      "end": 181.17
+    },
+    {
+      "speaker": "",
+      "en": "I'm really struggling.",
+      "zh": "我真的很挣扎。",
+      "start": 181.23,
+      "end": 182.35
+    },
+    {
+      "speaker": "",
+      "en": "So it's already negative, with my Year 12 science class.",
+      "zh": "已经很消极了，我的 12 年级科学班。",
+      "start": 182.55,
+      "end": 186.75
+    },
+    {
+      "speaker": "",
+      "en": "Now, he says, are they hard to control?",
+      "zh": "他说，他们难管吗？",
+      "start": 186.83,
+      "end": 189.88
+    },
+    {
+      "speaker": "",
+      "en": "And she says: well, I don't have discipline problems as such.",
+      "zh": "她说，我没有纪律问题之类的。",
+      "start": 190.04,
+      "end": 195.24
+    },
+    {
+      "speaker": "",
+      "en": "So, yes, you can immediately now cross out the poor behaviour in class.",
+      "zh": "你立刻可以划掉课堂上的不良行为。",
+      "start": 195.76,
+      "end": 202.55
+    },
+    {
+      "speaker": "",
+      "en": "So it doesn't matter that she is challenged by their poor behaviour.",
+      "zh": "她是否因他们的不良行为感到挑战无关紧要。",
+      "start": 203.22,
+      "end": 208.13
+    },
+    {
+      "speaker": "",
+      "en": "This distractor was a negative.",
+      "zh": "这个干扰项是消极的。",
+      "start": 208.17,
+      "end": 212.8
+    },
+    {
+      "speaker": "",
+      "en": "Discipline problems is a synonym for poor behaviour.",
+      "zh": "纪律问题是不良行为的同义词。",
+      "start": 214.02,
+      "end": 218.06
+    },
+    {
+      "speaker": "",
+      "en": "And she immediately says, no, I don't have discipline problems.",
+      "zh": "她立刻说，不，我没有纪律问题。",
+      "start": 218.12,
+      "end": 222.97
+    },
+    {
+      "speaker": "",
+      "en": "And she says: it's just that they don't seem to think that science has anything to do with their lives.",
+      "zh": "她说只是他们似乎认为科学和他们的生活无关。",
+      "start": 225.21,
+      "end": 232.02
+    },
+    {
+      "speaker": "",
+      "en": "It's depressing.",
+      "zh": "这令人沮丧。",
+      "start": 232.56,
+      "end": 233.6
+    },
+    {
+      "speaker": "",
+      "en": "So, she's kind of suggested a problem there.",
+      "zh": "她暗示了那里一个问题。",
+      "start": 234.16,
+      "end": 237.11
+    },
+    {
+      "speaker": "",
+      "en": "They listen to what I say and I gave them a test last week.",
+      "zh": "他们听我说话，我上周给他们一个测试。",
+      "start": 237.15,
+      "end": 244.62
+    },
+    {
+      "speaker": "",
+      "en": "And the results weren't too bad.",
+      "zh": "结果不太差。",
+      "start": 244.64,
+      "end": 247.17
+    },
+    {
+      "speaker": "",
+      "en": "But there's no real engagement.",
+      "zh": "但没有真正的参与。",
+      "start": 248.11,
+      "end": 251.57
+    },
+    {
+      "speaker": "",
+      "en": "So, the first thing she said was she gave them a test.",
+      "zh": "她说的第一件事是她给他们一个测试。",
+      "start": 252.48,
+      "end": 256.19
+    },
+    {
+      "speaker": "",
+      "en": "The results weren't too bad.",
+      "zh": "结果不太差。",
+      "start": 256.21,
+      "end": 258.85
+    },
+    {
+      "speaker": "",
+      "en": "So, you can immediately now cross out worried that they are not making progress.",
+      "zh": "你立刻可以划掉担心他们没有进步。",
+      "start": 259.29,
+      "end": 265.4
+    },
+    {
+      "speaker": "",
+      "en": "She's not because the results were okay.",
+      "zh": "她不担心，因为结果还可以。",
+      "start": 265.44,
+      "end": 268.98
+    },
+    {
+      "speaker": "",
+      "en": "So, you can see you've got synonyms and antonyms, the opposite.",
+      "zh": "你可以看到你有同义词和反义词，相反的。",
+      "start": 269.7,
+      "end": 275.1
+    },
+    {
+      "speaker": "",
+      "en": "So, 'they weren't too bad' is the opposite of 'they're not making progress', if you see what I mean.",
+      "zh": "结果不太差是没有进步的相反，如果你明白我的意思。",
+      "start": 275.78,
+      "end": 282.99
+    },
+    {
+      "speaker": "",
+      "en": "But there's no real engagement.",
+      "zh": "但没有真正的参与。",
+      "start": 283.05,
+      "end": 287.04
+    },
+    {
+      "speaker": "",
+      "en": "So, this gives you the answer, their lack of interest.",
+      "zh": "这给你答案，他们缺乏兴趣。",
+      "start": 287.22,
+      "end": 291.47
+    },
+    {
+      "speaker": "",
+      "en": "So, it's a synonym, but it's almost using the opposite.",
+      "zh": "这是同义词，但几乎使用相反的。",
+      "start": 291.63,
+      "end": 297.43
+    },
+    {
+      "speaker": "",
+      "en": "So engagement would be interest.",
+      "zh": "参与就是兴趣。",
+      "start": 297.51,
+      "end": 300.0
+    },
+    {
+      "speaker": "",
+      "en": "But she's saying there's a lack of interest.",
+      "zh": "但她说缺乏兴趣。",
+      "start": 300.21,
+      "end": 303.54
+    },
+    {
+      "speaker": "",
+      "en": "There's no real engagement.",
+      "zh": "没有真正的参与。",
+      "start": 303.56,
+      "end": 305.72
+    },
+    {
+      "speaker": "",
+      "en": "And that is the answer.",
+      "zh": "这就是答案。",
+      "start": 306.56,
+      "end": 307.78
+    },
+    {
+      "speaker": "",
+      "en": "So you would need to know the synonym for engagement, which is interest, feeling engaged.",
+      "zh": "你需要知道参与的同义词是兴趣，感到参与。",
+      "start": 307.8,
+      "end": 314.15
+    },
+    {
+      "speaker": "",
+      "en": "But you could simply just eliminate.",
+      "zh": "但你可以简单排除。",
+      "start": 315.17,
+      "end": 318.85
+    },
+    {
+      "speaker": "",
+      "en": "So cross out A and B.",
+      "zh": "划掉 A 和 B。",
+      "start": 319.09,
+      "end": 322.51
+    },
+    {
+      "speaker": "",
+      "en": "And that's what we're going to do with each of these questions.",
+      "zh": "这就是我们对每个问题要做的。",
+      "start": 323.59,
+      "end": 327.58
+    },
+    {
+      "speaker": "",
+      "en": "We're going to look for what's the synonym and what's the opposite or the antonym.",
+      "zh": "我们找什么是同义词，什么是相反或反义词。",
+      "start": 327.88,
+      "end": 332.26
+    },
+    {
+      "speaker": "",
+      "en": "So, question 22.",
+      "zh": "第 22 题。",
+      "start": 334.09,
+      "end": 335.05
+    },
+    {
+      "speaker": "",
+      "en": "How does Jake react to Claire's suggestion about an experiment based on children's diet?",
+      "zh": "Jake 对 Claire 关于基于儿童饮食的实验建议反应如何？",
+      "start": 335.41,
+      "end": 346.78
+    },
+    {
+      "speaker": "",
+      "en": "Again, there are three kind of negative feelings.",
+      "zh": "同样，有三种消极感受。",
+      "start": 348.21,
+      "end": 352.0
+    },
+    {
+      "speaker": "",
+      "en": "So they're all negative.",
+      "zh": "它们都是消极的。",
+      "start": 352.3,
+      "end": 353.42
+    },
+    {
+      "speaker": "",
+      "en": "A, he's concerned that the results might not be meaningful.",
+      "zh": "他担心结果可能没有意义。",
+      "start": 353.54,
+      "end": 358.59
+    },
+    {
+      "speaker": "",
+      "en": "So he's worried that the results, yeah, would not be meaningful.",
+      "zh": "他担心结果没有意义。",
+      "start": 358.69,
+      "end": 363.48
+    },
+    {
+      "speaker": "",
+      "en": "B, he feels some of the data might be difficult to obtain.",
+      "zh": "B，他觉得一些数据可能难以获得。",
+      "start": 364.26,
+      "end": 369.55
+    },
+    {
+      "speaker": "",
+      "en": "And C, he suspects the conclusions might be upsetting.",
+      "zh": "C，他怀疑结论可能令人不安。",
+      "start": 369.61,
+      "end": 376.73
+    },
+    {
+      "speaker": "",
+      "en": "So, this is what he says.",
+      "zh": "这是他说的话。",
+      "start": 378.29,
+      "end": 381.12
+    },
+    {
+      "speaker": "",
+      "en": "He says, so let's think.",
+      "zh": "他说，让我们想想。",
+      "start": 381.16,
+      "end": 386.11
+    },
+    {
+      "speaker": "",
+      "en": "Your methodology would involve the children recording what they eat.",
+      "zh": "你的方法涉及儿童记录他们吃什么。",
+      "start": 386.13,
+      "end": 392.16
+    },
+    {
+      "speaker": "",
+      "en": "But you'd also need to have access to the children's medical records.",
+      "zh": "但你还需要访问儿童的医疗记录。",
+      "start": 393.81,
+      "end": 400.16
+    },
+    {
+      "speaker": "",
+      "en": "And I don't think people would be happy about that.",
+      "zh": "我认为人们不会对此感到高兴。",
+      "start": 400.78,
+      "end": 404.52
+    },
+    {
+      "speaker": "",
+      "en": "Confidentiality would be an issue.",
+      "zh": "保密将是一个问题。",
+      "start": 405.32,
+      "end": 408.65
+    },
+    {
+      "speaker": "",
+      "en": "If you could get the right data, the conclusions might be significant.",
+      "zh": "如果你能得到正确的数据，结论可能有意义。",
+      "start": 409.49,
+      "end": 415.84
+    },
+    {
+      "speaker": "",
+      "en": "But I suspect it's just not going to be easy.",
+      "zh": "但我怀疑这不容易。",
+      "start": 416.44,
+      "end": 422.77
+    },
+    {
+      "speaker": "",
+      "en": "So, you've got that word easy and he said it's not going to be easy getting the right data.",
+      "zh": "你有 easy 这个词，他说得到正确的数据不容易。",
+      "start": 424.18,
+      "end": 431.55
+    },
+    {
+      "speaker": "",
+      "en": "Why not?",
+      "zh": "为什么不？",
+      "start": 431.87,
+      "end": 432.49
+    },
+    {
+      "speaker": "",
+      "en": "Because you don't have access to the children's medical records.",
+      "zh": "因为你无法访问儿童的医疗记录。",
+      "start": 433.23,
+      "end": 437.02
+    },
+    {
+      "speaker": "",
+      "en": "So, that gives us answer B. He feels some of the data might be difficult to obtain.",
+      "zh": "这给我们答案 B。他觉得一些数据可能难以获得。",
+      "start": 437.7,
+      "end": 447.25
+    },
+    {
+      "speaker": "",
+      "en": "Now, difficult is the antonym opposite of easy.",
+      "zh": "difficult 是 easy 的反义词，相反的。",
+      "start": 449.26,
+      "end": 453.59
+    },
+    {
+      "speaker": "",
+      "en": "So, this is what I'm trying to teach you in this lesson: don't always listen for synonyms.",
+      "zh": "这节课我试图教你不要总是听同义词。",
+      "start": 454.28,
+      "end": 460.86
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes you have to listen or recognize the opposite.",
+      "zh": "有时你必须听或识别相反的。",
+      "start": 460.99,
+      "end": 465.45
+    },
+    {
+      "speaker": "",
+      "en": "So we use this in academic writing all the time when we paraphrase things.",
+      "zh": "我们在学术写作中改写时一直使用这个。",
+      "start": 465.59,
+      "end": 471.3
+    },
+    {
+      "speaker": "",
+      "en": "When we say things in a different way, instead of saying it's difficult, we say it's not easy.",
+      "zh": "当我们以不同方式说事情时，不说它困难，我们说它不容易。",
+      "start": 471.94,
+      "end": 477.67
+    },
+    {
+      "speaker": "",
+      "en": "I've got a whole list of, I think, a comprehensive list of those ways of paraphrasing by using the opposite word.",
+      "zh": "我有一整份清单，我觉得是使用相反词改写方式的全面清单。",
+      "start": 477.73,
+      "end": 490.48
+    },
+    {
+      "speaker": "",
+      "en": "Another thing at this point to notice, and this is really important: when you listen to Part 3, it's people speaking, it's conversational English, it's informal.",
+      "zh": "此时要注意的另一件事，这真的很重要，当你听 Part 3 时，是人们说话，是会话英语，是非正式的。",
+      "start": 492.07,
+      "end": 507.5
+    },
+    {
+      "speaker": "",
+      "en": "But of course, the questions are written English.",
+      "zh": "但当然，问题是书面英语。",
+      "start": 508.04,
+      "end": 512.08
+    },
+    {
+      "speaker": "",
+      "en": "They are more formal.",
+      "zh": "它们更正式。",
+      "start": 512.16,
+      "end": 513.76
+    },
+    {
+      "speaker": "",
+      "en": "So you can expect the written questions to have formal versions of what you hear.",
+      "zh": "你可以预期书面问题有你听到的正式版本。",
+      "start": 514.4,
+      "end": 521.71
+    },
+    {
+      "speaker": "",
+      "en": "So this is another really important thing that you need to practice is formal written English versus spoken conversational English.",
+      "zh": "这是另一件真的重要的事情，你需要练习正式书面英语与口头会话英语。",
+      "start": 521.75,
+      "end": 532.29
+    },
+    {
+      "speaker": "",
+      "en": "So, for example, there, the answer was: the data might be difficult to obtain.",
+      "zh": "比如那里，答案是数据可能难以获得。",
+      "start": 533.28,
+      "end": 539.01
+    },
+    {
+      "speaker": "",
+      "en": "Now, obtain is a formal word for get, simply get.",
+      "zh": "obtain 是 get 的正式词，简单 get。",
+      "start": 539.13,
+      "end": 544.3
+    },
+    {
+      "speaker": "",
+      "en": "And I've got a whole list of expressions with get there on my website.",
+      "zh": "我网站上有整份 get 表达清单。",
+      "start": 544.38,
+      "end": 548.75
+    },
+    {
+      "speaker": "",
+      "en": "And You can see the exact synonym.",
+      "zh": "你可以看到确切的同义词。",
+      "start": 548.81,
+      "end": 552.98
+    },
+    {
+      "speaker": "",
+      "en": "'If you could get the right data' — 'if you could obtain some of the data'.",
+      "zh": "如果你能得到正确的数据，如果你能获得一些数据。",
+      "start": 553.0,
+      "end": 558.62
+    },
+    {
+      "speaker": "",
+      "en": "But it may be difficult, it's not going to be easy.",
+      "zh": "但它可能困难，不容易。",
+      "start": 558.74,
+      "end": 562.57
+    },
+    {
+      "speaker": "",
+      "en": "There were some tricks in there.",
+      "zh": "那里有一些技巧。",
+      "start": 562.59,
+      "end": 566.85
+    },
+    {
+      "speaker": "",
+      "en": "For example, C, he suspects the conclusions might be upsetting.",
+      "zh": "比如 C，他怀疑结论可能令人不安。",
+      "start": 568.08,
+      "end": 572.34
+    },
+    {
+      "speaker": "",
+      "en": "Well, no people would not be happy about sharing their medical records, but it doesn't mean that the conclusions might be upsetting.",
+      "zh": "不，人们不会高兴分享医疗记录，但这不意味着结论可能令人不安。",
+      "start": 572.74,
+      "end": 582.91
+    },
+    {
+      "speaker": "",
+      "en": "Question 23.",
+      "zh": "第 23 题。",
+      "start": 585.03,
+      "end": 585.81
+    },
+    {
+      "speaker": "",
+      "en": "What problem do they agree may be involved in an experiment involving animals?",
+      "zh": "他们同意涉及动物的实验可能涉及什么问题？",
+      "start": 588.08,
+      "end": 595.69
+    },
+    {
+      "speaker": "",
+      "en": "So, again, we're looking for a problem.",
+      "zh": "同样，我们在找问题。",
+      "start": 595.89,
+      "end": 598.03
+    },
+    {
+      "speaker": "",
+      "en": "Also notice has to be something that they agree about.",
+      "zh": "还要注意必须是他们同意的事情。",
+      "start": 598.98,
+      "end": 602.88
+    },
+    {
+      "speaker": "",
+      "en": "So there are certain clues where they say right, I see what you mean.",
+      "zh": "有某些线索，他们说对，我明白你的意思。",
+      "start": 603.22,
+      "end": 607.29
+    },
+    {
+      "speaker": "",
+      "en": "Things like that in other listenings.",
+      "zh": "其他听力中之类的话。",
+      "start": 607.55,
+      "end": 609.5
+    },
+    {
+      "speaker": "",
+      "en": "So, what problem do they agree may be involved in an experiment involving animals?",
+      "zh": "他们同意涉及动物的实验可能涉及什么问题？",
+      "start": 610.84,
+      "end": 618.01
+    },
+    {
+      "speaker": "",
+      "en": "And the options...",
+      "zh": "选项……",
+      "start": 619.1,
+      "end": 620.16
+    },
+    {
+      "speaker": "",
+      "en": "A, the results may not apply to humans.",
+      "zh": "A，结果可能不适用于人类。",
+      "start": 621.45,
+      "end": 624.68
+    },
+    {
+      "speaker": "",
+      "en": "So maybe what is true for animals may not be true for humans.",
+      "zh": "也许对动物成立的对人类可能不成立。",
+      "start": 625.0,
+      "end": 628.28
+    },
+    {
+      "speaker": "",
+      "en": "B, it may be complicated to get permission.",
+      "zh": "B，获得许可可能复杂。",
+      "start": 629.37,
+      "end": 632.91
+    },
+    {
+      "speaker": "",
+      "en": "Think of a synonym for complicated and think of the opposite, like we did before with difficult and easy.",
+      "zh": "想想 complicated 的同义词，想想相反的，像我们之前用 difficult 和 easy 做的。",
+      "start": 633.58,
+      "end": 640.19
+    },
+    {
+      "speaker": "",
+      "en": "And C, students may not be happy about animal experiments.",
+      "zh": "C，学生可能对动物实验不高兴。",
+      "start": 641.35,
+      "end": 646.14
+    },
+    {
+      "speaker": "",
+      "en": "That was the first thing that came to my mind, actually.",
+      "zh": "那实际上是我首先想到的。",
+      "start": 646.68,
+      "end": 649.33
+    },
+    {
+      "speaker": "",
+      "en": "How can you do animal experiments with children, anyway?",
+      "zh": "你怎么能和孩子做动物实验？",
+      "start": 649.37,
+      "end": 653.82
+    },
+    {
+      "speaker": "",
+      "en": "Jake says: have you thought about doing an experiment using animals?",
+      "zh": "Jake 说，你考虑过用动物做实验吗？",
+      "start": 655.2,
+      "end": 660.57
+    },
+    {
+      "speaker": "",
+      "en": "Claire says: wouldn't that be upsetting for the children?",
+      "zh": "Claire 说，那对孩子不会令人不安吗？",
+      "start": 661.04,
+      "end": 665.32
+    },
+    {
+      "speaker": "",
+      "en": "Notice upsetting was in the previous question.",
+      "zh": "注意 upsetting 在上一题中。",
+      "start": 665.52,
+      "end": 668.45
+    },
+    {
+      "speaker": "",
+      "en": "So you can see that's just a trick, just a distractor.",
+      "zh": "你可以看到那只是技巧，只是干扰项。",
+      "start": 668.49,
+      "end": 671.41
+    },
+    {
+      "speaker": "",
+      "en": "Wouldn't that be upsetting for the children?",
+      "zh": "那对孩子不会令人不安吗？",
+      "start": 672.43,
+      "end": 674.66
+    },
+    {
+      "speaker": "",
+      "en": "And Jake says, well, the animals don't have to be harmed in any way.",
+      "zh": "Jake 说，动物不必以任何方式受伤害。",
+      "start": 674.76,
+      "end": 679.93
+    },
+    {
+      "speaker": "",
+      "en": "So you can immediately cross out C: students may not be happy about animal experiments.",
+      "zh": "你立刻可以划掉 C。学生可能对动物实验不高兴。",
+      "start": 680.03,
+      "end": 687.26
+    },
+    {
+      "speaker": "",
+      "en": "They've dismissed this one.",
+      "zh": "他们否定了这个。",
+      "start": 687.32,
+      "end": 689.01
+    },
+    {
+      "speaker": "",
+      "en": "They said, well, the animals wouldn't be harmed.",
+      "zh": "他们说，动物不会受伤害。",
+      "start": 689.03,
+      "end": 691.67
+    },
+    {
+      "speaker": "",
+      "en": "And he says it could just be an experiment where they are given a certain diet and the effects are observed.",
+      "zh": "他说它可以只是一个实验，给他们某种饮食，观察效果。",
+      "start": 693.64,
+      "end": 701.88
+    },
+    {
+      "speaker": "",
+      "en": "Claire says: would I have to get permission to use animals?",
+      "zh": "Claire 说，我必须获得使用动物的许可吗？",
+      "start": 703.21,
+      "end": 708.66
+    },
+    {
+      "speaker": "",
+      "en": "Permission is in B.",
+      "zh": "permission 在 B 中。",
+      "start": 708.96,
+      "end": 710.42
+    },
+    {
+      "speaker": "",
+      "en": "B says: it may be complicated to get permission.",
+      "zh": "B 说获得许可可能复杂。",
+      "start": 711.97,
+      "end": 715.15
+    },
+    {
+      "speaker": "",
+      "en": "And he says: yes, you would have to, but it's quite straightforward.",
+      "zh": "他说，是的，你必须，但它相当直接。",
+      "start": 715.39,
+      "end": 722.48
+    },
+    {
+      "speaker": "",
+      "en": "So, straightforward opposite of complicated.",
+      "zh": "straightforward 是 complicated 的相反。",
+      "start": 723.18,
+      "end": 726.41
+    },
+    {
+      "speaker": "",
+      "en": "And so, you can cross out B: it is not complicated to get permission.",
+      "zh": "你可以划掉 B。获得许可不复杂。",
+      "start": 726.45,
+      "end": 732.59
+    },
+    {
+      "speaker": "",
+      "en": "It's straightforward.",
+      "zh": "它直接。",
+      "start": 733.15,
+      "end": 735.08
+    },
+    {
+      "speaker": "",
+      "en": "So that only leaves us with A and we need to confirm this with synonyms.",
+      "zh": "只剩下 A，我们需要用同义词确认。",
+      "start": 735.87,
+      "end": 740.84
+    },
+    {
+      "speaker": "",
+      "en": "She says: if we found out that a diet affects the health of animals, the same thing wouldn't necessarily be true for people, would it?",
+      "zh": "她说，如果我们发现饮食影响动物健康，同样的事对人未必成立，对吗？",
+      "start": 742.9,
+      "end": 754.89
+    },
+    {
+      "speaker": "",
+      "en": "And he agrees, no, that's true.",
+      "zh": "他同意，不，那是真的。",
+      "start": 756.25,
+      "end": 758.67
+    },
+    {
+      "speaker": "",
+      "en": "So, you can see they both agree on this.",
+      "zh": "你可以看到他们都同意这一点。",
+      "start": 758.75,
+      "end": 761.26
+    },
+    {
+      "speaker": "",
+      "en": "And the synonyms, it may not apply to humans.",
+      "zh": "同义词，它可能不适用于人类。",
+      "start": 762.28,
+      "end": 765.89
+    },
+    {
+      "speaker": "",
+      "en": "It may not be true for people.",
+      "zh": "它对人可能不成立。",
+      "start": 766.51,
+      "end": 769.01
+    },
+    {
+      "speaker": "",
+      "en": "That's the synonym.",
+      "zh": "那是同义词。",
+      "start": 769.29,
+      "end": 770.13
+    },
+    {
+      "speaker": "",
+      "en": "So, the answer is A. Question 24.",
+      "zh": "答案是 A。第 24 题。",
+      "start": 770.45,
+      "end": 774.24
+    },
+    {
+      "speaker": "",
+      "en": "What question do they decide the experiment should address?",
+      "zh": "他们决定实验应该解决什么问题？",
+      "start": 775.66,
+      "end": 781.21
+    },
+    {
+      "speaker": "",
+      "en": "So there's a signal here.",
+      "zh": "这里有信号。",
+      "start": 782.91,
+      "end": 784.76
+    },
+    {
+      "speaker": "",
+      "en": "I often talk about signals in part three, where they kind of introduce the question.",
+      "zh": "我常谈 Part 3 中的信号，他们引入问题。",
+      "start": 784.78,
+      "end": 790.53
+    },
+    {
+      "speaker": "",
+      "en": "Jake says: you would need experimental mice, ones that have been specially bred for experiments.",
+      "zh": "Jake 说你需要实验小鼠，专门为实验培育的。",
+      "start": 791.91,
+      "end": 800.02
+    },
+    {
+      "speaker": "",
+      "en": "OK, so what will your experiment be investigating exactly?",
+      "zh": "好吧，你的实验到底要研究什么？",
+      "start": 800.86,
+      "end": 806.09
+    },
+    {
+      "speaker": "",
+      "en": "This is the question for 24.",
+      "zh": "这是第 24 题的问题。",
+      "start": 806.18,
+      "end": 809.71
+    },
+    {
+      "speaker": "",
+      "en": "And the three options.",
+      "zh": "三个选项。",
+      "start": 811.05,
+      "end": 812.15
+    },
+    {
+      "speaker": "",
+      "en": "A, are mice capable of controlling their food intake? B,",
+      "zh": "小鼠能控制食物摄入吗？B？",
+      "start": 812.19,
+      "end": 819.64
+    },
+    {
+      "speaker": "",
+      "en": "Does an increase in sugar lead to health problems?",
+      "zh": "糖增加导致健康问题吗？",
+      "start": 819.68,
+      "end": 824.17
+    },
+    {
+      "speaker": "",
+      "en": "Or C, how much do supplements of different kinds affect health?",
+      "zh": "或者 C，不同种类的补充剂对健康影响多大？",
+      "start": 825.11,
+      "end": 831.35
+    },
+    {
+      "speaker": "",
+      "en": "Supplements may be a key word there.",
+      "zh": "supplements 可能是那里的关键词。",
+      "start": 831.99,
+      "end": 834.42
+    },
+    {
+      "speaker": "",
+      "en": "Just means things that you take in addition to your normal diet.",
+      "zh": "意思只是你在正常饮食之外摄入的东西。",
+      "start": 835.51,
+      "end": 839.66
+    },
+    {
+      "speaker": "",
+      "en": "You might take a vitamin D supplement in the winter, for example.",
+      "zh": "你冬天可能服用维生素 D 补充剂，比如。",
+      "start": 839.7,
+      "end": 844.8
+    },
+    {
+      "speaker": "",
+      "en": "So she says something to do with nutrition.",
+      "zh": "她说与营养有关的事情。",
+      "start": 846.73,
+      "end": 852.89
+    },
+    {
+      "speaker": "",
+      "en": "Maybe we could look at food supplements like iron and extra protein and their impact on health.",
+      "zh": "也许我们可以看铁和额外蛋白质等食物补充剂及其对健康的影响。",
+      "start": 853.95,
+      "end": 862.26
+    },
+    {
+      "speaker": "",
+      "en": "Jake says: hmm, that might be rather broad.",
+      "zh": "Jake 说，嗯，那可能太宽泛。",
+      "start": 863.96,
+      "end": 867.83
+    },
+    {
+      "speaker": "",
+      "en": "So let's cross out C. He's dismissed it.",
+      "zh": "划掉 C。他否定了它。",
+      "start": 869.59,
+      "end": 872.67
+    },
+    {
+      "speaker": "",
+      "en": "Maybe just look at the effects of one supplement, like sugar, on the health of mice.",
+      "zh": "也许只看一种补充剂如糖对小鼠健康的影响。",
+      "start": 874.05,
+      "end": 880.88
+    },
+    {
+      "speaker": "",
+      "en": "So remember in option B, there was a mention of sugar and it says, does it lead to health problems?",
+      "zh": "记住选项 B 中提到糖，它说它导致健康问题吗？",
+      "start": 881.74,
+      "end": 889.07
+    },
+    {
+      "speaker": "",
+      "en": "So you have to be careful here.",
+      "zh": "你在这里要小心。",
+      "start": 889.11,
+      "end": 891.05
+    },
+    {
+      "speaker": "",
+      "en": "Claire says: maybe the focus could be on whether mice can control their own diet.",
+      "zh": "Claire 说，也许焦点可以是小鼠能否控制自己的饮食。",
+      "start": 891.94,
+      "end": 901.74
+    },
+    {
+      "speaker": "",
+      "en": "So that gives us answer A: are mice capable of controlling their food intake?",
+      "zh": "这给我们答案 A。小鼠能控制食物摄入吗？",
+      "start": 902.48,
+      "end": 910.69
+    },
+    {
+      "speaker": "",
+      "en": "So capable, synonym for 'can they'.",
+      "zh": "capable，can they 的同义词。",
+      "start": 911.35,
+      "end": 914.56
+    },
+    {
+      "speaker": "",
+      "en": "Their own diet, their food intake.",
+      "zh": "他们自己的饮食，他们的食物摄入。",
+      "start": 914.6,
+      "end": 918.64
+    },
+    {
+      "speaker": "",
+      "en": "The sugar really is a red herring, a real nasty trick because Jake comes back to it.",
+      "zh": "糖真的是红鲱鱼，真正的讨厌技巧，因为 Jake 回到它。",
+      "start": 919.82,
+      "end": 926.45
+    },
+    {
+      "speaker": "",
+      "en": "He says: oh yes, so what happens when they have access to more sugar that they really don't need?",
+      "zh": "他说，哦是的，当他们获得更多他们真的不需要的糖时会发生什么？",
+      "start": 926.51,
+      "end": 933.55
+    },
+    {
+      "speaker": "",
+      "en": "He mentions sugar, but it's not about an increase in sugar leading to health problems.",
+      "zh": "他提到糖，但它不是关于糖增加导致健康问题。",
+      "start": 933.65,
+      "end": 940.36
+    },
+    {
+      "speaker": "",
+      "en": "It's about their control.",
+      "zh": "它是关于他们的控制。",
+      "start": 941.3,
+      "end": 942.74
+    },
+    {
+      "speaker": "",
+      "en": "Claire confirms this.",
+      "zh": "Claire 确认这一点。",
+      "start": 942.92,
+      "end": 944.36
+    },
+    {
+      "speaker": "",
+      "en": "Do they eat it or do they leave it?",
+      "zh": "他们吃它还是留着它？",
+      "start": 944.78,
+      "end": 947.13
+    },
+    {
+      "speaker": "",
+      "en": "And he agrees.",
+      "zh": "他同意。",
+      "start": 948.86,
+      "end": 949.62
+    },
+    {
+      "speaker": "",
+      "en": "He says, great.",
+      "zh": "他说，很好。",
+      "start": 949.68,
+      "end": 950.6
+    },
+    {
+      "speaker": "",
+      "en": "Then he suggests later on you could do a follow-up experiment.",
+      "zh": "然后他建议稍后你可以做后续实验。",
+      "start": 952.51,
+      "end": 956.67
+    },
+    {
+      "speaker": "",
+      "en": "And this is question 25.",
+      "zh": "这是第 25 题。",
+      "start": 957.35,
+      "end": 959.16
+    },
+    {
+      "speaker": "",
+      "en": "Claire might also consider doing another experiment involving — and you've got three options.",
+      "zh": "Claire 还可能考虑做另一个涉及……的实验，你有三个选项。",
+      "start": 961.82,
+      "end": 968.39
+    },
+    {
+      "speaker": "",
+      "en": "They are all mentioned, but she chooses one.",
+      "zh": "它们都被提到，但她选择一个。",
+      "start": 968.49,
+      "end": 971.81
+    },
+    {
+      "speaker": "",
+      "en": "Other types of food supplement.",
+      "zh": "其他类型的食物补充剂。",
+      "start": 971.85,
+      "end": 976.22
+    },
+    {
+      "speaker": "",
+      "en": "So, Jake comes first.",
+      "zh": "Jake 先来。",
+      "start": 977.47,
+      "end": 992.25
+    },
+    {
+      "speaker": "",
+      "en": "He says...",
+      "zh": "他说……",
+      "start": 992.35,
+      "end": 992.89
+    },
+    {
+      "speaker": "",
+      "en": "You could give some of the mice the chance to be more active and the others just sit around and don't do much.",
+      "zh": "你可以给一些小鼠机会更活跃，其他只是坐着不做 much。",
+      "start": 993.46,
+      "end": 1002.37
+    },
+    {
+      "speaker": "",
+      "en": "So that's the option C, varying amounts of exercise.",
+      "zh": "那是选项 C，不同量的运动。",
+      "start": 1002.91,
+      "end": 1007.62
+    },
+    {
+      "speaker": "",
+      "en": "That's his suggestion.",
+      "zh": "那是他的建议。",
+      "start": 1007.72,
+      "end": 1009.06
+    },
+    {
+      "speaker": "",
+      "en": "And she says: or I could repeat the experiment but change the type of food.",
+      "zh": "她说，或者我可以重复实验但改变食物类型。",
+      "start": 1010.34,
+      "end": 1016.33
+    },
+    {
+      "speaker": "",
+      "en": "That would be option A, other types of food.",
+      "zh": "那是选项 A，其他类型的食物。",
+      "start": 1016.39,
+      "end": 1020.97
+    },
+    {
+      "speaker": "",
+      "en": "Or, she says, I could use mice with a different genetic structure.",
+      "zh": "或者，她说，我可以使用不同遗传结构的小鼠。",
+      "start": 1022.61,
+      "end": 1028.06
+    },
+    {
+      "speaker": "",
+      "en": "And that's option B, different genetic strains of mice.",
+      "zh": "那是选项 B，不同遗传品系的小鼠。",
+      "start": 1028.17,
+      "end": 1032.22
+    },
+    {
+      "speaker": "",
+      "en": "So, all three are mentioned.",
+      "zh": "所有三者都被提到。",
+      "start": 1032.84,
+      "end": 1034.21
+    },
+    {
+      "speaker": "",
+      "en": "He suggests something and then she suggests another two things.",
+      "zh": "他建议某事，然后她建议另外两件事。",
+      "start": 1034.25,
+      "end": 1038.35
+    },
+    {
+      "speaker": "",
+      "en": "She says: but I think your idea would be more interesting.",
+      "zh": "她说，但我认为你的想法更有趣。",
+      "start": 1040.54,
+      "end": 1044.29
+    },
+    {
+      "speaker": "",
+      "en": "So she chooses his idea.",
+      "zh": "她选择他的想法。",
+      "start": 1045.41,
+      "end": 1048.03
+    },
+    {
+      "speaker": "",
+      "en": "You should vary the amounts of exercise.",
+      "zh": "你应该改变运动量。",
+      "start": 1048.25,
+      "end": 1051.34
+    },
+    {
+      "speaker": "",
+      "en": "And she says: yes, I think your idea would be best.",
+      "zh": "她说，是的，我认为你的想法最好。",
+      "start": 1051.42,
+      "end": 1054.8
+    },
+    {
+      "speaker": "",
+      "en": "Now, the point about this one is...",
+      "zh": "这一点是……",
+      "start": 1055.46,
+      "end": 1058.25
+    },
+    {
+      "speaker": "",
+      "en": "You have to retain all three options in your head because you have to think: well, which one was his idea?",
+      "zh": "你必须在脑海中保留所有三个选项，因为你必须想哪个是他的想法。",
+      "start": 1059.33,
+      "end": 1065.78
+    },
+    {
+      "speaker": "",
+      "en": "It is relying on your memory in some ways, or it's really relying on you understanding how he suggested something.",
+      "zh": "它在某种程度上依赖你的记忆，或者真的依赖你理解他如何建议某事。",
+      "start": 1065.8,
+      "end": 1077.7
+    },
+    {
+      "speaker": "",
+      "en": "She suggested something and she decided on his suggestion.",
+      "zh": "她建议某事，她决定他的建议。",
+      "start": 1077.9,
+      "end": 1082.93
+    },
+    {
+      "speaker": "",
+      "en": "But you would have to remember what he suggested.",
+      "zh": "但你必须记住他建议了什么。",
+      "start": 1082.97,
+      "end": 1086.06
+    },
+    {
+      "speaker": "",
+      "en": "The next set of questions is a flow chart.",
+      "zh": "下一组题是流程图。",
+      "start": 1086.18,
+      "end": 1089.02
+    },
+    {
+      "speaker": "",
+      "en": "It's a kind of gap fill with answers because they give you a list of answers.",
+      "zh": "它是一种填空，因为他们给你答案列表。",
+      "start": 1089.16,
+      "end": 1095.69
+    },
+    {
+      "speaker": "",
+      "en": "But again I'm going to focus on how they use synonyms and antonyms and paraphrasing and this idea of formal and informal language.",
+      "zh": "但同样我专注于他们如何使用同义词和反义词以及改写，以及正式和非正式语言这个想法。",
+      "start": 1097.24,
+      "end": 1108.32
+    },
+    {
+      "speaker": "",
+      "en": "There are eight nouns.",
+      "zh": "有八个名词。",
+      "start": 1108.66,
+      "end": 1110.85
+    },
+    {
+      "speaker": "",
+      "en": "Size, escape, age, water, cereal, calculations, changes and colour.",
+      "zh": "size、escape、age、water、cereal、calculations、changes 和 colour。",
+      "start": 1111.71,
+      "end": 1117.6
+    },
+    {
+      "speaker": "",
+      "en": "Now, remember, you don't have to spell those.",
+      "zh": "记住，你不必拼写那些。",
+      "start": 1117.87,
+      "end": 1120.29
+    },
+    {
+      "speaker": "",
+      "en": "You're just writing the letter down.",
+      "zh": "你只是写下字母。",
+      "start": 1120.81,
+      "end": 1122.81
+    },
+    {
+      "speaker": "",
+      "en": "You don't have to write the full word.",
+      "zh": "你不必写完整词。",
+      "start": 1123.54,
+      "end": 1125.22
+    },
+    {
+      "speaker": "",
+      "en": "So, the first gap in the workflow is that you should choose mice which are all the same something.",
+      "zh": "工作流程的第一个空是你应该选择全是相同……的小鼠。",
+      "start": 1126.8,
+      "end": 1135.12
+    },
+    {
+      "speaker": "",
+      "en": "So, remember, this is Jake now giving advice to Claire.",
+      "zh": "记住，这是 Jake 现在给 Claire 建议。",
+      "start": 1136.7,
+      "end": 1141.75
+    },
+    {
+      "speaker": "",
+      "en": "She says: how many mice would I need?",
+      "zh": "她说，我需要多少小鼠？",
+      "start": 1142.2,
+      "end": 1144.88
+    },
+    {
+      "speaker": "",
+      "en": "He says: about 12.",
+      "zh": "他说，大约 12 只。",
+      "start": 1145.42,
+      "end": 1147.41
+    },
+    {
+      "speaker": "",
+      "en": "All young ones, not a mixture of old and young.",
+      "zh": "全是年轻的，不是老少混合。",
+      "start": 1148.25,
+      "end": 1152.63
+    },
+    {
+      "speaker": "",
+      "en": "So, all young ones means they need to be all the same age.",
+      "zh": "全是年轻的意味着它们需要全是相同年龄。",
+      "start": 1153.73,
+      "end": 1159.2
+    },
+    {
+      "speaker": "",
+      "en": "So, the answer there for 26 is age.",
+      "zh": "第 26 题答案是 age。",
+      "start": 1159.48,
+      "end": 1163.45
+    },
+    {
+      "speaker": "",
+      "en": "Choose mice which are all the same age.",
+      "zh": "选择全是相同年龄的小鼠。",
+      "start": 1164.05,
+      "end": 1166.39
+    },
+    {
+      "speaker": "",
+      "en": "27, divide the mice into two groups, each with a different something.",
+      "zh": "27。将小鼠分成两组，每组有不同的……。",
+      "start": 1166.41,
+      "end": 1175.47
+    },
+    {
+      "speaker": "",
+      "en": "So, you've got two groups.",
+      "zh": "你有两组。",
+      "start": 1175.51,
+      "end": 1176.83
+    },
+    {
+      "speaker": "",
+      "en": "What's different about them?",
+      "zh": "它们有什么不同？",
+      "start": 1176.85,
+      "end": 1178.38
+    },
+    {
+      "speaker": "",
+      "en": "She says: OK, I need two groups of equal sizes.",
+      "zh": "她说，好吧，我需要两组大小相等。",
+      "start": 1179.8,
+      "end": 1185.41
+    },
+    {
+      "speaker": "",
+      "en": "How would I tell them apart?",
+      "zh": "我如何区分它们？",
+      "start": 1186.77,
+      "end": 1188.85
+    },
+    {
+      "speaker": "",
+      "en": "I suppose I could put some sort of tag on one group.",
+      "zh": "我想我可以在一组上放某种标签。",
+      "start": 1190.11,
+      "end": 1194.28
+    },
+    {
+      "speaker": "",
+      "en": "Or just mark them in some way.",
+      "zh": "或者以某种方式标记它们。",
+      "start": 1194.92,
+      "end": 1198.2
+    },
+    {
+      "speaker": "",
+      "en": "And he says: yes, you could use food colouring.",
+      "zh": "他说，是的，你可以使用食用色素。",
+      "start": 1198.24,
+      "end": 1202.57
+    },
+    {
+      "speaker": "",
+      "en": "That wouldn't hurt them.",
+      "zh": "那不会伤害它们。",
+      "start": 1202.87,
+      "end": 1205.32
+    },
+    {
+      "speaker": "",
+      "en": "So he's suggesting that she dyes them with food colouring.",
+      "zh": "他建议她用食用色素染它们。",
+      "start": 1205.34,
+      "end": 1210.01
+    },
+    {
+      "speaker": "",
+      "en": "So the answer for 27, each has a different colour.",
+      "zh": "第 27 题答案，每组有不同颜色。",
+      "start": 1210.61,
+      "end": 1215.48
+    },
+    {
+      "speaker": "",
+      "en": "And it's H.",
+      "zh": "它是 H。",
+      "start": 1216.66,
+      "end": 1217.7
+    },
+    {
+      "speaker": "",
+      "en": "Then you put them in a separate cage and you feed group A commercial mouse food.",
+      "zh": "然后你把它们放在单独笼子里，喂 A 组商业小鼠食物。",
+      "start": 1219.18,
+      "end": 1225.51
+    },
+    {
+      "speaker": "",
+      "en": "You feed group B the same, but also sugar contained in something.",
+      "zh": "你喂 B 组同样的，但还有包含在某物中的糖。",
+      "start": 1226.21,
+      "end": 1235.32
+    },
+    {
+      "speaker": "",
+      "en": "So they both get the same food, but one of the groups gets sugar.",
+      "zh": "它们都得到同样的食物，但一组得到糖。",
+      "start": 1236.59,
+      "end": 1241.11
+    },
+    {
+      "speaker": "",
+      "en": "And how do you administer the sugar?",
+      "zh": "你如何给予糖？",
+      "start": 1241.35,
+      "end": 1243.49
+    },
+    {
+      "speaker": "",
+      "en": "Well, she says...",
+      "zh": "她说……",
+      "start": 1244.58,
+      "end": 1245.8
+    },
+    {
+      "speaker": "",
+      "en": "The other group would have the same as the first group, but they'd also have the extra sugar.",
+      "zh": "另一组与第一组相同，但它们还有额外的糖。",
+      "start": 1247.67,
+      "end": 1252.59
+    },
+    {
+      "speaker": "",
+      "en": "Jake says: would you just give them straight sugar?",
+      "zh": "Jake 说，你会直接给它们糖吗？",
+      "start": 1253.26,
+      "end": 1257.04
+    },
+    {
+      "speaker": "",
+      "en": "And Claire replies: it might be better, sorry, to give them something like cereal with it.",
+      "zh": "Claire 回答我可能更好，或者可能更好，对不起，给它们谷物之类的。",
+      "start": 1257.9,
+      "end": 1268.5
+    },
+    {
+      "speaker": "",
+      "en": "So not just sugar: put cereal and sugar together.",
+      "zh": "不只是糖。把谷物和糖放在一起。",
+      "start": 1269.18,
+      "end": 1275.07
+    },
+    {
+      "speaker": "",
+      "en": "So, the answer for 28 is cereal.",
+      "zh": "第 28 题答案是 cereal。",
+      "start": 1275.21,
+      "end": 1278.65
+    },
+    {
+      "speaker": "",
+      "en": "But again, there's a formal, informal element.",
+      "zh": "同样，有正式、非正式元素。",
+      "start": 1279.08,
+      "end": 1282.22
+    },
+    {
+      "speaker": "",
+      "en": "She says: the sugar would have cereal with it.",
+      "zh": "她说糖会与谷物一起。",
+      "start": 1282.42,
+      "end": 1286.49
+    },
+    {
+      "speaker": "",
+      "en": "And in the written version, it says: the sugar contained in cereal.",
+      "zh": "书面版本说糖 contained in cereal。",
+      "start": 1287.31,
+      "end": 1292.72
+    },
+    {
+      "speaker": "",
+      "en": "It's a past participle there, a reduced past participle clause, which they use a lot in the questions.",
+      "zh": "那里是过去分词，简化的过去分词从句，他们在问题中大量使用。",
+      "start": 1293.4,
+      "end": 1301.39
+    },
+    {
+      "speaker": "",
+      "en": "Sugar which is contained in cereal.",
+      "zh": "包含在谷物中的糖。",
+      "start": 1301.49,
+      "end": 1305.0
+    },
+    {
+      "speaker": "",
+      "en": "That's 28.",
+      "zh": "那是 28。",
+      "start": 1305.44,
+      "end": 1306.0
+    },
+    {
+      "speaker": "",
+      "en": "Then you take measurements on an electronic scale and you place them in a weighing chamber to prevent something.",
+      "zh": "然后你在电子秤上测量，把它们放在称重室中以防止……。",
+      "start": 1306.28,
+      "end": 1318.91
+    },
+    {
+      "speaker": "",
+      "en": "So, prevent, quite a formal word, to stop the mice doing something.",
+      "zh": "prevent，相当正式的词，阻止小鼠做某事。",
+      "start": 1320.74,
+      "end": 1325.07
+    },
+    {
+      "speaker": "",
+      "en": "Let's see.",
+      "zh": "让我们看看。",
+      "start": 1325.89,
+      "end": 1326.38
+    },
+    {
+      "speaker": "",
+      "en": "Jake says: so you need something called a weighing chamber to stop the mice from running away.",
+      "zh": "Jake 说，你需要一种叫称重室的东西来阻止小鼠跑掉。",
+      "start": 1328.16,
+      "end": 1336.74
+    },
+    {
+      "speaker": "",
+      "en": "That's it.",
+      "zh": "就是这样。",
+      "start": 1336.8,
+      "end": 1338.12
+    },
+    {
+      "speaker": "",
+      "en": "To stop the mice from running away.",
+      "zh": "阻止小鼠跑掉。",
+      "start": 1338.44,
+      "end": 1341.13
+    },
+    {
+      "speaker": "",
+      "en": "Notice the phrasal verb, run away.",
+      "zh": "注意短语动词 run away。",
+      "start": 1341.67,
+      "end": 1344.3
+    },
+    {
+      "speaker": "",
+      "en": "What's the synonym?",
+      "zh": "同义词是什么？",
+      "start": 1344.36,
+      "end": 1345.76
+    },
+    {
+      "speaker": "",
+      "en": "Escape.",
+      "zh": "escape。",
+      "start": 1347.06,
+      "end": 1347.5
+    },
+    {
+      "speaker": "",
+      "en": "So, the answer for 29 is to prevent escape.",
+      "zh": "第 29 题答案是防止逃跑。",
+      "start": 1348.39,
+      "end": 1352.48
+    },
+    {
+      "speaker": "",
+      "en": "And that's a really nice example of formal and informal.",
+      "zh": "这是正式和非正式的很好例子。",
+      "start": 1352.92,
+      "end": 1356.41
+    },
+    {
+      "speaker": "",
+      "en": "And the next one also follows the same pattern of formal and informal.",
+      "zh": "下一个也遵循正式和非正式的相同模式。",
+      "start": 1357.51,
+      "end": 1364.5
+    },
+    {
+      "speaker": "",
+      "en": "So, 30 says: do all the necessary something.",
+      "zh": "30 说做所有必要的……。",
+      "start": 1365.52,
+      "end": 1372.99
+    },
+    {
+      "speaker": "",
+      "en": "Now, if you look at the list...",
+      "zh": "如果你看列表……",
+      "start": 1373.93,
+      "end": 1375.94
+    },
+    {
+      "speaker": "",
+      "en": "There's only a few words which fit that expression, to do something.",
+      "zh": "只有几个词适合那个表达，做某事。",
+      "start": 1376.68,
+      "end": 1381.85
+    },
+    {
+      "speaker": "",
+      "en": "Do size, do escape, no.",
+      "zh": "do size、do escape，不。",
+      "start": 1382.35,
+      "end": 1384.51
+    },
+    {
+      "speaker": "",
+      "en": "Do age, do water, do cereal, do calculations, do changes or do colour.",
+      "zh": "do age、do water、do cereal、do calculations、do changes 或 do colour。",
+      "start": 1384.65,
+      "end": 1391.45
+    },
+    {
+      "speaker": "",
+      "en": "The only one that fits there is calculations because it's make changes.",
+      "zh": "唯一适合的是 calculations，因为是 make changes。",
+      "start": 1392.25,
+      "end": 1397.3
+    },
+    {
+      "speaker": "",
+      "en": "So, we're listening for something which means calculations.",
+      "zh": "我们在听意味着 calculations 的东西。",
+      "start": 1398.5,
+      "end": 1402.62
+    },
+    {
+      "speaker": "",
+      "en": "And she says: once we've measured the weight of each mouse, we can work out the average for each group.",
+      "zh": "她说一旦我们测量每只小鼠的体重，我们可以算出每组的平均值。",
+      "start": 1403.22,
+      "end": 1412.49
+    },
+    {
+      "speaker": "",
+      "en": "We can work out.",
+      "zh": "我们可以算出。",
+      "start": 1413.89,
+      "end": 1415.16
+    },
+    {
+      "speaker": "",
+      "en": "That's a phrasal verb, informal word for the formal word calculate.",
+      "zh": "那是短语动词，正式词 calculate 的非正式词。",
+      "start": 1415.84,
+      "end": 1421.79
+    },
+    {
+      "speaker": "",
+      "en": "So, the answer is calculate.",
+      "zh": "答案是 calculate。",
+      "start": 1423.13,
+      "end": 1424.69
+    },
+    {
+      "speaker": "",
+      "en": "Do all the necessary calculations as we were able to guess.",
+      "zh": "做所有必要的计算，正如我们能猜到的。",
+      "start": 1425.71,
+      "end": 1430.18
+    },
+    {
+      "speaker": "",
+      "en": "So that's it.",
+      "zh": "就这样。",
+      "start": 1432.67,
+      "end": 1433.79
+    },
+    {
+      "speaker": "",
+      "en": "It's not an easy one, I think.",
+      "zh": "我觉得这不容易。",
+      "start": 1433.91,
+      "end": 1436.13
+    },
+    {
+      "speaker": "",
+      "en": "There's a lot of language there about the methodology and the procedure behind setting up an experiment.",
+      "zh": "那里有很多关于设置实验背后方法论和程序的语言。",
+      "start": 1436.41,
+      "end": 1445.44
+    },
+    {
+      "speaker": "",
+      "en": "If you're doing IELTS because you're going to university, this language is really important and useful for you.",
+      "zh": "如果你做雅思因为你要上大学，这种语言真的很重要有用。",
+      "start": 1445.76,
+      "end": 1452.22
+    },
+    {
+      "speaker": "",
+      "en": "So I've listed it there on my blog with an explanation and a quiz so you can practice and check that you understand the concepts.",
+      "zh": "我在博客上列出它，带解释和测验，所以你可以练习并检查你理解概念。",
+      "start": 1452.26,
+      "end": 1462.94
+    },
+    {
+      "speaker": "",
+      "en": "But just to summarise, what I focused on in this listening lesson was the use of certain language types or areas.",
+      "zh": "但总结一下，我在这节听力课专注的是使用某些语言类型或领域。",
+      "start": 1463.19,
+      "end": 1473.59
+    },
+    {
+      "speaker": "",
+      "en": "So not just synonyms, but also paraphrasing, saying things in a different way, restructuring the sentences, antonyms, formal, informal.",
+      "zh": "不只是同义词，还有改写，以不同方式说事情，重组句子、反义词、正式、非正式。",
+      "start": 1474.15,
+      "end": 1488.17
+    },
+    {
+      "speaker": "",
+      "en": "And the last one is about retaining information.",
+      "zh": "最后一个是关于保留信息。",
+      "start": 1488.21,
+      "end": 1492.98
+    },
+    {
+      "speaker": "",
+      "en": "And I've got a whole other lesson about that: how you very often have to remember what was said because they might use a reference word like this or that or it, and that provides the answer.",
+      "zh": "我有另一整节课关于你经常必须记住所说的话，因为他们可能使用 this、that 或 it 等指代词，那提供答案。",
+      "start": 1493.08,
+      "end": 1509.0
+    },
+    {
+      "speaker": "",
+      "en": "So thank you for listening.",
+      "zh": "感谢收听。",
+      "start": 1567.97,
+      "end": 1569.21
+    },
+    {
+      "speaker": "",
+      "en": "Do let me know if you've got any requests.",
+      "zh": "如果你有任何请求，请告诉我。",
+      "start": 1569.23,
+      "end": 1572.38
+    },
+    {
+      "speaker": "",
+      "en": "And if you can't access the website, you can at least listen to the podcast.",
+      "zh": "如果你无法访问网站，至少可以听播客。",
+      "start": 1572.68,
+      "end": 1577.48
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 1578.61,
+      "end": 1578.93
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "先再见了。",
+      "start": 1579.25,
+      "end": 1579.87
+    },
+    {
+      "speaker": "",
+      "en": "See you next week.",
+      "zh": "下周见。",
+      "start": 1579.91,
+      "end": 1580.86
+    },
+    {
+      "speaker": "",
+      "en": "Bye-bye.",
+      "zh": "再见。",
+      "start": 1580.88,
+      "end": 1581.34
+    }
+  ]
+}

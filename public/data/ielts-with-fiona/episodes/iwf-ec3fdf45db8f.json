@@ -1,0 +1,1408 @@
+{
+  "id": "iwf-ec3fdf45db8f",
+  "pid": "ec3fdf45db8fc28efb9c4ce82c145b5d",
+  "title": "IELTS Reading: Urban farming",
+  "date": "2023-06-12",
+  "status": "ready",
+  "audioUrl": "https://anchor.fm/s/d3dbf0/podcast/play/72008657/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-12%2F78f9d66c-1f30-6a9b-4513-fd588f5924fc.m4a",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/30/e8466be5-00fd-4da7-b70c-2ac487f46043.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1321,
+  "vocab": [
+    {
+      "term": "urban farming",
+      "definition": "growing food in a city",
+      "zh": "城市农业"
+    },
+    {
+      "term": "aeroponic farming",
+      "definition": "growing plants in air without soil",
+      "zh": "气雾培农业"
+    },
+    {
+      "term": "intensive farming",
+      "definition": "farming using large amounts of chemicals and resources",
+      "zh": "集约化农业"
+    },
+    {
+      "term": "pesticides",
+      "definition": "chemicals used to kill pests",
+      "zh": "杀虫剂"
+    },
+    {
+      "term": "food miles",
+      "definition": "distance food travels to consumers",
+      "zh": "食物里程"
+    },
+    {
+      "term": "consumption",
+      "definition": "the amount used or eaten",
+      "zh": "消费"
+    },
+    {
+      "term": "seasonal produce",
+      "definition": "food grown only at certain times of year",
+      "zh": "季节性农产品"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "Hi guys, this is Fiona from IELTS...",
+      "zh": "大家好，我是 Fiona，来自 IELTS。",
+      "start": 0.0,
+      "end": 2.73
+    },
+    {
+      "speaker": "",
+      "en": "With Fiona, and in this lesson I've been really lucky to get my hands on a copy of Cambridge Practice Tests, Book 18, so I'm going to go through it with my members, and today I'm starting with the first reading, which is all about urban farming.",
+      "zh": "With Fiona，这节课我真的很幸运，拿到了一本 Cambridge Practice Tests Book 18，所以我要与我的会员一起过一遍，今天我从第一篇阅读开始，它全是关于城市农业的。",
+      "start": 2.81,
+      "end": 25.66
+    },
+    {
+      "speaker": "",
+      "en": "Now, farming, of course, is a huge vocabulary topic in IELTS, and I've noticed that in Book 18 most of the readings relate in some way to the environment — either the environment or architecture and towns — and here we've got a little bit of both.",
+      "zh": "现在，农业当然是 IELTS 的一个巨大词汇话题，我注意到在 Book 18 中，大多数阅读在某种程度上与环境有关，要么是环境，要么是建筑和城镇，这里我们两者都有一些。",
+      "start": 25.68,
+      "end": 47.7
+    },
+    {
+      "speaker": "",
+      "en": "It's urban farming, so all the vocabulary that you know about this topic you can bring to the reading.",
+      "zh": "它是城市农业，所以你知道的关于这个话题的所有词汇都可以带到阅读中。",
+      "start": 48.2,
+      "end": 57.92
+    },
+    {
+      "speaker": "",
+      "en": "For example, the things about chemicals that we use to farm, intensive farming, carbon footprint, food miles — how far the food has travelled for us to eat it — and things like that.",
+      "zh": "例如，关于我们用于农业的化学品、集约化农业、碳足迹、食物里程、食物为我们食用而旅行了多远之类的事情。",
+      "start": 58.36,
+      "end": 73.66
+    },
+    {
+      "speaker": "",
+      "en": "So it's a really common topic and your background knowledge should really help you with this.",
+      "zh": "它是一个非常常见的话题，你的背景知识应该真的对你有帮助。",
+      "start": 74.36,
+      "end": 81.42
+    },
+    {
+      "speaker": "",
+      "en": "The question types are very similar for Passage 1.",
+      "zh": "Passage 1 的题型非常相似。",
+      "start": 82.11,
+      "end": 85.74
+    },
+    {
+      "speaker": "",
+      "en": "There's usually a gap-fill and usually True, False, Not Given.",
+      "zh": "通常有填空，通常有 True、False、Not Given。",
+      "start": 85.98,
+      "end": 89.7
+    },
+    {
+      "speaker": "",
+      "en": "Although I did notice in Book 18 there are Test 3 and Test 4, where they have matching information, matching people and choosing from a list.",
+      "zh": "虽然我确实注意到在 Book 18 中，有 Test 3 和 Test 4，它们有信息匹配、人物匹配和从清单中选择。",
+      "start": 90.08,
+      "end": 101.52
+    },
+    {
+      "speaker": "",
+      "en": "So we can never really guarantee what kind of questions we'll get in each part.",
+      "zh": "我们永远无法真正保证我们在每个部分会得到什么样的题。",
+      "start": 102.06,
+      "end": 107.39
+    },
+    {
+      "speaker": "",
+      "en": "And anyway, it doesn't really matter, because the important thing is that when you get to the test, you know how to deal with a variety of question types, and also just your language and understanding will help you answer whatever the question is.",
+      "zh": "无论如何，这真的不重要，因为重要的是，当你到达考试时，你知道如何处理各种题型，你的语言和理解也会帮助你回答任何问题。",
+      "start": 107.93,
+      "end": 125.75
+    },
+    {
+      "speaker": "",
+      "en": "The title is 'Urban Farming', and there's a subtitle, and the subtitle tells us urban farmers in Paris are trying a soil-free approach to agriculture that uses less space and fewer resources.",
+      "zh": "标题是 Urban Farming，有一个副标题，副标题告诉我们，巴黎的城市农民正在尝试一种无土农业方法，它使用更少的空间和更少的资源。",
+      "start": 125.81,
+      "end": 141.71
+    },
+    {
+      "speaker": "",
+      "en": "Could it help cities face the threats to our food supplies?",
+      "zh": "它能帮助城市应对我们食物供应的威胁吗？",
+      "start": 143.31,
+      "end": 148.94
+    },
+    {
+      "speaker": "",
+      "en": "So they pose a question there.",
+      "zh": "他们在那里提出了一个问题。",
+      "start": 149.62,
+      "end": 152.23
+    },
+    {
+      "speaker": "",
+      "en": "So it's a little less common for a Passage 1 to have this kind of discussion question.",
+      "zh": "Passage 1 有这种讨论问题有点不太常见。",
+      "start": 152.37,
+      "end": 160.59
+    },
+    {
+      "speaker": "",
+      "en": "But actually, when you read the text it's mostly factual and descriptive, as you would expect in a Passage 1.",
+      "zh": "但实际上，当你读文本时，它大多是事实性和描述性的，正如你在 Passage 1 中预期的那样。",
+      "start": 161.15,
+      "end": 170.28
+    },
+    {
+      "speaker": "",
+      "en": "So when you look at the passage as a whole, it starts off with the usual background paragraph, and it just tells us: here we are in Paris, and it lists the food — basically strawberry plants, lettuces, herbs, tomatoes, aubergines and chard.",
+      "zh": "当你整体看这篇文章时，它以通常的背景段开始，它只是告诉我们，我们在巴黎，它列出了食物，基本上是草莓植株、生菜、香草、西红柿、茄子和甜菜。",
+      "start": 172.31,
+      "end": 192.82
+    },
+    {
+      "speaker": "",
+      "en": "So that's the usual kind of background paragraph that you would get in this kind of magazine-style article, to bring the reader into the world that they're going to talk about.",
+      "zh": "这是你在这种杂志风格文章中会得到的通常的背景段，将读者带入他们将要谈论的世界。",
+      "start": 193.6,
+      "end": 206.15
+    },
+    {
+      "speaker": "",
+      "en": "Then it introduces a man called Pascal Hardy.",
+      "zh": "然后它介绍了一个叫 Pascal Hardy 的人。",
+      "start": 206.88,
+      "end": 210.89
+    },
+    {
+      "speaker": "",
+      "en": "So capital letters there.",
+      "zh": "那里有大写字母。",
+      "start": 210.91,
+      "end": 212.43
+    },
+    {
+      "speaker": "",
+      "en": "He's an engineer and he's the person who started this five years ago in Paris on a rooftop.",
+      "zh": "他是一名工程师，是五年前在巴黎屋顶上开始这件事的人。",
+      "start": 212.49,
+      "end": 222.88
+    },
+    {
+      "speaker": "",
+      "en": "And it talks about how much he harvests now, how many people work there — young urban farmers — and possibly what they could target in the future.",
+      "zh": "它谈到他现在收获多少、多少人在那里工作、年轻的城市农民，以及他们未来可能做什么目标。",
+      "start": 223.44,
+      "end": 237.26
+    },
+    {
+      "speaker": "",
+      "en": "In the next paragraph, Pascal Hardy talks about why he decided to do this, and he talks about the drawbacks of modern-day farming, and they are everything that you can expect.",
+      "zh": "在下一段，Pascal Hardy 谈到他为什么决定这样做，他谈到现代农业的缺点，它们是你能预期的一切。",
+      "start": 238.59,
+      "end": 253.18
+    },
+    {
+      "speaker": "",
+      "en": "The first thing he says: most foods have been treated with 17 different pesticides.",
+      "zh": "他说的第一件事是，大多数食物都经过 17 种不同杀虫剂的处理。",
+      "start": 253.74,
+      "end": 259.39
+    },
+    {
+      "speaker": "",
+      "en": "You know this is a really important and common word.",
+      "zh": "你知道，这是一个非常重要的常见词。",
+      "start": 259.47,
+      "end": 262.59
+    },
+    {
+      "speaker": "",
+      "en": "We often hear 'pesticides', 'herbicides', 'insecticides', and that's usually the biggest problem with modern-day farming.",
+      "zh": "我们经常听到杀虫剂、除草剂、杀虫剂，那通常是现代农业最大的问题。",
+      "start": 262.93,
+      "end": 272.0
+    },
+    {
+      "speaker": "",
+      "en": "Also the intensive farming techniques.",
+      "zh": "还有集约化农业技术。",
+      "start": 272.82,
+      "end": 276.56
+    },
+    {
+      "speaker": "",
+      "en": "They're huge generators of greenhouse gases.",
+      "zh": "它们是温室气体的巨大产生者。",
+      "start": 277.02,
+      "end": 280.09
+    },
+    {
+      "speaker": "",
+      "en": "Also, they've travelled 2,000 refrigerated kilometres.",
+      "zh": "它们还旅行了 2000 冷藏公里。",
+      "start": 280.95,
+      "end": 285.24
+    },
+    {
+      "speaker": "",
+      "en": "So there's the thing about food miles and therefore the quality is poor.",
+      "zh": "这是关于食物里程的事情，因此质量差。",
+      "start": 285.36,
+      "end": 290.62
+    },
+    {
+      "speaker": "",
+      "en": "Because the food is chosen just so that they can withstand these long journeys.",
+      "zh": "因为食物被选择只是为了它们能承受这些长途旅行。",
+      "start": 291.38,
+      "end": 297.25
+    },
+    {
+      "speaker": "",
+      "en": "So, you know, they don't taste good.",
+      "zh": "你知道，它们味道不好。",
+      "start": 297.99,
+      "end": 299.63
+    },
+    {
+      "speaker": "",
+      "en": "And finally, 80% — so most of the money actually goes to the sellers rather than the producers.",
+      "zh": "最后，80%，所以大部分钱实际上去了卖家而不是生产者。",
+      "start": 300.27,
+      "end": 307.16
+    },
+    {
+      "speaker": "",
+      "en": "So there are ethical issues there.",
+      "zh": "那里有伦理问题。",
+      "start": 307.32,
+      "end": 309.77
+    },
+    {
+      "speaker": "",
+      "en": "He goes on then to talk about the opposite, what he is doing and what are the benefits of this.",
+      "zh": "然后他继续谈论相反的事情，他在做什么，以及这有什么好处。",
+      "start": 311.51,
+      "end": 317.96
+    },
+    {
+      "speaker": "",
+      "en": "He says it doesn't require much water, just a small amount of water which is recycled.",
+      "zh": "他说它不需要很多水，只是一小部分回收的水。",
+      "start": 318.26,
+      "end": 323.79
+    },
+    {
+      "speaker": "",
+      "en": "The food doesn't travel anywhere because it's grown in the city and the people in the city eat it.",
+      "zh": "食物不会旅行到任何地方，因为它在城市种植，城市的人吃它。",
+      "start": 324.21,
+      "end": 331.98
+    },
+    {
+      "speaker": "",
+      "en": "And it uses less water.",
+      "zh": "它使用更少的水。",
+      "start": 333.17,
+      "end": 335.31
+    },
+    {
+      "speaker": "",
+      "en": "The crops are chosen for their flavour, not because of how long they can last in storage.",
+      "zh": "作物因其风味而被选择，不是因为它们能在储存中持续多久。",
+      "start": 335.35,
+      "end": 343.22
+    },
+    {
+      "speaker": "",
+      "en": "And again, he mentions it uses 90% less water than intensive farming.",
+      "zh": "同样，他提到它比集约化农业使用少 90% 的水。",
+      "start": 343.61,
+      "end": 349.13
+    },
+    {
+      "speaker": "",
+      "en": "Finally, the last two paragraphs put the whole thing in context and they say it's not a new phenomenon.",
+      "zh": "最后，最后两段将整件事放在背景中，他们说这不是一个新现象。",
+      "start": 349.81,
+      "end": 357.96
+    },
+    {
+      "speaker": "",
+      "en": "And, you know, we've had readings about this before.",
+      "zh": "你知道，我们以前有过关于这个的阅读。",
+      "start": 358.44,
+      "end": 361.01
+    },
+    {
+      "speaker": "",
+      "en": "We've had crop-growing skyscrapers, for example, and it says that this thing is called aeroponic farming.",
+      "zh": "例如，我们有过种植作物的摩天楼，它说这种东西叫气雾培农业。",
+      "start": 361.07,
+      "end": 371.21
+    },
+    {
+      "speaker": "",
+      "en": "We've had that word before and it's quite easy to do.",
+      "zh": "我们以前有过那个词，它相当容易做。",
+      "start": 371.27,
+      "end": 374.88
+    },
+    {
+      "speaker": "",
+      "en": "The equipment he talks about can be put on any flat surface.",
+      "zh": "他谈到的设备可以放在任何平坦的表面上。",
+      "start": 374.9,
+      "end": 379.48
+    },
+    {
+      "speaker": "",
+      "en": "It's cheap to buy and it's cheap to run.",
+      "zh": "它购买便宜，运行便宜。",
+      "start": 379.56,
+      "end": 382.19
+    },
+    {
+      "speaker": "",
+      "en": "It doesn't use much electricity.",
+      "zh": "它不使用太多电力。",
+      "start": 382.23,
+      "end": 384.11
+    },
+    {
+      "speaker": "",
+      "en": "Finally, it talks about some of the limitations to what they can grow.",
+      "zh": "最后，它谈到他们能种植的东西的一些限制。",
+      "start": 384.79,
+      "end": 389.05
+    },
+    {
+      "speaker": "",
+      "en": "For example, they have to be seasonal, they can't really grow root vegetables, fruit trees are not an option, and beans take up a lot of space.",
+      "zh": "例如，它们必须是季节性的，他们不能真正种植根茎类蔬菜，果树不是一个选项，豆类占用很多空间。",
+      "start": 389.07,
+      "end": 403.73
+    },
+    {
+      "speaker": "",
+      "en": "So it's not perfect, but the conclusion is it could be something that could change the way that we buy or produce our food.",
+      "zh": "所以它不完美，但结论是，它可能是改变我们购买或生产食物方式的东西。",
+      "start": 403.93,
+      "end": 417.69
+    },
+    {
+      "speaker": "",
+      "en": "Let's look at the set of questions now.",
+      "zh": "我们现在来看看这组问题。",
+      "start": 419.12,
+      "end": 421.25
+    },
+    {
+      "speaker": "",
+      "en": "There are three sets.",
+      "zh": "有三组。",
+      "start": 421.31,
+      "end": 422.77
+    },
+    {
+      "speaker": "",
+      "en": "The first is just three gap-fills.",
+      "zh": "第一组只是三个填空。",
+      "start": 423.37,
+      "end": 426.71
+    },
+    {
+      "speaker": "",
+      "en": "And the second one is a table where it compares intensive farming with this aeroponic urban farming.",
+      "zh": "第二组是一个表格，它将集约化农业与这种气雾培城市农业进行比较。",
+      "start": 426.93,
+      "end": 435.28
+    },
+    {
+      "speaker": "",
+      "en": "And the final set of questions is True, False, Not Given.",
+      "zh": "最后一组问题是 True、False、Not Given。",
+      "start": 435.82,
+      "end": 440.15
+    },
+    {
+      "speaker": "",
+      "en": "So let's try and identify where we can break up that text.",
+      "zh": "我们试着确定我们可以在哪里分解那篇文本。",
+      "start": 441.23,
+      "end": 444.98
+    },
+    {
+      "speaker": "",
+      "en": "The first clue we've got, if we're just looking for things that stand out, is the third question, where it says 10.",
+      "zh": "我们拥有的第一个线索，如果我们只是在寻找突出的东西，是第三道题，它说 10。",
+      "start": 446.09,
+      "end": 453.68
+    },
+    {
+      "speaker": "",
+      "en": "And if you go back to the text, we've got the 10% here at the end of the second paragraph.",
+      "zh": "如果你回到文本，我们在第二段末尾有 10%。",
+      "start": 454.96,
+      "end": 463.23
+    },
+    {
+      "speaker": "",
+      "en": "Then the table of comparisons will be in the middle two paragraphs.",
+      "zh": "然后比较表将在中间两段。",
+      "start": 464.25,
+      "end": 469.9
+    },
+    {
+      "speaker": "",
+      "en": "And finally, when we look at the True, False, Not Given, we can expect this to be in the last two paragraphs about urban farming in general.",
+      "zh": "最后，当我们看 True、False、Not Given 时，我们可以预期这将在最后两段关于城市农业总体。",
+      "start": 470.45,
+      "end": 483.75
+    },
+    {
+      "speaker": "",
+      "en": "So let's focus specifically at the first three gaps and try to make some predictions.",
+      "zh": "我们具体关注前三个空，试着做出一些预测。",
+      "start": 486.55,
+      "end": 492.66
+    },
+    {
+      "speaker": "",
+      "en": "You can use two words and/or a number.",
+      "zh": "你可以使用两个词和/或一个数字。",
+      "start": 492.92,
+      "end": 495.94
+    },
+    {
+      "speaker": "",
+      "en": "The first one talks about a list of things they can grow.",
+      "zh": "第一个谈到他们能种植的东西的清单。",
+      "start": 497.24,
+      "end": 501.0
+    },
+    {
+      "speaker": "",
+      "en": "So we go immediately to the first paragraph.",
+      "zh": "我们立刻去第一段。",
+      "start": 501.14,
+      "end": 503.83
+    },
+    {
+      "speaker": "",
+      "en": "You don't need to read anything but search for a type of food.",
+      "zh": "你不需要读任何东西，只需搜索一种食物。",
+      "start": 503.85,
+      "end": 508.53
+    },
+    {
+      "speaker": "",
+      "en": "The first one they give you is strawberries.",
+      "zh": "他们给你的第一个是草莓。",
+      "start": 509.13,
+      "end": 511.74
+    },
+    {
+      "speaker": "",
+      "en": "So you find strawberries and then find the next one before herbs.",
+      "zh": "你找到草莓，然后在香草之前找到下一个。",
+      "start": 512.3,
+      "end": 518.31
+    },
+    {
+      "speaker": "",
+      "en": "And it says row upon row of lettuces.",
+      "zh": "它说一排排生菜。",
+      "start": 518.93,
+      "end": 522.64
+    },
+    {
+      "speaker": "",
+      "en": "And near these are the herbs.",
+      "zh": "在这些附近是香草。",
+      "start": 522.89,
+      "end": 525.23
+    },
+    {
+      "speaker": "",
+      "en": "So 'lettuces' is the answer.",
+      "zh": "所以 lettuces（生菜）是答案。",
+      "start": 525.25,
+      "end": 527.85
+    },
+    {
+      "speaker": "",
+      "en": "Notice that it's plural.",
+      "zh": "注意它是复数。",
+      "start": 528.25,
+      "end": 530.13
+    },
+    {
+      "speaker": "",
+      "en": "In gap two, we've got 'as much as'.",
+      "zh": "在第二个空，我们有 as much as。",
+      "start": 530.59,
+      "end": 535.1
+    },
+    {
+      "speaker": "",
+      "en": "Now, this signals to me that they're looking for a quantity.",
+      "zh": "这向我表明他们在寻找一个数量。",
+      "start": 535.2,
+      "end": 539.66
+    },
+    {
+      "speaker": "",
+      "en": "There will eventually be a daily harvest of as much as something in weight.",
+      "zh": "最终将有高达某种重量的每日收获。",
+      "start": 540.06,
+      "end": 547.01
+    },
+    {
+      "speaker": "",
+      "en": "The weight is a big clue as well.",
+      "zh": "重量也是一个大线索。",
+      "start": 547.53,
+      "end": 550.31
+    },
+    {
+      "speaker": "",
+      "en": "Because in the paragraph there are lots of numbers, like 14,000 square metres, 3,000 lettuces, 150 punnets of strawberries, 20 staff.",
+      "zh": "因为在段落中有很多数字，如 14000 平方米、3000 棵生菜、150 篮草莓、20 名员工。",
+      "start": 550.61,
+      "end": 562.61
+    },
+    {
+      "speaker": "",
+      "en": "But there's only one weight and it's 1,000 kilograms.",
+      "zh": "但只有一个重量，它是 1000 公斤。",
+      "start": 563.03,
+      "end": 569.18
+    },
+    {
+      "speaker": "",
+      "en": "So you do need to write that 'kg' and just copy it exactly as it is.",
+      "zh": "你确实需要写那个 kg，完全按照它的样子抄写。",
+      "start": 569.22,
+      "end": 575.91
+    },
+    {
+      "speaker": "",
+      "en": "So number two was 1,000 kg.",
+      "zh": "所以第二题是 1000 kg。",
+      "start": 577.26,
+      "end": 579.18
+    },
+    {
+      "speaker": "",
+      "en": "And number three: again we've got 'account for' — it is possible the farm's produce will account for as much as 10...",
+      "zh": "第三题同样，我们有 account for，农场的产品可能占高达 10。",
+      "start": 579.2,
+      "end": 591.0
+    },
+    {
+      "speaker": "",
+      "en": "So you go to the 10%.",
+      "zh": "你去 10%。",
+      "start": 592.76,
+      "end": 594.06
+    },
+    {
+      "speaker": "",
+      "en": "What does that 10% mean?",
+      "zh": "那个 10% 是什么意思？",
+      "start": 594.38,
+      "end": 595.78
+    },
+    {
+      "speaker": "",
+      "en": "And it's 10% of the city's something overall.",
+      "zh": "它是城市某种东西总体的 10%。",
+      "start": 597.07,
+      "end": 601.05
+    },
+    {
+      "speaker": "",
+      "en": "And sure enough, it says 10% of consumption.",
+      "zh": "果然，它说消费的 10%。",
+      "start": 601.09,
+      "end": 607.27
+    },
+    {
+      "speaker": "",
+      "en": "So 'consumption' is the answer.",
+      "zh": "所以 consumption（消费）是答案。",
+      "start": 608.19,
+      "end": 611.43
+    },
+    {
+      "speaker": "",
+      "en": "Do notice the spelling, T-I-O-N.",
+      "zh": "注意拼写，T-I-O-N。",
+      "start": 612.35,
+      "end": 615.58
+    },
+    {
+      "speaker": "",
+      "en": "It's one of those words from my word-formation list, from 'consume' as a verb and 'consumption' as the noun.",
+      "zh": "它是我构词清单中的词之一，来自 consume 作为动词，consumption 作为名词。",
+      "start": 616.08,
+      "end": 624.95
+    },
+    {
+      "speaker": "",
+      "en": "Let's look now at the second set of gap-fill questions.",
+      "zh": "我们现在来看看第二组填空问题。",
+      "start": 625.61,
+      "end": 629.89
+    },
+    {
+      "speaker": "",
+      "en": "And this is in the form of a table.",
+      "zh": "它以表格的形式呈现。",
+      "start": 630.19,
+      "end": 632.9
+    },
+    {
+      "speaker": "",
+      "en": "The title of the table helps us find the paragraphs.",
+      "zh": "表格的标题帮助我们找到段落。",
+      "start": 633.76,
+      "end": 637.11
+    },
+    {
+      "speaker": "",
+      "en": "The title is 'Intensive farming versus aeroponic urban farming'.",
+      "zh": "标题是集约化农业与气雾培城市农业。",
+      "start": 637.67,
+      "end": 643.52
+    },
+    {
+      "speaker": "",
+      "en": "And it takes us to the two paragraphs where Hardy is talking about the things he doesn't like about intensive farming...",
+      "zh": "它带我们到 Hardy 谈论他不喜欢集约化农业的事情的两段。",
+      "start": 644.16,
+      "end": 653.63
+    },
+    {
+      "speaker": "",
+      "en": "And then the paragraph about the benefits of aeroponic urban farming.",
+      "zh": "然后是关于气雾培城市农业好处的段落。",
+      "start": 654.27,
+      "end": 660.06
+    },
+    {
+      "speaker": "",
+      "en": "And you can see that in two rows in the table.",
+      "zh": "你可以在表格的两行中看到这一点。",
+      "start": 660.68,
+      "end": 665.81
+    },
+    {
+      "speaker": "",
+      "en": "So the first one is about intensive farming and it refers to the first paragraph.",
+      "zh": "第一个是关于集约化农业的，它指第一段。",
+      "start": 665.83,
+      "end": 671.6
+    },
+    {
+      "speaker": "",
+      "en": "First of all, we're looking for a wide range of something used.",
+      "zh": "首先，我们在寻找广泛使用的某种东西。",
+      "start": 671.92,
+      "end": 677.27
+    },
+    {
+      "speaker": "",
+      "en": "Notice the passive there, and in these gap-fill summaries...",
+      "zh": "注意那里的被动语态，在这些填空摘要中。",
+      "start": 677.63,
+      "end": 683.64
+    },
+    {
+      "speaker": "",
+      "en": "It's in note form, so you don't see the verb to be.",
+      "zh": "它是笔记形式，所以你看不到动词 to be。",
+      "start": 684.02,
+      "end": 687.57
+    },
+    {
+      "speaker": "",
+      "en": "So a wide range of something is used.",
+      "zh": "广泛的某种东西被使用。",
+      "start": 688.21,
+      "end": 691.59
+    },
+    {
+      "speaker": "",
+      "en": "So we're looking for 'range' as a synonym of something that is used.",
+      "zh": "我们在寻找 range 作为被使用的某种东西的同义词。",
+      "start": 692.03,
+      "end": 697.28
+    },
+    {
+      "speaker": "",
+      "en": "And remember, we talked about the fact that intensive-farming food has been treated with 17 different pesticides already.",
+      "zh": "记住我们谈到集约化农业食物已经经过 17 种不同杀虫剂处理的事实。",
+      "start": 698.16,
+      "end": 710.22
+    },
+    {
+      "speaker": "",
+      "en": "And 'different' is the synonym for 'wide range'.",
+      "zh": "Different 是 wide range 的同义词。",
+      "start": 710.57,
+      "end": 714.68
+    },
+    {
+      "speaker": "",
+      "en": "So 'pesticides' is the answer, and it's plural.",
+      "zh": "所以 pesticides（杀虫剂）是答案，它是复数。",
+      "start": 715.28,
+      "end": 719.87
+    },
+    {
+      "speaker": "",
+      "en": "It's one of my key words in the first topic in my vocabulary course, which is farming and agriculture.",
+      "zh": "它是我词汇课程第一个话题中的关键词之一，那就是农业。",
+      "start": 720.93,
+      "end": 727.58
+    },
+    {
+      "speaker": "",
+      "en": "And 'pesticides' is one of those words you can almost predict will be in the gap-fill.",
+      "zh": "Pesticides 是你几乎可以预测会在填空中的词之一。",
+      "start": 728.14,
+      "end": 735.21
+    },
+    {
+      "speaker": "",
+      "en": "Then it goes on to talk about the selection process.",
+      "zh": "然后它继续谈论选择过程。",
+      "start": 737.11,
+      "end": 741.46
+    },
+    {
+      "speaker": "",
+      "en": "They say the quality is not good.",
+      "zh": "他们说质量不好。",
+      "start": 741.52,
+      "end": 743.73
+    },
+    {
+      "speaker": "",
+      "en": "Varieties of fruit and vegetables are chosen that can survive long something.",
+      "zh": "选择能够在长途某种东西中存活的水果和蔬菜品种。",
+      "start": 744.55,
+      "end": 751.97
+    },
+    {
+      "speaker": "",
+      "en": "So go back again to that paragraph, and it says: 'I don't like the fact that they've travelled an average of 2,000 refrigerated kilometres to my plate.'",
+      "zh": "再次回到那段，它说我不喜欢它们平均旅行了 2000 冷藏公里到我的盘子里这一事实。",
+      "start": 752.99,
+      "end": 765.39
+    },
+    {
+      "speaker": "",
+      "en": "'Their quality is poor because the varieties are selected...'",
+      "zh": "它们的质量差，因为品种被选择。",
+      "start": 766.1,
+      "end": 770.78
+    },
+    {
+      "speaker": "",
+      "en": "That's the synonym for 'chosen': for their capacity to withstand such substantial journeys.",
+      "zh": "那是 chosen 的同义词，因为它们有能力承受如此漫长的旅程。",
+      "start": 770.82,
+      "end": 779.91
+    },
+    {
+      "speaker": "",
+      "en": "Now there's a lot of language there, but you could probably guess from 'withstand' and 'survive' being synonyms, 'substantial' meaning a lot, a synonym for 'long', and so the answer is 'journeys', plural.",
+      "zh": "那里有很多语言，但可能可以从 withstand 和 survive 是同义词、substantial 意思是很多、long 的同义词猜到，所以答案是 journeys（旅程），复数。",
+      "start": 780.43,
+      "end": 802.2
+    },
+    {
+      "speaker": "",
+      "en": "Again, note the spelling: E-Y-S at the end.",
+      "zh": "同样，注意拼写结尾 e-y-s。",
+      "start": 802.24,
+      "end": 807.03
+    },
+    {
+      "speaker": "",
+      "en": "Finally, when you look at the sale: something receives very little overall income, so who will receive very little income? Go to the pricing.",
+      "zh": "最后，当你看销售时，某种人获得很少的总收入，所以谁将获得很少的收入，去看定价。",
+      "start": 808.01,
+      "end": 821.29
+    },
+    {
+      "speaker": "",
+      "en": "'Eighty percent of the price I pay goes to wholesalers and transport companies, not the producers,' and that is the answer: 'producers'.",
+      "zh": "我支付价格的 80% 去了批发商和运输公司，而不是生产者，这就是答案 producers（生产者）。",
+      "start": 821.31,
+      "end": 833.66
+    },
+    {
+      "speaker": "",
+      "en": "Remember, you can only use one word, so although it says 'the producers', you don't need 'the'; just put 'producers'.",
+      "zh": "记住，你只能使用一个词，所以虽然它说 the producers，你不需要 the，只需填 producers。",
+      "start": 834.06,
+      "end": 842.89
+    },
+    {
+      "speaker": "",
+      "en": "Then go to the next paragraph, which is about aeroponic urban farming.",
+      "zh": "然后去下一段，它是关于气雾培城市农业的。",
+      "start": 844.6,
+      "end": 849.48
+    },
+    {
+      "speaker": "",
+      "en": "And that's the next row in the table.",
+      "zh": "那是表格的下一行。",
+      "start": 849.56,
+      "end": 852.23
+    },
+    {
+      "speaker": "",
+      "en": "Skip the bits about growth.",
+      "zh": "跳过关于生长的部分。",
+      "start": 853.03,
+      "end": 855.09
+    },
+    {
+      "speaker": "",
+      "en": "Ignore that.",
+      "zh": "忽略它。",
+      "start": 855.31,
+      "end": 856.13
+    },
+    {
+      "speaker": "",
+      "en": "Go straight to something about selection.",
+      "zh": "直接去关于选择的内容。",
+      "start": 856.23,
+      "end": 859.58
+    },
+    {
+      "speaker": "",
+      "en": "Produce is chosen because of it.",
+      "zh": "农产品因其而被选择。",
+      "start": 861.14,
+      "end": 864.1
+    },
+    {
+      "speaker": "",
+      "en": "So why do they choose the fruit in urban farming?",
+      "zh": "所以他们为什么在城市农业中选择水果？",
+      "start": 864.81,
+      "end": 871.28
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a look.",
+      "zh": "我们来看看。",
+      "start": 871.36,
+      "end": 872.94
+    },
+    {
+      "speaker": "",
+      "en": "And it says 'select' — again, a synonym for 'choose'.",
+      "zh": "它说 select，同样，choose 的同义词。",
+      "start": 872.96,
+      "end": 876.58
+    },
+    {
+      "speaker": "",
+      "en": "'You can select crop varieties for their flavour, not their resistance to the transport and storage chain.'",
+      "zh": "你可以因风味选择作物品种，而不是因它们对运输和储存链的抵抗力。",
+      "start": 877.04,
+      "end": 886.5
+    },
+    {
+      "speaker": "",
+      "en": "So the product, or produce, is chosen for flavour, and that is the answer. Finally, True, False, Not Given — and again, don't jump back; go straight on to the final two paragraphs. We know it starts here, really, from that first question: number eight says urban farming can take place above or below ground, and that takes us to the first word in that last-but-one paragraph.",
+      "zh": "所以产品或农产品因风味而被选择，这就是答案。最后 True、False、Not Given，同样不要跳回，直接去最后两段。我们知道它真的从那里开始，第八题说城市农业可以在地上或地下进行，这带我们到倒数第二段的第一个词。",
+      "start": 887.22,
+      "end": 923.49
+    },
+    {
+      "speaker": "",
+      "en": "Urban farming is not a new phenomenon.",
+      "zh": "城市农业不是一个新现象。",
+      "start": 923.69,
+      "end": 927.68
+    },
+    {
+      "speaker": "",
+      "en": "Strawberries are being grown in disused shipping containers.",
+      "zh": "草莓正在废弃的集装箱中种植。",
+      "start": 929.12,
+      "end": 933.81
+    },
+    {
+      "speaker": "",
+      "en": "Mushrooms in underground car parks.",
+      "zh": "蘑菇在地下停车场中种植。",
+      "start": 934.51,
+      "end": 939.32
+    },
+    {
+      "speaker": "",
+      "en": "So remember to always use a little bit of common sense when you look for answers.",
+      "zh": "记住，当你寻找答案时，总是运用一点常识。",
+      "start": 939.34,
+      "end": 947.21
+    },
+    {
+      "speaker": "",
+      "en": "Urban farming, you would guess, could be above or below ground.",
+      "zh": "城市农业，你会猜，可以在地上或地下。",
+      "start": 947.91,
+      "end": 953.14
+    },
+    {
+      "speaker": "",
+      "en": "Then you need to go and find the evidence, and they've given you the evidence of above ground, which is in the shipping containers, and below ground, which is underground car parks.",
+      "zh": "然后你需要去找到证据，他们给了你地上的证据，那是在集装箱中，和地下的证据，那是地下停车场。",
+      "start": 953.62,
+      "end": 965.76
+    },
+    {
+      "speaker": "",
+      "en": "So number eight is True.",
+      "zh": "所以第八题是 True。",
+      "start": 966.3,
+      "end": 968.4
+    },
+    {
+      "speaker": "",
+      "en": "Number nine, I think, is a little tricky or easy to fall into a trap.",
+      "zh": "我认为第九题有点棘手，或者容易陷入陷阱。",
+      "start": 968.42,
+      "end": 975.25
+    },
+    {
+      "speaker": "",
+      "en": "It says: some of the equipment used in aeroponic farming can be made by hand.",
+      "zh": "它说气雾培农业中使用的一些设备可以手工制作。",
+      "start": 976.07,
+      "end": 984.14
+    },
+    {
+      "speaker": "",
+      "en": "Now you could guess yes, it can no, it can't.",
+      "zh": "你可以猜是的，它可以，不，它不能。",
+      "start": 986.26,
+      "end": 988.95
+    },
+    {
+      "speaker": "",
+      "en": "But we need to find evidence, and we need to ask that question: can some of the equipment be made by hand?",
+      "zh": "但我们需要找到证据，我们需要问那个问题，一些设备可以手工制作吗？",
+      "start": 990.03,
+      "end": 1000.27
+    },
+    {
+      "speaker": "",
+      "en": "What do we know about the equipment?",
+      "zh": "我们对设备了解什么？",
+      "start": 1001.49,
+      "end": 1003.13
+    },
+    {
+      "speaker": "",
+      "en": "It says: the equipment weighs little, can be installed on almost any flat surface, and is cheap to buy.",
+      "zh": "它说设备重量轻，可以安装在几乎任何平坦的表面上，购买便宜。",
+      "start": 1003.27,
+      "end": 1014.95
+    },
+    {
+      "speaker": "",
+      "en": "That's what we know.",
+      "zh": "这就是我们知道的。",
+      "start": 1015.49,
+      "end": 1016.33
+    },
+    {
+      "speaker": "",
+      "en": "Can it be made by hand?",
+      "zh": "它可以手工制作吗？",
+      "start": 1017.72,
+      "end": 1019.9
+    },
+    {
+      "speaker": "",
+      "en": "Maybe yes, maybe no.",
+      "zh": "也许是，也许不是。",
+      "start": 1020.76,
+      "end": 1022.32
+    },
+    {
+      "speaker": "",
+      "en": "We don't know.",
+      "zh": "我们不知道。",
+      "start": 1023.08,
+      "end": 1023.73
+    },
+    {
+      "speaker": "",
+      "en": "It does not say anything about being made by hand.",
+      "zh": "它没有说任何关于手工制作的事情。",
+      "start": 1023.87,
+      "end": 1028.95
+    },
+    {
+      "speaker": "",
+      "en": "My doubt was that it's cheap to buy.",
+      "zh": "我的怀疑是它购买便宜。",
+      "start": 1030.08,
+      "end": 1032.46
+    },
+    {
+      "speaker": "",
+      "en": "I thought, well, maybe then you have to buy it, which means you can't make it by hand.",
+      "zh": "我想，嗯，也许那样你必须购买它，这意味着你不能手工制作它。",
+      "start": 1032.62,
+      "end": 1037.57
+    },
+    {
+      "speaker": "",
+      "en": "But they don't ask you to make those kind of leaps of imagination.",
+      "zh": "但他们不要求你做那种想象的跳跃。",
+      "start": 1038.07,
+      "end": 1044.37
+    },
+    {
+      "speaker": "",
+      "en": "They only want you to look for evidence in the text.",
+      "zh": "他们只想让你在文本中寻找证据。",
+      "start": 1044.64,
+      "end": 1047.77
+    },
+    {
+      "speaker": "",
+      "en": "And there is none.",
+      "zh": "没有证据。",
+      "start": 1048.05,
+      "end": 1049.09
+    },
+    {
+      "speaker": "",
+      "en": "So number nine is Not Given.",
+      "zh": "所以第九题是 Not Given。",
+      "start": 1049.95,
+      "end": 1051.88
+    },
+    {
+      "speaker": "",
+      "en": "Now, True, False, Not Given.",
+      "zh": "现在，True、False、Not Given。",
+      "start": 1052.38,
+      "end": 1054.1
+    },
+    {
+      "speaker": "",
+      "en": "Whenever you see a comparison...",
+      "zh": "每当你看到比较……",
+      "start": 1054.16,
+      "end": 1056.33
+    },
+    {
+      "speaker": "",
+      "en": "I always say it's a red flag, and usually they are Not Given because there's no comparison in the text.",
+      "zh": "我总是说它是一个危险信号，通常它们是 Not Given，因为文本中没有比较。",
+      "start": 1057.08,
+      "end": 1064.99
+    },
+    {
+      "speaker": "",
+      "en": "However, in this text, of course, they're making lots of comparisons, because they're comparing this new method with the traditional method.",
+      "zh": "然而，在这篇文本中，当然，他们在做很多比较，因为他们将这种新方法与传统方法进行比较。",
+      "start": 1065.65,
+      "end": 1074.16
+    },
+    {
+      "speaker": "",
+      "en": "And number 10 says: urban farming relies more on electricity than some other types of farming.",
+      "zh": "第十题说城市农业比其他一些农业类型更依赖电力。",
+      "start": 1075.35,
+      "end": 1084.34
+    },
+    {
+      "speaker": "",
+      "en": "So look for the bit about electricity, and it says: it is cheap to run, consuming a tiny fraction of the electricity used by some techniques.",
+      "zh": "寻找关于电力的部分，它说它运行便宜，消耗某些技术所用电力的一小部分。",
+      "start": 1085.16,
+      "end": 1097.44
+    },
+    {
+      "speaker": "",
+      "en": "A tiny fraction.",
+      "zh": "一小部分。",
+      "start": 1098.2,
+      "end": 1099.62
+    },
+    {
+      "speaker": "",
+      "en": "So this is the answer.",
+      "zh": "这就是答案。",
+      "start": 1100.16,
+      "end": 1102.78
+    },
+    {
+      "speaker": "",
+      "en": "A very, very small part of normal techniques.",
+      "zh": "正常技术的一小部分。",
+      "start": 1103.16,
+      "end": 1108.33
+    },
+    {
+      "speaker": "",
+      "en": "So therefore, does it rely more?",
+      "zh": "因此，它更依赖吗？",
+      "start": 1108.99,
+      "end": 1111.88
+    },
+    {
+      "speaker": "",
+      "en": "No.",
+      "zh": "不。",
+      "start": 1112.68,
+      "end": 1113.06
+    },
+    {
+      "speaker": "",
+      "en": "The opposite, it relies less on electricity.",
+      "zh": "相反，它更少依赖电力。",
+      "start": 1113.24,
+      "end": 1117.15
+    },
+    {
+      "speaker": "",
+      "en": "In 11: fruit and vegetables grown on an aeroponic urban farm are cheaper...",
+      "zh": "在第十一题，在气雾培城市农场种植的水果和蔬菜更便宜。",
+      "start": 1119.59,
+      "end": 1125.81
+    },
+    {
+      "speaker": "",
+      "en": "So there's another comparison, cheaper than traditionally grown organic produce.",
+      "zh": "这是另一个比较，比传统种植的有机农产品便宜。",
+      "start": 1125.9,
+      "end": 1131.66
+    },
+    {
+      "speaker": "",
+      "en": "So find about costs.",
+      "zh": "寻找关于成本的内容。",
+      "start": 1132.44,
+      "end": 1135.28
+    },
+    {
+      "speaker": "",
+      "en": "It says: produce grown this way typically sells at prices that are generally higher than intensive agriculture but lower than soil-based organic growers.",
+      "zh": "它说，以这种方式种植的农产品通常以通常高于集约化农业但低于基于土壤的有机种植者的价格出售。",
+      "start": 1135.3,
+      "end": 1151.23
+    },
+    {
+      "speaker": "",
+      "en": "So we are looking for traditionally grown organic produce, which is soil-based organic growers.",
+      "zh": "我们在寻找传统种植的有机农产品，那就是基于土壤的有机种植者。",
+      "start": 1152.03,
+      "end": 1159.9
+    },
+    {
+      "speaker": "",
+      "en": "And what it says is that prices are lower, and therefore 11 is True.",
+      "zh": "它说价格更低，因此，第十一题是 True。",
+      "start": 1161.0,
+      "end": 1171.05
+    },
+    {
+      "speaker": "",
+      "en": "It's cheaper than organic produce.",
+      "zh": "它比有机农产品便宜。",
+      "start": 1172.61,
+      "end": 1176.54
+    },
+    {
+      "speaker": "",
+      "en": "Number 12: most produce can be grown...",
+      "zh": "第十二题，大多数农产品可以种植。",
+      "start": 1177.88,
+      "end": 1181.56
+    },
+    {
+      "speaker": "",
+      "en": "And the keyword, or red flag, there: we're looking for quantities.",
+      "zh": "那里的关键词或危险信号，我们在寻找数量。",
+      "start": 1181.6,
+      "end": 1185.57
+    },
+    {
+      "speaker": "",
+      "en": "Most produce can be grown on the urban farm at any time of the year.",
+      "zh": "大多数农产品可以在一年中任何时候在城市农场种植。",
+      "start": 1185.85,
+      "end": 1192.35
+    },
+    {
+      "speaker": "",
+      "en": "So go and have a look at the final paragraph about the limits.",
+      "zh": "去看看关于限制的最后一段。",
+      "start": 1193.24,
+      "end": 1197.87
+    },
+    {
+      "speaker": "",
+      "en": "So we need to know how much produce can be grown on an urban farm at any time of the year.",
+      "zh": "我们需要知道一年中任何时候可以在城市农场种植多少农产品。",
+      "start": 1199.35,
+      "end": 1206.46
+    },
+    {
+      "speaker": "",
+      "en": "When you go to the limits.",
+      "zh": "当你去限制部分时。",
+      "start": 1206.74,
+      "end": 1208.21
+    },
+    {
+      "speaker": "",
+      "en": "It says much of the produce is suited to the summer months, and therefore 12 is False.",
+      "zh": "它说许多农产品适合夏季月份，因此第十二题是 False。",
+      "start": 1208.73,
+      "end": 1218.78
+    },
+    {
+      "speaker": "",
+      "en": "It cannot be grown at any time of the year because most of it has to be grown in the summer months, so 12 is False.",
+      "zh": "它不能在一年中任何时候种植，因为大多数必须在夏季月份种植，所以第十二题是 False。",
+      "start": 1218.94,
+      "end": 1231.09
+    },
+    {
+      "speaker": "",
+      "en": "Finally, they talk about beans and it's a comparison again.",
+      "zh": "最后，他们谈到豆类，这又是一个比较。",
+      "start": 1233.49,
+      "end": 1237.56
+    },
+    {
+      "speaker": "",
+      "en": "Beans take longer to grow on an urban farm, so we're looking for how long they take to grow, and it says beans tend to take up a lot of space.",
+      "zh": "豆类在城市农场生长需要更长时间，所以我们在寻找它们生长需要多长时间，它说豆类往往占用很多空间。",
+      "start": 1237.58,
+      "end": 1251.6
+    },
+    {
+      "speaker": "",
+      "en": "That's it.",
+      "zh": "就这样。",
+      "start": 1252.82,
+      "end": 1253.26
+    },
+    {
+      "speaker": "",
+      "en": "It takes up a lot of space.",
+      "zh": "它占用很多空间。",
+      "start": 1253.86,
+      "end": 1255.67
+    },
+    {
+      "speaker": "",
+      "en": "It might be a trick.",
+      "zh": "它可能是一个陷阱。",
+      "start": 1257.53,
+      "end": 1258.55
+    },
+    {
+      "speaker": "",
+      "en": "Take longer.",
+      "zh": "需要更长时间。",
+      "start": 1258.99,
+      "end": 1259.79
+    },
+    {
+      "speaker": "",
+      "en": "Take space.",
+      "zh": "占用空间。",
+      "start": 1260.31,
+      "end": 1261.69
+    },
+    {
+      "speaker": "",
+      "en": "Maybe they're trying to trick you.",
+      "zh": "也许他们试图欺骗你。",
+      "start": 1262.68,
+      "end": 1264.1
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 1264.26,
+      "end": 1264.78
+    },
+    {
+      "speaker": "",
+      "en": "But there's no comparison about how long they take to grow.",
+      "zh": "但没有关于它们生长需要多长时间的比较。",
+      "start": 1265.18,
+      "end": 1270.37
+    },
+    {
+      "speaker": "",
+      "en": "Only how much space they take.",
+      "zh": "只有它们占用多少空间。",
+      "start": 1270.95,
+      "end": 1273.69
+    },
+    {
+      "speaker": "",
+      "en": "So I hope you enjoyed that and found it useful.",
+      "zh": "我希望你喜欢它并觉得它有用。",
+      "start": 1275.38,
+      "end": 1277.66
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening.",
+      "zh": "感谢收听。",
+      "start": 1315.67,
+      "end": 1316.55
+    },
+    {
+      "speaker": "",
+      "en": "Let me know if you've got any requests.",
+      "zh": "如果你有任何请求，请告诉我。",
+      "start": 1317.37,
+      "end": 1319.33
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 1319.35,
+      "end": 1319.99
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 1320.03,
+      "end": 1320.55
+    }
+  ]
+}
