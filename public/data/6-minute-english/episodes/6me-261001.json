@@ -1,0 +1,564 @@
+{
+  "id": "6me-261001",
+  "pid": "p0pdc9cq",
+  "title": "Why does heartbreak hurt so much?",
+  "date": "2026-10-01",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pdc7mz.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261001",
+  "vocab": [
+    {
+      "term": "heartbreak",
+      "definition": "feeling of intense, painful sadness after the end of a relationship",
+      "zh": "心碎"
+    },
+    {
+      "term": "addicted to",
+      "definition": "unable to cut a connection with someone or something because you depend on it or want more of it all the time",
+      "zh": "上瘾；离不开"
+    },
+    {
+      "term": "orientated/oriented towards",
+      "definition": "focused on someone, so that you think about them before others",
+      "zh": "以……为中心"
+    },
+    {
+      "term": "social bonds",
+      "definition": "close relationships between family, friends and romantic partners",
+      "zh": "社会纽带；亲密关系"
+    },
+    {
+      "term": "longevity",
+      "definition": "length of time you will live",
+      "zh": "寿命；长寿"
+    },
+    {
+      "term": "ex",
+      "definition": "previous romantic partner",
+      "zh": "前任"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello, welcome to 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Neil。",
+      "start": 0.0,
+      "end": 4.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 4.4,
+      "end": 5.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Did you know you can now watch this podcast with subtitles? Find it at bbclearningenglish.com.",
+      "zh": "你知道吗，你现在可以带字幕观看这个播客了，在 bbclearningenglish.com 上找到它。",
+      "start": 5.4,
+      "end": 11.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now I want you to think back to the last time you had your heart broken.",
+      "zh": "现在我想让你回想一下你上次心碎的时候。",
+      "start": 13.13,
+      "end": 18.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "How did it feel?",
+      "zh": "那是什么感觉？",
+      "start": 18.23,
+      "end": 19.19
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was a couple of years ago and I just remember a really intense, sad emotion.",
+      "zh": "那是几年前，我只记得一种非常强烈的悲伤情绪。",
+      "start": 19.41,
+      "end": 24.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But it also sometimes feels like a physical pain in your stomach, doesn't it?",
+      "zh": "但它有时也感觉像你胃里的身体疼痛，不是吗？",
+      "start": 24.75,
+      "end": 28.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "It does, it's like real pain, isn't it?",
+      "zh": "是的，它像真正的疼痛，不是吗？",
+      "start": 28.81,
+      "end": 31.13
+    },
+    {
+      "speaker": "Neil",
+      "en": "And today in 6 Minute English, we're talking about heartbreak.",
+      "zh": "今天在《6 Minute English》中，我们要谈 heartbreak。",
+      "start": 31.55,
+      "end": 34.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now heartbreak is the feeling of sadness we get when we lose someone we love.",
+      "zh": "现在 heartbreak 是当我们失去所爱之人时感到的悲伤。",
+      "start": 34.97,
+      "end": 39.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "And that pain you feel, it's not just imaginary.",
+      "zh": "你感到的那种疼痛，不只是想象的。",
+      "start": 39.73,
+      "end": 42.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we'll be understanding how our brains change when we fall in love and asking the question, why does heartbreak hurt so much?",
+      "zh": "在这个播客中，我们将了解当我们坠入爱河时我们的大脑如何变化，并问这个问题：为什么 heartbreak 这么痛？",
+      "start": 43.45,
+      "end": 52.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And as usual, we'll be learning some useful new vocabulary.",
+      "zh": "和往常一样，我们将学习一些有用的新词汇。",
+      "start": 52.47,
+      "end": 55.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can find the full list and the definitions at bbclearningenglish.com.",
+      "zh": "你可以在 bbclearningenglish.com 上找到完整列表和定义。",
+      "start": 55.81,
+      "end": 60.81
+    },
+    {
+      "speaker": "Neil",
+      "en": "Georgie, we're going to start with a quiz question.",
+      "zh": "Georgie，我们先来一道测验题。",
+      "start": 61.69,
+      "end": 63.69
+    },
+    {
+      "speaker": "Neil",
+      "en": "Are you ready?",
+      "zh": "你准备好了吗？",
+      "start": 63.79,
+      "end": 64.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I am very ready.",
+      "zh": "我非常准备好了。",
+      "start": 64.63,
+      "end": 65.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, in the 1950s, psychologists noticed a link between children's early bonds with their parents and their romantic relationships as adults.",
+      "zh": "所以，在 1950 年代，心理学家注意到儿童与父母的早期纽带与他们成年后浪漫关系之间的联系。",
+      "start": 66.25,
+      "end": 75.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "But what is this theory called?",
+      "zh": "但这个理论叫什么？",
+      "start": 76.25,
+      "end": 78.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is it A, contraction theory, B, attachment theory, or C superstition theory?",
+      "zh": "是 A，收缩理论，B，依恋理论，还是 C 迷信理论？",
+      "start": 78.45,
+      "end": 85.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think it's b) attachment theory.",
+      "zh": "我想是 b) 依恋理论。",
+      "start": 85.13,
+      "end": 87.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. well, we will find out at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓。",
+      "start": 88.27,
+      "end": 90.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What's going on in our brains when we fall in love?",
+      "zh": "当我们坠入爱河时，我们的大脑发生了什么？",
+      "start": 91.61,
+      "end": 94.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, scientists have scanned people's brains while they're looking at a photo of their romantic partner, and they found that looking at someone you're in love with activates a part of the brain that also reminds us to eat and drink.",
+      "zh": "嗯，科学家们扫描了人们在看浪漫伴侣照片时的大脑，他们发现看着你爱的人会激活大脑的一部分，这部分也提醒我们吃喝。",
+      "start": 95.11,
+      "end": 108.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And do scientists know why being in love impacts our brain in this way?",
+      "zh": "科学家知道为什么恋爱会以这种方式影响我们的大脑吗？",
+      "start": 109.37,
+      "end": 113.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "So it's all about survival.",
+      "zh": "所以这都是关于生存。",
+      "start": 113.55,
+      "end": 115.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "Our brains have evolved to be this way.",
+      "zh": "我们的大脑已经进化成这样。",
+      "start": 115.81,
+      "end": 117.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "Dr. Lucy Brown explains more to the BBC World Service.",
+      "zh": "Lucy Brown 博士向 BBC 世界服务做更多解释。",
+      "start": 118.49,
+      "end": 121.93
+    },
+    {
+      "speaker": "Dr Lucy Brown",
+      "en": "This is a survival system.",
+      "zh": "这是一个生存系统。",
+      "start": 122.62,
+      "end": 124.32
+    },
+    {
+      "speaker": "Dr Lucy Brown",
+      "en": "Nature gave us these systems to be addicted to each other for reproduction, for protection.",
+      "zh": "大自然给了我们这些系统，让我们 addicted to 彼此，为了繁殖，为了保护。",
+      "start": 124.88,
+      "end": 132.4
+    },
+    {
+      "speaker": "Dr Lucy Brown",
+      "en": "You're oriented completely toward the other person.",
+      "zh": "你完全 oriented toward 对方。",
+      "start": 133.24,
+      "end": 136.2
+    },
+    {
+      "speaker": "Dr Lucy Brown",
+      "en": "It's like hunger or thirst.",
+      "zh": "它就像饥饿或口渴。",
+      "start": 136.44,
+      "end": 138.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Lucy says our brains make us addicted to our romantic partners.",
+      "zh": "Lucy 说我们的大脑让我们 addicted to 我们的浪漫伴侣。",
+      "start": 139.12,
+      "end": 143.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you're addicted to something, you want more of it.",
+      "zh": "如果你 addicted to 某事，你想要更多。",
+      "start": 143.02,
+      "end": 146.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can literally be addicted to things like drugs or alcohol, but we also use it metaphorically to talk about things we love.",
+      "zh": "你可以真的对毒品或酒精等东西上瘾，但我们也比喻地用它来谈论我们爱的东西。",
+      "start": 146.34,
+      "end": 153.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "She says that romantic partners are oriented to each other, which in British English we say orientated, and it means they're pointed towards each other.",
+      "zh": "她说浪漫伴侣彼此 oriented，在英式英语中我们说 orientated，意思是他们指向彼此。",
+      "start": 154.12,
+      "end": 163.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "They think of each other before other people.",
+      "zh": "他们在其他人之前想到彼此。",
+      "start": 163.42,
+      "end": 165.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, is there anything else scientists have discovered from scanning the brains of people in love?",
+      "zh": "Neil，科学家从扫描恋爱中人的大脑还发现了其他什么吗？",
+      "start": 166.36,
+      "end": 171.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, being in love doesn't just change the way we think, it changes our whole identity.",
+      "zh": "嗯，恋爱不只是改变我们的思维方式，它改变了我们的整个身份。",
+      "start": 171.4,
+      "end": 177.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "A 2013 study showed us more about this.",
+      "zh": "2013 年的一项研究向我们展示了更多关于这一点。",
+      "start": 178.56,
+      "end": 181.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "People were shown statements about themselves, for example, Neil is kind.",
+      "zh": "人们被展示关于他们自己的陈述，例如，Neil 是善良的。",
+      "start": 182.04,
+      "end": 186.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "And the part of the brain we used to think about ourselves lit up.",
+      "zh": "我们用来思考自己的大脑部分亮了起来。",
+      "start": 187.14,
+      "end": 191.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "When shown the same statements about their partner, the same part of the brain was active, not the part of the brain we generally use to think about others.",
+      "zh": "当展示关于他们伴侣的相同陈述时，大脑的同一部分活跃，而不是我们通常用来思考他人的大脑部分。",
+      "start": 191.74,
+      "end": 201.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, are all of these brain changes that come with being in love actually good for us?",
+      "zh": "所以 Neil，恋爱带来的所有这些大脑变化真的对我们有益吗？",
+      "start": 201.92,
+      "end": 207.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, studies suggest that good social connections help manage stress and support our immune system.",
+      "zh": "嗯，研究表明良好的社会联系有助于管理压力并支持我们的免疫系统。",
+      "start": 207.56,
+      "end": 213.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "Professor Zoe Donaldson explained more to the BBC World Service.",
+      "zh": "Zoe Donaldson 教授向 BBC 世界服务做更多解释。",
+      "start": 214.18,
+      "end": 217.52
+    },
+    {
+      "speaker": "Professor Zoe Donaldson",
+      "en": "Having really strong social bonds increases your likelihood that you'll survive from just about anything, whether that be cancer, depression, etc.",
+      "zh": "拥有非常强的 social bonds 增加了你在几乎任何事情中生存的可能性，无论是癌症、抑郁症等。",
+      "start": 218.23,
+      "end": 225.67
+    },
+    {
+      "speaker": "Professor Zoe Donaldson",
+      "en": "And it overall is the number one predictor of longevity.",
+      "zh": "总的来说，它是 longevity 的第一预测因素。",
+      "start": 226.29,
+      "end": 229.77
+    },
+    {
+      "speaker": "Professor Zoe Donaldson",
+      "en": "So if you are lonely and you don't have bonds, then your mortality risk goes up in a way that's equivalent to being obese or smoking.",
+      "zh": "所以如果你孤独且没有纽带，那么你的死亡风险上升的程度相当于肥胖或吸烟。",
+      "start": 230.91,
+      "end": 238.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So having strong social bonds or close relationships with other people makes you more likely to survive disease according to Zoe.",
+      "zh": "所以根据 Zoe，拥有强的 social bonds 或与他人的亲密关系使你更有可能在疾病中生存。",
+      "start": 239.13,
+      "end": 246.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, it's an important factor in our longevity, which means how long we live.",
+      "zh": "是的，这是我们 longevity 的一个重要因素，意思是我们活多久。",
+      "start": 247.01,
+      "end": 251.45
+    },
+    {
+      "speaker": "Neil",
+      "en": "In fact, Zoe says being lonely and not having good social bonds increases your mortality risk, your risk of dying by as much as being obese or smoking.",
+      "zh": "事实上，Zoe 说孤独且没有良好的 social bonds 会增加你的死亡风险，你死亡的风险，与肥胖或吸烟一样多。",
+      "start": 251.45,
+      "end": 261.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. so what happens when these bonds are broken when we experience heartbreak?",
+      "zh": "好，那么当这些纽带断裂时，当我们经历 heartbreak 时，会发生什么？",
+      "start": 262.33,
+      "end": 266.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well scientists have been looking at this by asking people to look at photos of their exes, their former partners and scanning their brains.",
+      "zh": "嗯，科学家们一直在通过让人们看他们 exes、他们前伴侣的照片并扫描他们的大脑来研究这一点。",
+      "start": 266.91,
+      "end": 274.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "They found that heartbreak activates parts of the brain we use when we're in danger or pain.",
+      "zh": "他们发现 heartbreak 激活了我们在危险或疼痛时使用的大脑部分。",
+      "start": 275.31,
+      "end": 281.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "Professor Zoe Donaldson explains more.",
+      "zh": "Zoe Donaldson 教授做更多解释。",
+      "start": 281.39,
+      "end": 284.11
+    },
+    {
+      "speaker": "Professor Zoe Donaldson",
+      "en": "It's literal pain in your brain.",
+      "zh": "这是你大脑中真正的疼痛。",
+      "start": 284.35,
+      "end": 286.21
+    },
+    {
+      "speaker": "Professor Zoe Donaldson",
+      "en": "So if you look at the parts of the brain that light up, they overlap with the same brain regions that are activated when you feel visceral pain.",
+      "zh": "所以如果你看大脑亮起的部分，它们与你感到内脏疼痛时激活的相同大脑区域重叠。",
+      "start": 286.41,
+      "end": 294.31
+    },
+    {
+      "speaker": "Professor Zoe Donaldson",
+      "en": "When you feel actual, you know, like you get a burn or you break a bone.",
+      "zh": "当你感到真正的，你知道，就像你烧伤或骨折时。",
+      "start": 294.39,
+      "end": 298.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. so now it's time for the answer to the quiz question I asked you.",
+      "zh": "好，现在是时候公布我问你的测验题答案了。",
+      "start": 298.71,
+      "end": 303.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was about a theory developed by psychologists in the 1950s, which says that children's early relationships with their parents impact their relationships as adults.",
+      "zh": "它关于心理学家在 1950 年代开发的一个理论，该理论说儿童与父母的早期关系影响他们成年后的关系。",
+      "start": 303.51,
+      "end": 314.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "What's the name of the theory?",
+      "zh": "这个理论叫什么名字？",
+      "start": 315.09,
+      "end": 316.17
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I was quite confident about this wasn't I Neil.",
+      "zh": "我对此相当自信，不是吗，Neil。",
+      "start": 316.71,
+      "end": 318.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I said attachment theory?",
+      "zh": "我说依恋理论？",
+      "start": 319.19,
+      "end": 320.57
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, you had a reason to be confident because you are correct.",
+      "zh": "嗯，你有理由自信，因为你答对了。",
+      "start": 321.49,
+      "end": 324.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yay! OK. let's recap the vocabulary we learned in this program, starting with heartbreak, which is the feeling you experience after you lose someone you love.",
+      "zh": "耶！好，让我们回顾我们在本期节目中学到的词汇，先从 heartbreak 开始，它是你失去所爱之人后经历的感觉。",
+      "start": 324.55,
+      "end": 333.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you're addicted to someone or something, you want more of it. all the time.",
+      "zh": "如果你 addicted to 某人或某事，你一直想要更多。",
+      "start": 334.25,
+      "end": 338.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Oriented or orientated towards is used metaphorically to mean that someone or something is your main focus.",
+      "zh": "oriented 或 orientated towards 比喻地用来表示某人或某事是你的主要焦点。",
+      "start": 339.07,
+      "end": 346.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "Social bonds are the close relationships we have with family, friends and romantic partners.",
+      "zh": "social bonds 是我们与家人、朋友和浪漫伴侣的亲密关系。",
+      "start": 347.47,
+      "end": 352.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Longevity means how long you'll live.",
+      "zh": "longevity 意思是你将活多久。",
+      "start": 352.81,
+      "end": 354.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "And an ex is a past romantic partner that you are no longer in a relationship with.",
+      "zh": "ex 是你不再与之有关系的过去的浪漫伴侣。",
+      "start": 355.29,
+      "end": 360.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again, our six minutes are up, but you can test what you've learned with the worksheet on our website. Go to bbclearningenglish.com.",
+      "zh": "我们的六分钟又到了，但你可以在我们的网站上用练习题测试你学到的内容，访问 bbclearningenglish.com。",
+      "start": 360.81,
+      "end": 367.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 367.61,
+      "end": 370.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 370.51,
+      "end": 370.93
+    }
+  ],
+  "duration": 371.3,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/27/e2c6ede0-5401-45ad-92c9-40e3487ac558.mp3",
+  "transcriptSource": "whisper"
+}

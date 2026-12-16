@@ -1,0 +1,522 @@
+{
+  "id": "6me-260924",
+  "pid": "p0pc61lm",
+  "title": "Why do we itch?",
+  "date": "2026-09-24",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pc618w.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260924",
+  "vocab": [
+    {
+      "term": "itch / itchy",
+      "definition": "unpleasant feeling on your skin / feeling something unpleasant on your skin",
+      "zh": "痒；发痒的"
+    },
+    {
+      "term": "scratch",
+      "definition": "rub your nails back and forth against something, often to relieve an itch",
+      "zh": "抓挠"
+    },
+    {
+      "term": "unpack",
+      "definition": "explain in clear detail",
+      "zh": "详细解析"
+    },
+    {
+      "term": "parasite",
+      "definition": "animal, plant or fungus that lives on another lifeform and feeds on it",
+      "zh": "寄生虫/寄生生物"
+    },
+    {
+      "term": "spontaneously",
+      "definition": "without being asked; without thinking",
+      "zh": "自发地；不假思索地"
+    },
+    {
+      "term": "catch (an illness/feeling)",
+      "definition": "get an illness or feeling from someone else",
+      "zh": "染上（疾病/情绪）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Neil。",
+      "start": 0.0,
+      "end": 4.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 5.06,
+      "end": 6.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Find the vocabulary, definitions and a free worksheet on our website, bbclearningenglish.com.",
+      "zh": "在我们的网站 bbclearningenglish.com 上找到词汇、定义和免费练习题。",
+      "start": 6.28,
+      "end": 12.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "So Georgie, we're going to talk about something a little different today.",
+      "zh": "那么 Georgie，今天我们要谈一些有点不同的东西。",
+      "start": 13.98,
+      "end": 18.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "We're talking about itching.",
+      "zh": "我们要谈 itching。",
+      "start": 18.36,
+      "end": 20.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now an itch is that unpleasant feeling you get on your skin that you have to scratch with your fingers.",
+      "zh": "itch 是你皮肤上那种必须用手指 scratch 的不愉快感觉。",
+      "start": 20.5,
+      "end": 27.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "What sort of things make you itch?",
+      "zh": "什么东西会让你 itch？",
+      "start": 28.8,
+      "end": 30.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, funny you should ask because I'm actually wearing quite an itchy jumper at the moment and it's making me want to scratch my skin.",
+      "zh": "嗯，你问得真巧，因为我现在正穿着一件很 itchy 的毛衣，它让我想 scratch 我的皮肤。",
+      "start": 31.5,
+      "end": 38.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "start": 38.94,
+      "end": 39.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, recently I was bitten by a mosquito and as you know when you get bitten by a mosquito, it's really itchy.",
+      "zh": "嗯，最近我被蚊子咬了，你知道，当你被蚊子咬时，真的很 itchy。",
+      "start": 40.52,
+      "end": 48.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "I had to scratch loads and loads.",
+      "zh": "我不得不 scratch 很多很多次。",
+      "start": 49.1,
+      "end": 51.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I hate it when that happens.",
+      "zh": "我讨厌发生那种事。",
+      "start": 51.06,
+      "end": 52.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was horrible.",
+      "zh": "那太可怕了。",
+      "start": 52.94,
+      "end": 53.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast we're going to hear from some experts about why we itch and how scratching can be good for us.",
+      "zh": "在这个播客中，我们将听一些专家谈为什么我们会 itch，以及 scratching 如何对我们有益。",
+      "start": 54.18,
+      "end": 61.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And as usual we'll be learning some useful new vocabulary.",
+      "zh": "和往常一样，我们将学习一些有用的新词汇。",
+      "start": 62.02,
+      "end": 65.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. well we're going to start with a quiz question of course Georgie.",
+      "zh": "好，我们当然先来一道测验题，Georgie。",
+      "start": 65.54,
+      "end": 69.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's a bit of a different one today.",
+      "zh": "今天这道有点不同。",
+      "start": 69.66,
+      "end": 71.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Dr Henning Holle studies the psychology of itching and he played some scratching sounds to the guests on the BBC World Service programme CrowdScience.",
+      "zh": "Henning Holle 博士研究 itching 的心理学，他向 BBC 世界服务节目《CrowdScience》的嘉宾播放了一些 scratching 的声音。",
+      "start": 72.36,
+      "end": 83.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now the question is, what is being scratched?",
+      "zh": "现在问题是，被 scratch 的是什么？",
+      "start": 84.26,
+      "end": 88.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "You have three choices.",
+      "zh": "你有三个选择。",
+      "start": 88.58,
+      "end": 89.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "A, an arm, B, a beard, or C, some jeans.",
+      "zh": "A，一条手臂，B，一把胡须，还是 C，一条牛仔裤。",
+      "start": 90.88,
+      "end": 96.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. well let's listen.",
+      "zh": "好，让我们听听。",
+      "start": 96.42,
+      "end": 98.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well that sounded a bit hairy so I'm going to go with B, a beard.",
+      "zh": "嗯，那听起来有点毛茸茸的，所以我选 B，一把胡须。",
+      "start": 107.11,
+      "end": 110.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well we'll find out at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓。",
+      "start": 111.23,
+      "end": 113.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Neil, I mentioned that my jumper was a bit itchy, but sometimes I feel itchy for no particular reason.",
+      "zh": "那么，Neil，我提到我的毛衣有点 itchy，但有时我无缘无故感到 itchy。",
+      "start": 113.61,
+      "end": 121.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So what's going on there?",
+      "zh": "那是怎么回事？",
+      "start": 122.53,
+      "end": 123.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, that's something that the listeners of BBC World Service programme CrowdScience also wondered.",
+      "zh": "嗯，这也是 BBC 世界服务节目《CrowdScience》的听众想知道的。",
+      "start": 124.53,
+      "end": 130.43
+    },
+    {
+      "speaker": "Neil",
+      "en": "They wanted to know the answer to that.",
+      "zh": "他们想知道答案。",
+      "start": 130.89,
+      "end": 132.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "The presenter, Anand Jagatia, spoke to itching expert Sonja Ständer to find out more. Let's listen.",
+      "zh": "主持人 Anand Jagatia 与 itching 专家 Sonja Ständer 交谈，以了解更多。让我们听听。",
+      "start": 133.05,
+      "end": 141.21
+    },
+    {
+      "speaker": "Anand Jagatia",
+      "en": "There's lots of science to unpack here.",
+      "zh": "这里有很多科学需要 unpack。",
+      "start": 141.43,
+      "end": 143.07
+    },
+    {
+      "speaker": "Anand Jagatia",
+      "en": "Sonja, what actually is itchiness?",
+      "zh": "Sonja，itchiness 到底是什么？",
+      "start": 143.07,
+      "end": 145.61
+    },
+    {
+      "speaker": "Sonja Ständer",
+      "en": "Yeah, so by scratching the skin we remove parasites or plants or anything that does not belong onto the skin.",
+      "zh": "是的，所以通过 scratching 皮肤，我们去除 parasites 或植物或任何不属于皮肤的东西。",
+      "start": 145.85,
+      "end": 153.03
+    },
+    {
+      "speaker": "Sonja Ständer",
+      "en": "And so we start to scratch at the very same area where we itch and remove it and it can no longer damage the skin and harm ourselves.",
+      "zh": "所以我们开始 scratch 我们 itch 的同一区域并去除它，它就不能再损害皮肤和伤害我们自己了。",
+      "start": 153.65,
+      "end": 164.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Anand says there's a lot of science to unpack about itchiness.",
+      "zh": "Anand 说关于 itchiness 有很多科学需要 unpack。",
+      "start": 165.21,
+      "end": 169.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Unpack here means explain.",
+      "zh": "这里的 unpack 意思是解释。",
+      "start": 169.67,
+      "end": 172.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sonja explains that when our skin feels itchy, we scratch it, and that helps to get rid of parasites and other harmful things on our skin.",
+      "zh": "Sonja 解释说，当我们的皮肤感到 itchy 时，我们 scratch 它，这有助于摆脱我们皮肤上的 parasites 和其他有害物质。",
+      "start": 172.73,
+      "end": 181.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Parasites are animals or plants that live on another animal and feed from them.",
+      "zh": "parasites 是生活在另一种动物身上并以它们为食的动物或植物。",
+      "start": 182.75,
+      "end": 188.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, itching is our skin's way of protecting itself against harmful parasites.",
+      "zh": "所以 Neil，itching 是我们的皮肤保护自己免受有害 parasites 侵害的方式。",
+      "start": 188.69,
+      "end": 193.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I have to say, all of this talk of itching and scratching is making me feel a bit itchy right now.",
+      "zh": "我必须说，所有这些关于 itching 和 scratching 的谈话让我现在感到有点 itchy。",
+      "start": 194.29,
+      "end": 199.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well that's interesting because Dr Henning Holle wanted to study whether just thinking about itching makes us more likely to feel itchy.",
+      "zh": "嗯，这很有趣，因为 Henning Holle 博士想研究仅仅思考 itching 是否会让我们更有可能感到 itchy。",
+      "start": 200.29,
+      "end": 209.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Henning and his team studied what happened when people watched videos of itching and scratching.",
+      "zh": "Henning 和他的团队研究了当人们观看 itching 和 scratching 视频时会发生什么。",
+      "start": 210.29,
+      "end": 215.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's listen to him speaking to BBC World Service programme Crowd Science.",
+      "zh": "让我们听他向 BBC 世界服务节目《Crowd Science》讲话。",
+      "start": 216.37,
+      "end": 220.87
+    },
+    {
+      "speaker": "Dr Henning Holle",
+      "en": "And what we found in this study was, yes, these scratching videos indeed made people feel itchier.",
+      "zh": "我们在这项研究中发现的是，是的，这些 scratching 视频确实让人们感到更 itchy。",
+      "start": 220.87,
+      "end": 228.27
+    },
+    {
+      "speaker": "Dr Henning Holle",
+      "en": "They also started to scratch themselves more spontaneously.",
+      "zh": "他们也开始更 spontaneously 地 scratch 自己。",
+      "start": 228.77,
+      "end": 232.53
+    },
+    {
+      "speaker": "Dr Henning Holle",
+      "en": "So the answer is basically yes, you can catch a scratch.",
+      "zh": "所以答案基本上是肯定的，你可以 catch a scratch。",
+      "start": 233.67,
+      "end": 236.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "In Henning's study, when people watched videos of scratching, they scratched themselves spontaneously.",
+      "zh": "在 Henning 的研究中，当人们观看 scratching 视频时，他们 spontaneously 地 scratch 自己。",
+      "start": 237.68,
+      "end": 243.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you do something spontaneously, you do it without being asked or without thinking.",
+      "zh": "如果你 spontaneously 做某事，你在没有被要求或没有思考的情况下做它。",
+      "start": 244.72,
+      "end": 249.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Henning concludes that yes, you can catch a scratch.",
+      "zh": "所以，Henning 得出结论，是的，你可以 catch a scratch。",
+      "start": 249.77,
+      "end": 254.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Just like you might catch an illness, catch in this context means get from someone else.",
+      "zh": "就像你可能 catch 一种疾病一样，在这种情况下 catch 意思是 从别人那里得到。",
+      "start": 254.99,
+      "end": 260.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. Georgie, I think it's time for the answer to my quiz question.",
+      "zh": "好，Georgie，我想是时候公布我的测验题答案了。",
+      "start": 261.8,
+      "end": 266.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "We had a clip of people scratching and you had to decide what is being scratched.",
+      "zh": "我们有一段人们 scratching 的片段，你必须决定被 scratch 的是什么。",
+      "start": 266.92,
+      "end": 274.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I said that was a beard.",
+      "zh": "我说那是一把胡须。",
+      "start": 274.76,
+      "end": 276.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, well, let's see if the people who are listening to this on the programme CrowdScience agreed.",
+      "zh": "好，让我们看看在节目《CrowdScience》中听这个的人是否同意。",
+      "start": 276.4,
+      "end": 283.5
+    },
+    {
+      "speaker": "Sonja Ständer",
+      "en": "It sounds like hairy skin, so I would go for the scalp.",
+      "zh": "它听起来像毛茸茸的皮肤，所以我会选头皮。",
+      "start": 284.98,
+      "end": 287.88
+    },
+    {
+      "speaker": "Anand Jagatia",
+      "en": "Yeah, I think it's beard or something, because it does sound like there's hair there.",
+      "zh": "是的，我想是胡须或什么，因为它确实听起来那里有毛发。",
+      "start": 288.2,
+      "end": 291.86
+    },
+    {
+      "speaker": "Dr Henning Holle",
+      "en": "It is definitely hairy skin and Anand was spot on, so it is indeed a beard scratch that we were listening to.",
+      "zh": "它肯定是毛茸茸的皮肤，Anand 说得很对，所以我们听到的确实是胡须 scratch。",
+      "start": 292.12,
+      "end": 297.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So I was right.",
+      "zh": "所以我答对了。",
+      "start": 298.76,
+      "end": 299.74
+    },
+    {
+      "speaker": "Neil",
+      "en": "You were.",
+      "zh": "你答对了。",
+      "start": 299.74,
+      "end": 300.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Okay, let's recap the vocabulary we learned in this program, starting with itch, which is an unpleasant feeling on your skin, and something can be described using the adjective itchy.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇，先从 itch 开始，它是你皮肤上的一种不愉快感觉，某事可以用形容词 itchy 来描述。",
+      "start": 300.98,
+      "end": 313.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "When you feel an itch, you often scratch it with your fingers by rubbing your nails on the skin.",
+      "zh": "当你感到 itch 时，你经常用手指通过在皮肤上摩擦指甲来 scratch 它。",
+      "start": 314.67,
+      "end": 320.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you unpack an idea or scientific concept, you explain it in clear detail.",
+      "zh": "如果你 unpack 一个想法或科学概念，你清楚详细地解释它。",
+      "start": 321.66,
+      "end": 326.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "A parasite is an animal or plant that lives on another animal and feeds on it.",
+      "zh": "parasite 是生活在另一种动物身上并以它为食的动物或植物。",
+      "start": 326.66,
+      "end": 333.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you do something spontaneously, you do it without being asked or without thinking.",
+      "zh": "如果你 spontaneously 做某事，你在没有被要求或没有思考的情况下做它。",
+      "start": 333.87,
+      "end": 338.93
+    },
+    {
+      "speaker": "Neil",
+      "en": "Catch can be used to mean get from someone else such as an illness.",
+      "zh": "catch 可以用来表示从别人那里得到，例如一种疾病。",
+      "start": 339.27,
+      "end": 344.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, you can catch a cold.",
+      "zh": "例如，你可以 catch a cold。",
+      "start": 344.37,
+      "end": 346.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again, our six minutes are up, but you can test what you've learned with the worksheet on our website, bbclearningenglish.com.",
+      "zh": "我们的六分钟又到了，但你可以在我们的网站 bbclearningenglish.com 上用练习题测试你学到的内容。",
+      "start": 347.05,
+      "end": 354.77
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thank you for joining us and goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 354.77,
+      "end": 356.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 356.87,
+      "end": 357.23
+    }
+  ],
+  "duration": 361.4,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/27/1ad00bb1-1de0-45dd-b56c-dc9e86816262.mp3",
+  "transcriptSource": "whisper"
+}

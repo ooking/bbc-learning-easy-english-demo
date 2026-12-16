@@ -1,0 +1,620 @@
+{
+  "id": "6me-261029",
+  "pid": "p0pk7d0p",
+  "title": "Is aircon the answer to a heating world?",
+  "date": "2026-10-29",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pk7c8b.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261029",
+  "vocab": [
+    {
+      "term": "life-saving",
+      "definition": "used to stop people from dying",
+      "zh": "救命的"
+    },
+    {
+      "term": "inhabit",
+      "definition": "live in",
+      "zh": "居住于"
+    },
+    {
+      "term": "the grid",
+      "definition": "the system or network that distributes electricity across different locations",
+      "zh": "电网"
+    },
+    {
+      "term": "vicious cycle",
+      "definition": "situation where one problem leads to another problem, which then makes the first problem worse, leading to a chain of events where each cause and effect makes the original problem even worse",
+      "zh": "恶性循环"
+    },
+    {
+      "term": "passive cooling",
+      "definition": "making a building cooler without using a lot of power",
+      "zh": "被动降温"
+    },
+    {
+      "term": "shading",
+      "definition": "blocking the Sun's light and heat",
+      "zh": "遮阳"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to 6 Minute English from BBC Learning English. I'm Georgie.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Georgie。",
+      "start": 0.0,
+      "end": 4.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 4.64,
+      "end": 5.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Did you know there is now a video version of this podcast?",
+      "zh": "你知道吗，这个播客现在有视频版了？",
+      "start": 5.4,
+      "end": 8.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "Find it at bbclearningenglish.com.",
+      "zh": "在 bbclearningenglish.com 上找到它。",
+      "start": 8.86,
+      "end": 10.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, we've just had a really hot summer in the UK.",
+      "zh": "那么 Neil，我们在英国刚经历了一个非常炎热的夏天。",
+      "start": 13.44,
+      "end": 16.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Did you have air conditioning in your house?",
+      "zh": "你家有空调吗？",
+      "start": 16.62,
+      "end": 19.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "I didn't have air conditioning in my house.",
+      "zh": "我家没有空调。",
+      "start": 19.48,
+      "end": 21.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "I wish I had because it was really hot and I couldn't sleep.",
+      "zh": "我希望我有，因为天气真的很热，我睡不着。",
+      "start": 21.96,
+      "end": 25.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, I had one of those big fans which didn't always do its job, But there is a really serious side to this.",
+      "zh": "不，我有一台那种大风扇，并不总是管用。但这有一个非常严肃的一面。",
+      "start": 26.12,
+      "end": 32.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Heat records continue to be broken around the world.",
+      "zh": "世界各地的高温纪录不断被打破。",
+      "start": 32.64,
+      "end": 35.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You may be feeling that summers are getting too hot.",
+      "zh": "你可能觉得夏天变得太热了。",
+      "start": 35.78,
+      "end": 38.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Have you been using air conditioning more to cope?",
+      "zh": "你是否更多地使用空调来应对？",
+      "start": 38.8,
+      "end": 41.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If so, you're not alone.",
+      "zh": "如果是这样，你并不孤单。",
+      "start": 41.9,
+      "end": 43.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Experts are predicting that 10 new air conditioning units will be installed every second for the next 30 years.",
+      "zh": "专家预测，在未来 30 年里，每秒将安装 10 台新的空调。",
+      "start": 43.8,
+      "end": 50.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today on 6 Minute English we're talking about this and whether air conditioning really is the best way to cope with a warming world.",
+      "zh": "今天在《6 Minute English》中，我们要谈论这一点，以及空调是否真的是应对变暖世界的最佳方式。",
+      "start": 50.8,
+      "end": 57.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. as always Neil, we'll start with a quiz question.",
+      "zh": "好，和往常一样，Neil，我们先来一道测验题。",
+      "start": 57.6,
+      "end": 61.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So modern air conditioning was invented in 1902, but what was it originally used for?",
+      "zh": "现代空调发明于 1902 年，但它最初是用来做什么的？",
+      "start": 62.6,
+      "end": 68.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is it A, to protect people in hospitals, B, to dry ink, or C, to clean air?",
+      "zh": "是 A，保护医院里的人，B，干燥墨水，还是 C，净化空气？",
+      "start": 68.7,
+      "end": 75.1
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I have absolutely no idea Georgie.",
+      "zh": "嗯，我完全不知道，Georgie。",
+      "start": 75.5,
+      "end": 78.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm going to guess and say C, clean air.",
+      "zh": "我猜 C，净化空气。",
+      "start": 78.74,
+      "end": 81.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, Neil, we'll find out the answer at the end of the program.",
+      "zh": "好，Neil，我们将在节目结尾揭晓答案。",
+      "start": 81.86,
+      "end": 84.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. Georgie, we've been talking about how uncomfortable the hot weather can make you feel in the summer.",
+      "zh": "好，Georgie，我们一直在谈论夏天炎热的天气会让你感到多么不舒服。",
+      "start": 84.88,
+      "end": 91.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is air conditioning all about comfort though?",
+      "zh": "但空调全是关于舒适吗？",
+      "start": 91.66,
+      "end": 93.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, it's not just about comfort.",
+      "zh": "不，不只是关于舒适。",
+      "start": 94.5,
+      "end": 96.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Summer heat can be a real health issue as well.",
+      "zh": "夏季高温也可能是一个真正的健康问题。",
+      "start": 96.4,
+      "end": 99.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's thought that across Europe over 30,000 people died as a result of this summer's heat.",
+      "zh": "据认为，在整个欧洲，有超过 30,000 人因今年夏天的炎热而死亡。",
+      "start": 99.74,
+      "end": 105.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Dr Radhika Khosla, an expert in climatology, told BBC World Service's The Climate Question how important air conditioning can be.",
+      "zh": "气候学专家 Radhika Khosla 博士告诉 BBC 世界服务的《The Climate Question》，空调有多重要。",
+      "start": 105.62,
+      "end": 113.76
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "Actually, air conditioning is life -saving.",
+      "zh": "实际上，空调是 life-saving 的。",
+      "start": 113.76,
+      "end": 116.96
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "You know, in Singapore, when Lee Kuan Yew was asked what made civilization possible in the tropics, he said it was air conditioning.",
+      "zh": "你知道，在新加坡，当李光耀被问到什么使热带地区的文明成为可能时，他说是空调。",
+      "start": 117.56,
+      "end": 125.88
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "And there are so many large parts of the world where we would not be able to inhabit if we did not have air conditioning.",
+      "zh": "世界上有许多大片地区，如果没有空调，我们将无法 inhabit。",
+      "start": 126.4,
+      "end": 131.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, Radhika is saying that air conditioning is life -saving.",
+      "zh": "所以，Radhika 是说空调是 life-saving 的。",
+      "start": 132.3,
+      "end": 136.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "It literally stops people from dying.",
+      "zh": "它真的能阻止人们死亡。",
+      "start": 136.18,
+      "end": 138.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, and she makes the point that there are many parts of the world that we would not be able to inhabit – that means live in – without this technology.",
+      "zh": "是的，她指出，世界上许多地方如果没有这项技术，我们将无法 inhabit，意思是居住。",
+      "start": 139.14,
+      "end": 147.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK Georgie, so it sounds like air conditioning has a lot of good things about it.",
+      "zh": "好，Georgie，听起来空调有很多好处。",
+      "start": 147.84,
+      "end": 152.8
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is it all positive though?",
+      "zh": "但它全是积极的吗？",
+      "start": 152.94,
+      "end": 154.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, there are some serious downsides, so one big problem with air conditioning is the amount of energy it uses.",
+      "zh": "不，有一些严重的缺点，空调的一个大问题是它使用的能源量。",
+      "start": 154.46,
+      "end": 160.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's hear more from Radhika talking to The Climate Question.",
+      "zh": "让我们听听 Radhika 在《The Climate Question》中谈更多。",
+      "start": 161.0,
+      "end": 164.0
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "When air conditioning becomes the first go -to solution for how we deal with the increased prolonged and extreme heat that we're going to face and are facing.",
+      "zh": "当空调成为我们应对将要面对和正在面对的更 prolonged 和极端高温的首选解决方案时。",
+      "start": 164.89,
+      "end": 175.23
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "It places stresses across the system that is not able to be met.",
+      "zh": "它给整个系统带来无法满足的压力。",
+      "start": 175.75,
+      "end": 180.07
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "So, you know, we're going to see the grid collapse.",
+      "zh": "所以，你知道，我们将看到 the grid 崩溃。",
+      "start": 180.39,
+      "end": 182.33
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "We're going to see emissions rise.",
+      "zh": "我们将看到排放增加。",
+      "start": 182.53,
+      "end": 184.23
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "We're going to see all kinds of other impacts that actually are quite detrimental.",
+      "zh": "我们将看到各种其他实际上非常有害的影响。",
+      "start": 184.69,
+      "end": 189.29
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "And we reach a vicious cycle because then you're in a world where it's getting warmer.",
+      "zh": "我们陷入了一个 vicious cycle，因为你处在一个正在变暖的世界中。",
+      "start": 189.49,
+      "end": 194.41
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "We're using air conditioning to be able to protect ourselves.",
+      "zh": "我们使用空调来保护自己。",
+      "start": 194.51,
+      "end": 197.79
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "That's leading to more emissions and more energy use that is then making the world warmer and then we need more air conditioning.",
+      "zh": "这导致更多排放和更多能源使用，然后使世界变暖，然后我们需要更多空调。",
+      "start": 197.79,
+      "end": 203.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "We heard about the grid.",
+      "zh": "我们听到了 the grid。",
+      "start": 204.11,
+      "end": 205.39
+    },
+    {
+      "speaker": "Neil",
+      "en": "The grid is the network that distributes electricity across towns, cities and countries.",
+      "zh": "the grid 是在城镇、城市和国家之间分配电力的网络。",
+      "start": 205.45,
+      "end": 211.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "If people are trying to use more electricity than it can cope with, then the grid can collapse.",
+      "zh": "如果人们试图使用的电力超过它能承受的，那么 the grid 可能会崩溃。",
+      "start": 211.65,
+      "end": 216.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "You get power cuts, which is when you can't get any electricity.",
+      "zh": "你会遇到停电，就是你无法获得任何电力。",
+      "start": 216.95,
+      "end": 220.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We heard that air conditioning creates emissions, which can lead the world to warm up, which means we then need more air conditioning.",
+      "zh": "我们听说空调产生排放，这可能导致世界变暖，这意味着我们然后需要更多空调。",
+      "start": 221.39,
+      "end": 228.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This makes the world even warmer and so on.",
+      "zh": "这使世界变得更暖，依此类推。",
+      "start": 229.07,
+      "end": 231.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And Radhika calls this a vicious cycle.",
+      "zh": "Radhika 称这为 vicious cycle。",
+      "start": 232.27,
+      "end": 234.43
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A vicious cycle or a vicious circle is where a solution to a problem actually makes it worse, which means you have to do more and that makes the problem even worse still.",
+      "zh": "vicious cycle 或 vicious circle 是指一个问题的解决方案实际上使它变得更糟，这意味着你必须做更多，而这使问题变得更糟。",
+      "start": 234.81,
+      "end": 245.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. well that sounds like a bit of a problem.",
+      "zh": "好，这听起来有点问题。",
+      "start": 246.08,
+      "end": 248.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "What are the solutions?",
+      "zh": "解决方案是什么？",
+      "start": 248.74,
+      "end": 249.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, Radhika says that there are some things we should try first before using air conditioning, which will still be important.",
+      "zh": "嗯，Radhika 说，在使用空调之前，我们应该先尝试一些事情，空调仍然会很重要。",
+      "start": 250.32,
+      "end": 257.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Here she is again talking to The Climate Question.",
+      "zh": "这是她再次在《The Climate Question》中谈话。",
+      "start": 257.48,
+      "end": 260.26
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "So one of the most important things is to do passive cooling first.",
+      "zh": "所以最重要的事情之一是先做 passive cooling。",
+      "start": 261.28,
+      "end": 265.44
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "Now passive cooling is when we take steps to provide thermal comfort that are not energy intensive.",
+      "zh": "passive cooling 是当我们采取措施提供热舒适，而这些措施不是能源密集型的。",
+      "start": 265.86,
+      "end": 272.96
+    },
+    {
+      "speaker": "Dr Radhika Khosla",
+      "en": "Some of the most important ones are first to cut solar gain which is through things like shading.",
+      "zh": "其中最重要的一些是首先减少太阳得热，这通过 shading 等方式实现。",
+      "start": 273.74,
+      "end": 279.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Passive cooling is where you cool your house down without using a lot of energy.",
+      "zh": "passive cooling 是你在不使用大量能源的情况下让房子凉下来。",
+      "start": 280.44,
+      "end": 284.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, heat from the sun can be blocked by shading, which could be with trees, curtains, or blinds.",
+      "zh": "是的，来自太阳的热量可以通过 shading 阻挡，这可以用树木、窗帘或百叶窗。",
+      "start": 285.52,
+      "end": 291.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Georgie, so passive cooling and shading, that sounds really easy.",
+      "zh": "好，Georgie，所以 passive cooling 和 shading，听起来真的很容易。",
+      "start": 291.6,
+      "end": 295.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is it that simple?",
+      "zh": "就这么简单吗？",
+      "start": 295.4,
+      "end": 296.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, that's not all we have to do.",
+      "zh": "不，这不是我们必须做的全部。",
+      "start": 296.72,
+      "end": 298.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Radhika also talks about the importance of using sustainable energy to power the air conditioning that we still will need.",
+      "zh": "Radhika 还谈到了使用可持续能源为我们仍然需要的空调供电的重要性。",
+      "start": 298.88,
+      "end": 305.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, Georgie, it's time I think for you to give the answer to the question you asked us.",
+      "zh": "好，Georgie，我想是时候你给出你问我们的问题的答案了。",
+      "start": 306.31,
+      "end": 310.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, Neil, I asked you what modern air conditioning was used for when it was first invented in 1902.",
+      "zh": "是的，Neil，我问你现代空调在 1902 年首次发明时是用来做什么的。",
+      "start": 310.81,
+      "end": 317.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I had a wild guess.",
+      "zh": "我胡乱猜了一个。",
+      "start": 317.77,
+      "end": 320.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "I said, c) to clean air, but you know what, I'm feeling pretty confident now.",
+      "zh": "我说 c) 净化空气，但你知道吗，我现在感觉相当自信。",
+      "start": 320.55,
+      "end": 324.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sadly, you are incorrect.",
+      "zh": "遗憾的是，你答错了。",
+      "start": 325.15,
+      "end": 326.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The correct answer was b) to dry ink.",
+      "zh": "正确答案是 b) 干燥墨水。",
+      "start": 327.01,
+      "end": 329.15
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It was invented by Willis Carrier at a printing company in Brooklyn, New York.",
+      "zh": "它是由 Willis Carrier 在纽约布鲁克林的一家印刷公司发明的。",
+      "start": 329.43,
+      "end": 333.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. let's recap the vocabulary we learned in this program starting with life -saving, which describes something that stops people from dying.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇，先从 life-saving 开始，它描述阻止人们死亡的事物。",
+      "start": 333.85,
+      "end": 342.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If it's possible to inhabit somewhere, that means it's possible to live there.",
+      "zh": "如果有可能 inhabit 某处，那意味着有可能住在那里。",
+      "start": 342.93,
+      "end": 346.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "The grid is the system or network that distributes electricity across towns, cities and countries.",
+      "zh": "the grid 是在城镇、城市和国家之间分配电力的系统或网络。",
+      "start": 347.17,
+      "end": 353.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A vicious cycle is where a solution to a problem also makes it worse, meaning the problem just keeps getting even worse as you try to fix it.",
+      "zh": "vicious cycle 是指一个问题的解决方案也使它变得更糟，意味着当你试图解决它时，问题只会变得更糟。",
+      "start": 353.95,
+      "end": 362.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "Passive cooling is where you make a building cooler without using a lot of power.",
+      "zh": "passive cooling 是你在不使用大量电力的情况下让建筑物更凉爽。",
+      "start": 362.41,
+      "end": 367.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And shading is blocking the sun's light and heat.",
+      "zh": "shading 是阻挡太阳的光和热。",
+      "start": 368.35,
+      "end": 371.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟又到了。",
+      "start": 371.07,
+      "end": 372.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Test what you've learned with the worksheet on our website, bbclearningenglish.com.",
+      "zh": "在我们的网站 bbclearningenglish.com 上用练习题测试你学到的内容。",
+      "start": 373.03,
+      "end": 377.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Thank you for joining us. Goodbye. Goodbye.",
+      "zh": "感谢收听。再见。再见。",
+      "start": 377.55,
+      "end": 379.51
+    }
+  ],
+  "duration": 379.9,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/05/994db4dd-d3ca-4267-a717-915fcdc656d1.mp3",
+  "transcriptSource": "whisper"
+}

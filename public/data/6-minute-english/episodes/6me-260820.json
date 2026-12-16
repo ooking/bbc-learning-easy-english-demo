@@ -1,0 +1,529 @@
+{
+  "id": "6me-260820",
+  "pid": "p0p5h8tg",
+  "title": "Sharing the road with driverless cars",
+  "date": "2026-08-20",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0p5h6cg.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260820",
+  "vocab": [
+    {
+      "term": "(make) eye contact",
+      "definition": "look directly into someone's eyes",
+      "zh": "眼神接触；对视"
+    },
+    {
+      "term": "wave",
+      "definition": "raise your hand and move it from side to side as a greeting or to communicate with someone",
+      "zh": "挥手"
+    },
+    {
+      "term": "alert",
+      "definition": "warn someone of potential danger",
+      "zh": "提醒；警告"
+    },
+    {
+      "term": "animation",
+      "definition": "display of moving images",
+      "zh": "动画"
+    },
+    {
+      "term": "glance",
+      "definition": "quick and brief look",
+      "zh": "一瞥"
+    },
+    {
+      "term": "jaywalking",
+      "definition": "(American English) crossing the road where it is not allowed or without taking care",
+      "zh": "乱穿马路（美式英语）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "6 Minute English from bbclearningenglish.com.",
+      "zh": "来自 bbclearningenglish.com 的《6 Minute English》。",
+      "start": 0.0,
+      "end": 5.7
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Phil.",
+      "zh": "你好，这是 BBC Learning English 的《6 Minute English》，我是 Phil。",
+      "start": 7.36,
+      "end": 12.88
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And I'm Pippa.",
+      "zh": "我是 Pippa。",
+      "start": 12.98,
+      "end": 14.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "Here at 6 Minute English we love discussing new tech.",
+      "zh": "在《6 Minute English》，我们喜欢讨论新技术。",
+      "start": 14.32,
+      "end": 18.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "One of the most controversial technologies of recent years is driverless cars, also known as self -driving cars, autonomous cars, or robotaxis.",
+      "zh": "近年来最有争议的技术之一是无人驾驶汽车，也称为自动驾驶汽车、autonomous cars 或 robotaxis。",
+      "start": 18.5,
+      "end": 29.12
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Many people say they wouldn't feel safe in a car without a human driver, but there are concerns from other road users too.",
+      "zh": "许多人说他们在没有人类司机的汽车里不会感到安全，但其他道路使用者也有担忧。",
+      "start": 29.12,
+      "end": 37.48
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Pedestrians, runners and cyclists.",
+      "zh": "行人、跑步者和骑行者。",
+      "start": 37.88,
+      "end": 39.96
+    },
+    {
+      "speaker": "Pippa",
+      "en": "How will driverless cars interact with them?",
+      "zh": "无人驾驶汽车将如何与他们互动？",
+      "start": 40.46,
+      "end": 42.9
+    },
+    {
+      "speaker": "Pippa",
+      "en": "It's a problem Professor Stephen Brewster from Glasgow University has been working on.",
+      "zh": "这是格拉斯哥大学的 Stephen Brewster 教授一直在研究的问题。",
+      "start": 43.42,
+      "end": 48.5
+    },
+    {
+      "speaker": "Pippa",
+      "en": "He explained more to BBC World Service programme TechLife.",
+      "zh": "他向 BBC 世界服务节目《TechLife》做更多解释。",
+      "start": 48.8,
+      "end": 52.48
+    },
+    {
+      "speaker": "Stephen Brewster",
+      "en": "If you're outside of the vehicle right now you can see the driver inside the vehicle. you can wave to them, they can see you, you can make eye contact.",
+      "zh": "如果你现在在车辆外面，你可以看到车辆里面的司机。你可以向他们 wave，他们可以看到你，你可以 make eye contact。",
+      "start": 52.76,
+      "end": 58.68
+    },
+    {
+      "speaker": "Stephen Brewster",
+      "en": "When you come to an autonomous vehicle, there's no person in the driving seat.",
+      "zh": "当你来到一辆 autonomous 车辆时，驾驶座上没有人。",
+      "start": 59.22,
+      "end": 62.9
+    },
+    {
+      "speaker": "Stephen Brewster",
+      "en": "So how do you negotiate whether they're going to go, whether they're going to let you go?",
+      "zh": "那么你如何协商他们是否要走，是否要让你走？",
+      "start": 63.42,
+      "end": 68.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "On my walk to work, I need to cross the road.",
+      "zh": "在我步行上班的路上，我需要过马路。",
+      "start": 68.62,
+      "end": 71.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "Usually a driver makes eye contact with me.",
+      "zh": "通常司机与我 make eye contact。",
+      "start": 71.6,
+      "end": 74.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "They look directly into my eyes and then wave me across.",
+      "zh": "他们直接看着我的眼睛，然后 wave 我过去。",
+      "start": 74.26,
+      "end": 77.72
+    },
+    {
+      "speaker": "Phil",
+      "en": "To wave means to raise your hand and move it from side to side.",
+      "zh": "wave 意思是举起你的手并左右移动它。",
+      "start": 78.26,
+      "end": 82.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's a gesture for saying hello, or a way of telling a person to do something.",
+      "zh": "这是说你好的手势，或告诉一个人做某事的方式。",
+      "start": 82.3,
+      "end": 87.18
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Luckily Phil, you usually arrive safely at work, and as yet there aren't any driverless cars in London.",
+      "zh": "幸运的是 Phil，你通常安全到达工作地点，目前伦敦还没有无人驾驶汽车。",
+      "start": 87.72,
+      "end": 94.3
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But Phil, how would you feel about crossing that road in front of a robotaxi?",
+      "zh": "但 Phil，你对在 robotaxi 前面过那条马路有什么感觉？",
+      "start": 94.9,
+      "end": 99.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, maybe a little bit nervous, I might wait for it to go and go behind it or something.",
+      "zh": "嗯，也许有点紧张，我可能会等它走，然后从它后面走或什么。",
+      "start": 100.14,
+      "end": 104.8
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Mmm, yeah, I get that.",
+      "zh": "嗯，是的，我理解。",
+      "start": 105.06,
+      "end": 106.8
+    },
+    {
+      "speaker": "Pippa",
+      "en": "I think maybe as we get more used to these technologies, we'll get more used to dealing with them and when to cross.",
+      "zh": "我想也许随着我们更习惯这些技术，我们会更习惯处理它们以及何时过马路。",
+      "start": 106.84,
+      "end": 114.36
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But in this episode we investigate the tech helping driverless cars communicate on the roads.",
+      "zh": "但在本期节目中，我们调查帮助无人驾驶汽车在道路上沟通的技术。",
+      "start": 114.68,
+      "end": 120.78
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We'll learn some useful new words and phrases and as usual you'll find all the vocabulary on our website, bbclearningenglish.com.",
+      "zh": "我们将学习一些有用的新单词和短语，和往常一样，你将在我们的网站 bbclearningenglish.com 上找到所有词汇。",
+      "start": 121.22,
+      "end": 129.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "But first I have a question for you, Pippa.",
+      "zh": "但首先我有个问题问你，Pippa。",
+      "start": 130.12,
+      "end": 133.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "As you mentioned we don't have self -driving cars here in London yet.",
+      "zh": "正如你提到的，我们在伦敦还没有自动驾驶汽车。",
+      "start": 133.62,
+      "end": 137.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "So which city was the first to have fully driverless robotaxis on the streets?",
+      "zh": "那么哪个城市是第一个在街道上有完全无人驾驶 robotaxis 的？",
+      "start": 138.04,
+      "end": 144.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "Was it A, Philadelphia, B, Phoenix, or C, San Francisco?",
+      "zh": "是 A，费城，B，凤凰城，还是 C，旧金山？",
+      "start": 144.56,
+      "end": 149.5
+    },
+    {
+      "speaker": "Pippa",
+      "en": "I'm going to say B, Phoenix, because I think it's quite a car-friendly city.",
+      "zh": "我说 B，凤凰城，因为我想它是一个相当汽车友好的城市。",
+      "start": 150.08,
+      "end": 156.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. well, we will find out the answer, but at the end of the program.",
+      "zh": "好，我们将揭晓答案，但在节目结尾。",
+      "start": 156.4,
+      "end": 160.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "Because accidents are often caused by not seeing the oncoming danger, Professor Brewster wants to make driverless cars more visible.",
+      "zh": "因为事故通常是由没有看到迎面而来的危险引起的，Brewster 教授想让无人驾驶汽车更显眼。",
+      "start": 161.06,
+      "end": 169.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "He discussed his work with BBC TechLife's presenter Chris Vallance.",
+      "zh": "他与 BBC《TechLife》主持人 Chris Vallance 讨论了他的工作。",
+      "start": 169.3,
+      "end": 174.78
+    },
+    {
+      "speaker": "Chris Vallance",
+      "en": "What kind of signals worked in terms of alerting pedestrians and runners and cyclists to the intentions of the vehicle?",
+      "zh": "什么样的信号在 alerting 行人、跑步者和骑行者车辆意图方面有效？",
+      "start": 175.22,
+      "end": 183.5
+    },
+    {
+      "speaker": "Stephen Brewster",
+      "en": "We tested two things, we tested animations and fixed -coloured light rings.",
+      "zh": "我们测试了两件事，我们测试了 animations 和固定颜色的光环。",
+      "start": 183.86,
+      "end": 188.56
+    },
+    {
+      "speaker": "Stephen Brewster",
+      "en": "The animations, they work well for pedestrians, but when it came to runners and cyclists they have much less time to make their decisions.",
+      "zh": "animations，它们对行人有效，但对于跑步者和骑行者，他们做决定的时间少得多。",
+      "start": 189.14,
+      "end": 195.52
+    },
+    {
+      "speaker": "Stephen Brewster",
+      "en": "And so if you do a quick glance at a vehicle, you don't really see the animation.",
+      "zh": "所以如果你快速 glance 一辆车，你真的看不到 animation。",
+      "start": 195.52,
+      "end": 199.06
+    },
+    {
+      "speaker": "Pippa",
+      "en": "It's important to alert people to driverless cars.",
+      "zh": "alert 人们注意无人驾驶汽车很重要。",
+      "start": 199.72,
+      "end": 203.36
+    },
+    {
+      "speaker": "Pippa",
+      "en": "To alert somebody means to warn them about a potential danger.",
+      "zh": "alert 某人意思是警告他们潜在的危险。",
+      "start": 203.76,
+      "end": 207.54
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Some cars do this with animations, displays of moving images, for example a green man walking to signal it's safe to cross.",
+      "zh": "一些汽车用 animations 来做这件事，移动图像的显示，例如一个绿人走路表示可以安全过马路。",
+      "start": 207.96,
+      "end": 216.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "Animations alert pedestrians, but are not suitable for runners and cyclists who are travelling too fast to react, they only have time for a glance.",
+      "zh": "animations alert 行人，但不适合跑步者和骑行者，他们移动太快无法反应，他们只有时间 glance。",
+      "start": 216.84,
+      "end": 225.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "A glance at something means a quick look.",
+      "zh": "glance 某事意思是快速看一眼。",
+      "start": 226.28,
+      "end": 229.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "So instead, Stephen's team used coloured light rings, similar to traffic lights, to warn cyclists and runners.",
+      "zh": "所以相反，Stephen 的团队使用了类似交通灯的彩色光环来警告骑行者和跑步者。",
+      "start": 229.62,
+      "end": 236.54
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Culture is another problem.",
+      "zh": "文化是另一个问题。",
+      "start": 236.96,
+      "end": 238.78
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The meaning of body language can change.",
+      "zh": "肢体语言的含义可以改变。",
+      "start": 239.24,
+      "end": 241.42
+    },
+    {
+      "speaker": "Pippa",
+      "en": "For example, hand waving can mean, please proceed in one culture.",
+      "zh": "例如，挥手在一种文化中可能意味着请继续。",
+      "start": 241.68,
+      "end": 245.86
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But thank you in another.",
+      "zh": "但在另一种文化中意味着谢谢。",
+      "start": 246.26,
+      "end": 247.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "Ammar Al-Taie is a researcher at the Advanced Institute of Science and Technology in South Korea.",
+      "zh": "Ammar Al-Taie 是韩国先进科学技术研究所的研究员。",
+      "start": 247.66,
+      "end": 253.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "Here, Ammar tells BBC World Service's Tech Life, why Korean culture is especially suited to self -driving cars.",
+      "zh": "在这里，Ammar 告诉 BBC 世界服务的《TechLife》，为什么韩国文化特别适合自动驾驶汽车。",
+      "start": 254.18,
+      "end": 262.7
+    },
+    {
+      "speaker": "Ammar Al-Taie",
+      "en": "In South Korea, for example, jaywalking is illegal, whereas in the UK, you know, we tend to jaywalk a lot.",
+      "zh": "例如，在韩国，jaywalking 是非法的，而在英国，你知道，我们倾向于 jaywalk 很多。",
+      "start": 263.08,
+      "end": 268.52
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Jaywalking is an American English word.",
+      "zh": "jaywalking 是一个美式英语词。",
+      "start": 268.84,
+      "end": 271.4
+    },
+    {
+      "speaker": "Pippa",
+      "en": "It means crossing the road at a place where crossing is not allowed, or without taking care.",
+      "zh": "它意味着在不允许过马路的地方过马路，或不小心。",
+      "start": 271.72,
+      "end": 276.98
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Unlike Britain, jaywalking",
+      "zh": "与英国不同，jaywalking",
+      "start": 277.4,
+      "end": 278.54
+    },
+    {
+      "speaker": "Pippa",
+      "en": "is rare in South Korea, making the country safer for autonomous cars.",
+      "zh": "在韩国很少见，使该国对 autonomous 汽车更安全。",
+      "start": 278.72,
+      "end": 283.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "We've heard a lot about making driverless cars safer, and with plans to introduce them to London later this year, we'll soon see how safe they really are.",
+      "zh": "我们听到了很多关于使无人驾驶汽车更安全的信息，随着计划今年晚些时候将它们引入伦敦，我们很快就会看到它们到底有多安全。",
+      "start": 283.96,
+      "end": 294.28
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Now, isn't it time to reveal the answer to your question, Phil?",
+      "zh": "现在，不是时候揭晓你的问题的答案了吗，Phil？",
+      "start": 294.44,
+      "end": 297.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "I asked you which city was the first to have self -driving cars on the road, and you said It was Phoenix.",
+      "zh": "我问你哪个城市是第一个在道路上有自动驾驶汽车的，你说它是凤凰城。",
+      "start": 298.18,
+      "end": 304.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that is the correct answer.",
+      "zh": "那是正确答案。",
+      "start": 304.94,
+      "end": 307.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "Phoenix, Arizona, was the first city in the world to have self -driving cars operating on public roads without a human safety driver, and that was in 2017.",
+      "zh": "亚利桑那州凤凰城是世界上第一个在公共道路上运营没有人类安全司机的自动驾驶汽车的城市，那是在 2017 年。",
+      "start": 307.96,
+      "end": 316.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's recap the vocabulary we've learnt, starting with eye contact, looking directly into someone's eyes.",
+      "zh": "让我们回顾我们学到的词汇，先从 eye contact 开始，直接看着某人的眼睛。",
+      "start": 317.26,
+      "end": 324.6
+    },
+    {
+      "speaker": "Pippa",
+      "en": "To wave at someone is a way of saying, hi, by raising your hand and waving it from side to side.",
+      "zh": "wave 某人是一种说嗨的方式，通过举起你的手并左右 wave 它。",
+      "start": 325.02,
+      "end": 330.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you alert someone, you warn them of potential danger.",
+      "zh": "如果你 alert 某人，你警告他们潜在的危险。",
+      "start": 330.62,
+      "end": 334.3
+    },
+    {
+      "speaker": "Pippa",
+      "en": "An animation is a display made up of moving images.",
+      "zh": "animation 是由移动图像组成的显示。",
+      "start": 334.52,
+      "end": 338.26
+    },
+    {
+      "speaker": "Phil",
+      "en": "A glance is a quick brief look at something.",
+      "zh": "glance 是快速简短地看某事。",
+      "start": 338.64,
+      "end": 341.36
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And finally, the American English term jaywalking means crossing the road where you're not supposed to.",
+      "zh": "最后，美式英语术语 jaywalking 意味着在你不应该的地方过马路。",
+      "start": 341.86,
+      "end": 347.98
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟又到了。",
+      "start": 348.32,
+      "end": 350.24
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If you'd like to hear more programmes about technology, you'll find plenty on our tech topic page, all on our website, and there you'll also find a quiz and worksheet for this episode. Visit bbclearningenglish.com.",
+      "zh": "如果你想听更多关于技术的节目，你将在我们的技术主题页面上找到很多，都在我们的网站上，在那里你还会找到本期节目的测验和练习题。访问 bbclearningenglish.com。",
+      "start": 350.24,
+      "end": 362.84
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We'll see you again soon, but for now it's goodbye.",
+      "zh": "我们很快再见，但现在再见。",
+      "start": 362.84,
+      "end": 366.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 367.02,
+      "end": 373.03
+    }
+  ],
+  "duration": 375.4,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/27/fb8075b3-dc62-4e77-b4b5-2ad03250dad4.mp3",
+  "transcriptSource": "whisper"
+}

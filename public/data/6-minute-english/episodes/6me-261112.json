@@ -1,0 +1,529 @@
+{
+  "id": "6me-261112",
+  "pid": "p0pmkr5c",
+  "title": "Learning from different generations",
+  "date": "2026-11-12",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pmkqml.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261122",
+  "vocab": [
+    {
+      "term": "generation",
+      "definition": "group of people who are of a similar age",
+      "zh": "一代人；世代"
+    },
+    {
+      "term": "fill a void",
+      "definition": "help to feel better after experiencing loss",
+      "zh": "填补空虚"
+    },
+    {
+      "term": "such and such",
+      "definition": "reference to something without giving a specific example",
+      "zh": "某某；诸如此类"
+    },
+    {
+      "term": "hear on the grapevine",
+      "definition": "hear a rumour",
+      "zh": "听到小道消息"
+    },
+    {
+      "term": "break down stereotypes",
+      "definition": "find evidence that common beliefs about a group of people are untrue",
+      "zh": "打破刻板印象"
+    },
+    {
+      "term": "lively",
+      "definition": "loud and with lots of energy",
+      "zh": "热闹的；充满活力的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hello, welcome to 6 Minute English from BBC Learning English. I'm Phil.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Phil。",
+      "start": 0.0,
+      "end": 5.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 5.22,
+      "end": 6.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Did you know that you can now watch a video version of this podcast?",
+      "zh": "你知道吗，你现在可以观看这个播客的视频版了？",
+      "start": 6.48,
+      "end": 10.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Find it at bbclearningenglish.com.",
+      "zh": "在 bbclearningenglish.com 上找到它。",
+      "start": 10.7,
+      "end": 13.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "So Georgie, do you often spend time with people who are much older than you or much younger than you?",
+      "zh": "那么 Georgie，你经常和比你大很多或小很多的人相处吗？",
+      "start": 16.42,
+      "end": 23.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I do actually because I'm in a choir so there's quite a wide range of ages, lots of older people, lots of younger people.",
+      "zh": "我确实会，因为我在一个合唱团里，所以年龄范围很广，有很多老年人，也有很多年轻人。",
+      "start": 23.44,
+      "end": 30.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "We can call an age group of people a generation.",
+      "zh": "我们可以把一个年龄组的人称为一个 generation。",
+      "start": 30.9,
+      "end": 35.18
+    },
+    {
+      "speaker": "Phil",
+      "en": "And you might feel that it's difficult to understand or agree with people from a different generation.",
+      "zh": "你可能会觉得很难理解或认同不同 generation 的人。",
+      "start": 35.62,
+      "end": 42.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "Today on 6 Minute English, we're going to be finding out about a project that is gathering together the oldest people – that's those that are retired – with the youngest, and that's children who attend nursery.",
+      "zh": "今天在《6 Minute English》中，我们将了解一个项目，它把最年长的人——也就是退休的人——和最年轻的人——也就是上托儿所的孩子——聚集在一起。",
+      "start": 42.66,
+      "end": 55.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we'll be asking the question, what can we learn from different generations?",
+      "zh": "我们还将问这个问题：我们能从不同世代中学到什么？",
+      "start": 55.2,
+      "end": 60.94
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's start with our quiz question, Georgie.",
+      "zh": "我们先来测验题，Georgie。",
+      "start": 61.84,
+      "end": 64.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "What generation would someone born in 1982 be in?",
+      "zh": "1982 年出生的人属于哪个世代？",
+      "start": 64.82,
+      "end": 69.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "Is it A, generation X, B, millennial or C, gen Z?",
+      "zh": "是 A，X 世代，B，千禧一代，还是 C，Z 世代？",
+      "start": 70.42,
+      "end": 77.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, I'm going to go with generation X.",
+      "zh": "Phil，我选 X 世代。",
+      "start": 78.44,
+      "end": 81.58
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. well we will find out the answer at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓答案。",
+      "start": 81.58,
+      "end": 85.96
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. Phil, so you said we're going to look at a project which gets small children interacting with older retired people, so how does it work?",
+      "zh": "好，Phil，你说我们要看一个让小孩子与年长的退休人员互动的项目，那么它是如何运作的？",
+      "start": 86.48,
+      "end": 94.94
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, in Chester, in the northwest of England, a nursery has opened up in a retirement village.",
+      "zh": "嗯，在英格兰西北部的切斯特，一家托儿所开在了一个退休村里。",
+      "start": 95.66,
+      "end": 101.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "There's the usual nursery staff to look after the children, but the older residents can join in for activities as well.",
+      "zh": "有通常的托儿所工作人员照顾孩子，但年长的居民也可以参加活动。",
+      "start": 102.66,
+      "end": 109.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "There's a library, a cafeteria and a garden for the children and the older people to share.",
+      "zh": "有一个图书馆、一个食堂和一个花园，供孩子和老年人共享。",
+      "start": 110.0,
+      "end": 115.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "And some of the older people, or 'grand-friends', as the children call them, lead some of the activities, like dance or crafts.",
+      "zh": "一些老年人，或者孩子们称他们为“祖辈朋友”，会带领一些活动，如舞蹈或手工。",
+      "start": 116.14,
+      "end": 124.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "And presenter of BBC World Service podcast People Fixing the World, Myra Anubi, went to visit the nursery and spoke to some of the participants.",
+      "zh": "BBC 世界服务播客《People Fixing the World》的主持人 Myra Anubi 去参观了托儿所，并与一些参与者交谈。",
+      "start": 124.76,
+      "end": 134.2
+    },
+    {
+      "speaker": "Myra Anubi",
+      "en": "Ian was once a fighter pilot, and getting involved in the nursery has helped him fill a void.",
+      "zh": "Ian 曾经是一名战斗机飞行员，参与托儿所帮助他 fill a void。",
+      "start": 134.86,
+      "end": 140.36
+    },
+    {
+      "speaker": "Ian",
+      "en": "It was after my wife died last year.",
+      "zh": "那是在我妻子去年去世之后。",
+      "start": 140.82,
+      "end": 143.04
+    },
+    {
+      "speaker": "Ian",
+      "en": "It seemed I had a big, big hole to fill, and the people down in the nursery, they phoned me up and said, we're doing such and such a thing.",
+      "zh": "似乎我有一个大大的空缺需要填补，托儿所的人给我打电话说，我们正在做某某事。",
+      "start": 143.58,
+      "end": 154.04
+    },
+    {
+      "speaker": "Ian",
+      "en": "Why don't you come join us and that's what I've been doing.",
+      "zh": "你为什么不来加入我们，这就是我一直在做的。",
+      "start": 154.06,
+      "end": 157.72
+    },
+    {
+      "speaker": "Ian",
+      "en": "So yes and I've enjoyed it and I find it very interesting to see how they develop.",
+      "zh": "所以是的，我很享受，我觉得看他们成长非常有趣。",
+      "start": 159.38,
+      "end": 166.08
+    },
+    {
+      "speaker": "Myra Anubi",
+      "en": "One of the things I heard from the grapevine is that you help the children make paper planes.",
+      "zh": "我从小道消息听说的一件事是，你帮助孩子们做纸飞机。",
+      "start": 166.4,
+      "end": 171.24
+    },
+    {
+      "speaker": "Ian",
+      "en": "That's right.",
+      "zh": "没错。",
+      "start": 171.38,
+      "end": 172.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Myra says that the nursery helped Ian fill a void after his wife sadly died.",
+      "zh": "Myra 说，在 Ian 的妻子不幸去世后，托儿所帮助他 fill a void。",
+      "start": 172.28,
+      "end": 177.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you fill a void, you find something to help you feel better after a loss.",
+      "zh": "如果你 fill a void，你会找到一些东西来帮助你在失去后感觉好些。",
+      "start": 177.66,
+      "end": 182.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "Ian explains that after his wife died, staff at the nursery would phone him to tell him about the daily activities, which he refers to as such and such.",
+      "zh": "Ian 解释说，在他妻子去世后，托儿所的工作人员会打电话告诉他日常活动，他称之为 such and such。",
+      "start": 182.16,
+      "end": 192.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's an expression that we use to talk about something without giving a specific example.",
+      "zh": "这是我们用来谈论某事而不给出具体例子的表达。",
+      "start": 192.56,
+      "end": 197.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It sounds like Ian has enjoyed spending time with the children at the nursery, and Myra tells him she's heard from the grapevine that he's been teaching the children to make paper planes.",
+      "zh": "听起来 Ian 很享受在托儿所与孩子们相处的时光，Myra 告诉他，她从小道消息听说他一直在教孩子们做纸飞机。",
+      "start": 197.98,
+      "end": 207.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, hear from the grapevine is an expression meaning that something is a rumor.",
+      "zh": "是的，hear from the grapevine 是一个表达，意思是某事是谣言。",
+      "start": 208.34,
+      "end": 213.58
+    },
+    {
+      "speaker": "Phil",
+      "en": "We also say hear on the grapevine.",
+      "zh": "我们也说 hear on the grapevine。",
+      "start": 213.96,
+      "end": 216.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well this nursery sounds like a really lovely project, Phil.",
+      "zh": "嗯，这个托儿所听起来真是一个可爱的项目，Phil。",
+      "start": 216.78,
+      "end": 219.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What is the impact it's having on the older and younger people?",
+      "zh": "它对老年人和年轻人有什么影响？",
+      "start": 219.96,
+      "end": 223.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, the charity Ready Generations, which runs the nursery, says it works with universities to study the effects of mixing generations on health and wellbeing, and they say they've seen positive results. And there have been studies around the world on projects that encourage different generations to mix.",
+      "zh": "嗯，经营托儿所的慈善机构 Ready Generations 说，它与大学合作，研究混合世代对健康和福祉的影响，他们说他们看到了积极的结果。而且世界各地都有关于鼓励不同世代混合的项目的研究。",
+      "start": 224.34,
+      "end": 242.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "And they've found that they can help reduce loneliness, improve how healthy and well people feel, and even boost learning and creativity.",
+      "zh": "他们发现，这些项目可以帮助减少孤独感，改善人们的健康和幸福感，甚至促进学习和创造力。",
+      "start": 242.48,
+      "end": 251.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "And People Fixing the World host, Myra, spoke to Liz Ludden, co-founder of the nursery in Chester, about the differences that she's noticed since it opened.",
+      "zh": "《People Fixing the World》主持人 Myra 与切斯特托儿所的联合创始人 Liz Ludden 谈了她自开业以来注意到的差异。",
+      "start": 251.72,
+      "end": 261.54
+    },
+    {
+      "speaker": "Myra Anubi",
+      "en": "And as I realised, these interactions also seem to be breaking down stereotypes.",
+      "zh": "正如我意识到的，这些互动似乎也在 breaking down stereotypes。",
+      "start": 261.54,
+      "end": 266.86
+    },
+    {
+      "speaker": "Liz Ludden",
+      "en": "Your first thought would be how lively and energetic young children can be.",
+      "zh": "你的第一想法会是小孩子多么 lively 和精力充沛。",
+      "start": 267.54,
+      "end": 272.4
+    },
+    {
+      "speaker": "Liz Ludden",
+      "en": "And what we found is so can older people.",
+      "zh": "我们发现老年人也可以如此。",
+      "start": 272.98,
+      "end": 275.78
+    },
+    {
+      "speaker": "Liz Ludden",
+      "en": "And so sometimes, you know, it's the older people that we're saying, can we just calm this down a little bit?",
+      "zh": "所以有时，你知道，是老年人让我们说，我们能稍微安静一点吗？",
+      "start": 276.24,
+      "end": 281.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Myra says the nursery breaks down stereotypes.",
+      "zh": "Myra 说托儿所 breaks down stereotypes。",
+      "start": 282.02,
+      "end": 284.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "This means it provides evidence that common beliefs about a group of people are not true.",
+      "zh": "这意味着它提供了证据，证明关于一群人的普遍信念是不真实的。",
+      "start": 285.16,
+      "end": 290.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "For example, a stereotype about generations is that younger people are lively, meaning they're loud and have lots of energy.",
+      "zh": "例如，关于世代的一个刻板印象是年轻人 lively，意思是他们吵闹且精力充沛。",
+      "start": 290.06,
+      "end": 298.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "Whereas older people are not that lively.",
+      "zh": "而老年人没有那么 lively。",
+      "start": 298.94,
+      "end": 301.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Right, but in the nursery Liz says it's often the older people who have lots of energy and are being noisy rather than the children.",
+      "zh": "没错，但在托儿所，Liz 说通常是老年人精力充沛、吵吵闹闹，而不是孩子们。",
+      "start": 301.92,
+      "end": 309.48
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The staff even have to tell them to calm down sometimes.",
+      "zh": "工作人员甚至有时不得不让他们安静下来。",
+      "start": 310.1,
+      "end": 312.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, Georgie, is that something that you found in your choir? Actually, yes, the older people in my choir are big characters. It's often them who are dragging us all to the pub.",
+      "zh": "那么，Georgie，你在合唱团里发现了这种情况吗？实际上是的，我合唱团里的老年人都是大人物，常常是他们把我们都拖到酒吧去。",
+      "start": 313.66,
+      "end": 323.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. Georgie I think it's time to look at the answer for that question.",
+      "zh": "好，Georgie，我想是时候看那个问题的答案了。",
+      "start": 324.7,
+      "end": 328.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "I asked if someone was born in 1982 which generation would they be from?",
+      "zh": "我问如果某人出生于 1982 年，他们属于哪个世代？",
+      "start": 328.82,
+      "end": 334.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I said Generation X.",
+      "zh": "我说 X 世代。",
+      "start": 335.1,
+      "end": 337.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. well actually I'm afraid the answer was B they're a millennial just like you.",
+      "zh": "好，实际上，我恐怕答案是 B，他们是千禧一代，就像你一样。",
+      "start": 337.74,
+      "end": 342.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Okay let's recap the vocabulary we learned in this program starting with generation, which is a group of people who are of a similar age.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇，先从 generation 开始，它是一群年龄相仿的人。",
+      "start": 344.49,
+      "end": 352.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "Fill a void means find something to help you feel better after experiencing loss.",
+      "zh": "fill a void 意思是找到一些东西来帮助你在经历失去后感觉好些。",
+      "start": 353.25,
+      "end": 358.65
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Such and such is a way to talk about something without giving a specific example.",
+      "zh": "such and such 是一种谈论某事而不给出具体例子的方式。",
+      "start": 359.43,
+      "end": 363.69
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you hear something on the grapevine, you hear a rumor.",
+      "zh": "如果你 hear something on the grapevine，你听到了一个谣言。",
+      "start": 364.19,
+      "end": 368.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The expression break down stereotypes means find evidence that common beliefs about a group of people are untrue.",
+      "zh": "break down stereotypes 这个表达的意思是找到证据证明关于一群人的普遍信念是不真实的。",
+      "start": 368.61,
+      "end": 374.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "And lively means loud and with lots of energy.",
+      "zh": "lively 意思是吵闹且精力充沛。",
+      "start": 374.97,
+      "end": 379.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again our six minutes are up, but you can test what you've learned with the worksheet on our website.",
+      "zh": "我们的六分钟又到了，但你可以在我们的网站上用练习题测试你学到的内容。",
+      "start": 379.49,
+      "end": 384.17
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Go to bbclearningenglish.com.",
+      "zh": "访问 bbclearningenglish.com。",
+      "start": 384.55,
+      "end": 386.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 386.99,
+      "end": 388.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Got another six minutes?",
+      "zh": "还有六分钟吗？",
+      "start": 390.21,
+      "end": 391.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We have lots more to help you with your English.",
+      "zh": "我们还有很多内容帮助你学习英语。",
+      "start": 391.85,
+      "end": 394.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Try Real Easy English to learn from natural English conversations.",
+      "zh": "试试《Real Easy English》，从自然的英语对话中学习。",
+      "start": 394.77,
+      "end": 398.93
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or learn some English from the biggest news stories from around the world.",
+      "zh": "或者从世界各地最大的新闻故事中学习英语。",
+      "start": 399.53,
+      "end": 403.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Search BBC Learning English in your podcast app to find our other programs or find much more at bbclearningenglish.com.",
+      "zh": "在你的播客应用中搜索 BBC Learning English，找到我们的其他节目，或者在 bbclearningenglish.com 找到更多内容。",
+      "start": 403.45,
+      "end": 411.75
+    }
+  ],
+  "duration": 411.8,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/13/1183d99a-fa3d-45f1-b030-2bb59aa36359.mp3",
+  "transcriptSource": "whisper"
+}

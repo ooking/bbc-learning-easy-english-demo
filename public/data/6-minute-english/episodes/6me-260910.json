@@ -1,0 +1,522 @@
+{
+  "id": "6me-260910",
+  "pid": "p0p8w5sh",
+  "title": "Can apps teach you a language?",
+  "date": "2026-09-10",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0p8w5by.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260910",
+  "vocab": [
+    {
+      "term": "implicit",
+      "definition": "suggested or understood without being directly stated",
+      "zh": "内隐的；含蓄的"
+    },
+    {
+      "term": "explicit",
+      "definition": "communicated clearly and directly",
+      "zh": "外显的；明确的"
+    },
+    {
+      "term": "immersion",
+      "definition": "experience of being completely surrounded by something",
+      "zh": "沉浸（式体验）"
+    },
+    {
+      "term": "key finding",
+      "definition": "most important conclusion or discovery from a piece of research",
+      "zh": "关键发现"
+    },
+    {
+      "term": "promising",
+      "definition": "showing signs of being positive",
+      "zh": "有前景的"
+    },
+    {
+      "term": "one particular",
+      "definition": "one specific individual thing or person",
+      "zh": "某一个特定的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "6 Minute English from bbclearningenglish.com.",
+      "zh": "来自 bbclearningenglish.com 的《6 Minute English》。",
+      "start": 0.7,
+      "end": 5.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hello and welcome to 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Neil。",
+      "start": 7.49,
+      "end": 12.11
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And I'm Pippa.",
+      "zh": "我是 Pippa。",
+      "start": 12.43,
+      "end": 13.41
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Apps like Duolingo, Babbel and Busuu all aim to help you learn a language.",
+      "zh": "Duolingo、Babbel 和 Busuu 等应用都旨在帮助你学习一门语言。",
+      "start": 13.85,
+      "end": 18.15
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But do they really help?",
+      "zh": "但它们真的有帮助吗？",
+      "start": 18.63,
+      "end": 19.93
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We'll be trying to answer that question in today's episode of 6 Minute English.",
+      "zh": "在今天的《6 Minute English》中，我们将尝试回答这个问题。",
+      "start": 20.17,
+      "end": 24.25
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And as usual, we'll be learning some useful new vocabulary too.",
+      "zh": "和往常一样，我们也将学习一些有用的新词汇。",
+      "start": 24.53,
+      "end": 27.75
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, and don't forget to head to our website for a transcript of this episode and a free worksheet to test what you've learned.",
+      "zh": "是的，别忘了去我们的网站获取本期节目的文字稿和免费练习题，测试你学到的内容。",
+      "start": 27.75,
+      "end": 34.17
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's all at bbclearningenglish.com.",
+      "zh": "都在 bbclearningenglish.com。",
+      "start": 34.59,
+      "end": 37.27
+    },
+    {
+      "speaker": "Pippa",
+      "en": "OK. Neil, let's start with a quiz question.",
+      "zh": "好，Neil，我们先来一道测验题。",
+      "start": 37.55,
+      "end": 40.09
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Which of these is not a language you can learn using Duolingo?",
+      "zh": "以下哪种语言不是你可以使用 Duolingo 学习的语言？",
+      "start": 40.59,
+      "end": 44.05
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Is it A Latin B Klingon or C Elvish?",
+      "zh": "是 A 拉丁语，B 克林贡语，还是 C 精灵语？",
+      "start": 44.59,
+      "end": 49.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "I'm going to say C Elvish.",
+      "zh": "我说 C 精灵语。",
+      "start": 49.43,
+      "end": 52.47
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Well, we'll find out at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓。",
+      "start": 52.77,
+      "end": 55.29
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Now, people might be familiar with the app Duolingo, and then there are other apps which say they can help you learn a language quickly – Busuu and Babbel, for example.",
+      "zh": "现在，人们可能熟悉 Duolingo 这个应用，然后还有其他声称可以帮助你快速学习语言的应用，例如 Busuu 和 Babbel。",
+      "start": 55.93,
+      "end": 64.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "And listeners might be familiar with how they tend to work.",
+      "zh": "听众可能熟悉它们通常如何运作。",
+      "start": 65.27,
+      "end": 68.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "You get short lessons which test you on a repeated set of words.",
+      "zh": "你会得到简短的课程，用一组重复的单词测试你。",
+      "start": 68.45,
+      "end": 71.97
+    },
+    {
+      "speaker": "Neil",
+      "en": "Right, and many of these apps say they focus on teaching language for situations and implicit learning, rather than directly teaching language rules such as grammar, if something is implicit, it's suggested but not communicated directly.",
+      "zh": "没错，许多这些应用说它们专注于教授情境语言和 implicit 学习，而不是直接教授语法等语言规则。如果某事是 implicit，它是被暗示但没有直接传达的。",
+      "start": 72.21,
+      "end": 86.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, so if you think about how children learn to speak their first language, it's mostly implicit.",
+      "zh": "是的，所以如果你想想孩子如何学习说他们的第一语言，它主要是 implicit 的。",
+      "start": 86.27,
+      "end": 92.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "They don't have lessons.",
+      "zh": "他们没有课程。",
+      "start": 92.59,
+      "end": 93.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "But can this work for adults?",
+      "zh": "但这对成年人有效吗？",
+      "start": 94.23,
+      "end": 95.67
+    },
+    {
+      "speaker": "Pippa",
+      "en": "BBC Radio 4 programme Sliced Bread has been investigating the evidence behind language learning apps.",
+      "zh": "BBC Radio 4 节目《Sliced Bread》一直在调查语言学习应用背后的证据。",
+      "start": 96.15,
+      "end": 102.27
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Presenter Greg Foot spoke to language learning expert Professor Elizabeth Wonnacott, or Liz about implicit learning.",
+      "zh": "主持人 Greg Foot 与语言学习专家 Elizabeth Wonnacott 教授（或 Liz）谈论了 implicit 学习。",
+      "start": 102.47,
+      "end": 109.17
+    },
+    {
+      "speaker": "Professor Elizabeth Wonnacott",
+      "en": "There is a very big difference between being a child who gets constantly exposed to this world of language compared with trying to learn a language a few hours a week.",
+      "zh": "作为一个不断接触这个语言世界的孩子，与试图每周花几个小时学习一门语言之间，有非常大的区别。",
+      "start": 109.47,
+      "end": 119.67
+    },
+    {
+      "speaker": "Professor Elizabeth Wonnacott",
+      "en": "There is quite a bit of evidence that some explicit teaching of, for example, grammar and vocabulary is helpful.",
+      "zh": "有相当多的证据表明，一些 explicit 教学，例如语法和词汇，是有帮助的。",
+      "start": 119.67,
+      "end": 126.25
+    },
+    {
+      "speaker": "Greg Foot",
+      "en": "Got you.",
+      "zh": "明白了。",
+      "start": 126.47,
+      "end": 126.81
+    },
+    {
+      "speaker": "Greg Foot",
+      "en": "So it would be helpful to try to mimic what children do, which is full immersion, but realistically, you're not going to get to those levels.",
+      "zh": "所以尝试模仿孩子所做的，即完全 immersion，会有帮助，但实际上，你不会达到那些水平。",
+      "start": 126.85,
+      "end": 135.67
+    },
+    {
+      "speaker": "Neil",
+      "en": "Liz says that while children learn their first language implicitly by being constantly surrounded by the language, adults are often learning for only a few hours a week.",
+      "zh": "Liz 说，虽然孩子通过不断被语言包围而 implicitly 学习他们的第一语言，但成年人通常每周只学习几个小时。",
+      "start": 136.25,
+      "end": 145.69
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Yes, so for adults trying to learn a new language, research has shown that some explicit teaching is helpful.",
+      "zh": "是的，所以对于试图学习新语言的成年人，研究表明一些 explicit 教学是有帮助的。",
+      "start": 146.19,
+      "end": 151.85
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Explicit is the opposite of implicit, so for example, explicit grammar teaching would be somebody explaining a grammar rule to you.",
+      "zh": "explicit 是 implicit 的反义词，所以例如，explicit 语法教学是有人向你解释语法规则。",
+      "start": 152.43,
+      "end": 159.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "Right, so adults can't realistically achieve full immersion in a language like children do.",
+      "zh": "没错，所以成年人实际上不能像孩子那样实现语言的完全 immersion。",
+      "start": 160.29,
+      "end": 165.37
+    },
+    {
+      "speaker": "Neil",
+      "en": "Immersion means being completely surrounded by something.",
+      "zh": "immersion 意味着被某事完全包围。",
+      "start": 165.37,
+      "end": 168.53
+    },
+    {
+      "speaker": "Pippa",
+      "en": "OK, so a mixture of the implicit teaching of the apps and some explicit teaching, for example, learning grammar rules, is useful.",
+      "zh": "好，所以应用的 implicit 教学和一些 explicit 教学的混合，例如学习语法规则，是有用的。",
+      "start": 169.17,
+      "end": 176.37
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But Neil, there's limited research about just how effective these apps can be at teaching you a language.",
+      "zh": "但 Neil，关于这些应用在教授你语言方面到底有多有效，研究有限。",
+      "start": 176.89,
+      "end": 181.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Indeed, Liz Wonnacott has seen one study she thinks could be interesting, though, which compares two groups of Spanish speakers learning English, one using an app, and one attending classes for a similar amount of time.",
+      "zh": "确实，Liz Wonnacott 看到了一项她认为可能有趣的研究，它比较了两组学习英语的西班牙语使用者，一组使用应用，一组参加类似时间的课程。",
+      "start": 182.37,
+      "end": 195.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "She explains more to BBC Radio 4 programme Sliced Bread.",
+      "zh": "她向 BBC Radio 4 节目《Sliced Bread》做更多解释。",
+      "start": 196.01,
+      "end": 199.59
+    },
+    {
+      "speaker": "Professor Elizabeth Wonnacott",
+      "en": "The key finding was that in some of the tests, written grammar tests, the Duolingo learners actually improved a bit more, while actually in a test where they were looking at listening, the classroom learners appeared to improve more.",
+      "zh": "key finding 是，在一些测试中，书面语法测试，Duolingo 学习者实际上进步得更多一点，而实际上在一个他们看听力的测试中，课堂学习者似乎进步得更多。",
+      "start": 199.93,
+      "end": 212.01
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So it's really promising, but of course it's one particular language, in one particular app, against one particular school. Liz says the key finding from the research is that the app users improved more on written tests, but the classroom learners improved more on listening tests.",
+      "zh": "所以这真的很有 promising，但当然它是一种 one particular 语言，在一个 one particular 应用中，对抗一个 one particular 学校。Liz 说研究中的 key finding 是，应用用户在书面测试中进步更多，但课堂学习者在听力测试中进步更多。",
+      "start": 212.61,
+      "end": 229.19
+    },
+    {
+      "speaker": "Pippa",
+      "en": "A key finding is the most important conclusion of a piece of research.",
+      "zh": "key finding 是一项研究最重要的结论。",
+      "start": 229.61,
+      "end": 233.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "Liz says the study is promising, which means it shows signs of being positive.",
+      "zh": "Liz 说这项研究是 promising 的，意思是它显示出积极的迹象。",
+      "start": 233.65,
+      "end": 237.83
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Yes, however, Liz points out the limits of the study.",
+      "zh": "是的，然而，Liz 指出了这项研究的局限性。",
+      "start": 238.11,
+      "end": 241.07
+    },
+    {
+      "speaker": "Pippa",
+      "en": "It's only looking at one particular language, one particular app, and one particular language school.",
+      "zh": "它只看一种 one particular 语言、一个 one particular 应用和一个 one particular 语言学校。",
+      "start": 241.57,
+      "end": 247.15
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The repetition of one particular here means specific or individual, and Liz would like to see research on more apps, more types of teaching, and also more different languages.",
+      "zh": "这里 one particular 的重复意味着特定或个别，Liz 希望看到关于更多应用、更多教学类型以及更多不同语言的研究。",
+      "start": 247.51,
+      "end": 257.09
+    },
+    {
+      "speaker": "Neil",
+      "en": "Apps can help us learn some parts of a language, but in this study they weren't as successful at improving listening skills.",
+      "zh": "应用可以帮助我们学习语言的一些部分，但在这项研究中，它们在提高听力技能方面不太成功。",
+      "start": 257.71,
+      "end": 264.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "And so Liz concludes that combining learning in apps with some other ways of studying is the best way to try to improve your language skills.",
+      "zh": "所以 Liz 得出结论，将应用学习与其他学习方式结合起来是尝试提高语言技能的最佳方式。",
+      "start": 265.11,
+      "end": 273.27
+    },
+    {
+      "speaker": "Professor Elizabeth Wonnacott",
+      "en": "Probably moving forwards some combination of human teaching and these platforms to give us that repetition is probably going to be the right direction.",
+      "zh": "可能今后，人类教学和这些平台的某种结合，为我们提供那种重复，可能将是正确的方向。",
+      "start": 273.35,
+      "end": 282.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "As teachers we'd also suggest doing things that help you improve different skills.",
+      "zh": "作为老师，我们也建议做有助于你提高不同技能的事情。",
+      "start": 282.35,
+      "end": 286.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "Speaking, listening, reading and writing.",
+      "zh": "说、听、读和写。",
+      "start": 287.39,
+      "end": 289.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "So listening to podcasts or trying to practise speaking with a language exchange partner could be things to combine with learning in apps. Find what works for you.",
+      "zh": "所以听播客或尝试与语言交换伙伴练习口语，可以是与应用学习结合的事情。找到适合你的方法。",
+      "start": 289.55,
+      "end": 298.87
+    },
+    {
+      "speaker": "Pippa",
+      "en": "I think it's time to find out the answer to the quiz question, Neil.",
+      "zh": "我想是时候揭晓测验题的答案了，Neil。",
+      "start": 299.15,
+      "end": 302.53
+    },
+    {
+      "speaker": "Pippa",
+      "en": "I asked you which language you can't learn on Duolingo.",
+      "zh": "我问你哪种语言你不能在 Duolingo 上学习。",
+      "start": 303.07,
+      "end": 306.95
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And you were right, it's C, Elvish.",
+      "zh": "你答对了，是 C，精灵语。",
+      "start": 307.25,
+      "end": 309.53
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But you can learn Latin and Klingon.",
+      "zh": "但你可以在 Duolingo 上学习拉丁语和克林贡语。",
+      "start": 309.89,
+      "end": 311.63
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The fictional language from the TV series Star Trek on Duolingo.",
+      "zh": "电视连续剧《星际迷航》中的虚构语言。",
+      "start": 311.99,
+      "end": 315.21
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And if you did want to improve your Elvish, we did find an app specifically for that.",
+      "zh": "如果你确实想提高你的精灵语，我们确实找到了一个专门为此的应用。",
+      "start": 315.61,
+      "end": 320.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "Right, let's recap the vocabulary we learned in this episode.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇。",
+      "start": 320.53,
+      "end": 323.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Implicit means suggested but not communicated directly.",
+      "zh": "implicit 意思是被暗示但没有直接传达。",
+      "start": 323.85,
+      "end": 327.71
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Explicit is the opposite of implicit.",
+      "zh": "explicit 是 implicit 的反义词。",
+      "start": 327.91,
+      "end": 330.17
+    },
+    {
+      "speaker": "Pippa",
+      "en": "It means something is communicated directly.",
+      "zh": "它意味着某事被直接传达。",
+      "start": 330.69,
+      "end": 333.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Immersion is the state of being fully surrounded by something.",
+      "zh": "immersion 是被某事完全包围的状态。",
+      "start": 333.45,
+      "end": 336.75
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The key finding of a research study is the most important conclusion of the research.",
+      "zh": "一项研究的 key finding 是研究最重要的结论。",
+      "start": 337.15,
+      "end": 341.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "And the phrase one particular means specific or individual.",
+      "zh": "短语 one particular 意思是特定或个别。",
+      "start": 342.29,
+      "end": 346.07
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Once again our six minutes are up.",
+      "zh": "我们的六分钟又到了。",
+      "start": 346.51,
+      "end": 348.51
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Test what you've learned with the worksheet on our website.",
+      "zh": "在我们的网站上用练习题测试你学到的内容。",
+      "start": 348.57,
+      "end": 350.83
+    },
+    {
+      "speaker": "Neil",
+      "en": "And if you're interested to hear the full episode of Sliced Bread about language learning apps and the science behind them, there's a link in the notes below this episode.",
+      "zh": "如果你有兴趣听《Sliced Bread》关于语言学习应用及其背后科学的完整一集，本期节目下方的注释中有链接。",
+      "start": 350.83,
+      "end": 359.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "Try listening on 0.5 speed or in short sections if you find it too difficult to keep up.",
+      "zh": "如果你觉得跟上太难，试试以 0.5 倍速听或分短段听。",
+      "start": 360.43,
+      "end": 366.25
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 366.55,
+      "end": 367.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 367.21,
+      "end": 373.39
+    }
+  ],
+  "duration": 375.4,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/09/11/06a01988-a161-450f-9cf5-66febfa4f81f.mp3",
+  "transcriptSource": "whisper"
+}

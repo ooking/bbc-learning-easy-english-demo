@@ -1,0 +1,641 @@
+{
+  "id": "6me-260917",
+  "pid": "p0pb0rd0",
+  "title": "Is rejection good for us?",
+  "date": "2026-09-17",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pb0qlf.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260917",
+  "vocab": [
+    {
+      "term": "rejection",
+      "definition": "saying no to someone; refusing an idea or suggestion",
+      "zh": "拒绝；被拒"
+    },
+    {
+      "term": "spike",
+      "definition": "increase suddenly",
+      "zh": "激增"
+    },
+    {
+      "term": "socially anxious",
+      "definition": "worried about speaking to other people, or being judged when around others",
+      "zh": "社交焦虑的"
+    },
+    {
+      "term": "come easier",
+      "definition": "be easier to achieve",
+      "zh": "变得更容易做到"
+    },
+    {
+      "term": "perfectionism",
+      "definition": "feeling that everything you do needs to be perfect",
+      "zh": "完美主义"
+    },
+    {
+      "term": "appraise",
+      "definition": "judge",
+      "zh": "评估；评判"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to 6 Minute English from BBC Learning English. I'm Georgie.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Georgie。",
+      "start": 0.0,
+      "end": 5.38
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 5.52,
+      "end": 6.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "Don't forget you can find vocabulary definitions and a worksheet for free on our website, bbclearningenglish.com.",
+      "zh": "别忘了你可以在我们的网站 bbclearningenglish.com 上免费找到词汇定义和练习题。",
+      "start": 6.5,
+      "end": 14.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Neil, today we're talking about rejection.",
+      "zh": "那么 Neil，今天我们要谈 rejection。",
+      "start": 15.3,
+      "end": 18.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So rejection means saying no to someone or refusing to accept their idea or suggestion.",
+      "zh": "rejection 意思是 对某人说不，或拒绝接受他们的想法或建议。",
+      "start": 19.14,
+      "end": 25.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil, how do you feel about rejection?",
+      "zh": "Neil，你对 rejection 有什么感觉？",
+      "start": 26.02,
+      "end": 27.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, nobody likes rejection, but I think as you get older, you get used to it.",
+      "zh": "嗯，没有人喜欢 rejection，但我想随着年龄增长，你会习惯它。",
+      "start": 27.82,
+      "end": 35.86
+    },
+    {
+      "speaker": "Neil",
+      "en": "And probably it's quite a good thing to experience rejection even if it doesn't feel nice.",
+      "zh": "经历 rejection 可能是一件好事，即使它感觉不好。",
+      "start": 35.96,
+      "end": 42.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I agree.",
+      "zh": "是的，我同意。",
+      "start": 42.88,
+      "end": 43.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We can't always get what we want, can we?",
+      "zh": "我们不能总是得到我们想要的，不是吗？",
+      "start": 44.16,
+      "end": 45.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "We can't, no.",
+      "zh": "我们不能，不。",
+      "start": 45.9,
+      "end": 46.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this podcast, we'll be learning about a new internet trend called rejection therapy, and how people are using it to help them to be more confident.",
+      "zh": "在这个播客中，我们将了解一种叫做 rejection therapy 的新互联网趋势，以及人们如何用它来帮助自己更自信。",
+      "start": 47.34,
+      "end": 56.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. let's start with our quiz question Georgie.",
+      "zh": "好，我们先来测验题，Georgie。",
+      "start": 59.31,
+      "end": 62.23
+    },
+    {
+      "speaker": "Neil",
+      "en": "Lots of famous people have faced rejection in their lives before they became successful.",
+      "zh": "许多名人在成功之前都在生活中面临过 rejection。",
+      "start": 62.89,
+      "end": 68.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "But which of these things did not happen to the animator Walt Disney before he became successful?",
+      "zh": "但在动画师 Walt Disney 成功之前，以下哪件事没有发生在他身上？",
+      "start": 69.21,
+      "end": 75.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "Was it A, he lost his job as an artist, B, his first business ran out of money, or C, his first full-length film was a failure?",
+      "zh": "是 A，他失去了艺术家的工作，B，他的第一家企业资金耗尽，还是 C，他的首部故事片失败了？",
+      "start": 75.93,
+      "end": 86.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I've got no idea, but I'm going to go with A.",
+      "zh": "我完全不知道，但我选 A。",
+      "start": 86.93,
+      "end": 89.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "He lost his job as an artist.",
+      "zh": "他失去了艺术家的工作。",
+      "start": 90.01,
+      "end": 91.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. well, we'll find out the answer at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓答案。",
+      "start": 92.03,
+      "end": 95.61
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, Neil, so most people don't like being rejected.",
+      "zh": "好，Neil，所以大多数人不喜欢被拒绝。",
+      "start": 96.11,
+      "end": 99.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But one thing to try might be something called rejection therapy.",
+      "zh": "但可以尝试的一件事可能是叫做 rejection therapy 的东西。",
+      "start": 99.95,
+      "end": 104.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's a social media trend where people record themselves talking to strangers, and sometimes being rejected.",
+      "zh": "这是一种社交媒体趋势，人们记录自己与陌生人交谈，有时被拒绝。",
+      "start": 105.07,
+      "end": 112.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. that sounds quite interesting, but let's find out how it works in practice.",
+      "zh": "好，这听起来很有趣，但让我们看看它在实践中如何运作。",
+      "start": 113.31,
+      "end": 118.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hannah Gelbart, host of the BBC World Service podcast What in the World, had a go at the trend.",
+      "zh": "BBC 世界服务播客《What in the World》的主持人 Hannah Gelbart 尝试了这一趋势。",
+      "start": 119.25,
+      "end": 125.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Let's see how she got on.",
+      "zh": "让我们看看她进展如何。",
+      "start": 125.75,
+      "end": 128.05
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Hey, can I come sit down at your table?",
+      "zh": "嘿，我可以来坐在你的桌子旁吗？",
+      "start": 128.27,
+      "end": 130.01
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Yeah. Hey, how's it going?",
+      "zh": "可以。嘿，你好吗？",
+      "start": 131.07,
+      "end": 131.91
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "How's your day gone?",
+      "zh": "你今天过得怎么样？",
+      "start": 132.75,
+      "end": 133.69
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Good afternoon, how are you doing?",
+      "zh": "下午好，你好吗？",
+      "start": 134.09,
+      "end": 135.41
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Can I drive your cab?",
+      "zh": "我可以开你的出租车吗？",
+      "start": 136.21,
+      "end": 137.91
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Can I get behind the wheel?",
+      "zh": "我可以坐在方向盘后面吗？",
+      "start": 139.76,
+      "end": 141.26
+    },
+    {
+      "speaker": "Cab Driver",
+      "en": "Don't be silly.",
+      "zh": "别傻了。",
+      "start": 141.98,
+      "end": 142.62
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Coming somewhere else to try and face my fears.",
+      "zh": "来其他地方尝试面对我的恐惧。",
+      "start": 143.22,
+      "end": 145.6
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Maybe do a bit of shopping.",
+      "zh": "也许买点东西。",
+      "start": 146.71,
+      "end": 147.41
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "I was wondering, can I have a nap in one of these beds?",
+      "zh": "我想问，我可以在这些床之一上小睡一下吗？",
+      "start": 148.37,
+      "end": 150.27
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Can I just try it out?",
+      "zh": "我可以试试吗？",
+      "start": 150.27,
+      "end": 151.33
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Wow, I didn't expect that one to be a, yes.",
+      "zh": "哇，我没想到那个会是同意。",
+      "start": 151.43,
+      "end": 153.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, it seems like people were pretty nice to Hannah in those examples.",
+      "zh": "嗯，在那些例子中，人们对 Hannah 似乎很友好。",
+      "start": 154.22,
+      "end": 157.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, and she talks with psychologist Claudia Hammond about how she felt during the experiment.",
+      "zh": "是的，她与心理学家 Claudia Hammond 谈论她在实验中的感受。",
+      "start": 157.84,
+      "end": 163.64
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "And actually, walking up to the first person, I felt my adrenaline",
+      "zh": "实际上，走向第一个人时，我感到我的肾上腺素",
+      "start": 163.86,
+      "end": 167.04
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "really, really spiking.",
+      "zh": "真的，真的在 spiking。",
+      "start": 167.56,
+      "end": 168.82
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "I'm not a socially anxious person.",
+      "zh": "我不是一个 socially anxious 的人。",
+      "start": 168.98,
+      "end": 170.28
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "I think I'm really confident, but that first thing really scared me.",
+      "zh": "我想我真的很自信，但第一件事真的吓到我了。",
+      "start": 170.4,
+      "end": 173.86
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "And once I'd done one, the second one came easier.",
+      "zh": "一旦我做了一次，第二次就 came easier。",
+      "start": 174.1,
+      "end": 176.58
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Even the third one came even easier.",
+      "zh": "甚至第三次变得更容易。",
+      "start": 176.58,
+      "end": 177.96
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "And, you know, by the fourth time, I didn't even mind it whether they said yes or no.",
+      "zh": "你知道，到第四次时，我甚至不在乎他们说是还是不。",
+      "start": 178.26,
+      "end": 181.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hannah says that when she walked up to the first stranger in the video, she felt her adrenaline spiking.",
+      "zh": "Hannah 说，当她在视频中走向第一个陌生人时，她感到肾上腺素 spiking。",
+      "start": 182.2,
+      "end": 188.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If something spikes, it increases sharply.",
+      "zh": "如果某事 spikes，它急剧增加。",
+      "start": 188.68,
+      "end": 190.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hannah is not generally a socially anxious person.",
+      "zh": "Hannah 通常不是一个 socially anxious 的人。",
+      "start": 190.96,
+      "end": 195.04
+    },
+    {
+      "speaker": "Neil",
+      "en": "Someone who is socially anxious is nervous or worried about speaking to other people.",
+      "zh": "socially anxious 的人对与他人交谈感到紧张或担心。",
+      "start": 195.5,
+      "end": 200.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Each time Hannah tried to speak to a new person, she says it came easier.",
+      "zh": "每次 Hannah 试图与新人交谈时，她说它 came easier。",
+      "start": 201.26,
+      "end": 206.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Come easier is an informal way to say something is easier to achieve.",
+      "zh": "come easier 是一种非正式说法，意思是某事更容易实现。",
+      "start": 206.58,
+      "end": 210.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now this social media trend is called rejection therapy, but it's not a proper form of therapy.",
+      "zh": "现在这种社交媒体趋势叫做 rejection therapy，但它不是一种正式的治疗形式。",
+      "start": 211.4,
+      "end": 218.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "It hasn't been tested.",
+      "zh": "它还没有经过测试。",
+      "start": 218.72,
+      "end": 219.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And there are some criticisms of the videos because they involve filming your interactions with strangers, which people might not want.",
+      "zh": "对这些视频有一些批评，因为它们涉及拍摄你与陌生人的互动，人们可能不想要这样。",
+      "start": 219.78,
+      "end": 227.82
+    },
+    {
+      "speaker": "Neil",
+      "en": "But people who post the videos say they boost their confidence.",
+      "zh": "但发布视频的人说它们增强了他们的信心。",
+      "start": 228.56,
+      "end": 232.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "So why do people want to ask for rejection?",
+      "zh": "那么为什么人们想寻求 rejection？",
+      "start": 233.32,
+      "end": 235.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Psychologist Claudia Hammond has some ideas, which she shared with Hannah on the BBC World Service podcast What in the World.",
+      "zh": "心理学家 Claudia Hammond 有一些想法，她在 BBC 世界服务播客《What in the World》中与 Hannah 分享了这些想法。",
+      "start": 236.82,
+      "end": 244.16
+    },
+    {
+      "speaker": "Claudia Hammond",
+      "en": "What we do know is that there is an increase in perfectionism. People are more worried now, younger people, about how other people are judging them.",
+      "zh": "我们确实知道的是 perfectionism 在增加。人们现在更担心，年轻人，关于其他人如何评判他们。",
+      "start": 245.0,
+      "end": 252.48
+    },
+    {
+      "speaker": "Claudia Hammond",
+      "en": "And so I wonder whether that might make people more shy of speaking to strangers, worried that the people will not appraise them in a good way.",
+      "zh": "所以我想知道这是否会让人们更害羞与陌生人交谈，担心人们不会以好的方式 appraise 他们。",
+      "start": 252.7,
+      "end": 261.74
+    },
+    {
+      "speaker": "Claudia Hammond",
+      "en": "And so doing something like this to try to counter that might feel like a positive step to people that they're trying to do something, also they're fun to watch.",
+      "zh": "所以做这样的事情来试图对抗这一点，可能会让人们感觉是一个积极的步骤，他们正在尝试做某事，而且它们也很有趣。",
+      "start": 262.46,
+      "end": 270.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Claudia says there's an increase in perfectionism among young people.",
+      "zh": "Claudia 说年轻人中的 perfectionism 在增加。",
+      "start": 270.84,
+      "end": 275.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Perfectionism is the feeling that everything you do needs to be perfect.",
+      "zh": "perfectionism 是你做的每件事都需要完美的感觉。",
+      "start": 275.46,
+      "end": 280.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Young people are also worried about how people will appraise them, which means judge them.",
+      "zh": "年轻人也担心人们会如何 appraise 他们，意思是评判他们。",
+      "start": 280.7,
+      "end": 286.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Deliberately looking for rejection might be an extreme way to become more confident, but it can lead to surprising discoveries.",
+      "zh": "故意寻求 rejection 可能是一种变得更自信的极端方式，但它可以带来意想不到的发现。",
+      "start": 287.2,
+      "end": 294.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, and Hannah found that most strangers she spoke to were friendly and happy to help, so she didn't really experience rejection much at all.",
+      "zh": "是的，Hannah 发现她交谈的大多数陌生人都很友好，乐于帮助，所以她实际上并没有真正经历太多 rejection。",
+      "start": 295.58,
+      "end": 303.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. Georgie, I think it's time now for the answer to my quiz question.",
+      "zh": "好，Georgie，我想现在是时候公布我的测验题答案了。",
+      "start": 303.54,
+      "end": 308.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "I asked you which rejection Walt Disney didn't experience before becoming successful?",
+      "zh": "我问你 Walt Disney 在成功之前没有经历哪种 rejection？",
+      "start": 309.16,
+      "end": 315.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, and I went for A.",
+      "zh": "是的，我选了 A。",
+      "start": 316.2,
+      "end": 317.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I don't think he lost his job as an artist.",
+      "zh": "我不认为他失去了艺术家的工作。",
+      "start": 318.1,
+      "end": 320.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well actually the answer was C.",
+      "zh": "嗯，实际上答案是 C。",
+      "start": 321.97,
+      "end": 323.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "His first full -length film Snow White and the Seven Dwarfs was not a failure.",
+      "zh": "他的首部故事片《白雪公主和七个小矮人》不是失败。",
+      "start": 324.17,
+      "end": 328.73
+    },
+    {
+      "speaker": "Neil",
+      "en": "It was a huge success.",
+      "zh": "它取得了巨大的成功。",
+      "start": 329.19,
+      "end": 330.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow! that was his first film.",
+      "zh": "哇！那是他的第一部电影。",
+      "start": 330.39,
+      "end": 332.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's really impressive.",
+      "zh": "那真的令人印象深刻。",
+      "start": 333.01,
+      "end": 333.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "It is.",
+      "zh": "确实。",
+      "start": 334.27,
+      "end": 335.05
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. let's recap the vocabulary we learned in this program, starting with rejection, which means saying no, or refusing an idea or suggestion.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇，先从 rejection 开始，它意思是说不，或拒绝一个想法或建议。",
+      "start": 335.13,
+      "end": 344.61
+    },
+    {
+      "speaker": "Neil",
+      "en": "The verb spike means increase suddenly.",
+      "zh": "动词 spike 意思是突然增加。",
+      "start": 345.39,
+      "end": 347.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Someone who is socially anxious is nervous or worried about speaking to other people.",
+      "zh": "socially anxious 的人对与他人交谈感到紧张或担心。",
+      "start": 348.47,
+      "end": 353.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "If something comes easier, it's easier to achieve.",
+      "zh": "如果某事 comes easier，它更容易实现。",
+      "start": 354.43,
+      "end": 357.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Perfectionism is the feeling that everything you do needs to be perfect.",
+      "zh": "perfectionism 是你做的每件事都需要完美的感觉。",
+      "start": 358.53,
+      "end": 362.55
+    },
+    {
+      "speaker": "Neil",
+      "en": "And if you appraise someone, you judge them.",
+      "zh": "如果你 appraise 某人，你评判他们。",
+      "start": 363.19,
+      "end": 366.39
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again, our six minutes are up, but you can test what you've learned with the free worksheet on our website, bbclearningenglish.com.",
+      "zh": "我们的六分钟又到了，但你可以在我们的网站 bbclearningenglish.com 上用免费练习题测试你学到的内容。",
+      "start": 366.67,
+      "end": 374.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thank you for joining us and goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 375.02,
+      "end": 376.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 377.04,
+      "end": 377.44
+    }
+  ],
+  "duration": 381.6,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/27/7fdb9653-8b8f-4e3b-8453-e5486fc01946.mp3",
+  "transcriptSource": "whisper"
+}

@@ -1,0 +1,564 @@
+{
+  "id": "6me-260806",
+  "pid": "p0p2yh63",
+  "title": "How do climate scientists make predictions?",
+  "date": "2026-08-06",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0p2ygrc.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260806",
+  "vocab": [
+    {
+      "term": "prediction",
+      "definition": "statement about what you think will happen in the future",
+      "zh": "预测"
+    },
+    {
+      "term": "conditional",
+      "definition": "depending on other factors; not certain",
+      "zh": "有条件的；取决于其他因素"
+    },
+    {
+      "term": "the thing about…",
+      "definition": "(informal) used to introduce the most important feature or detail to understand about something",
+      "zh": "关键是……（非正式）"
+    },
+    {
+      "term": "out of whack",
+      "definition": "(idiom) out of balance; not working properly or broken",
+      "zh": "失衡；出毛病"
+    },
+    {
+      "term": "pro- (something)",
+      "definition": "in favour of (something)",
+      "zh": "支持……的"
+    },
+    {
+      "term": "(not) on the table",
+      "definition": "(idiom) (not) considered an option or a possibility",
+      "zh": "（不）在考虑之列"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Got an exam coming up? Practice your listening and reading and test yourself with exam-style questions on our website.",
+      "zh": "有考试要来了吗？在我们的网站上练习听力和阅读，用考试风格的问题测试自己。",
+      "start": 0.0,
+      "end": 8.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "Try the reading room for magazine style articles in graded English or head to the listening room for audio news stories.",
+      "zh": "试试阅读室，获取分级英语的杂志风格文章，或前往听力室获取音频新闻故事。",
+      "start": 8.96,
+      "end": 16.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "There's also free worksheets, vocabulary lists and definitions all available at bbclearningenglish.com.",
+      "zh": "还有免费练习题、词汇列表和定义，都可以在 bbclearningenglish.com 上获得。",
+      "start": 16.64,
+      "end": 23.98
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Phil.",
+      "zh": "你好，这是 BBC Learning English 的《6 Minute English》，我是 Phil。",
+      "start": 28.35,
+      "end": 36.51
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And I'm Pippa.",
+      "zh": "我是 Pippa。",
+      "start": 36.59,
+      "end": 37.69
+    },
+    {
+      "speaker": "Phil",
+      "en": "This summer is becoming one of the hottest ever, with heatwaves across Europe.",
+      "zh": "这个夏天正在成为有史以来最热的夏天之一，欧洲各地出现热浪。",
+      "start": 38.13,
+      "end": 43.53
+    },
+    {
+      "speaker": "Phil",
+      "en": "Here in the UK, a new record for the highest June temperature was set at a sweltering 37.7 degrees Celsius.",
+      "zh": "在英国，6 月最高温度的新纪录设定在闷热的 37.7 摄氏度。",
+      "start": 44.05,
+      "end": 52.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "It seems that year after year temperatures are going up.",
+      "zh": "似乎年复一年温度都在上升。",
+      "start": 52.99,
+      "end": 58.11
+    },
+    {
+      "speaker": "Phil",
+      "en": "In 2015, the COP 21 summit agreed to limit global warming to 1.5 degrees Celsius.",
+      "zh": "2015 年，COP 21 峰会同意将全球变暖限制在 1.5 摄氏度。",
+      "start": 58.63,
+      "end": 65.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "But since then, research shows temperatures exceeding that, leading to warnings of catastrophic damage to Earth's life support systems.",
+      "zh": "但自那时以来，研究表明温度超过了这一水平，导致对地球生命支持系统灾难性损害的警告。",
+      "start": 66.01,
+      "end": 74.67
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this episode, we'll be discussing how hot the planet could get, using some useful new vocabulary.",
+      "zh": "在本期节目中，我们将讨论地球可能变得多热，使用一些有用的新词汇。",
+      "start": 75.27,
+      "end": 80.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "And remember you'll find a free transcript to read along with on our website, bbclearningenglish.com.",
+      "zh": "记住，你将在我们的网站 bbclearningenglish.com 上找到免费文字稿来跟读。",
+      "start": 81.59,
+      "end": 87.75
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But first I have a question for you Phil.",
+      "zh": "但首先我有个问题问你，Phil。",
+      "start": 87.95,
+      "end": 90.53
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Scientists monitor climate change using the Earth's energy imbalance.",
+      "zh": "科学家使用地球的能量不平衡来监测气候变化。",
+      "start": 91.07,
+      "end": 94.69
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The difference between the solar energy entering the Earth's atmosphere and the radiation going back out into space.",
+      "zh": "进入地球大气的太阳能与返回太空的辐射之间的差异。",
+      "start": 95.31,
+      "end": 101.51
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But which unit do scientists use for this?",
+      "zh": "但科学家使用哪个单位？",
+      "start": 102.01,
+      "end": 104.87
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Is it A, Fahrenheit?",
+      "zh": "是 A，华氏度？",
+      "start": 104.87,
+      "end": 106.49
+    },
+    {
+      "speaker": "Pippa",
+      "en": "B, Watts per square metre or C, Joules?",
+      "zh": "B，每平方米瓦特，还是 C，焦耳？",
+      "start": 106.49,
+      "end": 111.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "Ooh, I know joules is something to do with energy, so I'm going to go with C.",
+      "zh": "哦，我知道焦耳与能量有关，所以我选 C。",
+      "start": 111.91,
+      "end": 116.67
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Well, we'll find out the answer at the end of the programme, although careful listeners might hear the answer sooner.",
+      "zh": "好，我们将在节目结尾揭晓答案，尽管细心的听众可能会更早听到答案。",
+      "start": 117.31,
+      "end": 123.91
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Ooh, yes, exciting.",
+      "zh": "哦，是的，令人兴奋。",
+      "start": 124.43,
+      "end": 126.15
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So how do scientists calculate the effects of climate change in the first place?",
+      "zh": "那么科学家首先如何计算气候变化的影响？",
+      "start": 126.91,
+      "end": 131.31
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The answer is with models.",
+      "zh": "答案是用模型。",
+      "start": 131.31,
+      "end": 133.27
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Huge amounts of physical and chemical data are fed into supercomputers, which then paint pictures of possible futures on Earth.",
+      "zh": "大量的物理和化学数据被输入超级计算机，然后它们描绘地球可能的未来图景。",
+      "start": 133.93,
+      "end": 141.55
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But as NASA climate scientist Kate Marvel explained to BBC World Service programme The Climate Question, nothing is certain.",
+      "zh": "但正如 NASA 气候科学家 Kate Marvel 向 BBC 世界服务节目《The Climate Question》解释的那样，没有什么是确定的。",
+      "start": 141.77,
+      "end": 149.39
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "Climate models don't make predictions, they make projections.",
+      "zh": "气候模型不做 predictions，它们做 projections。",
+      "start": 149.83,
+      "end": 152.63
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "Predictions are saying this is what will happen.",
+      "zh": "predictions 是说这将发生。",
+      "start": 153.31,
+      "end": 156.29
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "And a projection is conditional.",
+      "zh": "projection 是 conditional 的。",
+      "start": 156.29,
+      "end": 159.07
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "A projection is if we do this, then this will happen.",
+      "zh": "projection 是如果我们这样做，那么这将发生。",
+      "start": 159.29,
+      "end": 162.53
+    },
+    {
+      "speaker": "Phil",
+      "en": "Climate models don't make predictions.",
+      "zh": "气候模型不做 predictions。",
+      "start": 162.89,
+      "end": 164.95
+    },
+    {
+      "speaker": "Phil",
+      "en": "Those are statements about what's likely to happen.",
+      "zh": "那些是关于可能发生什么的陈述。",
+      "start": 165.23,
+      "end": 167.79
+    },
+    {
+      "speaker": "Phil",
+      "en": "Instead, they make projections about different possible futures.",
+      "zh": "相反，它们对不同的可能未来做 projections。",
+      "start": 168.13,
+      "end": 172.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "And these depend on many things.",
+      "zh": "这些取决于许多事情。",
+      "start": 172.79,
+      "end": 174.53
+    },
+    {
+      "speaker": "Phil",
+      "en": "In other words, climate models are conditional, meaning that they depend on other factors.",
+      "zh": "换句话说，气候模型是 conditional 的，意思是它们取决于其他因素。",
+      "start": 175.01,
+      "end": 180.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "The main factor in climate change, of course, is human activity, especially greenhouse gas emissions.",
+      "zh": "气候变化的主要因素，当然，是人类活动，尤其是温室气体排放。",
+      "start": 181.49,
+      "end": 187.37
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Another influence on climate models is clouds.",
+      "zh": "气候模型的另一个影响是云。",
+      "start": 187.65,
+      "end": 190.75
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We usually associate hot summers with cloudless blue skies, but in fact, clouds play a big part in the climate, as Kate Marvel explained to the BBC World Service.",
+      "zh": "我们通常将炎热的夏天与无云的蓝天联系起来，但事实上，云在气候中起着重要作用，正如 Kate Marvel 向 BBC 世界服务解释的那样。",
+      "start": 191.23,
+      "end": 200.99
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "So the thing about clouds is that they have this dual effect.",
+      "zh": "所以 the thing about 云是它们有这种双重效应。",
+      "start": 201.29,
+      "end": 205.27
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "They both cool the planet by blocking sunlight, and they warm the planet because they have their own greenhouse effect.",
+      "zh": "它们通过阻挡阳光冷却地球，它们通过自己的温室效应使地球变暖。",
+      "start": 205.81,
+      "end": 212.47
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "Right now, the unit that scientists use to measure the energy imbalance of the planet, how much it's out of whack, is watts, like a light bulb, per square metre.",
+      "zh": "现在，科学家用来测量地球能量不平衡的单位，它有多 out of whack，是瓦特，就像灯泡一样，每平方米。",
+      "start": 212.47,
+      "end": 223.25
+    },
+    {
+      "speaker": "Phil",
+      "en": "Kate starts by saying the thing about clouds. She uses the expression the thing about to introduce the most important detail about something.",
+      "zh": "Kate 开始时说 the thing about 云。她使用表达 the thing about 来引入关于某事的最重要细节。",
+      "start": 223.55,
+      "end": 234.73
+    },
+    {
+      "speaker": "Phil",
+      "en": "Here, that detail is that clouds both cool the planet by blocking sunlight, but also warm it by trapping heat.",
+      "zh": "在这里，那个细节是云既通过阻挡阳光冷却地球，也通过捕获热量使它变暖。",
+      "start": 235.11,
+      "end": 242.99
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So, climate models monitor clouds to accurately measure how much the earth is out of whack.",
+      "zh": "所以，气候模型监测云，以准确测量地球有多 out of whack。",
+      "start": 243.61,
+      "end": 248.93
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If something is out of whack, it's out of balance and not working properly.",
+      "zh": "如果某事 out of whack，它失衡且不能正常工作。",
+      "start": 249.47,
+      "end": 253.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hmm. Climate models sound very complicated to me, Pippa.",
+      "zh": "嗯。气候模型对我来说听起来非常复杂，Pippa。",
+      "start": 253.99,
+      "end": 257.57
+    },
+    {
+      "speaker": "Phil",
+      "en": "For one thing, how can you monitor clouds which are constantly moving and changing?",
+      "zh": "首先，你如何监测不断移动和变化的云？",
+      "start": 258.11,
+      "end": 263.59
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Yeah, and how much information from around the world would the supercomputers need to make accurate projections?",
+      "zh": "是的，超级计算机需要来自世界各地的多少信息才能做出准确的 projections？",
+      "start": 263.79,
+      "end": 270.35
+    },
+    {
+      "speaker": "Pippa",
+      "en": "It's a concern that BBC presenter Graihagh Jackson raised with Kate Marvel for BBC World Service programme The Climate Question.",
+      "zh": "这是 BBC 主持人 Graihagh Jackson 为 BBC 世界服务节目《The Climate Question》向 Kate Marvel 提出的一个担忧。",
+      "start": 271.19,
+      "end": 278.11
+    },
+    {
+      "speaker": "Graihagh Jackson",
+      "en": "Surely we need to know the trajectory we're heading in in order to adapt.",
+      "zh": "当然，我们需要知道我们前进的轨迹，以便适应。",
+      "start": 278.87,
+      "end": 283.93
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "Oh, absolutely.",
+      "zh": "哦，绝对。",
+      "start": 284.35,
+      "end": 285.17
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "You know, I am very pro -science.",
+      "zh": "你知道，我非常 pro-science。",
+      "start": 285.53,
+      "end": 287.47
+    },
+    {
+      "speaker": "Kate Marvel",
+      "en": "I am very pro-doing science because no climate change is unfortunately not on the table.",
+      "zh": "我非常 pro-doing science，因为不幸的是，没有气候变化 not on the table。",
+      "start": 287.61,
+      "end": 293.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "Kate is very pro -science.",
+      "zh": "Kate 非常 pro-science。",
+      "start": 294.63,
+      "end": 296.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you're pro something, it means you're in favour of it.",
+      "zh": "如果你 pro 某事，意思是你支持它。",
+      "start": 296.63,
+      "end": 301.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "Models are complex, but they're necessary because unfortunately no climate change at all is not on the table and that's an idiom meaning it's not an option.",
+      "zh": "模型很复杂，但它们是必要的，因为不幸的是，完全没有气候变化 not on the table，这是一个习语，意思是它不是一个选项。",
+      "start": 301.69,
+      "end": 312.69
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If all this sounds a bit depressing, Kate's final message is more hopeful.",
+      "zh": "如果这一切听起来有点令人沮丧，Kate 的最后信息更充满希望。",
+      "start": 313.13,
+      "end": 317.79
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Climate models prove beyond doubt that the problem of global warming is created by humans.",
+      "zh": "气候模型无可置疑地证明，全球变暖的问题是由人类造成的。",
+      "start": 318.51,
+      "end": 323.43
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So we know beyond doubt that the solution is also in our hands.",
+      "zh": "所以我们无可置疑地知道，解决方案也在我们手中。",
+      "start": 323.43,
+      "end": 327.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now Pippa, careful listeners might already know, but go ahead and reveal the correct answer to your question.",
+      "zh": "现在 Pippa，细心的听众可能已经知道了，但请揭晓你的问题的正确答案。",
+      "start": 328.29,
+      "end": 334.97
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Yes, I asked you which unit do scientists use to measure the Earth's energy imbalance?",
+      "zh": "是的，我问你科学家使用哪个单位来测量地球的能量不平衡？",
+      "start": 335.41,
+      "end": 340.67
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And the answer was watts per square metre.",
+      "zh": "答案是每平方米瓦特。",
+      "start": 341.11,
+      "end": 343.23
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And I didn't know that, Phil.",
+      "zh": "我不知道那个，Phil。",
+      "start": 343.39,
+      "end": 344.51
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Right, it's time to recap the vocabulary we heard during this programme.",
+      "zh": "好，是时候回顾我们在本期节目中听到的词汇了。",
+      "start": 344.75,
+      "end": 348.51
+    },
+    {
+      "speaker": "Pippa",
+      "en": "A prediction is a statement about what you think will happen in the future.",
+      "zh": "prediction 是关于你认为未来会发生什么的陈述。",
+      "start": 349.09,
+      "end": 352.81
+    },
+    {
+      "speaker": "Phil",
+      "en": "The adjective conditional means depending on other factors.",
+      "zh": "形容词 conditional 意思是取决于其他因素。",
+      "start": 352.81,
+      "end": 357.39
+    },
+    {
+      "speaker": "Pippa",
+      "en": "You can use the informal expression the thing about to introduce the most important feature or detail of something.",
+      "zh": "你可以使用非正式表达 the thing about 来引入某事的最重要特征或细节。",
+      "start": 357.75,
+      "end": 364.37
+    },
+    {
+      "speaker": "Phil",
+      "en": "The phrase out of whack means out of balance and not working properly.",
+      "zh": "短语 out of whack 意思是失衡且不能正常工作。",
+      "start": 364.75,
+      "end": 369.33
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If you're pro something you're in favour of it.",
+      "zh": "如果你 pro 某事，你支持它。",
+      "start": 369.61,
+      "end": 372.41
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if something is not on the table it's not an option, it's not available to us.",
+      "zh": "如果某事 not on the table，它不是一个选项，它对我们不可用。",
+      "start": 372.95,
+      "end": 378.87
+    },
+    {
+      "speaker": "Pippa",
+      "en": "That's the end of this episode of 6 Minute English.",
+      "zh": "这是本期《6 Minute English》的结束。",
+      "start": 378.87,
+      "end": 382.05
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Find a worksheet and quiz on our website to test what you've learned.",
+      "zh": "在我们的网站上找到练习题和测验，测试你学到的内容。",
+      "start": 382.33,
+      "end": 385.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "We'll be back next week with another episode, so make sure you don't miss it.",
+      "zh": "我们下周将带着另一集回来，所以确保你不要错过它。",
+      "start": 386.29,
+      "end": 390.13
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 390.29,
+      "end": 390.91
+    },
+    {
+      "speaker": "Phil",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 391.53,
+      "end": 391.71
+    }
+  ],
+  "duration": 399.2,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/08/07/6411837b-ae21-480d-b298-ce25ff524cdb.mp3",
+  "transcriptSource": "whisper"
+}

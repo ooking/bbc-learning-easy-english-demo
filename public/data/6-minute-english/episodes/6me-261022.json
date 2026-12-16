@@ -1,0 +1,501 @@
+{
+  "id": "6me-261022",
+  "pid": "p0phz9z7",
+  "title": "What should you eat for a better night’s sleep?",
+  "date": "2026-10-22",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0phyzz9.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261022",
+  "vocab": [
+    {
+      "term": "nutrients",
+      "definition": "important substances that all lifeforms need to survive and be healthy",
+      "zh": "营养素"
+    },
+    {
+      "term": "saturated fats",
+      "definition": "fats that are thought to be worse for our health, often found in meat and dairy",
+      "zh": "饱和脂肪"
+    },
+    {
+      "term": "deep sleep",
+      "definition": "stage of the sleep cycle when the brain is at its slowest and the body can rest and repair",
+      "zh": "深度睡眠"
+    },
+    {
+      "term": "supplements",
+      "definition": "tablets and other consumables that contain particular nutrients that you might not get in your everyday diet",
+      "zh": "补充剂；保健品"
+    },
+    {
+      "term": "feed information",
+      "definition": "give lots of information continuously",
+      "zh": "不断输送信息"
+    },
+    {
+      "term": "magic bullet",
+      "definition": "simple and effective solution, usually one that doesn't exist in reality",
+      "zh": "灵丹妙药（简单有效的解决办法）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hi Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 0.0,
+      "end": 0.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hi Phil.",
+      "zh": "你好，Phil。",
+      "start": 0.74,
+      "end": 1.6
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Now Phil, do you ever struggle to get a good night's sleep?",
+      "zh": "现在 Phil，你曾经难以睡个好觉吗？",
+      "start": 2.0,
+      "end": 5.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "You know, I do sometimes.",
+      "zh": "你知道，我有时会。",
+      "start": 5.44,
+      "end": 6.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "If I've been thinking about something a lot or even worse, if I've had a cup of coffee later than I should, sometimes I can lie there for hours.",
+      "zh": "如果我一直在想某件事，或者更糟，如果我喝咖啡的时间比应该的晚，有时我能躺在那里几个小时。",
+      "start": 7.18,
+      "end": 16.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, well, many of us will be familiar with that feeling of lying in bed, feeling really tired, but just not being able to go to sleep.",
+      "zh": "是的，我们许多人都会熟悉那种躺在床上、感觉很累但就是睡不着的感觉。",
+      "start": 17.04,
+      "end": 24.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But what causes us to struggle to sleep and is there anything we can do about it?",
+      "zh": "但是什么导致我们难以入睡，我们能做些什么吗？",
+      "start": 25.16,
+      "end": 29.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, researchers have for a while been interested in the link between what we eat and how we sleep.",
+      "zh": "嗯，研究人员一段时间以来一直对我们吃什么和我们如何睡觉之间的联系感兴趣。",
+      "start": 29.74,
+      "end": 35.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today on 6 Minute English we'll be talking about this and asking, what should you eat for a better night's sleep?",
+      "zh": "今天在《6 Minute English》中，我们将谈论这一点，并问：为了睡个好觉，你应该吃什么？",
+      "start": 36.22,
+      "end": 42.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. Phil, let's start with a quiz question.",
+      "zh": "好，Phil，我们先来一道测验题。",
+      "start": 45.55,
+      "end": 48.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So adults need between 7 to 9 hours sleep a night to stay healthy according to experts.",
+      "zh": "根据专家，成年人每晚需要 7 到 9 小时睡眠来保持健康。",
+      "start": 49.01,
+      "end": 54.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But what percentage of people in the UK say they get less than this?",
+      "zh": "但英国有多少百分比的人说他们睡眠少于这个时间？",
+      "start": 54.97,
+      "end": 59.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is it A, 15 %?",
+      "zh": "是 A，15%？",
+      "start": 59.01,
+      "end": 61.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "B, 25 % or C, 35%.",
+      "zh": "B，25% 还是 C，35%。",
+      "start": 61.49,
+      "end": 65.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. I think people find sleeping hard, so I think it's going to be C, 35%.",
+      "zh": "好，我认为人们觉得睡觉很难，所以我认为会是 C，35%。",
+      "start": 65.27,
+      "end": 72.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Okay, we'll find out the answer later in the program.",
+      "zh": "好，我们稍后会在节目中揭晓答案。",
+      "start": 72.25,
+      "end": 75.11
+    },
+    {
+      "speaker": "Phil",
+      "en": "Georgie, you've been looking at the research on this.",
+      "zh": "Georgie，你一直在研究这方面的研究。",
+      "start": 75.43,
+      "end": 77.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "Do scientists think that what we eat affects how we sleep?",
+      "zh": "科学家认为我们吃什么会影响我们如何睡觉吗？",
+      "start": 79.11,
+      "end": 82.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, they do.",
+      "zh": "是的，他们认为。",
+      "start": 82.65,
+      "end": 83.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Scientists have done some long -term studies, so looking at large groups of people over a long period of time.",
+      "zh": "科学家们做了一些长期研究，即在很长一段时间内观察大群人。",
+      "start": 84.31,
+      "end": 89.91
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And they found that a healthier diet is associated with better quality sleep.",
+      "zh": "他们发现更健康的饮食与更好的睡眠质量有关。",
+      "start": 90.13,
+      "end": 94.79
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They've also done some smaller studies looking in more detail at exactly what people are eating, and then studying how they sleep in a laboratory.",
+      "zh": "他们还做了一些较小的研究，更详细地观察人们到底在吃什么，然后在实验室里研究他们如何睡觉。",
+      "start": 95.09,
+      "end": 102.83
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. and in these studies, have they found that particular foods are better for our sleep than others?",
+      "zh": "好，在这些研究中，他们发现特定食物比其他食物对我们的睡眠更好吗？",
+      "start": 103.27,
+      "end": 110.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, it's less about particular foods and more about particular nutrients.",
+      "zh": "嗯，这与其说是关于特定食物，不如说是关于特定 nutrients。",
+      "start": 110.91,
+      "end": 115.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So nutrients means important things your body needs to survive and be healthy.",
+      "zh": "nutrients 意思是你的身体生存和保持健康所需的重要物质。",
+      "start": 115.31,
+      "end": 120.17
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, protein is a nutrient.",
+      "zh": "例如，蛋白质是一种 nutrient。",
+      "start": 120.59,
+      "end": 122.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "BBC World Service programme The Food Chain has been speaking to researcher Professor Marie-Pierre St-Onge about which nutrients are important for sleep.",
+      "zh": "BBC 世界服务节目《The Food Chain》一直在与研究员 Marie-Pierre St-Onge 教授交谈，讨论哪些 nutrients 对睡眠重要。",
+      "start": 122.85,
+      "end": 131.39
+    },
+    {
+      "speaker": "Marie-Pierre St-Onge",
+      "en": "So diets that look more like a Mediterranean pattern, higher in fruits and vegetables, whole grains, lower in animal -based foods, lower in sugar.",
+      "zh": "所以，更像地中海模式的饮食——水果和蔬菜、全谷物含量更高，动物性食物含量更低，糖含量更低。",
+      "start": 132.59,
+      "end": 143.57
+    },
+    {
+      "speaker": "Marie-Pierre St-Onge",
+      "en": "But then from our own research where we evaluate food intakes in the lab, we see different similar patterns really.",
+      "zh": "但从我们自己的研究中，我们在实验室评估食物摄入量，我们真的看到不同但相似的模式。",
+      "start": 144.25,
+      "end": 152.45
+    },
+    {
+      "speaker": "Marie-Pierre St-Onge",
+      "en": "But when we talk about nutrients, diets that are higher in fibre, which we find in fruits and vegetables and whole grains, and lower in saturated fats, which we find in more plant-based types of foods, are associated with more deep sleep at night.",
+      "zh": "但当我们谈论 nutrients 时，纤维含量更高（我们在水果、蔬菜和全谷物中发现）、saturated fats 含量更低（我们在更多植物性食物中发现）的饮食，与夜间更多的 deep sleep 有关。",
+      "start": 153.01,
+      "end": 167.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Marie-Pierre says that Mediterranean-style diets are associated with good sleep.",
+      "zh": "Marie-Pierre 说地中海式饮食与良好的睡眠有关。",
+      "start": 167.69,
+      "end": 172.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A Mediterranean diet includes lots of vegetables and less animal -based foods such as meat and dairy.",
+      "zh": "地中海饮食包括很多蔬菜和较少的动物性食物，如肉类和乳制品。",
+      "start": 173.23,
+      "end": 178.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, and Marie-Pierre's own research shows that some nutrients, such as fibre, are important for sleep, and others, such as saturated fats, are less important.",
+      "zh": "是的，Marie-Pierre 自己的研究表明，一些 nutrients，如纤维，对睡眠重要，而其他，如 saturated fats，则不太重要。",
+      "start": 179.35,
+      "end": 189.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "Saturated fat is a type of fat mainly found in meat and dairy that's thought to be bad for your health.",
+      "zh": "saturated fat 是一种主要在肉类和乳制品中发现的脂肪，被认为对健康有害。",
+      "start": 190.21,
+      "end": 196.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Right, and according to Marie-Pierre, eating less saturated fat and more nutrients like fibre is associated with more deep sleep at night.",
+      "zh": "没错，根据 Marie-Pierre，吃更少的 saturated fat 和更多像纤维这样的 nutrients 与夜间更多的 deep sleep 有关。",
+      "start": 196.09,
+      "end": 205.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A deep sleep is when you are more fully asleep and your body is able to rest.",
+      "zh": "deep sleep 是当你更完全睡着、身体能够休息的时候。",
+      "start": 205.89,
+      "end": 210.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "So Georgie, it sounds like thinking about our diets is important if we want to improve our sleep.",
+      "zh": "所以 Georgie，听起来如果我们想改善睡眠，思考我们的饮食很重要。",
+      "start": 211.05,
+      "end": 217.69
+    },
+    {
+      "speaker": "Phil",
+      "en": "And now I've heard that certain foods have a lot of nutrients that can be helpful for sleep.",
+      "zh": "现在我听说某些食物含有很多对睡眠有帮助的 nutrients。",
+      "start": 217.69,
+      "end": 223.49
+    },
+    {
+      "speaker": "Phil",
+      "en": "Is that true?",
+      "zh": "这是真的吗？",
+      "start": 223.49,
+      "end": 224.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, there is some limited research on specific foods and their impact on sleep.",
+      "zh": "嗯，关于特定食物及其对睡眠影响的研究有限。",
+      "start": 224.11,
+      "end": 229.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, for example, scientists have been studying kiwi fruits and also tart cherry juice.",
+      "zh": "例如，科学家一直在研究猕猴桃和酸樱桃汁。",
+      "start": 229.63,
+      "end": 234.31
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And you may also see adverts for supplements that claim to improve sleep.",
+      "zh": "你也可能看到声称能改善睡眠的 supplements 广告。",
+      "start": 234.83,
+      "end": 238.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Supplements are tablets you take which contain particular nutrients that you might not get in your everyday diet.",
+      "zh": "supplements 是你服用的片剂，含有你日常饮食中可能得不到的特定 nutrients。",
+      "start": 238.67,
+      "end": 244.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But experts say that focusing on our whole diet, rather than one particular fruit or supplement is going to be the most effective.",
+      "zh": "但专家说，关注我们的整个饮食，而不是一种特定的水果或 supplement，将是最有效的。",
+      "start": 245.05,
+      "end": 252.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Here's sleep doctor Allie Hare explaining more to BBC World Service programme The Food Chain.",
+      "zh": "这是睡眠医生 Allie Hare 向 BBC 世界服务节目《The Food Chain》做更多解释。",
+      "start": 252.53,
+      "end": 258.45
+    },
+    {
+      "speaker": "Allie Hare",
+      "en": "I think people are looking for the one supplement often, or the, you know, we're fed a lot of these things, aren't we, on social media, this magical powder or this magical tablet that you can take that will help you sleep better immediately from tonight.",
+      "zh": "我想人们常常在寻找那一种 supplement，或者，你知道，我们在社交媒体上被 fed 很多这类东西，不是吗，这种神奇的粉末或神奇的药片，你服用后从今晚起就能立即睡得更好。",
+      "start": 258.97,
+      "end": 275.11
+    },
+    {
+      "speaker": "Allie Hare",
+      "en": "And of course, you know, Marie-Pierre and I know that there is no such magic bullet, unfortunately, and if there was, I'm sure, you know, we would be doing very well for ourselves.",
+      "zh": "当然，你知道，Marie-Pierre 和我知道，不幸的是，没有这样的 magic bullet，如果有的话，我相信，你知道，我们会过得很好。",
+      "start": 275.33,
+      "end": 286.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "Allie says people are looking for a supplement that can help them sleep.",
+      "zh": "Allie 说人们在寻找能帮助他们睡眠的 supplement。",
+      "start": 287.45,
+      "end": 291.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, she says we are fed information on social media about magical tablets.",
+      "zh": "是的，她说我们在社交媒体上被 fed 关于神奇药片的信息。",
+      "start": 292.23,
+      "end": 297.09
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you are fed information, you are given lots of it in a continuous way.",
+      "zh": "如果你被 fed information，你会以持续的方式被给予很多信息。",
+      "start": 297.59,
+      "end": 301.71
+    },
+    {
+      "speaker": "Phil",
+      "en": "But Allie argues that experts know there's no magic bullet to help you sleep.",
+      "zh": "但 Allie 认为专家知道没有 magic bullet 能帮助你睡眠。",
+      "start": 301.95,
+      "end": 307.73
+    },
+    {
+      "speaker": "Phil",
+      "en": "And a magic bullet refers to a simple and effective solution to a problem that's usually one that doesn't exist.",
+      "zh": "magic bullet 指的是一个简单有效的解决方案，通常是不存在的。",
+      "start": 307.73,
+      "end": 314.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. well now I think it's time to find out the answer to your quiz question Georgie.",
+      "zh": "好，现在我想是时候揭晓你的测验题答案了，Georgie。",
+      "start": 315.31,
+      "end": 320.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I asked you what percentage of UK adults say they get less than seven hours sleep a night.",
+      "zh": "是的，我问你英国有多少百分比的成年人说他们每晚睡眠少于七小时。",
+      "start": 320.79,
+      "end": 326.51
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I said that I thought it was C 35%.",
+      "zh": "我说我认为答案是 C，35%。",
+      "start": 326.61,
+      "end": 330.59
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You are correct Phil.",
+      "zh": "你答对了，Phil。",
+      "start": 330.59,
+      "end": 332.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, 35% of adults say they get six hours or less sleep a night, according to a study by YouGov.",
+      "zh": "是的，根据 YouGov 的一项研究，35% 的成年人说他们每晚睡眠六小时或更少。",
+      "start": 332.29,
+      "end": 338.89
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, let's recap the vocabulary we learned in this program, starting with nutrients, which are important things your body needs to survive and be healthy.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇，先从 nutrients 开始，它们是你的身体生存和保持健康所需的重要物质。",
+      "start": 339.49,
+      "end": 347.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "Saturated fats are fats mainly found in meat and dairy products that are thought to be bad for our health.",
+      "zh": "saturated fats 是主要在肉类和乳制品中发现的脂肪，被认为对我们的健康有害。",
+      "start": 348.81,
+      "end": 355.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A deep sleep is when your body is fully asleep and able to rest.",
+      "zh": "deep sleep 是当你的身体完全睡着并能够休息的时候。",
+      "start": 355.61,
+      "end": 359.29
+    },
+    {
+      "speaker": "Phil",
+      "en": "Supplements are tablets or other things which contain particular nutrients you might not get in your everyday diet.",
+      "zh": "supplements 是片剂或其他含有你日常饮食中可能得不到的特定 nutrients 的东西。",
+      "start": 359.29,
+      "end": 366.37
+    },
+    {
+      "speaker": "Georgie",
+      "en": "To feed information means to give lots of it in a continuous way.",
+      "zh": "feed information 意思是以持续的方式给予很多信息。",
+      "start": 366.81,
+      "end": 370.51
+    },
+    {
+      "speaker": "Phil",
+      "en": "And a magic bullet is a simple and effective solution and it's often one that doesn't exist.",
+      "zh": "magic bullet 是一个简单有效的解决方案，通常是不存在的。",
+      "start": 370.77,
+      "end": 376.57
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again, our six minutes are up, but don't forget you can test what you've learned with the worksheet on our website. Go to bbclearningenglish.com. Thanks for joining us and goodbye!",
+      "zh": "我们的六分钟又到了，但别忘了你可以在我们的网站上用练习题测试你学到的内容，访问 bbclearningenglish.com。感谢收听，再见！",
+      "start": 377.15,
+      "end": 387.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 387.61,
+      "end": 387.97
+    }
+  ],
+  "duration": 392.2,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/26/c7eaeeee-adc1-4b78-88a3-25eb2b99a703.mp3",
+  "transcriptSource": "whisper"
+}

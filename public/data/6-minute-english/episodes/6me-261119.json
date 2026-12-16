@@ -1,0 +1,473 @@
+{
+  "id": "6me-261119",
+  "pid": "p0pnt62q",
+  "title": "Are microplastics harming us?",
+  "date": "2026-11-19",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pnsz8p.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261119",
+  "vocab": [
+    {
+      "term": "marine",
+      "definition": "related to, found in or produced by the sea",
+      "zh": "海洋的"
+    },
+    {
+      "term": "emerging",
+      "definition": "coming into view after being hidden, allowing a better understanding or development",
+      "zh": "正在显现的；新兴的"
+    },
+    {
+      "term": "correlation",
+      "definition": "relationship between two or more things",
+      "zh": "相关性"
+    },
+    {
+      "term": "spike",
+      "definition": "sudden, sharp increase in something",
+      "zh": "激增；陡升"
+    },
+    {
+      "term": "quantified",
+      "definition": "measured and given a number or a value",
+      "zh": "已量化的"
+    },
+    {
+      "term": "exposure",
+      "definition": "come into contact with something that may have an impact on you",
+      "zh": "接触；暴露"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hello, welcome to 6 Minute English from BBC Learning English. I'm Phil.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Phil。",
+      "start": 0.0,
+      "end": 5.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 6.22,
+      "end": 7.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "Did you know that you can now watch a video version of this podcast?",
+      "zh": "你知道吗，你现在可以观看这个播客的视频版了？",
+      "start": 7.58,
+      "end": 10.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "Find it at bbclearningenglish.com. Hi, Becca.",
+      "zh": "在 bbclearningenglish.com 上找到它。你好，Becca。",
+      "start": 11.68,
+      "end": 15.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "Hi, Phil.",
+      "zh": "你好，Phil。",
+      "start": 15.74,
+      "end": 16.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "Becca, I've got a question for you.",
+      "zh": "Becca，我有个问题问你。",
+      "start": 16.8,
+      "end": 18.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "What's the last plastic thing you had in your hands?",
+      "zh": "你手里拿过的最后一件塑料物品是什么？",
+      "start": 19.08,
+      "end": 21.78
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, I just did my makeup so probably a makeup brush.",
+      "zh": "嗯，我刚化了妆，所以可能是一把化妆刷。",
+      "start": 22.04,
+      "end": 26.28
+    },
+    {
+      "speaker": "Phil",
+      "en": "Many of us own lots of things made of plastic. It's cheap.",
+      "zh": "我们许多人拥有很多塑料制品。它很便宜。",
+      "start": 26.28,
+      "end": 31.72
+    },
+    {
+      "speaker": "Phil",
+      "en": "Easy to shape and long lasting, but that's not always a good thing.",
+      "zh": "易于塑形且耐用，但这并不总是好事。",
+      "start": 32.32,
+      "end": 36.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this episode of 6 Minute English, we'll be hearing from experts as they teach us about microplastics.",
+      "zh": "在本期《6 Minute English》中，我们将听专家们教我们关于微塑料的知识。",
+      "start": 37.34,
+      "end": 43.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "Those are tiny plastic pieces.",
+      "zh": "那些是微小的塑料碎片。",
+      "start": 43.96,
+      "end": 46.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we'll be asking the question, are microplastics affecting our health?",
+      "zh": "我们还将问这个问题：微塑料会影响我们的健康吗？",
+      "start": 46.7,
+      "end": 52.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. well, let's start with our quiz, Becca.",
+      "zh": "好，我们先来测验，Becca。",
+      "start": 54.11,
+      "end": 56.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "There was a social media post that says that every week we ingest the same amount of plastic as there is in a credit card, but that's not true.",
+      "zh": "有一篇社交媒体帖子说，我们每周摄入的塑料量相当于一张信用卡中的塑料量，但这不是真的。",
+      "start": 56.99,
+      "end": 67.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "Thank goodness.",
+      "zh": "谢天谢地。",
+      "start": 67.51,
+      "end": 68.55
+    },
+    {
+      "speaker": "Phil",
+      "en": "So my question for you is how long would it really take to ingest that amount of microplastics?",
+      "zh": "所以我的问题是，摄入那么多微塑料实际上需要多长时间？",
+      "start": 68.73,
+      "end": 75.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "Would it be a) 13,000 years, b) 23,000 years, or c) 33,000 years? Well, I want to be hopeful, so I'll go with the longest period of time.",
+      "zh": "是 a) 13,000 年，b) 23,000 年，还是 c) 33,000 年？嗯，我想乐观一点，所以我选最长的时间。",
+      "start": 75.73,
+      "end": 90.83
+    },
+    {
+      "speaker": "Becca",
+      "en": "That would be 33,000 years.",
+      "zh": "那就是 33,000 年。",
+      "start": 90.99,
+      "end": 92.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. well, we'll find out the answer at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓答案。",
+      "start": 92.99,
+      "end": 95.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, the World Health Organisation says that microplastics have been found in many different food groups, but Phil, what is the food group that is more affected by microplastics?",
+      "zh": "世界卫生组织说，在许多不同的食物类别中都发现了微塑料，但 Phil，哪个食物类别受微塑料影响更大？",
+      "start": 96.99,
+      "end": 107.17
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, scientists have found that seafood is one of the main food groups where microplastics can be found and BBC World Service programme, the evidence has been investigating this.",
+      "zh": "嗯，科学家发现海鲜是能发现微塑料的主要食物类别之一，BBC 世界服务节目《The Evidence》一直在调查这一点。",
+      "start": 107.49,
+      "end": 119.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "Professor Shilpa Chokshi told host Claudia Hammond about some pictures that she was shown by a microplastics expert.",
+      "zh": "Shilpa Chokshi 教授告诉主持人 Claudia Hammond，一位微塑料专家给她看的一些照片。",
+      "start": 120.23,
+      "end": 128.73
+    },
+    {
+      "speaker": "Professor Shilpa Chokshi",
+      "en": "And he showed me all these marine animals that looked like they had plastics in their livers and hind guts.",
+      "zh": "他给我看了所有这些海洋动物，它们看起来肝脏和后肠中有塑料。",
+      "start": 129.65,
+      "end": 134.49
+    },
+    {
+      "speaker": "Professor Shilpa Chokshi",
+      "en": "And from that initial discussion, I went away and I looked at the literature and I looked at the data, and there was emerging evidence that there was plastics in the liver, and there was this correlation increase.",
+      "zh": "从那次初步讨论后，我回去查阅了文献，查看了数据，有 emerging 证据表明肝脏中有塑料，而且这种 correlation 在增加。",
+      "start": 134.93,
+      "end": 148.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "Shilpa says that plastics have been found in marine animals.",
+      "zh": "Shilpa 说在海洋动物体内发现了塑料。",
+      "start": 148.23,
+      "end": 152.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "Marine describes anything related to found in or produced by the sea.",
+      "zh": "marine 描述与海洋有关、在海洋中发现或由海洋产生的任何事物。",
+      "start": 152.67,
+      "end": 157.29
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, these pictures of marine animals with plastics in their bodies inspired Shilpa to dive deeper into the data. She found emerging evidence.",
+      "zh": "是的，这些体内有塑料的海洋动物照片激励 Shilpa 更深入地研究数据。她发现了 emerging 证据。",
+      "start": 157.59,
+      "end": 167.61
+    },
+    {
+      "speaker": "Phil",
+      "en": "And the adjective emerging describes something coming into view after being hidden, allowing it to develop or be better understood.",
+      "zh": "形容词 emerging 描述某事在被隐藏后显现出来，使其能够发展或被更好地理解。",
+      "start": 168.13,
+      "end": 176.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "And from this emerging evidence, Shilpa noticed a correlation.",
+      "zh": "从这一 emerging 证据中，Shilpa 注意到了一个 correlation。",
+      "start": 177.01,
+      "end": 180.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "You'll hear this word a lot when talking about data.",
+      "zh": "谈论数据时你会经常听到这个词。",
+      "start": 181.29,
+      "end": 183.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "A correlation is a link or connection between two or more things.",
+      "zh": "correlation 是两个或多个事物之间的联系或关联。",
+      "start": 184.19,
+      "end": 187.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "So Phil, we know how toxic microplastics get into our body, but are they definitely harmful?",
+      "zh": "那么 Phil，我们知道有毒微塑料如何进入我们的身体，但它们肯定有害吗？",
+      "start": 188.53,
+      "end": 194.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, plastics have been a big part of daily life since the 1950s, but it's only recently that we've started thinking about microplastics as a health issue.",
+      "zh": "嗯，自 1950 年代以来，塑料一直是日常生活的重要组成部分，但直到最近我们才开始把微塑料视为健康问题。",
+      "start": 194.65,
+      "end": 205.97
+    },
+    {
+      "speaker": "Phil",
+      "en": "For example, scientists have been looking at people who worked in nylon factories where they were exposed to high levels of microplastic, and the scientists think that there may be a correlation between this and diseases that they developed later on.",
+      "zh": "例如，科学家一直在研究在尼龙工厂工作的人，他们暴露在高水平的微塑料中，科学家认为这与他们后来患上的疾病之间可能存在 correlation。",
+      "start": 206.43,
+      "end": 222.27
+    },
+    {
+      "speaker": "Professor Mark Miodownik",
+      "en": "Science professor Mark Miodownik, from University College London, has mixed feelings about microplastics and explained these to BBC World Service programme The Evidence. Well, you know, we have been exposed for decades and surely if it was that bad, you know, we'd have seen a spike or something by now. But on the other hand,",
+      "zh": "伦敦大学学院的科学教授 Mark Miodownik 对微塑料有着复杂的感受，并向 BBC 世界服务节目《The Evidence》解释了这些。嗯，你知道，我们已经暴露了几十年，如果它真的那么糟，你知道，我们现在肯定已经看到 spike 或类似的东西了。但另一方面，",
+      "start": 222.27,
+      "end": 243.88
+    },
+    {
+      "speaker": "Professor Mark Miodownik",
+      "en": "You know, I think if you look at how much plastic packaging is in supermarkets, it's gone up and up and up and up, and this is not a quantified measure, but our exposure seems to be increasing.",
+      "zh": "你知道，我想如果你看超市里有多少塑料包装，它一直在增加、增加、增加、增加，这不是一个 quantified 的衡量标准，但我们的 exposure 似乎在增加。",
+      "start": 243.96,
+      "end": 254.66
+    },
+    {
+      "speaker": "Professor Mark Miodownik",
+      "en": "And that's the worry for me.",
+      "zh": "这就是我担心的地方。",
+      "start": 255.94,
+      "end": 257.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "Mark mentions that some people say if microplastics were harmful we surely would have seen a spike in issues related to them by now.",
+      "zh": "Mark 提到，有些人说如果微塑料有害，我们现在肯定已经看到与之相关的问题 spike。",
+      "start": 258.02,
+      "end": 266.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "A spike is literally a pointy shape, but here it means a sudden sharp increase in something.",
+      "zh": "spike 字面意思是尖形，但在这里它意味着某事突然急剧增加。",
+      "start": 266.7,
+      "end": 272.38
+    },
+    {
+      "speaker": "Phil",
+      "en": "Right, and though the amount of plastic packaging we use has increased, this isn't a quantified measure.",
+      "zh": "没错，尽管我们使用的塑料包装量增加了，但这不是一个 quantified 的衡量标准。",
+      "start": 272.76,
+      "end": 280.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "If something is quantified, then it's measured and given a number or a value.",
+      "zh": "如果某事是 quantified，那么它被测量并被赋予一个数字或值。",
+      "start": 280.54,
+      "end": 285.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, Mark concludes that he is worried about our exposure to plastics.",
+      "zh": "所以，Mark 得出结论，他担心我们对塑料的 exposure。",
+      "start": 286.9,
+      "end": 290.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "Exposure means coming into contact with something that may have an impact on you.",
+      "zh": "exposure 意味着接触可能对你产生影响的事物。",
+      "start": 292.02,
+      "end": 296.82
+    },
+    {
+      "speaker": "Becca",
+      "en": "OK. Phil, so if people are worried about their exposure to microplastics, what can they do to reduce this?",
+      "zh": "好，Phil，如果人们担心他们对微塑料的 exposure，他们可以做什么来减少这种 exposure？",
+      "start": 297.18,
+      "end": 303.82
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, one thing they can do is to replace things like plastic chopping boards, utensils, and food storage containers.",
+      "zh": "嗯，他们可以做的一件事是更换塑料砧板、餐具和食物储存容器之类的东西。",
+      "start": 303.82,
+      "end": 311.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "And another tip from BBC World Service's The Evidence is to replace tea bags, which often contain microplastics, with loose-leaf tea.",
+      "zh": "BBC 世界服务的《The Evidence》的另一个建议是用散装茶叶代替茶包，茶包通常含有微塑料。",
+      "start": 312.36,
+      "end": 321.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. Becca, Now it's time to get the answer to our quiz question.",
+      "zh": "好，Becca，现在是时候公布我们测验题的答案了。",
+      "start": 323.1,
+      "end": 327.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I asked you how long it would take to ingest a credit card sized amount of microplastics.",
+      "zh": "我问你摄入信用卡大小的微塑料需要多长时间。",
+      "start": 327.76,
+      "end": 335.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, and I said 33,000 years.",
+      "zh": "是的，我说 33,000 年。",
+      "start": 336.28,
+      "end": 340.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. well I've got two bits of bad news for you, Becca.",
+      "zh": "好，Becca，我有两个坏消息要告诉你。",
+      "start": 340.8,
+      "end": 343.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "One, you were wrong and two, I'm afraid.",
+      "zh": "一，你答错了，二，我恐怕。",
+      "start": 344.06,
+      "end": 346.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's only 23,000 years that it would take to ingest that plastic.",
+      "zh": "摄入那些塑料只需要 23,000 年。",
+      "start": 346.9,
+      "end": 351.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK, let's recap the vocabulary we learned in this programme, starting with marine, which describes anything related to, found in or produced by the sea.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇，先从 marine 开始，它描述与海洋有关、在海洋中发现或由海洋产生的任何事物。",
+      "start": 351.78,
+      "end": 364.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "The adjective emerging describes something coming into view after being hidden, allowing it to develop or be better understood.",
+      "zh": "形容词 emerging 描述某事在被隐藏后显现出来，使其能够发展或被更好地理解。",
+      "start": 364.88,
+      "end": 373.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "A correlation is a relationship between two or more things.",
+      "zh": "correlation 是两个或多个事物之间的关系。",
+      "start": 374.38,
+      "end": 378.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "A spike is a sudden sharp increase in something.",
+      "zh": "spike 是某事突然急剧增加。",
+      "start": 379.5,
+      "end": 382.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "If something is quantified, it's measured and given a number or a value.",
+      "zh": "如果某事是 quantified，它被测量并被赋予一个数字或值。",
+      "start": 382.64,
+      "end": 388.38
+    },
+    {
+      "speaker": "Becca",
+      "en": "And exposure means to come into contact with something that may have an impact on you.",
+      "zh": "exposure 意味着接触可能对你产生影响的事物。",
+      "start": 389.3,
+      "end": 394.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟又到了。",
+      "start": 395.4,
+      "end": 397.56
+    },
+    {
+      "speaker": "Phil",
+      "en": "Test what you've learned with the worksheet on our website, bbclearningenglish.com.",
+      "zh": "在我们的网站 bbclearningenglish.com 上用练习题测试你学到的内容。",
+      "start": 397.88,
+      "end": 403.5
+    }
+  ],
+  "duration": 403.9,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/20/cad6e12d-909a-48da-a28f-5a4582f54ede.mp3",
+  "transcriptSource": "whisper"
+}
