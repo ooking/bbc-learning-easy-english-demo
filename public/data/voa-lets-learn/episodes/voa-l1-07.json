@@ -1,0 +1,642 @@
+{
+  "id": "voa-l1-07",
+  "pid": "3240468",
+  "title": "Lesson 7: What Are You Doing?",
+  "date": "2016-03-16",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/03/16/5d724fbc-a907-4a48-9221-c1813d248168.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-7-what-are-you-doing/3240468.html",
+  "vocab": [
+    {
+      "definition": "the person who is in charge at work",
+      "term": "boss",
+      "zh": "老板"
+    },
+    {
+      "definition": "a person you work with",
+      "term": "co-worker",
+      "zh": "同事"
+    },
+    {
+      "definition": "having a lot of work to do",
+      "term": "busy",
+      "zh": "忙碌的"
+    },
+    {
+      "definition": "very happy and interested",
+      "term": "excited",
+      "zh": "兴奋的"
+    },
+    {
+      "definition": "to save sounds or pictures",
+      "term": "record",
+      "zh": "录制"
+    },
+    {
+      "definition": "a word that describes a noun",
+      "term": "adjective",
+      "zh": "形容词"
+    },
+    {
+      "definition": "to trouble or annoy someone",
+      "term": "bother",
+      "zh": "打扰"
+    },
+    {
+      "definition": "a room where people work",
+      "term": "office",
+      "zh": "办公室"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Caty",
+      "en": "Come in.",
+      "zh": "请进。",
+      "start": 0.85,
+      "end": 2.49
+    },
+    {
+      "speaker": "Caty",
+      "en": "Well, Anna, welcome.",
+      "zh": "好，Anna，欢迎你。",
+      "start": 5.04,
+      "end": 7.9
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thank you.",
+      "zh": "谢谢你。",
+      "start": 8.18,
+      "end": 9.32
+    },
+    {
+      "speaker": "Caty",
+      "en": "I am your boss, Caty Weaver.",
+      "zh": "我是你的老板 Caty Weaver。",
+      "start": 10.2,
+      "end": 12.42
+    },
+    {
+      "speaker": "Caty",
+      "en": "But, please call me Caty.",
+      "zh": "不过，请叫我 Caty。",
+      "start": 13.12,
+      "end": 14.48
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thank you, Ms. Weaver.",
+      "zh": "谢谢你，Weaver 女士。",
+      "start": 15.38,
+      "end": 16.32
+    },
+    {
+      "speaker": "Caty",
+      "en": "Just Caty.",
+      "zh": "就叫 Caty。",
+      "start": 17.34,
+      "end": 17.72
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sure thing, Ms. Weaver.",
+      "zh": "好的，Weaver 女士。",
+      "start": 19.36,
+      "end": 20.52
+    },
+    {
+      "speaker": "Caty",
+      "en": "Okay then.",
+      "zh": "那好吧。",
+      "start": 21.74,
+      "end": 22.52
+    },
+    {
+      "speaker": "Caty",
+      "en": "Are you excited?",
+      "zh": "你兴奋吗？",
+      "start": 22.86,
+      "end": 23.72
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes, I am excited!",
+      "zh": "是的，我很兴奋！",
+      "start": 24.34,
+      "end": 26.36
+    },
+    {
+      "speaker": "Caty",
+      "en": "So sorry, but I am busy.",
+      "zh": "很抱歉，但我很忙。",
+      "start": 27.4,
+      "end": 30
+    },
+    {
+      "speaker": "Caty",
+      "en": "Please meet your co-workers.",
+      "zh": "请去见见你的同事们。",
+      "start": 30.62,
+      "end": 32.3
+    },
+    {
+      "speaker": "Caty",
+      "en": "But remember, they are busy working.",
+      "zh": "不过记住，他们正忙着工作。",
+      "start": 32.3,
+      "end": 36.3
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sure.",
+      "zh": "好的。",
+      "start": 37.2,
+      "end": 37.54
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thanks, Ms. Weaver.",
+      "zh": "谢谢，Weaver 女士。",
+      "start": 37.86,
+      "end": 39.14
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi there!",
+      "zh": "你好呀！",
+      "start": 39.36,
+      "end": 40.18
+    },
+    {
+      "speaker": "Anna",
+      "en": "I’m Anna.",
+      "zh": "我是 Anna。",
+      "start": 40.7,
+      "end": 41.34
+    },
+    {
+      "speaker": "Anne",
+      "en": "Hi, Anna.",
+      "zh": "嗨，Anna。",
+      "start": 41.78,
+      "end": 42.4
+    },
+    {
+      "speaker": "Anne",
+      "en": "I’m Anne.",
+      "zh": "我是 Anne。",
+      "start": 42.84,
+      "end": 43.28
+    },
+    {
+      "speaker": "Anna",
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。",
+      "start": 43.7,
+      "end": 44.68
+    },
+    {
+      "speaker": "Anna",
+      "en": "What are you doing?",
+      "zh": "你在做什么？",
+      "start": 44.9,
+      "end": 45.54
+    },
+    {
+      "speaker": "Anne",
+      "en": "Um, I’m writing.",
+      "zh": "嗯，我在写作。",
+      "start": 46.5,
+      "end": 46.98
+    },
+    {
+      "speaker": "Anna",
+      "en": "You are writing!",
+      "zh": "你在写作！",
+      "start": 47.54,
+      "end": 48.56
+    },
+    {
+      "speaker": "Anna",
+      "en": "You are writing a lot!",
+      "zh": "你写了好多！",
+      "start": 48.98,
+      "end": 50.66
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 51.5,
+      "end": 51.76
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh dear.",
+      "zh": "哎呀。",
+      "start": 51.92,
+      "end": 52.2
+    },
+    {
+      "speaker": "Anne",
+      "en": "No!",
+      "zh": "不！",
+      "start": 52.74,
+      "end": 52.88
+    },
+    {
+      "speaker": "Anne",
+      "en": "No!",
+      "zh": "不！",
+      "start": 53.06,
+      "end": 53.5
+    },
+    {
+      "speaker": "Anne",
+      "en": "That's okay.",
+      "zh": "没关系。",
+      "start": 53.5,
+      "end": 54.3
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am sorry!",
+      "zh": "对不起！",
+      "start": 54.3,
+      "end": 54.7
+    },
+    {
+      "speaker": "Anne",
+      "en": "That’s okay.",
+      "zh": "没关系。",
+      "start": 54.7,
+      "end": 55.1
+    },
+    {
+      "speaker": "Anne",
+      "en": "Really.",
+      "zh": "真的。",
+      "start": 55.1,
+      "end": 55.5
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am sorry!",
+      "zh": "对不起！",
+      "start": 55.5,
+      "end": 55.86
+    },
+    {
+      "speaker": "Anne",
+      "en": "Please.",
+      "zh": "求你了。",
+      "start": 55.86,
+      "end": 56.5
+    },
+    {
+      "speaker": "Anne",
+      "en": "Please.",
+      "zh": "求你了。",
+      "start": 56.66,
+      "end": 57.72
+    },
+    {
+      "speaker": "Anne",
+      "en": "Please stop.",
+      "zh": "请停下。",
+      "start": 58.76,
+      "end": 59.28
+    },
+    {
+      "speaker": "Anne",
+      "en": "Please.",
+      "zh": "求你了。",
+      "start": 59.68,
+      "end": 60.3
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sorry.",
+      "zh": "对不起。",
+      "start": 61.12,
+      "end": 61.58
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sorry.",
+      "zh": "对不起。",
+      "start": 62.94,
+      "end": 63.74
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "“and people all around the world are waiting to hear news about the next president…”",
+      "zh": "“全世界的人都在等着听下一任总统的消息……”",
+      "start": 65.92,
+      "end": 72.16
+    },
+    {
+      "speaker": "Anna",
+      "en": "Jonathan, hi!",
+      "zh": "Jonathan，嗨！",
+      "start": 72.16,
+      "end": 73.3
+    },
+    {
+      "speaker": "Anna",
+      "en": "Remember me?",
+      "zh": "还记得我吗？",
+      "start": 73.58,
+      "end": 74.44
+    },
+    {
+      "speaker": "Anna",
+      "en": "I live in your building.",
+      "zh": "我住在你那栋楼里。",
+      "start": 74.6,
+      "end": 75.92
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 76.74,
+      "end": 77.12
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Uh.",
+      "zh": "呃。",
+      "start": 77.12,
+      "end": 77.76
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Hi, Anna.",
+      "zh": "嗨，Anna。",
+      "start": 77.76,
+      "end": 78.16
+    },
+    {
+      "speaker": "Anna",
+      "en": "What are you doing?",
+      "zh": "你在做什么？",
+      "start": 78.4,
+      "end": 79.56
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "I am doing my show!",
+      "zh": "我在做我的节目！",
+      "start": 80.12,
+      "end": 82.2
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh, sorry.",
+      "zh": "哦，对不起。",
+      "start": 82.94,
+      "end": 83.98
+    },
+    {
+      "speaker": "Anna",
+      "en": "Are you recording?",
+      "zh": "你在录制吗？",
+      "start": 84.44,
+      "end": 85.26
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Yes!",
+      "zh": "是的！",
+      "start": 85.84,
+      "end": 86.44
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "And, now I have to record again!",
+      "zh": "而且，现在我得重新录了！",
+      "start": 86.76,
+      "end": 89.3
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sorry.",
+      "zh": "对不起。",
+      "start": 89.3,
+      "end": 90.22
+    },
+    {
+      "speaker": "Anna",
+      "en": "Have a good show.",
+      "zh": "祝你节目顺利。",
+      "start": 90.68,
+      "end": 92.14
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Thank you.",
+      "zh": "谢谢你。",
+      "start": 92.56,
+      "end": 93.62
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sorry.",
+      "zh": "对不起。",
+      "start": 93.84,
+      "end": 94.3
+    },
+    {
+      "speaker": "Amelia",
+      "en": "The word of the day is social.",
+      "zh": "今天的单词是 social（社交的）。",
+      "start": 95.34,
+      "end": 97.16
+    },
+    {
+      "speaker": "Amelia",
+      "en": "Social -",
+      "zh": "Social——",
+      "start": 97.16,
+      "end": 100.78
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 100.78,
+      "end": 101.18
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi!",
+      "zh": "嗨！",
+      "start": 101.18,
+      "end": 101.58
+    },
+    {
+      "speaker": "Amelia",
+      "en": "- is an adjective.",
+      "zh": "——是一个形容词。",
+      "start": 101.58,
+      "end": 101.98
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi!",
+      "zh": "嗨！",
+      "start": 101.98,
+      "end": 102.08
+    },
+    {
+      "speaker": "Anna",
+      "en": "I’m Anna!",
+      "zh": "我是 Anna！",
+      "start": 102.08,
+      "end": 102.2
+    },
+    {
+      "speaker": "Amelia",
+      "en": "Hi.",
+      "zh": "嗨。",
+      "start": 102.2,
+      "end": 102.3
+    },
+    {
+      "speaker": "Amelia",
+      "en": "I’m Amelia.",
+      "zh": "我是 Amelia。",
+      "start": 102.3,
+      "end": 102.74
+    },
+    {
+      "speaker": "Anna",
+      "en": "Nice to meet you!",
+      "zh": "很高兴认识你！",
+      "start": 103.18,
+      "end": 104.22
+    },
+    {
+      "speaker": "Anna",
+      "en": "What are you doing?",
+      "zh": "你在做什么？",
+      "start": 105,
+      "end": 105.88
+    },
+    {
+      "speaker": "Amelia",
+      "en": "I’m reading.",
+      "zh": "我在朗读。",
+      "start": 107.36,
+      "end": 107.84
+    },
+    {
+      "speaker": "Anna",
+      "en": "Are you reading the news?",
+      "zh": "你在读新闻吗？",
+      "start": 108.62,
+      "end": 110.02
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi!",
+      "zh": "嗨！",
+      "start": 110.02,
+      "end": 110.88
+    },
+    {
+      "speaker": "Amelia",
+      "en": "No, I’m reading for my show.",
+      "zh": "不，我在为我的节目朗读。",
+      "start": 110.88,
+      "end": 113.74
+    },
+    {
+      "speaker": "Amelia",
+      "en": "Can I read again?",
+      "zh": "我可以再读一次吗？",
+      "start": 117.1,
+      "end": 118.32
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sorry.",
+      "zh": "对不起。",
+      "start": 119.14,
+      "end": 119.72
+    },
+    {
+      "speaker": "Anna",
+      "en": "This day is not going well.",
+      "zh": "今天过得不太顺利。",
+      "start": 120.86,
+      "end": 124.3
+    },
+    {
+      "speaker": "Caty",
+      "en": "Anna!",
+      "zh": "Anna！",
+      "start": 124.3,
+      "end": 128.14
+    },
+    {
+      "speaker": "Caty",
+      "en": "Hi!",
+      "zh": "嗨！",
+      "start": 128.14,
+      "end": 128.66
+    },
+    {
+      "speaker": "Caty",
+      "en": "What’re you doing?",
+      "zh": "你在做什么？",
+      "start": 129.66,
+      "end": 130.1
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am bothering people, Ms. Weaver.",
+      "zh": "我在打扰别人，Weaver 女士。",
+      "start": 131.22,
+      "end": 133.42
+    },
+    {
+      "speaker": "Caty",
+      "en": "Let’s go to my office and talk.",
+      "zh": "我们去我的办公室谈谈吧。",
+      "start": 135.7,
+      "end": 137.52
+    },
+    {
+      "speaker": "Anna",
+      "en": "I like to talk with you, Ms. Weaver.",
+      "zh": "我喜欢和您聊天，Weaver 女士。",
+      "start": 138.76,
+      "end": 140.7
+    },
+    {
+      "speaker": "Caty",
+      "en": "It’s Caty.",
+      "zh": "是 Caty。",
+      "start": 140.7,
+      "end": 143.08
+    },
+    {
+      "speaker": "Anna",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 143.08,
+      "end": 143.52
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thanks… Ms. Weaver",
+      "zh": "谢谢……Weaver 女士。",
+      "start": 144.18,
+      "end": 146.02
+    }
+  ],
+  "duration": 149.87
+}

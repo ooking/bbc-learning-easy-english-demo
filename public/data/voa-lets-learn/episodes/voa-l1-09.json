@@ -1,0 +1,362 @@
+{
+  "id": "voa-l1-09",
+  "pid": "3261789",
+  "title": "Lesson 9: Is It Cold?",
+  "date": "2016-04-01",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/04/01/fe67e651-87d0-4b62-9c68-749b2d3c2f21.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-9-is-it-cold/3261789.html",
+  "vocab": [
+    {
+      "definition": "how hot, cold, sunny or rainy it is outside",
+      "term": "weather",
+      "zh": "天气"
+    },
+    {
+      "definition": "a report about future weather",
+      "term": "forecast",
+      "zh": "天气预报"
+    },
+    {
+      "definition": "how hot or cold something is",
+      "term": "temperature",
+      "zh": "温度"
+    },
+    {
+      "definition": "a unit for measuring temperature",
+      "term": "degree",
+      "zh": "度"
+    },
+    {
+      "definition": "a temperature scale used in most countries",
+      "term": "Celsius",
+      "zh": "摄氏度"
+    },
+    {
+      "definition": "a temperature scale used in the United States",
+      "term": "Fahrenheit",
+      "zh": "华氏度"
+    },
+    {
+      "definition": "with a lot of wind",
+      "term": "windy",
+      "zh": "有风的"
+    },
+    {
+      "definition": "with snow falling",
+      "term": "snowy",
+      "zh": "下雪的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anna",
+      "en": "Oh, hi, everyone!",
+      "zh": "哦，嗨，大家好！",
+      "start": 1.52,
+      "end": 3.14
+    },
+    {
+      "speaker": "Anna",
+      "en": "Here in Washington, DC, the weather changes often.",
+      "zh": "在华盛顿特区，天气经常变化。",
+      "start": 4.48,
+      "end": 8.72
+    },
+    {
+      "speaker": "Anna",
+      "en": "One day is cold and windy.",
+      "zh": "有一天又冷又有风。",
+      "start": 9.44,
+      "end": 11.78
+    },
+    {
+      "speaker": "Anna",
+      "en": "But the next day is warm and sunny!",
+      "zh": "但第二天就温暖晴朗！",
+      "start": 11.84,
+      "end": 15.24
+    },
+    {
+      "speaker": "Anna",
+      "en": "So, every day I check the forecast.",
+      "zh": "所以，我每天都查看天气预报。",
+      "start": 16.84,
+      "end": 19.18
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hello, Phone?",
+      "zh": "你好，手机？",
+      "start": 21.84,
+      "end": 22.6
+    },
+    {
+      "speaker": "Anna",
+      "en": "What is today’s temperature?",
+      "zh": "今天的温度是多少？",
+      "start": 23,
+      "end": 24.62
+    },
+    {
+      "speaker": "Phone",
+      "en": "Today it is 18 degrees…",
+      "zh": "今天是 18 度……",
+      "start": 27.89,
+      "end": 28.03
+    },
+    {
+      "speaker": "Anna",
+      "en": "Eighteen degrees!",
+      "zh": "18 度！",
+      "start": 28.03,
+      "end": 28.91
+    },
+    {
+      "speaker": "Anna",
+      "en": "That is cold!",
+      "zh": "那很冷！",
+      "start": 29.37,
+      "end": 30.39
+    },
+    {
+      "speaker": "Phone",
+      "en": "… eighteen degrees Celsius.",
+      "zh": "……摄氏 18 度。",
+      "start": 31.07,
+      "end": 32.51
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh, Celsius.",
+      "zh": "哦，摄氏度。",
+      "start": 32.51,
+      "end": 34.17
+    },
+    {
+      "speaker": "Anna",
+      "en": "That is 65 degrees Fahrenheit.",
+      "zh": "那是华氏 65 度。",
+      "start": 34.87,
+      "end": 37.47
+    },
+    {
+      "speaker": "Anna",
+      "en": "That’s warm.",
+      "zh": "那很暖和。",
+      "start": 37.47,
+      "end": 38.53
+    },
+    {
+      "speaker": "Phone",
+      "en": "Yes, Anna.",
+      "zh": "是的，Anna。",
+      "start": 38.53,
+      "end": 38.93
+    },
+    {
+      "speaker": "Phone",
+      "en": "It is warm.",
+      "zh": "很暖和。",
+      "start": 38.53,
+      "end": 39.11
+    },
+    {
+      "speaker": "Anna",
+      "en": "Excuse me, Phone.",
+      "zh": "打扰一下，手机。",
+      "start": 42.23,
+      "end": 43.07
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is it windy today?",
+      "zh": "今天有风吗？",
+      "start": 43.51,
+      "end": 45.43
+    },
+    {
+      "speaker": "Phone",
+      "en": "No, it is not windy today.",
+      "zh": "不，今天没有风。",
+      "start": 46.21,
+      "end": 48.91
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is it sunny today?",
+      "zh": "今天晴朗吗？",
+      "start": 49.67,
+      "end": 51.57
+    },
+    {
+      "speaker": "Phone",
+      "en": "Yes, Anna.",
+      "zh": "是的，Anna。",
+      "start": 51.97,
+      "end": 52.97
+    },
+    {
+      "speaker": "Phone",
+      "en": "It is sunny.",
+      "zh": "今天晴朗。",
+      "start": 53.31,
+      "end": 54.67
+    },
+    {
+      "speaker": "Anna",
+      "en": "Excuse me, Phone?",
+      "zh": "打扰一下，手机？",
+      "start": 55.49,
+      "end": 56.61
+    },
+    {
+      "speaker": "Phone",
+      "en": "Yes, Anna.",
+      "zh": "是的，Anna。",
+      "start": 57.01,
+      "end": 58.13
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is it snowy today?",
+      "zh": "今天下雪吗？",
+      "start": 58.71,
+      "end": 60.41
+    },
+    {
+      "speaker": "Phone",
+      "en": "No, Anna.",
+      "zh": "不，Anna。",
+      "start": 61.01,
+      "end": 61.95
+    },
+    {
+      "speaker": "Phone",
+      "en": "It is not snowy.",
+      "zh": "今天不下雪。",
+      "start": 62.15,
+      "end": 63.89
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thank you, Phone!",
+      "zh": "谢谢你，手机！",
+      "start": 64.69,
+      "end": 66.07
+    },
+    {
+      "speaker": "Anna",
+      "en": "Today the weather is warm and sunny -- great for seeing Washington, D.C.",
+      "zh": "今天天气温暖晴朗——很适合游览华盛顿特区。",
+      "start": 67.37,
+      "end": 72.73
+    },
+    {
+      "speaker": "Anna",
+      "en": "Phone!",
+      "zh": "手机！",
+      "start": 72.73,
+      "end": 76.08
+    },
+    {
+      "speaker": "Anna",
+      "en": "It is not warm and sunny!",
+      "zh": "天气并不温暖晴朗！",
+      "start": 76.08,
+      "end": 78.2
+    },
+    {
+      "speaker": "Anna",
+      "en": "It is cold and windy and snowy!",
+      "zh": "又冷又有风，还下雪！",
+      "start": 78.84,
+      "end": 82.86
+    },
+    {
+      "speaker": "Phone",
+      "en": "Anna, it is not cold, windy, or snowy.",
+      "zh": "Anna，天气不冷、没有风、也不下雪。",
+      "start": 83.06,
+      "end": 85.12
+    },
+    {
+      "speaker": "Phone",
+      "en": "It is warm and sunny … in Mexico City, Mexico.",
+      "zh": "天气温暖晴朗……在墨西哥的墨西哥城。",
+      "start": 85.12,
+      "end": 93.12
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 95.14,
+      "end": 95.6
+    },
+    {
+      "speaker": "Anna",
+      "en": "I see.",
+      "zh": "我明白了。",
+      "start": 96.2,
+      "end": 96.92
+    },
+    {
+      "speaker": "Anna",
+      "en": "Mexico.",
+      "zh": "墨西哥。",
+      "start": 96.92,
+      "end": 100.5
+    },
+    {
+      "speaker": "Anna",
+      "en": "Washington weather changes often.",
+      "zh": "华盛顿的天气经常变化。",
+      "start": 100.5,
+      "end": 103.16
+    },
+    {
+      "speaker": "Anna",
+      "en": "Remember to check the forecast -- the right forecast.",
+      "zh": "记得查看天气预报——正确的天气预报。",
+      "start": 103.64,
+      "end": 107.78
+    },
+    {
+      "speaker": "Phone",
+      "en": "Yes, Anna.",
+      "zh": "是的，Anna。",
+      "start": 107.94,
+      "end": 109.24
+    },
+    {
+      "speaker": "Phone",
+      "en": "Next time remember to check the right fore…",
+      "zh": "下次记得查看正确的预……",
+      "start": 109.24,
+      "end": 112.07
+    },
+    {
+      "speaker": "Anna",
+      "en": "Okay, thank you Phone.",
+      "zh": "好的，谢谢你，手机。",
+      "start": 112.07,
+      "end": 113.19
+    },
+    {
+      "speaker": "Anna",
+      "en": "Goodbye, Phone.",
+      "zh": "再见，手机。",
+      "start": 114.51,
+      "end": 114.87
+    },
+    {
+      "speaker": "Anna",
+      "en": "Until next time!",
+      "zh": "下次见！",
+      "start": 116.19,
+      "end": 117.85
+    }
+  ],
+  "duration": 121.84
+}

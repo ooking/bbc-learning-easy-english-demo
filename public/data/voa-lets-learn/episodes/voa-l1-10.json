@@ -1,0 +1,348 @@
+{
+  "id": "voa-l1-10",
+  "pid": "3285228",
+  "title": "Lesson 10: Come Over to My Place",
+  "date": "2016-04-14",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/04/14/442a6a50-693e-411f-8cff-99e40d16614c.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-10/3285228.html",
+  "vocab": [
+    {
+      "definition": "to visit someone at their home",
+      "term": "come over",
+      "zh": "过来做客"
+    },
+    {
+      "definition": "an underground train system in a city",
+      "term": "Metro",
+      "zh": "地铁"
+    },
+    {
+      "definition": "to go out of a place",
+      "term": "exit",
+      "zh": "走出；出口"
+    },
+    {
+      "definition": "to go to the right",
+      "term": "turn right",
+      "zh": "右转"
+    },
+    {
+      "definition": "to go to the left",
+      "term": "turn left",
+      "zh": "左转"
+    },
+    {
+      "definition": "forward, not left or right",
+      "term": "straight ahead",
+      "zh": "一直往前"
+    },
+    {
+      "definition": "a large store with many kinds of goods",
+      "term": "department store",
+      "zh": "百货商店"
+    },
+    {
+      "definition": "a place that sells coffee",
+      "term": "coffee shop",
+      "zh": "咖啡店"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anna",
+      "en": "Hi!",
+      "zh": "嗨！",
+      "start": 1.07,
+      "end": 1.79
+    },
+    {
+      "speaker": "Anna",
+      "en": "Today, my friend Ashley, is coming over.",
+      "zh": "今天，我的朋友 Ashley 要过来。",
+      "start": 2.43,
+      "end": 5.05
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am showing her my new apartment!",
+      "zh": "我要带她看我的新公寓！",
+      "start": 5.71,
+      "end": 8.05
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 8.05,
+      "end": 10.55
+    },
+    {
+      "speaker": "Anna",
+      "en": "That’s Ashley calling.",
+      "zh": "是 Ashley 打来的。",
+      "start": 10.55,
+      "end": 11.33
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi Ashley!",
+      "zh": "嗨，Ashley！",
+      "start": 14.32,
+      "end": 14.5
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Hi Anna!",
+      "zh": "嗨，Anna！",
+      "start": 14.5,
+      "end": 14.72
+    },
+    {
+      "speaker": "Ashley",
+      "en": "I’m coming to your apartment.",
+      "zh": "我正在去你公寓的路上。",
+      "start": 15.52,
+      "end": 16.68
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Where is your apartment?",
+      "zh": "你的公寓在哪里？",
+      "start": 17.72,
+      "end": 18.6
+    },
+    {
+      "speaker": "Anna",
+      "en": "My apartment is near the Columbia Heights Metro.",
+      "zh": "我的公寓在哥伦比亚高地地铁站附近。",
+      "start": 19,
+      "end": 22.64
+    },
+    {
+      "speaker": "Ashley",
+      "en": "It is near the Columbia Heights Metro?",
+      "zh": "在哥伦比亚高地地铁站附近？",
+      "start": 23.08,
+      "end": 25.34
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 25.82,
+      "end": 26.2
+    },
+    {
+      "speaker": "Anna",
+      "en": "Exit the Metro and turn right.",
+      "zh": "出地铁站后右转。",
+      "start": 26.66,
+      "end": 28.48
+    },
+    {
+      "speaker": "Anna",
+      "en": "Then at the bus station turn left.",
+      "zh": "然后在公交车站左转。",
+      "start": 28.86,
+      "end": 31.4
+    },
+    {
+      "speaker": "Anna",
+      "en": "Then walk straight ahead.",
+      "zh": "然后一直往前走。",
+      "start": 31.76,
+      "end": 33.08
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 33.61,
+      "end": 34.06
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Exit Metro, turn right, turn left, then go straight ahead?",
+      "zh": "出地铁站，右转，左转，然后一直往前走？",
+      "start": 34.06,
+      "end": 39.5
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 40.78,
+      "end": 41.18
+    },
+    {
+      "speaker": "Anna",
+      "en": "My apartment is near a coffee shop.",
+      "zh": "我的公寓在一家咖啡店附近。",
+      "start": 41.08,
+      "end": 43.66
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 44.14,
+      "end": 44.5
+    },
+    {
+      "speaker": "Ashley",
+      "en": "See you soon!",
+      "zh": "待会儿见！",
+      "start": 44.5,
+      "end": 45.62
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi, Ashley.",
+      "zh": "嗨，Ashley。",
+      "start": 49.32,
+      "end": 49.9
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Anna, Which coffee shop?",
+      "zh": "Anna，哪家咖啡店？",
+      "start": 50.36,
+      "end": 52.24
+    },
+    {
+      "speaker": "Ashley",
+      "en": "There are three coffee shops.",
+      "zh": "这里有三家咖啡店。",
+      "start": 52.54,
+      "end": 54.4
+    },
+    {
+      "speaker": "Anna",
+      "en": "Okay, my apartment is across from a big department store.",
+      "zh": "好，我的公寓在一家大百货商店对面。",
+      "start": 55.2,
+      "end": 59.38
+    },
+    {
+      "speaker": "Ashley",
+      "en": "A big department store?",
+      "zh": "一家大百货商店？",
+      "start": 59.74,
+      "end": 61.36
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Ah, I see it!",
+      "zh": "啊，我看到了！",
+      "start": 61.62,
+      "end": 63.24
+    },
+    {
+      "speaker": "Anna",
+      "en": "Okay!",
+      "zh": "好！",
+      "start": 63.5,
+      "end": 63.82
+    },
+    {
+      "speaker": "Anna",
+      "en": "Bye, Ashley.",
+      "zh": "再见，Ashley。",
+      "start": 63.82,
+      "end": 64.56
+    },
+    {
+      "speaker": "Anna",
+      "en": "See you soon!",
+      "zh": "待会儿见！",
+      "start": 64.56,
+      "end": 65.36
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 66,
+      "end": 66.38
+    },
+    {
+      "speaker": "Ashley",
+      "en": "See you soon.",
+      "zh": "待会儿见。",
+      "start": 66.38,
+      "end": 67.54
+    },
+    {
+      "speaker": "Anna",
+      "en": "Ashley!",
+      "zh": "Ashley！",
+      "start": 67.54,
+      "end": 75.54
+    },
+    {
+      "speaker": "Anna",
+      "en": "Ashley!",
+      "zh": "Ashley！",
+      "start": 75.54,
+      "end": 83.54
+    },
+    {
+      "speaker": "Anna",
+      "en": "Ashley!",
+      "zh": "Ashley！",
+      "start": 83.54,
+      "end": 86.02
+    },
+    {
+      "speaker": "Anna",
+      "en": "Over here!",
+      "zh": "这边！",
+      "start": 86.02,
+      "end": 86.42
+    },
+    {
+      "speaker": "Anna",
+      "en": "It’s Anna!",
+      "zh": "我是 Anna！",
+      "start": 86.42,
+      "end": 86.82
+    },
+    {
+      "speaker": "Anna",
+      "en": "It’s Anna!",
+      "zh": "我是 Anna！",
+      "start": 86.82,
+      "end": 87.22
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi!",
+      "zh": "嗨！",
+      "start": 87.22,
+      "end": 87.62
+    },
+    {
+      "speaker": "Anna",
+      "en": "I love having my friends over.",
+      "zh": "我喜欢朋友们来我家。",
+      "start": 87.62,
+      "end": 89.08
+    },
+    {
+      "speaker": "Anna",
+      "en": "Come on!",
+      "zh": "快进来！",
+      "start": 89.08,
+      "end": 89.66
+    },
+    {
+      "speaker": "Ashley",
+      "en": "Great!",
+      "zh": "太好了！",
+      "start": 89.66,
+      "end": 90.65
+    }
+  ],
+  "duration": 90.65
+}

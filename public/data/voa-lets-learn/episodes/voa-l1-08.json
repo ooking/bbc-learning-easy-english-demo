@@ -1,0 +1,413 @@
+{
+  "id": "voa-l1-08",
+  "pid": "3253185",
+  "title": "Lesson 8: Are You Busy?",
+  "date": "2016-03-25",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/03/25/ae6c5055-13ae-485b-995d-b347125ecf10.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-8-are-you-busy/3253185.html",
+  "vocab": [
+    {
+      "definition": "to say you are sorry",
+      "term": "apologize",
+      "zh": "道歉"
+    },
+    {
+      "definition": "the day before today",
+      "term": "yesterday",
+      "zh": "昨天"
+    },
+    {
+      "definition": "a program in the morning",
+      "term": "morning show",
+      "zh": "晨间节目"
+    },
+    {
+      "definition": "a room where shows are recorded",
+      "term": "studio",
+      "zh": "演播室"
+    },
+    {
+      "definition": "the end of the day",
+      "term": "evening",
+      "zh": "晚上；傍晚"
+    },
+    {
+      "definition": "something you do not expect",
+      "term": "surprise",
+      "zh": "惊喜"
+    },
+    {
+      "definition": "a fun event with friends",
+      "term": "party",
+      "zh": "派对"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anna",
+      "en": "Hello, everyone.",
+      "zh": "大家好。",
+      "start": 2,
+      "end": 3.24
+    },
+    {
+      "speaker": "Anna",
+      "en": "Here I am at my new job!",
+      "zh": "我来到我的新工作岗位了！",
+      "start": 3.74,
+      "end": 5.68
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yesterday at my first day of work … Well, let’s not talk about yesterday.",
+      "zh": "昨天是我上班第一天……嗯，我们就不提昨天了。",
+      "start": 5.68,
+      "end": 10.78
+    },
+    {
+      "speaker": "Anna",
+      "en": "Today is a new day!",
+      "zh": "今天是新的一天！",
+      "start": 11.26,
+      "end": 12.88
+    },
+    {
+      "speaker": "Anna",
+      "en": "Today I want to apologize to my co-workers.",
+      "zh": "今天我想向同事们道歉。",
+      "start": 12.88,
+      "end": 16.58
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi, Anne.",
+      "zh": "嗨，Anne。",
+      "start": 18.61,
+      "end": 19.21
+    },
+    {
+      "speaker": "Anna",
+      "en": "Are you busy?",
+      "zh": "你忙吗？",
+      "start": 19.57,
+      "end": 20.75
+    },
+    {
+      "speaker": "Anne",
+      "en": "Hi, Anna.",
+      "zh": "嗨，Anna。",
+      "start": 21.33,
+      "end": 21.73
+    },
+    {
+      "speaker": "Anne",
+      "en": "Yes.",
+      "zh": "忙。",
+      "start": 22.15,
+      "end": 22.87
+    },
+    {
+      "speaker": "Anne",
+      "en": "At 10 a.m. I am writing.",
+      "zh": "上午 10 点我在写作。",
+      "start": 22.87,
+      "end": 25.59
+    },
+    {
+      "speaker": "Anne",
+      "en": "Every day I do my morning show.",
+      "zh": "我每天都做我的晨间节目。",
+      "start": 26.13,
+      "end": 28.91
+    },
+    {
+      "speaker": "Anne",
+      "en": "Sorry!",
+      "zh": "抱歉！",
+      "start": 29.57,
+      "end": 30.33
+    },
+    {
+      "speaker": "Anna",
+      "en": "Okay.",
+      "zh": "好吧。",
+      "start": 30.33,
+      "end": 31.65
+    },
+    {
+      "speaker": "Anna",
+      "en": "See you later, maybe.",
+      "zh": "也许待会儿见。",
+      "start": 32.21,
+      "end": 34.85
+    },
+    {
+      "speaker": "Anne",
+      "en": "Maybe I’ll see you later.",
+      "zh": "也许待会儿我会见到你。",
+      "start": 35.73,
+      "end": 37.49
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi, Jonathan.",
+      "zh": "嗨，Jonathan。",
+      "start": 38.37,
+      "end": 39.27
+    },
+    {
+      "speaker": "Anna",
+      "en": "Are you busy?",
+      "zh": "你忙吗？",
+      "start": 39.57,
+      "end": 40.45
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Yes, I’m busy.",
+      "zh": "是的，我很忙。",
+      "start": 41.37,
+      "end": 42.07
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "When the studio light is on, I am recording my evening show.",
+      "zh": "演播室的灯亮着时，我在录制我的晚间节目。",
+      "start": 42.53,
+      "end": 46.71
+    },
+    {
+      "speaker": "Anna",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 46.71,
+      "end": 47.45
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sorry about yesterday.",
+      "zh": "昨天的事很抱歉。",
+      "start": 47.75,
+      "end": 49.21
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "No worries.",
+      "zh": "没关系。",
+      "start": 49.21,
+      "end": 50.27
+    },
+    {
+      "speaker": "Anna",
+      "en": "May I see the studio?",
+      "zh": "我可以看看演播室吗？",
+      "start": 50.27,
+      "end": 51.77
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Um, maybe another time?",
+      "zh": "嗯，也许改天？",
+      "start": 52.35,
+      "end": 53.37
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Right now I am busy.",
+      "zh": "我现在很忙。",
+      "start": 53.37,
+      "end": 55.21
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sure.",
+      "zh": "好的。",
+      "start": 55.97,
+      "end": 56.45
+    },
+    {
+      "speaker": "Anna",
+      "en": "Okay,’bye.",
+      "zh": "好，再见。",
+      "start": 56.45,
+      "end": 59.01
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "‘Bye.",
+      "zh": "再见。",
+      "start": 59.01,
+      "end": 59.38
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi, Amelia!",
+      "zh": "嗨，Amelia！",
+      "start": 59.38,
+      "end": 60.54
+    },
+    {
+      "speaker": "Anna",
+      "en": "Are you busy?",
+      "zh": "你忙吗？",
+      "start": 61.2,
+      "end": 61.8
+    },
+    {
+      "speaker": "Amelia",
+      "en": "I’m a little busy.",
+      "zh": "我有点忙。",
+      "start": 62.44,
+      "end": 63.2
+    },
+    {
+      "speaker": "Anna",
+      "en": "I want to say I’m sorry for yesterday.",
+      "zh": "我想为昨天的事说对不起。",
+      "start": 63.74,
+      "end": 67.46
+    },
+    {
+      "speaker": "Amelia",
+      "en": "It’s okay, Anna.",
+      "zh": "没关系，Anna。",
+      "start": 68.24,
+      "end": 68.92
+    },
+    {
+      "speaker": "Anna",
+      "en": "Well, I am sorry.",
+      "zh": "嗯，我很抱歉。",
+      "start": 69.04,
+      "end": 70.82
+    },
+    {
+      "speaker": "Amelia",
+      "en": "It’s okay, Anna.",
+      "zh": "没关系，Anna。",
+      "start": 71.34,
+      "end": 72.1
+    },
+    {
+      "speaker": "Amelia",
+      "en": "Come by this afternoon.",
+      "zh": "今天下午过来吧。",
+      "start": 72.1,
+      "end": 73.34
+    },
+    {
+      "speaker": "Anna",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 74.3,
+      "end": 74.98
+    },
+    {
+      "speaker": "Caty",
+      "en": "Anna.",
+      "zh": "Anna。",
+      "start": 75.88,
+      "end": 76.22
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes, Ms. Weaver.",
+      "zh": "是的，Weaver 女士。",
+      "start": 76.98,
+      "end": 78.5
+    },
+    {
+      "speaker": "Caty",
+      "en": "Are you busy?",
+      "zh": "你忙吗？",
+      "start": 78.5,
+      "end": 79.4
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes, Ms. Weaver.",
+      "zh": "是的，Weaver 女士。",
+      "start": 79.88,
+      "end": 80.48
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am busy.",
+      "zh": "我很忙。",
+      "start": 80.48,
+      "end": 81.68
+    },
+    {
+      "speaker": "Caty",
+      "en": "My office.",
+      "zh": "我的办公室。",
+      "start": 81.68,
+      "end": 82.8
+    },
+    {
+      "speaker": "Caty",
+      "en": "5:00 p.m.",
+      "zh": "下午 5 点。",
+      "start": 82.8,
+      "end": 90.8
+    },
+    {
+      "speaker": "Anna",
+      "en": "5:00 p.m.",
+      "zh": "下午 5 点。",
+      "start": 90.8,
+      "end": 94.03
+    },
+    {
+      "speaker": "Caty",
+      "en": "Come in.",
+      "zh": "请进。",
+      "start": 94.03,
+      "end": 94.43
+    },
+    {
+      "speaker": "Co-Workers",
+      "en": "Surprise!",
+      "zh": "惊喜！",
+      "start": 94.43,
+      "end": 94.83
+    },
+    {
+      "speaker": "Anna",
+      "en": "A party!",
+      "zh": "一个派对！",
+      "start": 94.83,
+      "end": 95.23
+    },
+    {
+      "speaker": "Anna",
+      "en": "Awesome!",
+      "zh": "太棒了！",
+      "start": 95.23,
+      "end": 95.63
+    },
+    {
+      "speaker": "Anna",
+      "en": "And I still have my job!",
+      "zh": "而且我还保住了我的工作！",
+      "start": 95.63,
+      "end": 107.53
+    },
+    {
+      "speaker": "Anna",
+      "en": "Phew!",
+      "zh": "呼！",
+      "start": 107.53,
+      "end": 108.35
+    },
+    {
+      "speaker": "Anna",
+      "en": "Until next time!",
+      "zh": "下次见！",
+      "start": 108.35,
+      "end": 110.43
+    }
+  ],
+  "duration": 118.54
+}

@@ -1,0 +1,163 @@
+{
+  "id": "voa-l1-01",
+  "pid": "3111026",
+  "title": "Lesson 1: Welcome!",
+  "date": "2016-02-08",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/02/08/49485bf8-4277-47f6-9abe-617ee2473f8c.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-one/3111026.html",
+  "vocab": [
+    {
+      "definition": "a friendly greeting to someone who has arrived",
+      "term": "welcome",
+      "zh": "欢迎"
+    },
+    {
+      "definition": "a set of rooms to live in, in a building",
+      "term": "apartment",
+      "zh": "公寓"
+    },
+    {
+      "definition": "to see and talk to someone for the first time",
+      "term": "meet",
+      "zh": "遇见；认识"
+    },
+    {
+      "definition": "a road in a city or town",
+      "term": "street",
+      "zh": "街道"
+    },
+    {
+      "definition": "not old; recently made or arrived",
+      "term": "new",
+      "zh": "新的"
+    },
+    {
+      "definition": "to do something one more time",
+      "term": "try again",
+      "zh": "再试一次"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Pete",
+      "en": "Hi!",
+      "zh": "嗨！",
+      "start": 0.69,
+      "end": 1.47
+    },
+    {
+      "speaker": "Pete",
+      "en": "Are you Anna?",
+      "zh": "你是 Anna 吗？",
+      "start": 1.81,
+      "end": 2.13
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes!",
+      "zh": "是的！",
+      "start": 2.73,
+      "end": 3.17
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hi there!",
+      "zh": "你好呀！",
+      "start": 3.31,
+      "end": 3.71
+    },
+    {
+      "speaker": "Anna",
+      "en": "Are you Pete?",
+      "zh": "你是 Pete 吗？",
+      "start": 3.85,
+      "end": 4.47
+    },
+    {
+      "speaker": "Pete",
+      "en": "I am Pete.",
+      "zh": "我是 Pete。",
+      "start": 4.75,
+      "end": 5.67
+    },
+    {
+      "speaker": "Anna",
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。",
+      "start": 5.67,
+      "end": 6.75
+    },
+    {
+      "speaker": "Anna",
+      "en": "Let's try that again.",
+      "zh": "我们再来一次。",
+      "start": 8.41,
+      "end": 10.29
+    },
+    {
+      "speaker": "Anna",
+      "en": "I'm Anna.",
+      "zh": "我是 Anna。",
+      "start": 10.29,
+      "end": 11.39
+    },
+    {
+      "speaker": "Anna",
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。",
+      "start": 11.89,
+      "end": 13.05
+    },
+    {
+      "speaker": "Pete",
+      "en": "I'm Pete.",
+      "zh": "我是 Pete。",
+      "start": 13.05,
+      "end": 14.05
+    },
+    {
+      "speaker": "Pete",
+      "en": "\"Anna\" Is that A-N-A?",
+      "zh": "“Anna”，是拼作 A-N-A 吗？",
+      "start": 15.27,
+      "end": 15.99
+    },
+    {
+      "speaker": "Anna",
+      "en": "No.",
+      "zh": "不是。",
+      "start": 17.35,
+      "end": 17.99
+    },
+    {
+      "speaker": "Anna",
+      "en": "A-N-N-A",
+      "zh": "A-N-N-A。",
+      "start": 17.99,
+      "end": 19.71
+    },
+    {
+      "speaker": "Pete",
+      "en": "Well, Anna with two \"n's\"… Welcome to… 1400 Irving Street!",
+      "zh": "好，两个 n 的 Anna……欢迎来到……欧文街 1400 号！",
+      "start": 19.71,
+      "end": 26.57
+    },
+    {
+      "speaker": "Anna",
+      "en": "My new apartment!",
+      "zh": "我的新公寓！",
+      "start": 26.57,
+      "end": 28.31
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes!",
+      "zh": "太好了！",
+      "start": 28.31,
+      "end": 29.55
+    }
+  ],
+  "duration": 29.55
+}
