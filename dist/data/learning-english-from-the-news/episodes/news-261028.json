@@ -1,0 +1,709 @@
+{
+  "id": "news-261028",
+  "pid": "p0pk1tzv",
+  "title": "Lula wins Brazil election",
+  "date": "2026-10-28",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/261028_LEFTN_Brazil_election_download.mp3",
+  "vpid": "p0pk1h13",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261028",
+  "vocab": [
+    {
+      "term": "turnaround",
+      "definition": "a dramatic change, often successful — e.g. After losing their first three games, hiring a new coach led to a turnaround in the team's season.",
+      "zh": "逆转；扭转局面"
+    },
+    {
+      "term": "progressive",
+      "definition": "someone who supports liberal, left-wing ideas, seeking to change society — e.g. Progressives want to see the government introduce more liberal policies.",
+      "zh": "进步派（人士）"
+    },
+    {
+      "term": "dismayed",
+      "definition": "feeling sad, very disappointed or worried — e.g. The staff were dismayed at the news that the company was to close.",
+      "zh": "沮丧的；失望的"
+    },
+    {
+      "definition": "more than half of the votes or seats",
+      "term": "majority",
+      "zh": "多数"
+    },
+    {
+      "definition": "escape from a place quickly",
+      "term": "flee",
+      "zh": "逃离"
+    },
+    {
+      "definition": "the crime of making money from illegal activities look legal",
+      "term": "money laundering",
+      "zh": "洗钱"
+    },
+    {
+      "definition": "the amount by which government spending is greater than income",
+      "term": "budget deficit",
+      "zh": "预算赤字"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Becca",
+      "en": "From BBC Learning English.",
+      "zh": "这里是 BBC Learning English。",
+      "start": 0.0,
+      "end": 1.6
+    },
+    {
+      "speaker": "",
+      "en": "This is Learning English from the News.",
+      "zh": "您正在收听《Learning English from the News》。",
+      "start": 2.16,
+      "end": 3.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 3.88,
+      "end": 5.52
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, Lula surprises many to win again in Brazil.",
+      "zh": "本期节目：卢拉出人意料地在巴西再次获胜。",
+      "start": 6.22,
+      "end": 10.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "Hello, I'm Becca.",
+      "zh": "大家好，我是 Becca。",
+      "start": 15.53,
+      "end": 16.41
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 16.75,
+      "end": 17.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 17.81,
+      "end": 23.37
+    },
+    {
+      "speaker": "",
+      "en": "You can find all the vocabulary and headlines from this episode, as well as a worksheet on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及一份练习册。",
+      "start": 23.75,
+      "end": 32.17
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, let's hear more about this story.",
+      "zh": "那么，让我们来听听这个故事的详情。",
+      "start": 32.17,
+      "end": 34.81
+    },
+    {
+      "speaker": "Phil",
+      "en": "Luiz Inácio Lula da Silva, better known as Lula, the left-wing candidate, has been elected president of Brazil for the fourth time after a second round of voting.",
+      "zh": "路易斯·伊纳西奥·卢拉·达席尔瓦（Luiz Inácio Lula da Silva），更广为人知的名字是卢拉，这位左翼候选人在第二轮投票后第四次当选巴西总统。",
+      "start": 40.49,
+      "end": 51.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "His victory came as a surprise to many after he lost the first round of the election held on the 4th of October.",
+      "zh": "在 10 月 4 日举行的第一轮选举中落败后，他的胜利令许多人感到意外。",
+      "start": 51.89,
+      "end": 58.07
+    },
+    {
+      "speaker": "Phil",
+      "en": "Then he was beaten by right-wing candidate Flávio Bolsonaro, son of former President Jair Bolsonaro.",
+      "zh": "当时他被右翼候选人弗拉维奥·博索纳罗（Flávio Bolsonaro）击败，他是前总统雅伊尔·博索纳罗（Jair Bolsonaro）的儿子。",
+      "start": 59.25,
+      "end": 65.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "However, neither candidate got a majority of votes, so a second round of voting was held this Sunday.",
+      "zh": "然而，两位候选人都没有获得多数票，因此本周日举行了第二轮投票。",
+      "start": 66.33,
+      "end": 72.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "The voting pattern in the first round led many people to assume that Bolsonaro would win the second round.",
+      "zh": "第一轮的投票模式导致许多人以为博索纳罗会赢得第二轮。",
+      "start": 72.99,
+      "end": 78.73
+    },
+    {
+      "speaker": "Phil",
+      "en": "However, Lula got almost 4.5 million more votes than Bolsonaro in Sunday's election.",
+      "zh": "然而，卢拉在周日的选举中比博索纳罗多获得了近 450 万张选票。",
+      "start": 79.25,
+      "end": 84.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is the first time in Brazilian history that a losing candidate from the first round of voting wins the second round.",
+      "zh": "这是巴西历史上第一次第一轮落败的候选人赢得第二轮。",
+      "start": 85.73,
+      "end": 92.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "Since the election, Bolsonaro has fled to the United States.",
+      "zh": "选举以来，博索纳罗已经逃往美国。",
+      "start": 92.49,
+      "end": 96.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "The Brazilian Supreme Court had started a process to investigate him for money laundering, a type of financial crime.",
+      "zh": "巴西最高法院已开始启动程序，调查他涉嫌洗钱——一种金融犯罪。",
+      "start": 97.23,
+      "end": 103.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "He denies the allegations.",
+      "zh": "他否认这些指控。",
+      "start": 104.11,
+      "end": 105.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's have our first headline.",
+      "zh": "让我们来看第一条头条。",
+      "start": 105.81,
+      "end": 107.17
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is from NBC, a news organisation from the United States.",
+      "zh": "这条头条来自美国新闻机构 NBC。",
+      "start": 108.05,
+      "end": 112.35
+    },
+    {
+      "speaker": "Becca",
+      "en": "How to stun the world in 20 days:",
+      "zh": "如何在 20 天内震惊世界：",
+      "start": 113.39,
+      "end": 115.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "Lula halts pro-Trump wave with Brazil turnaround.",
+      "zh": "卢拉以巴西的逆转遏制了亲特朗普浪潮。",
+      "start": 115.81,
+      "end": 118.79
+    },
+    {
+      "speaker": "Phil",
+      "en": "That headline again from NBC News: how to stun the world in 20 days.",
+      "zh": "再听一遍这条来自 NBC 新闻的头条：如何在 20 天内震惊世界。",
+      "start": 118.79,
+      "end": 124.45
+    },
+    {
+      "speaker": "",
+      "en": "Lula halts pro-Trump wave with Brazil turnaround.",
+      "zh": "卢拉以巴西的逆转遏制了亲特朗普浪潮。",
+      "start": 125.05,
+      "end": 128.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is about what happened between the two rounds of voting.",
+      "zh": "这条头条讲的是两轮投票之间发生的事情。",
+      "start": 129.07,
+      "end": 132.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "It talks about the world being stunned.",
+      "zh": "它谈到了世界被震惊。",
+      "start": 133.27,
+      "end": 134.95
+    },
+    {
+      "speaker": "Becca",
+      "en": "That means surprised or shocked by Lula's turnaround of the election.",
+      "zh": "这意味着对卢拉扭转选举局面感到惊讶或震惊。",
+      "start": 135.87,
+      "end": 139.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "We're going to learn the noun turnaround.",
+      "zh": "我们要学习名词 turnaround。",
+      "start": 140.19,
+      "end": 141.43
+    },
+    {
+      "speaker": "Phil",
+      "en": "Turnaround is used as a noun in this headline, but it might help to look at the phrasal verb turn around first.",
+      "zh": "turnaround 在这条头条中用作名词，但先看看短语动词 turn around 可能会有帮助。",
+      "start": 142.23,
+      "end": 148.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "Literally, if you turn around, you face the opposite way.",
+      "zh": "从字面上看，如果你转身（turn around），你就面向相反的方向。",
+      "start": 149.27,
+      "end": 152.81
+    },
+    {
+      "speaker": "Becca",
+      "en": "Metaphorically, turn around can mean changing something that is unsuccessful to make it successful.",
+      "zh": "比喻地，turn around 可以意味着改变不成功的事情，使其成功。",
+      "start": 153.37,
+      "end": 159.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, the best CEOs can turn failing businesses around and make them profitable.",
+      "zh": "例如，最优秀的首席执行官可以扭转亏损企业的局面，使其盈利。",
+      "start": 159.65,
+      "end": 164.39
+    },
+    {
+      "speaker": "",
+      "en": "The name for this process is a turnaround.",
+      "zh": "这一过程的名称是 turnaround（逆转）。",
+      "start": 165.17,
+      "end": 167.57
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now the noun turnaround is one word with no space.",
+      "zh": "名词 turnaround 是一个词，中间没有空格。",
+      "start": 168.63,
+      "end": 172.01
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this story, Lula took a campaign that was losing and turned it around.",
+      "zh": "在这个故事中，卢拉接手了一场正在落败的竞选，并扭转了局面。",
+      "start": 172.01,
+      "end": 176.71
+    },
+    {
+      "speaker": "",
+      "en": "The turnaround meant that he won the election.",
+      "zh": "这次逆转意味着他赢得了选举。",
+      "start": 177.45,
+      "end": 179.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "Turnaround is often used to talk about business, sport and politics, because it's often about a change in the outcome of a competition.",
+      "zh": "turnaround 常用于谈论商业、体育和政治，因为它通常涉及比赛结果的变化。",
+      "start": 180.09,
+      "end": 188.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had turnaround, a dramatic change, often successful.",
+      "zh": "我们学了 turnaround：一场戏剧性的变化，往往是成功的。",
+      "start": 192.62,
+      "end": 196.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, after losing their first three games, hiring a new coach led to a turnaround in the team's season.",
+      "zh": "例如，在输掉前三场比赛后，聘请新教练使球队的赛季出现了逆转。",
+      "start": 200.27,
+      "end": 207.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 210.79,
+      "end": 214.59
+    },
+    {
+      "speaker": "Becca",
+      "en": "Today, we're talking about the Brazilian presidential election.",
+      "zh": "今天我们谈的是巴西总统选举。",
+      "start": 215.43,
+      "end": 218.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "Our last headline said that this election halted a pro-Trump wave.",
+      "zh": "我们的上一条头条说，这次选举遏制了亲特朗普浪潮。",
+      "start": 219.23,
+      "end": 223.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, many recent presidential elections in Latin America have been won by candidates supported by US President Donald Trump.",
+      "zh": "是的，拉丁美洲最近的许多总统选举都是由美国总统唐纳德·特朗普支持的候选人赢得的。",
+      "start": 224.17,
+      "end": 231.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "Right-wing candidates have taken power in Colombia, Peru, Ecuador, Argentina and Chile in recent years.",
+      "zh": "近年来，右翼候选人已在哥伦比亚、秘鲁、厄瓜多尔、阿根廷和智利掌权。",
+      "start": 231.77,
+      "end": 238.65
+    },
+    {
+      "speaker": "Becca",
+      "en": "By re-electing Lula, Brazil has not followed that trend.",
+      "zh": "通过连任卢拉，巴西没有跟随这一趋势。",
+      "start": 239.15,
+      "end": 242.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "Lula himself campaigned on rejecting US influence in Brazilian politics.",
+      "zh": "卢拉本人在竞选中主张拒绝美国对巴西政治的影响。",
+      "start": 242.73,
+      "end": 245.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "Lula himself campaigned on rejecting US influence in Brazilian politics.",
+      "zh": "即拒绝美国对巴西政治的影响。",
+      "start": 245.73,
+      "end": 246.79
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's have a look at our next headline.",
+      "zh": "让我们来看下一条头条。",
+      "start": 247.57,
+      "end": 249.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is from The Nation, a political magazine from the US.",
+      "zh": "这条头条来自美国政治杂志《国家》杂志（The Nation）。",
+      "start": 250.03,
+      "end": 253.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "Lula: progressives hail Brazil's stunning election result.",
+      "zh": "卢拉：进步派欢呼巴西令人震惊的选举结果。",
+      "start": 254.29,
+      "end": 257.51
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that headline again from The Nation: Lula — progressives hail Brazil's stunning election result.",
+      "zh": "再听一遍这条来自《国家》杂志的头条：卢拉——进步派欢呼巴西令人震惊的选举结果。",
+      "start": 257.51,
+      "end": 265.27
+    },
+    {
+      "speaker": "Becca",
+      "en": "This article from a US magazine talks about how left-wing political figures in the US have hailed or celebrated Lula's victory.",
+      "zh": "这篇来自美国杂志的文章谈到了美国左翼政治人物如何欢呼或庆祝卢拉的胜利。",
+      "start": 265.91,
+      "end": 273.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "We're going to learn the word progressive.",
+      "zh": "我们要学习 progressive 这个词。",
+      "start": 274.57,
+      "end": 276.05
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now, literally, the adjective progressive can describe something that is improving, causing progress.",
+      "zh": "从字面上看，形容词 progressive 可以描述正在改善、带来进步的事物。",
+      "start": 276.73,
+      "end": 283.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "Progressive is also often used, as in this headline, as a political label, which is a noun.",
+      "zh": "progressive 也常像这条头条中那样，用作政治标签，这时它是名词。",
+      "start": 283.89,
+      "end": 289.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can describe someone as a progressive.",
+      "zh": "你可以形容某人是进步派（a progressive）。",
+      "start": 290.71,
+      "end": 292.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "In very general terms, progressive policies or ideas attempt to change society.",
+      "zh": "总的来说，进步政策或想法试图改变社会。",
+      "start": 293.51,
+      "end": 298.17
+    },
+    {
+      "speaker": "Becca",
+      "en": "In contrast to conservative policies and ideas, which try to maintain things as they are or return them to how they were.",
+      "zh": "与之相对的是保守政策和想法，它们试图维持现状或恢复原状。",
+      "start": 299.17,
+      "end": 305.55
+    },
+    {
+      "speaker": "Phil",
+      "en": "In reality, it's often a bit more complex, but progressive often describes left-wing or liberal ideas and politicians.",
+      "zh": "实际上，这往往更复杂，但 progressive 通常描述左翼或自由派的想法和政治家。",
+      "start": 305.97,
+      "end": 313.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this story, people on the left wing of US politics, who see themselves as progressives, are celebrating Lula's victory, who they would also probably see as a progressive.",
+      "zh": "在这个故事中，美国政治左翼的人们——他们视自己为进步派——正在庆祝卢拉的胜利，他们可能也视卢拉为进步派。",
+      "start": 314.43,
+      "end": 323.83
+    },
+    {
+      "speaker": "",
+      "en": "We've had progressive, someone who supports liberal, left-wing ideas, seeking to change society.",
+      "zh": "我们学了 progressive：支持自由派、左翼想法，寻求改变社会的人。",
+      "start": 328.68,
+      "end": 334.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, progressives want to see the government introduce more liberal policies.",
+      "zh": "例如，进步派希望政府推出更多自由派政策。",
+      "start": 337.62,
+      "end": 342.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 342.14,
+      "end": 350.12
+    },
+    {
+      "speaker": "Phil",
+      "en": "We're talking about the Brazilian presidential election.",
+      "zh": "我们正在谈论巴西总统选举。",
+      "start": 350.6,
+      "end": 353.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "As the result of the election was announced, the Brazilian financial markets and currency value fell sharply.",
+      "zh": "选举结果宣布后，巴西金融市场和货币价值大幅下跌。",
+      "start": 354.3,
+      "end": 360.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "After the first round of voting, markets were expecting Bolsonaro to win the election and were surprised by the result.",
+      "zh": "第一轮投票后，市场预计博索纳罗会赢得选举，对结果感到意外。",
+      "start": 360.9,
+      "end": 367.76
+    },
+    {
+      "speaker": "Becca",
+      "en": "Concerns have been raised about the level of Brazil's budget deficit and whether Lula's policies could make this worse.",
+      "zh": "人们对巴西预算赤字的水平以及卢拉的政策是否会使情况恶化表示担忧。",
+      "start": 368.18,
+      "end": 374.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "There is also concern at how effectively Lula can govern as the Brazilian Congress will now be dominated by conservative lawmakers.",
+      "zh": "人们还担心卢拉能多有效地执政，因为巴西国会现在将由保守派议员主导。",
+      "start": 375.34,
+      "end": 382.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "This leads us to our next headline.",
+      "zh": "这引出了我们的下一条头条。",
+      "start": 383.72,
+      "end": 385.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "And this is from The Economist, a news magazine from Britain.",
+      "zh": "这条来自英国新闻杂志《经济学人》。",
+      "start": 386.0,
+      "end": 389.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "Markets are dismayed by Lula's surprise win.",
+      "zh": "市场对卢拉的意外获胜感到沮丧。",
+      "start": 389.94,
+      "end": 393.02
+    },
+    {
+      "speaker": "",
+      "en": "And for good reason.",
+      "zh": "而且有充分的理由。",
+      "start": 393.74,
+      "end": 394.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that headline again from The Economist.",
+      "zh": "再听一遍这条来自《经济学人》的头条。",
+      "start": 395.1,
+      "end": 396.92
+    },
+    {
+      "speaker": "Becca",
+      "en": "Markets are dismayed by Lula's surprise win.",
+      "zh": "市场对卢拉的意外获胜感到沮丧。",
+      "start": 397.74,
+      "end": 400.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "And for good reason.",
+      "zh": "而且有充分的理由。",
+      "start": 400.84,
+      "end": 401.62
+    },
+    {
+      "speaker": "Phil",
+      "en": "The writer of this headline is concerned about economic prospects for Brazil.",
+      "zh": "这条头条的作者对巴西的经济前景感到担忧。",
+      "start": 401.62,
+      "end": 405.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "We're going to learn the word dismayed.",
+      "zh": "我们要学习 dismayed 这个词。",
+      "start": 406.92,
+      "end": 409.38
+    },
+    {
+      "speaker": "Becca",
+      "en": "The adjective dismayed describes a feeling of sadness, disappointment or worry.",
+      "zh": "形容词 dismayed 描述一种悲伤、失望或担忧的感觉。",
+      "start": 409.66,
+      "end": 415.24
+    },
+    {
+      "speaker": "",
+      "en": "Dismay can be a verb.",
+      "zh": "dismay 可以是动词。",
+      "start": 415.74,
+      "end": 417.52
+    },
+    {
+      "speaker": "Phil",
+      "en": "If something dismays you, it makes you feel sad, very disappointed or worried, and dismay can also be a noun.",
+      "zh": "如果某事使你沮丧（dismays you），它会让你感到悲伤、非常失望或担忧，而 dismay 也可以是名词。",
+      "start": 417.98,
+      "end": 425.22
+    },
+    {
+      "speaker": "Becca",
+      "en": "Now, this isn't a word that we use often in speech.",
+      "zh": "这不是我们在口语中经常使用的词。",
+      "start": 426.2,
+      "end": 429.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "You're more likely to see it written down.",
+      "zh": "你更可能在书面语中看到它。",
+      "start": 429.16,
+      "end": 431.72
+    },
+    {
+      "speaker": "Becca",
+      "en": "Dismayed is also often used in news headlines.",
+      "zh": "dismayed 也常用于新闻头条。",
+      "start": 432.34,
+      "end": 435.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "And we also have the set expression to my dismay, or to my great dismay, which we can use to introduce something bad that happened.",
+      "zh": "我们还有固定表达 to my dismay 或 to my great dismay（令我沮丧的是），可以用来引出发生的坏事。",
+      "start": 435.88,
+      "end": 445.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this story, dismayed is being used to say that the markets were unhappy about the election result.",
+      "zh": "在这个故事中，dismayed 被用来表示市场对选举结果感到不满。",
+      "start": 445.68,
+      "end": 451.28
+    },
+    {
+      "speaker": "",
+      "en": "They were dismayed.",
+      "zh": "他们感到沮丧。",
+      "start": 452.08,
+      "end": 452.84
+    },
+    {
+      "speaker": "",
+      "en": "We've had dismayed, feeling sad, very disappointed or worried.",
+      "zh": "我们学了 dismayed：感到悲伤、非常失望或担忧。",
+      "start": 455.84,
+      "end": 461.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, the staff were dismayed at the news that the company was to close.",
+      "zh": "例如，员工们对公司即将关闭的消息感到沮丧。",
+      "start": 464.32,
+      "end": 468.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Learning English from the News.",
+      "zh": "本期《Learning English from the News》就到这里。",
+      "start": 471.66,
+      "end": 474.6
+    },
+    {
+      "speaker": "",
+      "en": "We'll be back next week with another news story.",
+      "zh": "我们下周将带着另一则新闻故事回来。",
+      "start": 474.84,
+      "end": 477.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "There's a link in the notes below this episode, or you can go to our website bbclearningenglish.com.",
+      "zh": "本集下方说明中有链接，你也可以访问我们的网站 bbclearningenglish.com。",
+      "start": 477.98,
+      "end": 484.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 484.76,
+      "end": 485.44
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 485.8,
+      "end": 485.94
+    }
+  ],
+  "duration": 491.63,
+  "transcriptSource": "whisper"
+}

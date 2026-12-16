@@ -1,0 +1,597 @@
+{
+  "id": "news-261118",
+  "pid": "p0pnmptx",
+  "title": "AI exam cheat confesses",
+  "date": "2026-11-18",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/261118_LEFTN_AI_exam_cheating_download.mp3",
+  "vpid": "p0pnmnlq",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261118",
+  "vocab": [
+    {
+      "term": "doesn't add up",
+      "definition": "doesn't seem true — e.g. He said he was ill this week, but when I rang him it sounded like he was on the beach. Something doesn't add up.",
+      "zh": "说不通；似乎不真实"
+    },
+    {
+      "term": "screen",
+      "definition": "check for problems — e.g. The company screened job application to reject any that had been written by AI.",
+      "zh": "筛查；检查"
+    },
+    {
+      "term": "stern",
+      "definition": "strict, severe or serious — e.g. The teacher's response to me forgetting my homework was very stern.",
+      "zh": "严厉的；严肃的"
+    },
+    {
+      "definition": "admit that you have done something wrong",
+      "term": "confess",
+      "zh": "承认；坦白"
+    },
+    {
+      "definition": "glasses with a built-in camera and computer technology",
+      "term": "smart glasses",
+      "zh": "智能眼镜"
+    },
+    {
+      "definition": "a device used to find metal objects that are hidden",
+      "term": "metal detector",
+      "zh": "金属探测器"
+    },
+    {
+      "definition": "respected and admired because of high quality or success",
+      "term": "prestigious",
+      "zh": "有声望的；负盛名的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "From BBC Learning English, this is Learning English from the News.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》。",
+      "start": 0.0,
+      "end": 4.28
+    },
+    {
+      "speaker": "",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 4.58,
+      "end": 6.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this programme, exam top scorer admits cheating with smart glasses and AI.",
+      "zh": "本期节目：考试最高分得主承认使用智能眼镜和 AI 作弊。",
+      "start": 7.6,
+      "end": 13.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hello, I'm Phil.",
+      "zh": "大家好，我是 Phil。",
+      "start": 18.07,
+      "end": 19.11
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 19.41,
+      "end": 20.01
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 20.47,
+      "end": 26.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find all the vocabulary and headlines from this episode, as well as a free worksheet on our website.",
+      "zh": "你可以在我们的网站上找到本集的全部词汇和头条，以及一份免费练习册。",
+      "start": 26.81,
+      "end": 33.07
+    },
+    {
+      "speaker": "",
+      "en": "BBC LearningEnglish.com.",
+      "zh": "bbclearningenglish.com。",
+      "start": 33.07,
+      "end": 35.53
+    },
+    {
+      "speaker": "",
+      "en": "So let's hear more about this story.",
+      "zh": "那么，让我们来听听这个故事的详情。",
+      "start": 35.83,
+      "end": 38.21
+    },
+    {
+      "speaker": "Becca",
+      "en": "When Han Won-seok scored a near-perfect 397.5 out of 400 in Korea's accountancy exam, it seemed too good to be true.",
+      "zh": "当韩元锡（Han Won-seok）在韩国会计考试中获得 400 分中的 397.5 分、近乎满分时，这似乎好得令人难以置信。",
+      "start": 43.68,
+      "end": 53.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, it was.",
+      "zh": "嗯，确实如此。",
+      "start": 54.26,
+      "end": 55.44
+    },
+    {
+      "speaker": "Phil",
+      "en": "Han admitted this week that he'd used smart glasses and AI to cheat.",
+      "zh": "韩元锡本周承认，他使用了智能眼镜和 AI 作弊。",
+      "start": 55.98,
+      "end": 60.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "His smart glasses took pictures of the questions, which were then sent to an AI programme, which sent back the correct answer.",
+      "zh": "他的智能眼镜拍下题目照片，然后发送给一个 AI 程序，该程序再发回正确答案。",
+      "start": 61.1,
+      "end": 68.46
+    },
+    {
+      "speaker": "",
+      "en": "This week, students will take Korea's famous 10-hour-long Suneung university entrance exam.",
+      "zh": "本周，学生们将参加韩国著名的长达 10 小时的大学入学考试——修能考试（Suneung）。",
+      "start": 69.1,
+      "end": 75.32
+    },
+    {
+      "speaker": "Becca",
+      "en": "Following the scandal around Han Won-seok's confession, the Korean Education Ministry has announced a number of new measures to stop people cheating in the exams.",
+      "zh": "在韩元锡坦白引发丑闻之后，韩国教育部宣布了一系列新措施，以阻止人们在考试中作弊。",
+      "start": 75.92,
+      "end": 85.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's have our first headline, and this is from RTÉ, an Irish broadcaster: Not adding up — accountancy student admits using AI to ace exam.",
+      "zh": "让我们来看第一条头条，这条来自爱尔兰广播公司 RTÉ：说不通——会计专业学生承认使用 AI 轻松通过考试。",
+      "start": 86.28,
+      "end": 96.88
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that headline again from RTÉ: Not adding up — accountancy student admits using AI to ace exam.",
+      "zh": "再听一遍这条来自 RTÉ 的头条：说不通——会计专业学生承认使用 AI 轻松通过考试。",
+      "start": 97.86,
+      "end": 105.4
+    },
+    {
+      "speaker": "",
+      "en": "So this headline is about the confession, but we're interested in how it starts, not adding up.",
+      "zh": "这条头条讲的是这次坦白，但我们感兴趣的是它的开头：not adding up。",
+      "start": 106.44,
+      "end": 113.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, Phil, there's an idiom here, doesn't add up, and we're going to learn it now.",
+      "zh": "是的，Phil，这里有一个习语 doesn't add up，我们现在就来学习它。",
+      "start": 114.16,
+      "end": 118.7
+    },
+    {
+      "speaker": "",
+      "en": "We can say that something doesn't add up to say that something seems a bit wrong or that we don't believe that something is true.",
+      "zh": "我们可以说某事 doesn't add up，意思是某事似乎有点不对劲，或者我们不相信某事是真的。",
+      "start": 118.7,
+      "end": 126.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "Think of adding numbers.",
+      "zh": "想想数字相加。",
+      "start": 127.32,
+      "end": 128.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you and a friend both add up numbers and get different answers, then something doesn't add up.",
+      "zh": "如果你和朋友都把数字相加却得到不同的答案，那么就有问题了——something doesn't add up。",
+      "start": 129.06,
+      "end": 135.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, so that's literal with numbers, but we can also use doesn't add up metaphorically.",
+      "zh": "对，那是字面意义上的数字，但我们也可以比喻地使用 doesn't add up。",
+      "start": 135.46,
+      "end": 140.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "So for example, we can say that someone's story doesn't add up and that means we don't believe them.",
+      "zh": "例如，我们可以说某人的说法说不通（doesn't add up），意思是我们不相信他们。",
+      "start": 141.22,
+      "end": 147.38
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this story, Han Won-seok's almost perfect score had made people suspicious.",
+      "zh": "在这个故事中，韩元锡近乎满分的成绩让人们产生了怀疑。",
+      "start": 147.38,
+      "end": 152.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "People didn't believe it was real.",
+      "zh": "人们不相信这是真的。",
+      "start": 153.6,
+      "end": 155.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "It wasn't adding up.",
+      "zh": "这说不通。",
+      "start": 155.54,
+      "end": 156.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now, what is particularly neat about using this expression in this headline is that it's being used to talk about an accountancy exam and those exams are often about adding numbers.",
+      "zh": "这条头条中使用这个表达特别巧妙的是，它被用来谈论一场会计考试，而这类考试往往与数字相加有关。",
+      "start": 156.9,
+      "end": 168.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had doesn't add up.",
+      "zh": "我们学了 doesn't add up。",
+      "start": 173.68,
+      "end": 175.24
+    },
+    {
+      "speaker": "Becca",
+      "en": "Doesn't seem true.",
+      "zh": "似乎不真实；说不通。",
+      "start": 175.7,
+      "end": 176.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, he said he was ill this week, but when I rang him it sounded like he was on the beach.",
+      "zh": "例如，他说他这周生病了，但当我给他打电话时，听起来他像是在海滩上。",
+      "start": 176.86,
+      "end": 185.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "Something doesn't add up.",
+      "zh": "有些地方说不通。",
+      "start": 185.98,
+      "end": 187.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 191.39,
+      "end": 195.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "Today we're talking about exam cheating using smart glasses and AI.",
+      "zh": "今天我们谈的是使用智能眼镜和 AI 的考试作弊。",
+      "start": 195.85,
+      "end": 200.11
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is a particularly significant time for a story about exam cheating to come up in Korea. Han's confession has come just days before the Suneung university entrance exam.",
+      "zh": "对于韩国来说，现在出现考试作弊的故事是一个特别重要的时刻。韩元锡的坦白发生在修能大学入学考试前几天。",
+      "start": 201.07,
+      "end": 212.69
+    },
+    {
+      "speaker": "Becca",
+      "en": "These exams, which last up to 10 hours across an entire day, are a major event in the country.",
+      "zh": "这些考试持续一整天，长达 10 小时，是该国的一件大事。",
+      "start": 213.39,
+      "end": 219.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "Air traffic is restricted to reduce distractions, while TV programmes discuss the questions and potential answers in the evening after the exam.",
+      "zh": "空中交通受到限制以减少干扰，而电视节目则在考试后的晚上讨论题目和可能的答案。",
+      "start": 220.53,
+      "end": 228.81
+    },
+    {
+      "speaker": "Phil",
+      "en": "The exams decide which students are able to enter the most prestigious universities, and there is a lot of pressure on students to succeed.",
+      "zh": "考试决定哪些学生能进入最负盛名的大学，学生们面临着巨大的成功压力。",
+      "start": 229.21,
+      "end": 236.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "Authorities in the country have announced new rules and measures to stop people cheating.",
+      "zh": "该国有关部门已宣布新规则和措施，以阻止人们作弊。",
+      "start": 237.61,
+      "end": 242.09
+    },
+    {
+      "speaker": "Phil",
+      "en": "They'll be checking everyone's glasses and using metal detectors to scan for hidden devices.",
+      "zh": "他们将检查每个人的眼镜，并使用金属探测器扫描隐藏的设备。",
+      "start": 242.95,
+      "end": 248.33
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's what our next headline is about.",
+      "zh": "这正是我们的下一条头条所讲的内容。",
+      "start": 249.31,
+      "end": 250.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is from US News, a US-based news organisation.",
+      "zh": "这条头条来自美国新闻机构《美国新闻》（US News）。",
+      "start": 251.73,
+      "end": 255.59
+    },
+    {
+      "speaker": "Becca",
+      "en": "South Korea tightens university exam checks to screen for hidden cameras.",
+      "zh": "韩国加强大学考试检查，筛查隐藏摄像头。",
+      "start": 256.65,
+      "end": 260.47
+    },
+    {
+      "speaker": "",
+      "en": "That headline again from US News: South Korea tightens university exam checks to screen for hidden cameras.",
+      "zh": "再听一遍这条来自《美国新闻》的头条：韩国加强大学考试检查，筛查隐藏摄像头。",
+      "start": 260.47,
+      "end": 268.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is about the measures being introduced by Korean authorities.",
+      "zh": "这条头条讲的是韩国有关部门正在推出的措施。",
+      "start": 268.85,
+      "end": 272.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "We're going to learn the verb screen.",
+      "zh": "我们要学习动词 screen。",
+      "start": 273.49,
+      "end": 275.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now screen as a verb in this context means check for problems.",
+      "zh": "screen 作为动词，在这个语境中的意思是检查问题。",
+      "start": 275.69,
+      "end": 280.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, exam supervisors will be checking for problem devices such as smart glasses.",
+      "zh": "是的，监考人员将检查智能眼镜等有问题的设备。",
+      "start": 281.03,
+      "end": 286.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "They will be screening for these gadgets.",
+      "zh": "他们将筛查这些小玩意儿。",
+      "start": 286.65,
+      "end": 288.09
+    },
+    {
+      "speaker": "Phil",
+      "en": "We can also use screen in a medical context.",
+      "zh": "我们也可以在医疗语境中使用 screen。",
+      "start": 288.09,
+      "end": 291.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "You might hear about screening programmes that screen, or check, for diseases by testing or examining people.",
+      "zh": "你可能听说过筛查项目，通过检测或检查人们来筛查疾病。",
+      "start": 292.59,
+      "end": 299.21
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you screen phone calls, you see who is calling before you decide to answer.",
+      "zh": "如果你筛查来电，你会在决定是否接听之前看到是谁打来的。",
+      "start": 299.83,
+      "end": 304.17
+    },
+    {
+      "speaker": "",
+      "en": "And when you fly, you go through security checks where staff screen your bag for dangerous items.",
+      "zh": "当你乘飞机时，你要通过安检，工作人员会筛查你的包里是否有危险物品。",
+      "start": 304.71,
+      "end": 310.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had screen.",
+      "zh": "我们学了 screen。",
+      "start": 315.51,
+      "end": 316.41
+    },
+    {
+      "speaker": "Becca",
+      "en": "Check for problems.",
+      "zh": "检查问题；筛查。",
+      "start": 317.01,
+      "end": 317.77
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, the company screened job applications to reject any that had been written by AI.",
+      "zh": "例如，该公司筛查了求职申请，以拒绝那些由 AI 撰写的申请。",
+      "start": 317.77,
+      "end": 327.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is Learning English from the News, from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 332.81,
+      "end": 336.13
+    },
+    {
+      "speaker": "",
+      "en": "We're talking about smart glasses and exam cheating.",
+      "zh": "我们正在谈论智能眼镜和考试作弊。",
+      "start": 336.67,
+      "end": 339.35
+    },
+    {
+      "speaker": "",
+      "en": "As well as screening exam candidates, authorities want to give cheats a 10-year ban from the university entrance exam.",
+      "zh": "除了筛查考生外，有关部门还希望禁止作弊者参加大学入学考试长达 10 年。",
+      "start": 340.15,
+      "end": 347.67
+    },
+    {
+      "speaker": "Becca",
+      "en": "The prosecutor's office has also said that it will try to put cheats on trial and even ask for prison sentences.",
+      "zh": "检察官办公室还表示，将试图将作弊者送上法庭，甚至要求判处监禁。",
+      "start": 347.67,
+      "end": 355.15
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's what our next headline is about, and this is from the Korea Times, a newspaper in Korea.",
+      "zh": "这正是我们的下一条头条所讲的内容，来自韩国报纸《韩国时报》。",
+      "start": 355.99,
+      "end": 361.51
+    },
+    {
+      "speaker": "Phil",
+      "en": "Prosecutors warn of stern response to cheating with smart devices.",
+      "zh": "检察官警告将对使用智能设备作弊作出严厉回应。",
+      "start": 362.01,
+      "end": 366.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that headline again from the Korea Times.",
+      "zh": "再听一遍这条来自《韩国时报》的头条。",
+      "start": 367.23,
+      "end": 369.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "Prosecutors warn of stern response to cheating with smart devices.",
+      "zh": "检察官警告将对使用智能设备作弊作出严厉回应。",
+      "start": 369.97,
+      "end": 373.77
+    },
+    {
+      "speaker": "",
+      "en": "This headline is about the statement from the prosecutor's office.",
+      "zh": "这条头条讲的是检察官办公室的声明。",
+      "start": 374.71,
+      "end": 378.65
+    },
+    {
+      "speaker": "",
+      "en": "We're going to learn the adjective, stern.",
+      "zh": "我们要学习形容词 stern。",
+      "start": 379.51,
+      "end": 382.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "Stern measures, a stern approach, or a stern response, describe strict rules or strong punishments for something.",
+      "zh": "stern measures（严厉措施）、stern approach（严厉做法）或 stern response（严厉回应）描述的是针对某事的严格规则或严厉惩罚。",
+      "start": 382.51,
+      "end": 389.67
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's what we're talking about in this story.",
+      "zh": "这正是我们在这个故事中谈论的内容。",
+      "start": 390.61,
+      "end": 392.37
+    },
+    {
+      "speaker": "",
+      "en": "The prosecutor's office is saying that they will ask for strong punishments for exam cheats.",
+      "zh": "检察官办公室表示，他们将要求对考试作弊者给予严厉惩罚。",
+      "start": 392.97,
+      "end": 397.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is a stern response to the situation.",
+      "zh": "这是对这一情况的严厉回应。",
+      "start": 398.67,
+      "end": 401.05
+    },
+    {
+      "speaker": "Becca",
+      "en": "We also use stern to describe people.",
+      "zh": "我们也用 stern 来形容人。",
+      "start": 401.77,
+      "end": 404.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "If someone is stern, they are very serious and they often have strict rules.",
+      "zh": "如果一个人很 stern，他们非常严肃，而且往往有严格的规则。",
+      "start": 405.15,
+      "end": 409.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "A teacher might be stern when they're disappointed by their students.",
+      "zh": "当老师对学生感到失望时，可能会很严厉。",
+      "start": 410.27,
+      "end": 414.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we can use a stern look or a stern expression to describe someone's face when they look serious or angry.",
+      "zh": "我们还可以用 stern look（严厉的目光）或 stern expression（严厉的表情）来形容某人看起来严肃或生气时的脸。",
+      "start": 414.67,
+      "end": 421.25
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had stern, strict, severe or serious.",
+      "zh": "我们学了 stern：严厉的、严峻的或严肃的。",
+      "start": 424.81,
+      "end": 428.95
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, the teacher's response to me forgetting my homework was very stern.",
+      "zh": "例如，老师对我忘记做作业的回应非常严厉。",
+      "start": 428.95,
+      "end": 434.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "And if you've got an exam coming up and you want some advice, there's a page on our website that's full of tips. You can find the link to it in the notes for this programme.",
+      "zh": "如果你即将参加考试并想要一些建议，我们的网站上有一个页面，里面全是小贴士。你可以在本期节目的说明中找到链接。",
+      "start": 437.47,
+      "end": 447.79
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we'll be back next week with another news story, but for now it's goodbye.",
+      "zh": "我们下周将带着另一则新闻故事回来，但现在先说再见。",
+      "start": 448.71,
+      "end": 452.27
+    }
+  ],
+  "duration": 459.94,
+  "transcriptSource": "whisper"
+}

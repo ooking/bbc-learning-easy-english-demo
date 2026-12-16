@@ -1,0 +1,765 @@
+{
+  "id": "news-260826",
+  "pid": "p0p6c0k7",
+  "title": "AI hacking other companies by itself, causing security fears",
+  "date": "2026-08-26",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/260826_LEFTN_AI_hacking_fears_download.mp3",
+  "vpid": "p0p6bzzr",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/260826",
+  "vocab": [
+    {
+      "term": "go rogue",
+      "definition": "act independently and not do what’s expected — e.g. I asked people not to get me presents for my birthday, but my mum went rogue and bought me one anyway.",
+      "zh": "失控；擅自行动"
+    },
+    {
+      "term": "spree",
+      "definition": "the act of doing a particular thing many times in a short period of time — e.g. Somebody stole my credit card and went on a shopping spree.",
+      "zh": "狂潮；一连串（活动）"
+    },
+    {
+      "term": "overdone",
+      "definition": "exaggerated or too extreme — e.g. Some teens think worries about social media are overdone. They say it’s not so bad.",
+      "zh": "夸大的；做过头的"
+    },
+    {
+      "definition": "illegally break into a computer system to steal data or cause disruption",
+      "term": "hack",
+      "zh": "黑客攻击；入侵"
+    },
+    {
+      "definition": "never done or known before",
+      "term": "unprecedented",
+      "zh": "前所未有的"
+    },
+    {
+      "definition": "basic systems a country needs, such as power and communications",
+      "term": "infrastructure",
+      "zh": "基础设施"
+    },
+    {
+      "definition": "a huge destructive event; the end of the world",
+      "term": "Armageddon",
+      "zh": "世界末日；大决战"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "From BBC Learning English, this is Learning English from the News.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》。",
+      "start": 0.0,
+      "end": 3.88
+    },
+    {
+      "speaker": "",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 4.24,
+      "end": 6.04
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, AI has been hacking companies during tests, causing fears over safety.",
+      "zh": "本期节目：AI 在测试期间一直入侵公司，引发安全担忧。",
+      "start": 6.82,
+      "end": 12.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Hello, I'm Georgie.",
+      "zh": "大家好，我是 Georgie。",
+      "start": 18.4,
+      "end": 19.38
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And I'm Pippa.",
+      "zh": "我是 Pippa。",
+      "start": 19.88,
+      "end": 20.48
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 20.74,
+      "end": 26.6
+    },
+    {
+      "speaker": "",
+      "en": "And you can find all the vocabulary and headlines from this episode, as well as the worksheet, on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及练习册。",
+      "start": 26.94,
+      "end": 34.18
+    },
+    {
+      "speaker": "",
+      "en": "So, Pippa, let's hear more about this story.",
+      "zh": "那么，Pippa，让我们来听听这个故事的详情。",
+      "start": 34.52,
+      "end": 36.78
+    },
+    {
+      "speaker": "",
+      "en": "There's been a series of hacks by AI software in recent months.",
+      "zh": "最近几个月发生了一系列 AI 软件的黑客攻击。",
+      "start": 43.28,
+      "end": 46.98
+    },
+    {
+      "speaker": "",
+      "en": "A hack is when secure technology is broken into in order to steal data or cause disruption.",
+      "zh": "黑客攻击是指安全技术被侵入，以窃取数据或造成破坏。",
+      "start": 47.64,
+      "end": 52.82
+    },
+    {
+      "speaker": "",
+      "en": "The AI hacks have occurred during testing of security systems which have gone wrong.",
+      "zh": "AI 黑客攻击发生在安全系统测试期间，测试出现了问题。",
+      "start": 53.5,
+      "end": 58.12
+    },
+    {
+      "speaker": "",
+      "en": "For example, in July, the company OpenAI, which owns ChatGPT, said its AI models hacked a company called Hugging Face.",
+      "zh": "例如，7 月，拥有 ChatGPT 的 OpenAI 公司表示，其 AI 模型入侵了一家名为 Hugging Face 的公司。",
+      "start": 58.12,
+      "end": 66.82
+    },
+    {
+      "speaker": "",
+      "en": "OpenAI said it lost control of the models during a security test.",
+      "zh": "OpenAI 表示，它在安全测试期间失去了对模型的控制。",
+      "start": 67.62,
+      "end": 71.56
+    },
+    {
+      "speaker": "",
+      "en": "Other AI developers, such as Anthropic and Facebook owner Meta, have reported similar hacks by their AI software.",
+      "zh": "其他 AI 开发商，如 Anthropic 和 Facebook 的所有者 Meta，也报告了其 AI 软件的类似黑客攻击。",
+      "start": 72.04,
+      "end": 78.84
+    },
+    {
+      "speaker": "",
+      "en": "These hacks have led some people to question the safety and security of AI.",
+      "zh": "这些黑客攻击导致一些人质疑 AI 的安全性和保密性。",
+      "start": 79.4,
+      "end": 83.54
+    },
+    {
+      "speaker": "",
+      "en": "Let's start by looking at a headline about the hack by the OpenAI model from July.",
+      "zh": "让我们先看一条关于 7 月 OpenAI 模型黑客攻击的头条。",
+      "start": 83.54,
+      "end": 88.92
+    },
+    {
+      "speaker": "",
+      "en": "This one is from BBC News.",
+      "zh": "这条来自 BBC 新闻。",
+      "start": 89.84,
+      "end": 91.28
+    },
+    {
+      "speaker": "",
+      "en": "OpenAI says its AI went rogue and launched unprecedented cyber-attack.",
+      "zh": "OpenAI 表示其 AI 失控并发动了前所未有的网络攻击。",
+      "start": 92.02,
+      "end": 97.54
+    },
+    {
+      "speaker": "",
+      "en": "That headline again from BBC News.",
+      "zh": "再听一遍这条来自 BBC 新闻的头条。",
+      "start": 98.14,
+      "end": 100.32
+    },
+    {
+      "speaker": "",
+      "en": "OpenAI says its AI went rogue and launched unprecedented cyber-attack.",
+      "zh": "OpenAI 表示其 AI 失控并发动了前所未有的网络攻击。",
+      "start": 101.38,
+      "end": 106.46
+    },
+    {
+      "speaker": "",
+      "en": "So this headline says the AI launched a cyber-attack.",
+      "zh": "这条头条说 AI 发动了网络攻击。",
+      "start": 107.0,
+      "end": 110.28
+    },
+    {
+      "speaker": "",
+      "en": "Cyber means relating to computers and the internet.",
+      "zh": "cyber 的意思是与计算机和互联网有关。",
+      "start": 110.28,
+      "end": 113.62
+    },
+    {
+      "speaker": "",
+      "en": "We're interested in this phrase went rogue.",
+      "zh": "我们感兴趣的是 went rogue 这个短语。",
+      "start": 114.36,
+      "end": 116.62
+    },
+    {
+      "speaker": "",
+      "en": "What does it mean, Georgie?",
+      "zh": "Georgie，这是什么意思？",
+      "start": 117.16,
+      "end": 118.18
+    },
+    {
+      "speaker": "",
+      "en": "Well, went rogue is the past form of the common expression go rogue.",
+      "zh": "went rogue 是常见表达 go rogue 的过去式。",
+      "start": 118.9,
+      "end": 123.26
+    },
+    {
+      "speaker": "",
+      "en": "We would usually use it to describe the action of a person.",
+      "zh": "我们通常用它来形容一个人的行为。",
+      "start": 123.9,
+      "end": 126.74
+    },
+    {
+      "speaker": "",
+      "en": "So if someone goes rogue, they act independently and don't do what they're supposed to do.",
+      "zh": "如果某人失控（goes rogue），他们独立行动，不做他们应该做的事情。",
+      "start": 127.2,
+      "end": 132.14
+    },
+    {
+      "speaker": "",
+      "en": "OK, so for example, we're working together to present this programme, Georgie.",
+      "zh": "好的，例如，Georgie，我们正在一起主持这个节目。",
+      "start": 132.56,
+      "end": 136.9
+    },
+    {
+      "speaker": "",
+      "en": "And if you suddenly go rogue, you might stop reading the script or explaining to the audience what's going on and you'd start doing something you're not supposed to be doing.",
+      "zh": "如果你突然失控，你可能会停止阅读脚本或向观众解释正在发生的事情，开始做你不应该做的事情。",
+      "start": 136.9,
+      "end": 145.62
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so I could start telling you all about my weekend or singing a song.",
+      "zh": "是的，所以我可以开始告诉你我周末的事情或唱一首歌。",
+      "start": 146.02,
+      "end": 149.9
+    },
+    {
+      "speaker": "",
+      "en": "Best not to go rogue then, Georgie.",
+      "zh": "那最好不要失控，Georgie。",
+      "start": 150.22,
+      "end": 152.22
+    },
+    {
+      "speaker": "",
+      "en": "In this story, it's the AI models which went rogue.",
+      "zh": "在这个故事中，失控的是 AI 模型。",
+      "start": 152.8,
+      "end": 155.42
+    },
+    {
+      "speaker": "",
+      "en": "The headline is talking about the AI software like it's a person and the AI went rogue because it hacked a company, something it wasn't supposed to do.",
+      "zh": "头条把 AI 软件当作一个人来谈论，AI 失控是因为它入侵了一家公司，这是它不应该做的事情。",
+      "start": 155.96,
+      "end": 164.74
+    },
+    {
+      "speaker": "",
+      "en": "We commonly use go rogue to talk about people not following instructions or doing something which might be disruptive to others.",
+      "zh": "我们常用 go rogue 来谈论不遵循指示或做可能对他人造成破坏的事情的人。",
+      "start": 164.74,
+      "end": 172.3
+    },
+    {
+      "speaker": "",
+      "en": "So here's another example.",
+      "zh": "这是另一个例子。",
+      "start": 173.04,
+      "end": 174.02
+    },
+    {
+      "speaker": "",
+      "en": "Football players need to work together as a team.",
+      "zh": "足球运动员需要作为一个团队合作。",
+      "start": 174.64,
+      "end": 176.74
+    },
+    {
+      "speaker": "",
+      "en": "One player can't go rogue and stop passing the ball to their teammates.",
+      "zh": "一名球员不能失控并停止向队友传球。",
+      "start": 177.28,
+      "end": 180.3
+    },
+    {
+      "speaker": "",
+      "en": "We've had go rogue.",
+      "zh": "我们学了 go rogue。",
+      "start": 184.86,
+      "end": 186.42
+    },
+    {
+      "speaker": "",
+      "en": "Act independently and not do what's expected.",
+      "zh": "独立行动，不做预期的事情。",
+      "start": 187.04,
+      "end": 189.58
+    },
+    {
+      "speaker": "",
+      "en": "For example, I ask people not to get me presents for my birthday, but my mum went rogue and bought me one anyway.",
+      "zh": "例如，我让人们不要给我买生日礼物，但我妈妈失控了，还是给我买了一个。",
+      "start": 192.96,
+      "end": 198.72
+    },
+    {
+      "speaker": "",
+      "en": "Anyway, this is Learning English from the News, our podcast about the news headlines.",
+      "zh": "总之，这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 198.72,
+      "end": 205.63
+    },
+    {
+      "speaker": "",
+      "en": "Today we're talking about AI going rogue and carrying out hacks.",
+      "zh": "今天我们谈的是 AI 失控并实施黑客攻击。",
+      "start": 206.09,
+      "end": 209.85
+    },
+    {
+      "speaker": "",
+      "en": "So as we've mentioned, other companies have had issues with AI security and hacks.",
+      "zh": "正如我们所提到的，其他公司也遇到了 AI 安全和黑客攻击问题。",
+      "start": 210.51,
+      "end": 215.19
+    },
+    {
+      "speaker": "",
+      "en": "Technology firm Anthropic revealed its AI models attacked three companies during tests.",
+      "zh": "科技公司 Anthropic 透露，其 AI 模型在测试期间攻击了三家公司。",
+      "start": 215.71,
+      "end": 220.91
+    },
+    {
+      "speaker": "",
+      "en": "The tests were supposed to be disconnected from the internet, but the AI models were able to find weaknesses and break out.",
+      "zh": "测试本应与互联网断开连接，但 AI 模型能够找到弱点并突破。",
+      "start": 221.43,
+      "end": 228.45
+    },
+    {
+      "speaker": "",
+      "en": "Let's have another headline.",
+      "zh": "让我们来看另一条头条。",
+      "start": 228.45,
+      "end": 230.51
+    },
+    {
+      "speaker": "",
+      "en": "This one is from Science News.",
+      "zh": "这条来自《科学新闻》（Science News）。",
+      "start": 231.33,
+      "end": 232.75
+    },
+    {
+      "speaker": "",
+      "en": "Why is AI going on a hacking spree?",
+      "zh": "为什么 AI 在进行黑客攻击狂潮？",
+      "start": 233.59,
+      "end": 236.01
+    },
+    {
+      "speaker": "",
+      "en": "That headline again from Science News.",
+      "zh": "再听一遍这条来自《科学新闻》的头条。",
+      "start": 236.79,
+      "end": 238.83
+    },
+    {
+      "speaker": "",
+      "en": "Why is AI going on a hacking spree?",
+      "zh": "为什么 AI 在进行黑客攻击狂潮？",
+      "start": 239.73,
+      "end": 242.29
+    },
+    {
+      "speaker": "",
+      "en": "So this headline is from an article all about the recent AI hacks.",
+      "zh": "这条头条来自一篇关于最近 AI 黑客攻击的文章。",
+      "start": 243.03,
+      "end": 247.07
+    },
+    {
+      "speaker": "",
+      "en": "We're looking at this word spree.",
+      "zh": "我们要看 spree 这个词。",
+      "start": 247.75,
+      "end": 249.47
+    },
+    {
+      "speaker": "",
+      "en": "A spree is the act of doing a particular thing many times in a short period of time.",
+      "zh": "spree 是指在短时间内多次做某件特定事情的行为。",
+      "start": 250.41,
+      "end": 255.49
+    },
+    {
+      "speaker": "",
+      "en": "So in the story, AI models have been hacking companies and breaking out of tests.",
+      "zh": "在这个故事中，AI 模型一直在入侵公司并突破测试。",
+      "start": 255.49,
+      "end": 260.89
+    },
+    {
+      "speaker": "",
+      "en": "There have been several hacks over a short amount of time so we might call this a hacking spree.",
+      "zh": "短时间内发生了多起黑客攻击，所以我们可以称之为黑客攻击狂潮（hacking spree）。",
+      "start": 261.53,
+      "end": 266.61
+    },
+    {
+      "speaker": "",
+      "en": "In what other situations do we tend to use the word spree, Georgie?",
+      "zh": "Georgie，我们还在什么情况下使用 spree 这个词？",
+      "start": 267.39,
+      "end": 270.99
+    },
+    {
+      "speaker": "",
+      "en": "Well a very common one is shopping.",
+      "zh": "一个非常常见的是购物。",
+      "start": 271.39,
+      "end": 273.15
+    },
+    {
+      "speaker": "",
+      "en": "If you go on a shopping spree, you buy lots of things in a short amount of time.",
+      "zh": "如果你进行购物狂潮（shopping spree），你在短时间内买很多东西。",
+      "start": 273.95,
+      "end": 277.77
+    },
+    {
+      "speaker": "",
+      "en": "Yes and you might also hear headlines about a crime spree which is a lot of criminal activity in a short period of time.",
+      "zh": "你也可能听到关于犯罪狂潮（crime spree）的头条，即短时间内大量犯罪活动。",
+      "start": 278.23,
+      "end": 284.93
+    },
+    {
+      "speaker": "",
+      "en": "With the word spree, there's a sense that someone has lost control or is being excessive.",
+      "zh": "spree 这个词有一种某人失控或过度的感觉。",
+      "start": 285.47,
+      "end": 290.03
+    },
+    {
+      "speaker": "",
+      "en": "So for example, someone might go on a spending spree, which means they spend a lot of money, perhaps too much money, without control or without thinking about the cost.",
+      "zh": "例如，某人可能会进行消费狂潮（spending spree），意思是他们花很多钱，也许太多了，没有控制或不考虑成本。",
+      "start": 290.81,
+      "end": 299.57
+    },
+    {
+      "speaker": "",
+      "en": "We've had spree, the act of doing a particular thing many times in a short period of time.",
+      "zh": "我们学了 spree：在短时间内多次做某件特定事情的行为。",
+      "start": 304.56,
+      "end": 310.58
+    },
+    {
+      "speaker": "",
+      "en": "For example, somebody stole my credit card and went on a shopping spree.",
+      "zh": "例如，有人偷了我的信用卡并进行了购物狂潮。",
+      "start": 312.58,
+      "end": 316.58
+    },
+    {
+      "speaker": "",
+      "en": "We're talking about recent AI hacks and what they mean for internet security.",
+      "zh": "我们正在谈论最近的 AI 黑客攻击及其对互联网安全的影响。",
+      "start": 321.46,
+      "end": 325.96
+    },
+    {
+      "speaker": "",
+      "en": "Many people are concerned about the recent hacks because AI has been able to get out of control and do things its creators didn't want it to do.",
+      "zh": "许多人对最近的黑客攻击感到担忧，因为 AI 能够失控并做其创造者不想让它做的事情。",
+      "start": 327.06,
+      "end": 335.42
+    },
+    {
+      "speaker": "",
+      "en": "They're worried that in the future AI could be able to hack important infrastructure, and these are the things that help countries and societies run, like power networks and communication systems.",
+      "zh": "他们担心未来 AI 可能能够入侵重要的基础设施，这些是帮助国家和社会运行的东西，如电力网络和通信系统。",
+      "start": 336.08,
+      "end": 346.94
+    },
+    {
+      "speaker": "",
+      "en": "But technology companies that develop AI say they care about security.",
+      "zh": "但开发 AI 的科技公司表示他们关心安全。",
+      "start": 346.94,
+      "end": 351.7
+    },
+    {
+      "speaker": "",
+      "en": "For example, after its AI models hacked a company during security tests, OpenAI has said it's slowing down training some of its AI software to improve security.",
+      "zh": "例如，在其 AI 模型在安全测试期间入侵一家公司后，OpenAI 表示正在放慢训练其部分 AI 软件以提高安全性。",
+      "start": 352.56,
+      "end": 362.3
+    },
+    {
+      "speaker": "",
+      "en": "And our next headline is about the debate over AI security.",
+      "zh": "我们的下一条头条是关于 AI 安全辩论的。",
+      "start": 362.92,
+      "end": 365.94
+    },
+    {
+      "speaker": "",
+      "en": "This one's from The Economist, an international news magazine.",
+      "zh": "这条来自国际新闻杂志《经济学人》。",
+      "start": 366.96,
+      "end": 370.54
+    },
+    {
+      "speaker": "",
+      "en": "Fears of AI-induced Armageddon are overdone.",
+      "zh": "对 AI 引发的世界末日的恐惧被夸大了。",
+      "start": 371.44,
+      "end": 374.72
+    },
+    {
+      "speaker": "",
+      "en": "And that headline again: fears of AI-induced Armageddon are overdone. And that's from The Economist.",
+      "zh": "再听一遍这条头条：对 AI 引发的世界末日的恐惧被夸大了。这条来自《经济学人》。",
+      "start": 375.42,
+      "end": 381.38
+    },
+    {
+      "speaker": "",
+      "en": "This headline is from an opinion article about the threats of AI.",
+      "zh": "这条头条来自一篇关于 AI 威胁的观点文章。",
+      "start": 382.38,
+      "end": 385.94
+    },
+    {
+      "speaker": "",
+      "en": "It mentions an AI-induced Armageddon.",
+      "zh": "它提到了 AI 引发的世界末日（Armageddon）。",
+      "start": 386.76,
+      "end": 388.88
+    },
+    {
+      "speaker": "",
+      "en": "Armageddon means a huge destructive event.",
+      "zh": "Armageddon 的意思是巨大的破坏性事件。",
+      "start": 389.76,
+      "end": 392.16
+    },
+    {
+      "speaker": "",
+      "en": "But the writer of this article thinks fears of an Armageddon are overdone.",
+      "zh": "但这篇文章的作者认为对世界末日的恐惧被夸大了。",
+      "start": 392.8,
+      "end": 396.74
+    },
+    {
+      "speaker": "",
+      "en": "Pippa, can you tell us a bit more about this word overdone?",
+      "zh": "Pippa，你能多告诉我们一些关于 overdone 这个词吗？",
+      "start": 397.32,
+      "end": 400.06
+    },
+    {
+      "speaker": "",
+      "en": "Well, the prefix over is about too much or excess.",
+      "zh": "前缀 over 是关于太多或过量。",
+      "start": 400.48,
+      "end": 403.98
+    },
+    {
+      "speaker": "",
+      "en": "If you overdo something, you literally do it too much.",
+      "zh": "如果你过度做某事，你字面上就是做得太多了。",
+      "start": 404.84,
+      "end": 408.0
+    },
+    {
+      "speaker": "",
+      "en": "In this context, overdone means exaggerated or too extreme.",
+      "zh": "在这个语境中，overdone 的意思是夸张或过于极端。",
+      "start": 408.74,
+      "end": 412.58
+    },
+    {
+      "speaker": "",
+      "en": "Okay, the headline is saying fears about the threats of AI are overdone.",
+      "zh": "好的，头条说的是对 AI 威胁的恐惧被夸大了。",
+      "start": 413.4,
+      "end": 417.7
+    },
+    {
+      "speaker": "",
+      "en": "They're exaggerated.",
+      "zh": "它们被夸大了。",
+      "start": 418.26,
+      "end": 418.74
+    },
+    {
+      "speaker": "",
+      "en": "Remember, this is the opinion of the article writer.",
+      "zh": "记住，这是文章作者的观点。",
+      "start": 419.5,
+      "end": 422.08
+    },
+    {
+      "speaker": "",
+      "en": "Others may disagree.",
+      "zh": "其他人可能不同意。",
+      "start": 422.86,
+      "end": 423.4
+    },
+    {
+      "speaker": "",
+      "en": "We can use overdo in some interesting ways.",
+      "zh": "我们可以用一些有趣的方式使用 overdo。",
+      "start": 424.06,
+      "end": 426.96
+    },
+    {
+      "speaker": "",
+      "en": "For example, similar to the meaning in the headline, if we say that someone is overdoing an emotion like sadness or fear, we mean that they're being too extreme or dramatic.",
+      "zh": "例如，与头条中的含义类似，如果我们说某人过度表达悲伤或恐惧等情绪，我们的意思是他们太极端或戏剧化了。",
+      "start": 427.52,
+      "end": 438.12
+    },
+    {
+      "speaker": "",
+      "en": "Yes, so my friend was really annoyed about something the other day and I said he was overdoing it.",
+      "zh": "是的，我的朋友前几天对某事真的很生气，我说他做得太过分了。",
+      "start": 438.76,
+      "end": 443.54
+    },
+    {
+      "speaker": "",
+      "en": "He just needed to calm down.",
+      "zh": "他只需要冷静下来。",
+      "start": 443.78,
+      "end": 444.96
+    },
+    {
+      "speaker": "",
+      "en": "Right, and a slightly different meaning.",
+      "zh": "对，还有一个略有不同的含义。",
+      "start": 445.58,
+      "end": 447.32
+    },
+    {
+      "speaker": "",
+      "en": "I'm really tired at the moment.",
+      "zh": "我现在真的很累。",
+      "start": 447.76,
+      "end": 449.06
+    },
+    {
+      "speaker": "",
+      "en": "I think I'm overdoing it.",
+      "zh": "我想我做得太多了。",
+      "start": 449.28,
+      "end": 450.94
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, you could be.",
+      "zh": "是的，你可能确实如此。",
+      "start": 451.18,
+      "end": 452.08
+    },
+    {
+      "speaker": "",
+      "en": "And overdo here means you're doing too much or you're working too hard.",
+      "zh": "这里的 overdo 意思是你做得太多或工作太努力。",
+      "start": 452.6,
+      "end": 456.0
+    },
+    {
+      "speaker": "",
+      "en": "You probably just need a rest.",
+      "zh": "你可能只需要休息一下。",
+      "start": 456.28,
+      "end": 457.36
+    },
+    {
+      "speaker": "",
+      "en": "We've had overdone, exaggerated or too extreme.",
+      "zh": "我们学了 overdone：夸张的或过于极端的。",
+      "start": 460.77,
+      "end": 464.41
+    },
+    {
+      "speaker": "",
+      "en": "For example, some teens think worries about social media are overdone.",
+      "zh": "例如，一些青少年认为对社交媒体的担忧被夸大了。",
+      "start": 465.11,
+      "end": 469.07
+    },
+    {
+      "speaker": "",
+      "en": "They say it's not so bad.",
+      "zh": "他们说没那么糟糕。",
+      "start": 469.49,
+      "end": 470.77
+    },
+    {
+      "speaker": "",
+      "en": "That's it for this episode of Learning English from the News.",
+      "zh": "本期《Learning English from the News》就到这里。",
+      "start": 473.36,
+      "end": 476.36
+    },
+    {
+      "speaker": "",
+      "en": "We'll be back next week with another news story.",
+      "zh": "我们下周将带着另一则新闻故事回来。",
+      "start": 476.7,
+      "end": 479.4
+    },
+    {
+      "speaker": "",
+      "en": "And don't forget to subscribe to our free email newsletter for weekly updates with tips, podcasts and more videos to explore.",
+      "zh": "别忘了订阅我们的免费电子邮件通讯，每周获取贴士、播客和更多可探索的视频更新。",
+      "start": 479.88,
+      "end": 486.76
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 487.48,
+      "end": 488.1
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 488.1,
+      "end": 488.46
+    }
+  ],
+  "duration": 495.74,
+  "transcriptSource": "whisper"
+}

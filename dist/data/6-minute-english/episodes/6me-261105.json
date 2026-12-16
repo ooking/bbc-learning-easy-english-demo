@@ -1,0 +1,536 @@
+{
+  "id": "6me-261105",
+  "pid": "p0pldm3h",
+  "title": "Could vaccines cure cancer?",
+  "date": "2026-11-05",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pldlfg.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261105",
+  "vocab": [
+    {
+      "term": "a long time coming",
+      "definition": "taking a long time to achieve",
+      "zh": "历经漫长等待才实现"
+    },
+    {
+      "term": "false dawn",
+      "definition": "situation where something appears to be improving, when actually it isn't",
+      "zh": "虚假的曙光"
+    },
+    {
+      "term": "space",
+      "definition": "field of research",
+      "zh": "领域（研究领域）"
+    },
+    {
+      "term": "breakthrough",
+      "definition": "significant progress in something",
+      "zh": "突破"
+    },
+    {
+      "term": "prime (something)",
+      "definition": "get (something) ready",
+      "zh": "使……做好准备；启动"
+    },
+    {
+      "term": "promise",
+      "definition": "positive potential",
+      "zh": "潜力；前景"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Phil, have you had many vaccines in your life, so these are injections to protect you from diseases?",
+      "zh": "Phil，你一生中接种过很多疫苗吗，就是那些保护你免受疾病侵害的注射？",
+      "start": 0.0,
+      "end": 5.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "Oh, I've had loads.",
+      "zh": "哦，我接种过很多。",
+      "start": 6.52,
+      "end": 8.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "I had all the ones you have when you're a child, but I've also had some for travelling and working abroad, so yeah, I've had lots.",
+      "zh": "我接种了所有儿童时期接种的疫苗，但我也接种了一些用于旅行和在国外工作的疫苗，所以是的，我接种过很多。",
+      "start": 8.56,
+      "end": 14.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, well, many of us will have had vaccines to stop us getting common diseases, such as flu or Covid-19, but could injections help us fight more complicated diseases too?",
+      "zh": "好，我们许多人接种过疫苗，以防止我们患上流感或 Covid-19 等常见疾病，但注射也能帮助我们对抗更复杂的疾病吗？",
+      "start": 15.4,
+      "end": 26.52
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In this episode of 6 Minute English, we'll be looking at some new research that has scientists very excited and we'll be asking the question, could vaccines cure cancer?",
+      "zh": "在本期《6 Minute English》中，我们将了解一些让科学家非常兴奋的新研究，并问这个问题：疫苗能治愈癌症吗？",
+      "start": 26.52,
+      "end": 36.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. let's start with a quiz question, Phil.",
+      "zh": "好，我们先来一道测验题，Phil。",
+      "start": 38.81,
+      "end": 41.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "There are lots of different types of cancer affecting many parts of the body, but according to the World Health Organisation, what is the most common cancer worldwide?",
+      "zh": "有很多不同类型的癌症影响身体的许多部位，但根据世界卫生组织，全球最常见的癌症是什么？",
+      "start": 41.89,
+      "end": 50.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is it A?",
+      "zh": "是 A？",
+      "start": 51.17,
+      "end": 51.95
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Lung cancer?",
+      "zh": "肺癌？",
+      "start": 52.09,
+      "end": 52.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "B? Skin cancer?",
+      "zh": "B？皮肤癌？",
+      "start": 53.23,
+      "end": 54.33
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or C? stomach cancer.",
+      "zh": "还是 C？胃癌。",
+      "start": 54.61,
+      "end": 56.21
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well I don't know.",
+      "zh": "嗯，我不知道。",
+      "start": 56.61,
+      "end": 57.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm gonna guess b) skin cancer.",
+      "zh": "我猜 b) 皮肤癌。",
+      "start": 58.85,
+      "end": 61.11
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well we'll find out the answer at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓答案。",
+      "start": 61.57,
+      "end": 64.39
+    },
+    {
+      "speaker": "Phil",
+      "en": "Right now this idea of a vaccine that could cure cancer sounds really interesting.",
+      "zh": "现在，这种能治愈癌症的疫苗的想法听起来真的很有趣。",
+      "start": 65.19,
+      "end": 70.59
+    },
+    {
+      "speaker": "Phil",
+      "en": "Could you tell us a bit more about it Georgie?",
+      "zh": "你能再告诉我们一些吗，Georgie？",
+      "start": 70.81,
+      "end": 72.63
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well scientists have been trying to develop a cancer vaccine for quite a long time.",
+      "zh": "嗯，科学家们已经尝试开发癌症疫苗相当长一段时间了。",
+      "start": 73.05,
+      "end": 76.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If you think about many existing cancer treatments, such as radiotherapy and chemotherapy.",
+      "zh": "如果你想想许多现有的癌症治疗方法，如放射治疗和化学治疗。",
+      "start": 77.17,
+      "end": 81.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "These have quite a few side effects, but the idea is that a cancer vaccine would help the body's natural immune system help fight the disease, which could have fewer side effects and also be more effective.",
+      "zh": "这些有不少副作用，但想法是癌症疫苗将帮助身体的自然免疫系统对抗疾病，这可能副作用更少，也更有效。",
+      "start": 82.61,
+      "end": 93.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Scientists are particularly hopeful about a new vaccine developed to treat skin cancer.",
+      "zh": "科学家们对一种为治疗皮肤癌而开发的新疫苗特别抱有希望。",
+      "start": 94.07,
+      "end": 98.75
+    },
+    {
+      "speaker": "Georgie",
+      "en": "BBC Radio 4 programme Inside Science has been hearing about the latest research.",
+      "zh": "BBC Radio 4 节目《Inside Science》一直在了解最新研究。",
+      "start": 99.89,
+      "end": 104.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Cancer cell biologist Anne Willis spoke to presenter Tom Whipple.",
+      "zh": "癌细胞生物学家 Anne Willis 与主持人 Tom Whipple 交谈。",
+      "start": 104.99,
+      "end": 108.65
+    },
+    {
+      "speaker": "Tom Whipple",
+      "en": "I guess this moment has been quite a long time coming, hasn't it?",
+      "zh": "我想这一刻已经等待了很长时间，不是吗？",
+      "start": 108.65,
+      "end": 113.07
+    },
+    {
+      "speaker": "Tom Whipple",
+      "en": "There's been some false dawns in cancer vaccines.",
+      "zh": "癌症疫苗曾出现过一些 false dawns。",
+      "start": 113.59,
+      "end": 115.43
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "There's been a lot of work in this space and it's all been very encouraging, particularly in the animal models, but getting this to translate into humans can be a much harder, longer process.",
+      "zh": "在这个 space 已经做了很多工作，而且都非常令人鼓舞，特别是在动物模型中，但将此转化为人类可能是一个更困难、更长的过程。",
+      "start": 116.09,
+      "end": 126.59
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "So it's very exciting that there's this breakthrough, apparent breakthrough, that's come through today.",
+      "zh": "所以，今天出现这一 breakthrough，明显的 breakthrough，令人非常兴奋。",
+      "start": 126.89,
+      "end": 131.19
+    },
+    {
+      "speaker": "Phil",
+      "en": "Tom says that the development of the cancer vaccine has been a long time coming.",
+      "zh": "Tom 说癌症疫苗的开发已经 a long time coming。",
+      "start": 131.77,
+      "end": 137.49
+    },
+    {
+      "speaker": "Phil",
+      "en": "And this means that it's taken a lot of time to achieve.",
+      "zh": "这意味着它花费了很长时间才实现。",
+      "start": 137.49,
+      "end": 141.53
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, Tom also says there have been some false dawns.",
+      "zh": "是的，Tom 还说曾出现过一些 false dawns。",
+      "start": 142.41,
+      "end": 145.47
+    },
+    {
+      "speaker": "Georgie",
+      "en": "An expression meaning that something looks like it's improving when it's actually not.",
+      "zh": "这是一个表达，意思是某事看起来在改善，但实际上并非如此。",
+      "start": 145.49,
+      "end": 149.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "Anne says there's been a lot of work in this space.",
+      "zh": "Anne 说在这个 space 已经做了很多工作。",
+      "start": 150.55,
+      "end": 154.57
+    },
+    {
+      "speaker": "Phil",
+      "en": "Space here means field of research.",
+      "zh": "这里的 space 意思是研究领域。",
+      "start": 155.11,
+      "end": 157.91
+    },
+    {
+      "speaker": "Phil",
+      "en": "So in this context, research into cancer vaccines.",
+      "zh": "所以在这种情况下，是癌症疫苗的研究。",
+      "start": 158.63,
+      "end": 161.69
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Scientists think they might have made a breakthrough. that means they've made significant progress.",
+      "zh": "科学家认为他们可能取得了 breakthrough。这意味着他们取得了重大进展。",
+      "start": 162.51,
+      "end": 167.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "And Georgie, these vaccines that we're talking about.",
+      "zh": "Georgie，我们谈论的这些疫苗。",
+      "start": 168.21,
+      "end": 171.05
+    },
+    {
+      "speaker": "Phil",
+      "en": "They aren't quite like the ones that we're all familiar with, are they?",
+      "zh": "它们与我们熟悉的疫苗不太一样，对吧？",
+      "start": 172.05,
+      "end": 175.19
+    },
+    {
+      "speaker": "Phil",
+      "en": "This isn't a vaccine to prevent you from getting skin cancer, is it?",
+      "zh": "这不是防止你患皮肤癌的疫苗，是吗？",
+      "start": 175.45,
+      "end": 179.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, the vaccine being tested is used to treat people after they've had a tumour removed.",
+      "zh": "不，正在测试的疫苗用于治疗肿瘤切除后的人。",
+      "start": 179.39,
+      "end": 184.51
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It's used to target any cancer cells that have spread around the body to stop the cancer from coming back.",
+      "zh": "它用于靶向已扩散到全身的任何癌细胞，以防止癌症复发。",
+      "start": 185.01,
+      "end": 190.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And the vaccine is made specially for each patient by looking at the cancerous cells in the tumour that's been removed.",
+      "zh": "疫苗是为每位患者专门制作的，通过查看已切除肿瘤中的癌细胞。",
+      "start": 190.41,
+      "end": 197.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Anne Willis explained more to BBC Radio 4's Inside Science.",
+      "zh": "Anne Willis 向 BBC Radio 4 的《Inside Science》做了更多解释。",
+      "start": 198.26,
+      "end": 201.65
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "So cancer cells are very different from normal cells They contain lots of mutations.",
+      "zh": "癌细胞与正常细胞非常不同。它们含有许多突变。",
+      "start": 202.82,
+      "end": 205.98
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "So you sequence the DNA of the cancer cell to work out how it's different from a normal cell.",
+      "zh": "所以你对癌细胞的 DNA 进行测序，以弄清它与正常细胞有何不同。",
+      "start": 206.62,
+      "end": 211.22
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "And then particularly for the bits of the cancer that's different on the surface of the cell.",
+      "zh": "然后特别是对于细胞表面不同的癌症部分。",
+      "start": 211.52,
+      "end": 216.36
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "If you take those bits of DNA and then you put them into the RNA vaccine and then they'll make these bits of proteins that get recognised by the immune system.",
+      "zh": "如果你把那些 DNA 片段放入 RNA 疫苗中，然后它们会制造这些蛋白质片段，被免疫系统识别。",
+      "start": 216.36,
+      "end": 225.62
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "So it's a way of priming the immune system to the cancer.",
+      "zh": "所以这是一种 priming 免疫系统对抗癌症的方式。",
+      "start": 225.94,
+      "end": 229.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "Anne is saying that the scientists work out what in the cancer cells is different and put these bits into the vaccine.",
+      "zh": "Anne 是说科学家弄清癌细胞中有什么不同，并把这些片段放入疫苗中。",
+      "start": 229.2,
+      "end": 237.24
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Right. The vaccine then becomes a way of priming the immune system. To prime something, you get it ready.",
+      "zh": "没错。疫苗然后成为一种 priming 免疫系统的方式。prime 某事，你让它做好准备。",
+      "start": 237.78,
+      "end": 245.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "The vaccine basically helps the immune system get better at recognizing and fighting cancer cells in the body.",
+      "zh": "疫苗基本上帮助免疫系统更好地识别和对抗体内的癌细胞。",
+      "start": 245.56,
+      "end": 251.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now that sounds like some really clever science here.",
+      "zh": "现在这听起来像是一些非常聪明的科学。",
+      "start": 252.74,
+      "end": 256.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "Could it make a big difference, Georgie?",
+      "zh": "它能带来大改变吗，Georgie？",
+      "start": 257.28,
+      "end": 259.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, more trials are needed, but scientists are hopeful.",
+      "zh": "嗯，需要更多试验，但科学家们抱有希望。",
+      "start": 259.7,
+      "end": 262.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Here's Anne Willis again talking to Tom Whipple, presenter of Inside Science.",
+      "zh": "这是 Anne Willis 再次与《Inside Science》主持人 Tom Whipple 交谈。",
+      "start": 263.26,
+      "end": 267.94
+    },
+    {
+      "speaker": "Tom Whipple",
+      "en": "Are you excited?",
+      "zh": "你兴奋吗？",
+      "start": 268.64,
+      "end": 269.12
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "I mean, very. I'm just, you know, anything that will improve lives of cancer patients is always wonderful, and actually seeing that this mRNA technology is sort of starting to reach its promise.",
+      "zh": "我是说，非常兴奋。我只是，你知道，任何能改善癌症患者生活的事情总是 wonderful，实际上看到这项 mRNA 技术开始实现其 promise。",
+      "start": 269.66,
+      "end": 280.36
+    },
+    {
+      "speaker": "Anne Willis",
+      "en": "This is very exciting for everybody.",
+      "zh": "这对每个人来说都非常兴奋。",
+      "start": 280.54,
+      "end": 281.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, Anne is excited.",
+      "zh": "所以，Anne 很兴奋。",
+      "start": 282.9,
+      "end": 284.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "She says that after a long time working on this technology, it's starting to reach its promise.",
+      "zh": "她说，在这项技术上工作了很长时间后，它开始实现其 promise。",
+      "start": 284.9,
+      "end": 290.92
+    },
+    {
+      "speaker": "Phil",
+      "en": "And promise here means positive potential.",
+      "zh": "这里的 promise 意思是积极的潜力。",
+      "start": 291.54,
+      "end": 294.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. Phil, I think it's time I revealed the answer to my question.",
+      "zh": "好，Phil，我想是时候揭晓我的问题的答案了。",
+      "start": 295.66,
+      "end": 299.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I asked you what is the most common form of cancer worldwide?",
+      "zh": "我问你全球最常见的癌症形式是什么？",
+      "start": 299.14,
+      "end": 303.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You said skin cancer, but the answer is actually lung cancer.",
+      "zh": "你说皮肤癌，但答案实际上是肺癌。",
+      "start": 303.8,
+      "end": 307.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In 2024, there were an estimated 2.4 million cases worldwide, according to the World Health Organisation.",
+      "zh": "根据世界卫生组织，2024 年全球估计有 240 万例病例。",
+      "start": 308.4,
+      "end": 315.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. Let's recap the vocabulary we learned in this program, starting with the expression a long time coming, which means something has taken a long time to achieve.",
+      "zh": "好，让我们回顾我们在本期节目中学到的词汇，先从表达 a long time coming 开始，意思是某事花费了很长时间才实现。",
+      "start": 316.0,
+      "end": 328.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A false dawn is when something appears to be improving when it actually isn't.",
+      "zh": "false dawn 是当某事看起来在改善，但实际上并非如此时。",
+      "start": 328.18,
+      "end": 333.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Space can mean field of research.",
+      "zh": "space 可以意味着研究领域。",
+      "start": 334.0,
+      "end": 337.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A breakthrough refers to making significant progress with something.",
+      "zh": "breakthrough 指在某事上取得重大进展。",
+      "start": 337.92,
+      "end": 341.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "If you prime something, you get it ready.",
+      "zh": "如果你 prime 某事，你让它做好准备。",
+      "start": 342.1,
+      "end": 344.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And promise can mean positive potential.",
+      "zh": "promise 可以意味着积极的潜力。",
+      "start": 345.8,
+      "end": 348.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "Once again, our six minutes are up. Test what you've learned with the worksheet on our website, and that's bbclearningenglish.com.",
+      "zh": "我们的六分钟又到了。在我们的网站上用练习题测试你学到的内容，那就是 bbclearningenglish.com。",
+      "start": 348.9,
+      "end": 357.9
+    }
+  ],
+  "duration": 357.9,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/16/d2191ff6-25de-4fc1-8f02-eb31348b1068.mp3",
+  "transcriptSource": "whisper"
+}

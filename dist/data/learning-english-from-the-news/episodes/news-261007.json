@@ -1,0 +1,534 @@
+{
+  "id": "news-261007",
+  "pid": "p0pfdyb9",
+  "title": "French school protests",
+  "date": "2026-10-07",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/261007_LEFTN_French_student_protests_download.mp3",
+  "vpid": "p0pfdvtk",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261007",
+  "vocab": [
+    {
+      "term": "grip",
+      "definition": "hold on to people's attention — e.g. The country was gripped by excitement after their team reached the final for the first time.",
+      "zh": "席卷；抓住（注意力）"
+    },
+    {
+      "term": "spiral",
+      "definition": "get worse, often in an uncontrolled way — e.g. House prices have been spiralling recently. They're becoming unaffordable.",
+      "zh": "螺旋式恶化；失控加剧"
+    },
+    {
+      "term": "shutter",
+      "definition": "close something, often temporarily — e.g. The city was quiet as many of the businesses had been shuttered for the holidays.",
+      "zh": "关闭（学校/店铺）"
+    },
+    {
+      "definition": "given money to pay for something",
+      "term": "funded",
+      "zh": "获得资金的"
+    },
+    {
+      "definition": "the crime of deliberately setting fire to buildings",
+      "term": "arson",
+      "zh": "纵火"
+    },
+    {
+      "definition": "an organisation that protects workers' rights",
+      "term": "trade union",
+      "zh": "工会"
+    },
+    {
+      "definition": "a small bomb that is thrown by hand",
+      "term": "grenade",
+      "zh": "手榴弹"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Pippa",
+      "en": "From BBC Learning English, this is Learning English from the News.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》。",
+      "start": 0.0,
+      "end": 4.02
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 4.38,
+      "end": 6.28
+    },
+    {
+      "speaker": "Pippa",
+      "en": "In this programme, hundreds of thousands of schoolchildren protest across France.",
+      "zh": "本期节目：数十万学童在法国各地抗议。",
+      "start": 6.76,
+      "end": 10.88
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Hello, I'm Pippa.",
+      "zh": "大家好，我是 Pippa。",
+      "start": 16.07,
+      "end": 17.45
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 17.65,
+      "end": 18.11
+    },
+    {
+      "speaker": "Pippa",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 18.63,
+      "end": 24.73
+    },
+    {
+      "speaker": "",
+      "en": "You can find all the vocabulary and headlines from this episode, as well as a worksheet on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及一份练习册。",
+      "start": 25.09,
+      "end": 32.73
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So, let's hear more about this story, Phil.",
+      "zh": "那么，Phil，让我们来听听这个故事的详情。",
+      "start": 32.73,
+      "end": 35.53
+    },
+    {
+      "speaker": "",
+      "en": "Yes, school pupils in France have been taking part in protests against the government.",
+      "zh": "是的，法国学生一直在参加反对政府的抗议活动。",
+      "start": 40.69,
+      "end": 45.75
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Pupils say that they are protesting because their schools are not being well funded.",
+      "zh": "学生们表示，他们抗议是因为他们的学校没有得到充足的资金。",
+      "start": 46.23,
+      "end": 50.29
+    },
+    {
+      "speaker": "Pippa",
+      "en": "They say that there aren't enough teachers and that school buildings are in a bad condition.",
+      "zh": "他们说教师不够，校舍状况很差。",
+      "start": 51.09,
+      "end": 55.59
+    },
+    {
+      "speaker": "Phil",
+      "en": "Since protests began, over 6,000 people have been arrested and a number of students and police officers have been hurt.",
+      "zh": "自抗议开始以来，已有 6000 多人被捕，一些学生和警察受伤。",
+      "start": 55.99,
+      "end": 63.25
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The French government has said that it will review the issues that students are protesting about.",
+      "zh": "法国政府表示将审查学生抗议的问题。",
+      "start": 63.25,
+      "end": 68.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's have our first headline.",
+      "zh": "让我们来看第一条头条。",
+      "start": 68.59,
+      "end": 69.75
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is from PBS, an American broadcaster: student protests grip France as Prime Minister Lecornu calls crisis meeting.",
+      "zh": "这条来自美国广播公司 PBS：学生抗议席卷法国，总理勒科尔尼（Lecornu）召开危机会议。",
+      "start": 70.61,
+      "end": 78.91
+    },
+    {
+      "speaker": "Pippa",
+      "en": "That headline again from PBS: student protests grip France as Prime Minister Lecornu calls crisis meeting.",
+      "zh": "再听一遍这条来自 PBS 的头条：学生抗议席卷法国，总理勒科尔尼召开危机会议。",
+      "start": 79.55,
+      "end": 86.79
+    },
+    {
+      "speaker": "Phil",
+      "en": "This headline is about the impact of these protests.",
+      "zh": "这条头条讲的是这些抗议活动的影响。",
+      "start": 87.49,
+      "end": 90.03
+    },
+    {
+      "speaker": "",
+      "en": "In the article, the writer mentions the crisis meetings of politicians, hundreds of arrests and injuries, and the impact it could have on future elections.",
+      "zh": "在文章中，作者提到了政治家的危机会议、数百人被捕和受伤，以及它可能对未来选举产生的影响。",
+      "start": 90.77,
+      "end": 99.89
+    },
+    {
+      "speaker": "Phil",
+      "en": "We're going to learn the word grip.",
+      "zh": "我们要学习 grip 这个词。",
+      "start": 101.23,
+      "end": 102.95
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Yes, literally grip means to hold onto something strongly.",
+      "zh": "是的，从字面上看，grip 的意思是紧紧握住某物。",
+      "start": 103.51,
+      "end": 107.17
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If you grip something, you hold it so tightly it won't come out of your hands.",
+      "zh": "如果你握住某物，你握得很紧，它不会从你手中脱落。",
+      "start": 107.81,
+      "end": 111.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "There are also some objects that can grip things.",
+      "zh": "也有一些物体可以抓住东西。",
+      "start": 111.83,
+      "end": 114.13
+    },
+    {
+      "speaker": "",
+      "en": "Paint or glue grips onto things.",
+      "zh": "油漆或胶水会粘在东西上。",
+      "start": 114.89,
+      "end": 116.95
+    },
+    {
+      "speaker": "Pippa",
+      "en": "In this story, grip is a metaphor.",
+      "zh": "在这个故事中，grip 是一个比喻。",
+      "start": 122.15,
+      "end": 124.25
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If an event grips the country or a city, then it holds on to people's attention.",
+      "zh": "如果一个事件席卷一个国家或城市，它就抓住了人们的注意力。",
+      "start": 125.13,
+      "end": 129.33
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Many people are affected by the protests or are interested in them.",
+      "zh": "许多人受到抗议活动的影响或对其感兴趣。",
+      "start": 130.13,
+      "end": 133.67
+    },
+    {
+      "speaker": "",
+      "en": "It's not just protests that can grip a country.",
+      "zh": "不仅仅是抗议活动可以席卷一个国家。",
+      "start": 134.11,
+      "end": 136.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "Emotions like fear or excitement can grip an entire nation.",
+      "zh": "恐惧或兴奋等情绪可以席卷整个国家。",
+      "start": 136.87,
+      "end": 140.75
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We've had grip, hold on to people's attention.",
+      "zh": "我们学了 grip：抓住人们的注意力。",
+      "start": 145.09,
+      "end": 147.85
+    },
+    {
+      "speaker": "Pippa",
+      "en": "For example, the country was gripped by excitement after their team reached the final for the first time.",
+      "zh": "例如，在他们的球队首次进入决赛后，整个国家被兴奋席卷。",
+      "start": 150.9,
+      "end": 157.5
+    },
+    {
+      "speaker": "Pippa",
+      "en": "This is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 162.76,
+      "end": 166.66
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Today we're talking about school protests in France.",
+      "zh": "今天我们谈的是法国的学校抗议活动。",
+      "start": 167.42,
+      "end": 170.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "The French government reported that at least 24 schools had been burnt or damaged in the protests.",
+      "zh": "法国政府报告说，至少有 24 所学校在抗议活动中被烧毁或损坏。",
+      "start": 170.68,
+      "end": 176.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "One protester in Lens had their hand blown off by a police grenade. In another protest in a Paris suburb, a protester had their jaw broken.",
+      "zh": "朗斯（Lens）的一名抗议者被警察手榴弹炸断了手。在巴黎郊区的另一场抗议中，一名抗议者的下巴被打断。",
+      "start": 176.94,
+      "end": 185.86
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Let's have another headline.",
+      "zh": "让我们来看另一条头条。",
+      "start": 185.86,
+      "end": 187.8
+    },
+    {
+      "speaker": "",
+      "en": "This is from the Irish Times, an Irish newspaper.",
+      "zh": "这条来自爱尔兰报纸《爱尔兰时报》。",
+      "start": 188.58,
+      "end": 190.82
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Inside the school protests in France that have spiralled into arson and street violence.",
+      "zh": "走进法国学校抗议活动内部，这些抗议已升级为纵火和街头暴力。",
+      "start": 191.84,
+      "end": 196.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that headline again from the Irish Times, an Irish newspaper.",
+      "zh": "再听一遍这条来自《爱尔兰时报》的头条。",
+      "start": 197.92,
+      "end": 200.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "Inside the school protests in France that have spiralled into arson and street violence.",
+      "zh": "走进法国学校抗议活动内部，这些抗议已升级为纵火和街头暴力。",
+      "start": 201.44,
+      "end": 206.6
+    },
+    {
+      "speaker": "Pippa",
+      "en": "This headline is about the way that protests have led to arson.",
+      "zh": "这条头条讲的是抗议活动如何导致纵火。",
+      "start": 207.3,
+      "end": 210.36
+    },
+    {
+      "speaker": "Pippa",
+      "en": "That's setting things on fire and street violence.",
+      "zh": "纵火就是放火，还有街头暴力。",
+      "start": 210.92,
+      "end": 213.5
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We're going to learn the word spiral.",
+      "zh": "我们要学习 spiral 这个词。",
+      "start": 214.24,
+      "end": 215.84
+    },
+    {
+      "speaker": "",
+      "en": "A spiral is a shape, so think of a snail's shell, or what happens when you get a string and wind it round in circles.",
+      "zh": "螺旋是一种形状，想想蜗牛壳，或者当你拿一根绳子绕圈时会发生什么。",
+      "start": 216.72,
+      "end": 223.58
+    },
+    {
+      "speaker": "Phil",
+      "en": "The important thing is that each circle is a little bit bigger than the last one or above the previous one.",
+      "zh": "重要的是，每个圆圈都比上一个稍大一点，或者在上一个之上。",
+      "start": 224.6,
+      "end": 230.0
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We also use spiral as a verb, and often metaphorically.",
+      "zh": "我们也将 spiral 用作动词，而且经常是比喻性的。",
+      "start": 230.64,
+      "end": 234.08
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If something spirals then it gets worse, more serious or out of control as it develops.",
+      "zh": "如果某事螺旋式上升，它会随着发展变得更糟、更严重或失控。",
+      "start": 234.46,
+      "end": 239.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this story, what started as protests have got more serious and now include things like arson and street violence.",
+      "zh": "在这个故事中，最初的抗议活动变得更加严重，现在包括纵火和街头暴力等事情。",
+      "start": 240.26,
+      "end": 247.04
+    },
+    {
+      "speaker": "Pippa",
+      "en": "A common phrase is spiral out of control, which means that things are hard to stop.",
+      "zh": "一个常见的短语是 spiral out of control，意思是事情很难阻止。",
+      "start": 247.66,
+      "end": 252.52
+    },
+    {
+      "speaker": "",
+      "en": "Crowd behaviour, violence, riots and fire are all things that can spiral.",
+      "zh": "人群行为、暴力、骚乱和火灾都是可以螺旋式升级的事情。",
+      "start": 252.96,
+      "end": 258.24
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We've had spiral, get worse, often in an uncontrolled way.",
+      "zh": "我们学了 spiral：变得更糟，往往以失控的方式。",
+      "start": 262.83,
+      "end": 267.35
+    },
+    {
+      "speaker": "Pippa",
+      "en": "For example, house prices have been spiralling recently. They're becoming unaffordable.",
+      "zh": "例如，最近房价一直在螺旋式上涨。它们正变得负担不起。",
+      "start": 267.35,
+      "end": 276.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is Learning English from the News from BBC Learning English. We're talking about schoolchildren protesting in France.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。我们正在谈论法国学童的抗议活动。",
+      "start": 280.8,
+      "end": 286.56
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Many schools across France have been closed by the protests which have been getting bigger.",
+      "zh": "法国各地的许多学校因抗议活动而关闭，抗议活动规模越来越大。",
+      "start": 287.18,
+      "end": 291.5
+    },
+    {
+      "speaker": "Phil",
+      "en": "There has been disagreement between the French Education Ministry and trade unions about the exact number of schools that have been closed.",
+      "zh": "法国教育部和工会之间就关闭学校的确切数量存在分歧。",
+      "start": 292.14,
+      "end": 298.66
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Our next headline is about school closures and is from earlier in the week.",
+      "zh": "我们的下一条头条是关于学校关闭的，来自本周早些时候。",
+      "start": 298.66,
+      "end": 303.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is from Al Jazeera.",
+      "zh": "这条来自半岛电视台。",
+      "start": 303.76,
+      "end": 304.68
+    },
+    {
+      "speaker": "Pippa",
+      "en": "France to shutter up to 500 schools as more student protests called.",
+      "zh": "随着更多学生抗议活动被号召，法国将关闭多达 500 所学校。",
+      "start": 305.78,
+      "end": 310.82
+    },
+    {
+      "speaker": "",
+      "en": "That headline again from Al Jazeera, an international news organisation.",
+      "zh": "再听一遍这条来自半岛电视台的头条，一家国际新闻机构。",
+      "start": 311.26,
+      "end": 315.08
+    },
+    {
+      "speaker": "Pippa",
+      "en": "France to shutter up to 500 schools as more student protests called.",
+      "zh": "随着更多学生抗议活动被号召，法国将关闭多达 500 所学校。",
+      "start": 316.08,
+      "end": 320.24
+    },
+    {
+      "speaker": "Phil",
+      "en": "This headline is about school closures and we're going to look at the word shutter.",
+      "zh": "这条头条讲的是学校关闭，我们要看 shutter 这个词。",
+      "start": 321.08,
+      "end": 325.06
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Shutter is another word being used metaphorically.",
+      "zh": "shutter 是另一个比喻性使用的词。",
+      "start": 325.74,
+      "end": 328.98
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Literally a shutter is something solid that you put across the window or a door to stop light getting in or to stop it being broken.",
+      "zh": "从字面上看，shutter 是你放在窗户或门上的坚固的东西，以阻止光线进入或防止它被打破。",
+      "start": 329.46,
+      "end": 336.42
+    },
+    {
+      "speaker": "Pippa",
+      "en": "You can probably see the word shut in there.",
+      "zh": "你可能可以在其中看到 shut 这个词。",
+      "start": 337.24,
+      "end": 339.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "And shutter as a verb means close the shutters or metaphorically to close a business or institution.",
+      "zh": "shutter 作为动词的意思是关闭百叶窗，或者比喻地关闭一家企业或机构。",
+      "start": 340.0,
+      "end": 347.44
+    },
+    {
+      "speaker": "Pippa",
+      "en": "For example, schools have been shuttered during the protests because of safety fears.",
+      "zh": "例如，由于安全担忧，学校在抗议期间已被关闭。",
+      "start": 348.1,
+      "end": 358.46
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So in this context, shutter means to close temporarily, but shutter can also mean to close something down permanently.",
+      "zh": "所以在这个语境中，shutter 的意思是暂时关闭，但 shutter 也可以意味着永久关闭某物。",
+      "start": 358.76,
+      "end": 365.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "For example, after 50 years of running his business, he shuttered the shop when he retired.",
+      "zh": "例如，在经营了 50 年的生意后，他在退休时关闭了商店。",
+      "start": 365.84,
+      "end": 370.86
+    },
+    {
+      "speaker": "Pippa",
+      "en": "We've had shutter, to close something, often temporarily.",
+      "zh": "我们学了 shutter：关闭某物，往往是暂时关闭。",
+      "start": 373.28,
+      "end": 376.82
+    },
+    {
+      "speaker": "Pippa",
+      "en": "For example, the city was quiet as many of the businesses had been shuttered for the holidays.",
+      "zh": "例如，这座城市很安静，因为许多企业在假期期间已经关闭。",
+      "start": 378.54,
+      "end": 383.44
+    }
+  ],
+  "duration": 409.31,
+  "transcriptSource": "whisper"
+}

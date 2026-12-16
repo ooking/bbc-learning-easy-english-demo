@@ -1,0 +1,660 @@
+{
+  "id": "news-260909",
+  "pid": "p0p8qhfp",
+  "title": "Man survives longest ever pig kidney transplant",
+  "date": "2026-09-09",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/260902_LEFTN_man_survives_longest_pig_kidney_transplant_download.mp3",
+  "vpid": "p0p8qfpc",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/260909",
+  "vocab": [
+    {
+      "term": "transplant",
+      "definition": "move or be moved from one place to another — e.g. The donor heart was transplanted in a seven-hour operation.",
+      "zh": "移植"
+    },
+    {
+      "term": "first-of-its-kind",
+      "definition": "completely original and has never existed or happened before — e.g. The city launched a first-of-its-kind electric bus network that runs entirely on solar power.",
+      "zh": "首例；同类中第一个"
+    },
+    {
+      "term": "bridge",
+      "definition": "a temporary solution that helps someone get from one stage to another — e.g. Her internship acted as a bridge between university and her dream career.",
+      "zh": "桥梁；过渡方案"
+    },
+    {
+      "definition": "a person who gives an organ or blood to help someone else",
+      "term": "donor",
+      "zh": "捐赠者"
+    },
+    {
+      "definition": "medical treatment where a machine cleans the blood when kidneys fail",
+      "term": "dialysis",
+      "zh": "透析"
+    },
+    {
+      "definition": "a part of the body, such as the heart or kidney",
+      "term": "organ",
+      "zh": "器官"
+    },
+    {
+      "definition": "changed in a laboratory by altering genes",
+      "term": "genetically modified",
+      "zh": "基因改造的"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Becca",
+      "en": "From BBC Learning English.",
+      "zh": "这里是 BBC Learning English。",
+      "start": 0.0,
+      "end": 1.8
+    },
+    {
+      "speaker": "",
+      "en": "This is Learning English from the News.",
+      "zh": "您正在收听《Learning English from the News》。",
+      "start": 2.38,
+      "end": 3.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 4.06,
+      "end": 5.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this programme, a man lived with a pig's kidney for a record 271 days.",
+      "zh": "本期节目：一名男子带着猪肾生活了创纪录的 271 天。",
+      "start": 6.3,
+      "end": 12.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "Hello, I'm Becca.",
+      "zh": "大家好，我是 Becca。",
+      "start": 17.22,
+      "end": 18.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I'm Phil.",
+      "zh": "我是 Phil。",
+      "start": 18.52,
+      "end": 19.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this programme, we'll look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 19.62,
+      "end": 25.32
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can find all the vocabulary and headlines from this episode, as well as a worksheet on our website.",
+      "zh": "你可以在我们的网站上找到本集的全部词汇和头条，以及一份练习册。",
+      "start": 25.62,
+      "end": 31.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "website, bbclearningenglish.com.",
+      "zh": "网站是 bbclearningenglish.com。",
+      "start": 31.2,
+      "end": 33.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "So let's hear more about this story.",
+      "zh": "那么，让我们来听听这个故事的详情。",
+      "start": 34.18,
+      "end": 36.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "Tim Andrews from New Hampshire in the United States was aged 66 when he found out that he had developed kidney disease linked to type 2 diabetes.",
+      "zh": "来自美国新罕布什尔州的蒂姆·安德鲁斯（Tim Andrews）在 66 岁时发现自己患上了与 2 型糖尿病有关的肾病。",
+      "start": 43.09,
+      "end": 52.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "At that time he was at the end stage of the disease, meaning that he was in the final, most severe phase.",
+      "zh": "当时他处于疾病的终末期，意味着他处于最后、最严重的阶段。",
+      "start": 53.43,
+      "end": 59.63
+    },
+    {
+      "speaker": "Becca",
+      "en": "Not much can be done at this stage and many people in this situation are waiting for a replacement human kidney.",
+      "zh": "在这个阶段，能做的不多，许多处于这种情况下的人正在等待替代的人类肾脏。",
+      "start": 60.25,
+      "end": 66.11
+    },
+    {
+      "speaker": "Becca",
+      "en": "There is a shortage of human donor kidneys.",
+      "zh": "人类捐赠肾脏短缺。",
+      "start": 66.11,
+      "end": 68.85
+    },
+    {
+      "speaker": "Phil",
+      "en": "Andrews received a pig kidney, and it worked inside him for 271 days, the longest on record, US doctors say.",
+      "zh": "安德鲁斯接受了一个猪肾，它在他体内工作了 271 天，美国医生表示这是有记录以来最长的。",
+      "start": 69.67,
+      "end": 78.65
+    },
+    {
+      "speaker": "Phil",
+      "en": "However, the pig organ eventually failed and was removed, so Andrews needed some dialysis.",
+      "zh": "然而，猪器官最终衰竭并被移除，所以安德鲁斯需要透析。",
+      "start": 79.01,
+      "end": 84.29
+    },
+    {
+      "speaker": "Phil",
+      "en": "A medical treatment where a machine functions like a kidney.",
+      "zh": "一种机器像肾脏一样运作的医疗治疗。",
+      "start": 84.91,
+      "end": 87.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "He then received a human kidney transplant 82 days later.",
+      "zh": "82 天后，他接受了人类肾脏移植。",
+      "start": 88.65,
+      "end": 92.31
+    },
+    {
+      "speaker": "",
+      "en": "Let's have our first headline.",
+      "zh": "让我们来看第一条头条。",
+      "start": 92.99,
+      "end": 94.43
+    },
+    {
+      "speaker": "Phil",
+      "en": "Pig kidneys successfully transplanted into humans. And that's from the Financial Times, a British newspaper.",
+      "zh": "猪肾成功移植到人体内。这条来自英国报纸《金融时报》。",
+      "start": 94.43,
+      "end": 101.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "That headline again from the Financial Times: pig kidneys successfully transplanted into humans.",
+      "zh": "再听一遍这条来自《金融时报》的头条：猪肾成功移植到人体内。",
+      "start": 101.87,
+      "end": 107.69
+    },
+    {
+      "speaker": "",
+      "en": "So this headline talks about kidney transplants from pigs and we're going to look at the word transplant.",
+      "zh": "这条头条讲的是猪的肾脏移植，我们要看 transplant 这个词。",
+      "start": 108.59,
+      "end": 114.23
+    },
+    {
+      "speaker": "Phil",
+      "en": "What can you tell us about this word, Becca?",
+      "zh": "Becca，你能告诉我们这个词吗？",
+      "start": 115.15,
+      "end": 117.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well this word could be both a noun and a verb.",
+      "zh": "这个词既可以是名词，也可以是动词。",
+      "start": 117.71,
+      "end": 120.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can have a transplant or you can transplant something and it means to move or be moved from one place to another.",
+      "zh": "你可以接受移植（have a transplant），也可以移植某物（transplant something），它的意思是从一个地方移动或被移动到另一个地方。",
+      "start": 121.25,
+      "end": 129.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yeah, so notice there that the stress is different in the verb and the noun.",
+      "zh": "注意动词和名词的重音不同。",
+      "start": 130.09,
+      "end": 134.51
+    },
+    {
+      "speaker": "Phil",
+      "en": "So the verb is transplant and the noun is transplant.",
+      "zh": "动词是 transplant（重音在后），名词是 transplant（重音在前）。",
+      "start": 134.79,
+      "end": 139.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, it's often used in a medical context and it means to take an organ or tissue from one body and put it into another.",
+      "zh": "是的，它常用于医疗语境，意思是将器官或组织从一个身体取出并放入另一个身体。",
+      "start": 140.11,
+      "end": 147.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "And in this story, a kidney was taken from a pig and transplanted into Andrews, and later a human organ was transplanted into him again.",
+      "zh": "在这个故事中，一个肾脏从猪身上取出并移植到安德鲁斯体内，后来又有一个人类器官移植到他体内。",
+      "start": 147.75,
+      "end": 157.03
+    },
+    {
+      "speaker": "Phil",
+      "en": "And you might also hear transplant when talking about moving plants, so a plant can be grown indoors and later transplanted outside when it's the right season.",
+      "zh": "当谈论移动植物时，你也可能听到 transplant，所以植物可以在室内生长，然后在合适的季节移植到室外。",
+      "start": 157.83,
+      "end": 167.29
+    },
+    {
+      "speaker": "Becca",
+      "en": "Less commonly, we use transplant metaphorically.",
+      "zh": "不那么常见的是，我们比喻地使用 transplant。",
+      "start": 168.11,
+      "end": 170.93
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can move an idea, habit, culture or structure forward or into something new.",
+      "zh": "你可以将想法、习惯、文化或结构向前移动或移入新事物。",
+      "start": 171.49,
+      "end": 176.57
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, an author could try to transplant certain themes from horror into a science fiction setting, or a board of directors could try to transplant a business model into their retail stores.",
+      "zh": "例如，作者可以尝试将恐怖小说的某些主题移植到科幻背景中，或者董事会可以尝试将商业模式移植到其零售店中。",
+      "start": 177.49,
+      "end": 189.57
+    },
+    {
+      "speaker": "Phil",
+      "en": "We've had transplant, which means move or be moved from one place to another.",
+      "zh": "我们学了 transplant，意思是移动或被移动到另一个地方。",
+      "start": 191.17,
+      "end": 196.19
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, the donor heart was transplanted in a seven-hour operation.",
+      "zh": "例如，捐赠的心脏在一次七小时的手术中被移植。",
+      "start": 198.27,
+      "end": 202.71
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 202.71,
+      "end": 212.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "Today we're talking about a man's record-breaking pig organ transplant.",
+      "zh": "今天我们谈的是一个男子创纪录的猪器官移植。",
+      "start": 212.74,
+      "end": 217.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "Tim Andrews is a case of xenotransplantation, the transplantation of organs between species.",
+      "zh": "蒂姆·安德鲁斯是异种移植（xenotransplantation）的一个案例，即物种之间的器官移植。",
+      "start": 218.28,
+      "end": 224.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "Doctors are saying that xenotransplantation could be a way to address the shortage of human donor organs.",
+      "zh": "医生表示，异种移植可能是解决人类捐赠器官短缺的一种方法。",
+      "start": 225.78,
+      "end": 231.88
+    },
+    {
+      "speaker": "Phil",
+      "en": "Pig kidneys are similar to those of humans in size, general structure and the way they function.",
+      "zh": "猪肾在大小、一般结构和功能方式上与人类相似。",
+      "start": 231.88,
+      "end": 238.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "However, human bodies will usually reject organs from pigs, but in this case, the pig was genetically modified to make it suitable for human donation.",
+      "zh": "然而，人体会通常排斥猪的器官，但在这个案例中，猪经过基因改造，使其适合人类捐赠。",
+      "start": 239.02,
+      "end": 247.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "People usually only live for a limited time on dialysis.",
+      "zh": "人们通常只能靠透析存活有限的时间。",
+      "start": 248.64,
+      "end": 252.12
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's the machine that acts as a kidney.",
+      "zh": "那是充当肾脏的机器。",
+      "start": 252.88,
+      "end": 254.8
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's hoped that using genetically modified pig kidneys will reduce the amount of time people need to spend on dialysis before receiving a human kidney.",
+      "zh": "人们希望，使用基因改造的猪肾将减少人们在接受人类肾脏之前需要透析的时间。",
+      "start": 255.58,
+      "end": 264.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "In a CNN documentary, Andrews said that the transplant helped him become strong enough to be independent again.",
+      "zh": "在 CNN 的一部纪录片中，安德鲁斯表示，移植帮助他变得足够强壮，可以再次独立。",
+      "start": 265.08,
+      "end": 270.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "He's now able to cook, clean his home and take his dog, Cupcake, on long walks.",
+      "zh": "他现在能够做饭、打扫家，并带他的狗 Cupcake 长距离散步。",
+      "start": 271.2,
+      "end": 276.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "Let's have another headline.",
+      "zh": "让我们来看另一条头条。",
+      "start": 276.76,
+      "end": 278.04
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is from Türkiye Today, a Turkish news organisation.",
+      "zh": "这条头条来自土耳其新闻机构《今日土耳其》（Türkiye Today）。",
+      "start": 278.96,
+      "end": 282.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "First-of-its-kind pig kidney keeps US man off dialysis for 271 days.",
+      "zh": "首例猪肾使美国男子 271 天无需透析。",
+      "start": 283.38,
+      "end": 290.06
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that headline again from Türkiye Today, a Turkish news organisation.",
+      "zh": "再听一遍这条来自土耳其新闻机构《今日土耳其》的头条。",
+      "start": 290.74,
+      "end": 294.1
+    },
+    {
+      "speaker": "Phil",
+      "en": "First-of-its-kind pig kidney keeps US man off dialysis for 271 days.",
+      "zh": "首例猪肾使美国男子 271 天无需透析。",
+      "start": 295.1,
+      "end": 301.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline highlights how this transplant is the first of its kind.",
+      "zh": "这条头条强调了这次移植是首例（first of its kind）。",
+      "start": 302.38,
+      "end": 306.34
+    },
+    {
+      "speaker": "Becca",
+      "en": "What does that mean, Phil?",
+      "zh": "Phil，这是什么意思？",
+      "start": 306.82,
+      "end": 308.18
+    },
+    {
+      "speaker": "",
+      "en": "First of its kind.",
+      "zh": "首例（first of its kind）。",
+      "start": 308.7,
+      "end": 309.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, it describes something completely original, unique and never done or created before.",
+      "zh": "它描述了完全原创、独特、以前从未做过或创造过的东西。",
+      "start": 309.46,
+      "end": 314.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "So because this is the first example of someone surviving long enough on a pig kidney to then receive a human kidney, it's the first of its kind.",
+      "zh": "因为这是某人靠猪肾存活足够长的时间，然后接受人类肾脏的第一个例子，所以它是首例。",
+      "start": 315.02,
+      "end": 322.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "The part of its kind means belonging to the same category, class or type as something else.",
+      "zh": "of its kind 部分的意思是属于与某物相同的类别、等级或类型。",
+      "start": 323.66,
+      "end": 330.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "You might also hear it with other adjectives.",
+      "zh": "你也可能听到它与其他形容词连用。",
+      "start": 330.84,
+      "end": 333.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, if something is the last of its kind, there aren't many left.",
+      "zh": "例如，如果某物是同类中的最后一个（last of its kind），剩下的就不多了。",
+      "start": 333.48,
+      "end": 337.74
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, and if something is the best of its kind, it's better than all the other things in its category.",
+      "zh": "是的，如果某物是同类中最好的（best of its kind），它比其类别中的所有其他东西都好。",
+      "start": 337.74,
+      "end": 344.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "And another popular phrase is one of a kind, which emphasises its uniqueness.",
+      "zh": "另一个流行的短语是 one of a kind（独一无二），强调其独特性。",
+      "start": 345.52,
+      "end": 350.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "We've had first-of-its-kind, completely original and has never existed or happened before.",
+      "zh": "我们学了 first-of-its-kind：完全原创，以前从未存在或发生过。",
+      "start": 352.32,
+      "end": 358.76
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, the city launched a first-of-its-kind electric bus network that runs entirely on solar power.",
+      "zh": "例如，该市推出了首个完全依靠太阳能运行的电动公交网络。",
+      "start": 359.58,
+      "end": 366.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 370.86,
+      "end": 374.18
+    },
+    {
+      "speaker": "Phil",
+      "en": "We're talking about xenotransplantation.",
+      "zh": "我们正在谈论异种移植。",
+      "start": 374.72,
+      "end": 377.36
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, doctors hope that xenotransplantation of genetically modified pig kidneys could help keep people alive until they can receive a human kidney transplant.",
+      "zh": "是的，医生希望基因改造猪肾的异种移植可以帮助人们存活，直到他们能接受人类肾脏移植。",
+      "start": 377.86,
+      "end": 387.54
+    },
+    {
+      "speaker": "Phil",
+      "en": "And this is what our next headline is about.",
+      "zh": "这正是我们的下一条头条所讲的内容。",
+      "start": 388.72,
+      "end": 391.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "Man lived with pig kidney as bridge before human transplant. And that's from Euronews, a European news organisation.",
+      "zh": "一名男子在人类移植前以猪肾作为桥梁生活。这条来自欧洲新闻机构 Euronews。",
+      "start": 392.0,
+      "end": 399.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "That headline again from Euronews.",
+      "zh": "再听一遍这条来自 Euronews 的头条。",
+      "start": 400.18,
+      "end": 401.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "Man lived with pig kidney as bridge before human transplant.",
+      "zh": "一名男子在人类移植前以猪肾作为桥梁生活。",
+      "start": 402.5,
+      "end": 406.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "So this headline says the pig kidney acted as a bridge before the man received a human transplant.",
+      "zh": "这条头条说，猪肾在该男子接受人类移植前起到了桥梁作用。",
+      "start": 407.28,
+      "end": 412.96
+    },
+    {
+      "speaker": "",
+      "en": "And what does that mean here?",
+      "zh": "这在这里是什么意思？",
+      "start": 413.44,
+      "end": 414.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "A bridge.",
+      "zh": "桥梁（bridge）。",
+      "start": 415.3,
+      "end": 415.76
+    },
+    {
+      "speaker": "Becca",
+      "en": "Well, if you think about an actual bridge that you walk across, it supports your weight and gets you from one side to the other.",
+      "zh": "如果你想想一座你走过的实际桥梁，它支撑你的重量，让你从一侧到另一侧。",
+      "start": 416.3,
+      "end": 423.42
+    },
+    {
+      "speaker": "Phil",
+      "en": "In this medical context, a bridge is a temporary solution that helps someone get from one stage to another.",
+      "zh": "在这个医疗语境中，桥梁是一种临时解决方案，帮助某人从一个阶段过渡到另一个阶段。",
+      "start": 423.42,
+      "end": 430.6
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's something that supports a patient until a more permanent treatment becomes available.",
+      "zh": "它是在更永久的治疗可用之前支持患者的东西。",
+      "start": 431.06,
+      "end": 435.26
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this case, the pig kidney kept the man alive and reduced the amount of time he had to spend on dialysis while he waited for a human kidney transplant.",
+      "zh": "在这个案例中，猪肾使该男子存活，并减少了他在等待人类肾脏移植期间需要透析的时间。",
+      "start": 436.02,
+      "end": 444.44
+    },
+    {
+      "speaker": "Becca",
+      "en": "So, the pig kidney acted as a bridge to the next stage of his treatment.",
+      "zh": "所以，猪肾起到了通往他治疗下一阶段的桥梁作用。",
+      "start": 445.46,
+      "end": 449.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, and we often use bridge in other situations too.",
+      "zh": "是的，我们也经常在其他情况下使用 bridge。",
+      "start": 449.34,
+      "end": 453.2
+    },
+    {
+      "speaker": "Phil",
+      "en": "For example, a short-term loan can be a bridge that helps a company until it receives longer-term funding.",
+      "zh": "例如，短期贷款可以成为帮助公司直到获得长期融资的桥梁。",
+      "start": 453.72,
+      "end": 459.84
+    },
+    {
+      "speaker": "Becca",
+      "en": "We also have this useful expression, bridge the gap, which means to help connect two things.",
+      "zh": "我们还有这个有用的表达 bridge the gap（弥合差距），意思是帮助连接两件事。",
+      "start": 460.78,
+      "end": 466.18
+    },
+    {
+      "speaker": "Phil",
+      "en": "We've had bridge, a temporary solution that helps someone get from one stage to another.",
+      "zh": "我们学了 bridge：一种临时解决方案，帮助某人从一个阶段过渡到另一个阶段。",
+      "start": 469.61,
+      "end": 475.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, her internship acted as a bridge between university and her dream career.",
+      "zh": "例如，她的实习在大学和她梦想的职业之间起到了桥梁作用。",
+      "start": 475.67,
+      "end": 481.43
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's it for this episode of Learning English from the News.",
+      "zh": "本期《Learning English from the News》就到这里。",
+      "start": 482.81,
+      "end": 486.31
+    },
+    {
+      "speaker": "Phil",
+      "en": "We'll be back next week with another news story.",
+      "zh": "我们下周将带着另一则新闻故事回来。",
+      "start": 486.79,
+      "end": 489.73
+    },
+    {
+      "speaker": "Becca",
+      "en": "And if you found this story interesting, we have a health page over on our website, bbclearningenglish.com, which you can also find in the notes for this programme.",
+      "zh": "如果你觉得这个故事有趣，我们的网站 bbclearningenglish.com 上有一个健康页面，你也可以在本期节目的说明中找到它。",
+      "start": 490.35,
+      "end": 500.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 501.31,
+      "end": 501.69
+    }
+  ],
+  "duration": 504.86,
+  "transcriptSource": "whisper"
+}

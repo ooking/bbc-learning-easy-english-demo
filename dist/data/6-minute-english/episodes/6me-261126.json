@@ -1,0 +1,515 @@
+{
+  "id": "6me-261126",
+  "pid": "p0ppzy2r",
+  "title": "Is Gen Z getting less intelligent?",
+  "date": "2026-11-26",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0ppzxv4.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261126",
+  "vocab": [
+    {
+      "term": "disruption",
+      "definition": "disturbance that interrupts something from happening as planned",
+      "zh": "干扰；中断"
+    },
+    {
+      "term": "the elephant in the room",
+      "definition": "something that is obvious, but which nobody is talking about",
+      "zh": "房间里的大象（人人避而不谈的明显问题）"
+    },
+    {
+      "term": "deteriorate",
+      "definition": "get worse",
+      "zh": "恶化；变差"
+    },
+    {
+      "term": "steep drop",
+      "definition": "big fall",
+      "zh": "大幅下降"
+    },
+    {
+      "term": "blanket ban",
+      "definition": "rule or law that stops people from doing something, covering a wide group and without any exceptions",
+      "zh": "一刀切禁令"
+    },
+    {
+      "term": "scroll",
+      "definition": "look aimlessly through internet posts, without a clear endpoint",
+      "zh": "漫无目的地刷手机/网页"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "Hello, welcome to 6 Minute English from BBC Learning English. I'm Phil.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Phil。",
+      "start": 0.0,
+      "end": 5.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And I'm Georgie.",
+      "zh": "我是 Georgie。",
+      "start": 5.52,
+      "end": 6.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Did you know that you can now watch a video version of this podcast?",
+      "zh": "你知道吗，你现在可以观看这个播客的视频版了？",
+      "start": 6.46,
+      "end": 10.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Find it at bbclearningenglish.com. Hi Phil.",
+      "zh": "在 bbclearningenglish.com 上找到它。你好，Phil。",
+      "start": 10.7,
+      "end": 16.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hi Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 17.16,
+      "end": 18.16
+    },
+    {
+      "speaker": "Phil",
+      "en": "And Georgie, how do you find tests and exams?",
+      "zh": "Georgie，你觉得考试怎么样？",
+      "start": 18.28,
+      "end": 22.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, it's been a while since I've taken an exam, but when I was at school I was a bit of a nerd, so I actually quite enjoyed exams.",
+      "zh": "嗯，我已经很久没参加考试了，但我在学校时有点书呆子，所以我其实挺喜欢考试的。",
+      "start": 22.58,
+      "end": 29.86
+    },
+    {
+      "speaker": "Phil",
+      "en": "You know what me too, but let's talk about Gen Z.",
+      "zh": "你知道吗，我也是，但让我们谈谈 Z 世代。",
+      "start": 29.86,
+      "end": 34.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "Something is going on with Gen Z's test scores.",
+      "zh": "Z 世代的考试成绩出了一些状况。",
+      "start": 34.96,
+      "end": 38.84
+    },
+    {
+      "speaker": "Phil",
+      "en": "Since 2012, when this generation were at school, results of a big international test of 15 year olds have got worse.",
+      "zh": "自 2012 年这一代人在学校以来，一项针对 15 岁学生的大型国际测试的结果变差了。",
+      "start": 39.48,
+      "end": 48.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "Today on 6 Minute English, we'll be hearing about some reasons why test scores are falling and asking, is Gen Z getting less intelligent?",
+      "zh": "今天在《6 Minute English》中，我们将听到考试成绩下降的一些原因，并问：Z 世代变笨了吗？",
+      "start": 49.0,
+      "end": 59.72
+    },
+    {
+      "speaker": "Phil",
+      "en": "Speaking of tests, we'll start with our quiz question.",
+      "zh": "说到考试，我们先来一道测验题。",
+      "start": 60.3,
+      "end": 65.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "We're looking at some data from the Programme for International Student Assessment, or PISA. But how many 15-year-olds around the world take this assessment?",
+      "zh": "我们正在看国际学生评估项目，也就是 PISA 的一些数据。但全世界有多少 15 岁学生参加这项评估？",
+      "start": 66.06,
+      "end": 77.28
+    },
+    {
+      "speaker": "Phil",
+      "en": "Is it a 250,000?",
+      "zh": "是 a) 25 万？",
+      "start": 77.28,
+      "end": 82.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "B, 500,000?",
+      "zh": "b) 50 万？",
+      "start": 82.88,
+      "end": 85.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "Or C, 750,000?",
+      "zh": "还是 c) 75 万？",
+      "start": 86.14,
+      "end": 89.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Phil, I'm not feeling too confident about this one.",
+      "zh": "Phil，我对这道题不太有信心。",
+      "start": 90.24,
+      "end": 92.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I might fail.",
+      "zh": "我可能会答错。",
+      "start": 92.82,
+      "end": 93.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm gonna go with B 500,000.",
+      "zh": "我选 b) 50 万。",
+      "start": 93.74,
+      "end": 96.0
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, we'll find out at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓。",
+      "start": 96.2,
+      "end": 99.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, Phil.",
+      "zh": "好，Phil。",
+      "start": 99.6,
+      "end": 100.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So you said that Gen Z's test scores have been falling.",
+      "zh": "你说 Z 世代的考试成绩一直在下降。",
+      "start": 100.38,
+      "end": 103.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Can you explain a bit more?",
+      "zh": "你能再解释一下吗？",
+      "start": 103.84,
+      "end": 105.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK. so every three years, 15 year olds around the world take tests in reading maths and science.",
+      "zh": "好，每三年，全世界的 15 岁学生参加阅读、数学和科学测试。",
+      "start": 105.14,
+      "end": 114.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "And the PISA tests started 25 years ago.",
+      "zh": "PISA 测试始于 25 年前。",
+      "start": 115.3,
+      "end": 118.66
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if you look at the average scores across the 30 countries that have been doing it since the beginning, they're all going down.",
+      "zh": "如果你看自始至终参加的 30 个国家的平均分，它们都在下降。",
+      "start": 119.3,
+      "end": 128.22
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. so what is going on?",
+      "zh": "好，发生了什么？",
+      "start": 128.72,
+      "end": 130.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Why are the test scores going down?",
+      "zh": "为什么考试成绩在下降？",
+      "start": 130.58,
+      "end": 132.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, the reasons behind the scores are complicated, but one factor that many experts point to is Covid.",
+      "zh": "嗯，成绩背后的原因很复杂，但许多专家指出的一个因素是新冠疫情。",
+      "start": 132.46,
+      "end": 141.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "Professor Amy Orben from the University of Cambridge explained more to the BBC World Service.",
+      "zh": "剑桥大学的 Amy Orben 教授向 BBC 世界服务做了更多解释。",
+      "start": 141.88,
+      "end": 148.1
+    },
+    {
+      "speaker": "Amy Orben",
+      "en": "COVID was a massive disruption in our children's lives with school closures, as well as disruptions in both the family and society.",
+      "zh": "新冠疫情对我们孩子的生活造成了巨大的 disruption，包括学校关闭，以及家庭和社会的中断。",
+      "start": 148.64,
+      "end": 157.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Amy reminds us that COVID was a big disruption for school children.",
+      "zh": "Amy 提醒我们，新冠疫情对学童来说是一次大的 disruption。",
+      "start": 157.2,
+      "end": 162.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A disruption is something which stops someone from doing what they normally do.",
+      "zh": "disruption 是阻止某人做他们通常做的事情的东西。",
+      "start": 162.46,
+      "end": 166.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. so COVID has likely impacted test scores, but you mentioned that the scores have been lower since 2012, several years before COVID, so are there any other reasons for the fall in test scores?",
+      "zh": "好，所以新冠疫情很可能影响了考试成绩，但你提到成绩自 2012 年以来就较低了，比新冠疫情早了好几年，那么考试成绩下降还有其他原因吗？",
+      "start": 167.3,
+      "end": 178.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, there's been another big change impacting school children in that time, and that's use of technology.",
+      "zh": "嗯，在那段时间里，还有另一个影响学童的大变化，那就是科技的使用。",
+      "start": 179.12,
+      "end": 186.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "The theory is that replacing textbooks and notebooks with laptops and tablets in schools can directly affect test scores.",
+      "zh": "理论是，在学校用笔记本电脑和平板电脑取代课本和笔记本，会直接影响考试成绩。",
+      "start": 187.34,
+      "end": 196.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Andreas Schleicher is the head of the PISA study and he thinks we may be seeing the impact of tech in the test results.",
+      "zh": "Andreas Schleicher 是 PISA 研究的负责人，他认为我们可能正在测试结果中看到科技的影响。",
+      "start": 196.94,
+      "end": 204.84
+    },
+    {
+      "speaker": "Andreas Schleicher",
+      "en": "The elephant in the room is technology itself.",
+      "zh": "房间里的大象是科技本身。",
+      "start": 205.86,
+      "end": 208.28
+    },
+    {
+      "speaker": "Andreas Schleicher",
+      "en": "If we would see the same decline in all subject areas you might say education is deteriorating.",
+      "zh": "如果我们看到所有学科领域都有同样的下降，你可能会说教育正在 deteriorating。",
+      "start": 208.58,
+      "end": 214.12
+    },
+    {
+      "speaker": "Andreas Schleicher",
+      "en": "That's not the case.",
+      "zh": "情况并非如此。",
+      "start": 214.44,
+      "end": 215.38
+    },
+    {
+      "speaker": "Andreas Schleicher",
+      "en": "The steep drop really is in reading, and this steep drop is along those lines that actually, you know, mark the digital world.",
+      "zh": "steep drop 确实是在阅读方面，而这种 steep drop 沿着那些实际上标志着数字世界的界线。",
+      "start": 215.74,
+      "end": 224.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Andreas calls technology the elephant in the room meaning the obvious thing that people don't want to talk about.",
+      "zh": "Andreas 称科技为 the elephant in the room，意思是人们不想谈论的明显事物。",
+      "start": 224.66,
+      "end": 230.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "Right, Andreas says that it's not true that all education is deteriorating or getting worse.",
+      "zh": "没错，Andreas 说，并非所有教育都在 deteriorating，也就是变差。",
+      "start": 231.74,
+      "end": 239.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Andreas says there has been a steep drop, which means a big fall, in reading test scores in particular, and he believes this suggests that learning through screens could be behind the scores. So, Phil, do experts believe that we should stop using technology in schools?",
+      "zh": "Andreas 说，特别是在阅读考试成绩方面出现了 steep drop，意思是大幅下降，他认为这表明通过屏幕学习可能是成绩背后的原因。那么，Phil，专家们认为我们应该停止在学校使用科技吗？",
+      "start": 239.38,
+      "end": 256.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, it's complicated. Other evidence suggests that screens aren't the problem. If we look at Singapore, students there have some of the best test scores in all subjects.",
+      "zh": "嗯，这很复杂。其他证据表明屏幕不是问题。如果我们看新加坡，那里的学生在所有学科都有一些最好的考试成绩。",
+      "start": 257.12,
+      "end": 268.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "But they also say they use technology in class more than almost anyone else.",
+      "zh": "但他们也说，他们在课堂上使用科技比几乎任何人都多。",
+      "start": 268.9,
+      "end": 273.8
+    },
+    {
+      "speaker": "Phil",
+      "en": "And of course, 15 -year -olds don't just use technology in schools.",
+      "zh": "当然，15 岁学生不只是在学校使用科技。",
+      "start": 274.42,
+      "end": 278.76
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's hear from Jade Bowler, an education content creator.",
+      "zh": "让我们听听教育内容创作者 Jade Bowler 的说法。",
+      "start": 279.3,
+      "end": 283.14
+    },
+    {
+      "speaker": "Jade Bowler",
+      "en": "Even if you were to just put a blanket ban on technology at schools, they will come home to environments where they can go on their phone for as long as they like if they want to, you know, they could literally come home after a day of not using tech and scroll for the next eight hours if they wanted to.",
+      "zh": "即使你只是在学校对科技实行 blanket ban，他们也会回到可以随心所欲玩手机的环境中，如果他们想的话，你知道，他们真的可以在一天不使用科技后回家，然后在接下来的八小时里 scroll，如果他们想的话。",
+      "start": 284.22,
+      "end": 304.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Jade talks about what might happen if there was a blanket ban on technology in schools.",
+      "zh": "Jade 谈到了如果学校对科技实行 blanket ban 可能会发生什么。",
+      "start": 304.77,
+      "end": 309.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A blanket ban is completely stopping people from doing something.",
+      "zh": "blanket ban 是完全阻止人们做某事。",
+      "start": 310.45,
+      "end": 313.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "Yes, and Jade points out that if technology in schools was banned, teenagers could scroll outside school meaning they could look at the internet with no limits or end.",
+      "zh": "是的，Jade 指出，如果学校禁止科技，青少年可以在校外 scroll，意思是他们可以无限制、无止境地看互联网。",
+      "start": 314.49,
+      "end": 326.15
+    },
+    {
+      "speaker": "Phil",
+      "en": "So are Gen Z getting less intelligent?",
+      "zh": "那么，Z 世代变笨了吗？",
+      "start": 326.97,
+      "end": 329.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, their PISA test scores have got worse.",
+      "zh": "嗯，他们的 PISA 考试成绩变差了。",
+      "start": 330.35,
+      "end": 333.77
+    },
+    {
+      "speaker": "Phil",
+      "en": "But as we've heard, their education has been impacted by some big changes.",
+      "zh": "但正如我们听到的，他们的教育受到了一些大变化的影响。",
+      "start": 334.65,
+      "end": 339.67
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. Phil, I think it's time we revealed whether I have failed this week's quiz question.",
+      "zh": "好，Phil，我想是时候揭晓我是否答错了本周的测验题了。",
+      "start": 340.79,
+      "end": 345.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "Well, yes, I asked you how many people take the PISA assessment and you said it was B.",
+      "zh": "嗯，是的，我问你有多少人参加 PISA 评估，你说是 b) 50 万。",
+      "start": 345.63,
+      "end": 352.37
+    },
+    {
+      "speaker": "Phil",
+      "en": "500,000, which means you failed because it's C. 750,000.",
+      "zh": "这意味着你答错了，因为答案是 c) 75 万。",
+      "start": 352.67,
+      "end": 359.97
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Okay, it's time to recap the vocabulary we learned in this program, starting with disruption, which means stopping people doing what they normally do.",
+      "zh": "好，现在来回顾我们在本期节目中学到的词汇，先从 disruption 开始，意思是阻止人们做他们通常做的事。",
+      "start": 360.61,
+      "end": 369.45
+    },
+    {
+      "speaker": "Phil",
+      "en": "The expression, the elephant in the room, is used to refer to something that's obvious, but nobody is talking about.",
+      "zh": "the elephant in the room 这个表达用来指明显但没人谈论的事物。",
+      "start": 370.01,
+      "end": 377.41
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If something deteriorates, it gets worse.",
+      "zh": "如果某事 deteriorates，它会变差。",
+      "start": 377.93,
+      "end": 380.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "A steep drop is a big fall.",
+      "zh": "steep drop 是大幅下降。",
+      "start": 380.73,
+      "end": 382.83
+    },
+    {
+      "speaker": "Georgie",
+      "en": "A blanket ban means completely stopping someone from doing something.",
+      "zh": "blanket ban 意思是完全阻止某人做某事。",
+      "start": 383.57,
+      "end": 387.41
+    },
+    {
+      "speaker": "Phil",
+      "en": "And if someone scrolls, they look at the internet with no limits or end.",
+      "zh": "如果有人 scrolls，他们无限制、无止境地看互联网。",
+      "start": 387.85,
+      "end": 393.55
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟又到了。",
+      "start": 394.09,
+      "end": 395.83
+    },
+    {
+      "speaker": "Phil",
+      "en": "Thanks for joining us. And goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 395.91,
+      "end": 397.73
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 398.09,
+      "end": 398.41
+    }
+  ],
+  "duration": 402.5,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/27/cc351a4f-67b0-4689-b737-fbdd515968c0.mp3",
+  "transcriptSource": "whisper"
+}

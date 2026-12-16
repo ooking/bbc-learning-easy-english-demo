@@ -1,0 +1,599 @@
+{
+  "id": "6me-261210",
+  "pid": "p0psgn8p",
+  "title": "The future of Vietnam’s coffee",
+  "date": "2026-12-10",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0psghlz.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
+  "vocab": [
+    {
+      "term": "function",
+      "definition": "work effectively",
+      "zh": "正常运转；发挥作用"
+    },
+    {
+      "term": "fess up",
+      "definition": "(informal) admit or confess something",
+      "zh": "坦白；招认（非正式）"
+    },
+    {
+      "term": "busted",
+      "definition": "discovered doing something you shouldn’t be doing, or that you were hiding",
+      "zh": "被逮个正着"
+    },
+    {
+      "term": "erratic",
+      "definition": "unpredictable and changing often",
+      "zh": "不稳定、难以预测的"
+    },
+    {
+      "term": "unbearable",
+      "definition": "extremely difficult or painful to experience",
+      "zh": "难以忍受的"
+    },
+    {
+      "term": "frame of mind",
+      "definition": "way of thinking, perspective or mood",
+      "zh": "心态；思维方式"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello and welcome to 6 Minute English from BBC Learning English. I'm Georgie.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Georgie。",
+      "start": 0.0,
+      "end": 4.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 4.62,
+      "end": 5.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "And did you know we now make a video version of this podcast?",
+      "zh": "你知道吗，我们现在还制作这个播客的视频版。",
+      "start": 5.38,
+      "end": 8.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "You can find it at our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到它。",
+      "start": 9.38,
+      "end": 13.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Neil from our time in the office, I know you're a big coffee drinker.",
+      "zh": "Neil，从我们在办公室共事的经历来看，我知道你是个很爱喝咖啡的人。",
+      "start": 16.54,
+      "end": 20.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But could you live without it?",
+      "zh": "但你能离开咖啡生活吗？",
+      "start": 20.38,
+      "end": 21.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "Ooh, that's hard.",
+      "zh": "哦，这很难。",
+      "start": 22.18,
+      "end": 23.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "I could of course live without it, but I don't want to.",
+      "zh": "我当然可以不喝咖啡生活，但我不想。",
+      "start": 24.0,
+      "end": 27.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "My life would be worse.",
+      "zh": "我的生活会变得更糟。",
+      "start": 27.46,
+      "end": 28.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "I need two cups a day.",
+      "zh": "我每天需要喝两杯。",
+      "start": 29.1,
+      "end": 31.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Me too, two cups a day, sometimes three if I really need it.",
+      "zh": "我也是，每天两杯，实在需要的时候有时三杯。",
+      "start": 31.0,
+      "end": 35.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, today on 6 Minute English we're talking about Vietnamese coffee.",
+      "zh": "好，今天在《6 Minute English》中，我们要聊越南咖啡。",
+      "start": 36.2,
+      "end": 39.86
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Vietnam is a nation that likes to drink coffee and it also exports coffee around the world.",
+      "zh": "越南是一个喜欢喝咖啡的国家，也向世界各地出口咖啡。",
+      "start": 40.42,
+      "end": 45.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But climate change is impacting coffee growers and could change the global coffee industry.",
+      "zh": "但气候变化正在影响咖啡种植者，并可能改变全球咖啡产业。",
+      "start": 45.86,
+      "end": 50.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today on 6 Minute English we'll be talking about this and asking, will Vietnamese Coffee beat climate change?",
+      "zh": "今天我们要谈谈这个话题，并问：越南咖啡能战胜气候变化吗？",
+      "start": 51.4,
+      "end": 57.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. Neil, let's start with a quiz question.",
+      "zh": "好，Neil，我们先来一道测验题。",
+      "start": 57.76,
+      "end": 60.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Vietnam is a big exporter of coffee as we've mentioned, but how many people in Vietnam are estimated to work in the coffee industry?",
+      "zh": "正如我们提到的，越南是咖啡出口大国，但据估计，越南有多少人在咖啡产业工作？",
+      "start": 61.3,
+      "end": 69.34
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is it a) 500,000,",
+      "zh": "是 a) 50 万，",
+      "start": 69.76,
+      "end": 71.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "b) 1 million, or c) 2.5 million?",
+      "zh": "b) 100 万，还是 c) 250 万？",
+      "start": 72.22,
+      "end": 75.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, Vietnam has quite a big population, I think, so I'll say b) 1 million.",
+      "zh": "嗯，我觉得越南人口相当多，所以我选 b) 100 万。",
+      "start": 76.08,
+      "end": 81.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. well, we'll find out the answer at the end of the program.",
+      "zh": "好，我们将在节目结尾揭晓答案。",
+      "start": 82.08,
+      "end": 85.0
+    },
+    {
+      "speaker": "Neil",
+      "en": "So Georgie, how important is coffee to Vietnam?",
+      "zh": "那么 Georgie，咖啡对越南有多重要？",
+      "start": 85.0,
+      "end": 88.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, it is a big part of the economy.",
+      "zh": "嗯，它是经济的重要组成部分。",
+      "start": 89.54,
+      "end": 91.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Vietnamese coffee is exported around the world, but it's also part of daily lives.",
+      "zh": "越南咖啡出口到世界各地，同时也是日常生活的一部分。",
+      "start": 92.42,
+      "end": 97.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Anyone who's been to Vietnam will have seen that coffee shops are very common in Vietnam cities.",
+      "zh": "去过越南的人都会看到，越南城市里咖啡店非常常见。",
+      "start": 97.66,
+      "end": 103.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And Vietnamese people drink a lot of coffee, as well as exporting it to other countries.",
+      "zh": "越南人喝很多咖啡，也把咖啡出口到其他国家。",
+      "start": 103.68,
+      "end": 108.38
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Sen Nguyen is a BBC journalist from Vietnam.",
+      "zh": "Sen Nguyen 是来自越南的 BBC 记者。",
+      "start": 109.04,
+      "end": 111.4
+    },
+    {
+      "speaker": "Georgie",
+      "en": "She shared her own coffee habit with Mariko Oi, host of BBC World Service podcast Asia Specific.",
+      "zh": "她向 BBC 世界服务播客《Asia Specific》的主持人 Mariko Oi 分享了自己的咖啡习惯。",
+      "start": 112.1,
+      "end": 118.24
+    },
+    {
+      "speaker": "Mariko Oi",
+      "en": "Sen, you told me before that you can't function without coffee, so fess up: how many cups have you had today?",
+      "zh": "Sen，你之前告诉我你没有咖啡就没法正常工作，那就坦白吧：你今天喝了几杯？",
+      "start": 118.65,
+      "end": 124.65
+    },
+    {
+      "speaker": "Sen Nguyen",
+      "en": "Busted, this is my third one.",
+      "zh": "被逮个正着，这是我的第三杯了。",
+      "start": 125.98,
+      "end": 127.82
+    },
+    {
+      "speaker": "Mariko Oi",
+      "en": "I love that that's our Asia Specific mug, though.",
+      "zh": "不过我喜欢那是我们的《Asia Specific》马克杯。",
+      "start": 129.66,
+      "end": 132.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Mariko says that Sen admits she can't function without coffee, meaning she can't work effectively without the drink.",
+      "zh": "Mariko 说 Sen 承认自己没有咖啡就无法 function，意思是没有这种饮料她就无法有效地工作。",
+      "start": 134.04,
+      "end": 141.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, Mariko asks Sen to fess up about how many cups of coffee she's had to drink.",
+      "zh": "是的，Mariko 让 Sen 坦白她已经喝了几杯咖啡。",
+      "start": 141.26,
+      "end": 146.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Fess up is an informal way to ask someone to admit or confess something.",
+      "zh": "fess up 是非正式说法，意思是承认或坦白某事。",
+      "start": 147.38,
+      "end": 151.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sen replies, busted.",
+      "zh": "Sen 回答说：busted。",
+      "start": 152.24,
+      "end": 153.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you're busted, you're discovered doing something you shouldn't be doing, or something you've tried to hide.",
+      "zh": "如果你被 busted，就是你被发现做了不该做的事，或者做了你试图隐瞒的事。",
+      "start": 154.18,
+      "end": 159.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Right, Sen admits she's already had three cups of coffee.",
+      "zh": "没错，Sen 承认她已经喝了三杯咖啡。",
+      "start": 160.28,
+      "end": 163.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's even more than you drink, Neil.",
+      "zh": "这比你喝的还多，Neil。",
+      "start": 163.84,
+      "end": 165.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "Three cups of coffee I think I would never sleep again if I had 3 cups.",
+      "zh": "三杯咖啡，我想如果我喝三杯，我就再也睡不着了。",
+      "start": 166.2,
+      "end": 172.36
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now Vietnam is the second biggest exporter of coffee in the world after Brazil but they export a different kind of coffee don't they?",
+      "zh": "现在，越南是世界第二大咖啡出口国，仅次于巴西，但他们出口的咖啡种类不同，对吧？",
+      "start": 173.28,
+      "end": 181.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, that's right. Brazil produces arabica beans, whereas Vietnam is famous for robusta coffee beans.",
+      "zh": "是的，没错。巴西生产阿拉比卡咖啡豆，而越南以罗布斯塔咖啡豆闻名。",
+      "start": 181.84,
+      "end": 188.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Arabica coffee is often preferred in places like the UK because it's sweeter and less bitter than robusta.",
+      "zh": "阿拉比卡咖啡在英国等地往往更受欢迎，因为它比罗布斯塔更甜、苦味更少。",
+      "start": 188.68,
+      "end": 195.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "And climate change is having an impact on the production of coffee.",
+      "zh": "而气候变化正在影响咖啡生产。",
+      "start": 195.16,
+      "end": 199.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Could we see a change in the types of coffee that we drink around the world?",
+      "zh": "我们会看到世界各地喝的咖啡种类发生变化吗？",
+      "start": 199.76,
+      "end": 203.66
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, so another difference between robusta and arabica beans is the climate they prefer.",
+      "zh": "是的，罗布斯塔和阿拉比卡咖啡豆的另一个区别是它们偏好的气候。",
+      "start": 204.24,
+      "end": 208.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Arabica plants prefer to be in cooler climates at higher altitudes, and as global average temperatures increase, it's becoming more difficult to grow arabica coffee.",
+      "zh": "阿拉比卡咖啡树喜欢高海拔的凉爽气候，随着全球平均气温上升，种植阿拉比卡咖啡正变得越来越难。",
+      "start": 209.52,
+      "end": 218.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "So, could we in the future end up drinking more Vietnamese robusta coffee?",
+      "zh": "那么，未来我们最终会喝更多越南罗布斯塔咖啡吗？",
+      "start": 219.22,
+      "end": 223.7
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, perhaps.",
+      "zh": "是的，也许吧。",
+      "start": 223.7,
+      "end": 225.36
+    },
+    {
+      "speaker": "Georgie",
+      "en": "As arabica becomes harder to grow, it's likely to become more expensive, so robusta coffee is another option, or blends of arabica and robusta.",
+      "zh": "随着阿拉比卡变得更难种植，它很可能变得更贵，所以罗布斯塔咖啡是另一种选择，或者是阿拉比卡和罗布斯塔的混合咖啡。",
+      "start": 225.94,
+      "end": 234.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But Vietnamese coffee growers are experiencing the impacts of climate change too, so let's hear more from Sen Nguyen on BBC World Service podcast Asia Specific.",
+      "zh": "但越南咖啡种植者也在经历气候变化的影响，让我们在 BBC 世界服务播客《Asia Specific》中听听 Sen Nguyen 的更多说法。",
+      "start": 235.76,
+      "end": 244.84
+    },
+    {
+      "speaker": "Sen Nguyen",
+      "en": "My experience interviewing and working and talking to farmers in Southern Vietnam is that They don't often use that word.",
+      "zh": "我采访越南南部的农民、与他们一起工作和交谈的经验是，他们不常使用那个词。",
+      "start": 245.96,
+      "end": 253.68
+    },
+    {
+      "speaker": "Sen Nguyen",
+      "en": "They don't use the word climate change.",
+      "zh": "他们不使用“气候变化”这个词。",
+      "start": 253.74,
+      "end": 255.26
+    },
+    {
+      "speaker": "Sen Nguyen",
+      "en": "They would describe the weather patterns have been more erratic, rain has been come-and-go, the heat has been unbearable over the years.",
+      "zh": "他们会说天气模式变得更不稳定，雨水时来时去，这些年炎热得难以忍受。",
+      "start": 255.76,
+      "end": 263.8
+    },
+    {
+      "speaker": "Sen Nguyen",
+      "en": "And the point I'm trying to make here is that climate change is affecting them, but they might not see it as that word or through that frame of mind, but they see it from their working experience.",
+      "zh": "我想说的是，气候变化正在影响他们，但他们可能不以那个词或那种思维方式来看待它，而是从他们的工作经验来看待它。",
+      "start": 264.08,
+      "end": 272.5
+    },
+    {
+      "speaker": "Neil",
+      "en": "Sen explains that coffee farmers report weather patterns being more erratic, meaning unpredictable and changing often.",
+      "zh": "Sen 解释说，咖啡农民报告天气模式变得更 erratic，意思是不稳定、经常变化。",
+      "start": 272.8,
+      "end": 280.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Coffee farmers have also been describing the heat as unbearable, meaning extremely difficult or painful to experience.",
+      "zh": "咖啡农民也形容炎热 unbearable，意思是极其难以忍受或痛苦。",
+      "start": 280.04,
+      "end": 287.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "Despite this extreme weather, Sen says farmers don't see these difficulties with a climate change frame of mind.",
+      "zh": "尽管有这种极端天气，Sen 说农民并不以气候变化的 frame of mind 看待这些困难。",
+      "start": 288.08,
+      "end": 294.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "A frame of mind is a perspective, way of thinking or a mood.",
+      "zh": "frame of mind 是一种视角、思维方式或心情。",
+      "start": 294.84,
+      "end": 298.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So, climate change and extreme weather are impacting Vietnamese coffee farmers, but they're focused more on the specific weather they're experiencing rather than the global change in temperatures.",
+      "zh": "所以，气候变化和极端天气正在影响越南咖啡农民，但他们更关注自己正在经历的具体天气，而不是全球气温变化。",
+      "start": 298.54,
+      "end": 308.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Whilst climate change is a bigger worry for arabica coffee growers, it's impacting farmers growing robusta coffee in Vietnam too.",
+      "zh": "虽然气候变化对阿拉比卡咖啡种植者来说是更大的担忧，但它也在影响越南种植罗布斯塔咖啡的农民。",
+      "start": 309.4,
+      "end": 316.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think Georgie, it's time now for the answer to the quiz question you asked earlier.",
+      "zh": "我想，Georgie，现在该公布你早先问的测验题答案了。",
+      "start": 317.79,
+      "end": 321.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, I asked you how many people work in the coffee industry in Vietnam.",
+      "zh": "是的，我问你越南有多少人在咖啡产业工作。",
+      "start": 321.95,
+      "end": 326.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yeah, and I guessed b) a million people.",
+      "zh": "对，我猜了 b) 一百万人。",
+      "start": 326.85,
+      "end": 330.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "Was I right?",
+      "zh": "我答对了吗？",
+      "start": 330.81,
+      "end": 331.27
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Unfortunately, not Neil.",
+      "zh": "很遗憾，没有，Neil。",
+      "start": 331.95,
+      "end": 333.35
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No, the correct answer was c) 2.5 million.",
+      "zh": "不，正确答案是 c) 250 万。",
+      "start": 333.37,
+      "end": 336.95
+    },
+    {
+      "speaker": "Neil",
+      "en": "Wow, that's loads.",
+      "zh": "哇，那可真多。",
+      "start": 337.25,
+      "end": 338.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, it's time to recap the vocabulary we learned in this program, starting with the verb function, which means work effectively.",
+      "zh": "好，现在来回顾我们在本期节目中学到的词汇，先从动词 function 开始，意思是有效地工作。",
+      "start": 338.87,
+      "end": 346.79
+    },
+    {
+      "speaker": "Neil",
+      "en": "Fess up is an informal expression, meaning admit or confess something.",
+      "zh": "fess up 是非正式表达，意思是承认或坦白某事。",
+      "start": 347.17,
+      "end": 351.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Busted means discovered doing something you shouldn't be or that you were hiding.",
+      "zh": "busted 意思是被发现做了不该做的事，或你试图隐瞒的事。",
+      "start": 351.73,
+      "end": 355.85
+    },
+    {
+      "speaker": "Neil",
+      "en": "Erratic means unpredictable and changing often.",
+      "zh": "erratic 意思是不稳定、经常变化。",
+      "start": 356.53,
+      "end": 359.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Unbearable means extremely difficult or painful to experience.",
+      "zh": "unbearable 意思是极其难以忍受或痛苦。",
+      "start": 360.21,
+      "end": 364.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "And a frame of mind is a way of thinking, perspective or mood.",
+      "zh": "frame of mind 是一种思维方式、视角或心情。",
+      "start": 364.01,
+      "end": 368.49
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again, our six minutes are up, but you can test yourself with the worksheet on our website, bbclearningenglish.com.",
+      "zh": "我们的六分钟又到了，但你可以在我们的网站 bbclearningenglish.com 上用练习题测试自己。",
+      "start": 369.03,
+      "end": 376.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thanks for joining us and goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 376.09,
+      "end": 377.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye. Got another six minutes?",
+      "zh": "再见。还有六分钟吗？",
+      "start": 377.85,
+      "end": 380.23
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We have lots more to help you with your English.",
+      "zh": "我们还有很多内容帮助你学习英语。",
+      "start": 380.65,
+      "end": 383.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Try Real Easy English to learn from natural English conversations, or learn some English from the biggest news stories from around the world.",
+      "zh": "试试《Real Easy English》，从自然的英语对话中学习，或者从世界各地最大的新闻故事中学习英语。",
+      "start": 383.55,
+      "end": 392.29
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Search BBC Learning English in your podcast app to find our other programs, or find much more at bbclearningenglish.com.",
+      "zh": "在你的播客应用中搜索 BBC Learning English，找到我们的其他节目，或者在 bbclearningenglish.com 找到更多内容。",
+      "start": 392.29,
+      "end": 400.51
+    }
+  ],
+  "duration": 400.6,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/11/d95c5eb1-457d-4890-a1d7-d4c89f4a9f28.mp3",
+  "transcriptSource": "whisper"
+}

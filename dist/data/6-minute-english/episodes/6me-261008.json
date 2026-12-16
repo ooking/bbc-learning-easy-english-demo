@@ -1,0 +1,613 @@
+{
+  "id": "6me-261008",
+  "pid": "p0pflmn5",
+  "title": "Are people drinking less alcohol?",
+  "date": "2026-10-08",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pfllv6.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261008",
+  "vocab": [
+    {
+      "term": "sober",
+      "definition": "not drinking alcohol or taking recreational drugs",
+      "zh": "不饮酒的；清醒的"
+    },
+    {
+      "term": "societal pressure",
+      "definition": "feeling that you should do something because lots of other people expect you to",
+      "zh": "社会压力"
+    },
+    {
+      "term": "the norm",
+      "definition": "the usual or common thing to do",
+      "zh": "常态；惯例"
+    },
+    {
+      "term": "self-optimisation content",
+      "definition": "videos, posts and other media about being fit, healthy and achieving big goals",
+      "zh": "自我优化类内容"
+    },
+    {
+      "term": "tout",
+      "definition": "praise something or talk about it a lot to get others to try it",
+      "zh": "大力推销；吹捧"
+    },
+    {
+      "term": "pushback",
+      "definition": "strong criticism of a trend; people doing the opposite of a trend",
+      "zh": "反弹；抵制"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Georgie",
+      "en": "Hello, welcome to 6 Minute English from BBC Learning English. I'm Georgie.",
+      "zh": "你好，欢迎收听 BBC Learning English 的《6 Minute English》，我是 Georgie。",
+      "start": 0.0,
+      "end": 11.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "And I'm Neil.",
+      "zh": "我是 Neil。",
+      "start": 11.46,
+      "end": 12.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Did you know you can now watch this podcast with subtitles?",
+      "zh": "你知道吗，你现在可以带字幕观看这个播客了？",
+      "start": 12.46,
+      "end": 15.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Find it at bbclearningenglish.com. Hi Neil.",
+      "zh": "在 bbclearningenglish.com 上找到它。你好，Neil。",
+      "start": 16.42,
+      "end": 19.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hi Georgie.",
+      "zh": "你好，Georgie。",
+      "start": 19.96,
+      "end": 20.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "Do you want to hear something quite unusual for me?",
+      "zh": "你想听听我一件相当不寻常的事吗？",
+      "start": 20.96,
+      "end": 23.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "I haven't had an alcoholic drink this year.",
+      "zh": "我今年还没有喝过含酒精的饮料。",
+      "start": 23.92,
+      "end": 28.28
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Wow, that is really impressive.",
+      "zh": "哇，这真的令人印象深刻。",
+      "start": 28.28,
+      "end": 30.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How do you feel?",
+      "zh": "你感觉怎么样？",
+      "start": 30.84,
+      "end": 31.56
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Like a new person?",
+      "zh": "像换了一个人？",
+      "start": 31.76,
+      "end": 32.68
+    },
+    {
+      "speaker": "Neil",
+      "en": "I do feel very good.",
+      "zh": "我感觉非常好。",
+      "start": 33.12,
+      "end": 34.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "I have to say.",
+      "zh": "我必须说。",
+      "start": 34.56,
+      "end": 35.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I can't say the same.",
+      "zh": "我不能这么说。",
+      "start": 35.76,
+      "end": 36.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I did have a few alcoholic drinks at the weekend with my friends.",
+      "zh": "周末我确实和朋友喝了几杯含酒精的饮料。",
+      "start": 36.92,
+      "end": 40.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But in many parts of the world, people don't drink alcohol at all.",
+      "zh": "但在世界许多地方，人们根本不喝酒。",
+      "start": 41.18,
+      "end": 44.62
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In the UK, it's very common.",
+      "zh": "在英国，这非常普遍。",
+      "start": 44.9,
+      "end": 46.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That is until recently.",
+      "zh": "直到最近。",
+      "start": 47.24,
+      "end": 48.78
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Today, on 6 Minute English, we're going to find out why many people are choosing to give up or cut down on alcohol. and we'll be asking, is this the end of British drinking culture?",
+      "zh": "今天，在《6 Minute English》中，我们将了解为什么许多人选择戒酒或减少饮酒。我们还将问：这是英国饮酒文化的终结吗？",
+      "start": 49.22,
+      "end": 61.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. Neil, let's start with a quiz question.",
+      "zh": "好，Neil，我们先来一道测验题。",
+      "start": 62.82,
+      "end": 65.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Many people in the UK and other countries choose to give up alcohol in the new year for the whole of the month of January.",
+      "zh": "英国和其他国家的许多人选择在新年整个一月戒酒。",
+      "start": 66.1,
+      "end": 73.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But what is the challenge called?",
+      "zh": "但这个挑战叫什么？",
+      "start": 74.06,
+      "end": 76.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Is it A, no drink, new year?",
+      "zh": "是 A，不喝酒，新年？",
+      "start": 76.32,
+      "end": 78.94
+    },
+    {
+      "speaker": "Georgie",
+      "en": "B, alcohol -free January, or C, dry January?",
+      "zh": "B，无酒精一月，还是 C，干燥一月？",
+      "start": 79.34,
+      "end": 83.26
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I know the answer to this, but I'm not going to give it away.",
+      "zh": "嗯，我知道这个答案，但我不会透露。",
+      "start": 83.26,
+      "end": 87.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK, well then our listeners can find out the answer at the end of the programme.",
+      "zh": "好，那么我们的听众可以在节目结尾找到答案。",
+      "start": 87.76,
+      "end": 91.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes they can.",
+      "zh": "是的，他们可以。",
+      "start": 91.72,
+      "end": 92.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "So Georgie, I hear all the time that younger people don't drink as much alcohol today as they used to in the past.",
+      "zh": "那么 Georgie，我一直听说现在的年轻人喝的酒没有过去那么多了。",
+      "start": 92.64,
+      "end": 100.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is that true?",
+      "zh": "这是真的吗？",
+      "start": 100.34,
+      "end": 101.44
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, in the UK, surveys suggest that 16 to 24 -year -olds are more likely to be non -drinkers than the older generations.",
+      "zh": "嗯，在英国，调查表明 16 到 24 岁的人比老一辈更有可能是不喝酒的人。",
+      "start": 101.98,
+      "end": 110.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK. so why are more young people choosing to be sober?",
+      "zh": "好，那么为什么更多年轻人选择 sober？",
+      "start": 110.34,
+      "end": 114.72
+    },
+    {
+      "speaker": "Neil",
+      "en": "That means not to drink alcohol.",
+      "zh": "那意味着不喝酒。",
+      "start": 115.28,
+      "end": 116.88
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Well, the BBC World Service podcast What in the World have been investigating this. Presenter Hannah Gelbart met three young people who choose to be sober for some alcohol-free drinks to find out more.",
+      "zh": "嗯，BBC 世界服务播客《What in the World》一直在调查这一点。主持人 Hannah Gelbart 见了三个选择 sober 的年轻人，喝了一些无酒精饮料，以了解更多。",
+      "start": 117.86,
+      "end": 129.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Here's Daniel's story.",
+      "zh": "这是 Daniel 的故事。",
+      "start": 130.0,
+      "end": 131.28
+    },
+    {
+      "speaker": "Daniel",
+      "en": "Yeah, so today I don't drink at all, but when I was in my early 20s, I think I felt maybe a bit of societal pressure – you know, work drinks or being at uni where it was the norm to just join in. I think you'd probably get a few weird glances if you're like,",
+      "zh": "是的，所以今天我根本不喝酒，但当我二十岁出头时，我想我感到也许有点 societal pressure——你知道，工作聚会喝酒或在大学时，加入是 the norm。我想如果你说，",
+      "start": 132.0,
+      "end": 144.1
+    },
+    {
+      "speaker": "Daniel",
+      "en": "I'm not going to join in at all.",
+      "zh": "我根本不会加入。",
+      "start": 144.14,
+      "end": 145.04
+    },
+    {
+      "speaker": "Daniel",
+      "en": "So I did that and I think COVID lockdown just gave me a bit of confidence to say, \"OK, let me step away from this, it's not necessarily something I want to do moving forward.",
+      "zh": "所以，我这样做了，我认为新冠封锁给了我一点信心说，好，让我远离这个，这不一定是我今后想做的事情。",
+      "start": 145.28,
+      "end": 153.68
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "So how many years have you been sober for?",
+      "zh": "那么，你 sober 多少年了？",
+      "start": 153.92,
+      "end": 155.58
+    },
+    {
+      "speaker": "Daniel",
+      "en": "I would say it's been six years now.",
+      "zh": "我想说现在已经六年了。",
+      "start": 155.86,
+      "end": 158.14
+    },
+    {
+      "speaker": "Hannah Gelbart",
+      "en": "Six years.",
+      "zh": "六年。",
+      "start": 158.32,
+      "end": 158.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "So Daniel says that when he was younger, he felt societal pressure to drink alcohol. societal pressure is feeling like you need to do something because lots of people around you are doing it.",
+      "zh": "所以 Daniel 说，当他年轻时，他感到 societal pressure 要喝酒。societal pressure 是感觉你需要做某事，因为你周围很多人都在做。",
+      "start": 159.5,
+      "end": 171.14
+    },
+    {
+      "speaker": "Neil",
+      "en": "Right, so Daniel says drinking was the norm at university and after work.",
+      "zh": "没错，所以 Daniel 说在大学和工作后喝酒是 the norm。",
+      "start": 171.5,
+      "end": 176.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "The norm is a way of saying that something is normal or common.",
+      "zh": "the norm 是一种说法，意思是某事是正常或普遍的。",
+      "start": 176.38,
+      "end": 179.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But during the COVID -19 pandemic when people in the UK were unable to socialise and visit pubs and bars, Daniel's attitude to alcohol changed.",
+      "zh": "但在 Covid-19 大流行期间，当英国人无法社交和去酒吧时，Daniel 对酒精的态度改变了。",
+      "start": 180.42,
+      "end": 189.92
+    },
+    {
+      "speaker": "Georgie",
+      "en": "After that he decided to be sober and he hasn't had a drink for about six years.",
+      "zh": "之后他决定 sober，他已经大约六年没喝酒了。",
+      "start": 190.3,
+      "end": 195.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "So Georgie, it seems like many young people don't drink at all and lots of them share their experience of being sober on social media.",
+      "zh": "所以 Georgie，似乎许多年轻人根本不喝酒，他们中的许多人在社交媒体上分享他们 sober 的经历。",
+      "start": 195.86,
+      "end": 204.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "But recently, there's been a bit of a change, hasn't there?",
+      "zh": "但最近，有了一点变化，不是吗？",
+      "start": 204.76,
+      "end": 207.68
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, whilst many people use social media to share their experience of drinking less alcohol or no alcohol at all, some people have been saying that they want to go out more and drink and have fun with friends.",
+      "zh": "是的，虽然许多人使用社交媒体分享他们少喝酒或根本不喝酒的经历，但有些人说他们想更多地出去喝酒，和朋友玩得开心。",
+      "start": 207.84,
+      "end": 220.1
+    },
+    {
+      "speaker": "Georgie",
+      "en": "They argue we're too worried about fitness and wellness and that drinking some alcohol to have a good time is fine. Here's Millie talking more about this to BBC World Service podcast",
+      "zh": "他们认为我们太担心健身和健康，喝一些酒来玩得开心是可以的。这是 Millie 向 BBC 世界服务播客谈更多关于这一点。",
+      "start": 220.1,
+      "end": 231.0
+    },
+    {
+      "speaker": "Georgie",
+      "en": "What in the World.",
+      "zh": "《What in the World》。",
+      "start": 231.04,
+      "end": 232.0
+    },
+    {
+      "speaker": "Millie",
+      "en": "I think we had this, like, rise of self-optimisation content. I think unfortunately sobriety, kind of, got swept in with that and it got touted as this way to, you know, get up at 5 a.m.",
+      "zh": "我想我们有了这种 self-optimisation content 的兴起。我想不幸的是，sobriety 有点被卷入其中，它被 touted 为这种方式，你知道，早上 5 点起床。",
+      "start": 232.8,
+      "end": 241.86
+    },
+    {
+      "speaker": "Millie",
+      "en": "Do a HYROX and, you know, for many of us that's probably not our reality with not drinking. It's that we do it to feel a bit more sane, things like that. And so I think now we are entering this, like, almost pushback era of that content.",
+      "zh": "做一个 HYROX，你知道，对我们许多人来说，那可能不是我们不喝酒的现实。我们这样做是为了感觉更理智一点，诸如此类的事情。所以我想现在我们正在进入这种内容的几乎 pushback 时代。",
+      "start": 241.92,
+      "end": 253.66
+    },
+    {
+      "speaker": "Millie",
+      "en": "You're seeing celebrities like it's not just alcohol, you see more celebrity smoking and like posting that on their Instagram and not worrying if it's brand friendly.",
+      "zh": "你看到名人，就像，不只是酒精，你看到更多名人吸烟，并像在他们的 Instagram 上发布，不担心它是否对品牌友好。",
+      "start": 253.9,
+      "end": 260.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, so Millie thinks that being sober is associated with certain kinds of self-optimisation content, where people talk about fitness, diet and having big goals for themselves.",
+      "zh": "好，所以 Millie 认为 sober 与某些类型的 self-optimisation content 有关，人们在其中谈论健身、饮食和为自己设定大目标。",
+      "start": 261.06,
+      "end": 271.76
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yes, and Millie says being sober gets touted as a way to get up at 5am to exercise.",
+      "zh": "是的，Millie 说 sober 被 touted 为早上 5 点起床锻炼的方式。",
+      "start": 272.16,
+      "end": 278.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "In other words, people talk about it a lot and try to encourage people to do it.",
+      "zh": "换句话说，人们谈论它很多，并试图鼓励人们去做。",
+      "start": 278.68,
+      "end": 282.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "But Millie says that being sober isn't always about being super fit and healthy.",
+      "zh": "但 Millie 说 sober 并不总是关于超级健康。",
+      "start": 283.24,
+      "end": 287.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "For her, it's about being sane.",
+      "zh": "对她来说，这是关于保持理智。",
+      "start": 288.04,
+      "end": 290.06
+    },
+    {
+      "speaker": "Georgie",
+      "en": "But still, Millie thinks there's a pushback against self-optimisation content.",
+      "zh": "但 Millie 仍然认为对 self-optimisation content 有 pushback。",
+      "start": 290.44,
+      "end": 295.46
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Pushback means a criticism of the content, and people are pushing back by doing the opposite.",
+      "zh": "pushback 意味着对内容的批评，人们通过做相反的事情来 push back。",
+      "start": 295.72,
+      "end": 301.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "For example, lots of celebrities post about themselves drinking and smoking.",
+      "zh": "例如，许多名人发布关于自己喝酒和吸烟的帖子。",
+      "start": 301.16,
+      "end": 306.24
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well Georgie, I've decided to try to give up alcohol for a whole year, but I don't think everybody should do that if they don't want to.",
+      "zh": "嗯 Georgie，我决定尝试戒酒一整年，但我不认为每个人都应该这样做，如果他们不想的话。",
+      "start": 306.56,
+      "end": 313.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "It's really up to the individual.",
+      "zh": "这真的取决于个人。",
+      "start": 314.16,
+      "end": 315.82
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Yeah, I still enjoy having a few drinks with my friends.",
+      "zh": "是的，我仍然喜欢和朋友喝几杯。",
+      "start": 316.18,
+      "end": 319.18
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I think it's just all about balance really.",
+      "zh": "我想这只是关于平衡。",
+      "start": 319.28,
+      "end": 321.26
+    },
+    {
+      "speaker": "Georgie",
+      "en": "OK. Neil, it's time to reveal the answer to this week's question.",
+      "zh": "好，Neil，是时候揭晓本周问题的答案了。",
+      "start": 321.46,
+      "end": 325.3
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Then I asked what was the name given for when people give up alcohol in January?",
+      "zh": "然后我问人们在一月戒酒的名称是什么？",
+      "start": 325.3,
+      "end": 331.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, and the answer is dry January.",
+      "zh": "是的，答案是 dry January。",
+      "start": 331.44,
+      "end": 334.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That is correct, well done.",
+      "zh": "那是正确的，做得好。",
+      "start": 334.7,
+      "end": 336.08
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's recap the vocabulary we learned in this program, starting with sober, which describes someone who doesn't drink alcohol or take recreational drugs.",
+      "zh": "让我们回顾我们在本期节目中学到的词汇，先从 sober 开始，它描述一个不喝酒或服用娱乐性药物的人。",
+      "start": 336.3,
+      "end": 345.64
+    },
+    {
+      "speaker": "Neil",
+      "en": "Societal pressure is the feeling that you should do something because lots of other people expect you to.",
+      "zh": "societal pressure 是你应该做某事的感觉，因为很多其他人期望你这样做。",
+      "start": 346.32,
+      "end": 352.12
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Saying something is the norm is a way to say it's usual or common.",
+      "zh": "说某事是 the norm 是一种说法，意思是它通常或普遍。",
+      "start": 352.12,
+      "end": 356.94
+    },
+    {
+      "speaker": "Neil",
+      "en": "Self-optimisation content means videos and posts about being fit, healthy and achieving big goals.",
+      "zh": "self-optimisation content 意味着关于保持健康、健身和实现大目标的视频和帖子。",
+      "start": 357.64,
+      "end": 364.58
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If somebody touts an idea or lifestyle, they talk about it a lot and try to convince people to do it.",
+      "zh": "如果有人 touts 一个想法或生活方式，他们谈论它很多，并试图说服人们去做。",
+      "start": 364.94,
+      "end": 371.3
+    },
+    {
+      "speaker": "Neil",
+      "en": "And pushback is strong criticism of a trend and people doing the opposite.",
+      "zh": "pushback 是对一种趋势的强烈批评，人们做相反的事情。",
+      "start": 371.86,
+      "end": 376.8
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Once again, our six minutes are up, but don't forget to test what you've learned with the worksheet on our website, bbclearningenglish.com.",
+      "zh": "我们的六分钟又到了，但别忘了在我们的网站 bbclearningenglish.com 上用练习题测试你学到的内容。",
+      "start": 376.8,
+      "end": 385.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Thank you for joining us and goodbye.",
+      "zh": "感谢收听，再见。",
+      "start": 385.4,
+      "end": 386.98
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Got another 6 minutes?",
+      "zh": "还有六分钟吗？",
+      "start": 387.92,
+      "end": 389.14
+    },
+    {
+      "speaker": "Georgie",
+      "en": "We have lots more to help you with your English.",
+      "zh": "我们还有很多内容帮助你学习英语。",
+      "start": 389.58,
+      "end": 392.04
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Try Real Easy English to learn from natural English conversations.",
+      "zh": "试试《Real Easy English》，从自然的英语对话中学习。",
+      "start": 392.5,
+      "end": 396.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Or learn some English from the biggest news stories from around the world.",
+      "zh": "或者从世界各地最大的新闻故事中学习英语。",
+      "start": 397.2,
+      "end": 401.2
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Search BBC Learning English in your podcast app to find our other programs or find much more at bbclearningenglish.com.",
+      "zh": "在你的播客应用中搜索 BBC Learning English，找到我们的其他节目，或者在 bbclearningenglish.com 找到更多内容。",
+      "start": 401.2,
+      "end": 409.58
+    }
+  ],
+  "duration": 409.6,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/27/479ab4f0-9a9a-4e93-ba09-3e18cdc20824.mp3",
+  "transcriptSource": "whisper"
+}

@@ -1,0 +1,205 @@
+{
+  "id": "voa-l1-02",
+  "pid": "3113733",
+  "title": "Lesson 2: Hello, I'm Anna!",
+  "date": "2016-02-10",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/02/10/56246d7b-5fa4-42d2-90b0-d403e6b46227.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html",
+  "vocab": [
+    {
+      "definition": "a person you like and know well",
+      "term": "friend",
+      "zh": "朋友"
+    },
+    {
+      "definition": "a person you share an apartment with",
+      "term": "roommate",
+      "zh": "室友"
+    },
+    {
+      "definition": "a town with few people",
+      "term": "small town",
+      "zh": "小镇"
+    },
+    {
+      "definition": "kind and friendly",
+      "term": "nice",
+      "zh": "友好的；人好的"
+    },
+    {
+      "definition": "to not forget",
+      "term": "remember",
+      "zh": "记得"
+    },
+    {
+      "definition": "to talk to someone by phone",
+      "term": "call",
+      "zh": "打电话"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Jonathan",
+      "en": "Hey, Pete!",
+      "zh": "嘿，Pete！",
+      "start": 1.1,
+      "end": 2.16
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Who’s your friend?",
+      "zh": "你的朋友是谁？",
+      "start": 3,
+      "end": 3.64
+    },
+    {
+      "speaker": "Pete",
+      "en": "She is Anna.",
+      "zh": "她是 Anna。",
+      "start": 4.38,
+      "end": 4.86
+    },
+    {
+      "speaker": "Pete",
+      "en": "She is new to D.C.",
+      "zh": "她刚来到华盛顿特区。",
+      "start": 5.2,
+      "end": 6.22
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Where are you from?",
+      "zh": "你来自哪里？",
+      "start": 7.14,
+      "end": 7.94
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am from a small town.",
+      "zh": "我来自一个小镇。",
+      "start": 8.14,
+      "end": 10.12
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "Well, welcome to D.C.",
+      "zh": "好，欢迎来到华盛顿特区。",
+      "start": 11.2,
+      "end": 12.02
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thank you.",
+      "zh": "谢谢你。",
+      "start": 12.26,
+      "end": 13
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "I am Jonathan.",
+      "zh": "我是 Jonathan。",
+      "start": 13.5,
+      "end": 13.86
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "I am in apartment B4.",
+      "zh": "我住在 B4 公寓。",
+      "start": 16.96,
+      "end": 17.5
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am in apartment C2.",
+      "zh": "我住在 C2 公寓。",
+      "start": 17.92,
+      "end": 18.84
+    },
+    {
+      "speaker": "Anna",
+      "en": "Marsha is my roommate.",
+      "zh": "Marsha 是我的室友。",
+      "start": 19.18,
+      "end": 20.68
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "I know Marsha.",
+      "zh": "我认识 Marsha。",
+      "start": 21.76,
+      "end": 22.7
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "She is nice.",
+      "zh": "她人很好。",
+      "start": 23.36,
+      "end": 24.2
+    },
+    {
+      "speaker": "Pete",
+      "en": "And I am in Apartment D7.",
+      "zh": "我住在 D7 公寓。",
+      "start": 25.14,
+      "end": 27.82
+    },
+    {
+      "speaker": "Pete",
+      "en": "I have to go now.",
+      "zh": "我现在得走了。",
+      "start": 28.76,
+      "end": 29.98
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 29.98,
+      "end": 30.96
+    },
+    {
+      "speaker": "Pete",
+      "en": "Remember to call Marsha at work.",
+      "zh": "记得给在上班的 Marsha 打电话。",
+      "start": 31.96,
+      "end": 33.66
+    },
+    {
+      "speaker": "Pete",
+      "en": "Tell her you’re here.",
+      "zh": "告诉她你到了。",
+      "start": 33.94,
+      "end": 34.88
+    },
+    {
+      "speaker": "Anna",
+      "en": "Right, thanks, Pete.",
+      "zh": "对，谢谢你，Pete。",
+      "start": 36.04,
+      "end": 36.54
+    },
+    {
+      "speaker": "Anna",
+      "en": "Nice to meet you!",
+      "zh": "很高兴认识你！",
+      "start": 36.78,
+      "end": 37.98
+    },
+    {
+      "speaker": "Jonathan",
+      "en": "You too, Bye.",
+      "zh": "我也是，再见。",
+      "start": 38.06,
+      "end": 39.46
+    },
+    {
+      "speaker": "Anna",
+      "en": "Apartment C2, here I come!",
+      "zh": "C2 公寓，我来了！",
+      "start": 42.83,
+      "end": 44.71
+    }
+  ],
+  "duration": 48.01
+}

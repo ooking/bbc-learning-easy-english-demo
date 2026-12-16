@@ -1,0 +1,557 @@
+{
+  "id": "6me-260903",
+  "pid": "p0p7p9b8",
+  "title": "Climate change and extreme weather",
+  "date": "2026-09-03",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0p7p91r.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260903",
+  "vocab": [
+    {
+      "term": "likelihood",
+      "definition": "how probable something is to happen",
+      "zh": "可能性"
+    },
+    {
+      "term": "landslide",
+      "definition": "where earth, rocks, etc move quickly downhill",
+      "zh": "山体滑坡"
+    },
+    {
+      "term": "mudslide",
+      "definition": "a type of landslide where liquid mud moves quickly downhill",
+      "zh": "泥石流"
+    },
+    {
+      "term": "storm surge",
+      "definition": "a sudden rise in sea level that moves inland",
+      "zh": "风暴潮"
+    },
+    {
+      "term": "sweep in",
+      "definition": "move in quickly and powerfully",
+      "zh": "迅速涌入；席卷而来"
+    },
+    {
+      "term": "casualty",
+      "definition": "someone killed or injured in an accident, attack or incident",
+      "zh": "伤亡人员"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Phil",
+      "en": "6 Minute English from bbclearningenglish.com.",
+      "zh": "来自 bbclearningenglish.com 的《6 Minute English》。",
+      "start": 0.69,
+      "end": 5.67
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Phil.",
+      "zh": "你好，这是 BBC Learning English 的《6 Minute English》，我是 Phil。",
+      "start": 7.34,
+      "end": 12.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "It seems that we're hearing about more and more terrible weather events, but how exactly is climate change affecting extreme weather?",
+      "zh": "似乎我们听到越来越多可怕的天气事件，但气候变化到底如何影响极端天气？",
+      "start": 12.64,
+      "end": 20.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "I'm lucky today to be joined by BBC Weather forecaster, meteorologist and presenter Sarah Keith-Lucas. Hi, Sarah.",
+      "zh": "我今天很幸运，BBC 天气预报员、气象学家和主持人 Sarah Keith-Lucas 加入我们。你好，Sarah。",
+      "start": 20.46,
+      "end": 27.12
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Hi Phil.",
+      "zh": "你好，Phil。",
+      "start": 27.4,
+      "end": 28.0
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "It's great to be here.",
+      "zh": "很高兴来到这里。",
+      "start": 28.02,
+      "end": 29.04
+    },
+    {
+      "speaker": "Phil",
+      "en": "Sarah's here to help us understand what's happening with extreme weather.",
+      "zh": "Sarah 来帮助我们理解极端天气发生了什么。",
+      "start": 29.04,
+      "end": 33.02
+    },
+    {
+      "speaker": "Phil",
+      "en": "She'll also help explain some of the words and expressions used in a new series of BBC Learning English videos all about weather and climate and the language we use to talk about them.",
+      "zh": "她还将帮助解释 BBC Learning English 一系列关于天气和气候以及我们用来谈论它们的语言的新视频中使用的一些单词和表达。",
+      "start": 33.32,
+      "end": 43.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can find the link to them on our web page or in the show notes for this podcast.",
+      "zh": "你可以在我们的网页或这个播客的节目注释中找到它们的链接。",
+      "start": 43.34,
+      "end": 46.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "Sarah, let's start with a really important question.",
+      "zh": "Sarah，我们先来一个非常重要的问题。",
+      "start": 47.74,
+      "end": 50.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "What's the difference between climate and weather? That's a great question, Phil.",
+      "zh": "气候和天气有什么区别？这是一个很好的问题，Phil。",
+      "start": 50.74,
+      "end": 56.12
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "The weather is what you see and feel every day.",
+      "zh": "天气是你每天看到和感受到的。",
+      "start": 56.28,
+      "end": 59.24
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Climate is more long -term.",
+      "zh": "气候更长期。",
+      "start": 60.18,
+      "end": 61.78
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Today, I'll explain how a change in the climate over the long term can be seen in the weather that we experience.",
+      "zh": "今天，我将解释气候的长期变化如何可以在我们经历的天气中看到。",
+      "start": 61.96,
+      "end": 68.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "And as always, we'll also be learning some key vocabulary to talk about the topic.",
+      "zh": "和往常一样，我们还将学习一些谈论这个话题的关键词汇。",
+      "start": 69.16,
+      "end": 73.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "And Sarah, it's traditional for us to set a quiz question. Have you got one for us?",
+      "zh": "Sarah，传统上我们会设置一道测验题。你有为我们准备一道吗？",
+      "start": 74.02,
+      "end": 78.44
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Yes, I have.",
+      "zh": "是的，我有。",
+      "start": 78.58,
+      "end": 79.6
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "By how much has the Earth's temperature increased since 1970?",
+      "zh": "自 1970 年以来，地球温度上升了多少？",
+      "start": 79.76,
+      "end": 84.08
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Is it?",
+      "zh": "是？",
+      "start": 84.82,
+      "end": 85.54
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "A, around 0.5 degrees Celsius,",
+      "zh": "A，大约 0.5 摄氏度，",
+      "start": 85.62,
+      "end": 88.32
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "B, around 1 degree Celsius, or C,",
+      "zh": "B，大约 1 摄氏度，还是 C，",
+      "start": 88.7,
+      "end": 91.68
+    },
+    {
+      "speaker": "Phil",
+      "en": "Around 2 Celsius.",
+      "zh": "大约 2 摄氏度。",
+      "start": 91.88,
+      "end": 93.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "Around 2 Celsius?",
+      "zh": "大约 2 摄氏度？",
+      "start": 93.68,
+      "end": 95.38
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "I'll give you the answer at the end of the program.",
+      "zh": "我将在节目结尾给你答案。",
+      "start": 96.04,
+      "end": 98.06
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "So listen to the end to find out.",
+      "zh": "所以听完以便找出答案。",
+      "start": 98.44,
+      "end": 100.48
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now we're going to talk about tropical storms.",
+      "zh": "现在我们要谈论热带风暴。",
+      "start": 100.78,
+      "end": 103.64
+    },
+    {
+      "speaker": "Phil",
+      "en": "What do we mean by tropical storms, are they?",
+      "zh": "我们所说的热带风暴是什么意思，它们是？",
+      "start": 104.36,
+      "end": 107.32
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Well, those are hurricanes, cyclones and typhoons.",
+      "zh": "嗯，那些是飓风、气旋和台风。",
+      "start": 107.32,
+      "end": 110.86
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "They're large rotating storms formed over warm tropical waters.",
+      "zh": "它们是在温暖热带水域上形成的大型旋转风暴。",
+      "start": 111.22,
+      "end": 115.44
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "They're actually the same.",
+      "zh": "它们实际上是相同的。",
+      "start": 116.26,
+      "end": 117.64
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "We just use different names depending on where in the world they form.",
+      "zh": "我们只是根据它们在世界形成的地方使用不同的名称。",
+      "start": 117.96,
+      "end": 121.72
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Hurricanes in the Atlantic, cyclones in the Indian Ocean and typhoons in the West Pacific.",
+      "zh": "大西洋的飓风、印度洋的气旋和西太平洋的台风。",
+      "start": 122.64,
+      "end": 128.48
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "As the world warms, climate scientists think that these storms will get more destructive.",
+      "zh": "随着世界变暖，气候科学家认为这些风暴将变得更具破坏性。",
+      "start": 129.02,
+      "end": 134.18
+    },
+    {
+      "speaker": "Phil",
+      "en": "In one of our new Learning English for Weather videos, meteorologist Darren Bett tells us about another worrying change.",
+      "zh": "在我们新的《Learning English for Weather》视频之一中，气象学家 Darren Bett 告诉我们另一个令人担忧的变化。",
+      "start": 134.62,
+      "end": 142.98
+    },
+    {
+      "speaker": "Darren Bett",
+      "en": "Scientists also think storms are slowing down.",
+      "zh": "科学家还认为风暴正在减速。",
+      "start": 143.18,
+      "end": 146.92
+    },
+    {
+      "speaker": "Darren Bett",
+      "en": "They're not moving across as quickly.",
+      "zh": "它们移动得不那么快了。",
+      "start": 147.1,
+      "end": 148.86
+    },
+    {
+      "speaker": "Darren Bett",
+      "en": "And that means if a storm is in the same area for longer, the winds will be stronger longer and the rain will last for longer, producing more flooding, and more likelihood of flooding, and landslides and also mudslides.",
+      "zh": "这意味着如果风暴在同一地区停留更长时间，风将更强劲更久，雨将持续更久，产生更多洪水，以及更多洪水的 likelihood，以及 landslides 和 mudslides。",
+      "start": 149.14,
+      "end": 164.9
+    },
+    {
+      "speaker": "Phil",
+      "en": "Darren said that if a storm moves more slowly there will be more likelihood of flooding.",
+      "zh": "Darren 说，如果风暴移动得更慢，洪水的 likelihood 会更大。",
+      "start": 165.48,
+      "end": 170.96
+    },
+    {
+      "speaker": "Phil",
+      "en": "Likelihood is the noun that we use to say how probable or how likely something is to happen.",
+      "zh": "likelihood 是我们用来表示某事发生可能性或概率的名词。",
+      "start": 171.54,
+      "end": 177.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "Darren also told us about landslides and mudslides.",
+      "zh": "Darren 还告诉我们 landslides 和 mudslides。",
+      "start": 178.04,
+      "end": 181.62
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Yes, landslides are where a large amount of earth or rock moves down a slope quickly.",
+      "zh": "是的，landslides 是大量泥土或岩石快速沿斜坡向下移动的地方。",
+      "start": 181.96,
+      "end": 188.24
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Mudslides tend to be faster and more liquid.",
+      "zh": "mudslides 往往更快、更液态。",
+      "start": 188.88,
+      "end": 191.8
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Both of these things can happen after particularly heavy rain and can cause damage to buildings.",
+      "zh": "这两件事都可能在特别大的雨后发生，并可能对建筑物造成损坏。",
+      "start": 192.82,
+      "end": 198.46
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "People can also be killed or injured by them.",
+      "zh": "人们也可能被它们杀死或受伤。",
+      "start": 199.42,
+      "end": 202.34
+    },
+    {
+      "speaker": "Phil",
+      "en": "What else causes loss of life in a hurricane, typhoon or cyclone?",
+      "zh": "在飓风、台风或气旋中，还有什么导致生命损失？",
+      "start": 202.5,
+      "end": 206.32
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Well something else that is very dangerous is a storm surge.",
+      "zh": "嗯，另一件非常危险的事情是 storm surge。",
+      "start": 206.46,
+      "end": 209.96
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Let's hear again from my colleague, Darren Bett.",
+      "zh": "让我们再听听我的同事 Darren Bett。",
+      "start": 210.58,
+      "end": 212.86
+    },
+    {
+      "speaker": "Darren Bett",
+      "en": "Storm surge, that's that body of water that gets swept inland and produces widespread flooding.",
+      "zh": "storm surge，那是被 swept 到内陆并产生广泛洪水的水体。",
+      "start": 212.86,
+      "end": 219.9
+    },
+    {
+      "speaker": "Darren Bett",
+      "en": "Climate change is warming our seas and the sea levels are rising.",
+      "zh": "气候变化正在使我们的海洋变暖，海平面正在上升。",
+      "start": 220.5,
+      "end": 225.46
+    },
+    {
+      "speaker": "Darren Bett",
+      "en": "That potentially could mean that storm surge, which is one element of a storm that produces more casualties than any other, those storm surges could become even more dangerous.",
+      "zh": "这可能意味着 storm surge，它是风暴产生比任何其他因素更多 casualties 的一个元素，那些 storm surges 可能变得更加危险。",
+      "start": 225.86,
+      "end": 239.08
+    },
+    {
+      "speaker": "Phil",
+      "en": "So, we have the word casualty, and this is used to talk about people killed or injured by an accident, a military attack or in this case an extreme weather event.",
+      "zh": "所以，我们有 casualty 这个词，它用来谈论被事故、军事攻击或在这种情况下极端天气事件杀死或受伤的人。",
+      "start": 239.08,
+      "end": 249.48
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Darren talked about storm surges.",
+      "zh": "Darren 谈到了 storm surges。",
+      "start": 249.9,
+      "end": 252.18
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "A storm surge is where the sea level rises quickly, pushed by strong winds caused by a storm.",
+      "zh": "storm surge 是海平面迅速上升，被风暴引起的强风推动。",
+      "start": 252.88,
+      "end": 259.42
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "This water comes onto land with an enormous amount of force, and storm surges can be up to 10 metres high.",
+      "zh": "这些水以巨大的力量来到陆地上，storm surges 可以高达 10 米。",
+      "start": 260.05,
+      "end": 267.87
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Buildings get destroyed and people can drown.",
+      "zh": "建筑物被摧毁，人们可能溺水。",
+      "start": 268.59,
+      "end": 270.93
+    },
+    {
+      "speaker": "Phil",
+      "en": "We heard about the storm sweeping inland, something sweeping in is moving quickly and powerfully.",
+      "zh": "我们听到了风暴 sweeping 到内陆，某事 sweeping in 是快速而有力地移动。",
+      "start": 271.35,
+      "end": 277.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "You can hear more from Darren in the videos on our website.",
+      "zh": "你可以在我们网站的视频中听到 Darren 的更多内容。",
+      "start": 278.19,
+      "end": 281.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "Sarah, how about the answer to the quiz question you asked earlier?",
+      "zh": "Sarah，你早先问的测验题的答案怎么样？",
+      "start": 281.85,
+      "end": 284.87
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "OK Phil, so I asked by how much has the world's average temperature increased since 1970?",
+      "zh": "好 Phil，我问自 1970 年以来世界平均温度上升了多少？",
+      "start": 285.13,
+      "end": 291.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "And I thought it was around two Celsius.",
+      "zh": "我认为大约是两摄氏度。",
+      "start": 292.17,
+      "end": 295.13
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "It's actually around one degree Celsius.",
+      "zh": "实际上大约是一摄氏度。",
+      "start": 295.13,
+      "end": 298.61
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "One degree Celsius is just an average across all of Earth's land and ocean surface.",
+      "zh": "一摄氏度只是地球所有陆地和海洋表面的平均值。",
+      "start": 298.89,
+      "end": 303.69
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Some places are warming much quicker than this, such as the Arctic that's warming three times faster than the average rate.",
+      "zh": "一些地方变暖的速度比这快得多，例如北极，它变暖的速度是平均速度的三倍。",
+      "start": 303.95,
+      "end": 310.71
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Just a small increase in average temperature can lead to a much bigger increase in extreme events, such as heat waves, wildfires and floods.",
+      "zh": "平均温度的小幅上升可以导致极端事件的大幅增加，如热浪、野火和洪水。",
+      "start": 310.91,
+      "end": 319.33
+    },
+    {
+      "speaker": "Phil",
+      "en": "Wow, so that is an important difference.",
+      "zh": "哇，这是一个重要的区别。",
+      "start": 319.61,
+      "end": 322.13
+    },
+    {
+      "speaker": "Phil",
+      "en": "OK, let's recap the vocabulary we've learned.",
+      "zh": "好，让我们回顾我们学到的词汇。",
+      "start": 322.13,
+      "end": 325.25
+    },
+    {
+      "speaker": "Phil",
+      "en": "Starting with likelihood, which is a noun that we use to talk about how probable or how likely something is to happen.",
+      "zh": "先从 likelihood 开始，它是我们用来谈论某事发生可能性或概率的名词。",
+      "start": 325.73,
+      "end": 332.75
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "Landslides and mudslides which can occur after heavy rainfall make earth or mud move downhill very fast.",
+      "zh": "landslides 和 mudslides 可能在大雨后发生，使泥土或泥浆非常快地向山下移动。",
+      "start": 333.41,
+      "end": 341.27
+    },
+    {
+      "speaker": "Phil",
+      "en": "A storm surge is a sudden rise in the sea level that can move inland causing destruction.",
+      "zh": "storm surge 是海平面的突然上升，可以移动到内陆造成破坏。",
+      "start": 341.87,
+      "end": 347.11
+    },
+    {
+      "speaker": "Sarah Keith-Lucas",
+      "en": "If something sweeps in, it moves in very fast and very powerfully.",
+      "zh": "如果某事 sweeps in，它非常快速而有力地移动进来。",
+      "start": 347.11,
+      "end": 352.73
+    },
+    {
+      "speaker": "Phil",
+      "en": "And finally, a casualty is someone who is injured or killed by an accident attack, or something like an extreme weather event.",
+      "zh": "最后，casualty 是被事故、攻击或极端天气事件之类的事情受伤或杀死的人。",
+      "start": 353.31,
+      "end": 360.53
+    },
+    {
+      "speaker": "Phil",
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟又到了。",
+      "start": 360.99,
+      "end": 362.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "Goodbye. Thanks for joining us today, Sarah. Bye.",
+      "zh": "再见。感谢你今天加入我们，Sarah。再见。",
+      "start": 363.03,
+      "end": 365.89
+    }
+  ],
+  "duration": 374.2,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/27/4228b533-8bd2-48de-b4c7-7df84a33011b.mp3",
+  "transcriptSource": "whisper"
+}

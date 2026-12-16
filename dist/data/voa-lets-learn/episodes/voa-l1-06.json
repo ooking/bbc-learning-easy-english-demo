@@ -1,0 +1,397 @@
+{
+  "id": "voa-l1-06",
+  "pid": "3225958",
+  "title": "Lesson 6: Where Is the Gym?",
+  "date": "2016-03-10",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/03/10/66b63229-1dc5-40ab-886d-1f4b891adf6b.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-6-where-is-the-gym/3225958.html",
+  "vocab": [
+    {
+      "definition": "to exercise",
+      "term": "work out",
+      "zh": "健身；锻炼"
+    },
+    {
+      "definition": "a place where people exercise",
+      "term": "gym",
+      "zh": "健身房"
+    },
+    {
+      "definition": "on the other side of something",
+      "term": "across from",
+      "zh": "在……对面"
+    },
+    {
+      "definition": "beside something",
+      "term": "next to",
+      "zh": "在……旁边"
+    },
+    {
+      "definition": "a room where people relax",
+      "term": "lounge",
+      "zh": "休息室"
+    },
+    {
+      "definition": "a room where letters are kept",
+      "term": "mailroom",
+      "zh": "邮件室"
+    },
+    {
+      "definition": "at the back of something",
+      "term": "behind",
+      "zh": "在……后面"
+    },
+    {
+      "definition": "the top of a building",
+      "term": "rooftop",
+      "zh": "屋顶"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anna",
+      "en": "Hi there!",
+      "zh": "你好呀！",
+      "start": 1.74,
+      "end": 2.82
+    },
+    {
+      "speaker": "Anna",
+      "en": "I’m Anna and I live in Washington, D.C.",
+      "zh": "我是 Anna，我住在华盛顿特区。",
+      "start": 3.44,
+      "end": 6.18
+    },
+    {
+      "speaker": "Anna",
+      "en": "Every day I learn more about this great city.",
+      "zh": "我每天都对这座伟大的城市多了解一点。",
+      "start": 6.86,
+      "end": 10.12
+    },
+    {
+      "speaker": "Anna",
+      "en": "People in Washington like to work out!",
+      "zh": "华盛顿的人喜欢健身！",
+      "start": 11.08,
+      "end": 14.08
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh, hi, Pete.",
+      "zh": "哦，嗨，Pete。",
+      "start": 14.6,
+      "end": 15.54
+    },
+    {
+      "speaker": "Anna",
+      "en": "How’s it going?",
+      "zh": "最近怎么样？",
+      "start": 16.12,
+      "end": 16.78
+    },
+    {
+      "speaker": "Pete",
+      "en": "Hi, Anna.",
+      "zh": "嗨，Anna。",
+      "start": 17.76,
+      "end": 18.54
+    },
+    {
+      "speaker": "Pete",
+      "en": "It’s going great.",
+      "zh": "一切都很好。",
+      "start": 19.9,
+      "end": 20.92
+    },
+    {
+      "speaker": "Pete",
+      "en": "How’s it going with you?",
+      "zh": "你怎么样？",
+      "start": 21.62,
+      "end": 23.02
+    },
+    {
+      "speaker": "Anna",
+      "en": "Things are awesome!",
+      "zh": "一切都太棒了！",
+      "start": 23.46,
+      "end": 24.96
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete, I want to work out.",
+      "zh": "Pete，我想健身。",
+      "start": 25.64,
+      "end": 27.98
+    },
+    {
+      "speaker": "Anna",
+      "en": "Where is the gym?",
+      "zh": "健身房在哪里？",
+      "start": 28.44,
+      "end": 29.44
+    },
+    {
+      "speaker": "Pete",
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。",
+      "start": 30.26,
+      "end": 33.28
+    },
+    {
+      "speaker": "Pete",
+      "en": "It’s next to the mailroom.",
+      "zh": "它在邮件室旁边。",
+      "start": 34.28,
+      "end": 35.34
+    },
+    {
+      "speaker": "Pete",
+      "en": "Go that way.",
+      "zh": "往那边走。",
+      "start": 36.94,
+      "end": 37.66
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thanks, Pete!",
+      "zh": "谢谢，Pete！",
+      "start": 38.6,
+      "end": 39.42
+    },
+    {
+      "speaker": "Pete",
+      "en": "No, Anna!",
+      "zh": "不，Anna！",
+      "start": 40.26,
+      "end": 41.04
+    },
+    {
+      "speaker": "Pete",
+      "en": "Not that way!",
+      "zh": "不是那边！",
+      "start": 41.74,
+      "end": 42.94
+    },
+    {
+      "speaker": "Pete",
+      "en": "Go that way!",
+      "zh": "往那边走！",
+      "start": 43.7,
+      "end": 44.74
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh, Pete.",
+      "zh": "哦，Pete。",
+      "start": 45.52,
+      "end": 46.56
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is not the gym.",
+      "zh": "这不是健身房。",
+      "start": 47.16,
+      "end": 49.14
+    },
+    {
+      "speaker": "Pete",
+      "en": "That’s right, Anna.",
+      "zh": "没错，Anna。",
+      "start": 50.62,
+      "end": 51.16
+    },
+    {
+      "speaker": "Pete",
+      "en": "This is the mailroom.",
+      "zh": "这是邮件室。",
+      "start": 51.96,
+      "end": 52.78
+    },
+    {
+      "speaker": "Anna",
+      "en": "The gym is across from … what?",
+      "zh": "健身房在……什么的对面？",
+      "start": 54.4,
+      "end": 57.38
+    },
+    {
+      "speaker": "Pete",
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。",
+      "start": 57.91,
+      "end": 61.8
+    },
+    {
+      "speaker": "Anna",
+      "en": "Across from the lounge.",
+      "zh": "休息室对面。",
+      "start": 61.8,
+      "end": 63.5
+    },
+    {
+      "speaker": "Anna",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 63.5,
+      "end": 64.76
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thanks!",
+      "zh": "谢谢！",
+      "start": 64.76,
+      "end": 65.36
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete!",
+      "zh": "Pete！",
+      "start": 66.9,
+      "end": 67.34
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is not the gym!",
+      "zh": "这不是健身房！",
+      "start": 67.74,
+      "end": 69.66
+    },
+    {
+      "speaker": "Pete",
+      "en": "The gym is across from the lounge.",
+      "zh": "健身房在休息室对面。",
+      "start": 70.9,
+      "end": 73.3
+    },
+    {
+      "speaker": "Pete",
+      "en": "It is behind the lobby.",
+      "zh": "它在大堂后面。",
+      "start": 74.12,
+      "end": 75.82
+    },
+    {
+      "speaker": "Anna",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 76.28,
+      "end": 76.68
+    },
+    {
+      "speaker": "Anna",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 76.84,
+      "end": 77.6
+    },
+    {
+      "speaker": "Anna",
+      "en": "See you.",
+      "zh": "回头见。",
+      "start": 77.62,
+      "end": 78.78
+    },
+    {
+      "speaker": "Pete",
+      "en": "See you, Anna!",
+      "zh": "回头见，Anna！",
+      "start": 78.84,
+      "end": 80.08
+    },
+    {
+      "speaker": "Anna",
+      "en": "See you.",
+      "zh": "回头见。",
+      "start": 80.68,
+      "end": 81.49
+    },
+    {
+      "speaker": "Pete",
+      "en": "See you, Anna.",
+      "zh": "回头见，Anna。",
+      "start": 82.38,
+      "end": 83.2
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is not the gym.",
+      "zh": "这不是健身房。",
+      "start": 84.66,
+      "end": 86.4
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is a parking garage.",
+      "zh": "这是停车场。",
+      "start": 87,
+      "end": 89.48
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hello?",
+      "zh": "有人吗？",
+      "start": 90.62,
+      "end": 91.16
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete?",
+      "zh": "Pete？",
+      "start": 91.92,
+      "end": 92.32
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is not a gym.",
+      "zh": "这不是健身房。",
+      "start": 94.56,
+      "end": 96.3
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is a rooftop.",
+      "zh": "这是屋顶。",
+      "start": 97.12,
+      "end": 98.58
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete!",
+      "zh": "Pete！",
+      "start": 100.02,
+      "end": 100.44
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete?",
+      "zh": "Pete？",
+      "start": 100.44,
+      "end": 102.5
+    },
+    {
+      "speaker": "Pete",
+      "en": "I want to work out too!",
+      "zh": "我也想健身！",
+      "start": 102.5,
+      "end": 104.6
+    },
+    {
+      "speaker": "Pete",
+      "en": "Join me!",
+      "zh": "一起来吧！",
+      "start": 105.12,
+      "end": 106.02
+    },
+    {
+      "speaker": "Anna",
+      "en": "I’m good.",
+      "zh": "不用了，我挺好的。",
+      "start": 106.72,
+      "end": 107.08
+    }
+  ],
+  "duration": 108.02
+}

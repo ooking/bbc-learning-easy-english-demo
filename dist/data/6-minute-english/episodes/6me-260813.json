@@ -1,0 +1,606 @@
+{
+  "id": "6me-260813",
+  "pid": "p0p478fw",
+  "title": "Who does the housework?",
+  "date": "2026-08-13",
+  "status": "ready",
+  "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0p4779b.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260813",
+  "vocab": [
+    {
+      "term": "chores",
+      "definition": "tasks around the home, such as cleaning, washing and ironing, that have to be done regularly",
+      "zh": "家务活"
+    },
+    {
+      "term": "fair share",
+      "definition": "reasonable amount",
+      "zh": "应分担的一份"
+    },
+    {
+      "term": "women's work",
+      "definition": "negative term for the boring and repetitive tasks which are traditionally or stereotypically done by women",
+      "zh": "“女人的活”（贬义）"
+    },
+    {
+      "term": "division of labour",
+      "definition": "way of organising work where different tasks are done by different groups of people",
+      "zh": "分工"
+    },
+    {
+      "term": "take a breather",
+      "definition": "(idiom) stop what you are doing for a short time to rest",
+      "zh": "歇口气；稍作休息"
+    },
+    {
+      "term": "pull your weight",
+      "definition": "work as hard as everyone else doing the same job",
+      "zh": "尽自己的一份力"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "Got another 6 minutes?",
+      "zh": "还有六分钟吗？",
+      "start": 0.0,
+      "end": 1.52
+    },
+    {
+      "speaker": "Neil",
+      "en": "We have lots more to help you with your English.",
+      "zh": "我们还有很多内容帮助你学习英语。",
+      "start": 1.94,
+      "end": 4.46
+    },
+    {
+      "speaker": "Neil",
+      "en": "Try Real Easy English to learn from natural English conversations.",
+      "zh": "试试《Real Easy English》，从自然的英语对话中学习。",
+      "start": 4.9,
+      "end": 9.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Or learn some English from the biggest news stories from around the world.",
+      "zh": "或者从世界各地最大的新闻故事中学习英语。",
+      "start": 9.62,
+      "end": 13.58
+    },
+    {
+      "speaker": "Neil",
+      "en": "Search BBC Learning English in your podcast app to find our other programs or find much more at bbclearningenglish.com.",
+      "zh": "在你的播客应用中搜索 BBC Learning English，找到我们的其他节目，或者在 bbclearningenglish.com 找到更多内容。",
+      "start": 13.96,
+      "end": 22.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "6 Minute English from bbclearningenglish.com.",
+      "zh": "来自 bbclearningenglish.com 的《6 Minute English》。",
+      "start": 22.72,
+      "end": 27.6
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hello, this is 6 Minute English from BBC Learning English. I'm Neil.",
+      "zh": "你好，这是 BBC Learning English 的《6 Minute English》，我是 Neil。",
+      "start": 29.33,
+      "end": 33.79
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And I'm Pippa.",
+      "zh": "我是 Pippa。",
+      "start": 34.13,
+      "end": 34.99
+    },
+    {
+      "speaker": "Pippa",
+      "en": "When it comes to household chores, jobs like cleaning, washing clothes or looking after the kids, it's often women who do most of the work.",
+      "zh": "当谈到 household chores，像清洁、洗衣服或照顾孩子这样的工作，通常是女性做大部分工作。",
+      "start": 35.41,
+      "end": 43.21
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Here, two female listeners of BBC World Service programme People Fixing the World share their experiences.",
+      "zh": "在这里，BBC 世界服务节目《People Fixing the World》的两位女性听众分享她们的经历。",
+      "start": 43.73,
+      "end": 49.67
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Do they sound familiar to you?",
+      "zh": "她们听起来对你熟悉吗？",
+      "start": 50.21,
+      "end": 51.89
+    },
+    {
+      "speaker": "Listener 1",
+      "en": "I do everything.",
+      "zh": "我做一切。",
+      "start": 52.21,
+      "end": 52.93
+    },
+    {
+      "speaker": "Listener 1",
+      "en": "I do all the house chores.",
+      "zh": "我做所有家务 chores。",
+      "start": 53.23,
+      "end": 54.31
+    },
+    {
+      "speaker": "Listener 1",
+      "en": "I do the food shopping.",
+      "zh": "我买食物。",
+      "start": 55.03,
+      "end": 56.17
+    },
+    {
+      "speaker": "Listener 1",
+      "en": "I do all cooking.",
+      "zh": "我做所有烹饪。",
+      "start": 56.51,
+      "end": 57.55
+    },
+    {
+      "speaker": "Listener 1",
+      "en": "I clean bathroom.",
+      "zh": "我清洁浴室。",
+      "start": 58.13,
+      "end": 59.57
+    },
+    {
+      "speaker": "Listener 2",
+      "en": "Are the chores done equally between me and my husband?",
+      "zh": "我和丈夫之间的 chores 是平等分配的吗？",
+      "start": 60.33,
+      "end": 63.19
+    },
+    {
+      "speaker": "Listener 2",
+      "en": "No, they're not done equally.",
+      "zh": "不，它们不是平等分配的。",
+      "start": 64.03,
+      "end": 65.63
+    },
+    {
+      "speaker": "Listener 2",
+      "en": "I do most of the chores.",
+      "zh": "我做大部分 chores。",
+      "start": 66.31,
+      "end": 67.79
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So you're a family man Neil, do you do your fair share of household chores?",
+      "zh": "所以你是一个有家庭的人，Neil，你做你 fair share 的 household chores 吗？",
+      "start": 68.75,
+      "end": 73.25
+    },
+    {
+      "speaker": "Neil",
+      "en": "I think so.",
+      "zh": "我想是的。",
+      "start": 74.17,
+      "end": 74.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "My wife works part -time and I work full -time.",
+      "zh": "我妻子兼职工作，我全职工作。",
+      "start": 75.31,
+      "end": 78.53
+    },
+    {
+      "speaker": "Neil",
+      "en": "So when I'm not working, I do things and when she's not working, she does things.",
+      "zh": "所以当我不工作时，我做事情，当她不工作时，她做事情。",
+      "start": 79.43,
+      "end": 84.17
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Yeah, it's similar in my house.",
+      "zh": "是的，我家也类似。",
+      "start": 84.55,
+      "end": 86.97
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So me and my husband try to split things, but it's difficult, isn't it?",
+      "zh": "所以我和丈夫试图分担事情，但这很难，不是吗？",
+      "start": 87.33,
+      "end": 91.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "It is.",
+      "zh": "是的。",
+      "start": 91.31,
+      "end": 91.99
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Of course, no one enjoys cleaning the toilet or taking out the bins, but there is a serious side to the issue.",
+      "zh": "当然，没有人喜欢清洁厕所或倒垃圾，但这个问题有严肃的一面。",
+      "start": 92.23,
+      "end": 98.79
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Figures from UN Women, an organisation promoting gender equality, suggest that every day women around the world spend three hours more than men on unpaid care and domestic work.",
+      "zh": "联合国妇女署，一个促进性别平等的组织的数据表明，每天世界各地的女性在无偿护理和家务工作上比男性多花三小时。",
+      "start": 99.39,
+      "end": 109.89
+    },
+    {
+      "speaker": "Pippa",
+      "en": "So in this episode we'll be hearing about two projects helping husbands and wives share the housework more fairly.",
+      "zh": "所以在本期节目中，我们将听到两个帮助丈夫和妻子更公平地分担家务的项目。",
+      "start": 110.13,
+      "end": 116.99
+    },
+    {
+      "speaker": "Neil",
+      "en": "And as usual, you'll find a quiz and a worksheet to go with this episode on our website, bbclearningenglish.com.",
+      "zh": "和往常一样，你将在我们的网站 bbclearningenglish.com 上找到与本期节目配套的测验和练习题。",
+      "start": 116.99,
+      "end": 124.27
+    },
+    {
+      "speaker": "Neil",
+      "en": "But now I have a question for you, Pippa.",
+      "zh": "但现在我有个问题问你，Pippa。",
+      "start": 124.8,
+      "end": 127.18
+    },
+    {
+      "speaker": "Neil",
+      "en": "According to a survey conducted by Good Housekeeping Magazine earlier this year, what is the most hated household chore in Britain?",
+      "zh": "根据《Good Housekeeping》杂志今年早些时候进行的一项调查，英国最讨厌的 household chore 是什么？",
+      "start": 127.36,
+      "end": 136.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Is it A, Deep Cleaning the Oven?",
+      "zh": "是 A，深度清洁烤箱？",
+      "start": 136.54,
+      "end": 139.34
+    },
+    {
+      "speaker": "Neil",
+      "en": "B, Scrubbing the Toilet?",
+      "zh": "B，刷洗厕所？",
+      "start": 139.54,
+      "end": 141.48
+    },
+    {
+      "speaker": "Neil",
+      "en": "Or C, Cleaning the Windows?",
+      "zh": "还是 C，擦窗户？",
+      "start": 141.84,
+      "end": 143.56
+    },
+    {
+      "speaker": "Pippa",
+      "en": "I'm going to say deep cleaning the oven because I really hate that job.",
+      "zh": "我说深度清洁烤箱，因为我真的讨厌那项工作。",
+      "start": 144.8,
+      "end": 149.54
+    },
+    {
+      "speaker": "Pippa",
+      "en": "I hardly ever do it.",
+      "zh": "我几乎从不做它。",
+      "start": 149.76,
+      "end": 150.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "I don't like any of those, but we'll find out the answer at the end of the program.",
+      "zh": "我不喜欢其中任何一个，但我们将在节目结尾揭晓答案。",
+      "start": 151.52,
+      "end": 156.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now the first project we're going to look at is on the remote Indonesian island of Rote.",
+      "zh": "现在我们要看的第一个项目在偏远的印度尼西亚罗特岛。",
+      "start": 156.96,
+      "end": 162.32
+    },
+    {
+      "speaker": "Neil",
+      "en": "Here, men traditionally work as rice farmers or fishermen while women look after the home, the children and older people.",
+      "zh": "在这里，男性传统上作为稻农或渔民工作，而女性照顾家庭、孩子和老年人。",
+      "start": 162.74,
+      "end": 170.02
+    },
+    {
+      "speaker": "Neil",
+      "en": "But with few washing machines and no running water, these domestic chores take a long time.",
+      "zh": "但由于洗衣机很少且没有自来水，这些家务 chores 需要很长时间。",
+      "start": 170.02,
+      "end": 176.0
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The NGO ARUNGI runs a project trying to change attitudes about the role of the island's women.",
+      "zh": "非政府组织 ARUNGI 运营一个项目，试图改变对岛上女性角色的态度。",
+      "start": 176.14,
+      "end": 182.08
+    },
+    {
+      "speaker": "Pippa",
+      "en": "They work alongside community leaders like Mama Shilpa, who spoke with BBC World Service reporter Ade Mardiyati.",
+      "zh": "他们与像 Mama Shilpa 这样的社区领袖一起工作，她与 BBC 世界服务记者 Ade Mardiyati 交谈。",
+      "start": 182.36,
+      "end": 189.24
+    },
+    {
+      "speaker": "Mama Shilpa",
+      "en": "It is expected that the task done in the house, like holding the child, feeding the child, washing dishes, cooking will all be done by the mother.",
+      "zh": "人们期望在家里完成的任务，如抱孩子、喂孩子、洗碗、做饭，都将由母亲完成。",
+      "start": 189.54,
+      "end": 200.74
+    },
+    {
+      "speaker": "Ade Mardiyati",
+      "en": "Shilpa tells me these are all considered women's work.",
+      "zh": "Shilpa 告诉我这些都被认为是 women's work。",
+      "start": 201.3,
+      "end": 204.56
+    },
+    {
+      "speaker": "Ade Mardiyati",
+      "en": "And you might be thinking, well, the man is busy in the fields.",
+      "zh": "你可能在想，嗯，男人在田里忙。",
+      "start": 204.9,
+      "end": 208.72
+    },
+    {
+      "speaker": "Ade Mardiyati",
+      "en": "So it's just a fair division of labour.",
+      "zh": "所以这只是公平的 division of labour。",
+      "start": 209.54,
+      "end": 211.46
+    },
+    {
+      "speaker": "Ade Mardiyati",
+      "en": "But Shilpa tells me women also help out in the fields.",
+      "zh": "但 Shilpa 告诉我女性也在田里帮忙。",
+      "start": 211.86,
+      "end": 215.56
+    },
+    {
+      "speaker": "Neil",
+      "en": "On Rote, cleaning, cooking and sweeping are considered women's work, a negative term for boring and repetitive tasks which are traditionally done by women.",
+      "zh": "在罗特岛，清洁、烹饪和扫地被认为是 women's work，一个对传统上由女性完成的无聊重复任务的负面术语。",
+      "start": 216.02,
+      "end": 225.72
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Many cultures have a division of labour, a way of organising work where different tasks are done by different groups of people.",
+      "zh": "许多文化都有 division of labour，一种组织工作的方式，其中不同的任务由不同的人群完成。",
+      "start": 225.72,
+      "end": 233.08
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But on Rote, this means women work even harder, helping out with the farming and fishing too.",
+      "zh": "但在罗特岛，这意味着女性工作更努力，也帮忙农耕和捕鱼。",
+      "start": 233.48,
+      "end": 239.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "You might think this only happens in traditional societies, but research suggests that women in wealthy countries also spend much more time on unpaid care work than men.",
+      "zh": "你可能认为这只发生在传统社会，但研究表明，富裕国家的女性在无偿护理工作上也比男性花更多时间。",
+      "start": 239.48,
+      "end": 250.06
+    },
+    {
+      "speaker": "Neil",
+      "en": "One such country is Croatia, where the NGO Status M run their Superdads project.",
+      "zh": "一个这样的国家是克罗地亚，非政府组织 Status M 在那里运营他们的 Superdads 项目。",
+      "start": 250.06,
+      "end": 256.66
+    },
+    {
+      "speaker": "Neil",
+      "en": "Project Worker, Anamarija Sočo, leads workshops encouraging dads and sons to take some of the pressure off mums.",
+      "zh": "项目工作者 Anamarija Sočo 领导研讨会，鼓励爸爸和儿子为妈妈分担一些压力。",
+      "start": 257.14,
+      "end": 264.2
+    },
+    {
+      "speaker": "Neil",
+      "en": "Here she explains the benefits to the BBC World Service.",
+      "zh": "在这里，她向 BBC 世界服务解释好处。",
+      "start": 264.82,
+      "end": 268.58
+    },
+    {
+      "speaker": "Anamarija Sočo",
+      "en": "Mothers have, you know, of course more space for their careers, for hobbies, or just simply to rest, I mean, just to take a breather.",
+      "zh": "母亲有，你知道，当然有更多空间用于她们的职业、爱好，或只是简单地休息，我的意思是，只是 take a breather。",
+      "start": 268.9,
+      "end": 278.02
+    },
+    {
+      "speaker": "Anamarija Sočo",
+      "en": "Women tend to specially appreciate men who do these kinds of chores.",
+      "zh": "女性往往特别欣赏做这类 chores 的男性。",
+      "start": 278.02,
+      "end": 284.46
+    },
+    {
+      "speaker": "Anamarija Sočo",
+      "en": "And when they start pulling their weight, then they jokingly say that, yeah, women tend to nag less.",
+      "zh": "当他们开始 pulling their weight 时，他们开玩笑说，是的，女性往往 nag 更少。",
+      "start": 285.56,
+      "end": 291.88
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Sometimes, mums need to take a breather, an informal way of saying stop and rest a while.",
+      "zh": "有时，妈妈需要 take a breather，一种非正式说法，意思是停下来休息一会儿。",
+      "start": 292.82,
+      "end": 298.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "Anamarija also thinks women appreciate it when their husbands pull their weight.",
+      "zh": "Anamarija 还认为，当丈夫 pull their weight 时，女性会欣赏。",
+      "start": 298.42,
+      "end": 302.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "If you pull your weight, you work as hard as everyone else.",
+      "zh": "如果你 pull your weight，你和所有人一样努力工作。",
+      "start": 303.2,
+      "end": 306.34
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Both these NGO projects agree about one thing.",
+      "zh": "这两个非政府组织项目都同意一件事。",
+      "start": 306.34,
+      "end": 310.14
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Men doing more to help around the house results in happier homes, even if that means cleaning the toilet now and then.",
+      "zh": "男性在家多帮忙会带来更幸福的家庭，即使这意味着偶尔清洁厕所。",
+      "start": 310.66,
+      "end": 316.68
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And speaking of cleaning the toilet, what was the answer to your quiz question, Neil?",
+      "zh": "说到清洁厕所，你的测验题的答案是什么，Neil？",
+      "start": 317.14,
+      "end": 321.12
+    },
+    {
+      "speaker": "Neil",
+      "en": "I asked you, what chore is the most hated in Britain?",
+      "zh": "我问你，在英国最讨厌的 chore 是什么？",
+      "start": 321.68,
+      "end": 325.54
+    },
+    {
+      "speaker": "Pippa",
+      "en": "I thought it was cleaning the oven.",
+      "zh": "我以为是清洁烤箱。",
+      "start": 325.76,
+      "end": 327.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, I'm afraid that's not the right answer.",
+      "zh": "嗯，我恐怕那不是正确答案。",
+      "start": 328.16,
+      "end": 330.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "People hate cleaning the windows even more than scrubbing the oven.",
+      "zh": "人们讨厌擦窗户甚至超过刷烤箱。",
+      "start": 330.86,
+      "end": 334.7
+    },
+    {
+      "speaker": "Neil",
+      "en": "Apparently 23 % of the people who did the survey said cleaning the windows.",
+      "zh": "显然，23% 参加调查的人说擦窗户。",
+      "start": 334.7,
+      "end": 339.88
+    },
+    {
+      "speaker": "Neil",
+      "en": "OK, let's recap the vocabulary we've learnt starting with chores.",
+      "zh": "好，让我们回顾我们学到的词汇，先从 chores 开始。",
+      "start": 340.9,
+      "end": 344.54
+    },
+    {
+      "speaker": "Neil",
+      "en": "Household tasks like cleaning, washing and ironing that have to be done regularly.",
+      "zh": "像清洁、洗涤和熨烫这样必须定期做的家务任务。",
+      "start": 345.2,
+      "end": 349.24
+    },
+    {
+      "speaker": "Pippa",
+      "en": "If you do your fair share of work, you do a reasonable amount.",
+      "zh": "如果你做你 fair share 的工作，你做合理的量。",
+      "start": 349.98,
+      "end": 353.78
+    },
+    {
+      "speaker": "Neil",
+      "en": "Women's work is a negative term for the boring and repetitive tasks which are stereotypically done by women.",
+      "zh": "women's work 是对刻板印象中由女性完成的无聊重复任务的负面术语。",
+      "start": 354.2,
+      "end": 360.76
+    },
+    {
+      "speaker": "Pippa",
+      "en": "The division of labour is a way of organising work where different tasks are done by different groups of people.",
+      "zh": "division of labour 是一种组织工作的方式，其中不同的任务由不同的人群完成。",
+      "start": 360.76,
+      "end": 367.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "The idiom take a breather means to stop what you're doing for a short time and rest.",
+      "zh": "习语 take a breather 意思是停止你正在做的事情一小段时间并休息。",
+      "start": 367.5,
+      "end": 372.0
+    },
+    {
+      "speaker": "Pippa",
+      "en": "And finally, if you pull your weight, you work as hard as everyone else doing the same job.",
+      "zh": "最后，如果你 pull your weight，你和做同样工作的所有人一样努力工作。",
+      "start": 372.5,
+      "end": 377.78
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Once again, our six minutes are up.",
+      "zh": "我们的六分钟又到了。",
+      "start": 378.14,
+      "end": 379.88
+    },
+    {
+      "speaker": "Pippa",
+      "en": "But remember, you can find a free transcript including all the vocabulary on our website at bbclearningenglish.com.",
+      "zh": "但记住，你可以在我们的网站 bbclearningenglish.com 上找到包含所有词汇的免费文字稿。",
+      "start": 379.88,
+      "end": 385.92
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Goodbye for now.",
+      "zh": "暂时再见。",
+      "start": 385.92,
+      "end": 387.4
+    },
+    {
+      "speaker": "Neil",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 387.56,
+      "end": 393.56
+    }
+  ],
+  "duration": 395.8,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/08/14/18ebb1fa-f231-4b3f-8326-bdc7b88832ac.mp3",
+  "transcriptSource": "whisper"
+}

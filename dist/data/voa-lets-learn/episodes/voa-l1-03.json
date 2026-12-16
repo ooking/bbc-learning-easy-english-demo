@@ -1,0 +1,387 @@
+{
+  "id": "voa-l1-03",
+  "pid": "3126527",
+  "title": "Lesson 3: I'm Here!",
+  "date": "2016-02-18",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/02/18/a82baaf4-0a91-4d43-8ab6-78f72cef8fce.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html",
+  "vocab": [
+    {
+      "definition": "to make the evening meal",
+      "term": "cook dinner",
+      "zh": "做晚饭"
+    },
+    {
+      "definition": "a large store that sells food",
+      "term": "supermarket",
+      "zh": "超市"
+    },
+    {
+      "definition": "close to a place",
+      "term": "near",
+      "zh": "在……附近"
+    },
+    {
+      "definition": "a phone number that is not the one you wanted",
+      "term": "wrong number",
+      "zh": "打错的电话号码"
+    },
+    {
+      "definition": "to discover where something is",
+      "term": "find",
+      "zh": "找到"
+    },
+    {
+      "definition": "a person who cooks well",
+      "term": "good cook",
+      "zh": "做饭好吃的人"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anna",
+      "en": "I am in my new apartment!",
+      "zh": "我在我的新公寓里！",
+      "start": 0.3,
+      "end": 10.53
+    },
+    {
+      "speaker": "Anna",
+      "en": "Great!",
+      "zh": "太棒了！",
+      "start": 11.11,
+      "end": 11.63
+    },
+    {
+      "speaker": "Anna",
+      "en": "I live with Marsha.",
+      "zh": "我和 Marsha 住在一起。",
+      "start": 12.49,
+      "end": 13.61
+    },
+    {
+      "speaker": "Anna",
+      "en": "We’re roommates.",
+      "zh": "我们是室友。",
+      "start": 14.41,
+      "end": 15.39
+    },
+    {
+      "speaker": "Anna",
+      "en": "I want to cook dinner.",
+      "zh": "我想做晚饭。",
+      "start": 16.89,
+      "end": 18.47
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 18.47,
+      "end": 26.47
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hmmm.",
+      "zh": "嗯……",
+      "start": 26.47,
+      "end": 26.87
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is there a supermarket near here?",
+      "zh": "这附近有超市吗？",
+      "start": 26.55,
+      "end": 29.41
+    },
+    {
+      "speaker": "Anna",
+      "en": "Marsha knows.",
+      "zh": "Marsha 知道。",
+      "start": 30.71,
+      "end": 31.37
+    },
+    {
+      "speaker": "Anna",
+      "en": "Marsha's work number is 555-8986.",
+      "zh": "Marsha 的工作电话是 555-8986。",
+      "start": 34.26,
+      "end": 36.46
+    },
+    {
+      "speaker": "Man",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 36.46,
+      "end": 43.48
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 43.48,
+      "end": 43.98
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is this Marsha?",
+      "zh": "请问是 Marsha 吗？",
+      "start": 43.98,
+      "end": 45.98
+    },
+    {
+      "speaker": "Anna",
+      "en": "It is Anna.",
+      "zh": "我是 Anna。",
+      "start": 46.24,
+      "end": 47.12
+    },
+    {
+      "speaker": "Man",
+      "en": "I am sorry.",
+      "zh": "对不起。",
+      "start": 47.68,
+      "end": 48.04
+    },
+    {
+      "speaker": "Man",
+      "en": "You have the wrong number.",
+      "zh": "你打错电话了。",
+      "start": 48.24,
+      "end": 49.6
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 49.6,
+      "end": 50.56
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is this 555-8986?",
+      "zh": "这是 555-8986 吗？",
+      "start": 50.56,
+      "end": 51.04
+    },
+    {
+      "speaker": "Man",
+      "en": "No.",
+      "zh": "不是。",
+      "start": 54.72,
+      "end": 55
+    },
+    {
+      "speaker": "Man",
+      "en": "This is 555-8689.",
+      "zh": "这是 555-8689。",
+      "start": 55.14,
+      "end": 55.86
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 60.12,
+      "end": 60.5
+    },
+    {
+      "speaker": "Anna",
+      "en": "Excuse me!",
+      "zh": "不好意思！",
+      "start": 60.86,
+      "end": 61.6
+    },
+    {
+      "speaker": "Man",
+      "en": "Okay.",
+      "zh": "没关系。",
+      "start": 61.74,
+      "end": 61.98
+    },
+    {
+      "speaker": "Man",
+      "en": "'Bye.",
+      "zh": "再见。",
+      "start": 61.98,
+      "end": 63.8
+    },
+    {
+      "speaker": "Anna",
+      "en": "One more time.",
+      "zh": "再打一次。",
+      "start": 63.8,
+      "end": 65.82
+    },
+    {
+      "speaker": "Anna",
+      "en": "555-8986.",
+      "zh": "555-8986。",
+      "start": 65.82,
+      "end": 71.12
+    },
+    {
+      "speaker": "Anna",
+      "en": "Please be Marsha.",
+      "zh": "拜托，一定要是 Marsha。",
+      "start": 71.12,
+      "end": 72.5
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Hello.",
+      "zh": "你好。",
+      "start": 74.93,
+      "end": 76.15
+    },
+    {
+      "speaker": "Marsha",
+      "en": "This is Marsha.",
+      "zh": "我是 Marsha。",
+      "start": 76.77,
+      "end": 77.55
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes, Marsha.",
+      "zh": "太好了，Marsha。",
+      "start": 77.67,
+      "end": 78.57
+    },
+    {
+      "speaker": "Anna",
+      "en": "I want to cook dinner.",
+      "zh": "我想做晚饭。",
+      "start": 79.01,
+      "end": 80.55
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Excuse me?",
+      "zh": "不好意思？",
+      "start": 80.83,
+      "end": 81.91
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Anna?",
+      "zh": "Anna？",
+      "start": 81.91,
+      "end": 82.65
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Is that you?",
+      "zh": "是你吗？",
+      "start": 82.65,
+      "end": 83.37
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh, yes.",
+      "zh": "哦，是的。",
+      "start": 83.61,
+      "end": 84.23
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am here!",
+      "zh": "我到这里了！",
+      "start": 84.23,
+      "end": 85.23
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 85.25,
+      "end": 85.99
+    },
+    {
+      "speaker": "Marsha",
+      "en": "You are there.",
+      "zh": "你已经在那儿了。",
+      "start": 86.15,
+      "end": 87.39
+    },
+    {
+      "speaker": "Anna",
+      "en": "I want to find a supermarket.",
+      "zh": "我想找一家超市。",
+      "start": 87.81,
+      "end": 90.09
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Oh, okay.",
+      "zh": "哦，好的。",
+      "start": 90.85,
+      "end": 91.55
+    },
+    {
+      "speaker": "Marsha",
+      "en": "The supermarket is at 1500 Irving Street.",
+      "zh": "超市在欧文街 1500 号。",
+      "start": 92.09,
+      "end": 96.61
+    },
+    {
+      "speaker": "Marsha",
+      "en": "It is near the apartment.",
+      "zh": "它离公寓很近。",
+      "start": 97.09,
+      "end": 98.47
+    },
+    {
+      "speaker": "Anna",
+      "en": "Great!",
+      "zh": "太好了！",
+      "start": 98.63,
+      "end": 99.25
+    },
+    {
+      "speaker": "Anna",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 99.63,
+      "end": 100.17
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Goodbye, Anna.",
+      "zh": "再见，Anna。",
+      "start": 100.81,
+      "end": 101.65
+    },
+    {
+      "speaker": "Anna",
+      "en": "There is a big supermarket on our street.",
+      "zh": "我们这条街上有一家大超市。",
+      "start": 103.51,
+      "end": 108.33
+    },
+    {
+      "speaker": "Anna",
+      "en": "And Marsha says I am a good cook!",
+      "zh": "Marsha 说我做饭很好吃！",
+      "start": 108.83,
+      "end": 112.27
+    },
+    {
+      "speaker": "Anna",
+      "en": "Until next time!",
+      "zh": "下次见！",
+      "start": 113.21,
+      "end": 114.39
+    },
+    {
+      "speaker": "Anna",
+      "en": "Bye!",
+      "zh": "拜拜！",
+      "start": 114.79,
+      "end": 115.17
+    }
+  ],
+  "duration": 120.29
+}

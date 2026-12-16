@@ -1,0 +1,684 @@
+{
+  "id": "voa-l1-20",
+  "pid": "3384429",
+  "title": "Lesson 20: What Can You Do?",
+  "date": "2016-06-29",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/06/29/8225db0f-179b-453f-92bb-50f548175c42.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-20-what-can-you-do/3384429.html",
+  "vocab": [
+    {
+      "definition": "work you do to earn money",
+      "term": "job",
+      "zh": "工作"
+    },
+    {
+      "definition": "hair on a man's face",
+      "term": "beard",
+      "zh": "胡子"
+    },
+    {
+      "definition": "something you can do well",
+      "term": "skill",
+      "zh": "技能"
+    },
+    {
+      "definition": "instructions for computers, apps and websites",
+      "term": "code",
+      "zh": "代码"
+    },
+    {
+      "definition": "to control a car, taxi or bus",
+      "term": "drive",
+      "zh": "开车"
+    },
+    {
+      "definition": "a person who cooks in a restaurant",
+      "term": "chef",
+      "zh": "厨师"
+    },
+    {
+      "definition": "a website where a person writes",
+      "term": "blog",
+      "zh": "博客"
+    },
+    {
+      "definition": "a person who reads your blog or posts",
+      "term": "follower",
+      "zh": "粉丝；关注者"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anna",
+      "en": "Hi, there!",
+      "zh": "你好呀！",
+      "start": 4.88,
+      "end": 5.88
+    },
+    {
+      "speaker": "Anna",
+      "en": "Washington, D.C. is a great place to work.",
+      "zh": "华盛顿特区是一个很好的工作地方。",
+      "start": 6.36,
+      "end": 9.06
+    },
+    {
+      "speaker": "Anna",
+      "en": "Many people here work in government and politics.",
+      "zh": "这里许多人在政府和政治领域工作。",
+      "start": 9.44,
+      "end": 12.5
+    },
+    {
+      "speaker": "Anna",
+      "en": "But there are many other jobs.",
+      "zh": "但还有许多其他工作。",
+      "start": 12.78,
+      "end": 14.84
+    },
+    {
+      "speaker": "Anna",
+      "en": "You can work at a hospital; a university.",
+      "zh": "你可以在医院工作；也可以在大学工作。",
+      "start": 15.42,
+      "end": 18.42
+    },
+    {
+      "speaker": "Anna",
+      "en": "You can work in a coffee shop.",
+      "zh": "你可以在咖啡店工作。",
+      "start": 19.44,
+      "end": 21.46
+    },
+    {
+      "speaker": "Anna",
+      "en": "Wait a minute, I think I see a friend of mine.",
+      "zh": "等一下，我想我看到了我的一个朋友。",
+      "start": 23.57,
+      "end": 27.13
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete?",
+      "zh": "Pete？",
+      "start": 28.19,
+      "end": 28.55
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is that you?",
+      "zh": "是你吗？",
+      "start": 28.75,
+      "end": 30.37
+    },
+    {
+      "speaker": "Pete",
+      "en": "Hi, Anna.",
+      "zh": "嗨，Anna。",
+      "start": 31.05,
+      "end": 31.63
+    },
+    {
+      "speaker": "Anna",
+      "en": "You look different.",
+      "zh": "你看起来不一样了。",
+      "start": 31.63,
+      "end": 33.99
+    },
+    {
+      "speaker": "Anna",
+      "en": "Your beard … is really big.",
+      "zh": "你的胡子……真的很大。",
+      "start": 34.55,
+      "end": 37.41
+    },
+    {
+      "speaker": "Pete",
+      "en": "You don’t like it, do you?",
+      "zh": "你不喜欢它，对吗？",
+      "start": 38.73,
+      "end": 40.33
+    },
+    {
+      "speaker": "Anna",
+      "en": "No, no.",
+      "zh": "不，不。",
+      "start": 40.61,
+      "end": 41.51
+    },
+    {
+      "speaker": "Anna",
+      "en": "You just look … different.",
+      "zh": "你只是看起来……不一样。",
+      "start": 42.11,
+      "end": 43.83
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thank you.",
+      "zh": "谢谢你。",
+      "start": 43.83,
+      "end": 44.23
+    },
+    {
+      "speaker": "Anna",
+      "en": "So, what’s wrong?",
+      "zh": "那么，怎么了？",
+      "start": 44.15,
+      "end": 45.15
+    },
+    {
+      "speaker": "Anna",
+      "en": "You look sad.",
+      "zh": "你看起来很难过。",
+      "start": 45.57,
+      "end": 46.75
+    },
+    {
+      "speaker": "Pete",
+      "en": "I don’t have a job.",
+      "zh": "我没有工作。",
+      "start": 47.59,
+      "end": 48.79
+    },
+    {
+      "speaker": "Anna",
+      "en": "Sorry, I can’t hear you.",
+      "zh": "抱歉，我听不见你说话。",
+      "start": 49.27,
+      "end": 51.01
+    },
+    {
+      "speaker": "Pete",
+      "en": "I do not have a job!",
+      "zh": "我没有工作！",
+      "start": 51.27,
+      "end": 53.79
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh.",
+      "zh": "哦。",
+      "start": 54.25,
+      "end": 54.69
+    },
+    {
+      "speaker": "Anna",
+      "en": "I’m sorry to hear that, Pete.",
+      "zh": "听到这个我很抱歉，Pete。",
+      "start": 55.13,
+      "end": 56.57
+    },
+    {
+      "speaker": "Pete",
+      "en": "I don’t have a skill.",
+      "zh": "我没有技能。",
+      "start": 57.63,
+      "end": 58.67
+    },
+    {
+      "speaker": "Anna",
+      "en": "Everyone has a skill.",
+      "zh": "每个人都有技能。",
+      "start": 58.67,
+      "end": 61.29
+    },
+    {
+      "speaker": "Anna",
+      "en": "You need to find yours.",
+      "zh": "你需要找到你的技能。",
+      "start": 61.81,
+      "end": 63.55
+    },
+    {
+      "speaker": "Pete",
+      "en": "I don’t know, Anna.",
+      "zh": "我不知道，Anna。",
+      "start": 63.75,
+      "end": 65.23
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete, I am good at asking questions.",
+      "zh": "Pete，我擅长提问题。",
+      "start": 65.67,
+      "end": 67.85
+    },
+    {
+      "speaker": "Anna",
+      "en": "Let me ask you some.",
+      "zh": "让我问你几个。",
+      "start": 68.75,
+      "end": 69.99
+    },
+    {
+      "speaker": "Pete",
+      "en": "Really, Anna?",
+      "zh": "真的吗，Anna？",
+      "start": 71.03,
+      "end": 71.73
+    },
+    {
+      "speaker": "Pete",
+      "en": "Can you help me?",
+      "zh": "你能帮我吗？",
+      "start": 72.37,
+      "end": 73.55
+    },
+    {
+      "speaker": "Anna",
+      "en": "Yes, I can.",
+      "zh": "是的，我能。",
+      "start": 73.95,
+      "end": 75.01
+    },
+    {
+      "speaker": "Anna",
+      "en": "Let me help.",
+      "zh": "让我来帮忙。",
+      "start": 75.49,
+      "end": 76.39
+    },
+    {
+      "speaker": "Pete",
+      "en": "Sure, Anna.",
+      "zh": "好的，Anna。",
+      "start": 77.17,
+      "end": 77.71
+    },
+    {
+      "speaker": "Pete",
+      "en": "Maybe you can help.",
+      "zh": "也许你能帮忙。",
+      "start": 78.25,
+      "end": 79.37
+    },
+    {
+      "speaker": "Anna",
+      "en": "Can you write code?",
+      "zh": "你会写代码吗？",
+      "start": 80.59,
+      "end": 82.23
+    },
+    {
+      "speaker": "Pete",
+      "en": "Sure, c-o-l-d.",
+      "zh": "当然，c-o-l-d（冷）。",
+      "start": 82.63,
+      "end": 83.05
+    },
+    {
+      "speaker": "Pete",
+      "en": "How is this going to help?",
+      "zh": "这怎么能帮上忙？",
+      "start": 87.53,
+      "end": 88.65
+    },
+    {
+      "speaker": "Anna",
+      "en": "No, not “cold.”",
+      "zh": "不，不是“cold（冷）”。",
+      "start": 88.65,
+      "end": 91.43
+    },
+    {
+      "speaker": "Anna",
+      "en": "Code; you know, for making phone apps, or websites.",
+      "zh": "Code（代码）；你知道，就是用来做手机应用或网站的。",
+      "start": 92.67,
+      "end": 95.67
+    },
+    {
+      "speaker": "Anna",
+      "en": "You can make tons of money writing code.",
+      "zh": "写代码可以赚很多很多钱。",
+      "start": 96.27,
+      "end": 99.57
+    },
+    {
+      "speaker": "Pete",
+      "en": "Tons of money?",
+      "zh": "很多很多钱？",
+      "start": 100.51,
+      "end": 101.59
+    },
+    {
+      "speaker": "Pete",
+      "en": "But I can’t code.",
+      "zh": "但我不会写代码。",
+      "start": 102.21,
+      "end": 103.89
+    },
+    {
+      "speaker": "Anna",
+      "en": "Next question.",
+      "zh": "下一个问题。",
+      "start": 104.65,
+      "end": 105.55
+    },
+    {
+      "speaker": "Anna",
+      "en": "Can you drive?",
+      "zh": "你会开车吗？",
+      "start": 106.07,
+      "end": 107.33
+    },
+    {
+      "speaker": "Pete",
+      "en": "Do you mean drive a race car?",
+      "zh": "你的意思是开赛车？",
+      "start": 108.17,
+      "end": 109.87
+    },
+    {
+      "speaker": "Pete",
+      "en": "It’s really hard to be a race car driver.",
+      "zh": "当赛车手真的很难。",
+      "start": 111.15,
+      "end": 113.19
+    },
+    {
+      "speaker": "Pete",
+      "en": "First, you need a race car…",
+      "zh": "首先，你需要一辆赛车……",
+      "start": 113.79,
+      "end": 114.71
+    },
+    {
+      "speaker": "Anna",
+      "en": "No, I mean drive a taxi or drive a bus.",
+      "zh": "不，我的意思是开出租车或开公交车。",
+      "start": 114.71,
+      "end": 118.75
+    },
+    {
+      "speaker": "Pete",
+      "en": "No, I always fall asleep when I drive.",
+      "zh": "不，我开车时总是睡着。",
+      "start": 119.55,
+      "end": 122.41
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh, that’s not good.",
+      "zh": "哦，那可不好。",
+      "start": 123.87,
+      "end": 124.73
+    },
+    {
+      "speaker": "Anna",
+      "en": "Next question.",
+      "zh": "下一个问题。",
+      "start": 125.17,
+      "end": 125.85
+    },
+    {
+      "speaker": "Anna",
+      "en": "Can you teach?",
+      "zh": "你会教书吗？",
+      "start": 126.91,
+      "end": 127.89
+    },
+    {
+      "speaker": "Anna",
+      "en": "You can be a teacher in a school.",
+      "zh": "你可以在学校当老师。",
+      "start": 128.57,
+      "end": 130.87
+    },
+    {
+      "speaker": "Pete",
+      "en": "No, I cannot teach.",
+      "zh": "不，我不会教书。",
+      "start": 131.65,
+      "end": 133.53
+    },
+    {
+      "speaker": "Anna",
+      "en": "Can you cook?",
+      "zh": "你会做饭吗？",
+      "start": 134.33,
+      "end": 135.19
+    },
+    {
+      "speaker": "Anna",
+      "en": "You can be a chef in a restaurant.",
+      "zh": "你可以在餐馆当厨师。",
+      "start": 135.59,
+      "end": 137.49
+    },
+    {
+      "speaker": "Pete",
+      "en": "No, I can’t code!",
+      "zh": "不，我不会写代码！",
+      "start": 138.21,
+      "end": 139.75
+    },
+    {
+      "speaker": "Pete",
+      "en": "I can’t teach!",
+      "zh": "我不会教书！",
+      "start": 140.37,
+      "end": 141.35
+    },
+    {
+      "speaker": "Pete",
+      "en": "I can’t cook!",
+      "zh": "我不会做饭！",
+      "start": 141.35,
+      "end": 142.71
+    },
+    {
+      "speaker": "Pete",
+      "en": "Anna, I can’t do anything.",
+      "zh": "Anna，我什么都不会做。",
+      "start": 143.21,
+      "end": 144.83
+    },
+    {
+      "speaker": "Pete",
+      "en": "This is sad.",
+      "zh": "这很悲伤。",
+      "start": 146.15,
+      "end": 147.05
+    },
+    {
+      "speaker": "Pete",
+      "en": "I’m gonna write about my feelings in my blog.",
+      "zh": "我要把我的感受写在我的博客里。",
+      "start": 149.11,
+      "end": 150.87
+    },
+    {
+      "speaker": "Anna",
+      "en": "You write a blog?",
+      "zh": "你写博客？",
+      "start": 151.81,
+      "end": 153.19
+    },
+    {
+      "speaker": "Pete",
+      "en": "Yeah, I write a blog.",
+      "zh": "是啊，我写博客。",
+      "start": 153.59,
+      "end": 154.75
+    },
+    {
+      "speaker": "Anna",
+      "en": "How many followers do you have?",
+      "zh": "你有多少粉丝？",
+      "start": 155.35,
+      "end": 157.31
+    },
+    {
+      "speaker": "Pete",
+      "en": "I don’t know … 59,538.",
+      "zh": "我不知道……59,538 个。",
+      "start": 158.13,
+      "end": 159.67
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete, that's a lot of followers!",
+      "zh": "Pete，那是很多粉丝！",
+      "start": 162.39,
+      "end": 164.07
+    },
+    {
+      "speaker": "Anna",
+      "en": "You can make money writing!",
+      "zh": "你可以通过写作赚钱！",
+      "start": 165.17,
+      "end": 167.57
+    },
+    {
+      "speaker": "Pete",
+      "en": "Writing is easy.",
+      "zh": "写作很容易。",
+      "start": 168.81,
+      "end": 170.15
+    },
+    {
+      "speaker": "Pete",
+      "en": "Everyone can write.",
+      "zh": "每个人都能写作。",
+      "start": 170.15,
+      "end": 171.81
+    },
+    {
+      "speaker": "Anna",
+      "en": "Not everyone can write well.",
+      "zh": "不是每个人都能写得好。",
+      "start": 171.81,
+      "end": 173.97
+    },
+    {
+      "speaker": "Anna",
+      "en": "You can be a writer!",
+      "zh": "你可以成为一名作家！",
+      "start": 174.81,
+      "end": 176.93
+    },
+    {
+      "speaker": "Pete",
+      "en": "I can be a writer.",
+      "zh": "我可以成为一名作家。",
+      "start": 177.69,
+      "end": 178.75
+    },
+    {
+      "speaker": "Pete",
+      "en": "I can be a writer!",
+      "zh": "我可以成为一名作家！",
+      "start": 179.81,
+      "end": 180.91
+    },
+    {
+      "speaker": "Pete",
+      "en": "I can be a writer!",
+      "zh": "我可以成为一名作家！",
+      "start": 181.13,
+      "end": 182.47
+    },
+    {
+      "speaker": "Pete",
+      "en": "Thanks, Anna.",
+      "zh": "谢谢你，Anna。",
+      "start": 183.47,
+      "end": 184.19
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Hi, Pete.",
+      "zh": "嗨，Pete。",
+      "start": 185.13,
+      "end": 186.01
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Hi, Anna.",
+      "zh": "嗨，Anna。",
+      "start": 186.35,
+      "end": 186.79
+    },
+    {
+      "speaker": "Pete",
+      "en": "Hi, Marsha.",
+      "zh": "嗨，Marsha。",
+      "start": 187.77,
+      "end": 187.97
+    },
+    {
+      "speaker": "Pete",
+      "en": "Excuse me, I have to go.",
+      "zh": "不好意思，我得走了。",
+      "start": 189.47,
+      "end": 191.69
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Where are you going?",
+      "zh": "你要去哪里？",
+      "start": 192.37,
+      "end": 193.25
+    },
+    {
+      "speaker": "Pete",
+      "en": "I’m going to be a writer!",
+      "zh": "我要成为一名作家！",
+      "start": 194.41,
+      "end": 197.63
+    },
+    {
+      "speaker": "Marsha",
+      "en": "Good luck, Pete!",
+      "zh": "祝你好运，Pete！",
+      "start": 197.63,
+      "end": 199.57
+    },
+    {
+      "speaker": "Marsha",
+      "en": "He does know that it’s not easy to be a writer, doesn’t he?",
+      "zh": "他确实知道当作家不容易，对吗？",
+      "start": 200.23,
+      "end": 204.85
+    },
+    {
+      "speaker": "Anna",
+      "en": "There are many different jobs you can have in Washington, D.C.",
+      "zh": "在华盛顿特区，你可以做许多不同的工作。",
+      "start": 205.47,
+      "end": 209.45
+    },
+    {
+      "speaker": "Anna",
+      "en": "Pete wants to be a writer.",
+      "zh": "Pete 想成为一名作家。",
+      "start": 210.53,
+      "end": 212.21
+    },
+    {
+      "speaker": "Anna",
+      "en": "I wish him luck.",
+      "zh": "我祝他好运。",
+      "start": 213.11,
+      "end": 214.15
+    },
+    {
+      "speaker": "Anna",
+      "en": "Lots of luck.",
+      "zh": "很多很多好运。",
+      "start": 215.05,
+      "end": 215.77
+    },
+    {
+      "speaker": "Anna",
+      "en": "Until next time!",
+      "zh": "下次见！",
+      "start": 216.57,
+      "end": 217.53
+    }
+  ],
+  "duration": 219.3
+}

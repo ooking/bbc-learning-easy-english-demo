@@ -1,0 +1,351 @@
+{
+  "id": "tews-260817",
+  "pid": "p0p52zs2",
+  "title": "Say less",
+  "date": "2026-08-18",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/tews/260817_tews_say_less_download.mp3",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260817",
+  "vocab": [
+    {
+      "definition": "I understand completely; no more explanation or convincing needed",
+      "term": "say less",
+      "zh": "不用多说（我懂了/我同意）"
+    },
+    {
+      "definition": "the older version of 'say less', with the same meaning",
+      "term": "say no more",
+      "zh": "不用多说了"
+    },
+    {
+      "definition": "to make something well known and widely used",
+      "term": "popularise",
+      "zh": "使流行；推广"
+    },
+    {
+      "definition": "agreeing in a very keen, excited way",
+      "term": "enthusiastic agreement",
+      "zh": "热情的赞同"
+    },
+    {
+      "definition": "a period of work, e.g. 15 hours at a job",
+      "term": "shift",
+      "zh": "班次；轮班"
+    },
+    {
+      "definition": "rules about what clothes to wear",
+      "term": "dress code",
+      "zh": "着装要求"
+    },
+    {
+      "definition": "I agree to join or take part",
+      "term": "I'm in",
+      "zh": "我加入；算我一个"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Feifei",
+      "en": "Hello and welcome to The English We Speak, where we explain expressions used by fluent English speakers so that you can use them, too!",
+      "zh": "你好，欢迎收听 The English We Speak，我们在这里讲解流利英语使用者常用的表达，让你也能用起来！",
+      "start": 24.08,
+      "end": 33.32
+    },
+    {
+      "speaker": "Feifei",
+      "en": "I'm Feifei, and I'm joined by Georgie.",
+      "zh": "我是 Feifei，和我一起的是 Georgie。",
+      "start": 33.68,
+      "end": 35.74
+    },
+    {
+      "speaker": "Feifei",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 35.86,
+      "end": 36.54
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm very well, thank you Feifei.",
+      "zh": "我很好，谢谢你，Feifei。",
+      "start": 36.7,
+      "end": 38.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "How are you?",
+      "zh": "你好吗？",
+      "start": 38.16,
+      "end": 38.72
+    },
+    {
+      "speaker": "Feifei",
+      "en": "I'm very well too, thank you.",
+      "zh": "我也很好，谢谢。",
+      "start": 38.9,
+      "end": 40.48
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Now, it's time to introduce a new expression to our listeners.",
+      "zh": "现在，是时候向我们的听众介绍一个新表达了。",
+      "start": 40.82,
+      "end": 44.76
+    },
+    {
+      "speaker": "Feifei",
+      "en": "I think let's teach a modern phrase this time, Georgie.",
+      "zh": "Georgie，我想这次我们教一个现代短语吧。",
+      "start": 45.7,
+      "end": 48.42
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Have you got any of those?",
+      "zh": "你有这样的短语吗？",
+      "start": 48.64,
+      "end": 50.02
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Say less, Feifei.",
+      "zh": "不用多说，Feifei（Say less）。",
+      "start": 50.18,
+      "end": 51.32
+    },
+    {
+      "speaker": "Feifei",
+      "en": "What?",
+      "zh": "什么？",
+      "start": 51.36,
+      "end": 51.78
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Are you telling me to stop speaking?",
+      "zh": "你是在让我别说话吗？",
+      "start": 52.26,
+      "end": 53.74
+    },
+    {
+      "speaker": "Georgie",
+      "en": "No!",
+      "zh": "不！",
+      "start": 54.0,
+      "end": 54.5
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I mean I understand.",
+      "zh": "我的意思是我理解。",
+      "start": 54.6,
+      "end": 55.64
+    },
+    {
+      "speaker": "Georgie",
+      "en": "I'm with you!",
+      "zh": "我和你想法一致！",
+      "start": 55.94,
+      "end": 56.72
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Let's teach a modern expression.",
+      "zh": "让我们教一个现代表达吧。",
+      "start": 56.96,
+      "end": 57.98
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Is 'say less' a modern expression?",
+      "zh": "“say less”是一个现代表达吗？",
+      "start": 57.98,
+      "end": 60.9
+    },
+    {
+      "speaker": "Georgie",
+      "en": "It is.",
+      "zh": "是的。",
+      "start": 61.36,
+      "end": 62.16
+    },
+    {
+      "speaker": "Georgie",
+      "en": "'Say less' was popularised on social media and is used in informal, everyday speech.",
+      "zh": "“Say less”在社交媒体上流行起来，用于非正式的日常口语。",
+      "start": 62.7,
+      "end": 67.32
+    },
+    {
+      "speaker": "Georgie",
+      "en": "You can say 'say less' when you understand someone fully and don't need further explanation, or when they've suggested a great plan and you don't need further convincing.",
+      "zh": "当你完全理解某人、不需要进一步解释时，或者当他们提出了一个好计划、你不需要进一步说服时，你可以说“say less”。",
+      "start": 67.82,
+      "end": 77.28
+    },
+    {
+      "speaker": "Feifei",
+      "en": "OK, but it sounds quite friendly, so I guess it's used to show enthusiastic agreement, rather than hinting that someone should stop speaking.",
+      "zh": "好的，但它听起来相当友好，所以我猜它用来表示热情的赞同，而不是暗示某人应该停止说话。",
+      "start": 78.48,
+      "end": 86.42
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 86.85,
+      "end": 87.25
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Shall we hear some more examples?",
+      "zh": "我们听几个例子好吗？",
+      "start": 87.3,
+      "end": 88.9
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Say less, Georgie.",
+      "zh": "不用多说，Georgie。",
+      "start": 89.44,
+      "end": 90.68
+    },
+    {
+      "speaker": "Examples",
+      "en": "My boss asked me if I was ready to go on a break after a 15-hour shift.",
+      "zh": "我的老板问我在 15 小时轮班后是否准备好休息一下。",
+      "start": 94.42,
+      "end": 98.28
+    },
+    {
+      "speaker": "Examples",
+      "en": "I said, 'Say less!",
+      "zh": "我说：“不用多说！",
+      "start": 98.54,
+      "end": 99.84
+    },
+    {
+      "speaker": "Examples",
+      "en": "Get me out of here.'",
+      "zh": "让我离开这里。”",
+      "start": 99.98,
+      "end": 100.66
+    },
+    {
+      "speaker": "Examples",
+      "en": "My friend said the dress code for their party was all black, and I said, 'Say less!",
+      "zh": "我的朋友说他们派对的着装要求是全黑，我说：“不用多说！",
+      "start": 102.06,
+      "end": 107.0
+    },
+    {
+      "speaker": "Examples",
+      "en": "I don't have anything colourful in my wardrobe.'",
+      "zh": "我的衣柜里没有任何色彩鲜艳的衣服。”",
+      "start": 107.14,
+      "end": 109.08
+    },
+    {
+      "speaker": "Examples",
+      "en": "You're asking me if I want an ice cream on this boiling hot day?",
+      "zh": "在这个炎热的日子里，你问我想不想吃冰淇淋？",
+      "start": 110.7,
+      "end": 114.38
+    },
+    {
+      "speaker": "Examples",
+      "en": "Say less!",
+      "zh": "不用多说！",
+      "start": 115.08,
+      "end": 115.94
+    },
+    {
+      "speaker": "Feifei",
+      "en": "So, 'say less' is the more modern version of the expression 'say no more'.",
+      "zh": "所以，“say less”是“say no more”这个表达的更现代版本。",
+      "start": 119.37,
+      "end": 124.07
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Both expressions mean that no further explanation or convincing is required.",
+      "zh": "这两个表达都表示不需要进一步的解释或说服。",
+      "start": 124.97,
+      "end": 129.77
+    },
+    {
+      "speaker": "Georgie",
+      "en": "That's right.",
+      "zh": "没错。",
+      "start": 130.47,
+      "end": 130.99
+    },
+    {
+      "speaker": "Georgie",
+      "en": "And there are some other, similar expressions.",
+      "zh": "还有一些其他类似的表达。",
+      "start": 131.13,
+      "end": 133.01
+    },
+    {
+      "speaker": "Georgie",
+      "en": "If a good plan has been suggested, of course you could use 'say less', but you could also say 'I'm in' or 'I'm sold' if you've been persuaded.",
+      "zh": "如果有人提出了一个好计划，当然你可以用“say less”，但如果你被说服了，你也可以说“I'm in”或“I'm sold”。",
+      "start": 133.37,
+      "end": 141.45
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Shall we grab coffee after this, Feifei?",
+      "zh": "Feifei，这个之后我们去喝咖啡好吗？",
+      "start": 142.01,
+      "end": 143.59
+    },
+    {
+      "speaker": "Feifei",
+      "en": "I'm sold on that idea, Georgie.",
+      "zh": "Georgie，我完全同意这个主意。",
+      "start": 143.63,
+      "end": 145.65
+    },
+    {
+      "speaker": "Feifei",
+      "en": "OK, it's time to recap.",
+      "zh": "好的，是时候回顾了。",
+      "start": 146.39,
+      "end": 147.51
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Use 'say less' when you want to enthusiastically agree with someone after they've suggested something.",
+      "zh": "当某人提出建议后，你想热情地同意他们时，就用“say less”。",
+      "start": 147.51,
+      "end": 153.81
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Thank you for joining us.",
+      "zh": "感谢你的收听。",
+      "start": 154.07,
+      "end": 155.13
+    },
+    {
+      "speaker": "Georgie",
+      "en": "Goodbye!",
+      "zh": "再见！",
+      "start": 155.29,
+      "end": 155.69
+    },
+    {
+      "speaker": "Feifei",
+      "en": "Bye bye!",
+      "zh": "拜拜！",
+      "start": 155.77,
+      "end": 156.31
+    }
+  ],
+  "duration": 156.41,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/08/19/2f9a722b-8354-47ef-8005-3cec2848b422.mp3"
+}

@@ -32,14 +32,24 @@ jobs:
         run: node scripts/fetch-episodes.mjs && node scripts/fetch-xyz.mjs
       - name: Fetch latest Spotlight episodes (RSS + WP transcript, MP3 stays on Spreaker)
         run: node scripts/fetch-spotlight.mjs && node scripts/fetch-listenleap-mirror.mjs
+      # VOA Let's Learn English ended in 2025 (archive only), no weekly fetch.
+      # New episodes land as skeleton; alignment + translation stay manual.
+      - name: Fetch latest BBC course episodes (Stories/EIAM/TEWS/6ME/News)
+        run: |
+          node scripts/fetch-learning-english-stories.mjs
+          node scripts/fetch-english-in-a-minute.mjs
+          node scripts/fetch-the-english-we-speak.mjs
+          node scripts/fetch-6-minute-english.mjs
+          node scripts/fetch-learning-english-from-the-news.mjs
       - name: Commit catalog if changed
         run: |
-          if git diff --quiet -- public/data/episodes.json public/data/spotlight && [ -z "$(git status --porcelain -- public/data/spotlight)" ]; then
+          PATHS="public/data/episodes.json public/data/spotlight public/data/learning-english-stories public/data/english-in-a-minute public/data/the-english-we-speak public/data/6-minute-english public/data/learning-english-from-the-news"
+          if git diff --quiet -- $PATHS && [ -z "$(git status --porcelain -- $PATHS)" ]; then
             echo "catalog unchanged"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add public/data/episodes.json public/data/spotlight
+            git add $PATHS
             git commit -m "chore: update episode catalogs"
             git push
           fi

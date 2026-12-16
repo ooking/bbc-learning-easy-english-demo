@@ -1,0 +1,642 @@
+{
+  "id": "voa-l1-16",
+  "pid": "3355849",
+  "title": "Lesson 16: Where Are You From?",
+  "date": "2016-06-02",
+  "status": "ready",
+  "audioUrl": "https://voa-audio.voanews.eu/vle/2016/06/02/869a701e-1242-4c34-a679-7a9454a770f1.mp3",
+  "pageUrl": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-16-where-are-you-from/3355849.html",
+  "vocab": [
+    {
+      "definition": "a person visiting a place for fun",
+      "term": "tourist",
+      "zh": "游客"
+    },
+    {
+      "definition": "to ask someone questions",
+      "term": "interview",
+      "zh": "采访"
+    },
+    {
+      "definition": "a nation, such as China or Iran",
+      "term": "country",
+      "zh": "国家"
+    },
+    {
+      "definition": "the country you are from",
+      "term": "nationality",
+      "zh": "国籍"
+    },
+    {
+      "definition": "a building or statue to remember someone",
+      "term": "monument",
+      "zh": "纪念碑"
+    },
+    {
+      "definition": "a place to remember a person or event",
+      "term": "memorial",
+      "zh": "纪念馆；纪念堂"
+    },
+    {
+      "definition": "a place where you see art or history",
+      "term": "museum",
+      "zh": "博物馆"
+    },
+    {
+      "definition": "a round ride with horses at a fair",
+      "term": "carousel",
+      "zh": "旋转木马"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Anna",
+      "en": "Hello!",
+      "zh": "你好！",
+      "start": 1.65,
+      "end": 2.41
+    },
+    {
+      "speaker": "Anna",
+      "en": "Washington, D.C. has many tourists!",
+      "zh": "华盛顿特区有很多游客！",
+      "start": 3.51,
+      "end": 5.85
+    },
+    {
+      "speaker": "Anna",
+      "en": "People from different countries come here.",
+      "zh": "来自不同国家的人来到这里。",
+      "start": 6.63,
+      "end": 8.83
+    },
+    {
+      "speaker": "Anna",
+      "en": "Today, my job is to interview tourists.",
+      "zh": "今天，我的工作是采访游客。",
+      "start": 9.63,
+      "end": 12.43
+    },
+    {
+      "speaker": "Anna",
+      "en": "I have to learn why they come here.",
+      "zh": "我必须了解他们为什么来这里。",
+      "start": 13.25,
+      "end": 16.15
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is very exciting!",
+      "zh": "这非常令人兴奋！",
+      "start": 16.51,
+      "end": 18.51
+    },
+    {
+      "speaker": "Anna",
+      "en": "Excuse me.",
+      "zh": "打扰一下。",
+      "start": 19.81,
+      "end": 20.63
+    },
+    {
+      "speaker": "Anna",
+      "en": "I’m Anna Matteo from The News.",
+      "zh": "我是《新闻》节目的 Anna Matteo。",
+      "start": 21.29,
+      "end": 23.69
+    },
+    {
+      "speaker": "Anna",
+      "en": "Do you have time for an interview?",
+      "zh": "你有时间接受采访吗？",
+      "start": 24.39,
+      "end": 26.05
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "Sure, I have time.",
+      "zh": "当然，我有时间。",
+      "start": 26.53,
+      "end": 27.67
+    },
+    {
+      "speaker": "Anna",
+      "en": "What is your name?",
+      "zh": "你叫什么名字？",
+      "start": 28.55,
+      "end": 30.07
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "My name is Sabrina.",
+      "zh": "我的名字是 Sabrina。",
+      "start": 30.07,
+      "end": 31.99
+    },
+    {
+      "speaker": "Anna",
+      "en": "What country are you from?",
+      "zh": "你来自哪个国家？",
+      "start": 32.95,
+      "end": 34.57
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "I’m from Bangladesh.",
+      "zh": "我来自孟加拉国。",
+      "start": 35.27,
+      "end": 36.07
+    },
+    {
+      "speaker": "Anna",
+      "en": "So, you are Bangladeshi.",
+      "zh": "所以，你是孟加拉国人。",
+      "start": 37.03,
+      "end": 38.23
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "That’s right!",
+      "zh": "没错！",
+      "start": 39.47,
+      "end": 39.93
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "My nationality is Bangladeshi.",
+      "zh": "我的国籍是孟加拉国。",
+      "start": 40.43,
+      "end": 42.11
+    },
+    {
+      "speaker": "Anna",
+      "en": "Do you like Washington, D.C.?",
+      "zh": "你喜欢华盛顿特区吗？",
+      "start": 43.31,
+      "end": 45.33
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "Yes!",
+      "zh": "喜欢！",
+      "start": 45.89,
+      "end": 46.41
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "The city is very beautiful!",
+      "zh": "这座城市非常漂亮！",
+      "start": 46.83,
+      "end": 48.65
+    },
+    {
+      "speaker": "Anna",
+      "en": "What do you like to do in Washington D.C.?",
+      "zh": "你在华盛顿特区喜欢做什么？",
+      "start": 50.01,
+      "end": 52.89
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "I like history.",
+      "zh": "我喜欢历史。",
+      "start": 53.43,
+      "end": 54.45
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "So, I like walking around and looking at all the monuments and memorials.",
+      "zh": "所以，我喜欢四处走走，看看所有的纪念碑和纪念馆。",
+      "start": 54.45,
+      "end": 60.49
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "They make history come alive!",
+      "zh": "它们让历史变得鲜活！",
+      "start": 61.73,
+      "end": 64.83
+    },
+    {
+      "speaker": "Anna",
+      "en": "Washington has many monuments and memorials.",
+      "zh": "华盛顿有很多纪念碑和纪念馆。",
+      "start": 65.93,
+      "end": 68.71
+    },
+    {
+      "speaker": "Anna",
+      "en": "The Washington Monument is behind us!",
+      "zh": "华盛顿纪念碑就在我们身后！",
+      "start": 69.69,
+      "end": 72.31
+    },
+    {
+      "speaker": "Anna",
+      "en": "Which is your favorite?",
+      "zh": "你最喜欢哪一个？",
+      "start": 73.33,
+      "end": 74.79
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "I really like Lincoln Memorial.",
+      "zh": "我非常喜欢林肯纪念堂。",
+      "start": 75.75,
+      "end": 77.93
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "It is very beautiful.",
+      "zh": "它非常漂亮。",
+      "start": 78.77,
+      "end": 80.07
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "And it feels like Abraham Lincoln is still alive.",
+      "zh": "感觉就像亚伯拉罕·林肯还活着一样。",
+      "start": 80.07,
+      "end": 84.97
+    },
+    {
+      "speaker": "Anna",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 84.97,
+      "end": 87.45
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thank you for your time, Sabrina!",
+      "zh": "谢谢你的时间，Sabrina！",
+      "start": 87.45,
+      "end": 89.09
+    },
+    {
+      "speaker": "Sabrina",
+      "en": "You’re welcome.",
+      "zh": "不客气。",
+      "start": 90.05,
+      "end": 90.53
+    },
+    {
+      "speaker": "Anna",
+      "en": "Let’s find another tourist.",
+      "zh": "我们再找一位游客。",
+      "start": 91.61,
+      "end": 93.29
+    },
+    {
+      "speaker": "Anna",
+      "en": "Oh!",
+      "zh": "哦！",
+      "start": 93.29,
+      "end": 94.57
+    },
+    {
+      "speaker": "Anna",
+      "en": "Excuse me.",
+      "zh": "打扰一下。",
+      "start": 94.57,
+      "end": 95.77
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am Anna Matteo from The News.",
+      "zh": "我是《新闻》节目的 Anna Matteo。",
+      "start": 96.09,
+      "end": 98.73
+    },
+    {
+      "speaker": "Anna",
+      "en": "Do you have time for a couple of questions?",
+      "zh": "你有时间回答几个问题吗？",
+      "start": 99.37,
+      "end": 101.83
+    },
+    {
+      "speaker": "Louis",
+      "en": "Sure!",
+      "zh": "当然！",
+      "start": 102.93,
+      "end": 103.39
+    },
+    {
+      "speaker": "Anna",
+      "en": "Are you from Washington, D.C.?",
+      "zh": "你来自华盛顿特区吗？",
+      "start": 104.59,
+      "end": 106.21
+    },
+    {
+      "speaker": "Louis",
+      "en": "No, I’m not.",
+      "zh": "不，我不是。",
+      "start": 107.11,
+      "end": 108.15
+    },
+    {
+      "speaker": "Anna",
+      "en": "What is your name and where are you from?",
+      "zh": "你叫什么名字，你来自哪里？",
+      "start": 108.15,
+      "end": 111.19
+    },
+    {
+      "speaker": "Louis",
+      "en": "My name is Louis.",
+      "zh": "我的名字是 Louis。",
+      "start": 111.63,
+      "end": 112.17
+    },
+    {
+      "speaker": "Louis",
+      "en": "And I’m from China.",
+      "zh": "我来自中国。",
+      "start": 112.69,
+      "end": 114.11
+    },
+    {
+      "speaker": "Anna",
+      "en": "What languages do you speak?",
+      "zh": "你说什么语言？",
+      "start": 114.69,
+      "end": 116.17
+    },
+    {
+      "speaker": "Louis",
+      "en": "I speak Chinese and English.",
+      "zh": "我说中文和英语。",
+      "start": 116.81,
+      "end": 118.33
+    },
+    {
+      "speaker": "Anna",
+      "en": "What do you like about Washington DC?",
+      "zh": "你喜欢华盛顿特区的什么？",
+      "start": 119.41,
+      "end": 122.15
+    },
+    {
+      "speaker": "Louis",
+      "en": "I like the museums.",
+      "zh": "我喜欢博物馆。",
+      "start": 122.67,
+      "end": 123.57
+    },
+    {
+      "speaker": "Louis",
+      "en": "I really like the art museums.",
+      "zh": "我非常喜欢艺术博物馆。",
+      "start": 124.13,
+      "end": 125.93
+    },
+    {
+      "speaker": "Anna",
+      "en": "Many of the museums are free.",
+      "zh": "许多博物馆是免费的。",
+      "start": 126.51,
+      "end": 129.11
+    },
+    {
+      "speaker": "Louis",
+      "en": "I like that too!",
+      "zh": "我也喜欢这一点！",
+      "start": 129.71,
+      "end": 130.83
+    },
+    {
+      "speaker": "Anna",
+      "en": "Awesome!",
+      "zh": "太棒了！",
+      "start": 131.47,
+      "end": 131.63
+    },
+    {
+      "speaker": "Anna",
+      "en": "Thanks for your time, Louis.",
+      "zh": "谢谢你的时间，Louis。",
+      "start": 131.95,
+      "end": 132.75
+    },
+    {
+      "speaker": "Louis",
+      "en": "You’re very welcome.",
+      "zh": "非常不客气。",
+      "start": 133.81,
+      "end": 134.51
+    },
+    {
+      "speaker": "Louis",
+      "en": "Bye!",
+      "zh": "再见！",
+      "start": 134.63,
+      "end": 134.93
+    },
+    {
+      "speaker": "Anna",
+      "en": "Now, let’s find another tourist!",
+      "zh": "现在，我们再找一位游客！",
+      "start": 136.27,
+      "end": 138.89
+    },
+    {
+      "speaker": "Anna",
+      "en": "Hello!",
+      "zh": "你好！",
+      "start": 139.97,
+      "end": 140.29
+    },
+    {
+      "speaker": "Anna",
+      "en": "I am Anna Matteo from The News.",
+      "zh": "我是《新闻》节目的 Anna Matteo。",
+      "start": 140.77,
+      "end": 143.17
+    },
+    {
+      "speaker": "Anna",
+      "en": "Do you have time to answer a couple of questions?",
+      "zh": "你有时间回答几个问题吗？",
+      "start": 143.67,
+      "end": 145.85
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "Sure!",
+      "zh": "当然！",
+      "start": 146.23,
+      "end": 146.49
+    },
+    {
+      "speaker": "Anna",
+      "en": "What is your name and where’re you from?",
+      "zh": "你叫什么名字，你来自哪里？",
+      "start": 147.19,
+      "end": 149.55
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "My name is Mehrnoush.",
+      "zh": "我的名字是 Mehrnoush。",
+      "start": 150.03,
+      "end": 150.57
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "I am from Iran.",
+      "zh": "我来自伊朗。",
+      "start": 151.65,
+      "end": 152.71
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "I’m Iranian.",
+      "zh": "我是伊朗人。",
+      "start": 153.11,
+      "end": 153.57
+    },
+    {
+      "speaker": "Anna",
+      "en": "What language do they speak in Iran?",
+      "zh": "伊朗人说什么语言？",
+      "start": 154.11,
+      "end": 156.13
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is it Persian?",
+      "zh": "是波斯语吗？",
+      "start": 156.61,
+      "end": 157.41
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "They speak Farsi.",
+      "zh": "他们说 Farsi（波斯语）。",
+      "start": 158.35,
+      "end": 159.17
+    },
+    {
+      "speaker": "Anna",
+      "en": "What do you like to do in Washington DC?",
+      "zh": "你在华盛顿特区喜欢做什么？",
+      "start": 159.93,
+      "end": 163.25
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "Well, I like learning about government and politics.",
+      "zh": "嗯，我喜欢了解政府和政治。",
+      "start": 163.25,
+      "end": 168.11
+    },
+    {
+      "speaker": "Anna",
+      "en": "Washington has many politicians!",
+      "zh": "华盛顿有很多政客！",
+      "start": 168.91,
+      "end": 170.47
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "It does!",
+      "zh": "确实如此！",
+      "start": 171.35,
+      "end": 171.95
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "I want to see the U.S. Capitol.",
+      "zh": "我想看看美国国会大厦。",
+      "start": 172.21,
+      "end": 173.59
+    },
+    {
+      "speaker": "Anna",
+      "en": "Look, you are very near.",
+      "zh": "看，你离它很近。",
+      "start": 174.67,
+      "end": 176.25
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "I am!",
+      "zh": "是的！",
+      "start": 176.49,
+      "end": 177.03
+    },
+    {
+      "speaker": "Anna",
+      "en": "Have fun!",
+      "zh": "玩得开心！",
+      "start": 177.05,
+      "end": 177.79
+    },
+    {
+      "speaker": "Mehrnoush",
+      "en": "Thanks!",
+      "zh": "谢谢！",
+      "start": 178.11,
+      "end": 178.45
+    },
+    {
+      "speaker": "Anna",
+      "en": "There you have it.",
+      "zh": "就是这样。",
+      "start": 179.61,
+      "end": 180.87
+    },
+    {
+      "speaker": "Anna",
+      "en": "Tourists from all over the world come to Washington, D.C.",
+      "zh": "来自世界各地的游客来到华盛顿特区。",
+      "start": 180.93,
+      "end": 184.91
+    },
+    {
+      "speaker": "Anna",
+      "en": "They all like doing and seeing different things in the city.",
+      "zh": "他们都喜欢在这座城市里做和看不同的事情。",
+      "start": 185.63,
+      "end": 189.55
+    },
+    {
+      "speaker": "Anna",
+      "en": "This is Anna Matteo reporting for The News.",
+      "zh": "我是 Anna Matteo，为《新闻》节目报道。",
+      "start": 189.55,
+      "end": 193.59
+    },
+    {
+      "speaker": "Anna",
+      "en": "Until next time!",
+      "zh": "下次见！",
+      "start": 194.09,
+      "end": 195.39
+    },
+    {
+      "speaker": "Anna",
+      "en": "Is that okay?",
+      "zh": "这样可以吗？",
+      "start": 196.33,
+      "end": 196.93
+    },
+    {
+      "speaker": "Anna",
+      "en": "Awesome!",
+      "zh": "太棒了！",
+      "start": 196.93,
+      "end": 198.69
+    },
+    {
+      "speaker": "Anna",
+      "en": "Now, I want to do my favorite thing in the city … ride the carousel!",
+      "zh": "现在，我想做我在这座城市最喜欢的事情……坐旋转木马！",
+      "start": 198.69,
+      "end": 203.55
+    }
+  ],
+  "duration": 205.79
+}

@@ -1,0 +1,625 @@
+{
+  "id": "news-261104",
+  "pid": "p0pl8w5t",
+  "title": "Cyber-attacks on shops",
+  "date": "2026-11-04",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/261104_LEFTN_cyber-attacks_on_shops_download.mp3",
+  "vpid": "p0pl8t20",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261104",
+  "vocab": [
+    {
+      "term": "on alert",
+      "definition": "watchful, attentive, and prepared — e.g. Drivers need to be on alert for slippery roads in winter.",
+      "zh": "处于戒备状态；保持警惕"
+    },
+    {
+      "term": "spoiled",
+      "definition": "gone bad — e.g. I don’t think I should cook with this chicken, it’s got a bad smell. I think it’s spoiled.",
+      "zh": "变质的；被宠坏的"
+    },
+    {
+      "term": "vulnerable",
+      "definition": "open to being hurt, attacked, or damaged — e.g. Her house is really close to a river, so it’s vulnerable to flooding.",
+      "zh": "脆弱的；易受攻击的"
+    },
+    {
+      "definition": "a person who illegally accesses computer systems",
+      "term": "hacker",
+      "zh": "黑客"
+    },
+    {
+      "definition": "a machine that keeps food cold",
+      "term": "fridge",
+      "zh": "冰箱"
+    },
+    {
+      "definition": "a machine that keeps food frozen at a very low temperature",
+      "term": "freezer",
+      "zh": "冷冻柜"
+    },
+    {
+      "definition": "a machine used in the home, such as a fridge or washing machine",
+      "term": "appliance",
+      "zh": "家用电器"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Neil",
+      "en": "From BBC Learning English, this is Learning English from the News.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》。",
+      "start": 0.0,
+      "end": 3.98
+    },
+    {
+      "speaker": "Neil",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 4.38,
+      "end": 6.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this programme, hackers cause chaos by heating up fridges and freezers in supermarkets across Europe.",
+      "zh": "本期节目：黑客通过加热欧洲各地超市的冰箱和冷冻柜制造混乱。",
+      "start": 7.06,
+      "end": 13.62
+    },
+    {
+      "speaker": "Neil",
+      "en": "Hello, I'm Neil.",
+      "zh": "大家好，我是 Neil。",
+      "start": 17.66,
+      "end": 18.54
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 18.84,
+      "end": 19.44
+    },
+    {
+      "speaker": "Neil",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 20.02,
+      "end": 25.86
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find all the vocabulary and headlines from this episode as well as a free worksheet on our website bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及一份免费练习册。",
+      "start": 25.86,
+      "end": 34.92
+    },
+    {
+      "speaker": "Neil",
+      "en": "So let's hear more about this story.",
+      "zh": "那么，让我们来听听这个故事的详情。",
+      "start": 35.24,
+      "end": 37.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "Supermarkets across Europe have been affected by cyber-attacks.",
+      "zh": "欧洲各地的超市受到了网络攻击的影响。",
+      "start": 43.43,
+      "end": 47.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "A cyber-attack is when computer systems are attacked to cause disruption or steal things.",
+      "zh": "网络攻击是指计算机系统遭到攻击，以造成破坏或窃取东西。",
+      "start": 47.79,
+      "end": 52.91
+    },
+    {
+      "speaker": "Neil",
+      "en": "The attacks caused fridges and freezers to heat up.",
+      "zh": "这些攻击导致冰箱和冷冻柜升温。",
+      "start": 53.95,
+      "end": 57.11
+    },
+    {
+      "speaker": "Neil",
+      "en": "The temperature of freezers in several shops across Europe reportedly rose to as high as 50 degrees Celsius.",
+      "zh": "据报道，欧洲多家商店的冷冻柜温度升至高达 50 摄氏度。",
+      "start": 57.43,
+      "end": 63.43
+    },
+    {
+      "speaker": "Becca",
+      "en": "The attacks were on shops in Belgium, Sweden, Ireland, Luxembourg and Estonia, just weeks after hundreds of grocery stores in France were hit.",
+      "zh": "这些攻击发生在比利时、瑞典、爱尔兰、卢森堡和爱沙尼亚的商店，就在法国数百家杂货店遭到攻击几周之后。",
+      "start": 64.25,
+      "end": 73.03
+    },
+    {
+      "speaker": "Becca",
+      "en": "And it's not just supermarkets that are experiencing this problem.",
+      "zh": "遇到这个问题的不仅仅是超市。",
+      "start": 73.85,
+      "end": 76.73
+    },
+    {
+      "speaker": "Becca",
+      "en": "IKEA, the Swedish furniture chain, was among those affected.",
+      "zh": "瑞典家具连锁店宜家（IKEA）也在受影响之列。",
+      "start": 77.39,
+      "end": 80.71
+    },
+    {
+      "speaker": "Neil",
+      "en": "So far it's unclear who is behind the attacks.",
+      "zh": "到目前为止，还不清楚谁是这些攻击的幕后黑手。",
+      "start": 81.37,
+      "end": 84.73
+    },
+    {
+      "speaker": "Becca",
+      "en": "Let's have our first headline.",
+      "zh": "让我们来看第一条头条。",
+      "start": 85.73,
+      "end": 87.37
+    },
+    {
+      "speaker": "",
+      "en": "This headline is from the Telegraph, a newspaper from the UK.",
+      "zh": "这条头条来自英国报纸《每日电讯报》（the Telegraph）。",
+      "start": 88.11,
+      "end": 91.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "Britain on alert as hackers shut down supermarket fridges across Europe.",
+      "zh": "随着黑客关闭欧洲各地超市的冰箱，英国处于戒备状态。",
+      "start": 91.97,
+      "end": 96.21
+    },
+    {
+      "speaker": "Neil",
+      "en": "That headline again from the Telegraph.",
+      "zh": "再听一遍这条来自《每日电讯报》的头条。",
+      "start": 96.89,
+      "end": 98.59
+    },
+    {
+      "speaker": "Neil",
+      "en": "Britain on alert as hackers shut down supermarket fridges across Europe.",
+      "zh": "随着黑客关闭欧洲各地超市的冰箱，英国处于戒备状态。",
+      "start": 99.35,
+      "end": 103.85
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is about Britain's reaction to these cyber-attacks.",
+      "zh": "这条头条讲的是英国对这些网络攻击的反应。",
+      "start": 104.49,
+      "end": 107.59
+    },
+    {
+      "speaker": "Becca",
+      "en": "We're going to look at the phrase on alert.",
+      "zh": "我们要看的是短语 on alert。",
+      "start": 108.35,
+      "end": 110.05
+    },
+    {
+      "speaker": "Neil",
+      "en": "Now, you might know the verb to alert, which means to make someone aware of a potential danger or situation, or the adjective alert, which means to be attentive, ready for that situation.",
+      "zh": "你可能知道动词 to alert，意思是使某人意识到潜在的危险或情况；或者形容词 alert，意思是保持警觉，为那种情况做好准备。",
+      "start": 110.05,
+      "end": 122.35
+    },
+    {
+      "speaker": "Neil",
+      "en": "The phrase on alert has a similar meaning.",
+      "zh": "短语 on alert 有类似的含义。",
+      "start": 123.21,
+      "end": 125.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, on alert means to be watchful, attentive and prepared to deal with a potentially dangerous situation or emergency.",
+      "zh": "是的，on alert 的意思是保持警惕、专心，并准备好应对潜在的危险情况或紧急情况。",
+      "start": 125.87,
+      "end": 133.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "It can be used in a business or sales context as well.",
+      "zh": "它也可以用于商业或销售语境。",
+      "start": 134.55,
+      "end": 137.51
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, you could be on alert for a good bargain or a business deal.",
+      "zh": "例如，你可以留意（be on alert for）一笔划算的交易或商业买卖。",
+      "start": 138.01,
+      "end": 142.01
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, you can use on alert in many contexts.",
+      "zh": "是的，你可以在许多语境中使用 on alert。",
+      "start": 142.51,
+      "end": 144.89
+    },
+    {
+      "speaker": "Neil",
+      "en": "You might also hear it as on high alert or on red alert.",
+      "zh": "你可能还会听到 on high alert（高度戒备）或 on red alert（红色警戒）。",
+      "start": 145.71,
+      "end": 149.47
+    },
+    {
+      "speaker": "Neil",
+      "en": "This adds an extra layer of urgency to the phrase, which you'll often hear when talking about the authorities, police or military.",
+      "zh": "这给这个短语增添了一层紧迫感，你经常会在谈论当局、警察或军方时听到它。",
+      "start": 149.95,
+      "end": 157.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had on alert, watchful, attentive and prepared.",
+      "zh": "我们学了 on alert：保持警惕、专心并做好准备。",
+      "start": 161.16,
+      "end": 165.08
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, drivers need to be on alert for slippery roads in winter.",
+      "zh": "例如，司机在冬天需要警惕湿滑的路面。",
+      "start": 168.88,
+      "end": 172.98
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 178.22,
+      "end": 181.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "Today we're talking about the recent cyber-attacks on European supermarkets.",
+      "zh": "今天我们谈的是最近对欧洲超市的网络攻击。",
+      "start": 182.54,
+      "end": 186.42
+    },
+    {
+      "speaker": "Neil",
+      "en": "The cyber-attacks, which have increased temperatures in fridges and freezers across Europe, have forced stores to throw away lots of food.",
+      "zh": "这些提高了欧洲各地冰箱和冷冻柜温度的网络攻击，迫使商店扔掉大量食物。",
+      "start": 187.68,
+      "end": 194.58
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, a store manager in Sweden told journalists that an attack occurred at 2am, but was only noticed hours later once all the food had been ruined.",
+      "zh": "例如，瑞典一位商店经理告诉记者，攻击发生在凌晨 2 点，但直到几小时后所有食物都变质了才被发现。",
+      "start": 195.0,
+      "end": 204.96
+    },
+    {
+      "speaker": "Neil",
+      "en": "In the attacks last month on supermarkets in France, raised temperatures led to fires as well as food loss.",
+      "zh": "上个月对法国超市的攻击中，温度升高导致了火灾和食物损失。",
+      "start": 206.04,
+      "end": 212.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "Let's have our next headline.",
+      "zh": "让我们来看下一条头条。",
+      "start": 212.76,
+      "end": 214.2
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is from CBC, a news organisation from Canada.",
+      "zh": "这条头条来自加拿大新闻机构 CBC。",
+      "start": 214.74,
+      "end": 218.14
+    },
+    {
+      "speaker": "Becca",
+      "en": "Another cyber-attack on supermarket fridges sweeps Europe, leaving food spoiled.",
+      "zh": "又一次针对超市冰箱的网络攻击席卷欧洲，导致食物变质。",
+      "start": 219.18,
+      "end": 223.74
+    },
+    {
+      "speaker": "Becca",
+      "en": "Spoiled.",
+      "zh": "变质了（spoiled）。",
+      "start": 223.74,
+      "end": 224.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "Again, that headline from CBC: another cyber-attack on supermarket fridges sweeps Europe, leaving food spoiled.",
+      "zh": "再听一遍这条来自 CBC 的头条：又一次针对超市冰箱的网络攻击席卷欧洲，导致食物变质。",
+      "start": 224.56,
+      "end": 232.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "This headline is about the outcome of the cyber-attacks.",
+      "zh": "这条头条讲的是网络攻击的后果。",
+      "start": 232.78,
+      "end": 235.62
+    },
+    {
+      "speaker": "Becca",
+      "en": "Lots of food has been left spoiled.",
+      "zh": "大量食物已经变质。",
+      "start": 236.28,
+      "end": 237.96
+    },
+    {
+      "speaker": "Becca",
+      "en": "Neil, what does spoiled mean?",
+      "zh": "Neil，spoiled 是什么意思？",
+      "start": 238.58,
+      "end": 240.22
+    },
+    {
+      "speaker": "Neil",
+      "en": "Well, when we talk about food and drink, spoiled means that it's gone bad and is no longer safe to eat or drink.",
+      "zh": "嗯，当我们谈论食物和饮料时，spoiled 的意思是它已经变质，不再能安全食用或饮用。",
+      "start": 240.64,
+      "end": 247.16
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, if I leave milk out of the fridge overnight, by the morning the milk will be spoiled.",
+      "zh": "例如，如果我把牛奶在冰箱外放一夜，到了早上牛奶就会变质。",
+      "start": 247.78,
+      "end": 258.16
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, we can also use spoiled to talk about other things that have turned bad or negative.",
+      "zh": "是的，我们也可以用 spoiled 来谈论其他变坏或变得消极的事情。",
+      "start": 259.0,
+      "end": 264.06
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, my plan to go camping was spoiled by the rain.",
+      "zh": "例如，我去露营的计划被雨水毁了。",
+      "start": 264.84,
+      "end": 268.38
+    },
+    {
+      "speaker": "Becca",
+      "en": "Or the surprise birthday party for my brother was spoiled because someone told him about it.",
+      "zh": "或者，我弟弟的惊喜生日派对因为有人告诉了他而被毁了。",
+      "start": 268.9,
+      "end": 273.76
+    },
+    {
+      "speaker": "Neil",
+      "en": "We can also describe people, usually children, as spoiled.",
+      "zh": "我们也可以形容人，通常是孩子，被宠坏了（spoiled）。",
+      "start": 274.28,
+      "end": 277.9
+    },
+    {
+      "speaker": "Neil",
+      "en": "This means that they've been given everything they want without having to earn or work for it and without really appreciating it.",
+      "zh": "这意味着他们得到了想要的一切，无需付出努力或工作，也并不真正珍惜。",
+      "start": 277.9,
+      "end": 285.42
+    },
+    {
+      "speaker": "Becca",
+      "en": "You might have noticed that we've said spoiled and spoilt.",
+      "zh": "你可能已经注意到我们说了 spoiled 和 spoilt。",
+      "start": 286.3,
+      "end": 290.04
+    },
+    {
+      "speaker": "Becca",
+      "en": "That's because it can be pronounced with a 't' and spelt with a 't'.",
+      "zh": "这是因为它可以发 't' 的音，拼写时也可以用 't'。",
+      "start": 290.76,
+      "end": 294.58
+    },
+    {
+      "speaker": "",
+      "en": "We've had spoiled, gone bad.",
+      "zh": "我们学了 spoiled：变质了。",
+      "start": 297.75,
+      "end": 300.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, I don't think I should cook with this chicken.",
+      "zh": "例如，我认为我不应该用这只鸡做饭。",
+      "start": 302.93,
+      "end": 306.35
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's got a bad smell.",
+      "zh": "它有一股难闻的气味。",
+      "start": 306.77,
+      "end": 307.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "I think it's spoiled.",
+      "zh": "我认为它变质了。",
+      "start": 308.53,
+      "end": 309.29
+    },
+    {
+      "speaker": "Neil",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 315.45,
+      "end": 319.19
+    },
+    {
+      "speaker": "Neil",
+      "en": "We're talking about the cyber attacks on fridges and freezers in Europe.",
+      "zh": "我们正在谈论欧洲冰箱和冷冻柜遭受的网络攻击。",
+      "start": 319.47,
+      "end": 323.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "Since these attacks on fridges and freezers, people are concerned about how much we rely on things that are connected to the internet.",
+      "zh": "自从这些针对冰箱和冷冻柜的攻击发生以来，人们担心我们对联网事物的依赖程度。",
+      "start": 323.97,
+      "end": 330.87
+    },
+    {
+      "speaker": "Neil",
+      "en": "Yes, from industrial machinery to domestic appliances, smart devices which are connected to the internet can potentially be attacked by hackers.",
+      "zh": "是的，从工业机械到家用电器，联网的智能设备都可能受到黑客攻击。",
+      "start": 331.49,
+      "end": 340.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "Though this doesn't necessarily mean that hackers can easily take control of your own washing machine and central heating, it does mean that brands that use smart technology will have to consider cyber security and the risk of hacks.",
+      "zh": "尽管这并不一定意味着黑客可以轻易控制你自己的洗衣机和中央供暖系统，但它确实意味着使用智能技术的品牌将不得不考虑网络安全和被黑客攻击的风险。",
+      "start": 341.21,
+      "end": 354.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "So to our next headline, if hackers can take control of a supermarket freezer, how vulnerable is other tech?",
+      "zh": "那么来看我们的下一条头条：如果黑客能控制超市的冷冻柜，其他科技产品有多脆弱？",
+      "start": 355.39,
+      "end": 362.51
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's from BBC News.",
+      "zh": "这条来自 BBC 新闻。",
+      "start": 362.95,
+      "end": 364.13
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that headline again from BBC News, if hackers can take control of a supermarket freezer, how vulnerable is other tech?",
+      "zh": "再听一遍这条来自 BBC 新闻的头条：如果黑客能控制超市的冷冻柜，其他科技产品有多脆弱？",
+      "start": 364.13,
+      "end": 372.41
+    },
+    {
+      "speaker": "Neil",
+      "en": "This headline considers the cyber attacks on industrial supermarket appliances and raises a question of security for vulnerable tech.",
+      "zh": "这条头条考虑了针对工业超市电器的网络攻击，并提出了脆弱科技产品的安全问题。",
+      "start": 373.47,
+      "end": 381.45
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, let's look at the word vulnerable.",
+      "zh": "是的，让我们来看 vulnerable 这个词。",
+      "start": 381.77,
+      "end": 383.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "The adjective vulnerable means that something or someone is open to being physically, mentally or emotionally hurt, attacked or damaged.",
+      "zh": "形容词 vulnerable 的意思是某物或某人容易受到身体、精神或情感上的伤害、攻击或损坏。",
+      "start": 384.31,
+      "end": 392.75
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this case, other smart technology is vulnerable or open to being hacked and controlled.",
+      "zh": "在这种情况下，其他智能技术很容易被黑客攻击和控制。",
+      "start": 392.75,
+      "end": 399.07
+    },
+    {
+      "speaker": "Neil",
+      "en": "Often when we talk about being physically vulnerable, we mean that someone is open to bodily harm, injury or disease.",
+      "zh": "通常当我们谈论身体上的脆弱时，我们指的是某人容易受到身体伤害、受伤或疾病的侵袭。",
+      "start": 399.85,
+      "end": 406.65
+    },
+    {
+      "speaker": "Neil",
+      "en": "For example, older people are more vulnerable to diseases and infections.",
+      "zh": "例如，老年人更容易患病和感染。",
+      "start": 407.45,
+      "end": 411.07
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, and when we talk about being emotionally vulnerable, we mean that someone has feelings, fears or weaknesses, which might put them at risk of judgment or rejection.",
+      "zh": "是的，当我们谈论情感上的脆弱时，我们指的是某人有感受、恐惧或弱点，这可能使他们面临被评判或拒绝的风险。",
+      "start": 411.65,
+      "end": 420.95
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, I find it easier to be vulnerable with my close friends, but not with people that I've just met.",
+      "zh": "例如，我发现向亲密朋友展现脆弱更容易，但对刚认识的人则不然。",
+      "start": 421.51,
+      "end": 427.63
+    },
+    {
+      "speaker": "Neil",
+      "en": "We've had vulnerable, open to being hurt, attacked or damaged.",
+      "zh": "我们学了 vulnerable：容易受到伤害、攻击或损坏的。",
+      "start": 430.27,
+      "end": 434.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, her house is really close to a river, so it's vulnerable to flooding.",
+      "zh": "例如，她的房子离河很近，所以容易遭受洪水侵袭。",
+      "start": 436.41,
+      "end": 441.15
+    },
+    {
+      "speaker": "Neil",
+      "en": "That's it for this episode of Learning English from the News, but we'll be back next week with another news story.",
+      "zh": "本期《Learning English from the News》就到这里，我们下周将带着另一则新闻故事回来。",
+      "start": 442.07,
+      "end": 447.83
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you like our podcasts, sign up for our email newsletter to get the latest from BBC Learning English every week.",
+      "zh": "如果你喜欢我们的播客，请订阅我们的电子邮件通讯，每周获取 BBC Learning English 的最新内容。",
+      "start": 447.83,
+      "end": 454.71
+    },
+    {
+      "speaker": "Becca",
+      "en": "There's a link in the notes to this episode or you can go to our website bbclearningenglish.com.",
+      "zh": "本集说明中有链接，你也可以访问我们的网站 bbclearningenglish.com。",
+      "start": 455.27,
+      "end": 461.03
+    },
+    {
+      "speaker": "Neil",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 461.53,
+      "end": 462.33
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 462.41,
+      "end": 462.55
+    }
+  ],
+  "duration": 466.16,
+  "transcriptSource": "whisper"
+}

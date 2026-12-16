@@ -1,0 +1,723 @@
+{
+  "id": "news-260923",
+  "pid": "p0pc1b3s",
+  "title": "AI and trade: Will US and China agree?",
+  "date": "2026-09-23",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/260923_LEFTN_Trump_Xi_talks_download.mp3",
+  "vpid": "p0pc18zk",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/260923",
+  "vocab": [
+    {
+      "term": "loom large",
+      "definition": "be a very important, often worrying issue — e.g. The impact of social media on kids looms large for many parents.",
+      "zh": "显得迫近而重大"
+    },
+    {
+      "term": "time is on someone's side",
+      "definition": "someone has lots of time in which to do a particular thing, they don’t have to act quickly — e.g. I found out from a friend that his company would be hiring soon, so time was on my side to work on my CV and apply.",
+      "zh": "时间对某人有利"
+    },
+    {
+      "term": "hotline",
+      "definition": "a special, direct phone connection often used in emergencies — e.g. The company was criticised for replacing its complaints hotline with an online form.",
+      "zh": "热线"
+    },
+    {
+      "definition": "a meeting between leaders of countries",
+      "term": "summit",
+      "zh": "峰会"
+    },
+    {
+      "definition": "a tax on goods coming into a country",
+      "term": "tariff",
+      "zh": "关税"
+    },
+    {
+      "definition": "an agreement to stop fighting or arguing for a period of time",
+      "term": "truce",
+      "zh": "休战协议"
+    },
+    {
+      "definition": "explain an idea and try to convince someone to accept it",
+      "term": "pitch",
+      "zh": "推介；提议"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "From BBC Learning English, this is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 0.0,
+      "end": 6.42
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, the leaders of the USA and China are meeting this week, but what will they discuss?",
+      "zh": "本期节目：美国和中国领导人本周会面，但他们将讨论什么？",
+      "start": 7.26,
+      "end": 13.62
+    },
+    {
+      "speaker": "Pippa",
+      "en": "Hello, I'm Pippa and I'm Becca.",
+      "zh": "大家好，我是 Pippa，我是 Becca。",
+      "start": 18.34,
+      "end": 20.36
+    },
+    {
+      "speaker": "",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 20.92,
+      "end": 27.04
+    },
+    {
+      "speaker": "",
+      "en": "You can find all the vocabulary and headlines from this episode, as well as a worksheet, on our website, bbclearningenglish.com. So, Becca, let's hear more about this story.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及一份练习册。那么，Becca，让我们来听听这个故事的详情。",
+      "start": 27.04,
+      "end": 39.12
+    },
+    {
+      "speaker": "",
+      "en": "US President Donald Trump and China's President Xi Jinping will meet in a summit at the White House this week.",
+      "zh": "美国总统唐纳德·特朗普和中国国家主席习近平本周将在白宫举行峰会。",
+      "start": 43.98,
+      "end": 50.84
+    },
+    {
+      "speaker": "",
+      "en": "President Xi is visiting the US for the first time since 2023, following on from President Trump's visit to China earlier this year.",
+      "zh": "习近平主席自 2023 年以来首次访问美国，此前特朗普总统今年早些时候访问了中国。",
+      "start": 51.5,
+      "end": 59.38
+    },
+    {
+      "speaker": "",
+      "en": "A truce between the two countries on trade tariffs is set to expire in November.",
+      "zh": "两国之间关于贸易关税的休战协议将于 11 月到期。",
+      "start": 59.38,
+      "end": 65.66
+    },
+    {
+      "speaker": "",
+      "en": "A truce is an interruption in an argument or an agreement to stop arguing for a period of time.",
+      "zh": "休战是争论的中断，或停止争论一段时间的协议。",
+      "start": 66.48,
+      "end": 72.48
+    },
+    {
+      "speaker": "",
+      "en": "Alongside trade, there are other potential disagreements between the two leaders, for example over AI and the war in Iran.",
+      "zh": "除了贸易，两位领导人之间还有其他潜在分歧，例如关于 AI 和伊朗战争。",
+      "start": 73.14,
+      "end": 79.92
+    },
+    {
+      "speaker": "",
+      "en": "Let's have our first headline.",
+      "zh": "让我们来看第一条头条。",
+      "start": 80.76,
+      "end": 82.2
+    },
+    {
+      "speaker": "",
+      "en": "This headline is from CNBC, an American news organisation.",
+      "zh": "这条头条来自美国新闻机构 CNBC。",
+      "start": 83.08,
+      "end": 87.0
+    },
+    {
+      "speaker": "",
+      "en": "Trump, Xi seek trade stability and deals.",
+      "zh": "特朗普、习近平寻求贸易稳定和协议。",
+      "start": 87.0,
+      "end": 91.18
+    },
+    {
+      "speaker": "",
+      "en": "But AI, tariffs and Iran loom large.",
+      "zh": "但 AI、关税和伊朗问题显得迫近而重大。",
+      "start": 92.0,
+      "end": 94.58
+    },
+    {
+      "speaker": "",
+      "en": "What to watch?",
+      "zh": "有什么值得关注的？",
+      "start": 95.12,
+      "end": 95.74
+    },
+    {
+      "speaker": "",
+      "en": "That headline again from CNBC.",
+      "zh": "再听一遍这条来自 CNBC 的头条。",
+      "start": 96.4,
+      "end": 98.08
+    },
+    {
+      "speaker": "",
+      "en": "Trump, Xi seek trade stability and deals.",
+      "zh": "特朗普、习近平寻求贸易稳定和协议。",
+      "start": 99.32,
+      "end": 102.32
+    },
+    {
+      "speaker": "",
+      "en": "But AI, tariffs and Iran loom large.",
+      "zh": "但 AI、关税和伊朗问题显得迫近而重大。",
+      "start": 102.78,
+      "end": 105.28
+    },
+    {
+      "speaker": "",
+      "en": "What to watch?",
+      "zh": "有什么值得关注的？",
+      "start": 105.82,
+      "end": 106.26
+    },
+    {
+      "speaker": "",
+      "en": "This headline mentions some of the things that might be discussed at the meeting between Trump and Xi.",
+      "zh": "这条头条提到了特朗普和习近平会面时可能讨论的一些事情。",
+      "start": 106.78,
+      "end": 112.32
+    },
+    {
+      "speaker": "",
+      "en": "We're looking at the expression loom large.",
+      "zh": "我们要看的是 loom large 这个表达。",
+      "start": 112.86,
+      "end": 115.18
+    },
+    {
+      "speaker": "",
+      "en": "What can you tell us about it, Pippa?",
+      "zh": "Pippa，你能告诉我们吗？",
+      "start": 115.56,
+      "end": 117.2
+    },
+    {
+      "speaker": "",
+      "en": "Well, if something looms large, it's a very important, often worrying issue.",
+      "zh": "如果某事 loom large，它是一个非常重要的、往往令人担忧的问题。",
+      "start": 117.54,
+      "end": 122.0
+    },
+    {
+      "speaker": "",
+      "en": "Yes, in this story, there are lots of disagreements between China and the US.",
+      "zh": "是的，在这个故事中，中国和美国之间有很多分歧。",
+      "start": 122.54,
+      "end": 127.26
+    },
+    {
+      "speaker": "",
+      "en": "And these issues loom large in the discussions between the two countries.",
+      "zh": "这些问题在两国之间的讨论中显得迫近而重大。",
+      "start": 128.0,
+      "end": 131.6
+    },
+    {
+      "speaker": "",
+      "en": "They are important and potentially worrying because reaching agreement might be difficult, according to the headline.",
+      "zh": "根据头条，它们很重要，而且可能令人担忧，因为达成协议可能很困难。",
+      "start": 132.54,
+      "end": 138.58
+    },
+    {
+      "speaker": "",
+      "en": "We often see loom large used to talk about official contexts, such as meetings and negotiations.",
+      "zh": "我们经常看到 loom large 用于谈论官方语境，如会议和谈判。",
+      "start": 139.26,
+      "end": 145.0
+    },
+    {
+      "speaker": "",
+      "en": "For example, at the meeting, the company's poor financial performance loomed large.",
+      "zh": "例如，在会议上，公司糟糕的财务表现显得尤为突出。",
+      "start": 146.1,
+      "end": 151.14
+    },
+    {
+      "speaker": "",
+      "en": "And we can use loom large in more personal contexts too.",
+      "zh": "我们也可以在更私人的语境中使用 loom large。",
+      "start": 151.76,
+      "end": 155.26
+    },
+    {
+      "speaker": "",
+      "en": "For example, my friend's worried about her parents getting older.",
+      "zh": "例如，我的朋友担心她的父母变老。",
+      "start": 155.74,
+      "end": 159.24
+    },
+    {
+      "speaker": "",
+      "en": "Their poor health looms large for her.",
+      "zh": "他们糟糕的健康状况对她来说显得迫近而重大。",
+      "start": 159.96,
+      "end": 161.68
+    },
+    {
+      "speaker": "",
+      "en": "We always use loom large to talk about potentially negative or concerning issues.",
+      "zh": "我们总是用 loom large 来谈论潜在的消极或令人担忧的问题。",
+      "start": 162.18,
+      "end": 167.04
+    },
+    {
+      "speaker": "",
+      "en": "We don't use it to talk about important but positive factors.",
+      "zh": "我们不用它来谈论重要但积极的因素。",
+      "start": 167.54,
+      "end": 170.7
+    },
+    {
+      "speaker": "",
+      "en": "We've had loom large.",
+      "zh": "我们学了 loom large。",
+      "start": 174.59,
+      "end": 175.95
+    },
+    {
+      "speaker": "",
+      "en": "Be a very important, often worrying issue.",
+      "zh": "是一个非常重要的、往往令人担忧的问题。",
+      "start": 176.61,
+      "end": 179.59
+    },
+    {
+      "speaker": "",
+      "en": "For example, the impact of social media on kids looms large for many parents.",
+      "zh": "例如，社交媒体对孩子的影响对许多父母来说显得迫近而重大。",
+      "start": 183.49,
+      "end": 188.33
+    },
+    {
+      "speaker": "",
+      "en": "This is Learning English from the News.",
+      "zh": "这里是《Learning English from the News》。",
+      "start": 192.2,
+      "end": 193.98
+    },
+    {
+      "speaker": "",
+      "en": "Our podcast about the news headlines.",
+      "zh": "一档解读新闻头条的播客。",
+      "start": 194.46,
+      "end": 196.24
+    },
+    {
+      "speaker": "",
+      "en": "Today, we're talking about the meeting this week between US President Donald Trump and China's President Xi Jinping.",
+      "zh": "今天我们谈的是本周美国总统唐纳德·特朗普和中国国家主席习近平之间的会面。",
+      "start": 196.98,
+      "end": 203.6
+    },
+    {
+      "speaker": "",
+      "en": "As we've mentioned, President Xi's visit to the US comes just weeks before a truce on trade between the two countries is due to end.",
+      "zh": "正如我们所提到的，习近平主席对美国的访问是在两国贸易休战协议到期前几周。",
+      "start": 204.56,
+      "end": 212.3
+    },
+    {
+      "speaker": "",
+      "en": "Before the truce was agreed, the US and China had imposed very high tariffs on each other's products.",
+      "zh": "在休战协议达成之前，美国和中国对彼此的产品征收了非常高的关税。",
+      "start": 212.84,
+      "end": 219.32
+    },
+    {
+      "speaker": "",
+      "en": "Tariffs are taxes on products entering the country.",
+      "zh": "关税是对进入该国的产品征收的税。",
+      "start": 220.36,
+      "end": 223.16
+    },
+    {
+      "speaker": "",
+      "en": "The truce means these tariffs are currently lower.",
+      "zh": "休战意味着这些关税目前较低。",
+      "start": 223.94,
+      "end": 226.56
+    },
+    {
+      "speaker": "",
+      "en": "Many experts say that the two countries will try to extend the truce and make more agreements on trade.",
+      "zh": "许多专家表示，两国将试图延长休战协议，并达成更多贸易协议。",
+      "start": 227.5,
+      "end": 232.92
+    },
+    {
+      "speaker": "",
+      "en": "Our next headline is about this.",
+      "zh": "我们的下一条头条与此有关。",
+      "start": 233.9,
+      "end": 235.4
+    },
+    {
+      "speaker": "",
+      "en": "This headline is from the New York Times, an American newspaper.",
+      "zh": "这条头条来自美国报纸《纽约时报》。",
+      "start": 236.14,
+      "end": 239.1
+    },
+    {
+      "speaker": "",
+      "en": "With time on his side, Xi seeks to extend truce with Trump.",
+      "zh": "时间站在他这边，习近平寻求延长与特朗普的休战协议。",
+      "start": 240.46,
+      "end": 244.42
+    },
+    {
+      "speaker": "",
+      "en": "That headline again from the New York Times.",
+      "zh": "再听一遍这条来自《纽约时报》的头条。",
+      "start": 245.12,
+      "end": 247.26
+    },
+    {
+      "speaker": "",
+      "en": "With time on his side, Xi seeks to extend truce with Trump.",
+      "zh": "时间站在他这边，习近平寻求延长与特朗普的休战协议。",
+      "start": 248.08,
+      "end": 251.78
+    },
+    {
+      "speaker": "",
+      "en": "We're interested in this expression, time on his side.",
+      "zh": "我们感兴趣的是 time on his side 这个表达。",
+      "start": 252.5,
+      "end": 255.62
+    },
+    {
+      "speaker": "",
+      "en": "What does it mean to have time on your side, Pippa?",
+      "zh": "Pippa，time on your side 是什么意思？",
+      "start": 256.24,
+      "end": 258.56
+    },
+    {
+      "speaker": "",
+      "en": "Well, this is an expression which is all about how quickly you need to do something.",
+      "zh": "这是一个关于你需要多快做某事的表达。",
+      "start": 259.12,
+      "end": 264.16
+    },
+    {
+      "speaker": "",
+      "en": "If time is on your side, then you don't need to do a particular thing quickly.",
+      "zh": "如果时间站在你这边，你就不需要快速做某件特定的事情。",
+      "start": 264.86,
+      "end": 268.42
+    },
+    {
+      "speaker": "",
+      "en": "In other words, you have lots of time in which to do it.",
+      "zh": "换句话说，你有很多时间来做它。",
+      "start": 269.12,
+      "end": 271.9
+    },
+    {
+      "speaker": "",
+      "en": "Right, so in this headline it says time is on Xi Jinping's side to extend the truce with Trump.",
+      "zh": "对，所以在这条头条中，它说时间站在习近平这边，可以延长与特朗普的休战协议。",
+      "start": 272.28,
+      "end": 278.84
+    },
+    {
+      "speaker": "",
+      "en": "This means he has time to do it.",
+      "zh": "这意味着他有时间这样做。",
+      "start": 279.64,
+      "end": 281.38
+    },
+    {
+      "speaker": "",
+      "en": "Remember, the truce doesn't end until November.",
+      "zh": "记住，休战协议要到 11 月才结束。",
+      "start": 281.98,
+      "end": 284.34
+    },
+    {
+      "speaker": "",
+      "en": "We can use the expression time is on someone's side in everyday situations too, often to talk about decisions or deadlines.",
+      "zh": "我们也可以在日常情况下使用 time is on someone's side 这个表达，通常谈论决定或截止日期。",
+      "start": 285.2,
+      "end": 292.94
+    },
+    {
+      "speaker": "",
+      "en": "For example, I want to go travelling next year, but I don't need to book anything for a little while. Time is on my side.",
+      "zh": "例如，我明年想去旅行，但我暂时不需要预订任何东西。时间站在我这边。",
+      "start": 293.78,
+      "end": 300.14
+    },
+    {
+      "speaker": "",
+      "en": "We can say time is on someone's side, or we can say someone has time on their side.",
+      "zh": "我们可以说 time is on someone's side，或者我们可以说 someone has time on their side。",
+      "start": 300.58,
+      "end": 306.26
+    },
+    {
+      "speaker": "",
+      "en": "We can also use it negatively.",
+      "zh": "我们也可以否定地使用它。",
+      "start": 306.92,
+      "end": 308.18
+    },
+    {
+      "speaker": "",
+      "en": "If time isn't on someone's side then they don't have much time and they need to act quickly.",
+      "zh": "如果时间不站在某人这边，他们就没有太多时间，需要迅速行动。",
+      "start": 308.86,
+      "end": 314.12
+    },
+    {
+      "speaker": "",
+      "en": "We've had time is on someone's side.",
+      "zh": "我们学了 time is on someone's side。",
+      "start": 317.05,
+      "end": 319.91
+    },
+    {
+      "speaker": "",
+      "en": "Someone has lots of time in which to do a particular thing.",
+      "zh": "某人有很多时间来做某件特定的事情。",
+      "start": 320.31,
+      "end": 323.53
+    },
+    {
+      "speaker": "",
+      "en": "They don't have to act quickly.",
+      "zh": "他们不必迅速行动。",
+      "start": 323.93,
+      "end": 325.27
+    },
+    {
+      "speaker": "",
+      "en": "For example, I found out early from a friend that his company would be hiring, so time was on my side to work on my CV and apply.",
+      "zh": "例如，我从朋友那里提前得知他的公司将招聘，所以时间站在我这边，我可以完善简历并申请。",
+      "start": 326.17,
+      "end": 334.65
+    },
+    {
+      "speaker": "",
+      "en": "This is Learning English from the News, from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 335.87,
+      "end": 339.27
+    },
+    {
+      "speaker": "",
+      "en": "We're talking about this week's summit between US President Donald Trump and China's President Xi Jinping, and what the two leaders may discuss.",
+      "zh": "我们正在谈论本周美国总统唐纳德·特朗普和中国国家主席习近平之间的峰会，以及两位领导人可能讨论的内容。",
+      "start": 340.01,
+      "end": 348.11
+    },
+    {
+      "speaker": "",
+      "en": "Another topic which could be discussed between the US and China is AI.",
+      "zh": "美国和中国之间可能讨论的另一个话题是 AI。",
+      "start": 348.77,
+      "end": 352.69
+    },
+    {
+      "speaker": "",
+      "en": "As we talked about last week on Learning English from the News, there have been lots of warnings about the potential dangers of AI recently.",
+      "zh": "正如我们上周在《Learning English from the News》中谈到的，最近有很多关于 AI 潜在危险的警告。",
+      "start": 353.33,
+      "end": 360.41
+    },
+    {
+      "speaker": "",
+      "en": "US and Chinese companies are the leaders in developing AI technology.",
+      "zh": "美国和中国公司是开发 AI 技术的领导者。",
+      "start": 361.25,
+      "end": 365.27
+    },
+    {
+      "speaker": "",
+      "en": "Earlier this week, US Treasury Secretary Scott Bessent told reporters that US and Chinese officials have discussed creating an international warning system for AI incidents that could affect national security.",
+      "zh": "本周早些时候，美国财政部长斯科特·贝森特（Scott Bessent）告诉记者，美国和中国官员已讨论建立一个国际预警系统，用于可能影响国家安全的 AI 事件。",
+      "start": 366.05,
+      "end": 380.59
+    },
+    {
+      "speaker": "",
+      "en": "Let's have a headline about this.",
+      "zh": "让我们来看一条关于此的头条。",
+      "start": 381.33,
+      "end": 383.25
+    },
+    {
+      "speaker": "",
+      "en": "This is from Al Jazeera, an international news organisation.",
+      "zh": "这条来自国际新闻机构半岛电视台。",
+      "start": 383.63,
+      "end": 387.11
+    },
+    {
+      "speaker": "",
+      "en": "What's the US-China AI hotline that Trump plans to pitch to Xi Jinping?",
+      "zh": "特朗普计划向习近平推介的美中 AI 热线是什么？",
+      "start": 388.21,
+      "end": 392.93
+    },
+    {
+      "speaker": "",
+      "en": "And that headline again from Al Jazeera.",
+      "zh": "再听一遍这条来自半岛电视台的头条。",
+      "start": 393.87,
+      "end": 395.85
+    },
+    {
+      "speaker": "",
+      "en": "What's the US-China AI hotline that Trump plans to pitch to Xi Jinping?",
+      "zh": "特朗普计划向习近平推介的美中 AI 热线是什么？",
+      "start": 396.61,
+      "end": 401.71
+    },
+    {
+      "speaker": "",
+      "en": "This headline talks about the warning system for AI that it says Trump plans to pitch to Xi Jinping.",
+      "zh": "这条头条谈到了 AI 预警系统，据称特朗普计划向习近平推介。",
+      "start": 402.39,
+      "end": 408.15
+    },
+    {
+      "speaker": "",
+      "en": "Pitch means explain an idea and convince someone to do it, but we're interested in the word hotline.",
+      "zh": "pitch 的意思是解释一个想法并说服某人去做，但我们感兴趣的是 hotline 这个词。",
+      "start": 408.87,
+      "end": 415.19
+    },
+    {
+      "speaker": "",
+      "en": "Yes, literally a hotline is a special direct phone connection often used in emergencies, but it can be used more metaphorically to refer to any direct system to communicate a warning or emergency.",
+      "zh": "从字面上看，热线是一种特殊的直通电话连接，常用于紧急情况，但它也可以更比喻地指任何直接传达警告或紧急情况的系统。",
+      "start": 415.91,
+      "end": 428.37
+    },
+    {
+      "speaker": "",
+      "en": "In this headline, we don't know whether the warning system being discussed would be a literal phone line or something else.",
+      "zh": "在这条头条中，我们不知道正在讨论的预警系统是字面上的电话线还是其他东西。",
+      "start": 429.23,
+      "end": 435.71
+    },
+    {
+      "speaker": "",
+      "en": "Because hotlines are used for emergency or urgent communications, we see the term used in relation to disasters.",
+      "zh": "因为热线用于紧急或紧迫的通信，我们看到该术语与灾难相关。",
+      "start": 436.41,
+      "end": 442.79
+    },
+    {
+      "speaker": "",
+      "en": "They can also be used by charities to tackle particular serious issues.",
+      "zh": "慈善机构也可以使用它们来处理特定的严重问题。",
+      "start": 443.73,
+      "end": 447.69
+    },
+    {
+      "speaker": "",
+      "en": "For example, campaigners want to set up a hotline to help victims of domestic violence.",
+      "zh": "例如，活动人士希望设立一条热线来帮助家庭暴力受害者。",
+      "start": 448.35,
+      "end": 453.01
+    },
+    {
+      "speaker": "",
+      "en": "Hotlines are less common than they used to be, as other technologies have developed, but they can also be used in less urgent situations as a direct way to get information.",
+      "zh": "随着其他技术的发展，热线不如以前常见了，但它们也可以在不那么紧急的情况下用作直接获取信息的方式。",
+      "start": 453.49,
+      "end": 463.83
+    },
+    {
+      "speaker": "",
+      "en": "For example, a company might have a customer service hotline people can call for help with their products.",
+      "zh": "例如，一家公司可能有一条客户服务热线，人们可以打电话寻求产品帮助。",
+      "start": 464.81,
+      "end": 470.85
+    },
+    {
+      "speaker": "",
+      "en": "The term hotline just means that you can speak to someone directly and relatively quickly.",
+      "zh": "hotline 这个术语只是意味着你可以相对快速地直接与某人交谈。",
+      "start": 471.67,
+      "end": 476.59
+    },
+    {
+      "speaker": "",
+      "en": "We've had hotline, a special, direct phone connection often used in emergencies.",
+      "zh": "我们学了 hotline：一种特殊的直通电话连接，常用于紧急情况。",
+      "start": 478.85,
+      "end": 484.39
+    },
+    {
+      "speaker": "",
+      "en": "For example, the company was criticised for replacing its complaints hotline with an online form.",
+      "zh": "例如，该公司因将其投诉热线替换为在线表格而受到批评。",
+      "start": 485.91,
+      "end": 491.87
+    },
+    {
+      "speaker": "",
+      "en": "That's it for this episode of Learning English from the News.",
+      "zh": "本期《Learning English from the News》就到这里。",
+      "start": 493.19,
+      "end": 496.51
+    },
+    {
+      "speaker": "",
+      "en": "We'll be back next week with another news story.",
+      "zh": "我们下周将带着另一则新闻故事回来。",
+      "start": 497.01,
+      "end": 499.61
+    },
+    {
+      "speaker": "",
+      "en": "If you like our podcasts, sign up to our newsletter to get all the latest from BBC Learning English every week.",
+      "zh": "如果你喜欢我们的播客，请订阅我们的新闻通讯，每周获取 BBC Learning English 的最新内容。",
+      "start": 500.25,
+      "end": 506.95
+    },
+    {
+      "speaker": "",
+      "en": "There's a link in the notes below this episode.",
+      "zh": "本集下方说明中有链接。",
+      "start": 507.49,
+      "end": 509.37
+    },
+    {
+      "speaker": "",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 509.81,
+      "end": 510.27
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 510.53,
+      "end": 510.61
+    },
+    {
+      "speaker": "",
+      "en": "Bye bye.",
+      "zh": "拜拜。",
+      "start": 510.61,
+      "end": 510.87
+    }
+  ],
+  "duration": 514.99,
+  "transcriptSource": "whisper"
+}

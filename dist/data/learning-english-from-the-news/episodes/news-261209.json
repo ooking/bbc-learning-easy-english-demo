@@ -1,0 +1,555 @@
+{
+  "id": "news-261209",
+  "pid": "p0ps8y33",
+  "title": "Social media ban for under 16s in UK",
+  "date": "2026-12-09",
+  "status": "ready",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/261209_LEFTN_social_media_ban_for_under_16s_in_UK_download.mp3",
+  "vpid": "p0ps8wjq",
+  "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261209",
+  "vocab": [
+    {
+      "term": "kick in",
+      "definition": "begin to have an effect — e.g. The club went wild when the beat kicked in.",
+      "zh": "开始生效；起作用"
+    },
+    {
+      "term": "follow suit",
+      "definition": "do the same as someone else — e.g. One restaurant introduced a new menu, so the others all followed suit.",
+      "zh": "效仿；跟着做"
+    },
+    {
+      "term": "tipping point",
+      "definition": "the point where significant or irreversible changes happen — e.g. The situation at work reached a tipping point when they cut our salaries. My whole team quit on the spot.",
+      "zh": "临界点"
+    },
+    {
+      "definition": "an official rule that stops people doing something",
+      "term": "ban",
+      "zh": "禁令"
+    },
+    {
+      "definition": "special permission not to have to follow a rule",
+      "term": "exemption",
+      "zh": "豁免"
+    },
+    {
+      "definition": "making you want to keep doing something again and again",
+      "term": "addictive",
+      "zh": "令人上瘾的"
+    },
+    {
+      "definition": "a design where new content keeps loading as you scroll down, with no end",
+      "term": "infinite scrolling",
+      "zh": "无限滚动"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "From BBC Learning English, this is Learning English from the News, our podcast about the news headlines.",
+      "zh": "这里是 BBC Learning English，您正在收听《Learning English from the News》，一档解读新闻头条的播客。",
+      "start": 0.0,
+      "end": 6.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this programme, Britain to ban under-16s from social media.",
+      "zh": "本期节目：英国将禁止 16 岁以下人群使用社交媒体。",
+      "start": 6.76,
+      "end": 10.86
+    },
+    {
+      "speaker": "Phil",
+      "en": "Hello, I'm Phil.",
+      "zh": "大家好，我是 Phil。",
+      "start": 15.9,
+      "end": 16.82
+    },
+    {
+      "speaker": "Becca",
+      "en": "And I'm Becca.",
+      "zh": "我是 Becca。",
+      "start": 17.2,
+      "end": 17.68
+    },
+    {
+      "speaker": "Becca",
+      "en": "In this programme, we look at one big news story and the vocabulary in the headlines that will help you understand it.",
+      "zh": "在本期节目中，我们将关注一则重大新闻，以及头条中能帮助你理解它的词汇。",
+      "start": 18.16,
+      "end": 24.64
+    },
+    {
+      "speaker": "Becca",
+      "en": "You can find all the vocabulary and headlines from this episode, as well as a free worksheet on our website, bbclearningenglish.com.",
+      "zh": "你可以在我们的网站 bbclearningenglish.com 上找到本集的全部词汇和头条，以及一份免费练习册。",
+      "start": 24.92,
+      "end": 33.18
+    },
+    {
+      "speaker": "",
+      "en": "So, let's hear more about this story.",
+      "zh": "那么，让我们来听听这个故事的详情。",
+      "start": 33.42,
+      "end": 35.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "The UK government has announced that under-16s will be banned from a wide range of social media platforms from May next year.",
+      "zh": "英国政府宣布，从明年 5 月起，16 岁以下人群将被禁止使用众多社交媒体平台。",
+      "start": 41.34,
+      "end": 48.4
+    },
+    {
+      "speaker": "Phil",
+      "en": "The regulations will apply to most social media sites.",
+      "zh": "这些规定将适用于大多数社交媒体网站。",
+      "start": 48.74,
+      "end": 51.52
+    },
+    {
+      "speaker": "Phil",
+      "en": "There are exemptions for messaging, gaming and news sites.",
+      "zh": "消息、游戏和新闻网站可获得豁免。",
+      "start": 52.02,
+      "end": 55.48
+    },
+    {
+      "speaker": "Becca",
+      "en": "UK authorities have said that if platforms remove addictive features such as infinite scrolling or limit communication features, then they may be excluded from the ban.",
+      "zh": "英国有关部门表示，如果平台移除无限滚动等令人上瘾的功能，或限制通信功能，则可能被排除在禁令之外。",
+      "start": 55.9,
+      "end": 65.98
+    },
+    {
+      "speaker": "",
+      "en": "This comes a year after Australia introduced a similar ban.",
+      "zh": "这是在澳大利亚推出类似禁令一年之后。",
+      "start": 65.98,
+      "end": 70.08
+    },
+    {
+      "speaker": "Becca",
+      "en": "Other countries around the world, such as France, Greece, Brazil and Indonesia, have introduced or announced some kind of restriction on social media for children.",
+      "zh": "世界其他国家，如法国、希腊、巴西和印度尼西亚，也已推出或宣布了某种针对儿童使用社交媒体的限制。",
+      "start": 70.76,
+      "end": 80.3
+    },
+    {
+      "speaker": "Phil",
+      "en": "Let's have our first headline, and this is from a political news site.",
+      "zh": "让我们来看第一条头条，这条来自一家政治新闻网站。",
+      "start": 80.64,
+      "end": 85.36
+    },
+    {
+      "speaker": "Phil",
+      "en": "The UK social media ban kicks in on May 26.",
+      "zh": "英国社交媒体禁令将于 5 月 26 日生效。",
+      "start": 86.02,
+      "end": 89.5
+    },
+    {
+      "speaker": "",
+      "en": "Here's what to expect.",
+      "zh": "以下是你需要了解的情况。",
+      "start": 90.36,
+      "end": 91.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that headline again from Politico.",
+      "zh": "再听一遍这条来自 Politico 的头条。",
+      "start": 91.46,
+      "end": 93.66
+    },
+    {
+      "speaker": "Becca",
+      "en": "The UK social media ban kicks in on May 26.",
+      "zh": "英国社交媒体禁令将于 5 月 26 日生效。",
+      "start": 94.36,
+      "end": 97.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "Here's what to expect.",
+      "zh": "以下是你需要了解的情况。",
+      "start": 98.14,
+      "end": 99.1
+    },
+    {
+      "speaker": "",
+      "en": "So this headline says when the ban will start and we're going to learn kick in.",
+      "zh": "这条头条说的是禁令何时开始，我们要学习 kick in。",
+      "start": 99.62,
+      "end": 105.34
+    },
+    {
+      "speaker": "Becca",
+      "en": "Yes, in this context kick in means to start operating.",
+      "zh": "是的，在这个语境中，kick in 的意思是开始运作。",
+      "start": 105.62,
+      "end": 109.42
+    },
+    {
+      "speaker": "Becca",
+      "en": "If we say that the regulations kick in from May, it means they apply from May onwards.",
+      "zh": "如果我们说这些规定从 5 月起 kick in，意思是它们从 5 月起适用。",
+      "start": 110.24,
+      "end": 115.14
+    },
+    {
+      "speaker": "Phil",
+      "en": "We often use kick in to talk about machinery.",
+      "zh": "我们经常用 kick in 来谈论机器。",
+      "start": 115.92,
+      "end": 118.46
+    },
+    {
+      "speaker": "",
+      "en": "You can feel the motor kick in when it starts operating.",
+      "zh": "你能感觉到马达启动时开始运转。",
+      "start": 118.8,
+      "end": 122.3
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you drink coffee, you might have to wait a little while for the caffeine to kick in and for you to feel the effects.",
+      "zh": "如果你喝咖啡，你可能需要等一会儿，咖啡因才会起作用，你才会感受到效果。",
+      "start": 123.06,
+      "end": 128.46
+    },
+    {
+      "speaker": "Phil",
+      "en": "And in a piece of music, different instruments kick in at different times. You can really feel the rhythm when the drums kick in.",
+      "zh": "在一首乐曲中，不同的乐器在不同时间加入进来。当鼓声响起时，你真的能感受到节奏。",
+      "start": 129.18,
+      "end": 136.46
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had kick in, begin to have an effect.",
+      "zh": "我们学了 kick in：开始产生效果。",
+      "start": 140.7,
+      "end": 143.96
+    },
+    {
+      "speaker": "",
+      "en": "For example, the club went wild when the beat kicked in.",
+      "zh": "例如，当节拍响起时，俱乐部里的人们都疯狂了。",
+      "start": 147.34,
+      "end": 150.9
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is Learning English from the News. Today we're talking about social media bans for teenagers and children.",
+      "zh": "这里是《Learning English from the News》。今天我们谈的是针对青少年和儿童的社交媒体禁令。",
+      "start": 158.97,
+      "end": 166.81
+    },
+    {
+      "speaker": "Phil",
+      "en": "This announcement comes a year after Australia announced a similar ban.",
+      "zh": "这一宣布是在澳大利亚宣布类似禁令一年之后。",
+      "start": 167.19,
+      "end": 171.39
+    },
+    {
+      "speaker": "Becca",
+      "en": "Some people have criticised the Australian ban for being easy to avoid, with one study finding that 85% of teenagers surveyed continued to use social media platforms.",
+      "zh": "一些人批评澳大利亚的禁令很容易规避，一项研究发现，接受调查的青少年中有 85% 仍继续使用社交媒体平台。",
+      "start": 172.05,
+      "end": 181.99
+    },
+    {
+      "speaker": "Phil",
+      "en": "It's also been suggested that it takes responsibility away from parents and that it could lead teenagers to turn to less well-known and more dangerous corners of the internet.",
+      "zh": "还有人提出，这剥夺了父母的责任，并可能导致青少年转向互联网上不那么知名、更危险的角落。",
+      "start": 182.71,
+      "end": 192.55
+    },
+    {
+      "speaker": "Becca",
+      "en": "The UK government has said that it has learned from the Australian ban and that they will take a tougher approach.",
+      "zh": "英国政府表示，他们已从澳大利亚的禁令中吸取教训，将采取更强硬的做法。",
+      "start": 192.55,
+      "end": 198.45
+    },
+    {
+      "speaker": "Phil",
+      "en": "Our next headline is about this discussion, and this is from the Mirror, a British newspaper.",
+      "zh": "我们的下一条头条与这场讨论有关，来自英国报纸《镜报》（the Mirror）。",
+      "start": 198.95,
+      "end": 203.87
+    },
+    {
+      "speaker": "Phil",
+      "en": "Australians deliver verdict on under 16 social media ban after one year as UK to follow suit.",
+      "zh": "澳大利亚人在 16 岁以下社交媒体禁令实施一年后作出评价，英国将效仿。",
+      "start": 204.93,
+      "end": 212.29
+    },
+    {
+      "speaker": "Becca",
+      "en": "And that headline again from the Mirror: Australians deliver verdict on under-16 social media ban after one year as UK to follow suit.",
+      "zh": "再听一遍这条来自《镜报》的头条：澳大利亚人在 16 岁以下社交媒体禁令实施一年后作出评价，英国将效仿。",
+      "start": 212.81,
+      "end": 220.95
+    },
+    {
+      "speaker": "Phil",
+      "en": "So the headline is saying that Australians are delivering a verdict, saying what they think about the social media ban.",
+      "zh": "这条头条说的是，澳大利亚人正在作出评价，表达他们对社交媒体禁令的看法。",
+      "start": 220.95,
+      "end": 228.91
+    },
+    {
+      "speaker": "Becca",
+      "en": "But we're going to learn the expression follow suit.",
+      "zh": "但我们要学习的是表达 follow suit。",
+      "start": 229.51,
+      "end": 232.73
+    },
+    {
+      "speaker": "Becca",
+      "en": "Now follow suit means to do the same as someone else or follow someone's example.",
+      "zh": "follow suit 的意思是做与他人相同的事情，或效仿某人的做法。",
+      "start": 233.27,
+      "end": 238.03
+    },
+    {
+      "speaker": "Phil",
+      "en": "It originally comes from card games and means to play a card from the same group, like hearts, spades, diamonds, clubs.",
+      "zh": "它最初来自纸牌游戏，意思是从同一组牌中打出一张牌，比如红桃、黑桃、方块、梅花。",
+      "start": 238.69,
+      "end": 245.47
+    },
+    {
+      "speaker": "Phil",
+      "en": "That's the same suit as the last one.",
+      "zh": "与上一张牌是相同的花色。",
+      "start": 246.35,
+      "end": 248.47
+    },
+    {
+      "speaker": "Becca",
+      "en": "Here it means that the UK government is going to do the same thing that the Australian government did.",
+      "zh": "在这里，它的意思是英国政府将做与澳大利亚政府相同的事情。",
+      "start": 248.97,
+      "end": 254.31
+    },
+    {
+      "speaker": "Becca",
+      "en": "But we can use follow suit in almost any context.",
+      "zh": "但我们几乎可以在任何语境中使用 follow suit。",
+      "start": 255.05,
+      "end": 257.89
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had follow suit.",
+      "zh": "我们学了 follow suit。",
+      "start": 262.63,
+      "end": 264.59
+    },
+    {
+      "speaker": "",
+      "en": "Do the same as someone else.",
+      "zh": "做与他人相同的事情。",
+      "start": 265.01,
+      "end": 266.69
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, one restaurant introduced a new menu, so the others all followed suit.",
+      "zh": "例如，一家餐厅推出了新菜单，于是其他餐厅都效仿了。",
+      "start": 270.47,
+      "end": 275.35
+    },
+    {
+      "speaker": "Becca",
+      "en": "This is Learning English from the News from BBC Learning English.",
+      "zh": "这里是 BBC Learning English 的《Learning English from the News》。",
+      "start": 275.35,
+      "end": 283.68
+    },
+    {
+      "speaker": "",
+      "en": "We're talking about social media bans for teenagers and children.",
+      "zh": "我们正在谈论针对青少年和儿童的社交媒体禁令。",
+      "start": 284.16,
+      "end": 287.44
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's not just the UK and Australia that have been looking to introduce social media regulations related to young people.",
+      "zh": "不仅仅是英国和澳大利亚在考虑推出与年轻人有关的社交媒体规定。",
+      "start": 287.9,
+      "end": 294.0
+    },
+    {
+      "speaker": "",
+      "en": "Measures have been proposed or introduced by a number of countries across the world.",
+      "zh": "世界许多国家已经提出或推出了相关措施。",
+      "start": 294.46,
+      "end": 299.38
+    },
+    {
+      "speaker": "Becca",
+      "en": "Measures vary between bans, requirements for parental permission and limits on features that platforms can provide.",
+      "zh": "措施各不相同，包括禁令、家长许可要求，以及对平台可提供功能的限制。",
+      "start": 299.7,
+      "end": 306.04
+    },
+    {
+      "speaker": "Becca",
+      "en": "Now, our next headline is from a story from earlier in the year, and this is from CBC, a Canadian broadcaster.",
+      "zh": "我们的下一条头条来自今年早些时候的一篇报道，出自加拿大广播公司 CBC。",
+      "start": 306.04,
+      "end": 312.94
+    },
+    {
+      "speaker": "Becca",
+      "en": "More countries are pushing for youth social media bans.",
+      "zh": "越来越多国家在推动针对青少年的社交媒体禁令。",
+      "start": 314.32,
+      "end": 317.02
+    },
+    {
+      "speaker": "Becca",
+      "en": "Is the world reaching a tipping point?",
+      "zh": "世界是否正在达到一个临界点？",
+      "start": 317.72,
+      "end": 319.22
+    },
+    {
+      "speaker": "Phil",
+      "en": "That headline again from CBC, more countries are pushing for youth social media bans.",
+      "zh": "再听一遍这条来自 CBC 的头条：越来越多国家在推动针对青少年的社交媒体禁令。",
+      "start": 319.84,
+      "end": 325.0
+    },
+    {
+      "speaker": "",
+      "en": "Is the world reaching a tipping point?",
+      "zh": "世界是否正在达到一个临界点？",
+      "start": 325.64,
+      "end": 327.6
+    },
+    {
+      "speaker": "Becca",
+      "en": "Now this headline is about the number of countries now considering restrictions.",
+      "zh": "这条头条讲的是现在考虑实施限制的国家数量。",
+      "start": 328.22,
+      "end": 332.1
+    },
+    {
+      "speaker": "Becca",
+      "en": "And we're going to learn the expression tipping point.",
+      "zh": "我们要学习的是表达 tipping point。",
+      "start": 333.26,
+      "end": 335.37
+    },
+    {
+      "speaker": "Phil",
+      "en": "A tipping point is when a significant change happens, often when pressure for that to happen has built up over time.",
+      "zh": "tipping point 是重大变化发生的时刻，通常是推动变化的压力随时间累积到一定程度之时。",
+      "start": 336.09,
+      "end": 343.49
+    },
+    {
+      "speaker": "Becca",
+      "en": "It's a metaphor, consider something that is balanced somewhere.",
+      "zh": "这是一个比喻：想象某样东西在某处保持平衡。",
+      "start": 344.27,
+      "end": 347.53
+    },
+    {
+      "speaker": "Becca",
+      "en": "If you keep adding weight to one side, eventually it will tip over, it will reach a tipping point.",
+      "zh": "如果你不断在一侧增加重量，它最终会翻倒，就会达到临界点。",
+      "start": 348.19,
+      "end": 353.63
+    },
+    {
+      "speaker": "Phil",
+      "en": "Now, in the context of this story, as more and more people are concerned about social media companies and are putting pressure on governments, eventually a tipping point may be reached and more bans will be introduced.",
+      "zh": "就这个故事而言，随着越来越多的人对社交媒体公司感到担忧，并向政府施加压力，最终可能达到一个临界点，推出更多禁令。",
+      "start": 354.23,
+      "end": 367.09
+    },
+    {
+      "speaker": "Becca",
+      "en": "We can use tipping point when we think that big changes are about to happen, particularly if we think they could be permanent.",
+      "zh": "当我们认为重大变化即将发生时，尤其是认为这些变化可能是永久性的，就可以使用 tipping point。",
+      "start": 368.21,
+      "end": 374.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, scientists think that the world's climate is at a tipping point, that irreversible changes might be about to happen.",
+      "zh": "例如，科学家认为世界气候正处于临界点，不可逆转的变化可能即将发生。",
+      "start": 376.01,
+      "end": 383.15
+    },
+    {
+      "speaker": "Becca",
+      "en": "We've had tipping point, the point where significant or irreversible changes happen.",
+      "zh": "我们学了 tipping point：重大或不可逆转的变化发生的时刻。",
+      "start": 385.49,
+      "end": 391.17
+    },
+    {
+      "speaker": "Becca",
+      "en": "For example, the situation at work reached a tipping point when they cut our salaries. My whole team quit on the spot.",
+      "zh": "例如，当他们削减我们的工资时，工作中的情况达到了临界点。我的整个团队当场辞职了。",
+      "start": 391.63,
+      "end": 398.41
+    },
+    {
+      "speaker": "Phil",
+      "en": "And that's it for this episode of Learning English from the News.",
+      "zh": "本期《Learning English from the News》就到这里。",
+      "start": 399.09,
+      "end": 402.35
+    },
+    {
+      "speaker": "Becca",
+      "en": "We'll be back next week with another news story.",
+      "zh": "我们下周将带着另一则新闻故事回来。",
+      "start": 402.87,
+      "end": 406.01
+    },
+    {
+      "speaker": "Becca",
+      "en": "And if you liked this programme, you can check out our technology topic page at bbclearningenglish.com.",
+      "zh": "如果你喜欢本期节目，可以在 bbclearningenglish.com 查看我们的科技主题页面。",
+      "start": 406.51,
+      "end": 412.61
+    },
+    {
+      "speaker": "Becca",
+      "en": "The link is also in the notes of this programme.",
+      "zh": "链接也在本期节目的说明中。",
+      "start": 412.61,
+      "end": 414.99
+    },
+    {
+      "speaker": "Becca",
+      "en": "Bye for now.",
+      "zh": "暂时再见。",
+      "start": 415.73,
+      "end": 416.51
+    },
+    {
+      "speaker": "",
+      "en": "Goodbye.",
+      "zh": "再见。",
+      "start": 416.51,
+      "end": 416.75
+    }
+  ],
+  "duration": 421.75,
+  "transcriptSource": "whisper"
+}
