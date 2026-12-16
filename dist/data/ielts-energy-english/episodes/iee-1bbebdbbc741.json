@@ -1,0 +1,1938 @@
+{
+  "id": "iee-1bbebdbbc741",
+  "pid": "1bbebdbbc7415fb54af806d1ca5865d5",
+  "title": "IE 1596: Band 9 Body Paragraphs for IELTS Writing Task 2",
+  "date": "2026-06-05",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/ALLE7889968098.mp3?updated=1778941139",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/06/06/94a02531-a94e-450d-9f6f-8c064ef2f8a7.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1024,
+  "vocab": [
+    {
+      "term": "body paragraph",
+      "definition": "a main paragraph developing one idea",
+      "zh": "主体段落"
+    },
+    {
+      "term": "topic sentence",
+      "definition": "the sentence stating a paragraph's main idea",
+      "zh": "主题句"
+    },
+    {
+      "term": "concession",
+      "definition": "acknowledging the other side of an argument",
+      "zh": "让步"
+    },
+    {
+      "term": "task response",
+      "definition": "how fully a task is answered in IELTS writing",
+      "zh": "任务回应"
+    },
+    {
+      "term": "cohesion and coherence",
+      "definition": "how well ideas are organized and linked",
+      "zh": "衔接与连贯"
+    },
+    {
+      "term": "first and foremost",
+      "definition": "most importantly; first of all",
+      "zh": "首先"
+    },
+    {
+      "term": "flesh it out",
+      "definition": "to add detail to an idea",
+      "zh": "充实它"
+    },
+    {
+      "term": "take a stand",
+      "definition": "to state and defend a position",
+      "zh": "表明立场"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "This is an IELTS Energy Podcast, Episode 1596, Band 9 Body Paragraphs for IELTS Writing Task 2.",
+      "zh": "这是 IELTS Energy 播客第 1596 集，雅思写作任务 2 的 Band 9 主体段落。",
+      "start": 0.0,
+      "end": 8.67
+    },
+    {
+      "speaker": "",
+      "en": "Welcome to the IELTS Energy Podcast from All Ears English downloaded more than 35 million times with examiner-trained IELTS whiz Aubrey Carter and Lindsay McMahon, the English adventurer.",
+      "zh": "欢迎收听 All Ears English 的 IELTS Energy 播客，下载量已超过 3500 万次，主持人是受过考官培训的雅思高手 Aubrey Carter 和“英语探险家”Lindsay McMahon。",
+      "start": 10.43,
+      "end": 27.07
+    },
+    {
+      "speaker": "",
+      "en": "Find out exactly what to include to score high today.",
+      "zh": "今天确切了解要包含什么才能得高分。",
+      "start": 49.39,
+      "end": 59.5
+    },
+    {
+      "speaker": "",
+      "en": "Hello there, Aubrey.",
+      "zh": "你好，Aubrey。",
+      "start": 112.22,
+      "end": 113.18
+    },
+    {
+      "speaker": "",
+      "en": "How's everything going today?",
+      "zh": "今天一切怎么样？",
+      "start": 113.2,
+      "end": 114.18
+    },
+    {
+      "speaker": "",
+      "en": "I'm great.",
+      "zh": "我很好。",
+      "start": 114.24,
+      "end": 114.98
+    },
+    {
+      "speaker": "",
+      "en": "How are you, Lindsay?",
+      "zh": "你好吗，Lindsay？",
+      "start": 115.0,
+      "end": 115.72
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 116.13,
+      "end": 116.39
+    },
+    {
+      "speaker": "",
+      "en": "Feeling great today.",
+      "zh": "今天感觉很好。",
+      "start": 116.43,
+      "end": 117.21
+    },
+    {
+      "speaker": "",
+      "en": "Aubrey.",
+      "zh": "Aubrey。",
+      "start": 117.25,
+      "end": 117.59
+    },
+    {
+      "speaker": "",
+      "en": "I have a question though, because you are working with students on IELTS and hearing from them frequently.",
+      "zh": "我有一个问题，因为你在和雅思学生一起工作，经常听到他们的消息。",
+      "start": 117.61,
+      "end": 122.76
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 122.78,
+      "end": 123.72
+    },
+    {
+      "speaker": "",
+      "en": "So which part of the test do you think students worry about the most?",
+      "zh": "你认为学生最担心考试的哪一部分？",
+      "start": 123.75,
+      "end": 126.89
+    },
+    {
+      "speaker": "",
+      "en": "What is the number one test?",
+      "zh": "第一位的考试是什么？",
+      "start": 126.97,
+      "end": 128.75
+    },
+    {
+      "speaker": "",
+      "en": "Probably writing.",
+      "zh": "大概是写作。",
+      "start": 128.75,
+      "end": 130.06
+    },
+    {
+      "speaker": "",
+      "en": "If you're listening to this podcast and you're most worried about the writing exam, you're not alone.",
+      "zh": "如果你在听这个播客，你最担心写作考试，你并不孤单。",
+      "start": 130.38,
+      "end": 134.69
+    },
+    {
+      "speaker": "",
+      "en": "That's very common.",
+      "zh": "那非常常见。",
+      "start": 134.97,
+      "end": 135.92
+    },
+    {
+      "speaker": "",
+      "en": "A lot of students worry most about speaking, but writing is probably the number one, especially task two.",
+      "zh": "很多学生最担心口语，但写作大概是第一位的，尤其是任务 2。",
+      "start": 135.98,
+      "end": 143.23
+    },
+    {
+      "speaker": "",
+      "en": "I'm excited we're talking about task two today because, especially if you're taking the general exam, you probably feel pretty confident writing that letter.",
+      "zh": "我很兴奋我们今天谈任务 2，因为尤其是如果你参加普通类考试，你大概对写那封信感到相当自信。",
+      "start": 143.33,
+      "end": 149.81
+    },
+    {
+      "speaker": "",
+      "en": "But task two is always pretty difficult.",
+      "zh": "但任务 2 总是相当困难。",
+      "start": 149.85,
+      "end": 152.83
+    },
+    {
+      "speaker": "",
+      "en": "Oh, yeah, complicated, right?",
+      "zh": "哦，对，复杂，对吧？",
+      "start": 152.83,
+      "end": 154.96
+    },
+    {
+      "speaker": "",
+      "en": "We need to know what to include, what not to include.",
+      "zh": "我们需要知道包含什么、不包含什么。",
+      "start": 154.98,
+      "end": 157.66
+    },
+    {
+      "speaker": "",
+      "en": "There are different essay types, like you said.",
+      "zh": "有不同类型的作文，正如你所说。",
+      "start": 157.71,
+      "end": 160.03
+    },
+    {
+      "speaker": "",
+      "en": "So yeah, where do we start today?",
+      "zh": "所以对，我们今天从哪里开始？",
+      "start": 161.03,
+      "end": 162.51
+    },
+    {
+      "speaker": "",
+      "en": "Yeah well.",
+      "zh": "对，好吧。",
+      "start": 162.89,
+      "end": 163.4
+    },
+    {
+      "speaker": "",
+      "en": "So first of all, I think a lot of students aren't sure how to tackle the different essay types.",
+      "zh": "首先，我认为很多学生不确定如何处理不同类型的作文。",
+      "start": 163.41,
+      "end": 167.68
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 168.04,
+      "end": 168.13
+    },
+    {
+      "speaker": "",
+      "en": "You might not be sure what to include in body paragraphs, depending on which type of essay you're writing, right?",
+      "zh": "你可能不确定在主体段落中包含什么，取决于你写哪种类型的作文，对吧？",
+      "start": 168.13,
+      "end": 174.35
+    },
+    {
+      "speaker": "",
+      "en": "Problem solution, argument essay, advantage, disadvantage.",
+      "zh": "问题解决方案、议论文、优势劣势。",
+      "start": 174.41,
+      "end": 177.76
+    },
+    {
+      "speaker": "",
+      "en": "So that is a little tricky.",
+      "zh": "那有点棘手。",
+      "start": 177.8,
+      "end": 179.13
+    },
+    {
+      "speaker": "",
+      "en": "So we're going to teach you today how to write high-scoring body paragraphs for Writing Task 2.",
+      "zh": "所以我们今天将教你如何为写作任务 2 写高分主体段落。",
+      "start": 179.13,
+      "end": 184.56
+    },
+    {
+      "speaker": "",
+      "en": "And then we're going to share a formula for you to follow so that you can score Band 7 or higher on this part of the writing test.",
+      "zh": "然后我们将分享一个公式供你遵循，这样你可以在写作考试的这一部分得分 Band 7 或更高。",
+      "start": 184.98,
+      "end": 191.8
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 191.93,
+      "end": 192.15
+    },
+    {
+      "speaker": "",
+      "en": "And will this advice today go no matter what?",
+      "zh": "今天的建议无论如何都适用吗？",
+      "start": 192.21,
+      "end": 194.16
+    },
+    {
+      "speaker": "",
+      "en": "We're going to address the different types of essays when we teach you about the body paragraph.",
+      "zh": "当我们教你主体段落时，我们将处理不同类型的作文。",
+      "start": 194.2,
+      "end": 198.01
+    },
+    {
+      "speaker": "",
+      "en": "So the body paragraph is kind of like the meat, like the main course, right?",
+      "zh": "主体段落有点像肉，像主菜，对吧？",
+      "start": 198.38,
+      "end": 201.83
+    },
+    {
+      "speaker": "",
+      "en": "Exactly, right?",
+      "zh": "完全正确，对吧？",
+      "start": 201.85,
+      "end": 202.96
+    },
+    {
+      "speaker": "",
+      "en": "We talked about introduction and conclusion in other episodes.",
+      "zh": "我们在其他集里谈了引言和结论。",
+      "start": 202.96,
+      "end": 206.3
+    },
+    {
+      "speaker": "",
+      "en": "Today we're focusing on those body paragraphs, what should go in them and how will that be different for these different essays?",
+      "zh": "今天我们专注于那些主体段落，什么应该放在里面，对于这些不同作文那将如何不同？",
+      "start": 206.36,
+      "end": 212.74
+    },
+    {
+      "speaker": "",
+      "en": "Stay to the end.",
+      "zh": "留到最后。",
+      "start": 213.08,
+      "end": 213.72
+    },
+    {
+      "speaker": "",
+      "en": "We are going to share specifics and what exactly would be included in body paragraphs for one of these essay types.",
+      "zh": "我们将分享细节，以及确切什么将被包含在其中一种作文类型的主体段落中。",
+      "start": 213.74,
+      "end": 220.46
+    },
+    {
+      "speaker": "",
+      "en": "Perfect guys.",
+      "zh": "完美，大家。",
+      "start": 220.72,
+      "end": 221.46
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 234.36,
+      "end": 234.72
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 235.04,
+      "end": 235.76
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 235.98,
+      "end": 236.24
+    },
+    {
+      "speaker": "",
+      "en": "So let's dive into what goes in a body paragraph.",
+      "zh": "让我们深入主体段落中放什么。",
+      "start": 236.26,
+      "end": 240.05
+    },
+    {
+      "speaker": "",
+      "en": "One of the biggest mistakes students make is they're putting new ideas.",
+      "zh": "学生犯的最大错误之一是他们在放新想法。",
+      "start": 240.57,
+      "end": 245.67
+    },
+    {
+      "speaker": "",
+      "en": "In maybe the introduction, the conclusion.",
+      "zh": "也许在引言、结论中。",
+      "start": 245.67,
+      "end": 247.77
+    },
+    {
+      "speaker": "",
+      "en": "That doesn't work because any new ideas in an essay have to be supported with details and examples.",
+      "zh": "那不起作用，因为作文中的任何新想法都必须有细节和例子支持。",
+      "start": 247.83,
+      "end": 254.32
+    },
+    {
+      "speaker": "",
+      "en": "All of that, all substantial information should go in body paragraphs.",
+      "zh": "所有那、所有实质性信息都应该放在主体段落中。",
+      "start": 254.96,
+      "end": 258.9
+    },
+    {
+      "speaker": "",
+      "en": "And it's probably an easy trap to fall into because you think, oh, I just thought of this.",
+      "zh": "那大概是一个容易掉进去的陷阱，因为你想，哦，我刚想到这个。",
+      "start": 258.9,
+      "end": 262.08
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to add this.",
+      "zh": "我要加上这个。",
+      "start": 262.12,
+      "end": 262.88
+    },
+    {
+      "speaker": "",
+      "en": "It'll add value to the essay.",
+      "zh": "它将为作文增值。",
+      "start": 262.9,
+      "end": 264.26
+    },
+    {
+      "speaker": "",
+      "en": "But if you don't build it out or flesh it out, especially in the conclusion, right?",
+      "zh": "但如果你不构建它或充实它，尤其是在结论中，对吧？",
+      "start": 264.28,
+      "end": 269.55
+    },
+    {
+      "speaker": "",
+      "en": "You might think of new ideas.",
+      "zh": "你可能会想到新想法。",
+      "start": 269.93,
+      "end": 271.42
+    },
+    {
+      "speaker": "",
+      "en": "As you're sort of summarizing and finishing, you can't just add them there.",
+      "zh": "当你在总结和结束时，你不能只是把它们加在那里。",
+      "start": 271.51,
+      "end": 276.91
+    },
+    {
+      "speaker": "",
+      "en": "You're going to score six or lower for the task response score if you do that, because every idea must be supported.",
+      "zh": "如果你那样做，你的任务回应分数将是 6 分或更低，因为每个想法都必须得到支持。",
+      "start": 276.95,
+      "end": 283.57
+    },
+    {
+      "speaker": "",
+      "en": "Okay, ouch, six or lower.",
+      "zh": "好，哎哟，6 分或更低。",
+      "start": 283.77,
+      "end": 285.27
+    },
+    {
+      "speaker": "",
+      "en": "That's very specific, important to know.",
+      "zh": "那非常具体，知道很重要。",
+      "start": 285.37,
+      "end": 287.41
+    },
+    {
+      "speaker": "",
+      "en": "So then what does go into the body paragraphs?",
+      "zh": "那么什么确实进入主体段落？",
+      "start": 287.43,
+      "end": 290.56
+    },
+    {
+      "speaker": "",
+      "en": "I mean, it depends on the type of essay we're writing, right?",
+      "zh": "我是说，那取决于我们写的作文类型，对吧？",
+      "start": 290.72,
+      "end": 293.64
+    },
+    {
+      "speaker": "",
+      "en": "Exactly, right.",
+      "zh": "完全正确，对。",
+      "start": 293.67,
+      "end": 294.59
+    },
+    {
+      "speaker": "",
+      "en": "So for each type of essay that you could get on IELTS, it'll look a little different.",
+      "zh": "对于你在雅思中可能得到的每种作文类型，它看起来会稍有不同。",
+      "start": 294.65,
+      "end": 298.96
+    },
+    {
+      "speaker": "",
+      "en": "For the opinion essay let's talk about first.",
+      "zh": "先谈观点作文。",
+      "start": 298.96,
+      "end": 301.44
+    },
+    {
+      "speaker": "",
+      "en": "You will support your own opinion on the topic in both body paragraphs.",
+      "zh": "你将在两个主体段落中支持你自己对话题的观点。",
+      "start": 301.88,
+      "end": 306.63
+    },
+    {
+      "speaker": "",
+      "en": "So we often recommend including a concession in one of these body paragraphs, so that you are acknowledging the other side of the argument.",
+      "zh": "我们经常建议在其中一个主体段落中包含一个让步，这样你承认论证的另一面。",
+      "start": 307.05,
+      "end": 315.45
+    },
+    {
+      "speaker": "",
+      "en": "You could search concession on our blog for more details about what exactly that means.",
+      "zh": "你可以在我们的博客上搜索 concession，了解那确切意味着什么的更多细节。",
+      "start": 315.45,
+      "end": 321.98
+    },
+    {
+      "speaker": "",
+      "en": "Because in order to really answer the whole question, you need to at least acknowledge the other side of the argument.",
+      "zh": "因为为了真正回答整个问题，你需要至少承认论证的另一面。",
+      "start": 323.12,
+      "end": 329.57
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, exactly.",
+      "zh": "对，完全正确。",
+      "start": 329.72,
+      "end": 330.62
+    },
+    {
+      "speaker": "",
+      "en": "Study exactly what that means, guys.",
+      "zh": "确切研究那意味着什么，大家。",
+      "start": 337.04,
+      "end": 338.92
+    },
+    {
+      "speaker": "",
+      "en": "But for now, Aubrey, argument essays.",
+      "zh": "但现在，Aubrey，议论文。",
+      "start": 339.0,
+      "end": 341.25
+    },
+    {
+      "speaker": "",
+      "en": "What do we put in an argument essay?",
+      "zh": "我们在议论文中放什么？",
+      "start": 342.03,
+      "end": 344.02
+    },
+    {
+      "speaker": "",
+      "en": "So an argument essay.",
+      "zh": "所以一篇议论文。",
+      "start": 344.02,
+      "end": 345.69
+    },
+    {
+      "speaker": "",
+      "en": "When you're asked for your opinion on an issue, you usually have the option of either writing an opinion essay or another reason for your opinion in the second body paragraph, or you can write an argument essay.",
+      "zh": "当你被问到你对一个问题的观点时，你通常可以选择写一篇观点作文，或在第二个主体段落中写你观点的另一个理由，或者你可以写一篇议论文。",
+      "start": 346.42,
+      "end": 359.64
+    },
+    {
+      "speaker": "",
+      "en": "And that is where you are supporting one side of the issue in the first body paragraph.",
+      "zh": "那是你在一个主体段落中支持问题一面的地方。",
+      "start": 359.84,
+      "end": 364.24
+    },
+    {
+      "speaker": "",
+      "en": "And then the other side of the issue in the second body paragraph.",
+      "zh": "然后在第二个主体段落中支持问题的另一面。",
+      "start": 364.24,
+      "end": 367.39
+    },
+    {
+      "speaker": "",
+      "en": "So you would have a reason that a lot of people agree with one side of the issue and a reason in the second body paragraph that people disagree that agree with the other side.",
+      "zh": "所以你将有一个很多人同意问题一面的理由，和第二个主体段落中人们不同意、同意另一面的理由。",
+      "start": 367.85,
+      "end": 377.07
+    },
+    {
+      "speaker": "",
+      "en": "And then you need to make sure that your opinion is clear which side you agree with.",
+      "zh": "然后你需要确保你的观点清楚，你同意哪一面。",
+      "start": 377.33,
+      "end": 381.07
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 381.25,
+      "end": 381.74
+    },
+    {
+      "speaker": "",
+      "en": "And I mean this episode is meant to be just a starting point, not exhaustive in terms of what should go into your essay.",
+      "zh": "我是说，这一集只是一个起点，在你的作文中应该放什么方面并不详尽。",
+      "start": 381.75,
+      "end": 387.67
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 397.41,
+      "end": 397.91
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 397.93,
+      "end": 398.27
+    },
+    {
+      "speaker": "",
+      "en": "And, as a little preview, stay to the end of this episode, because we're going to take that essay type, an argument essay, and we're going to dive a little deeper into what exactly would that look like.",
+      "zh": "作为一个小预告，留到这一集的最后，因为我们将采用那种作文类型，一篇议论文，我们将深入一点，那确切看起来像什么。",
+      "start": 398.37,
+      "end": 407.77
+    },
+    {
+      "speaker": "",
+      "en": "What should go in a body paragraph for that essay?",
+      "zh": "那篇作文的主体段落中应该放什么？",
+      "start": 408.21,
+      "end": 411.94
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 427.59,
+      "end": 428.18
+    },
+    {
+      "speaker": "",
+      "en": "And if I'm writing a problem solution essay, Aubrey, what would I put in the body paragraphs then?",
+      "zh": "如果我写一篇问题解决作文，Aubrey，我在主体段落中放什么？",
+      "start": 428.19,
+      "end": 432.77
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 433.31,
+      "end": 433.63
+    },
+    {
+      "speaker": "",
+      "en": "So in one body paragraph will be details about the problem.",
+      "zh": "在一个主体段落中将是关于问题的细节。",
+      "start": 433.73,
+      "end": 437.46
+    },
+    {
+      "speaker": "",
+      "en": "And then in the other body paragraph will be the solution, your idea for how to solve that problem.",
+      "zh": "然后在另一个主体段落中将是解决方案，你解决那个问题的想法。",
+      "start": 437.98,
+      "end": 443.57
+    },
+    {
+      "speaker": "",
+      "en": "And then keep in mind, this is one of those that might have a plural.",
+      "zh": "请记住，这是可能有复数的那种。",
+      "start": 443.57,
+      "end": 446.58
+    },
+    {
+      "speaker": "",
+      "en": "You could be asked, what are the problems or what are the, right?",
+      "zh": "你可能会被问，问题是什么，或者……是什么，对吧？",
+      "start": 446.94,
+      "end": 451.41
+    },
+    {
+      "speaker": "",
+      "en": "It could be a plural.",
+      "zh": "它可能是复数。",
+      "start": 451.45,
+      "end": 452.29
+    },
+    {
+      "speaker": "",
+      "en": "And then what are possible solutions?",
+      "zh": "然后可能的解决方案是什么？",
+      "start": 452.71,
+      "end": 454.8
+    },
+    {
+      "speaker": "",
+      "en": "And if those words are plural, you have to provide two different options, two different possibilities, and then support each of them with supporting details and an example.",
+      "zh": "如果那些词是复数，你必须提供两个不同的选项、两个不同的可能性，然后用支持细节和例子支持每一个。",
+      "start": 455.02,
+      "end": 463.88
+    },
+    {
+      "speaker": "",
+      "en": "Sure.",
+      "zh": "当然。",
+      "start": 463.89,
+      "end": 463.98
+    },
+    {
+      "speaker": "",
+      "en": "So we really have to pay attention in the instructions to the little details.",
+      "zh": "所以我们真的必须注意说明中的小细节。",
+      "start": 463.99,
+      "end": 467.29
+    },
+    {
+      "speaker": "",
+      "en": "Oh my gosh.",
+      "zh": "天哪。",
+      "start": 467.63,
+      "end": 468.09
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 468.13,
+      "end": 468.53
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 468.55,
+      "end": 469.04
+    },
+    {
+      "speaker": "",
+      "en": "And what about advantage, disadvantage?",
+      "zh": "优势劣势呢？",
+      "start": 469.7,
+      "end": 471.28
+    },
+    {
+      "speaker": "",
+      "en": "There's still a few more essay types, right?",
+      "zh": "还有几种作文类型，对吧？",
+      "start": 471.32,
+      "end": 473.33
+    },
+    {
+      "speaker": "",
+      "en": "Oh, there's so many.",
+      "zh": "哦，有这么多。",
+      "start": 473.35,
+      "end": 473.98
+    },
+    {
+      "speaker": "",
+      "en": "I know.",
+      "zh": "我知道。",
+      "start": 474.15,
+      "end": 474.46
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 474.48,
+      "end": 475.09
+    },
+    {
+      "speaker": "",
+      "en": "So if you're asked to provide the advantages and disadvantages of something, some topic in the first body paragraph provide advantages.",
+      "zh": "如果你被要求提供某事、某个话题的优势和劣势，在第一个主体段落中提供优势。",
+      "start": 475.09,
+      "end": 482.41
+    },
+    {
+      "speaker": "",
+      "en": "In the second body paragraph, disadvantages.",
+      "zh": "在第二个主体段落中，劣势。",
+      "start": 482.77,
+      "end": 485.05
+    },
+    {
+      "speaker": "",
+      "en": "And again, look for that plural.",
+      "zh": "再次，寻找那个复数。",
+      "start": 485.21,
+      "end": 486.71
+    },
+    {
+      "speaker": "",
+      "en": "If it just says advantage, disadvantage, you can provide one of each.",
+      "zh": "如果它只说 advantage、disadvantage，你可以各提供一个。",
+      "start": 487.13,
+      "end": 490.54
+    },
+    {
+      "speaker": "",
+      "en": "But if it's a plural, which it usually is, it usually says what are the advantages and disadvantages.",
+      "zh": "但如果它是复数，通常是，它通常说优势和劣势是什么。",
+      "start": 490.86,
+      "end": 495.46
+    },
+    {
+      "speaker": "",
+      "en": "You need to provide two.",
+      "zh": "你需要提供两个。",
+      "start": 495.85,
+      "end": 497.08
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 497.08,
+      "end": 497.77
+    },
+    {
+      "speaker": "",
+      "en": "And then there's mixed essays.",
+      "zh": "然后有混合作文。",
+      "start": 497.79,
+      "end": 499.21
+    },
+    {
+      "speaker": "",
+      "en": "Oh my gosh.",
+      "zh": "天哪。",
+      "start": 499.55,
+      "end": 499.95
+    },
+    {
+      "speaker": "",
+      "en": "What is a mixed essay?",
+      "zh": "什么是混合作文？",
+      "start": 500.03,
+      "end": 500.97
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 501.15,
+      "end": 501.39
+    },
+    {
+      "speaker": "",
+      "en": "These are often called double question essays, because what this is is there are two questions that are a mix of these different essay types, right?",
+      "zh": "这些经常被称为双问题作文，因为这是两个问题，是这些不同作文类型的混合，对吧？",
+      "start": 501.41,
+      "end": 508.64
+    },
+    {
+      "speaker": "",
+      "en": "It might be a problem and advantages, right?",
+      "zh": "它可能是一个问题和优势，对吧？",
+      "start": 508.92,
+      "end": 513.31
+    },
+    {
+      "speaker": "",
+      "en": "So it could take two pieces of these different essays.",
+      "zh": "它可以取这些不同作文的两个部分。",
+      "start": 513.33,
+      "end": 516.26
+    },
+    {
+      "speaker": "",
+      "en": "Or it might be like disadvantages and your opinion.",
+      "zh": "或者它可能是劣势和你的观点。",
+      "start": 516.26,
+      "end": 519.62
+    },
+    {
+      "speaker": "",
+      "en": "So the way to tackle this, there's always two questions and you just tackle that first question in the first body paragraph, answer it very fully with your idea and then support for your idea and example.",
+      "zh": "处理这个的方法是，总是有两个问题，你只在第一个主体段落中处理第一个问题，用你的想法、然后对你的想法的支持和例子非常充分地回答它。",
+      "start": 520.2,
+      "end": 533.16
+    },
+    {
+      "speaker": "",
+      "en": "And the second body paragraph, you're answering that second question. whatever it is.",
+      "zh": "第二个主体段落，你在回答第二个问题，无论它是什么。",
+      "start": 533.66,
+      "end": 538.21
+    },
+    {
+      "speaker": "",
+      "en": "So let's give an example here of a mixed essay for students who aren't familiar with these yet.",
+      "zh": "让我们在这里为还不熟悉这些的学生给出一个混合作文的例子。",
+      "start": 538.71,
+      "end": 543.68
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 543.7,
+      "end": 543.98
+    },
+    {
+      "speaker": "",
+      "en": "So this is a question, a mixed essay question here then?",
+      "zh": "所以这是一个问题，这里是一个混合作文问题？",
+      "start": 544.0,
+      "end": 546.44
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 546.72,
+      "end": 546.94
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 546.96,
+      "end": 547.06
+    },
+    {
+      "speaker": "",
+      "en": "Here it is.",
+      "zh": "它在这里。",
+      "start": 547.1,
+      "end": 547.57
+    },
+    {
+      "speaker": "",
+      "en": "In their advertising, businesses nowadays usually emphasize that their products are new in some way.",
+      "zh": "在他们的广告中，如今企业通常强调他们的产品在某种程度上是新的。",
+      "start": 547.83,
+      "end": 553.92
+    },
+    {
+      "speaker": "",
+      "en": "Why is this?",
+      "zh": "为什么是这样？",
+      "start": 554.2,
+      "end": 554.94
+    },
+    {
+      "speaker": "",
+      "en": "And do you think it is a positive or a negative development?",
+      "zh": "你认为这是一个积极还是消极的发展？",
+      "start": 555.5,
+      "end": 559.08
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so you see this double question.",
+      "zh": "好，所以你看到这个双问题。",
+      "start": 559.08,
+      "end": 561.47
+    },
+    {
+      "speaker": "",
+      "en": "And the best way to tackle an essay like this, and these are more and more common on test day.",
+      "zh": "处理像这样的作文的最好方法，这些在考试那天越来越常见。",
+      "start": 561.93,
+      "end": 565.55
+    },
+    {
+      "speaker": "",
+      "en": "There's a very good chance you'll get a double question essay, a mixed essay.",
+      "zh": "你很有可能得到一个双问题作文，一个混合作文。",
+      "start": 565.58,
+      "end": 569.44
+    },
+    {
+      "speaker": "",
+      "en": "Is that first question?",
+      "zh": "那是第一个问题吗？",
+      "start": 570.08,
+      "end": 571.36
+    },
+    {
+      "speaker": "",
+      "en": "Why is this right?",
+      "zh": "为什么是这样，对吧？",
+      "start": 571.44,
+      "end": 572.73
+    },
+    {
+      "speaker": "",
+      "en": "What is the cause of this is what that means.",
+      "zh": "这的原因是什么是那意味着的。",
+      "start": 572.99,
+      "end": 575.13
+    },
+    {
+      "speaker": "",
+      "en": "So this is really causes and causes. positive or negative development.",
+      "zh": "所以这真的是原因和……积极或消极发展。",
+      "start": 575.15,
+      "end": 579.16
+    },
+    {
+      "speaker": "",
+      "en": "So it really causes an opinion if you break this down.",
+      "zh": "所以如果你分解这个，它真的是原因和观点。",
+      "start": 579.18,
+      "end": 581.76
+    },
+    {
+      "speaker": "",
+      "en": "So in that first body paragraph, answer that question, why is this?",
+      "zh": "在第一个主体段落中，回答那个问题，为什么是这样？",
+      "start": 582.06,
+      "end": 585.67
+    },
+    {
+      "speaker": "",
+      "en": "What is your opinion?",
+      "zh": "你的观点是什么？",
+      "start": 586.13,
+      "end": 587.1
+    },
+    {
+      "speaker": "",
+      "en": "What do you think is a reason this is happening?",
+      "zh": "你认为这是发生的一个原因是什么？",
+      "start": 587.18,
+      "end": 589.87
+    },
+    {
+      "speaker": "",
+      "en": "And then the second body paragraph will answer the second question.",
+      "zh": "然后第二个主体段落将回答第二个问题。",
+      "start": 589.87,
+      "end": 592.73
+    },
+    {
+      "speaker": "",
+      "en": "Do you think it is a positive or negative development?",
+      "zh": "你认为这是一个积极还是消极的发展？",
+      "start": 592.95,
+      "end": 595.41
+    },
+    {
+      "speaker": "",
+      "en": "Your opinion.",
+      "zh": "你的观点。",
+      "start": 595.75,
+      "end": 596.36
+    },
+    {
+      "speaker": "",
+      "en": "That's really an opinion essay, your opinion about, and you can't really in the time and in one body paragraph say both.",
+      "zh": "那真的是一篇观点作文，你关于……的观点，你不能真的在时间和一个主体段落中说两者。",
+      "start": 596.38,
+      "end": 603.83
+    },
+    {
+      "speaker": "",
+      "en": "I think there are positives and negatives.",
+      "zh": "我认为有积极和消极。",
+      "start": 603.89,
+      "end": 605.35
+    },
+    {
+      "speaker": "",
+      "en": "Take a stand and defend the stand of whether it's positive or negative.",
+      "zh": "采取立场并捍卫它是积极还是消极的立场。",
+      "start": 605.41,
+      "end": 609.62
+    },
+    {
+      "speaker": "",
+      "en": "Okay, excellent.",
+      "zh": "好，太好了。",
+      "start": 610.06,
+      "end": 610.83
+    },
+    {
+      "speaker": "",
+      "en": "All right, Aubrey, we are back from break.",
+      "zh": "好，Aubrey，我们休息回来了。",
+      "start": 663.79,
+      "end": 665.3
+    },
+    {
+      "speaker": "",
+      "en": "Should we do an example here?",
+      "zh": "我们应该在这里做一个例子吗？",
+      "start": 665.44,
+      "end": 666.58
+    },
+    {
+      "speaker": "",
+      "en": "What do you think?",
+      "zh": "你觉得怎么样？",
+      "start": 666.62,
+      "end": 667.44
+    },
+    {
+      "speaker": "",
+      "en": "Yes, we're going to give you an example for an argument essay.",
+      "zh": "对，我们将给你一个议论文的例子。",
+      "start": 667.46,
+      "end": 671.05
+    },
+    {
+      "speaker": "",
+      "en": "You'd need two body paragraphs, of course, which describe two sides of the issue for an argument essay.",
+      "zh": "你当然需要两个主体段落，它们描述议论文问题的两面。",
+      "start": 671.89,
+      "end": 677.49
+    },
+    {
+      "speaker": "",
+      "en": "We're going to give you a structure here for each of these body paragraphs.",
+      "zh": "我们将在这里为这些主体段落中的每一个给你一个结构。",
+      "start": 677.87,
+      "end": 681.82
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 681.83,
+      "end": 682.26
+    },
+    {
+      "speaker": "",
+      "en": "So for sentence one, Aubrey, what comes first in that body paragraph?",
+      "zh": "对于第一句，Aubrey，在那个主体段落中什么先来？",
+      "start": 682.46,
+      "end": 687.36
+    },
+    {
+      "speaker": "",
+      "en": "So in that first body paragraph, sentence one is a topic sentence.",
+      "zh": "在第一个主体段落中，第一句是一个主题句。",
+      "start": 687.62,
+      "end": 691.17
+    },
+    {
+      "speaker": "",
+      "en": "This is a basic summary of what you're going to talk about.",
+      "zh": "这是你将谈论什么的基本总结。",
+      "start": 691.63,
+      "end": 694.25
+    },
+    {
+      "speaker": "",
+      "en": "You are going to present the main idea of the paragraph.",
+      "zh": "你将呈现段落的主旨。",
+      "start": 694.62,
+      "end": 697.72
+    },
+    {
+      "speaker": "",
+      "en": "So for example, if the topic asks about co-ed schools, what could your first sentence be?",
+      "zh": "比如，如果话题问男女同校学校，你的第一句可以是什么？",
+      "start": 698.18,
+      "end": 702.7
+    },
+    {
+      "speaker": "",
+      "en": "You could say, there are many reasons to support co-ed schools.",
+      "zh": "你可以说，有很多理由支持男女同校学校。",
+      "start": 702.7,
+      "end": 705.92
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, so you are just opening with this main idea, right?",
+      "zh": "对，所以你只是以这个主旨开场，对吧？",
+      "start": 706.52,
+      "end": 710.69
+    },
+    {
+      "speaker": "",
+      "en": "This is what I'm going to cover in this paragraph.",
+      "zh": "这是我将在这个段落中涵盖的。",
+      "start": 710.79,
+      "end": 714.96
+    },
+    {
+      "speaker": "",
+      "en": "And then in sentence two, we would give our first reason.",
+      "zh": "然后在第二句中，我们将给出我们的第一个理由。",
+      "start": 714.98,
+      "end": 717.84
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "没错。",
+      "start": 717.84,
+      "end": 718.29
+    },
+    {
+      "speaker": "",
+      "en": "So tell us about this.",
+      "zh": "告诉我们关于这个。",
+      "start": 718.43,
+      "end": 719.53
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 719.91,
+      "end": 720.13
+    },
+    {
+      "speaker": "",
+      "en": "You're going to give the reason for what you are saying in your topic sentence.",
+      "zh": "你将给出你在主题句中说的话的理由。",
+      "start": 720.17,
+      "end": 724.09
+    },
+    {
+      "speaker": "",
+      "en": "And you, of course, want to use linking words.",
+      "zh": "你当然想使用连接词。",
+      "start": 724.35,
+      "end": 726.16
+    },
+    {
+      "speaker": "",
+      "en": "So, for example, if that was your first sentence.",
+      "zh": "比如，如果那是你的第一句。",
+      "start": 726.6,
+      "end": 729.38
+    },
+    {
+      "speaker": "",
+      "en": "There are many reasons to support co-ed schools.",
+      "zh": "有很多理由支持男女同校学校。",
+      "start": 729.38,
+      "end": 732.64
+    },
+    {
+      "speaker": "",
+      "en": "Your second sentence could be first and foremost, there is a lot to learn by attending school with the opposite gender.",
+      "zh": "你的第二句可以是：首先，与异性一起上学有很多可以学习的东西。",
+      "start": 733.0,
+      "end": 739.82
+    },
+    {
+      "speaker": "",
+      "en": "So you are introducing here the reason for your opinion.",
+      "zh": "所以你在这里介绍你观点的理由。",
+      "start": 740.3,
+      "end": 745.24
+    },
+    {
+      "speaker": "",
+      "en": "And you're really getting in some good vocabulary there too, right?",
+      "zh": "你也在那里加入了一些很好的词汇，对吧？",
+      "start": 745.24,
+      "end": 748.82
+    },
+    {
+      "speaker": "",
+      "en": "Yes, right.",
+      "zh": "对，没错。",
+      "start": 748.84,
+      "end": 749.48
+    },
+    {
+      "speaker": "",
+      "en": "You want to be sure.",
+      "zh": "你想确保。",
+      "start": 749.54,
+      "end": 750.22
+    },
+    {
+      "speaker": "",
+      "en": "Don't use the exact words from the topic.",
+      "zh": "不要使用话题中的确切词语。",
+      "start": 750.26,
+      "end": 752.7
+    },
+    {
+      "speaker": "",
+      "en": "Use synonyms.",
+      "zh": "使用同义词。",
+      "start": 753.08,
+      "end": 753.73
+    },
+    {
+      "speaker": "",
+      "en": "And that linking phrase is very high-scoring, first and foremost.",
+      "zh": "那个连接短语得分非常高，first and foremost（首先）。",
+      "start": 753.83,
+      "end": 756.73
+    },
+    {
+      "speaker": "",
+      "en": "And then, in sentences three through six, we're going to add more detail.",
+      "zh": "然后，在第三到第六句中，我们将添加更多细节。",
+      "start": 757.15,
+      "end": 760.76
+    },
+    {
+      "speaker": "",
+      "en": "Right, exactly right, you don't.",
+      "zh": "没错，完全正确，你不……",
+      "start": 760.77,
+      "end": 763.74
+    },
+    {
+      "speaker": "",
+      "en": "The worst thing you can do is now have another reason and another reason, because you could probably think of a lot of reasons.",
+      "zh": "你能做的最糟糕的事情是现在有另一个理由和另一个理由，因为你大概能想出很多理由。",
+      "start": 763.78,
+      "end": 770.51
+    },
+    {
+      "speaker": "",
+      "en": "That is a low scoring essay.",
+      "zh": "那是一篇低分作文。",
+      "start": 770.82,
+      "end": 772.08
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, stick with this one reason, and now you're going to support it.",
+      "zh": "对，坚持这一个理由，现在你将支持它。",
+      "start": 772.34,
+      "end": 776.38
+    },
+    {
+      "speaker": "",
+      "en": "This is a huge part of the task response score.",
+      "zh": "这是任务回应分数的很大一部分。",
+      "start": 776.54,
+      "end": 779.07
+    },
+    {
+      "speaker": "",
+      "en": "The examiner is looking for how well you are supporting your ideas.",
+      "zh": "考官在寻找你支持你的想法有多好。",
+      "start": 779.09,
+      "end": 782.38
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I love that idea.",
+      "zh": "对，我喜欢那个想法。",
+      "start": 782.61,
+      "end": 783.79
+    },
+    {
+      "speaker": "",
+      "en": "I love it.",
+      "zh": "我喜欢它。",
+      "start": 783.89,
+      "end": 784.27
+    },
+    {
+      "speaker": "",
+      "en": "It's important.",
+      "zh": "它很重要。",
+      "start": 784.49,
+      "end": 784.97
+    },
+    {
+      "speaker": "",
+      "en": "Don't be shallow.",
+      "zh": "不要肤浅。",
+      "start": 785.11,
+      "end": 785.99
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "没错。",
+      "start": 786.51,
+      "end": 786.72
+    },
+    {
+      "speaker": "",
+      "en": "Go deeper.",
+      "zh": "深入一点。",
+      "start": 786.86,
+      "end": 787.46
+    },
+    {
+      "speaker": "",
+      "en": "Go a little bit deeper.",
+      "zh": "再深入一点。",
+      "start": 787.68,
+      "end": 788.7
+    },
+    {
+      "speaker": "",
+      "en": "Make sure it's well supported.",
+      "zh": "确保它得到很好的支持。",
+      "start": 788.74,
+      "end": 790.14
+    },
+    {
+      "speaker": "",
+      "en": "So important.",
+      "zh": "如此重要。",
+      "start": 790.38,
+      "end": 791.42
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "完全正确。",
+      "start": 791.44,
+      "end": 791.88
+    },
+    {
+      "speaker": "",
+      "en": "So relevant details.",
+      "zh": "所以相关的细节。",
+      "start": 791.94,
+      "end": 793.09
+    },
+    {
+      "speaker": "",
+      "en": "And then, of course, examples.",
+      "zh": "然后，当然，例子。",
+      "start": 793.43,
+      "end": 795.43
+    },
+    {
+      "speaker": "",
+      "en": "You can use personal examples, fake research if needed.",
+      "zh": "你可以使用个人例子。如有需要，虚假研究。",
+      "start": 796.09,
+      "end": 800.36
+    },
+    {
+      "speaker": "",
+      "en": "You do not have to use statistics that are actually real and you don't have to have statistics at all.",
+      "zh": "你不必使用实际上真实的统计数据，你根本不必有统计数据。",
+      "start": 800.8,
+      "end": 806.08
+    },
+    {
+      "speaker": "",
+      "en": "You can draw from your personal life.",
+      "zh": "你可以从你的个人生活中汲取。",
+      "start": 806.16,
+      "end": 808.93
+    },
+    {
+      "speaker": "",
+      "en": "Even if you aren't personally connected to it, likely you know someone who is.",
+      "zh": "即使你个人与它没有联系，你很可能认识一个有联系的人。",
+      "start": 809.95,
+      "end": 813.85
+    },
+    {
+      "speaker": "",
+      "en": "You could write something about them or you could also make that up to have an example that supports your idea.",
+      "zh": "你可以写一些关于他们的事情，或者你也可以编造那来有一个支持你想法的例子。",
+      "start": 813.87,
+      "end": 819.82
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 820.04,
+      "end": 820.66
+    },
+    {
+      "speaker": "",
+      "en": "I think a lot of people are probably surprised to learn that we can use fake research, but it makes sense.",
+      "zh": "我认为很多人大概会惊讶地了解到我们可以使用虚假研究，但那有道理。",
+      "start": 820.68,
+      "end": 824.65
+    },
+    {
+      "speaker": "",
+      "en": "The examiner doesn't expect you to have facts memorized about all these potential topics, right?",
+      "zh": "考官不指望你记住关于所有这些潜在话题的事实，对吧？",
+      "start": 825.29,
+      "end": 831.42
+    },
+    {
+      "speaker": "",
+      "en": "So making something up is totally okay.",
+      "zh": "所以编造一些东西完全没问题。",
+      "start": 831.48,
+      "end": 833.61
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 833.62,
+      "end": 833.83
+    },
+    {
+      "speaker": "",
+      "en": "And they're not going to fact check you.",
+      "zh": "他们不会核实你。",
+      "start": 833.85,
+      "end": 835.23
+    },
+    {
+      "speaker": "",
+      "en": "They're not going to Google it.",
+      "zh": "他们不会去 Google 它。",
+      "start": 835.25,
+      "end": 836.53
+    },
+    {
+      "speaker": "",
+      "en": "So you can say in a survey of just give, make it make sense, make it logical.",
+      "zh": "所以你可以在一项调查中说，只需给出，让它有道理，让它合乎逻辑。",
+      "start": 836.55,
+      "end": 842.14
+    },
+    {
+      "speaker": "",
+      "en": "And that absolutely works.",
+      "zh": "那绝对有效。",
+      "start": 842.34,
+      "end": 843.7
+    },
+    {
+      "speaker": "",
+      "en": "You're aiming for five to six sentences total for a body paragraph.",
+      "zh": "你的目标是主体段落总共五到六句话。",
+      "start": 843.72,
+      "end": 848.51
+    },
+    {
+      "speaker": "",
+      "en": "So you have that introduction, that topic sentence.",
+      "zh": "所以你有那个引言，那个主题句。",
+      "start": 848.87,
+      "end": 851.72
+    },
+    {
+      "speaker": "",
+      "en": "And then you're sharing the reason, right?",
+      "zh": "然后你分享理由，对吧？",
+      "start": 851.72,
+      "end": 854.62
+    },
+    {
+      "speaker": "",
+      "en": "Your idea.",
+      "zh": "你的想法。",
+      "start": 854.7,
+      "end": 855.42
+    },
+    {
+      "speaker": "",
+      "en": "And then three to four sentences of details.",
+      "zh": "然后三到四句细节。",
+      "start": 855.47,
+      "end": 859.72
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 860.08,
+      "end": 860.38
+    },
+    {
+      "speaker": "",
+      "en": "One example.",
+      "zh": "一个例子。",
+      "start": 860.42,
+      "end": 861.12
+    },
+    {
+      "speaker": "",
+      "en": "That is a strong body paragraph.",
+      "zh": "那是一个强有力的主体段落。",
+      "start": 861.51,
+      "end": 863.07
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 863.17,
+      "end": 863.55
+    },
+    {
+      "speaker": "",
+      "en": "This is going to get us beyond that six.",
+      "zh": "这将让我们超过那个六分。",
+      "start": 863.61,
+      "end": 865.35
+    },
+    {
+      "speaker": "",
+      "en": "If we get stuck at the band six, we probably won't get the score we need to move on with our lives.",
+      "zh": "如果我们卡在 Band 6，我们大概不会得到我们需要继续生活的分数。",
+      "start": 865.63,
+      "end": 870.24
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "没错。",
+      "start": 870.8,
+      "end": 871.77
+    },
+    {
+      "speaker": "",
+      "en": "It's interesting.",
+      "zh": "这很有意思。",
+      "start": 871.87,
+      "end": 872.41
+    },
+    {
+      "speaker": "",
+      "en": "This is about the task response score, right?",
+      "zh": "这是关于任务回应分数的，对吧？",
+      "start": 872.43,
+      "end": 874.37
+    },
+    {
+      "speaker": "",
+      "en": "You could still get a very high vocabulary score, a high grammar score.",
+      "zh": "你仍然可以得到非常高的词汇分数、高的语法分数。",
+      "start": 874.93,
+      "end": 878.74
+    },
+    {
+      "speaker": "",
+      "en": "And if you... get a low task response score, that overall score, it's hard to get a seven or higher.",
+      "zh": "如果你得到低的任务回应分数，那个总分，很难得到七分或更高。",
+      "start": 878.92,
+      "end": 884.73
+    },
+    {
+      "speaker": "",
+      "en": "So you could get a Band 9 for task response.",
+      "zh": "所以你可以为任务回应得到 Band 9。",
+      "start": 884.75,
+      "end": 887.84
+    },
+    {
+      "speaker": "",
+      "en": "And even if you get six for grammar, you still could get the overall seven you need.",
+      "zh": "即使你语法得到六分，你仍然可以得到你需要的总分七分。",
+      "start": 887.94,
+      "end": 891.98
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 892.06,
+      "end": 892.35
+    },
+    {
+      "speaker": "",
+      "en": "Good reason to include everything we need in that body paragraph.",
+      "zh": "在那个主体段落中包含我们需要的一切的好理由。",
+      "start": 892.47,
+      "end": 895.33
+    },
+    {
+      "speaker": "",
+      "en": "Aubrey, anything else we need to know here today?",
+      "zh": "Aubrey，今天我们还需要知道什么吗？",
+      "start": 895.67,
+      "end": 897.62
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, we want to make sure that we point out at the end of body paragraphs.",
+      "zh": "对，我们想确保我们在主体段落的结尾指出。",
+      "start": 897.78,
+      "end": 901.03
+    },
+    {
+      "speaker": "",
+      "en": "You should not summarize what you've said.",
+      "zh": "你不应该总结你说过的话。",
+      "start": 901.37,
+      "end": 903.39
+    },
+    {
+      "speaker": "",
+      "en": "That will all come in your conclusion paragraph.",
+      "zh": "那都将出现在你的结论段落中。",
+      "start": 903.77,
+      "end": 906.33
+    },
+    {
+      "speaker": "",
+      "en": "So your body paragraph should just be this structure that we've laid out, no summary sentence, right?",
+      "zh": "所以你的主体段落应该只是我们制定的这个结构，没有总结句，对吧？",
+      "start": 906.73,
+      "end": 912.1
+    },
+    {
+      "speaker": "",
+      "en": "So if you stick to this structure, it will be a very organized essay.",
+      "zh": "如果你坚持这个结构，它将是一篇非常有组织的作文。",
+      "start": 912.14,
+      "end": 915.51
+    },
+    {
+      "speaker": "",
+      "en": "Not only will your task response score be high, but also your cohesion coherence score, which is about how organized you are.",
+      "zh": "不仅你的任务回应分数将高，而且你的衔接连贯分数，即你有多有组织。",
+      "start": 915.91,
+      "end": 922.0
+    },
+    {
+      "speaker": "",
+      "en": "If you have good linking phrases, right?",
+      "zh": "如果你有好的连接短语，对吧？",
+      "start": 922.34,
+      "end": 924.38
+    },
+    {
+      "speaker": "",
+      "en": "Both of those scores will be higher.",
+      "zh": "那两个分数都将更高。",
+      "start": 924.52,
+      "end": 925.87
+    },
+    {
+      "speaker": "",
+      "en": "Make sure you're using a lot of different topics when you practice.",
+      "zh": "确保你在练习时使用很多不同的话题。",
+      "start": 926.19,
+      "end": 929.17
+    },
+    {
+      "speaker": "",
+      "en": "First of all, make sure you're practicing a lot.",
+      "zh": "首先，确保你练习很多。",
+      "start": 929.2,
+      "end": 931.86
+    },
+    {
+      "speaker": "",
+      "en": "There's heavy use of practice here, guys, and always answering different types of questions.",
+      "zh": "这里大量使用练习，大家，总是回答不同类型的问题。",
+      "start": 931.94,
+      "end": 937.58
+    },
+    {
+      "speaker": "",
+      "en": "Yes, exactly.",
+      "zh": "对，完全正确。",
+      "start": 937.58,
+      "end": 938.97
+    },
+    {
+      "speaker": "",
+      "en": "For each of these different types of essays you have to have written many practice essays to get the timing down, to know how can you follow this structure and be able to be confident on test day, going in knowing I can do this easily in my practice so I'm going to be fine on test day.",
+      "zh": "对于这些不同类型的作文中的每一种，你必须写很多练习作文来掌握时间，知道你如何遵循这个结构，并能在考试那天自信，走进去知道我在练习中可以轻松做到这个，所以我在考试那天会没事。",
+      "start": 939.03,
+      "end": 955.36
+    },
+    {
+      "speaker": "",
+      "en": "All right, guys.",
+      "zh": "好的，大家。",
+      "start": 955.66,
+      "end": 956.64
+    },
+    {
+      "speaker": "",
+      "en": "So go forward here with this structure.",
+      "zh": "用这个结构前进。",
+      "start": 956.76,
+      "end": 959.17
+    },
+    {
+      "speaker": "",
+      "en": "Make this a habit for you.",
+      "zh": "让这成为你的习惯。",
+      "start": 959.77,
+      "end": 960.99
+    },
+    {
+      "speaker": "",
+      "en": "And this will start to build your template to get that seven or higher overall on writing.",
+      "zh": "这将开始建立你的模板，在写作中总体得到七分或更高。",
+      "start": 961.25,
+      "end": 965.89
+    },
+    {
+      "speaker": "",
+      "en": "One other episode you could check out right now, guys, is IELTS Energy 1593.",
+      "zh": "大家，你们现在可以查看的另一集是 IELTS Energy 1593。",
+      "start": 966.47,
+      "end": 970.56
+    },
+    {
+      "speaker": "",
+      "en": "Do you find this vocabulary heartwarming?",
+      "zh": "你觉得这个词汇暖心吗？",
+      "start": 970.64,
+      "end": 973.91
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 973.91,
+      "end": 974.39
+    },
+    {
+      "speaker": "",
+      "en": "Go check that one out.",
+      "zh": "去看看那集。",
+      "start": 974.41,
+      "end": 975.36
+    },
+    {
+      "speaker": "",
+      "en": "Some great vocab for IELTS speaking.",
+      "zh": "一些很好的雅思口语词汇。",
+      "start": 975.54,
+      "end": 977.66
+    },
+    {
+      "speaker": "",
+      "en": "Scroll up if you missed that one.",
+      "zh": "如果你错过了那集，往上翻。",
+      "start": 977.72,
+      "end": 979.09
+    },
+    {
+      "speaker": "",
+      "en": "Any other final thought for today?",
+      "zh": "今天还有其他最后想法吗？",
+      "start": 979.2,
+      "end": 981.13
+    },
+    {
+      "speaker": "",
+      "en": "I think it's so important to recognize that if you are stressed about the writing exam, you're not alone.",
+      "zh": "我认为认识到如果你对写作考试感到压力，你并不孤单，这非常重要。",
+      "start": 981.77,
+      "end": 986.53
+    },
+    {
+      "speaker": "",
+      "en": "A lot of students are most worried about the writing exam.",
+      "zh": "很多学生最担心写作考试。",
+      "start": 987.04,
+      "end": 989.8
+    },
+    {
+      "speaker": "",
+      "en": "But if you have strategies, if you know what to expect and you have practiced, if you have a structure like today's for body paragraphs, you'll be much more confident knowing that you'll get the score that you need.",
+      "zh": "但如果你有策略，如果你知道期待什么并且你练习过，如果你有像今天这样的主体段落结构，你将更有信心知道你将得到你需要的分数。",
+      "start": 990.02,
+      "end": 999.46
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I love it.",
+      "zh": "对，我喜欢。",
+      "start": 999.65,
+      "end": 1000.48
+    },
+    {
+      "speaker": "",
+      "en": "I'm glad we went into this level of detail today, Aubrey.",
+      "zh": "我很高兴我们今天深入到这个细节程度，Aubrey。",
+      "start": 1000.52,
+      "end": 1002.87
+    },
+    {
+      "speaker": "",
+      "en": "And we'll be back here very soon.",
+      "zh": "我们很快将回到这里。",
+      "start": 1003.33,
+      "end": 1004.59
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 1004.86,
+      "end": 1005.05
+    },
+    {
+      "speaker": "",
+      "en": "You have a good rest of your day.",
+      "zh": "祝你今天剩余时间愉快。",
+      "start": 1005.08,
+      "end": 1006.14
+    },
+    {
+      "speaker": "",
+      "en": "See you guys next time.",
+      "zh": "下次见，大家。",
+      "start": 1006.54,
+      "end": 1007.3
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好的。",
+      "start": 1007.62,
+      "end": 1007.87
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "拜拜。",
+      "start": 1007.91,
+      "end": 1008.15
+    },
+    {
+      "speaker": "",
+      "en": "Thanks for listening to IELTS Energy.",
+      "zh": "感谢收听 IELTS Energy。",
+      "start": 1012.67,
+      "end": 1014.79
+    }
+  ]
+}

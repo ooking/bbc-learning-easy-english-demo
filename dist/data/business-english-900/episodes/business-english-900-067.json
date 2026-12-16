@@ -1,0 +1,272 @@
+{
+  "id": "business-english-900-067",
+  "pid": "2011370352969650176",
+  "title": "Track 7-2",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/14452a77-66fb-48ff-b881-013fa649c77d.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/14452a77-66fb-48ff-b881-013fa649c77d.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 169,
+  "vocab": [
+    {
+      "term": "processing trade",
+      "definition": "trade where goods are processed for a fee",
+      "zh": "加工贸易"
+    },
+    {
+      "term": "assembly",
+      "definition": "putting parts together",
+      "zh": "组装"
+    },
+    {
+      "term": "processing charge",
+      "definition": "the fee for processing goods",
+      "zh": "加工费"
+    },
+    {
+      "term": "finished products",
+      "definition": "completed products",
+      "zh": "成品"
+    },
+    {
+      "term": "shipping expenses",
+      "definition": "costs of transporting goods",
+      "zh": "运费"
+    },
+    {
+      "term": "damage rate",
+      "definition": "the proportion of parts damaged",
+      "zh": "损耗率"
+    },
+    {
+      "term": "in strict accordance with",
+      "definition": "exactly following",
+      "zh": "严格按照"
+    },
+    {
+      "term": "in conformity with",
+      "definition": "in agreement with",
+      "zh": "符合"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "2.",
+      "zh": "二、",
+      "start": 0.0,
+      "end": 5.9
+    },
+    {
+      "speaker": "",
+      "en": "Processing Trade. Dialogue 1. We're thinking of having products processed in China.",
+      "zh": "加工贸易。对话一。我们考虑把产品放在中国加工。",
+      "start": 7.54,
+      "end": 15.61
+    },
+    {
+      "speaker": "",
+      "en": "We are glad to hear that, as is known to all, assembly in our country can reduce costs sharply.",
+      "zh": "很高兴听到这个消息，众所周知，在我国组装能大幅降低成本。",
+      "start": 16.49,
+      "end": 22.91
+    },
+    {
+      "speaker": "",
+      "en": "That's why we come here.",
+      "zh": "这正是我们来这里的原因。",
+      "start": 22.93,
+      "end": 25.08
+    },
+    {
+      "speaker": "",
+      "en": "May I know what type of products you intend to process?",
+      "zh": "请问你们打算加工什么产品？",
+      "start": 26.16,
+      "end": 29.26
+    },
+    {
+      "speaker": "",
+      "en": "Computers, to be processed with our materials and designs.",
+      "zh": "电脑，用我们的材料和设计加工。",
+      "start": 30.29,
+      "end": 34.85
+    },
+    {
+      "speaker": "",
+      "en": "What's the processed amount?",
+      "zh": "加工数量是多少？",
+      "start": 35.83,
+      "end": 37.28
+    },
+    {
+      "speaker": "",
+      "en": "10,000 sets.",
+      "zh": "1万台。",
+      "start": 38.32,
+      "end": 39.8
+    },
+    {
+      "speaker": "",
+      "en": "How long will it be required to process this amount of goods?",
+      "zh": "加工这么多货物需要多长时间？",
+      "start": 40.94,
+      "end": 44.84
+    },
+    {
+      "speaker": "",
+      "en": "It will take 50 to 60 days to process the goods from the day we receive the material.",
+      "zh": "从收到材料之日起，加工需要50到60天。",
+      "start": 46.05,
+      "end": 50.69
+    },
+    {
+      "speaker": "",
+      "en": "How much is your processing charge?",
+      "zh": "你们的加工费是多少？",
+      "start": 51.99,
+      "end": 54.2
+    },
+    {
+      "speaker": "",
+      "en": "30 US dollars per set.",
+      "zh": "每台30美元。",
+      "start": 54.22,
+      "end": 57.14
+    },
+    {
+      "speaker": "",
+      "en": "I think the processing fees should be fixed on the basis of world labor prices, with a discount of 20%.",
+      "zh": "我认为加工费应按国际劳务价格再打八折来定。",
+      "start": 57.81,
+      "end": 65.45
+    },
+    {
+      "speaker": "",
+      "en": "That depends on the labor needed and the quantity to be processed.",
+      "zh": "这取决于所需的劳动量和加工数量。",
+      "start": 65.97,
+      "end": 70.78
+    },
+    {
+      "speaker": "",
+      "en": "We can't give you that much considering your quantity isn't large enough.",
+      "zh": "考虑到你们的数量不够大，我们给不了那么大的折扣。",
+      "start": 71.5,
+      "end": 75.11
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 76.14,
+      "end": 76.66
+    },
+    {
+      "speaker": "",
+      "en": "We will supply you the material on time, but you must guarantee you make delivery of the finished products to us on time.",
+      "zh": "我们会按时供应材料，但你们必须保证按时把成品交付给我们。",
+      "start": 77.28,
+      "end": 86.15
+    },
+    {
+      "speaker": "",
+      "en": "We shall ship the assembled finished products to you at the destination port as instructed by you.",
+      "zh": "我们会按你们的指示，把组装好的成品运到目的港。",
+      "start": 86.19,
+      "end": 93.02
+    },
+    {
+      "speaker": "",
+      "en": "All the shipping expenses shall be borne by you.",
+      "zh": "所有运费由你们承担。",
+      "start": 93.06,
+      "end": 96.86
+    },
+    {
+      "speaker": "",
+      "en": "Should you fail to deliver in time, all losses thus incurred shall be borne by you.",
+      "zh": "如果你们不能按时交货，由此造成的一切损失由你们承担。",
+      "start": 97.6,
+      "end": 104.33
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好的。",
+      "start": 104.35,
+      "end": 105.43
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2. What about the damage rate of parts and components?",
+      "zh": "对话二。零部件的损耗率怎么算？",
+      "start": 107.53,
+      "end": 113.7
+    },
+    {
+      "speaker": "",
+      "en": "In case the damage rate exceeds 2%, you shall provide at your own expense the excess shortage of parts and components needed for assembling.",
+      "zh": "如果损耗率超过2%，超出的、组装所需的零部件短缺由你们自费补足。",
+      "start": 115.03,
+      "end": 124.22
+    },
+    {
+      "speaker": "",
+      "en": "2% is too low.",
+      "zh": "2%太低了。",
+      "start": 125.26,
+      "end": 127.12
+    },
+    {
+      "speaker": "",
+      "en": "As we all know, 3% is the international practice.",
+      "zh": "众所周知，3%是国际惯例。",
+      "start": 127.16,
+      "end": 132.13
+    },
+    {
+      "speaker": "",
+      "en": "Well, we agree to that.",
+      "zh": "嗯，我们同意。",
+      "start": 133.15,
+      "end": 134.49
+    },
+    {
+      "speaker": "",
+      "en": "The supplied materials shall be delivered to our warehouse at your expense.",
+      "zh": "供应的材料要送到我们的仓库，费用由你们承担。",
+      "start": 135.45,
+      "end": 140.36
+    },
+    {
+      "speaker": "",
+      "en": "If any defect is found in the materials supplied by you, we will advise you of it immediately and you will send over replacements in time.",
+      "zh": "如果发现你们供应的材料有缺陷，我们会立即通知你们，你们要及时送来替换品。",
+      "start": 141.12,
+      "end": 152.13
+    },
+    {
+      "speaker": "",
+      "en": "I think we may accept it.",
+      "zh": "我想我们可以接受。",
+      "start": 153.02,
+      "end": 154.54
+    },
+    {
+      "speaker": "",
+      "en": "You shall process in strict accordance with the design and deliver the finished products in conformity with the contract terms, with respect to time of delivery, quality and quantity.",
+      "zh": "你们必须严格按照设计加工，并按合同条款在交货时间、质量和数量方面交付成品。",
+      "start": 155.44,
+      "end": 167.48
+    },
+    {
+      "speaker": "",
+      "en": "We agree.",
+      "zh": "我们同意。",
+      "start": 167.54,
+      "end": 169.1
+    }
+  ]
+}

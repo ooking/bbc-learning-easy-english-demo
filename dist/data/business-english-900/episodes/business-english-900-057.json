@@ -1,0 +1,216 @@
+{
+  "id": "business-english-900-057",
+  "pid": "2011368068390981632",
+  "title": "Track 6-7",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/6adc195b-7aff-4e57-aa8d-8365320b9ad6.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/6adc195b-7aff-4e57-aa8d-8365320b9ad6.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 86,
+  "vocab": [
+    {
+      "term": "mode of payment",
+      "definition": "the way payment is made",
+      "zh": "付款方式"
+    },
+    {
+      "term": "terms of payment",
+      "definition": "conditions for paying",
+      "zh": "付款条件"
+    },
+    {
+      "term": "irrevocable L/C",
+      "definition": "a letter of credit that cannot be cancelled",
+      "zh": "不可撤销信用证"
+    },
+    {
+      "term": "shipping documents",
+      "definition": "documents related to a shipment",
+      "zh": "装运单据"
+    },
+    {
+      "term": "D/P",
+      "definition": "documents against payment",
+      "zh": "付款交单"
+    },
+    {
+      "term": "D/A",
+      "definition": "documents against acceptance",
+      "zh": "承兑交单"
+    },
+    {
+      "term": "transaction",
+      "definition": "a business deal",
+      "zh": "交易"
+    },
+    {
+      "term": "regular orders",
+      "definition": "orders placed regularly",
+      "zh": "定期订单"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "7.",
+      "zh": "七、",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "",
+      "en": "Mode of Payment. Dialogue 1. In what currency will payment be made?",
+      "zh": "付款方式。对话一。付款用什么货币？",
+      "start": 3.62,
+      "end": 11.27
+    },
+    {
+      "speaker": "",
+      "en": "We would prefer you to pay for your imports in USD.",
+      "zh": "我们希望您用美元支付进口货款。",
+      "start": 11.99,
+      "end": 15.37
+    },
+    {
+      "speaker": "",
+      "en": "What's your regular practice concerning terms of payment?",
+      "zh": "你们通常的付款条件是什么？",
+      "start": 16.11,
+      "end": 19.84
+    },
+    {
+      "speaker": "",
+      "en": "We usually accept payment by irrevocable L/C, payable against shipping documents.",
+      "zh": "我们通常接受凭装运单据付款的不可撤销信用证。",
+      "start": 20.48,
+      "end": 26.12
+    },
+    {
+      "speaker": "",
+      "en": "Could you make an exception and accept D/P for this transaction?",
+      "zh": "这次交易能破例接受付款交单吗？",
+      "start": 26.57,
+      "end": 31.3
+    },
+    {
+      "speaker": "",
+      "en": "Occasionally, we accept it for trial orders.",
+      "zh": "我们偶尔会在试订单时接受。",
+      "start": 32.08,
+      "end": 34.56
+    },
+    {
+      "speaker": "",
+      "en": "But yours is a normal case, isn't it?",
+      "zh": "但您这笔是正常订单，对吧？",
+      "start": 35.17,
+      "end": 37.33
+    },
+    {
+      "speaker": "",
+      "en": "As you know, it doesn't pay to open an L/C with a bank for such a small amount.",
+      "zh": "您知道，金额这么小，去银行开信用证不划算。",
+      "start": 37.95,
+      "end": 44.32
+    },
+    {
+      "speaker": "",
+      "en": "I see.",
+      "zh": "我明白了。",
+      "start": 45.08,
+      "end": 45.52
+    },
+    {
+      "speaker": "",
+      "en": "Only for this time.",
+      "zh": "仅此一次。",
+      "start": 46.34,
+      "end": 47.4
+    },
+    {
+      "speaker": "",
+      "en": "I hope after the first supply, you will place regular orders.",
+      "zh": "希望首批供货后，您能定期下单。",
+      "start": 47.42,
+      "end": 51.43
+    },
+    {
+      "speaker": "",
+      "en": "You bet.",
+      "zh": "那当然。",
+      "start": 52.33,
+      "end": 52.77
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2.",
+      "zh": "对话二。",
+      "start": 53.91,
+      "end": 54.87
+    },
+    {
+      "speaker": "",
+      "en": "Is it possible to find alternative terms for our future business?",
+      "zh": "今后的业务能采用其他付款条件吗？",
+      "start": 54.91,
+      "end": 60.48
+    },
+    {
+      "speaker": "",
+      "en": "Well, it is only under very special circumstances that we agree to other payment terms.",
+      "zh": "嗯，只有在非常特殊的情况下，我们才同意其他付款条件。",
+      "start": 61.38,
+      "end": 66.67
+    },
+    {
+      "speaker": "",
+      "en": "It would help me greatly if you would agree to D/A.",
+      "zh": "如果您同意承兑交单，对我帮助很大。",
+      "start": 67.59,
+      "end": 71.07
+    },
+    {
+      "speaker": "",
+      "en": "But we will take more risks.",
+      "zh": "但这样我们要承担更多风险。",
+      "start": 71.11,
+      "end": 73.26
+    },
+    {
+      "speaker": "",
+      "en": "I'd like to think it over.",
+      "zh": "我想考虑一下。",
+      "start": 73.92,
+      "end": 75.08
+    },
+    {
+      "speaker": "",
+      "en": "Please.",
+      "zh": "请便。",
+      "start": 75.8,
+      "end": 76.36
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 76.95,
+      "end": 77.49
+    },
+    {
+      "speaker": "",
+      "en": "In view of our long, friendly relations, we agree to your requirement this time, once and for all.",
+      "zh": "看在我们长期友好关系的份上，这次我们同意您的要求，下不为例。",
+      "start": 77.77,
+      "end": 84.29
+    },
+    {
+      "speaker": "",
+      "en": "Thanks a lot.",
+      "zh": "非常感谢。",
+      "start": 85.13,
+      "end": 85.89
+    }
+  ]
+}

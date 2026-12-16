@@ -1,0 +1,230 @@
+{
+  "id": "business-english-900-038",
+  "pid": "2011364920779739136",
+  "title": "Track 4-6",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/22a611c3-6101-482d-840e-f9830e706813.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/22a611c3-6101-482d-840e-f9830e706813.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 93,
+  "vocab": [
+    {
+      "term": "public relations",
+      "definition": "managing a company's public image",
+      "zh": "公共关系"
+    },
+    {
+      "term": "customer complaint",
+      "definition": "a customer's expression of dissatisfaction",
+      "zh": "客户投诉"
+    },
+    {
+      "term": "manufacturer",
+      "definition": "a company that makes products",
+      "zh": "制造商"
+    },
+    {
+      "term": "refund",
+      "definition": "money paid back to a customer",
+      "zh": "退款"
+    },
+    {
+      "term": "exchange",
+      "definition": "replacing a product with another",
+      "zh": "换货"
+    },
+    {
+      "term": "take off the shelves",
+      "definition": "to remove products from sale",
+      "zh": "下架"
+    },
+    {
+      "term": "discount coupon",
+      "definition": "a voucher giving a price reduction",
+      "zh": "折扣券"
+    },
+    {
+      "term": "serial number",
+      "definition": "a unique identifying number",
+      "zh": "序列号"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "6.",
+      "zh": "六、",
+      "start": 0.0,
+      "end": 2.94
+    },
+    {
+      "speaker": "",
+      "en": "Public Relations in Crisis. Dialogue 1. I've been hearing about too many customer complaints recently.",
+      "zh": "危机公关。对话一。最近我听到的客户投诉太多了。",
+      "start": 4.0,
+      "end": 13.29
+    },
+    {
+      "speaker": "",
+      "en": "What do you know about this?",
+      "zh": "这件事你了解多少？",
+      "start": 14.05,
+      "end": 15.36
+    },
+    {
+      "speaker": "",
+      "en": "We've had a lot of problems with certain items from a new manufacturer.",
+      "zh": "一家新制造商的某些产品出了很多问题。",
+      "start": 16.12,
+      "end": 20.58
+    },
+    {
+      "speaker": "",
+      "en": "What will you do to deal with it?",
+      "zh": "你打算怎么处理？",
+      "start": 21.2,
+      "end": 22.83
+    },
+    {
+      "speaker": "",
+      "en": "We've given a refund or an exchange.",
+      "zh": "我们已经给客户退款或换货了。",
+      "start": 23.53,
+      "end": 26.05
+    },
+    {
+      "speaker": "",
+      "en": "That's not enough.",
+      "zh": "这还不够。",
+      "start": 26.83,
+      "end": 27.69
+    },
+    {
+      "speaker": "",
+      "en": "We must get the products taken off the shelves until the manufacturer cleans up their act.",
+      "zh": "在制造商整改好之前，必须把这些产品下架。",
+      "start": 28.52,
+      "end": 33.85
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好吧。",
+      "start": 34.73,
+      "end": 35.09
+    },
+    {
+      "speaker": "",
+      "en": "I'll talk to the purchasing department about it.",
+      "zh": "我会和采购部谈这件事。",
+      "start": 35.59,
+      "end": 37.74
+    },
+    {
+      "speaker": "",
+      "en": "And we need to be proactive with the customers who bought those products.",
+      "zh": "我们还要主动联系买了这些产品的客户。",
+      "start": 38.62,
+      "end": 42.34
+    },
+    {
+      "speaker": "",
+      "en": "Send them a discount coupon for their next store purchase.",
+      "zh": "给他们寄一张下次购物用的折扣券。",
+      "start": 43.2,
+      "end": 46.57
+    },
+    {
+      "speaker": "",
+      "en": "I see.",
+      "zh": "我明白了。",
+      "start": 47.39,
+      "end": 47.75
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2.",
+      "zh": "对话二。",
+      "start": 47.81,
+      "end": 49.85
+    },
+    {
+      "speaker": "",
+      "en": "Is that customer service?",
+      "zh": "是客服部吗？",
+      "start": 49.89,
+      "end": 52.58
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "是的。",
+      "start": 53.32,
+      "end": 53.6
+    },
+    {
+      "speaker": "",
+      "en": "What can I do for you?",
+      "zh": "我能为您做些什么？",
+      "start": 54.18,
+      "end": 55.4
+    },
+    {
+      "speaker": "",
+      "en": "We bought five computers from your company last week and two of them have something wrong with the CD-ROM drive.",
+      "zh": "我们上周从贵公司买了五台电脑，其中两台的光驱有问题。",
+      "start": 56.16,
+      "end": 63.38
+    },
+    {
+      "speaker": "",
+      "en": "I'm sorry about that.",
+      "zh": "非常抱歉。",
+      "start": 64.11,
+      "end": 65.22
+    },
+    {
+      "speaker": "",
+      "en": "Could you tell me the serial number of them?",
+      "zh": "能告诉我它们的序列号吗？",
+      "start": 65.95,
+      "end": 67.89
+    },
+    {
+      "speaker": "",
+      "en": "PA1234B and PA5678C.",
+      "zh": "PA1234B和PA5678C。",
+      "start": 68.53,
+      "end": 83.25
+    },
+    {
+      "speaker": "",
+      "en": "Okay, just a minute.",
+      "zh": "好的，请稍等。",
+      "start": 84.17,
+      "end": 85.69
+    },
+    {
+      "speaker": "",
+      "en": "Let me write down the numbers.",
+      "zh": "我把号码记下来。",
+      "start": 85.95,
+      "end": 87.28
+    },
+    {
+      "speaker": "",
+      "en": "What are you going to do about that?",
+      "zh": "你们打算怎么处理？",
+      "start": 88.14,
+      "end": 89.93
+    },
+    {
+      "speaker": "",
+      "en": "I'll send someone to repair them immediately.",
+      "zh": "我马上派人去维修。",
+      "start": 89.97,
+      "end": 93.02
+    }
+  ]
+}

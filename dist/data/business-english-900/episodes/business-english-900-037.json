@@ -1,0 +1,202 @@
+{
+  "id": "business-english-900-037",
+  "pid": "2011364779171647488",
+  "title": "Track 4-5",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/633ae113-c575-4093-a316-2e84b8f05e08.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/633ae113-c575-4093-a316-2e84b8f05e08.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 91,
+  "vocab": [
+    {
+      "term": "brochure",
+      "definition": "a booklet advertising a product",
+      "zh": "宣传册"
+    },
+    {
+      "term": "model",
+      "definition": "a particular type of product",
+      "zh": "型号"
+    },
+    {
+      "term": "specifications",
+      "definition": "detailed technical descriptions",
+      "zh": "规格参数"
+    },
+    {
+      "term": "price range",
+      "definition": "the range of prices for similar products",
+      "zh": "价格区间"
+    },
+    {
+      "term": "agent",
+      "definition": "a person or company that represents another",
+      "zh": "代理商"
+    },
+    {
+      "term": "prototype",
+      "definition": "the first model of a new product",
+      "zh": "原型机"
+    },
+    {
+      "term": "trial run",
+      "definition": "a test operation",
+      "zh": "试运行"
+    },
+    {
+      "term": "sensor",
+      "definition": "a device that detects temperature or humidity",
+      "zh": "传感器"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "5.",
+      "zh": "五、",
+      "start": 0.0,
+      "end": 2.79
+    },
+    {
+      "speaker": "",
+      "en": "Pushing Products. Dialogue 1. This is the brochure for our new products.",
+      "zh": "产品推销。对话一。这是我们新产品的宣传册。",
+      "start": 2.83,
+      "end": 10.84
+    },
+    {
+      "speaker": "",
+      "en": "Well, I'm interested in this model.",
+      "zh": "嗯，我对这个型号感兴趣。",
+      "start": 11.66,
+      "end": 14.34
+    },
+    {
+      "speaker": "",
+      "en": "I should be very pleased to give you any further information you need on it.",
+      "zh": "您需要了解的任何进一步信息，我都很乐意提供。",
+      "start": 15.14,
+      "end": 19.07
+    },
+    {
+      "speaker": "",
+      "en": "What are the specifications?",
+      "zh": "规格参数是什么？",
+      "start": 19.79,
+      "end": 21.41
+    },
+    {
+      "speaker": "",
+      "en": "If I may refer you to page 15 of the brochure, you will find all the specifications there.",
+      "zh": "请看宣传册第15页，所有的规格都在那里。",
+      "start": 22.03,
+      "end": 28.1
+    },
+    {
+      "speaker": "",
+      "en": "That's about 5,000 hours longer than any other made in its price range.",
+      "zh": "它的寿命比同价位其他产品长约5000小时。",
+      "start": 28.58,
+      "end": 36.3
+    },
+    {
+      "speaker": "",
+      "en": "What happens if something goes wrong?",
+      "zh": "如果出了故障怎么办？",
+      "start": 37.12,
+      "end": 39.18
+    },
+    {
+      "speaker": "",
+      "en": "If that were to happen, just contact our nearest agent and they would send someone round immediately.",
+      "zh": "真出了问题，就联系离您最近的代理商，他们会马上派人上门。",
+      "start": 39.86,
+      "end": 46.07
+    },
+    {
+      "speaker": "",
+      "en": "I see.",
+      "zh": "我明白了。",
+      "start": 46.09,
+      "end": 47.51
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2.",
+      "zh": "对话二。",
+      "start": 47.57,
+      "end": 49.8
+    },
+    {
+      "speaker": "",
+      "en": "This is our latest innovation in air conditioners, which is our company's pride and joy.",
+      "zh": "这是我们空调的最新创新成果，是我们公司的骄傲。",
+      "start": 50.84,
+      "end": 56.71
+    },
+    {
+      "speaker": "",
+      "en": "Is this the one which will be sold on the market?",
+      "zh": "这就是要在市场上销售的那款吗？",
+      "start": 56.75,
+      "end": 59.73
+    },
+    {
+      "speaker": "",
+      "en": "It's only a prototype, but it's a prime example of our future line of smart products.",
+      "zh": "这只是原型机，但它是我们未来智能产品线的典型代表。",
+      "start": 59.77,
+      "end": 66.5
+    },
+    {
+      "speaker": "",
+      "en": "Has it been put to the test?",
+      "zh": "做过测试了吗？",
+      "start": 67.21,
+      "end": 68.61
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "做过。",
+      "start": 68.67,
+      "end": 69.59
+    },
+    {
+      "speaker": "",
+      "en": "In trial runs, this product has performed very well.",
+      "zh": "在试运行中，这款产品表现非常好。",
+      "start": 69.97,
+      "end": 73.36
+    },
+    {
+      "speaker": "",
+      "en": "What are its main design features?",
+      "zh": "它的主要设计特点是什么？",
+      "start": 73.98,
+      "end": 76.04
+    },
+    {
+      "speaker": "",
+      "en": "There is a sensor in the product to test temperature and humidity of the room.",
+      "zh": "产品里装有传感器，能检测室内的温度和湿度。",
+      "start": 76.58,
+      "end": 81.87
+    },
+    {
+      "speaker": "",
+      "en": "With this sensor, it can adjust temperature and humidity of the room automatically.",
+      "zh": "有了这个传感器，它能自动调节室内的温度和湿度。",
+      "start": 82.67,
+      "end": 88.01
+    },
+    {
+      "speaker": "",
+      "en": "The smart product will be the wave of the future.",
+      "zh": "智能产品将是未来的潮流。",
+      "start": 88.05,
+      "end": 91.38
+    }
+  ]
+}

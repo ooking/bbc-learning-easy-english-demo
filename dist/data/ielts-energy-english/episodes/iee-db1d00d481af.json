@@ -1,0 +1,1686 @@
+{
+  "id": "iee-db1d00d481af",
+  "pid": "db1d00d481af670eba6d0d196cf02ad2",
+  "title": "IELTS Energy 1615: Practice Makes Perfect: IELTS Listening Part 1",
+  "date": "2026-08-11",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/ALLE3288953307.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/08/12/5ae78176-b65c-4ebd-bc63-6a1e1e4e6bc5.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=IELTS",
+  "duration": 1120,
+  "vocab": [
+    {
+      "term": "note completion",
+      "definition": "filling missing information in notes",
+      "zh": "笔记填空"
+    },
+    {
+      "term": "signpost words",
+      "definition": "words that help you track where you are in the audio",
+      "zh": "路标词；定位词"
+    },
+    {
+      "term": "predict word form",
+      "definition": "guess whether the answer is a noun, verb, etc.",
+      "zh": "预测词形"
+    },
+    {
+      "term": "parallel expressions",
+      "definition": "different words with the same meaning, like base and bottom",
+      "zh": "平行表达"
+    },
+    {
+      "term": "invigorating",
+      "definition": "making you feel fresh and full of energy",
+      "zh": "令人振奋的；使人清爽的"
+    },
+    {
+      "term": "brewery",
+      "definition": "a place where beer is made",
+      "zh": "酿酒厂"
+    },
+    {
+      "term": "moors",
+      "definition": "open areas of high land covered with rough grass",
+      "zh": "荒原；沼泽高地"
+    },
+    {
+      "term": "second nature",
+      "definition": "something you do automatically from practice",
+      "zh": "第二天性；熟练到自然"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "This is an IELTS Energy Podcast, Episode 1615, Practice Makes Perfect, IELTS Listening, Part 1.",
+      "zh": "这是 IELTS Energy 播客第 1615 期：熟能生巧，雅思听力 Part 1。",
+      "start": 0.0,
+      "end": 7.46
+    },
+    {
+      "speaker": "",
+      "en": "In order to get the score you need on the IELTS listening exam, practice makes perfect.",
+      "zh": "为了在雅思听力考试中获得你需要的分数，熟能生巧。",
+      "start": 45.51,
+      "end": 50.82
+    },
+    {
+      "speaker": "",
+      "en": "Today, we bring you real IELTS practice for part one with strategies that will boost your listening score.",
+      "zh": "今天，我们为你带来 Part 1 的真实雅思练习，以及将提高你听力分数的策略。",
+      "start": 51.28,
+      "end": 57.94
+    },
+    {
+      "speaker": "",
+      "en": "Michelle, does practice make perfect for you?",
+      "zh": "Michelle，熟能生巧对你有效吗？",
+      "start": 111.93,
+      "end": 114.21
+    },
+    {
+      "speaker": "",
+      "en": "Sometimes.",
+      "zh": "有时。",
+      "start": 115.5,
+      "end": 116.76
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, really?",
+      "zh": "对，真的吗？",
+      "start": 116.82,
+      "end": 117.46
+    },
+    {
+      "speaker": "",
+      "en": "I don't know that there is such a thing as perfection, right?",
+      "zh": "我不知道有完美这样的事情，对吧？",
+      "start": 117.6,
+      "end": 121.92
+    },
+    {
+      "speaker": "",
+      "en": "Like we talk about connection, not perfection all the time, right?",
+      "zh": "就像我们一直谈论连接，而不是完美，对吧？",
+      "start": 121.96,
+      "end": 125.27
+    },
+    {
+      "speaker": "",
+      "en": "So I really do believe in that, but practice is going to get you as close as possible to perfection.",
+      "zh": "所以我真的相信那个，但练习会让你尽可能接近。",
+      "start": 125.29,
+      "end": 129.91
+    },
+    {
+      "speaker": "",
+      "en": "And make you feel more confident and together, yeah.",
+      "zh": "让你感到更自信，让你感到更自信和团结，对。",
+      "start": 130.75,
+      "end": 135.94
+    },
+    {
+      "speaker": "",
+      "en": "It's interesting for an exam like IELTS, you can get a perfect score.",
+      "zh": "对于像雅思这样的考试，你可以获得满分，这很有趣。",
+      "start": 136.26,
+      "end": 140.14
+    },
+    {
+      "speaker": "",
+      "en": "If you get every question right on the listening exam,.",
+      "zh": "如果你在听力考试中答对每个问题，",
+      "start": 140.46,
+      "end": 142.97
+    },
+    {
+      "speaker": "",
+      "en": "That's perfect, right? And that's the goal, really.",
+      "zh": "那是完美的，对，那真的是目标。",
+      "start": 143.34,
+      "end": 145.73
+    },
+    {
+      "speaker": "",
+      "en": "Yes, you might miss a question or two, but with our strategies and with what you're learning on this podcast, you could get every question correct.",
+      "zh": "对，你可能错过一两个问题，但有了我们的策略和你在这个播客上学到的，你可以答对每个问题。",
+      "start": 145.79,
+      "end": 153.53
+    },
+    {
+      "speaker": "",
+      "en": "So we're excited to bring you more IELTS listening practice, because when it comes to IELTS listening, practice really does make perfect — not in every aspect of your life, but on the IELTS exam.",
+      "zh": "所以我们很兴奋能为你带来更多雅思听力练习，因为当涉及到雅思听力时，练习真的能生巧，不是在你生活的每个方面，而是在雅思考试中。",
+      "start": 153.93,
+      "end": 164.06
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 164.47,
+      "end": 164.69
+    },
+    {
+      "speaker": "",
+      "en": "So we're excited for you to hear our listening part one practice today that is going to help you get more answers correct and possibly every answer on the IELTS listening exam correct.",
+      "zh": "所以我们很兴奋你今天听到我们的听力 Part 1 练习，这将帮助你答对更多答案，可能答对雅思听力考试中的每个答案。",
+      "start": 165.29,
+      "end": 177.15
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 177.75,
+      "end": 178.15
+    },
+    {
+      "speaker": "",
+      "en": "And then we are going to share questions and audio for real IELTS practice that will give you a chance to practice these strategies.",
+      "zh": "然后我们将分享真实雅思练习的问题和音频，这将给你机会练习这些策略。",
+      "start": 178.28,
+      "end": 186.61
+    },
+    {
+      "speaker": "",
+      "en": "So, Aubrey, let's hear the episode.",
+      "zh": "所以，Aubrey，让我们听这一期。",
+      "start": 186.73,
+      "end": 189.37
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, let's hear it.",
+      "zh": "对，让我们听。",
+      "start": 189.61,
+      "end": 190.43
+    },
+    {
+      "speaker": "",
+      "en": "Aubrey, I'm excited for today's episode.",
+      "zh": "Aubrey，我对今天的节目很兴奋。",
+      "start": 195.05,
+      "end": 197.95
+    },
+    {
+      "speaker": "",
+      "en": "I know we have had so many listeners ask for more real IELTS listening practice.",
+      "zh": "我知道我们有这么多听众要求更多真实的雅思听力练习。",
+      "start": 198.83,
+      "end": 204.38
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 204.64,
+      "end": 205.08
+    },
+    {
+      "speaker": "",
+      "en": "And today, we're giving it to you guys; this is your wish come true here.",
+      "zh": "今天，我们给你们，这是你们的愿望成真。",
+      "start": 205.46,
+      "end": 208.44
+    },
+    {
+      "speaker": "",
+      "en": "This is gonna be awesome.",
+      "zh": "这会很棒。",
+      "start": 208.48,
+      "end": 209.38
+    },
+    {
+      "speaker": "",
+      "en": "It's going to be so good.",
+      "zh": "它会很好。",
+      "start": 210.32,
+      "end": 212.3
+    },
+    {
+      "speaker": "",
+      "en": "So guys, today we are going to do a live listening test, right?",
+      "zh": "所以伙计们，今天我们将做一个现场听力测试，对吧？",
+      "start": 212.42,
+      "end": 218.17
+    },
+    {
+      "speaker": "",
+      "en": "So we will do the dialogue, right, just like you would hear on a normal IELTS Part 1.",
+      "zh": "所以我们将做对话，对吧？",
+      "start": 218.21,
+      "end": 221.43
+    },
+    {
+      "speaker": "",
+      "en": "Just like you would hear on a normal IELTS part one.",
+      "zh": "就像你在正常雅思 Part 1 中听到的那样。",
+      "start": 221.47,
+      "end": 224.79
+    },
+    {
+      "speaker": "",
+      "en": "And then we'll talk about the answers, okay?",
+      "zh": "然后我们将谈论答案，好吗？",
+      "start": 225.87,
+      "end": 228.97
+    },
+    {
+      "speaker": "",
+      "en": "So we'll talk about the questions to listen for and we'll read the dialogue and then we'll talk about the answers.",
+      "zh": "所以我们将谈论要听的问题，我们将朗读对话，然后我们将谈论答案。",
+      "start": 228.99,
+      "end": 235.38
+    },
+    {
+      "speaker": "",
+      "en": "This is really useful practice.",
+      "zh": "这是真的有用的练习。",
+      "start": 340.39,
+      "end": 343.06
+    },
+    {
+      "speaker": "",
+      "en": "And also all of the tips we've given you for the listening exam, you need to make sure that you're using them while you, you know, use this real listening practice.",
+      "zh": "还有我们给你们的关于听力考试的所有提示，你需要确保当你使用这个真实听力练习时，你在使用它们。",
+      "start": 343.24,
+      "end": 352.29
+    },
+    {
+      "speaker": "",
+      "en": "Exactly, exactly.",
+      "zh": "没错，没错。",
+      "start": 352.99,
+      "end": 354.17
+    },
+    {
+      "speaker": "",
+      "en": "So we are going to do an IELTS listening part one today, guys.",
+      "zh": "所以我们今天将做雅思听力 Part 1，伙计们。",
+      "start": 354.25,
+      "end": 360.38
+    },
+    {
+      "speaker": "",
+      "en": "And first, we will read the questions, okay?",
+      "zh": "首先，我们将朗读问题，好吗？",
+      "start": 360.6,
+      "end": 364.49
+    },
+    {
+      "speaker": "",
+      "en": "And then we will do the audio like you would hear on the test, and then we'll give you the answers.",
+      "zh": "然后我们将做你在考试中听到的音频，然后我们将给你答案。",
+      "start": 364.67,
+      "end": 371.35
+    },
+    {
+      "speaker": "",
+      "en": "So, if you want to write these questions down, you can.",
+      "zh": "所以。",
+      "start": 371.45,
+      "end": 371.57
+    },
+    {
+      "speaker": "",
+      "en": "If you want to write these questions down, you can.",
+      "zh": "如果你想写下这些问题，你可以。",
+      "start": 372.17,
+      "end": 374.71
+    },
+    {
+      "speaker": "",
+      "en": "So let's talk about IELTS Listening Part 1 first.",
+      "zh": "所以。",
+      "start": 386.59,
+      "end": 386.69
+    },
+    {
+      "speaker": "",
+      "en": "Let's talk about IELTS listening part one first.",
+      "zh": "让我们先谈谈雅思听力 Part 1。",
+      "start": 387.45,
+      "end": 390.77
+    },
+    {
+      "speaker": "",
+      "en": "What can students expect in part one of the listening test?",
+      "zh": "学生可以期待听力测试 Part 1 的什么？",
+      "start": 391.03,
+      "end": 394.66
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, these are conversations about daily topics.",
+      "zh": "对，这些是关于日常话题的对话。",
+      "start": 395.22,
+      "end": 398.22
+    },
+    {
+      "speaker": "",
+      "en": "There'll be two or more people talking about very common topics.",
+      "zh": "会有 1 到 2 个，也许 3 个人，1 到 2 个或更多人谈论非常常见的话题。",
+      "start": 398.28,
+      "end": 405.75
+    },
+    {
+      "speaker": "",
+      "en": "Always two or more people.",
+      "zh": "总是两个或更多人。",
+      "start": 406.11,
+      "end": 406.95
+    },
+    {
+      "speaker": "",
+      "en": "Oh, I see the part one.",
+      "zh": "哦，我明白 Part 1。",
+      "start": 406.97,
+      "end": 407.85
+    },
+    {
+      "speaker": "",
+      "en": "One to two or more.",
+      "zh": "1 到 2 个或更多。",
+      "start": 407.95,
+      "end": 408.69
+    },
+    {
+      "speaker": "",
+      "en": "That makes sense.",
+      "zh": "这说得通。",
+      "start": 408.77,
+      "end": 409.8
+    },
+    {
+      "speaker": "",
+      "en": "It's not a monologue.",
+      "zh": "它不是独白。",
+      "start": 410.1,
+      "end": 411.06
+    },
+    {
+      "speaker": "",
+      "en": "It's always a conversation.",
+      "zh": "它总是对话。",
+      "start": 411.08,
+      "end": 412.3
+    },
+    {
+      "speaker": "",
+      "en": "So two or more people just talking about everyday topics.",
+      "zh": "所以两个或更多人只是谈论日常话题。",
+      "start": 412.34,
+      "end": 415.59
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, like renting a house or applying for a scholarship, stuff like that.",
+      "zh": "对，比如……",
+      "start": 415.97,
+      "end": 416.67
+    },
+    {
+      "speaker": "",
+      "en": "Renting a house or applying for a scholarship, stuff like that.",
+      "zh": "租房子或申请奖学金，诸如此类的事情。",
+      "start": 417.35,
+      "end": 422.39
+    },
+    {
+      "speaker": "",
+      "en": "Right.",
+      "zh": "对。",
+      "start": 422.48,
+      "end": 424.62
+    },
+    {
+      "speaker": "",
+      "en": "So let's get to describing what the questions look like.",
+      "zh": "所以让我们描述问题是什么样子。",
+      "start": 424.64,
+      "end": 428.06
+    },
+    {
+      "speaker": "",
+      "en": "This is a note-completion question.",
+      "zh": "这是一个笔记填空题。",
+      "start": 428.18,
+      "end": 430.14
+    },
+    {
+      "speaker": "",
+      "en": "When there's a note completion question, guys, there will be a lot of information there already.",
+      "zh": "当有笔记填空题时，伙计们，那里已经有很多信息。",
+      "start": 431.44,
+      "end": 437.37
+    },
+    {
+      "speaker": "",
+      "en": "There's a lot of notes there already done.",
+      "zh": "那里已经有很多笔记完成了。",
+      "start": 437.45,
+      "end": 440.34
+    },
+    {
+      "speaker": "",
+      "en": "Usually there's bullet points there.",
+      "zh": "通常那里有项目符号。",
+      "start": 441.04,
+      "end": 442.8
+    },
+    {
+      "speaker": "",
+      "en": "It's just a note form, right?",
+      "zh": "它只是笔记形式，对吧？",
+      "start": 442.98,
+      "end": 444.64
+    },
+    {
+      "speaker": "",
+      "en": "But there's a few pieces of information missing, right?",
+      "zh": "但有几条信息缺失，对吧？",
+      "start": 445.36,
+      "end": 449.09
+    },
+    {
+      "speaker": "",
+      "en": "And those are the questions that you have to answer.",
+      "zh": "那些是你必须回答的问题。",
+      "start": 449.19,
+      "end": 451.57
+    },
+    {
+      "speaker": "",
+      "en": "So don't skip the information that's already there.",
+      "zh": "所以不要跳过已经在那里的信息。",
+      "start": 452.47,
+      "end": 456.77
+    },
+    {
+      "speaker": "",
+      "en": "I think that's a mistake students make.",
+      "zh": "我想这是学生犯的一个错误。",
+      "start": 456.95,
+      "end": 458.86
+    },
+    {
+      "speaker": "",
+      "en": "You need to read everything on those notes before you listen, because that helps you keep track while you're listening.",
+      "zh": "你需要在听之前阅读那些笔记上的所有内容，因为那帮助你在听时跟踪。",
+      "start": 459.46,
+      "end": 466.84
+    },
+    {
+      "speaker": "",
+      "en": "All of that information is in order.",
+      "zh": "所有这些信息都是按顺序的。",
+      "start": 467.08,
+      "end": 469.3
+    },
+    {
+      "speaker": "",
+      "en": "You can't just stare at question one and wait for it to come, right?",
+      "zh": "你不能只是盯着第一题，等待它来，对吧？",
+      "start": 469.78,
+      "end": 473.49
+    },
+    {
+      "speaker": "",
+      "en": "You won't be ready.",
+      "zh": "你不会准备好。",
+      "start": 473.53,
+      "end": 474.39
+    },
+    {
+      "speaker": "",
+      "en": "You have to track the conversation by tracking all the words that are already there.",
+      "zh": "你必须通过跟踪已经在那里的所有词来跟踪对话。",
+      "start": 474.85,
+      "end": 479.37
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 480.3,
+      "end": 480.56
+    },
+    {
+      "speaker": "",
+      "en": "And like Jessica said, a lot of information is already there; you want to check for keywords when you read these questions so you know the signpost words to look for as you're tracking in the audio.",
+      "zh": "正如 Jessica 说的，已经在那里的很多信息，你想……",
+      "start": 493.03,
+      "end": 496.13
+    },
+    {
+      "speaker": "",
+      "en": "Check for keywords when you read these questions so you know the signpost words to look for as you're tracking in the audio.",
+      "zh": "当你阅读这些问题时检查关键词，这样你就知道在音频中跟踪时要寻找的路标词。",
+      "start": 497.05,
+      "end": 503.43
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "对。",
+      "start": 503.85,
+      "end": 504.13
+    },
+    {
+      "speaker": "",
+      "en": "So this looks like a table, and the first title says River Adventure.",
+      "zh": "所以这看起来像一个表格，第一个标题说 River Adventure（河流冒险）。",
+      "start": 504.39,
+      "end": 508.95
+    },
+    {
+      "speaker": "",
+      "en": "So it's going to be someone talking to a travel agent, all right, about taking a river adventure.",
+      "zh": "所以它将是某人与旅行社谈论进行河流冒险。",
+      "start": 509.05,
+      "end": 515.6
+    },
+    {
+      "speaker": "",
+      "en": "So that's the title.",
+      "zh": "那是标题。",
+      "start": 515.67,
+      "end": 516.55
+    },
+    {
+      "speaker": "",
+      "en": "And there's information under that on the note question.",
+      "zh": "笔记问题下有信息。",
+      "start": 517.2,
+      "end": 521.02
+    },
+    {
+      "speaker": "",
+      "en": "And it says, big sailboat goes out three times a day.",
+      "zh": "它说，大帆船每天出去三次。",
+      "start": 521.14,
+      "end": 524.6
+    },
+    {
+      "speaker": "",
+      "en": "So I would underline sailboat and three times.",
+      "zh": "所以我会划出 sailboat 和 three times。",
+      "start": 524.7,
+      "end": 528.19
+    },
+    {
+      "speaker": "",
+      "en": "So I would listen for those words so I know where I'm at in the audio.",
+      "zh": "所以我会听那些词，这样我就知道我在音频的哪里。",
+      "start": 528.25,
+      "end": 531.95
+    },
+    {
+      "speaker": "",
+      "en": "And then the next part of the table says, first stop with another bullet.",
+      "zh": "然后表格的下一部分说，first stop，另一个项目符号。",
+      "start": 533.05,
+      "end": 537.33
+    },
+    {
+      "speaker": "",
+      "en": "And here's our first question.",
+      "zh": "这是我们的第一题。",
+      "start": 537.49,
+      "end": 538.86
+    },
+    {
+      "speaker": "",
+      "en": "It says, can [blank], so the number one blank, at the bottom of cliffs.",
+      "zh": "它说，可以在悬崖底部空白，所以第一题空白。",
+      "start": 539.25,
+      "end": 544.62
+    },
+    {
+      "speaker": "",
+      "en": "So cliffs is definitely a keyword.",
+      "zh": "所以 cliffs 肯定是一个关键词。",
+      "start": 545.06,
+      "end": 546.78
+    },
+    {
+      "speaker": "",
+      "en": "You're going to want to underline that and making predictions here, right?",
+      "zh": "你会想划出那个，并在这里做预测，对吧？",
+      "start": 546.88,
+      "end": 551.11
+    },
+    {
+      "speaker": "",
+      "en": "This is clearly going to be some type of activity that you can do at the bottom of these cliffs.",
+      "zh": "这显然将是某种你可以在这些悬崖底部做的活动。",
+      "start": 551.15,
+      "end": 556.98
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 557.35,
+      "end": 557.87
+    },
+    {
+      "speaker": "",
+      "en": "So predict word form.",
+      "zh": "所以预测词形。",
+      "start": 557.97,
+      "end": 559.81
+    },
+    {
+      "speaker": "",
+      "en": "What are you listening for here?",
+      "zh": "你在这里听什么？",
+      "start": 559.95,
+      "end": 561.21
+    },
+    {
+      "speaker": "",
+      "en": "We're listening for a verb, right?",
+      "zh": "我们在听一个动词，对吧？",
+      "start": 561.23,
+      "end": 563.19
+    },
+    {
+      "speaker": "",
+      "en": "Can you even predict what that is?",
+      "zh": "你甚至能预测那是什么吗？",
+      "start": 563.23,
+      "end": 564.77
+    },
+    {
+      "speaker": "",
+      "en": "You can eat, you can swim, you can take pictures, you can bungee jump at the bottom of the cliffs.",
+      "zh": "你可以吃，你可以游泳，你可以拍照，你可以，嗯，",
+      "start": 564.83,
+      "end": 569.88
+    },
+    {
+      "speaker": "",
+      "en": "Bungee jump at the bottom of the cliffs.",
+      "zh": "在悬崖底部蹦极。",
+      "start": 571.62,
+      "end": 573.74
+    },
+    {
+      "speaker": "",
+      "en": "I don't know.",
+      "zh": "我不知道。",
+      "start": 573.92,
+      "end": 574.36
+    },
+    {
+      "speaker": "",
+      "en": "So you can even predict possible answers.",
+      "zh": "所以你甚至可以预测可能的答案。",
+      "start": 574.78,
+      "end": 577.09
+    },
+    {
+      "speaker": "",
+      "en": "And then there's another title.",
+      "zh": "然后有另一个标题。",
+      "start": 577.21,
+      "end": 578.81
+    },
+    {
+      "speaker": "",
+      "en": "It says second stop, right?",
+      "zh": "它说 second stop，对吧？",
+      "start": 578.83,
+      "end": 580.27
+    },
+    {
+      "speaker": "",
+      "en": "So these are the places that the boat is stopping at.",
+      "zh": "所以这些是船停靠的地方。",
+      "start": 580.29,
+      "end": 582.96
+    },
+    {
+      "speaker": "",
+      "en": "And here is number two.",
+      "zh": "这里是第二题。",
+      "start": 583.84,
+      "end": 585.04
+    },
+    {
+      "speaker": "",
+      "en": "It says [blank] church.",
+      "zh": "它说空白教堂。",
+      "start": 585.06,
+      "end": 586.44
+    },
+    {
+      "speaker": "",
+      "en": "So circle church.",
+      "zh": "所以圈出 church。",
+      "start": 587.06,
+      "end": 588.16
+    },
+    {
+      "speaker": "",
+      "en": "That's a key word.",
+      "zh": "那是一个关键词。",
+      "start": 588.22,
+      "end": 589.04
+    },
+    {
+      "speaker": "",
+      "en": "I'm listening for that.",
+      "zh": "我在听那个。",
+      "start": 589.06,
+      "end": 590.06
+    },
+    {
+      "speaker": "",
+      "en": "And I'm listening for some sort of description of the church, maybe the name of the church.",
+      "zh": "我在听教堂的某种描述，也许是教堂的名字。",
+      "start": 590.72,
+      "end": 595.75
+    },
+    {
+      "speaker": "",
+      "en": "So either like an adjective or a noun I'm listening for.",
+      "zh": "所以要么是形容词，要么是名词，我在听。",
+      "start": 595.78,
+      "end": 599.03
+    },
+    {
+      "speaker": "",
+      "en": "And then it says brewery next door with tastings.",
+      "zh": "然后它说隔壁有酿酒厂，有品尝。",
+      "start": 599.05,
+      "end": 604.39
+    },
+    {
+      "speaker": "",
+      "en": "So I underline brewery, I underline tastings, right?",
+      "zh": "所以我划出 brewery，我划出 tastings，对吧？",
+      "start": 604.91,
+      "end": 608.1
+    },
+    {
+      "speaker": "",
+      "en": "I'm going to track those words as I listen.",
+      "zh": "当我听时，我将跟踪那些词。",
+      "start": 608.12,
+      "end": 610.22
+    },
+    {
+      "speaker": "",
+      "en": "And that's such good advice that you gave here, Jessica.",
+      "zh": "Jessica，你在这里给的建议太好了。",
+      "start": 610.76,
+      "end": 613.71
+    },
+    {
+      "speaker": "",
+      "en": "This bullet point, brewery next door with tastings, there's no question there.",
+      "zh": "这个项目符号，隔壁酿酒厂有品尝，那里没有问题。",
+      "start": 613.75,
+      "end": 617.65
+    },
+    {
+      "speaker": "",
+      "en": "There's no number in blank.",
+      "zh": "没有数字空白。",
+      "start": 617.67,
+      "end": 618.89
+    },
+    {
+      "speaker": "",
+      "en": "So I think a lot of students might make the mistake of just skipping that one, going right to the next question, whereas this is going to help you keep track of where you are in the audio.",
+      "zh": "所以我想很多学生可能犯错误，只是跳过那个，直接去下一题，而这将帮助你跟踪你在音频中的位置。",
+      "start": 619.12,
+      "end": 627.58
+    },
+    {
+      "speaker": "",
+      "en": "So you definitely want to pay attention to keywords there as well.",
+      "zh": "所以你肯定也想注意那里的关键词。",
+      "start": 627.6,
+      "end": 630.28
+    },
+    {
+      "speaker": "",
+      "en": "Continuing on here, the next bullet point is a question.",
+      "zh": "继续，下一个项目符号是一个问题。",
+      "start": 642.04,
+      "end": 645.98
+    },
+    {
+      "speaker": "",
+      "en": "It says, pay extra for [blank].",
+      "zh": "它说，为空白额外付费。",
+      "start": 646.0,
+      "end": 648.44
+    },
+    {
+      "speaker": "",
+      "en": "Okay, so pay extra for what?",
+      "zh": "好，所以为什么额外付费？",
+      "start": 649.04,
+      "end": 650.86
+    },
+    {
+      "speaker": "",
+      "en": "It'll be a noun probably, right?",
+      "zh": "它可能是一个名词，对吧？",
+      "start": 650.98,
+      "end": 653.36
+    },
+    {
+      "speaker": "",
+      "en": "Maybe some sort of food or experience, you know?",
+      "zh": "也许是某种食物或体验，你知道？",
+      "start": 653.84,
+      "end": 657.83
+    },
+    {
+      "speaker": "",
+      "en": "And then what's the last question today?",
+      "zh": "然后今天的最后一题是什么？",
+      "start": 657.85,
+      "end": 660.17
+    },
+    {
+      "speaker": "",
+      "en": "And the last bullet point says take.",
+      "zh": "最后一个项目符号说 take。",
+      "start": 660.79,
+      "end": 662.65
+    },
+    {
+      "speaker": "",
+      "en": "And then this is a question.",
+      "zh": "然后这是一个问题。",
+      "start": 662.87,
+      "end": 663.83
+    },
+    {
+      "speaker": "",
+      "en": "There's a blank here for number four.",
+      "zh": "这里有一个第四题的空白。",
+      "start": 663.85,
+      "end": 665.51
+    },
+    {
+      "speaker": "",
+      "en": "[Blank] on the moors.",
+      "zh": "在荒原上空白。",
+      "start": 666.05,
+      "end": 667.61
+    },
+    {
+      "speaker": "",
+      "en": "So something you can take, right?",
+      "zh": "所以某种你可以 take 的东西，对吧？",
+      "start": 667.83,
+      "end": 669.99
+    },
+    {
+      "speaker": "",
+      "en": "Some kind of trip adventure you want to predict here.",
+      "zh": "某种旅行冒险，你想在这里预测。",
+      "start": 670.03,
+      "end": 672.75
+    },
+    {
+      "speaker": "",
+      "en": "This will also be a noun.",
+      "zh": "这也将是一个名词。",
+      "start": 672.79,
+      "end": 674.05
+    },
+    {
+      "speaker": "",
+      "en": "Something that you can take.",
+      "zh": "某种你可以 take 的东西。",
+      "start": 674.39,
+      "end": 675.83
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 676.47,
+      "end": 677.03
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 677.1,
+      "end": 677.5
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 677.55,
+      "end": 677.88
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 678.17,
+      "end": 678.5
+    },
+    {
+      "speaker": "",
+      "en": "All right, guys.",
+      "zh": "好，伙计们。",
+      "start": 723.38,
+      "end": 734.14
+    },
+    {
+      "speaker": "",
+      "en": "So here is a half of a part one that you would hear on the real exam.",
+      "zh": "所以这是你在真实考试中听到的 Part 1 的一半。",
+      "start": 734.2,
+      "end": 739.73
+    },
+    {
+      "speaker": "",
+      "en": "Aubrey is going to be a tourist agent and I am a customer.",
+      "zh": "Aubrey 将是旅行社，我是客户。",
+      "start": 739.88,
+      "end": 744.67
+    },
+    {
+      "speaker": "",
+      "en": "Hello, thank you for calling Urban Adventures.",
+      "zh": "你好，感谢致电 Urban Adventures。",
+      "start": 746.23,
+      "end": 748.55
+    },
+    {
+      "speaker": "",
+      "en": "How can I help you?",
+      "zh": "我能帮你什么？",
+      "start": 748.59,
+      "end": 749.29
+    },
+    {
+      "speaker": "",
+      "en": "Hi, I'm looking for a fun activity for a group of about 10 to 15 people.",
+      "zh": "嗨，我正在为一个大约 10 到 15 人的团体寻找有趣的活动。",
+      "start": 749.31,
+      "end": 756.25
+    },
+    {
+      "speaker": "",
+      "en": "Definitely.",
+      "zh": "当然。",
+      "start": 757.03,
+      "end": 757.58
+    },
+    {
+      "speaker": "",
+      "en": "How about going out on the river?",
+      "zh": "去河上怎么样？",
+      "start": 757.8,
+      "end": 759.24
+    },
+    {
+      "speaker": "",
+      "en": "We have a huge new sailboat that takes three trips a day and holds about 50 passengers.",
+      "zh": "我们有一艘巨大的新帆船，每天三趟，容纳大约 50 名乘客。",
+      "start": 759.64,
+      "end": 764.82
+    },
+    {
+      "speaker": "",
+      "en": "Hmm.",
+      "zh": "嗯。",
+      "start": 765.54,
+      "end": 765.96
+    },
+    {
+      "speaker": "",
+      "en": "Is there food and drink provided?",
+      "zh": "提供食物和饮料吗？",
+      "start": 766.62,
+      "end": 768.24
+    },
+    {
+      "speaker": "",
+      "en": "No, not on board, but there is along the way.",
+      "zh": "不，船上没有，但沿途有。",
+      "start": 769.18,
+      "end": 771.91
+    },
+    {
+      "speaker": "",
+      "en": "There is an opportunity to swim, though, at the base of the most stunning cliffs.",
+      "zh": "不过，在最令人惊叹的悬崖底部有游泳的机会。",
+      "start": 772.43,
+      "end": 777.07
+    },
+    {
+      "speaker": "",
+      "en": "The water is a bit cold, but invigorating.",
+      "zh": "水有点冷，但令人振奋。",
+      "start": 777.47,
+      "end": 779.84
+    },
+    {
+      "speaker": "",
+      "en": "Where else does the boat stop besides the swimming hole?",
+      "zh": "除了游泳洞，船还停在哪里？",
+      "start": 780.88,
+      "end": 783.84
+    },
+    {
+      "speaker": "",
+      "en": "I was hoping this would be a lot more than just going up and down a river.",
+      "zh": "我希望这比只是上下河多得多。",
+      "start": 784.14,
+      "end": 787.89
+    },
+    {
+      "speaker": "",
+      "en": "It actually does make a few stops.",
+      "zh": "它实际上确实停几站。",
+      "start": 788.85,
+      "end": 790.33
+    },
+    {
+      "speaker": "",
+      "en": "So once you get on board, the swimming opportunity is after about half an hour.",
+      "zh": "所以一旦你上船，游泳机会大约在半小时后。",
+      "start": 790.55,
+      "end": 795.32
+    },
+    {
+      "speaker": "",
+      "en": "Then you have about 45 minutes to dry in the sun before getting off at the Flanagan Church.",
+      "zh": "然后你有大约 45 分钟在阳光下晾干，然后在 Flanagan 教堂下船。",
+      "start": 795.82,
+      "end": 801.34
+    },
+    {
+      "speaker": "",
+      "en": "It's over 600 years old.",
+      "zh": "它有 600 多年历史。",
+      "start": 801.8,
+      "end": 803.8
+    },
+    {
+      "speaker": "",
+      "en": "Let me write that down.",
+      "zh": "让我写下那个。",
+      "start": 805.28,
+      "end": 806.54
+    },
+    {
+      "speaker": "",
+      "en": "How do you spell that?",
+      "zh": "你怎么拼写那个？",
+      "start": 806.6,
+      "end": 807.47
+    },
+    {
+      "speaker": "",
+      "en": "That's F-L-A-N-N-I-G-A-N.",
+      "zh": "那是 F-L-A-N-N-I-G-A-N。",
+      "start": 808.4,
+      "end": 812.61
+    },
+    {
+      "speaker": "",
+      "en": "Thanks.",
+      "zh": "谢谢。",
+      "start": 813.45,
+      "end": 813.79
+    },
+    {
+      "speaker": "",
+      "en": "Got it.",
+      "zh": "明白了。",
+      "start": 814.03,
+      "end": 814.39
+    },
+    {
+      "speaker": "",
+      "en": "So I'm sure it's beautiful, but I'm not sure how long an old church will hold our interest.",
+      "zh": "我确信它很美，但我不确定一座老教堂能保持我们的兴趣多久。",
+      "start": 814.53,
+      "end": 820.13
+    },
+    {
+      "speaker": "",
+      "en": "Of course.",
+      "zh": "当然。",
+      "start": 820.83,
+      "end": 821.23
+    },
+    {
+      "speaker": "",
+      "en": "Do you have any children in the group?",
+      "zh": "你们团体中有孩子吗？",
+      "start": 821.53,
+      "end": 822.88
+    },
+    {
+      "speaker": "",
+      "en": "Nope.",
+      "zh": "没有。",
+      "start": 823.43,
+      "end": 823.6
+    },
+    {
+      "speaker": "",
+      "en": "Just me and some other adults all around the age of 35.",
+      "zh": "只是我和一些其他成年人，都大约 35 岁。",
+      "start": 824.08,
+      "end": 826.78
+    },
+    {
+      "speaker": "",
+      "en": "We're old high school friends.",
+      "zh": "我们是老高中朋友。",
+      "start": 826.86,
+      "end": 829.14
+    },
+    {
+      "speaker": "",
+      "en": "Oh, fantastic.",
+      "zh": "哦，太棒了。",
+      "start": 829.92,
+      "end": 830.76
+    },
+    {
+      "speaker": "",
+      "en": "Well, in that case, there is a brewery attached to the church that has also been in operation for centuries.",
+      "zh": "嗯，在那种情况下，教堂附属有一个酿酒厂，也已经运营了几个世纪。",
+      "start": 831.14,
+      "end": 837.39
+    },
+    {
+      "speaker": "",
+      "en": "The monks there are widely known for the beer they make.",
+      "zh": "那里的僧侣以他们酿造的啤酒而广为人知。",
+      "start": 837.83,
+      "end": 840.61
+    },
+    {
+      "speaker": "",
+      "en": "You can take a tour and even taste some.",
+      "zh": "你可以参观，甚至品尝一些。",
+      "start": 840.79,
+      "end": 842.82
+    },
+    {
+      "speaker": "",
+      "en": "Is the brewery tour included in the cost of the boat excursion?",
+      "zh": "酿酒厂参观包括在乘船游览的费用中吗？",
+      "start": 843.98,
+      "end": 847.42
+    },
+    {
+      "speaker": "",
+      "en": "The tour is actually free.",
+      "zh": "参观实际上是免费的。",
+      "start": 848.28,
+      "end": 849.66
+    },
+    {
+      "speaker": "",
+      "en": "You only have to pay for any pints that you buy.",
+      "zh": "你只需要为你买的任何品脱付费。",
+      "start": 849.98,
+      "end": 852.52
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 853.14,
+      "end": 853.56
+    },
+    {
+      "speaker": "",
+      "en": "Sounds good so far.",
+      "zh": "到目前为止听起来不错。",
+      "start": 853.8,
+      "end": 854.62
+    },
+    {
+      "speaker": "",
+      "en": "What about food?",
+      "zh": "食物呢？",
+      "start": 855.22,
+      "end": 855.84
+    },
+    {
+      "speaker": "",
+      "en": "Not at that stop, no.",
+      "zh": "不在那一站，不。",
+      "start": 856.9,
+      "end": 858.12
+    },
+    {
+      "speaker": "",
+      "en": "The other thing to do there that most tourists absolutely love, though, is walking behind the church along the moors.",
+      "zh": "不过，大多数游客绝对喜欢在那里做的另一件事，是在教堂后面沿着荒原散步。",
+      "start": 858.35,
+      "end": 864.44
+    },
+    {
+      "speaker": "",
+      "en": "It's a stunning opportunity to take photos.",
+      "zh": "这是拍照的绝佳机会。",
+      "start": 864.72,
+      "end": 867.09
+    },
+    {
+      "speaker": "",
+      "en": "Okay, guys, so that's the end of that listening audio.",
+      "zh": "好，伙计们，所以那是听力音频的结束。",
+      "start": 868.45,
+      "end": 872.85
+    },
+    {
+      "speaker": "",
+      "en": "Now let's talk about the answers.",
+      "zh": "现在让我们谈谈答案。",
+      "start": 872.87,
+      "end": 874.91
+    },
+    {
+      "speaker": "",
+      "en": "So the first question was, can blank at the bottom of the cliffs?",
+      "zh": "所以第一题是，可以在悬崖底部空白？",
+      "start": 875.01,
+      "end": 880.0
+    },
+    {
+      "speaker": "",
+      "en": "So the answer is swim.",
+      "zh": "所以答案是 swim。",
+      "start": 880.24,
+      "end": 881.9
+    },
+    {
+      "speaker": "",
+      "en": "And what she says, it's not exactly the same, right?",
+      "zh": "她说的，不完全相同，对吧？",
+      "start": 882.8,
+      "end": 886.29
+    },
+    {
+      "speaker": "",
+      "en": "It's parallel expressions.",
+      "zh": "它是平行表达。",
+      "start": 886.35,
+      "end": 887.79
+    },
+    {
+      "speaker": "",
+      "en": "She says, there is an opportunity to swim, though, at the base of the most stunning cliffs.",
+      "zh": "她说，不过，在最令人惊叹的悬崖底部有游泳的机会。",
+      "start": 887.93,
+      "end": 894.9
+    },
+    {
+      "speaker": "",
+      "en": "So base is the same as bottom.",
+      "zh": "所以 base 与 bottom 相同。",
+      "start": 895.04,
+      "end": 896.88
+    },
+    {
+      "speaker": "",
+      "en": "And the only other verb in there that can be the answer is swim.",
+      "zh": "那里唯一另一个可以是答案的动词是 swim。",
+      "start": 897.48,
+      "end": 900.34
+    },
+    {
+      "speaker": "",
+      "en": "Nice.",
+      "zh": "很好。",
+      "start": 901.71,
+      "end": 901.97
+    },
+    {
+      "speaker": "",
+      "en": "This next one helps you out often with words that might be difficult to spell and names.",
+      "zh": "下一个经常用可能难以拼写的词和名字帮助你。",
+      "start": 902.07,
+      "end": 907.99
+    },
+    {
+      "speaker": "",
+      "en": "And that's what they do here.",
+      "zh": "那是他们在这里做的。",
+      "start": 908.35,
+      "end": 909.51
+    },
+    {
+      "speaker": "",
+      "en": "This next one, you have blank church.",
+      "zh": "下一个，你有空白教堂。",
+      "start": 909.63,
+      "end": 911.73
+    },
+    {
+      "speaker": "",
+      "en": "And you might hear them say the Flanagan church and panic, not knowing how to spell that.",
+      "zh": "你可能听到他们说 Flanagan 教堂，恐慌，不知道如何拼写那个。",
+      "start": 912.45,
+      "end": 917.49
+    },
+    {
+      "speaker": "",
+      "en": "But luckily, if I were taking this test, I'd be like, whoo, thank goodness, when they say, can you spell that, please?",
+      "zh": "但幸运的是，这是……",
+      "start": 917.89,
+      "end": 919.15
+    },
+    {
+      "speaker": "",
+      "en": "If I were taking this test, I'd be like, whoo, thank goodness when they say, can you spell that, please?",
+      "zh": "如果我在参加这个测试，当他们说，你能拼写那个吗，请，我会像，哇，感谢上帝。",
+      "start": 919.41,
+      "end": 924.6
+    },
+    {
+      "speaker": "",
+      "en": "And then they spell it out for me.",
+      "zh": "然后他们为我拼写出来。",
+      "start": 924.82,
+      "end": 926.08
+    },
+    {
+      "speaker": "",
+      "en": "Totally.",
+      "zh": "完全正确。",
+      "start": 926.92,
+      "end": 927.4
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, guys, anytime you hear something spelled out in part one of the listening, which happens quite often, that is an answer.",
+      "zh": "对，伙计们，任何时候你在听力 Part 1 中听到某物被拼写出来，这经常发生，那是一个答案。",
+      "start": 927.98,
+      "end": 935.03
+    },
+    {
+      "speaker": "",
+      "en": "OK, or else they wouldn't bother spelling it.",
+      "zh": "好，否则他们不会费心拼写它。",
+      "start": 935.27,
+      "end": 937.23
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 937.97,
+      "end": 938.33
+    },
+    {
+      "speaker": "",
+      "en": "So number three was pay extra for blank.",
+      "zh": "所以第三题是为空白额外付费。",
+      "start": 938.45,
+      "end": 942.11
+    },
+    {
+      "speaker": "",
+      "en": "So we predicted either a noun or an experience of some sort.",
+      "zh": "所以我们预测要么是名词，要么是某种体验。",
+      "start": 942.33,
+      "end": 946.29
+    },
+    {
+      "speaker": "",
+      "en": "And the answer is pints or beer, right?",
+      "zh": "答案是 pints 或 beer，对吧？",
+      "start": 946.93,
+      "end": 950.46
+    },
+    {
+      "speaker": "",
+      "en": "Both of those would be acceptable because she says both of those words.",
+      "zh": "两者都可以接受，因为她说了这两个词。",
+      "start": 950.52,
+      "end": 954.7
+    },
+    {
+      "speaker": "",
+      "en": "Nice, and then the last one, take blank on the moors.",
+      "zh": "很好，然后最后一个，在荒原上 take 空白。",
+      "start": 955.88,
+      "end": 960.04
+    },
+    {
+      "speaker": "",
+      "en": "And this is either photos or a walk, because both are said here: tourists absolutely love walking behind the church along the moors.",
+      "zh": "这要么是 photos，要么是 walk，因为两者都在这里说游客绝对喜欢在荒原后面散步。",
+      "start": 960.7,
+      "end": 969.96
+    },
+    {
+      "speaker": "",
+      "en": "And it's an opportunity to take photos.",
+      "zh": "这是拍照的机会。",
+      "start": 970.76,
+      "end": 973.02
+    },
+    {
+      "speaker": "",
+      "en": "So both would work, but notice you must make the grammar match, right?",
+      "zh": "所以两者都有效，但注意你必须使语法匹配，对吧？",
+      "start": 973.42,
+      "end": 977.77
+    },
+    {
+      "speaker": "",
+      "en": "If you write walking, which is what is in the audio, it will be incorrect because you can't say take walking on the moors.",
+      "zh": "如果你写 walking，这是音频中的，它将不正确，因为你不能说 take walking on the moors。",
+      "start": 978.23,
+      "end": 985.29
+    },
+    {
+      "speaker": "",
+      "en": "So remember, it won't always be word for word.",
+      "zh": "所以记住，它不会总是逐字逐句。",
+      "start": 985.75,
+      "end": 988.25
+    },
+    {
+      "speaker": "",
+      "en": "Often when it's a verb, you'll need to make sure the grammar matches the question.",
+      "zh": "通常当它是动词时，你需要确保语法与问题匹配。",
+      "start": 988.35,
+      "end": 991.91
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, exactly.",
+      "zh": "对，没错。",
+      "start": 992.41,
+      "end": 993.42
+    },
+    {
+      "speaker": "",
+      "en": "Exactly.",
+      "zh": "没错。",
+      "start": 993.52,
+      "end": 993.92
+    },
+    {
+      "speaker": "",
+      "en": "And I mean, you should just write photos, right?",
+      "zh": "我的意思是，你应该只写 photos，对吧？",
+      "start": 994.98,
+      "end": 997.74
+    },
+    {
+      "speaker": "",
+      "en": "Because that answer I think is most obvious.",
+      "zh": "因为我认为那个答案最明显。",
+      "start": 997.94,
+      "end": 1001.33
+    },
+    {
+      "speaker": "",
+      "en": "IELTS will rarely require you to change the grammar.",
+      "zh": "雅思很少要求你改变语法。",
+      "start": 1001.87,
+      "end": 1006.25
+    },
+    {
+      "speaker": "",
+      "en": "You almost always write exactly what you hear the speaker say.",
+      "zh": "你几乎总是确切地写你听到说话者说的。",
+      "start": 1006.41,
+      "end": 1010.78
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1011.52,
+      "end": 1012.9
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 1013.2,
+      "end": 1013.5
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 1013.78,
+      "end": 1014.12
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 1053.37,
+      "end": 1053.73
+    },
+    {
+      "speaker": "",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 1053.93,
+      "end": 1054.33
+    },
+    {
+      "speaker": "",
+      "en": "All right, Aubrey.",
+      "zh": "好，Aubrey。",
+      "start": 1054.79,
+      "end": 1055.47
+    },
+    {
+      "speaker": "",
+      "en": "See you Friday.",
+      "zh": "周五见。",
+      "start": 1065.9,
+      "end": 1066.66
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 1066.68,
+      "end": 1066.76
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 1070.95,
+      "end": 1071.34
+    },
+    {
+      "speaker": "",
+      "en": "We are curious how you did, right?",
+      "zh": "我们很好奇你做得怎么样，对吧？",
+      "start": 1071.39,
+      "end": 1073.86
+    },
+    {
+      "speaker": "",
+      "en": "Using these strategies on real IELTS practice shows you how to better identify answers and boost your scores.",
+      "zh": "在真实雅思练习中使用这些策略向你展示如何更好地识别答案并提高分数。",
+      "start": 1074.02,
+      "end": 1081.37
+    },
+    {
+      "speaker": "",
+      "en": "It's not enough to learn strategies for the IELTS listening exam.",
+      "zh": "仅仅学习雅思听力考试的策略是不够的。",
+      "start": 1081.47,
+      "end": 1084.21
+    },
+    {
+      "speaker": "",
+      "en": "You have to practice them in advance so that on test day, they are second nature.",
+      "zh": "你必须提前练习它们，这样在考试那天，它们就是第二天性。",
+      "start": 1084.51,
+      "end": 1088.95
+    },
+    {
+      "speaker": "",
+      "en": "Yeah, absolutely.",
+      "zh": "对，当然。",
+      "start": 1089.66,
+      "end": 1090.8
+    },
+    {
+      "speaker": "",
+      "en": "Super important.",
+      "zh": "超级重要。",
+      "start": 1090.9,
+      "end": 1091.7
+    },
+    {
+      "speaker": "",
+      "en": "So we'll see you in the next episode.",
+      "zh": "所以我们下一期见。",
+      "start": 1100.33,
+      "end": 1101.85
+    },
+    {
+      "speaker": "",
+      "en": "Yeah.",
+      "zh": "对。",
+      "start": 1102.39,
+      "end": 1102.69
+    },
+    {
+      "speaker": "",
+      "en": "See you there, Michelle.",
+      "zh": "Michelle，那里见。",
+      "start": 1102.71,
+      "end": 1103.53
+    },
+    {
+      "speaker": "",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 1103.79,
+      "end": 1104.11
+    }
+  ]
+}

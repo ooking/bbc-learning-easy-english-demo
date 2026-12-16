@@ -1,0 +1,230 @@
+{
+  "id": "business-english-900-055",
+  "pid": "2011367715327053824",
+  "title": "Track 6-5",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/279f24de-4628-4f1f-9cca-59b3aa7c1f5e.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/279f24de-4628-4f1f-9cca-59b3aa7c1f5e.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 91,
+  "vocab": [
+    {
+      "term": "minimum quantity",
+      "definition": "the smallest amount that can be ordered",
+      "zh": "最小订量"
+    },
+    {
+      "term": "carton",
+      "definition": "a large cardboard box",
+      "zh": "纸箱"
+    },
+    {
+      "term": "in stock",
+      "definition": "available in store",
+      "zh": "有库存"
+    },
+    {
+      "term": "submit an order",
+      "definition": "to place an order formally",
+      "zh": "提交订单"
+    },
+    {
+      "term": "trial order",
+      "definition": "a first small order to test",
+      "zh": "试订单"
+    },
+    {
+      "term": "special order",
+      "definition": "an order with special conditions",
+      "zh": "特殊订单"
+    },
+    {
+      "term": "substantial",
+      "definition": "large in amount",
+      "zh": "大量的"
+    },
+    {
+      "term": "repeat order",
+      "definition": "an order placed again",
+      "zh": "续订；重复订单"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "5.",
+      "zh": "五、",
+      "start": 0.0,
+      "end": 2.71
+    },
+    {
+      "speaker": "",
+      "en": "Ordering and Accepting. Dialogue 1. What is the minimum quantity of an order for your goods?",
+      "zh": "下单与接单。对话一。贵方货物的最小订量是多少？",
+      "start": 2.75,
+      "end": 12.75
+    },
+    {
+      "speaker": "",
+      "en": "The minimum quantity for this product is 200 cartons.",
+      "zh": "这种产品的最小订量是200箱。",
+      "start": 13.59,
+      "end": 17.38
+    },
+    {
+      "speaker": "",
+      "en": "Do you have that on hand?",
+      "zh": "你们有现货吗？",
+      "start": 18.28,
+      "end": 19.79
+    },
+    {
+      "speaker": "",
+      "en": "Will you wait while I see if we have them in stock?",
+      "zh": "请等一下，我看看有没有库存。",
+      "start": 21.05,
+      "end": 23.63
+    },
+    {
+      "speaker": "",
+      "en": "Yes.",
+      "zh": "好的。",
+      "start": 24.41,
+      "end": 24.98
+    },
+    {
+      "speaker": "",
+      "en": "We will submit further orders if this one is completed to our satisfaction.",
+      "zh": "如果这一单完成得令我们满意，我们还会继续下单。",
+      "start": 25.63,
+      "end": 30.44
+    },
+    {
+      "speaker": "",
+      "en": "Thank you very much for the order.",
+      "zh": "非常感谢您的订单。",
+      "start": 31.36,
+      "end": 32.92
+    },
+    {
+      "speaker": "",
+      "en": "Hope this is a good start for both of us.",
+      "zh": "希望这是我们双方一个良好的开端。",
+      "start": 33.68,
+      "end": 35.7
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2.",
+      "zh": "对话二。",
+      "start": 37.04,
+      "end": 37.98
+    },
+    {
+      "speaker": "",
+      "en": "We intend to book a trial order with you.",
+      "zh": "我们打算向贵方下一笔试订单。",
+      "start": 39.31,
+      "end": 41.95
+    },
+    {
+      "speaker": "",
+      "en": "Glad to hear that.",
+      "zh": "很高兴听到这个消息。",
+      "start": 42.79,
+      "end": 43.69
+    },
+    {
+      "speaker": "",
+      "en": "We are in a position to accept a special order.",
+      "zh": "我们可以接受特殊订单。",
+      "start": 44.13,
+      "end": 46.73
+    },
+    {
+      "speaker": "",
+      "en": "We'd like to place a very small order.",
+      "zh": "我们想下一个很小的订单。",
+      "start": 47.63,
+      "end": 50.06
+    },
+    {
+      "speaker": "",
+      "en": "Will that work for you?",
+      "zh": "对你们没问题吧？",
+      "start": 50.58,
+      "end": 51.84
+    },
+    {
+      "speaker": "",
+      "en": "Usually the orders we accept are substantial, but for a new customer like you, we'd say it's all right.",
+      "zh": "通常我们接受的订单量都比较大，但对您这样的新客户，可以破例。",
+      "start": 52.55,
+      "end": 59.12
+    },
+    {
+      "speaker": "",
+      "en": "I would appreciate that.",
+      "zh": "非常感谢。",
+      "start": 60.06,
+      "end": 61.26
+    },
+    {
+      "speaker": "",
+      "en": "If possible, we are going to order 10 sacks.",
+      "zh": "如果可以，我们订10袋。",
+      "start": 61.32,
+      "end": 65.19
+    },
+    {
+      "speaker": "",
+      "en": "Good.",
+      "zh": "好。",
+      "start": 66.05,
+      "end": 66.37
+    },
+    {
+      "speaker": "",
+      "en": "Your order shall have our prompt and careful attention.",
+      "zh": "我们会立即认真处理您的订单。",
+      "start": 66.93,
+      "end": 69.66
+    },
+    {
+      "speaker": "",
+      "en": "And one more question we have to discuss with you.",
+      "zh": "还有一个问题要和您商量。",
+      "start": 70.68,
+      "end": 73.58
+    },
+    {
+      "speaker": "",
+      "en": "What is it?",
+      "zh": "什么问题？",
+      "start": 74.41,
+      "end": 75.13
+    },
+    {
+      "speaker": "",
+      "en": "As a trial order, if we sell all the products in three months, we will pay for them.",
+      "zh": "作为试订单，如果三个月内产品全部卖完，我们就付款。",
+      "start": 75.7,
+      "end": 81.87
+    },
+    {
+      "speaker": "",
+      "en": "If not, we will send them back to you.",
+      "zh": "如果卖不完，我们就退回来。",
+      "start": 82.61,
+      "end": 85.12
+    },
+    {
+      "speaker": "",
+      "en": "Well, I agree with you, but the repeat order can't have the same terms.",
+      "zh": "嗯，我同意，但续订时不能再按同样的条件了。",
+      "start": 86.36,
+      "end": 90.86
+    }
+  ]
+}

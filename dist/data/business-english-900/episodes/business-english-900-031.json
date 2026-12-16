@@ -1,0 +1,272 @@
+{
+  "id": "business-english-900-031",
+  "pid": "2011363007812210688",
+  "title": "Track 3-5",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/d8f05635-dee9-4d71-82c4-cdd6dbdd3dbf.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/d8f05635-dee9-4d71-82c4-cdd6dbdd3dbf.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 79,
+  "vocab": [
+    {
+      "term": "adjourn",
+      "definition": "to end or suspend a meeting",
+      "zh": "休会；散会"
+    },
+    {
+      "term": "further information",
+      "definition": "more information",
+      "zh": "进一步的信息"
+    },
+    {
+      "term": "interested parties",
+      "definition": "people concerned in a matter",
+      "zh": "相关各方"
+    },
+    {
+      "term": "take a break",
+      "definition": "to stop work for a short rest",
+      "zh": "休息一下"
+    },
+    {
+      "term": "coffee break",
+      "definition": "a short rest for coffee",
+      "zh": "茶歇"
+    },
+    {
+      "term": "refreshments",
+      "definition": "food and drink served at a meeting",
+      "zh": "茶点"
+    },
+    {
+      "term": "lounge",
+      "definition": "a room for relaxing",
+      "zh": "休息室"
+    },
+    {
+      "term": "be right back",
+      "definition": "to return very soon",
+      "zh": "马上回来"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "5.",
+      "zh": "五、",
+      "start": 0.0,
+      "end": 2.66
+    },
+    {
+      "speaker": "",
+      "en": "Being in Recess. Dialogue 1.",
+      "zh": "会议休会。对话一。",
+      "start": 2.7,
+      "end": 7.49
+    },
+    {
+      "speaker": "",
+      "en": "I suggest the meeting adjourn until we have further information.",
+      "zh": "我建议会议先休会，等我们掌握更多信息再继续。",
+      "start": 8.85,
+      "end": 12.37
+    },
+    {
+      "speaker": "",
+      "en": "Well, I'd like to know others' opinions.",
+      "zh": "嗯，我想听听其他人的意见。",
+      "start": 13.29,
+      "end": 14.99
+    },
+    {
+      "speaker": "",
+      "en": "Is that okay with everyone?",
+      "zh": "大家都没意见吧？",
+      "start": 15.7,
+      "end": 16.9
+    },
+    {
+      "speaker": "",
+      "en": "Looks like we've all agreed.",
+      "zh": "看来大家都同意了。",
+      "start": 17.52,
+      "end": 18.78
+    },
+    {
+      "speaker": "",
+      "en": "Okay, that's it then.",
+      "zh": "好，那就这么定了。",
+      "start": 19.92,
+      "end": 21.42
+    },
+    {
+      "speaker": "",
+      "en": "I declare the meeting adjourned.",
+      "zh": "我宣布会议休会。",
+      "start": 21.44,
+      "end": 23.91
+    },
+    {
+      "speaker": "",
+      "en": "Shall we continue this discussion on Thursday at 2?",
+      "zh": "我们周四下午2点继续讨论，好吗？",
+      "start": 24.83,
+      "end": 27.81
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 28.57,
+      "end": 29.09
+    },
+    {
+      "speaker": "",
+      "en": "After the meeting has been adjourned, please inform the interested parties of any action taken.",
+      "zh": "休会后，请把采取的措施通知相关各方。",
+      "start": 29.75,
+      "end": 35.13
+    },
+    {
+      "speaker": "",
+      "en": "Don't worry.",
+      "zh": "别担心。",
+      "start": 35.2,
+      "end": 36.7
+    },
+    {
+      "speaker": "",
+      "en": "I will.",
+      "zh": "我会的。",
+      "start": 36.78,
+      "end": 37.08
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2. We've gone over quite a lot.",
+      "zh": "对话二。我们已经讨论了很多内容。",
+      "start": 40.28,
+      "end": 45.01
+    },
+    {
+      "speaker": "",
+      "en": "You all look a bit tired.",
+      "zh": "大家看起来有点累了。",
+      "start": 45.03,
+      "end": 46.27
+    },
+    {
+      "speaker": "",
+      "en": "Shall we take a break for 20 minutes?",
+      "zh": "我们休息20分钟怎么样？",
+      "start": 47.11,
+      "end": 48.91
+    },
+    {
+      "speaker": "",
+      "en": "That would be better.",
+      "zh": "那样更好。",
+      "start": 50.09,
+      "end": 50.87
+    },
+    {
+      "speaker": "",
+      "en": "I think they will all agree.",
+      "zh": "我想大家都会同意的。",
+      "start": 51.21,
+      "end": 52.45
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 52.52,
+      "end": 53.98
+    },
+    {
+      "speaker": "",
+      "en": "Let's take a coffee break.",
+      "zh": "我们来个茶歇吧。",
+      "start": 54.16,
+      "end": 55.42
+    },
+    {
+      "speaker": "",
+      "en": "And Miss Lee has fixed us a snack.",
+      "zh": "李小姐还为我们准备了点心。",
+      "start": 56.17,
+      "end": 58.58
+    },
+    {
+      "speaker": "",
+      "en": "That's great.",
+      "zh": "太好了。",
+      "start": 59.64,
+      "end": 60.26
+    },
+    {
+      "speaker": "",
+      "en": "I ate nothing this morning.",
+      "zh": "我今天早上什么都没吃。",
+      "start": 60.74,
+      "end": 62.04
+    },
+    {
+      "speaker": "",
+      "en": "I want to know what kinds of refreshments are prepared at the meeting.",
+      "zh": "我想知道会上准备了什么茶点。",
+      "start": 62.6,
+      "end": 65.81
+    },
+    {
+      "speaker": "",
+      "en": "Go and ask Miss Lee.",
+      "zh": "去问李小姐吧。",
+      "start": 66.83,
+      "end": 67.87
+    },
+    {
+      "speaker": "",
+      "en": "She is in the lounge.",
+      "zh": "她在休息室。",
+      "start": 68.19,
+      "end": 69.05
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 70.19,
+      "end": 70.63
+    },
+    {
+      "speaker": "",
+      "en": "What would you like me to bring for you?",
+      "zh": "要我给你带点什么？",
+      "start": 71.17,
+      "end": 72.99
+    },
+    {
+      "speaker": "",
+      "en": "Just a cup of coffee, please.",
+      "zh": "就来一杯咖啡吧。",
+      "start": 74.15,
+      "end": 75.76
+    },
+    {
+      "speaker": "",
+      "en": "All right.",
+      "zh": "好。",
+      "start": 76.7,
+      "end": 77.16
+    },
+    {
+      "speaker": "",
+      "en": "I will be right back.",
+      "zh": "我马上回来。",
+      "start": 77.58,
+      "end": 78.74
+    }
+  ]
+}

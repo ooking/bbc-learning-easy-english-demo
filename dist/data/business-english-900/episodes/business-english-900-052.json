@@ -1,0 +1,279 @@
+{
+  "id": "business-english-900-052",
+  "pid": "2011367227105873920",
+  "title": "Track 6-2",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/64ccaa80-12cc-4835-8642-e3bacea07e9d.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/64ccaa80-12cc-4835-8642-e3bacea07e9d.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 120,
+  "vocab": [
+    {
+      "term": "formal inquiry",
+      "definition": "an official request for prices",
+      "zh": "正式询价"
+    },
+    {
+      "term": "destination port",
+      "definition": "the port goods are sent to",
+      "zh": "目的港"
+    },
+    {
+      "term": "currency",
+      "definition": "the money used in a country",
+      "zh": "货币；币种"
+    },
+    {
+      "term": "approximate",
+      "definition": "roughly correct",
+      "zh": "大致的"
+    },
+    {
+      "term": "quote a price",
+      "definition": "to state a price",
+      "zh": "报价"
+    },
+    {
+      "term": "discount",
+      "definition": "a reduction in price",
+      "zh": "折扣"
+    },
+    {
+      "term": "buy in bulk",
+      "definition": "to buy in large quantities",
+      "zh": "大批购买"
+    },
+    {
+      "term": "FOB",
+      "definition": "free on board, price excluding shipping",
+      "zh": "离岸价"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "2.",
+      "zh": "二、",
+      "start": 0.0,
+      "end": 2.39
+    },
+    {
+      "speaker": "",
+      "en": "Formal Inquiry. Dialogue 1. What price per set do you suggest for Article No.",
+      "zh": "正式询价。对话一。贵方建议1278号商品每套多少钱，",
+      "start": 3.19,
+      "end": 11.64
+    },
+    {
+      "speaker": "",
+      "en": "1278 with Lisbon as the destination port?",
+      "zh": "以里斯本为目的港？",
+      "start": 11.66,
+      "end": 16.7
+    },
+    {
+      "speaker": "",
+      "en": "In what currency would you like us to give the price?",
+      "zh": "您希望我们用什么货币报价？",
+      "start": 17.55,
+      "end": 20.19
+    },
+    {
+      "speaker": "",
+      "en": "Better in dollars.",
+      "zh": "最好用美元。",
+      "start": 21.13,
+      "end": 22.19
+    },
+    {
+      "speaker": "",
+      "en": "Would you please give us an approximate idea of the quantity you require?",
+      "zh": "能告诉我们您需要的大致数量吗？",
+      "start": 23.15,
+      "end": 27.12
+    },
+    {
+      "speaker": "",
+      "en": "The size of our order depends greatly on the price.",
+      "zh": "我们的订单量很大程度上取决于价格。",
+      "start": 27.86,
+      "end": 31.14
+    },
+    {
+      "speaker": "",
+      "en": "I think it's better for you to quote us your price first.",
+      "zh": "我看还是您先报价吧。",
+      "start": 32.06,
+      "end": 35.15
+    },
+    {
+      "speaker": "",
+      "en": "Let me see.",
+      "zh": "让我想想。",
+      "start": 36.23,
+      "end": 36.85
+    },
+    {
+      "speaker": "",
+      "en": "It's $600 per set, CIF Lisbon.",
+      "zh": "每套600美元，CIF里斯本价。",
+      "start": 36.89,
+      "end": 40.84
+    },
+    {
+      "speaker": "",
+      "en": "Isn't it possible to give us a discount?",
+      "zh": "不能给我们一点折扣吗？",
+      "start": 41.82,
+      "end": 44.21
+    },
+    {
+      "speaker": "",
+      "en": "If your order is a large one, that's probable.",
+      "zh": "如果订单量大，是有可能的。",
+      "start": 45.19,
+      "end": 47.53
+    },
+    {
+      "speaker": "",
+      "en": "What do you mean by a large one?",
+      "zh": "大订单是什么意思？",
+      "start": 48.59,
+      "end": 50.78
+    },
+    {
+      "speaker": "",
+      "en": "I mean that we'll consider giving some discount only when the order exceeds a total amount of $10,000.",
+      "zh": "我的意思是，只有订单总额超过1万美元，我们才考虑给折扣。",
+      "start": 51.5,
+      "end": 58.25
+    },
+    {
+      "speaker": "",
+      "en": "How much is the maximum or minimum discount?",
+      "zh": "折扣最多或最少是多少？",
+      "start": 59.29,
+      "end": 62.54
+    },
+    {
+      "speaker": "",
+      "en": "Okay, I see.",
+      "zh": "好，我明白了。",
+      "start": 63.52,
+      "end": 64.82
+    },
+    {
+      "speaker": "",
+      "en": "I will try to buy in bulk.",
+      "zh": "我会尽量大批购买。",
+      "start": 65.16,
+      "end": 72.05
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2.",
+      "zh": "对话二。",
+      "start": 73.41,
+      "end": 74.44
+    },
+    {
+      "speaker": "",
+      "en": "Here is my inquiry list.",
+      "zh": "这是我的询价单。",
+      "start": 75.7,
+      "end": 77.42
+    },
+    {
+      "speaker": "",
+      "en": "I would like to have your lowest quotation.",
+      "zh": "我想请您报最低价。",
+      "start": 78.1,
+      "end": 80.4
+    },
+    {
+      "speaker": "",
+      "en": "Thank you for your inquiry.",
+      "zh": "感谢您的询价。",
+      "start": 81.53,
+      "end": 82.77
+    },
+    {
+      "speaker": "",
+      "en": "Here are our CIF price lists.",
+      "zh": "这是我们的CIF价目表。",
+      "start": 82.79,
+      "end": 85.53
+    },
+    {
+      "speaker": "",
+      "en": "Are they the lowest prices?",
+      "zh": "这是最低价吗？",
+      "start": 86.45,
+      "end": 88.03
+    },
+    {
+      "speaker": "",
+      "en": "Of course.",
+      "zh": "当然。",
+      "start": 89.23,
+      "end": 89.75
+    },
+    {
+      "speaker": "",
+      "en": "They're only for old friends like you.",
+      "zh": "这只是给您这样的老朋友的价格。",
+      "start": 90.26,
+      "end": 92.22
+    },
+    {
+      "speaker": "",
+      "en": "All the prices in the lists are the lowest prices.",
+      "zh": "价目表上的都是最低价。",
+      "start": 92.26,
+      "end": 95.62
+    },
+    {
+      "speaker": "",
+      "en": "But could you quote us FOB prices?",
+      "zh": "但能给我们报FOB价吗？",
+      "start": 96.7,
+      "end": 99.89
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "可以。",
+      "start": 101.01,
+      "end": 101.47
+    },
+    {
+      "speaker": "",
+      "en": "We'll have FOB prices worked out by this evening and let you have them tomorrow morning.",
+      "zh": "我们今晚把FOB价算出来，明天上午给您。",
+      "start": 101.82,
+      "end": 107.13
+    },
+    {
+      "speaker": "",
+      "en": "By the way, can you quote in Australian dollars, since the exchange rate for US dollars has been strong recently?",
+      "zh": "对了，能用澳元报价吗？最近美元汇率一直很强。",
+      "start": 108.13,
+      "end": 115.44
+    },
+    {
+      "speaker": "",
+      "en": "I can do that for you as well.",
+      "zh": "这个我也可以为您办。",
+      "start": 115.46,
+      "end": 117.93
+    },
+    {
+      "speaker": "",
+      "en": "Thank you very much.",
+      "zh": "非常感谢。",
+      "start": 118.89,
+      "end": 120.15
+    }
+  ]
+}
