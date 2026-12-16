@@ -1,0 +1,244 @@
+{
+  "id": "business-english-900-053",
+  "pid": "2011367386703335424",
+  "title": "Track 6-3",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/96dac7ee-d218-4053-8fd8-99fd2ae93a1e.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/96dac7ee-d218-4053-8fd8-99fd2ae93a1e.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 87,
+  "vocab": [
+    {
+      "term": "reply to an inquiry",
+      "definition": "to answer a price request",
+      "zh": "回复询价"
+    },
+    {
+      "term": "work out",
+      "definition": "to calculate",
+      "zh": "计算出"
+    },
+    {
+      "term": "commodity",
+      "definition": "a product for trade",
+      "zh": "商品"
+    },
+    {
+      "term": "quotation sheet",
+      "definition": "a document listing prices",
+      "zh": "报价单"
+    },
+    {
+      "term": "firm offer",
+      "definition": "a definite offer that cannot be changed",
+      "zh": "实盘"
+    },
+    {
+      "term": "subject to final confirmation",
+      "definition": "depending on final approval",
+      "zh": "以最终确认为准"
+    },
+    {
+      "term": "valid",
+      "definition": "in effect for a period",
+      "zh": "有效的"
+    },
+    {
+      "term": "rush order",
+      "definition": "an urgent order",
+      "zh": "加急订单"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "3.",
+      "zh": "三、",
+      "start": 0.0,
+      "end": 2.86
+    },
+    {
+      "speaker": "",
+      "en": "Replying to the Inquiry. Dialogue 1. Are you ready to quote us?",
+      "zh": "回复询价。对话一。你们准备好报价了吗？",
+      "start": 2.9,
+      "end": 10.77
+    },
+    {
+      "speaker": "",
+      "en": "Yes, I've just worked it out.",
+      "zh": "准备好了，我刚算出来。",
+      "start": 11.67,
+      "end": 13.36
+    },
+    {
+      "speaker": "",
+      "en": "The price for this commodity is $500 per piece CIF San Francisco.",
+      "zh": "这种商品的价格是每件500美元，CIF旧金山价。",
+      "start": 13.8,
+      "end": 19.49
+    },
+    {
+      "speaker": "",
+      "en": "Is this your FOB quotation?",
+      "zh": "这是你们的FOB报价吗？",
+      "start": 19.53,
+      "end": 22.75
+    },
+    {
+      "speaker": "",
+      "en": "No, this is our quotation sheet.",
+      "zh": "不是，这是我们的报价单。",
+      "start": 23.67,
+      "end": 25.58
+    },
+    {
+      "speaker": "",
+      "en": "Are the prices on the list firm offers?",
+      "zh": "单子上的价格是实盘吗？",
+      "start": 26.42,
+      "end": 29.04
+    },
+    {
+      "speaker": "",
+      "en": "All the quotations on the list are subject to our final confirmation.",
+      "zh": "单子上的所有报价都以我方最终确认为准。",
+      "start": 29.75,
+      "end": 33.67
+    },
+    {
+      "speaker": "",
+      "en": "That means you may grant me a discount, huh?",
+      "zh": "这就是说，你们可能会给我优惠，对吧？",
+      "start": 34.45,
+      "end": 37.32
+    },
+    {
+      "speaker": "",
+      "en": "Well, it depends.",
+      "zh": "嗯，这要看情况。",
+      "start": 37.34,
+      "end": 38.44
+    },
+    {
+      "speaker": "",
+      "en": "You'd better give the quantity you'd like to order.",
+      "zh": "您最好告诉我们想订的数量。",
+      "start": 39.04,
+      "end": 41.4
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2. Are the prices your firm offers?",
+      "zh": "对话二。这些价格是你们的实盘吗？",
+      "start": 42.68,
+      "end": 46.93
+    },
+    {
+      "speaker": "",
+      "en": "Yes, these are our firm offers.",
+      "zh": "是的，这是我们的实盘。",
+      "start": 47.93,
+      "end": 50.01
+    },
+    {
+      "speaker": "",
+      "en": "I can assure you that the prices are highly competitive.",
+      "zh": "我向您保证，价格非常有竞争力。",
+      "start": 50.69,
+      "end": 53.5
+    },
+    {
+      "speaker": "",
+      "en": "How long will you keep the offers open?",
+      "zh": "你们的报价有效期多长？",
+      "start": 54.48,
+      "end": 56.92
+    },
+    {
+      "speaker": "",
+      "en": "It's valid for five days.",
+      "zh": "五天内有效。",
+      "start": 57.58,
+      "end": 59.32
+    },
+    {
+      "speaker": "",
+      "en": "Could you extend your offers for three days longer?",
+      "zh": "能把报价再延长三天吗？",
+      "start": 60.2,
+      "end": 63.6
+    },
+    {
+      "speaker": "",
+      "en": "I have to call home for further decision.",
+      "zh": "我得打电话回总部请示。",
+      "start": 63.62,
+      "end": 66.93
+    },
+    {
+      "speaker": "",
+      "en": "Three days is a little longer.",
+      "zh": "三天有点长。",
+      "start": 67.71,
+      "end": 69.27
+    },
+    {
+      "speaker": "",
+      "en": "What about two days?",
+      "zh": "两天怎么样？",
+      "start": 69.33,
+      "end": 70.97
+    },
+    {
+      "speaker": "",
+      "en": "As there are rush orders at present, we can hardly meet all the requirements.",
+      "zh": "目前加急订单很多，我们很难满足所有需求。",
+      "start": 71.01,
+      "end": 76.22
+    },
+    {
+      "speaker": "",
+      "en": "Fine.",
+      "zh": "好吧。",
+      "start": 77.28,
+      "end": 77.6
+    },
+    {
+      "speaker": "",
+      "en": "Let me see.",
+      "zh": "让我看看。",
+      "start": 77.94,
+      "end": 78.52
+    },
+    {
+      "speaker": "",
+      "en": "Wednesday.",
+      "zh": "星期三。",
+      "start": 78.56,
+      "end": 79.92
+    },
+    {
+      "speaker": "",
+      "en": "That's September 3rd.",
+      "zh": "那是9月3日。",
+      "start": 79.94,
+      "end": 82.03
+    },
+    {
+      "speaker": "",
+      "en": "Is that right?",
+      "zh": "对吗？",
+      "start": 82.53,
+      "end": 83.23
+    },
+    {
+      "speaker": "",
+      "en": "Yes, looking forward to your reply.",
+      "zh": "对，期待您的回复。",
+      "start": 83.83,
+      "end": 86.64
+    }
+  ]
+}

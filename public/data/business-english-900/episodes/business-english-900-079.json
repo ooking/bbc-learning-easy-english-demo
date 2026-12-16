@@ -1,0 +1,223 @@
+{
+  "id": "business-english-900-079",
+  "pid": "2011372483634139136",
+  "title": "Track 7-14",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/056037db-4dab-4ecb-a0fa-23899e9663b5.mp3",
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/14/056037db-4dab-4ecb-a0fa-23899e9663b5.mp3",
+  "pageUrl": "https://app.listenleap.com/jxList?cid=Everyday%20Phrases",
+  "duration": 96,
+  "vocab": [
+    {
+      "term": "terminate a contract",
+      "definition": "to end a contract",
+      "zh": "终止合同"
+    },
+    {
+      "term": "trial period",
+      "definition": "a test period at the start",
+      "zh": "试用期"
+    },
+    {
+      "term": "prior notice",
+      "definition": "notice given in advance",
+      "zh": "提前通知"
+    },
+    {
+      "term": "damages",
+      "definition": "money paid for loss caused",
+      "zh": "损害赔偿"
+    },
+    {
+      "term": "breach of contract",
+      "definition": "breaking the terms of a contract",
+      "zh": "违约"
+    },
+    {
+      "term": "indemnify",
+      "definition": "to compensate for loss",
+      "zh": "赔偿"
+    },
+    {
+      "term": "be entitled to",
+      "definition": "to have the right to",
+      "zh": "有权"
+    },
+    {
+      "term": "honor the contract",
+      "definition": "to fulfill a contract",
+      "zh": "履行合同"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "",
+      "en": "14.",
+      "zh": "十四、",
+      "start": 0.0,
+      "end": 5.11
+    },
+    {
+      "speaker": "",
+      "en": "Terminating a Contract. Dialogue 1.",
+      "zh": "终止合同。对话一。",
+      "start": 5.15,
+      "end": 10.09
+    },
+    {
+      "speaker": "",
+      "en": "What should we do if either one of us desires to terminate the contract?",
+      "zh": "如果我们任何一方想终止合同，该怎么办？",
+      "start": 11.31,
+      "end": 16.6
+    },
+    {
+      "speaker": "",
+      "en": "During the one-year trial period, the contract can be terminated with only one month's prior notice.",
+      "zh": "在一年试用期内，只需提前一个月通知即可终止合同。",
+      "start": 17.6,
+      "end": 24.05
+    },
+    {
+      "speaker": "",
+      "en": "And after the one-year trial period?",
+      "zh": "一年试用期之后呢？",
+      "start": 25.37,
+      "end": 27.89
+    },
+    {
+      "speaker": "",
+      "en": "If you notify us six months beforehand, you can cancel the contract.",
+      "zh": "如果提前六个月通知我们，你们可以解除合同。",
+      "start": 28.57,
+      "end": 33.17
+    },
+    {
+      "speaker": "",
+      "en": "Will there be any claim for damages for that?",
+      "zh": "这会涉及损害赔偿吗？",
+      "start": 34.23,
+      "end": 37.2
+    },
+    {
+      "speaker": "",
+      "en": "Of course.",
+      "zh": "当然。",
+      "start": 38.26,
+      "end": 38.78
+    },
+    {
+      "speaker": "",
+      "en": "Either party shall be liable for its breach of contract and indemnify the other party for all losses thus incurred.",
+      "zh": "任何一方违约，都应承担责任，并赔偿由此给对方造成的一切损失。",
+      "start": 39.6,
+      "end": 46.56
+    },
+    {
+      "speaker": "",
+      "en": "Okay.",
+      "zh": "好。",
+      "start": 47.37,
+      "end": 47.78
+    },
+    {
+      "speaker": "",
+      "en": "Dialogue 2. We'd like to contract out of the project, if you don't mind.",
+      "zh": "对话二。如果您不介意，我们想退出这个项目。",
+      "start": 49.61,
+      "end": 56.09
+    },
+    {
+      "speaker": "",
+      "en": "But the contract still has one year to go.",
+      "zh": "但合同还有一年才到期。",
+      "start": 57.1,
+      "end": 59.5
+    },
+    {
+      "speaker": "",
+      "en": "Can you give me the reason?",
+      "zh": "能告诉我原因吗？",
+      "start": 59.56,
+      "end": 61.53
+    },
+    {
+      "speaker": "",
+      "en": "You failed to honor the contract.",
+      "zh": "你们没有履行合同。",
+      "start": 61.57,
+      "end": 64.91
+    },
+    {
+      "speaker": "",
+      "en": "So we are entitled to cancel it.",
+      "zh": "所以我们有权取消它。",
+      "start": 65.71,
+      "end": 68.01
+    },
+    {
+      "speaker": "",
+      "en": "That's the reason.",
+      "zh": "这就是原因。",
+      "start": 68.37,
+      "end": 69.25
+    },
+    {
+      "speaker": "",
+      "en": "You mean the notice of shipment?",
+      "zh": "您是指装运通知的事吗？",
+      "start": 69.31,
+      "end": 72.12
+    },
+    {
+      "speaker": "",
+      "en": "But I've told you that's a misunderstanding.",
+      "zh": "但我已经告诉您那是个误会了。",
+      "start": 72.98,
+      "end": 75.1
+    },
+    {
+      "speaker": "",
+      "en": "Your explanation won't go down well with us.",
+      "zh": "您的解释我们无法接受。",
+      "start": 75.14,
+      "end": 79.22
+    },
+    {
+      "speaker": "",
+      "en": "We insist on canceling it.",
+      "zh": "我们坚持取消合同。",
+      "start": 80.03,
+      "end": 82.05
+    },
+    {
+      "speaker": "",
+      "en": "What about the subsequent work after the termination?",
+      "zh": "终止之后的后续工作怎么办？",
+      "start": 82.82,
+      "end": 85.63
+    },
+    {
+      "speaker": "",
+      "en": "We'll have a representative to do all the subsequent work.",
+      "zh": "我们会派一位代表处理所有后续工作。",
+      "start": 85.69,
+      "end": 90.68
+    },
+    {
+      "speaker": "",
+      "en": "That's really a pity that we cannot go on.",
+      "zh": "不能继续合作，真是太遗憾了。",
+      "start": 91.56,
+      "end": 93.85
+    },
+    {
+      "speaker": "",
+      "en": "I feel the same.",
+      "zh": "我也有同感。",
+      "start": 95.05,
+      "end": 96.14
+    }
+  ]
+}
