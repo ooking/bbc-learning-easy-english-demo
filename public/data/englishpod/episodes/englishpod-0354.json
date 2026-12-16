@@ -1,0 +1,139 @@
+{
+  "id": "englishpod-0354",
+  "pid": "1772465592108978176",
+  "title": "Homeschooling",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/3efd7cdc-5ab0-4b91-ba62-d232ae014041_20240326112819A346.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "homeschool",
+      "definition": "to teach children at home instead of at school",
+      "zh": "在家教育"
+    },
+    {
+      "term": "public school",
+      "definition": "a school paid for by the government",
+      "zh": "公立学校"
+    },
+    {
+      "term": "private school",
+      "definition": "a school parents pay for directly",
+      "zh": "私立学校"
+    },
+    {
+      "term": "read up on",
+      "definition": "to read a lot about a subject",
+      "zh": "深入研究；查阅资料"
+    },
+    {
+      "term": "advantage",
+      "definition": "a good point or benefit",
+      "zh": "优点；好处"
+    },
+    {
+      "term": "isolate",
+      "definition": "to separate someone from others",
+      "zh": "使隔绝"
+    },
+    {
+      "term": "social interaction",
+      "definition": "communicating and spending time with other people",
+      "zh": "社交互动"
+    },
+    {
+      "term": "bring up",
+      "definition": "to mention a topic for discussion",
+      "zh": "提出（话题）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "I think we should homeschool our children when we decide to have kids.",
+      "zh": "我觉得等我们决定要孩子了，应该在家教育他们。",
+      "start": 6.62,
+      "end": 9.76
+    },
+    {
+      "speaker": "B",
+      "en": "What? Why?",
+      "zh": "什么？为什么？",
+      "start": 9.94,
+      "end": 11.5
+    },
+    {
+      "speaker": "A",
+      "en": "Well, our public schools here are not very good and private schools are just too expensive.",
+      "zh": "这里的公立学校不太好，私立学校又太贵了。",
+      "start": 12.06,
+      "end": 15.84
+    },
+    {
+      "speaker": "A",
+      "en": "I have been reading up on homeschooling and it has a lot of advantages.",
+      "zh": "我一直在研究在家上学，它有很多优点。",
+      "start": 16.38,
+      "end": 19.72
+    },
+    {
+      "speaker": "B",
+      "en": "Like what?",
+      "zh": "比如什么？",
+      "start": 20.44,
+      "end": 21.24
+    },
+    {
+      "speaker": "B",
+      "en": "I think that by doing something like that, we would be isolating our children from social interaction.",
+      "zh": "我觉得那样做会让孩子与社交隔绝。",
+      "start": 21.66,
+      "end": 26.12
+    },
+    {
+      "speaker": "A",
+      "en": "Well, first of all, I would be able to teach them everything they learn in school in a more relaxed and fun way.",
+      "zh": "首先，我可以用更轻松有趣的方式教他们学校里学的一切。",
+      "start": 26.48,
+      "end": 31.44
+    },
+    {
+      "speaker": "A",
+      "en": "I also think that having one-on-one classes is much better, since you can focus more on his or her strengths or weaknesses.",
+      "zh": "我还觉得一对一上课好得多，因为可以更关注孩子的长处或弱点。",
+      "start": 31.44,
+      "end": 37.26
+    },
+    {
+      "speaker": "B",
+      "en": "I think neither your parents nor mine would agree to such an idea.",
+      "zh": "我觉得你父母和我父母都不会同意这个想法。",
+      "start": 37.9,
+      "end": 41.04
+    },
+    {
+      "speaker": "A",
+      "en": "I'll bring it up over Sunday brunch.",
+      "zh": "我会在周日早午餐时提出来。",
+      "start": 41.5,
+      "end": 43.04
+    },
+    {
+      "speaker": "B",
+      "en": "Good luck with that.",
+      "zh": "祝你好运。",
+      "start": 43.62,
+      "end": 44.6
+    }
+  ],
+  "duration": 49.48,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/3efd7cdc-5ab0-4b91-ba62-d232ae014041_20240326112819A346.mp3"
+}

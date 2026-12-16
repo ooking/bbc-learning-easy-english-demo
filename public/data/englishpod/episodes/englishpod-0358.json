@@ -1,0 +1,132 @@
+{
+  "id": "englishpod-0358",
+  "pid": "1772465872984739840",
+  "title": "Text Me",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/1fd54cca-01b4-4118-88fa-b5c24c463d6c_20240326112919A350.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "text",
+      "definition": "to send a short written message by phone",
+      "zh": "发短信"
+    },
+    {
+      "term": "address",
+      "definition": "the place where a building is",
+      "zh": "地址"
+    },
+    {
+      "term": "SMS",
+      "definition": "a short text message sent by phone",
+      "zh": "短信"
+    },
+    {
+      "term": "credit",
+      "definition": "money paid in advance for phone service",
+      "zh": "话费余额"
+    },
+    {
+      "term": "use up",
+      "definition": "to finish all of something",
+      "zh": "用完"
+    },
+    {
+      "term": "unlimited",
+      "definition": "without any limit",
+      "zh": "无限的"
+    },
+    {
+      "term": "plan",
+      "definition": "a phone service package",
+      "zh": "套餐"
+    },
+    {
+      "term": "no wonder",
+      "definition": "it is not surprising",
+      "zh": "难怪"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "Why didn't you text me last night?",
+      "zh": "你昨晚为什么没给我发短信？",
+      "start": 6.32,
+      "end": 7.56
+    },
+    {
+      "speaker": "B",
+      "en": "What? I sent you three or four messages.",
+      "zh": "什么？我给你发了三四条。",
+      "start": 7.88,
+      "end": 9.98
+    },
+    {
+      "speaker": "A",
+      "en": "I didn't get any of them.",
+      "zh": "我一条都没收到。",
+      "start": 10.68,
+      "end": 11.46
+    },
+    {
+      "speaker": "A",
+      "en": "I was waiting for you to text me the address of where the party was, and I never got your message.",
+      "zh": "我一直等你把派对地址发给我，结果一直没收到你的消息。",
+      "start": 11.54,
+      "end": 14.92
+    },
+    {
+      "speaker": "B",
+      "en": "Why didn't you just call? I hate sending SMS messages.",
+      "zh": "你为什么不直接打电话？我讨厌发短信。",
+      "start": 15.36,
+      "end": 18.36
+    },
+    {
+      "speaker": "A",
+      "en": "Well, because I didn't have any credit on my phone.",
+      "zh": "因为我手机里没话费了。",
+      "start": 18.78,
+      "end": 20.8
+    },
+    {
+      "speaker": "A",
+      "en": "I used it all up this month.",
+      "zh": "这个月全用完了。",
+      "start": 20.9,
+      "end": 21.86
+    },
+    {
+      "speaker": "B",
+      "en": "I thought you had an unlimited SMS plan.",
+      "zh": "我以为你有无限短信套餐。",
+      "start": 22.44,
+      "end": 24.62
+    },
+    {
+      "speaker": "A",
+      "en": "I do, but if I don't have any credit on my phone, it won't let me call or send messages.",
+      "zh": "是有，但手机里没话费的话，就打不了电话也发不了短信。",
+      "start": 25.06,
+      "end": 28.38
+    },
+    {
+      "speaker": "B",
+      "en": "No wonder you didn't get my texts.",
+      "zh": "难怪你没收到我的短信。",
+      "start": 28.82,
+      "end": 30.3
+    }
+  ],
+  "duration": 34.59,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/1fd54cca-01b4-4118-88fa-b5c24c463d6c_20240326112919A350.mp3"
+}

@@ -1,0 +1,286 @@
+{
+  "id": "englishpod-0346",
+  "pid": "1772464988900954112",
+  "title": "All About Wines",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/be129f03-b328-48b4-b13c-ca9738a13e06_20240326112553A338.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "pair with",
+      "definition": "to go well together as food and drink",
+      "zh": "与……搭配"
+    },
+    {
+      "term": "delicately flavored",
+      "definition": "having a light, fine taste",
+      "zh": "味道清淡细腻的"
+    },
+    {
+      "term": "jarring",
+      "definition": "unpleasantly different or shocking",
+      "zh": "突兀的；不协调的"
+    },
+    {
+      "term": "subtle",
+      "definition": "not strong or obvious; delicate",
+      "zh": "柔和的；不明显的"
+    },
+    {
+      "term": "complement",
+      "definition": "to go well with something and improve it",
+      "zh": "衬托；与……相配"
+    },
+    {
+      "term": "full-bodied",
+      "definition": "having a rich, strong flavor",
+      "zh": "酒体丰满的"
+    },
+    {
+      "term": "varietal",
+      "definition": "a type of grape used to make wine",
+      "zh": "葡萄品种"
+    },
+    {
+      "term": "bone-dry",
+      "definition": "with almost no sweetness at all",
+      "zh": "极干的（几乎无甜味）"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "Hello there. Welcome to Wine World.",
+      "zh": "您好，欢迎来到 Wine World 葡萄酒世界。",
+      "start": 6.11,
+      "end": 7.87
+    },
+    {
+      "speaker": "A",
+      "en": "Let me know if I can help you out at all.",
+      "zh": "需要帮忙的话尽管跟我说。",
+      "start": 8.35,
+      "end": 9.94
+    },
+    {
+      "speaker": "B",
+      "en": "Um, yes, please. I could really use some help.",
+      "zh": "嗯，好的，我正需要帮忙。",
+      "start": 10.38,
+      "end": 12.63
+    },
+    {
+      "speaker": "B",
+      "en": "I'm going over to my boss's house for dinner tonight, and I don't know what kind of wine I should bring.",
+      "zh": "我今晚要去老板家吃饭，不知道该带什么样的酒。",
+      "start": 12.83,
+      "end": 16.82
+    },
+    {
+      "speaker": "A",
+      "en": "Okay. Do you know what kind of food will be served?",
+      "zh": "好的。您知道会供应什么菜吗？",
+      "start": 16.83,
+      "end": 20.73
+    },
+    {
+      "speaker": "B",
+      "en": "Well, his wife is Japanese. He said she makes really good sushi.",
+      "zh": "他妻子是日本人，他说她做的寿司非常好吃。",
+      "start": 21.07,
+      "end": 24.81
+    },
+    {
+      "speaker": "A",
+      "en": "Hmm, that's a bit of a challenge. Sushi is notoriously difficult to pair with wine.",
+      "zh": "嗯，这有点难办。寿司是出了名的难配酒。",
+      "start": 24.97,
+      "end": 31.42
+    },
+    {
+      "speaker": "A",
+      "en": "Well, let's see. It'll have to be a white wine, of course.",
+      "zh": "我想想。当然得是白葡萄酒。",
+      "start": 32.01,
+      "end": 36.79
+    },
+    {
+      "speaker": "B",
+      "en": "Why? Wouldn't a red wine go well with sushi?",
+      "zh": "为什么？红葡萄酒配寿司不好吗？",
+      "start": 37.49,
+      "end": 39.29
+    },
+    {
+      "speaker": "A",
+      "en": "No, I don't think so. Sushi is a very delicately flavored food, and red wine would be a jarring contrast.",
+      "zh": "我觉得不好。寿司的味道非常清淡细腻，红葡萄酒会形成很突兀的反差。",
+      "start": 39.97,
+      "end": 47.19
+    },
+    {
+      "speaker": "A",
+      "en": "You need a white wine which has more subtle flavors to complement the fish.",
+      "zh": "您需要一款味道更柔和的白葡萄酒，来衬托鱼的鲜味。",
+      "start": 47.71,
+      "end": 51.43
+    },
+    {
+      "speaker": "B",
+      "en": "I see. So I should get a bottle of Chardonnay.",
+      "zh": "明白了。那我应该买一瓶霞多丽。",
+      "start": 52.11,
+      "end": 54.43
+    },
+    {
+      "speaker": "B",
+      "en": "That's a white wine, right?",
+      "zh": "那是白葡萄酒，对吧？",
+      "start": 54.49,
+      "end": 55.65
+    },
+    {
+      "speaker": "A",
+      "en": "Yes, Chardonnay is a white wine, but I'm not sure it'd be your best bet.",
+      "zh": "对，霞多丽是白葡萄酒，但我不确定它是不是您的最佳选择。",
+      "start": 55.97,
+      "end": 60.77
+    },
+    {
+      "speaker": "A",
+      "en": "Chardonnay is one of the more full-bodied whites and tends to be a bit oaky.",
+      "zh": "霞多丽是酒体比较丰满的白葡萄酒之一，往往带一点橡木味。",
+      "start": 61.33,
+      "end": 65.89
+    },
+    {
+      "speaker": "A",
+      "en": "I'd suggest you go for something brighter, like this Sauvignon Blanc from New Zealand.",
+      "zh": "我建议您选一款更清爽明亮的，比如这款新西兰的长相思。",
+      "start": 66.49,
+      "end": 71.15
+    },
+    {
+      "speaker": "B",
+      "en": "Oh, the Sauvignon Blanc? What's that?",
+      "zh": "哦，长相思？那是什么？",
+      "start": 71.73,
+      "end": 74.59
+    },
+    {
+      "speaker": "A",
+      "en": "That's another varietal, or type of grape, just like Chardonnay.",
+      "zh": "那是另一个葡萄品种，就像霞多丽一样。",
+      "start": 74.95,
+      "end": 78.55
+    },
+    {
+      "speaker": "B",
+      "en": "Let's see, the label says it's got attractive citrus and grassy aromas that give way to crisp mineral flavors and a bone-dry finish.",
+      "zh": "我看看，酒标上说它有迷人的柑橘和青草香气，随后是清爽的矿物质风味，余味极干。",
+      "start": 78.77,
+      "end": 86.35
+    },
+    {
+      "speaker": "B",
+      "en": "Serve chilled. Oh, no. How long will it take to chill the wine?",
+      "zh": "冰镇后饮用。哦，不。把酒冰镇好要多久？",
+      "start": 86.74,
+      "end": 90.35
+    },
+    {
+      "speaker": "B",
+      "en": "I'm on my way to dinner now.",
+      "zh": "我现在正要去赴宴了。",
+      "start": 90.35,
+      "end": 91.95
+    },
+    {
+      "speaker": "A",
+      "en": "Oh, it's okay. Don't worry. We'll just choose a wine from the cooler.",
+      "zh": "哦，没关系，别担心。我们从冷藏柜里选一瓶就行。",
+      "start": 92.19,
+      "end": 95.49
+    },
+    {
+      "speaker": "A",
+      "en": "We don't have quite as extensive a selection over here, but this Rhone Valley white would be lovely.",
+      "zh": "这边的选择没有那么多，不过这款罗讷河谷白葡萄酒会很不错。",
+      "start": 96.25,
+      "end": 103.03
+    },
+    {
+      "speaker": "B",
+      "en": "All right, what varietal is that?",
+      "zh": "好，那它是什么品种？",
+      "start": 103.49,
+      "end": 104.99
+    },
+    {
+      "speaker": "A",
+      "en": "Well, this is a French wine, so they don't always specify the varietal on the label.",
+      "zh": "这是法国酒，法国酒不总是在酒标上注明品种。",
+      "start": 105.49,
+      "end": 110.03
+    },
+    {
+      "speaker": "A",
+      "en": "The French believe that the soil a grape is grown in is one of the most important factors in the final flavor of the wine.",
+      "zh": "法国人认为，葡萄生长的土壤是决定葡萄酒最终风味的最重要因素之一。",
+      "start": 110.51,
+      "end": 116.83
+    },
+    {
+      "speaker": "A",
+      "en": "This wine is probably a blend of a few different types of grapes, mostly Viognier, I'd guess.",
+      "zh": "这款酒大概是几种葡萄的混酿，我猜主要是维欧尼。",
+      "start": 116.83,
+      "end": 123.61
+    },
+    {
+      "speaker": "B",
+      "en": "And do you think this is a good wine?",
+      "zh": "那你觉得这款酒好吗？",
+      "start": 123.87,
+      "end": 125.13
+    },
+    {
+      "speaker": "A",
+      "en": "Yes, this is one of our best sellers.",
+      "zh": "好，这是我们最畅销的酒之一。",
+      "start": 125.27,
+      "end": 127.01
+    },
+    {
+      "speaker": "A",
+      "en": "It's not quite as dry as the Sauvignon Blanc we were looking at earlier, which means it's more approachable.",
+      "zh": "它没有刚才看的长相思那么干，也就是说更容易入口。",
+      "start": 127.71,
+      "end": 133.27
+    },
+    {
+      "speaker": "A",
+      "en": "It's light and crisp with a bit of a vanilla aroma.",
+      "zh": "它轻盈清爽，带一点香草香气。",
+      "start": 133.79,
+      "end": 136.59
+    },
+    {
+      "speaker": "B",
+      "en": "Perfect. I'll take it.",
+      "zh": "太好了，我就要这瓶。",
+      "start": 136.99,
+      "end": 138.13
+    }
+  ],
+  "duration": 143.23,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/be129f03-b328-48b4-b13c-ca9738a13e06_20240326112553A338.mp3"
+}

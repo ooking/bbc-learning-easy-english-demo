@@ -1,0 +1,127 @@
+{
+  "id": "englishpod-0357",
+  "pid": "1772465781607632896",
+  "title": "Making a Dinner Reservation",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/2bf8d9c9-021a-4da2-a552-8491f4baa935_20240326112903A349.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "bistro",
+      "definition": "a small, informal restaurant",
+      "zh": "小酒馆；小餐馆"
+    },
+    {
+      "term": "make a reservation",
+      "definition": "to book a table or room in advance",
+      "zh": "预订；订位"
+    },
+    {
+      "term": "certainly",
+      "definition": "of course; yes, definitely",
+      "zh": "当然"
+    },
+    {
+      "term": "fully booked",
+      "definition": "with no tables or rooms left",
+      "zh": "订满了"
+    },
+    {
+      "term": "in that case",
+      "definition": "if that is the situation",
+      "zh": "那样的话"
+    },
+    {
+      "term": "attend",
+      "definition": "to be present at an event",
+      "zh": "出席；参加"
+    },
+    {
+      "term": "under the name of",
+      "definition": "using a particular name for a booking",
+      "zh": "以……的名字"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "Bruno's Bistro, how may I help you?",
+      "zh": "Bruno 小酒馆，您好，有什么可以帮您？",
+      "start": 8.0,
+      "end": 9.0
+    },
+    {
+      "speaker": "B",
+      "en": "Yes, hello. I would like to make a reservation, please.",
+      "zh": "你好，我想订个位子。",
+      "start": 9.0,
+      "end": 11.0
+    },
+    {
+      "speaker": "A",
+      "en": "Certainly, sir. For which day and time, please?",
+      "zh": "当然，先生。请问哪天几点？",
+      "start": 11.0,
+      "end": 13.0
+    },
+    {
+      "speaker": "B",
+      "en": "Tonight at seven.",
+      "zh": "今晚七点。",
+      "start": 14.0,
+      "end": 15.0
+    },
+    {
+      "speaker": "A",
+      "en": "I'm sorry, sir, but we are fully booked tonight until eight.",
+      "zh": "抱歉，先生，我们今晚八点之前都订满了。",
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "speaker": "B",
+      "en": "In that case, eight o'clock is fine.",
+      "zh": "那样的话，八点也可以。",
+      "start": 18.0,
+      "end": 20.0
+    },
+    {
+      "speaker": "A",
+      "en": "Very well. And how many people will attend tonight?",
+      "zh": "好的。今晚一共几位？",
+      "start": 21.0,
+      "end": 23.0
+    },
+    {
+      "speaker": "B",
+      "en": "Four people.",
+      "zh": "四个人。",
+      "start": 23.0,
+      "end": 24.0
+    },
+    {
+      "speaker": "A",
+      "en": "Lastly, may I please know what name I should make the reservation under?",
+      "zh": "最后，请问订位记在什么名字下？",
+      "start": 24.0,
+      "end": 27.0
+    },
+    {
+      "speaker": "B",
+      "en": "Mark.",
+      "zh": "Mark。",
+      "start": 27.0,
+      "end": 28.0
+    }
+  ],
+  "duration": 32.89,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/2bf8d9c9-021a-4da2-a552-8491f4baa935_20240326112903A349.mp3"
+}

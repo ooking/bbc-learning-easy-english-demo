@@ -1,0 +1,153 @@
+{
+  "id": "englishpod-0351",
+  "pid": "1772465395190599680",
+  "title": "Vaccinations",
+  "date": "",
+  "status": "ready",
+  "audioUrl": "https://static.listenleap.com/oss/nas/2024/03/26/d3be0f17-5303-452b-a440-466ee4a8f29e_20240326112730A343.mp3",
+  "pageUrl": "https://www.listenleap.com/en/podcast/englishpod-587072",
+  "vocab": [
+    {
+      "term": "vaccine",
+      "definition": "a substance given to protect against a disease",
+      "zh": "疫苗"
+    },
+    {
+      "term": "vaccination record",
+      "definition": "a document listing vaccines a person has received",
+      "zh": "接种记录"
+    },
+    {
+      "term": "polio",
+      "definition": "a serious disease that can cause paralysis",
+      "zh": "脊髓灰质炎（小儿麻痹症）"
+    },
+    {
+      "term": "tetanus",
+      "definition": "a dangerous disease from bacteria in wounds",
+      "zh": "破伤风"
+    },
+    {
+      "term": "hepatitis",
+      "definition": "a disease that inflames the liver",
+      "zh": "肝炎"
+    },
+    {
+      "term": "be due for",
+      "definition": "to be scheduled to receive something now",
+      "zh": "该轮到；到期该做"
+    },
+    {
+      "term": "administer",
+      "definition": "to give medicine or a vaccine",
+      "zh": "施打；给予（药物）"
+    },
+    {
+      "term": "booster",
+      "definition": "an extra dose of a vaccine to keep protection strong",
+      "zh": "加强针"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Announcer",
+      "en": "EnglishPod.com.",
+      "zh": "EnglishPod.com。",
+      "start": 1.0,
+      "end": 3.0
+    },
+    {
+      "speaker": "A",
+      "en": "Hello, Mrs. Parker, how have you been?",
+      "zh": "您好，Parker 太太，最近怎么样？",
+      "start": 7.02,
+      "end": 8.69
+    },
+    {
+      "speaker": "B",
+      "en": "Hello, Dr. Peters. Just fine, thank you.",
+      "zh": "您好，Peters 医生。挺好的，谢谢。",
+      "start": 8.91,
+      "end": 11.38
+    },
+    {
+      "speaker": "B",
+      "en": "Ricky and I are here for his vaccines.",
+      "zh": "我带 Ricky 来打疫苗。",
+      "start": 11.86,
+      "end": 13.89
+    },
+    {
+      "speaker": "A",
+      "en": "Very well. Let's see.",
+      "zh": "好的，我看看。",
+      "start": 13.89,
+      "end": 15.23
+    },
+    {
+      "speaker": "A",
+      "en": "According to his vaccination record, Ricky has received his polio, tetanus, and hepatitis B shots.",
+      "zh": "根据他的接种记录，Ricky 已经打了脊髓灰质炎、破伤风和乙肝疫苗。",
+      "start": 15.5,
+      "end": 22.31
+    },
+    {
+      "speaker": "A",
+      "en": "He is 14 months old, so he is due for hepatitis A, chicken pox, and measles shots.",
+      "zh": "他14个月大，所以这次该打甲肝、水痘和麻疹疫苗了。",
+      "start": 22.31,
+      "end": 27.68
+    },
+    {
+      "speaker": "B",
+      "en": "What about rubella and mumps?",
+      "zh": "那风疹和腮腺炎呢？",
+      "start": 28.26,
+      "end": 30.21
+    },
+    {
+      "speaker": "A",
+      "en": "Well, I can only give him these for now, and after a couple of weeks, I can administer the rest.",
+      "zh": "这次只能先打这些，过几周我再给他打剩下的。",
+      "start": 30.36,
+      "end": 36.05
+    },
+    {
+      "speaker": "B",
+      "en": "Okay, great.",
+      "zh": "好的，太好了。",
+      "start": 35.81,
+      "end": 37.09
+    },
+    {
+      "speaker": "B",
+      "en": "Doctor, I think I also may need a tetanus booster.",
+      "zh": "医生，我觉得我可能也需要打一针破伤风加强针。",
+      "start": 37.97,
+      "end": 40.55
+    },
+    {
+      "speaker": "B",
+      "en": "Last time I got it was maybe 15 years ago.",
+      "zh": "我上次打大概是15年前了。",
+      "start": 41.17,
+      "end": 43.76
+    },
+    {
+      "speaker": "A",
+      "en": "We'll check our records, and I'll have the nurse administer the booster as well.",
+      "zh": "我们查一下记录，我让护士也给您打加强针。",
+      "start": 44.16,
+      "end": 48.23
+    },
+    {
+      "speaker": "A",
+      "en": "Now, please hold Ricky's arm tight. This may sting a little.",
+      "zh": "现在请抓紧 Ricky 的胳膊，可能会有点刺痛。",
+      "start": 48.23,
+      "end": 51.6
+    }
+  ],
+  "duration": 55.67,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/03/26/d3be0f17-5303-452b-a440-466ee4a8f29e_20240326112730A343.mp3"
+}
