@@ -179,7 +179,7 @@
       "speaker": "Alice Irizarry",
       "en": "She hoped she could finish it.",
       "zh": "她希望自己能完成它。",
-      "start": 100.0,
+      "start": 100,
       "end": 102.4
     },
     {
@@ -200,8 +200,8 @@
       "speaker": "Andrew Devis",
       "en": "Today’s Spotlight episode looks at J.K. Rowling.",
       "zh": "今天的 Spotlight 节目关注 J.K. 罗琳。",
-      "start": 122.0,
-      "end": 125.0
+      "start": 122,
+      "end": 125
     },
     {
       "speaker": "Andrew Devis",
@@ -662,7 +662,7 @@
       "speaker": "Andrew Devis",
       "en": "It sold 120,000,000 copies.",
       "zh": "它卖出了120,000,000册。",
-      "start": 513.0,
+      "start": 513,
       "end": 517.04
     },
     {
@@ -925,5 +925,6 @@
       "end": 759.99
     }
   ],
-  "duration": 771.37
+  "duration": 771.37,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/08/25/cb20d03f-e341-4162-a56f-2e95a506a6f7.mp3"
 }

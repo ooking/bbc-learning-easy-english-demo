@@ -578,7 +578,7 @@
       "speaker": "Paula Woodward",
       "en": "Pam Allyn tells ABC News:",
       "zh": "Pam Allyn 告诉 ABC News：",
-      "start": 520.0,
+      "start": 520,
       "end": 522.42
     },
     {
@@ -883,5 +883,6 @@
       "end": 819.2
     }
   ],
-  "duration": 830.85
+  "duration": 830.85,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/04/07/3975e08c-13b0-44fd-a8f0-58c960f93f16.mp3"
 }

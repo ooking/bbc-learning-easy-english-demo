@@ -308,7 +308,7 @@
       "en": "He also washed cars and picked grass out of flower beds.",
       "zh": "他还洗车，并拔掉花坛里的草。",
       "start": 190.32,
-      "end": 196.0
+      "end": 196
     },
     {
       "speaker": "Roger Basick",
@@ -993,7 +993,7 @@
       "speaker": "Roger Basick",
       "en": "But anyone can do anything if they do not give up.",
       "zh": "但只要不放弃，任何人都能做到任何事。",
-      "start": 773.0,
+      "start": 773,
       "end": 777.86
     },
     {
@@ -1102,5 +1102,6 @@
       "end": 866.64
     }
   ],
-  "duration": 877.82
+  "duration": 877.82,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/06/02/d1093cf5-2f58-4098-9c29-6a4bb71213c7.mp3"
 }

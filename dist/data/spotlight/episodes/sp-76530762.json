@@ -445,7 +445,7 @@
       "speaker": "Patrick Woodward",
       "en": "He grew to about 206 centimeters tall, or about 6 feet 9 inches.",
       "zh": "他长到约 206 厘米高，也就是约 6 英尺 9 英寸。",
-      "start": 347.0,
+      "start": 347,
       "end": 354.24
     },
     {
@@ -487,7 +487,7 @@
       "speaker": "Alice Irizarry",
       "en": "Bird also believed in his skills.",
       "zh": "Bird 也相信自己的技能。",
-      "start": 386.0,
+      "start": 386,
       "end": 388.96
     },
     {
@@ -782,7 +782,7 @@
       "en": "Three years later, in 1984, Bird won the Most Valuable Player Award, or MVP.",
       "zh": "三年后，1984 年，Bird 赢得最有价值球员奖，也就是 MVP。",
       "start": 645.12,
-      "end": 656.0
+      "end": 656
     },
     {
       "speaker": "Alice Irizarry",
@@ -879,14 +879,14 @@
       "speaker": "Patrick Woodward",
       "en": "The Celtics won the game and the championship.",
       "zh": "凯尔特人队赢了比赛和冠军。",
-      "start": 748.0,
+      "start": 748,
       "end": 750.82
     },
     {
       "speaker": "Alice Irizarry",
       "en": "Bird remained one of the NBA’s top players for the next two seasons.",
       "zh": "Bird 在接下来两个赛季仍是 NBA 顶尖球员之一。",
-      "start": 754.0,
+      "start": 754,
       "end": 761.38
     },
     {
@@ -1240,5 +1240,6 @@
       "end": 1172.48
     }
   ],
-  "duration": 1172.48
+  "duration": 1172.48,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/24/d8e1c715-0651-43a5-8f3d-d701e3caf200.mp3"
 }

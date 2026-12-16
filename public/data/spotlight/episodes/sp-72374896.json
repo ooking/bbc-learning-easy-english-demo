@@ -196,7 +196,7 @@
       "en": "Yet he stopped playing.",
       "zh": "然而他停止了打球。",
       "start": 152.24,
-      "end": 154.0
+      "end": 154
     },
     {
       "speaker": "Patrick Woodward",
@@ -511,7 +511,7 @@
       "en": "Steve Cobb was born and raised in the United States.",
       "zh": "Steve Cobb 在美国出生长大。",
       "start": 414.7,
-      "end": 419.0
+      "end": 419
     },
     {
       "speaker": "Patrick Woodward",
@@ -969,5 +969,6 @@
       "end": 809.98
     }
   ],
-  "duration": 822.47
+  "duration": 822.47,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/06/09/d53a3981-dc3a-496d-adfb-b92925b122db.mp3"
 }

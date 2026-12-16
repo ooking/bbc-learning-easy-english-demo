@@ -91,7 +91,7 @@
       "en": "The Super Bowl is the championship game of American football.",
       "zh": "超级碗是美式橄榄球的冠军赛。",
       "start": 43.6,
-      "end": 49.0
+      "end": 49
     },
     {
       "speaker": "Roger Basick",
@@ -182,7 +182,7 @@
       "en": "Cities like Canton, Ohio, and Decatur, Illinois, were home to the original teams.",
       "zh": "俄亥俄州的 Canton、伊利诺伊州的 Decatur 等城市是最初球队的所在地。",
       "start": 146.78,
-      "end": 156.0
+      "end": 156
     },
     {
       "speaker": "Paula Devis",
@@ -496,7 +496,7 @@
       "speaker": "Paula Devis",
       "en": "It didn’t really interest me.",
       "zh": "它真的不吸引我。",
-      "start": 521.0,
+      "start": 521,
       "end": 522.94
     },
     {
@@ -808,5 +808,6 @@
       "end": 820.98
     }
   ],
-  "duration": 834.53
+  "duration": 834.53,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/05/19/a4cd0cc7-7ab4-4856-be74-e13f0b9f4f86.mp3"
 }

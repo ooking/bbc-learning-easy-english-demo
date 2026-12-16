@@ -31,7 +31,7 @@ jobs:
       - name: Fetch latest BBC episodes (RSS, MP3 stays on BBC CDN)
         run: node scripts/fetch-episodes.mjs && node scripts/fetch-xyz.mjs
       - name: Fetch latest Spotlight episodes (RSS + WP transcript, MP3 stays on Spreaker)
-        run: node scripts/fetch-spotlight.mjs
+        run: node scripts/fetch-spotlight.mjs && node scripts/fetch-listenleap-mirror.mjs
       - name: Commit catalog if changed
         run: |
           if git diff --quiet -- public/data/episodes.json public/data/spotlight && [ -z "$(git status --porcelain -- public/data/spotlight)" ]; then

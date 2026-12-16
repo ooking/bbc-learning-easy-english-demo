@@ -102,7 +102,7 @@
       "speaker": "Andrew Devis",
       "en": "It is a stressful job.",
       "zh": "这是一份压力很大的工作。",
-      "start": 44.0,
+      "start": 44,
       "end": 47.26
     },
     {
@@ -425,13 +425,13 @@
       "en": "Hobbies can improve physical health.",
       "zh": "爱好可以改善身体健康。",
       "start": 301.2,
-      "end": 305.0
+      "end": 305
     },
     {
       "speaker": "Andrew Devis",
       "en": "A man named James struggled with back pain for years.",
       "zh": "一位名叫 James 的男子多年来一直受背痛困扰。",
-      "start": 305.0,
+      "start": 305,
       "end": 311.78
     },
     {
@@ -446,7 +446,7 @@
       "en": "He felt helpless.",
       "zh": "他感到无助。",
       "start": 319.2,
-      "end": 321.0
+      "end": 321
     },
     {
       "speaker": "Andrew Devis",
@@ -803,13 +803,13 @@
       "en": "A cook can help in kitchens that support homeless people.",
       "zh": "厨师可以在支持无家可归者的厨房里帮忙。",
       "start": 660.86,
-      "end": 666.0
+      "end": 666
     },
     {
       "speaker": "Andrew Devis",
       "en": "A teacher can help tutor students who need extra help.",
       "zh": "老师可以帮助辅导需要额外帮助的学生。",
-      "start": 666.0,
+      "start": 666,
       "end": 671.82
     },
     {
@@ -960,5 +960,6 @@
       "end": 793.82
     }
   ],
-  "duration": 806.06
+  "duration": 806.06,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/27/d63dc794-fa6b-4f50-9c0d-fb1939858c2e.mp3"
 }

@@ -215,7 +215,7 @@
       "en": "Some believe in a powerful energy behind nature and life in the universe.",
       "zh": "有些人相信自然和宇宙生命背后有一种强大的能量。",
       "start": 171.26,
-      "end": 180.0
+      "end": 180
     },
     {
       "speaker": "Alice Irizarry",
@@ -537,7 +537,7 @@
       "en": "So turn your face towards the Sacred Mosque in Mecca.",
       "zh": "所以把你的脸转向 Mecca 的圣寺。",
       "start": 516.1,
-      "end": 521.0
+      "end": 521
     },
     {
       "speaker": "Alice Irizarry",
@@ -1012,7 +1012,7 @@
       "speaker": "Colin Lowther",
       "en": "They ask forgiveness for sins.",
       "zh": "他们请求宽恕罪过。",
-      "start": 1106.0,
+      "start": 1106,
       "end": 1109.52
     },
     {
@@ -1338,5 +1338,6 @@
       "end": 1459.89
     }
   ],
-  "duration": 1471.09
+  "duration": 1471.09,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/04/28/0e55fb79-4799-428a-9fa6-71ac4ab56753.mp3"
 }

@@ -699,7 +699,7 @@
       "speaker": "Katy Blake",
       "en": "There are 240 in the United States.",
       "zh": "美国有 240 个。",
-      "start": 514.0,
+      "start": 514,
       "end": 517.34
     },
     {
@@ -864,5 +864,6 @@
       "end": 630.67
     }
   ],
-  "duration": 706.53
+  "duration": 706.53,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/06/24/a20d2d08-08b5-462f-b1a3-dd079bafbf96.mp3"
 }

@@ -259,7 +259,7 @@
       "en": "And sixteen climbers had even died in the attempt.",
       "zh": "甚至有十六名登山者在尝试中死去。",
       "start": 169.88,
-      "end": 176.0
+      "end": 176
     },
     {
       "speaker": "Alice Irizarry",
@@ -574,7 +574,7 @@
       "en": "So there must be some sort of intelligence behind it all.",
       "zh": "所以这一切背后一定有某种智慧。",
       "start": 451.52,
-      "end": 456.0
+      "end": 456
     },
     {
       "speaker": "Voice 3",
@@ -630,13 +630,13 @@
       "en": "But King David believed that God cared about all his creation.",
       "zh": "但大卫王相信上帝关心他所有的造物。",
       "start": 504.06,
-      "end": 510.0
+      "end": 510
     },
     {
       "speaker": "Alice Irizarry",
       "en": "He wrote in another poem: “If I rise with the sun in the east, then cross over to the west where the sun sinks into the ocean, your hand would be there to guide me.",
       "zh": "他在另一首诗中写道：“如果我随着东方的太阳升起，然后穿过到西方太阳沉入海洋的地方，你的手会在那里引导我。",
-      "start": 510.0,
+      "start": 510,
       "end": 529.42
     },
     {
@@ -790,7 +790,7 @@
       "speaker": "Voice 1",
       "en": "The writer of this episode was from the Spotlight team.",
       "zh": "这一集的作者来自 Spotlight 团队。",
-      "start": 680.0,
+      "start": 680,
       "end": 684.6
     },
     {
@@ -850,5 +850,6 @@
       "end": 733.96
     }
   ],
-  "duration": 744.86
+  "duration": 744.86,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/17/54ebefcb-d0f4-425f-93ef-ea4464f0ae0f.mp3"
 }

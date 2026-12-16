@@ -417,7 +417,7 @@
       "speaker": "Andrew Devis",
       "en": "An entire game of golf covers a large area.",
       "zh": "一整场高尔夫比赛覆盖很大的区域。",
-      "start": 307.0,
+      "start": 307,
       "end": 312.5
     },
     {
@@ -1212,5 +1212,6 @@
       "end": 1015.58
     }
   ],
-  "duration": 1028.9
+  "duration": 1028.9,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/13/59f575d2-66b2-4433-8798-efb3266e8159.mp3"
 }

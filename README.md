@@ -20,7 +20,8 @@ BBC Learning Easy English（A2），其余课程规划中占位），暖纸色�
   如 BBC 要求下架，请联系仓库维护者，将立即移除对应内容。
 - Spotlight English（A1）：目录来自 Spreaker 官方 RSS，英文稿来自
   spotlightenglish.com 节目页官方 transcript，中文翻译为本站自译；
-  MP3 直链 Spreaker（api.spreaker.com），不下载、不转存。音频与英文稿
+  MP3 不下载、不转存、不进仓库；Spreaker 国内不可达，播放默认走
+  ListenLeap 镜像 CDN（static.listenleap.com），失败回退 Spreaker 直链。音频与英文稿
   版权归 Spotlight 所有；个人学习用途，非商业，如要求下架将立即移除。
 
 ## 当前状态

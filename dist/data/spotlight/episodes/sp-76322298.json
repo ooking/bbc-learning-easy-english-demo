@@ -725,7 +725,7 @@
       "speaker": "Roger Basick",
       "en": "These special interests often involve others.",
       "zh": "这些特殊兴趣常常涉及他人。",
-      "start": 641.0,
+      "start": 641,
       "end": 644.42
     },
     {
@@ -852,7 +852,7 @@
       "en": "The writer of this program was Dan Christmann.",
       "zh": "本节目作者是 Dan Christmann。",
       "start": 754.44,
-      "end": 757.0
+      "end": 757
     },
     {
       "speaker": "Roger Basick",
@@ -911,5 +911,6 @@
       "end": 797.92
     }
   ],
-  "duration": 809.67
+  "duration": 809.67,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/17/65aa4a8b-ff92-45d1-bc4a-fd80e0af9a61.mp3"
 }

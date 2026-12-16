@@ -599,7 +599,7 @@
       "speaker": "Roger Basick",
       "en": "There is also a formal dining area.",
       "zh": "也有正式的用餐区。",
-      "start": 495.0,
+      "start": 495,
       "end": 497.42
     },
     {
@@ -998,7 +998,7 @@
       "speaker": "Roger Basick",
       "en": "We hope you can join us again for the next Spotlight episode.",
       "zh": "我们希望你能再次收听下一集 Spotlight。",
-      "start": 867.0,
+      "start": 867,
       "end": 870.2
     },
     {
@@ -1009,5 +1009,6 @@
       "end": 871.06
     }
   ],
-  "duration": 883.98
+  "duration": 883.98,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/08/a15aa797-1d2f-400e-84d0-785191c8c37a.mp3"
 }

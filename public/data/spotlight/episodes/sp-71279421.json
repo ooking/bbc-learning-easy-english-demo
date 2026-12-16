@@ -242,7 +242,7 @@
       "speaker": "Andrew Devis",
       "en": "The man places his hand on top of her father’s hand.",
       "zh": "男人把手放在她父亲的手上。",
-      "start": 174.0,
+      "start": 174,
       "end": 179.6
     },
     {
@@ -600,13 +600,13 @@
       "en": "They eat honey to symbolize happiness.",
       "zh": "他们吃蜂蜜象征幸福。",
       "start": 520.86,
-      "end": 524.0
+      "end": 524
     },
     {
       "speaker": "Alice Irizarry",
       "en": "The couple also places bread on their shoulders to ward off evil.",
       "zh": "这对夫妇还在肩膀上放面包来驱邪。",
-      "start": 524.0,
+      "start": 524,
       "end": 531.98
     },
     {
@@ -1016,5 +1016,6 @@
       "end": 932.24
     }
   ],
-  "duration": 943.78
+  "duration": 943.78,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/04/14/66865827-0807-4b89-b064-2e5be2253291.mp3"
 }

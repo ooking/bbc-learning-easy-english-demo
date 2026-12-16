@@ -277,7 +277,7 @@
       "speaker": "Megan Nollet",
       "en": "They can taste the salty sea air.",
       "zh": "他们能尝到咸咸的海风味道。",
-      "start": 245.0,
+      "start": 245,
       "end": 248.38
     },
     {
@@ -424,7 +424,7 @@
       "speaker": "Andrew Devis",
       "en": "Young men try to catch the flowers because they believe it will help them get married.",
       "zh": "年轻男子试图抓住花朵，因为他们相信这将帮助他们结婚。",
-      "start": 418.0,
+      "start": 418,
       "end": 425.02
     },
     {
@@ -719,7 +719,7 @@
       "en": "People who live near the ocean love to eat fresh fish that they caught that day.",
       "zh": "住在海边的人喜欢吃当天捕到的新鲜鱼。",
       "start": 712.82,
-      "end": 722.0
+      "end": 722
     },
     {
       "speaker": "Andrew Devis",
@@ -918,5 +918,6 @@
       "end": 907.72
     }
   ],
-  "duration": 940.54
+  "duration": 940.54,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/07/14/36b0bc34-d4ad-4702-8337-c339b6d0130b.mp3"
 }

@@ -488,7 +488,7 @@
       "en": "The Muppet character Animal played drums for the Muppet music group.",
       "zh": "Muppet 人物 Animal 为 Muppet 音乐团体打鼓。",
       "start": 467.28,
-      "end": 472.0
+      "end": 472
     },
     {
       "speaker": "Patrick Woodward",
@@ -1023,5 +1023,6 @@
       "end": 1033.21
     }
   ],
-  "duration": 1044.9
+  "duration": 1044.9,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/27/db248a13-066b-46f2-8c5d-3f0c9c62cb97.mp3"
 }

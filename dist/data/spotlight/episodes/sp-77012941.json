@@ -89,7 +89,7 @@
       "en": "She knew she could be arrested or even shot for what she was about to say.",
       "zh": "她知道，因为自己接下来要说的话，她可能会被逮捕，甚至被枪杀。",
       "start": 31.54,
-      "end": 41.0
+      "end": 41
     },
     {
       "speaker": "Alice Irizarry",
@@ -291,7 +291,7 @@
       "speaker": "Andrew Devis",
       "en": "Marmaduke Walkinton, a British soldier, said:",
       "zh": "英国士兵 Marmaduke Walkinton 说：",
-      "start": 216.0,
+      "start": 216,
       "end": 218.34
     },
     {
@@ -480,7 +480,7 @@
       "speaker": "Andrew Devis",
       "en": "There were other truces along the Western Front.",
       "zh": "西线战场上还有其他停火。",
-      "start": 395.0,
+      "start": 395,
       "end": 398.6
     },
     {
@@ -502,7 +502,7 @@
       "en": "In December 2014, 100 years after the Christmas truce of World War I, Prince William, Duke of Cambridge, presented a statue in England.",
       "zh": "2014 年 12 月，在第一次世界大战圣诞停火 100 年后，剑桥公爵威廉王子在英格兰揭幕了一座雕像。",
       "start": 416.08,
-      "end": 433.0
+      "end": 433
     },
     {
       "speaker": "Alice Irizarry",
@@ -607,7 +607,7 @@
       "en": "The Americans could not speak German.",
       "zh": "美国人不会说德语。",
       "start": 540.46,
-      "end": 544.0
+      "end": 544
     },
     {
       "speaker": "Alice Irizarry",
@@ -837,7 +837,7 @@
       "speaker": "Voice 6",
       "en": "They are lost like you.",
       "zh": "他们像你们一样迷路了。",
-      "start": 740.0,
+      "start": 740,
       "end": 742.46
     },
     {
@@ -859,13 +859,13 @@
       "en": "Vincken made the German and American soldiers put their guns by the door.",
       "zh": "Vincken 让德国和美国士兵把枪放在门口。",
       "start": 759.36,
-      "end": 765.0
+      "end": 765
     },
     {
       "speaker": "Andrew Devis",
       "en": "After a while, all the men calmed down.",
       "zh": "过了一会儿，所有人都平静了下来。",
-      "start": 765.0,
+      "start": 765,
       "end": 770.06
     },
     {
@@ -922,13 +922,13 @@
       "en": "Vincken translated the German soldiers’ words into French.",
       "zh": "Vincken 把德国士兵的话翻译成法语。",
       "start": 810.16,
-      "end": 815.0
+      "end": 815
     },
     {
       "speaker": "Alice Irizarry",
       "en": "The American who spoke French then told his friends what they were saying.",
       "zh": "会说法语的美国人再把他们说的话告诉朋友们。",
-      "start": 815.0,
+      "start": 815,
       "end": 823.16
     },
     {
@@ -1212,5 +1212,6 @@
       "end": 1115.58
     }
   ],
-  "duration": 1127.31
+  "duration": 1127.31,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/15/ff4ada72-03bc-467a-8bb4-9b51c40e84d2.mp3"
 }

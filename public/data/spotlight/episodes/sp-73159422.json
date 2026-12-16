@@ -746,7 +746,7 @@
       "speaker": "Colin Lowther",
       "en": "No AI or artificial intelligence was used in this episode.",
       "zh": "这一集没有使用 AI 或人工智能。",
-      "start": 839.0,
+      "start": 839,
       "end": 846.56
     },
     {
@@ -778,5 +778,6 @@
       "end": 884.3
     }
   ],
-  "duration": 917.76
+  "duration": 917.76,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/07/28/1ae2d142-7578-4be4-83a4-8c704a9272ac.mp3"
 }

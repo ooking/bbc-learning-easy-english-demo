@@ -236,6 +236,8 @@ async function main() {
       description: item.description,
       category: CATEGORY_ZH[categoryEn] ?? categoryEn,
       audioUrl: `https://api.spreaker.com/v2/episodes/${item.sid}/download.mp3`,
+      // ListenLeap mirror (China-reachable); refreshed by fetch-listenleap-mirror.mjs
+      ...(existingById.get(id)?.mirrorUrl ? { mirrorUrl: existingById.get(id).mirrorUrl } : {}),
       pageUrl: post.link,
       status: existingById.get(id)?.status ?? 'skeleton',
     };

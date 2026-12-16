@@ -222,7 +222,7 @@
       "en": "Today’s Spotlight looks at Fred Rogers and his television show Mister Rogers’ Neighborhood.",
       "zh": "今天的 Spotlight 介绍 Fred Rogers 和他的电视节目《Mister Rogers’ Neighborhood》。",
       "start": 154.14,
-      "end": 164.0
+      "end": 164
     },
     {
       "speaker": "Megan Nollet",
@@ -698,7 +698,7 @@
       "en": "Rogers used his puppets in the “Neighborhood of Make-Believe” to share stories about the episode’s subject.",
       "zh": "Rogers 在“Neighborhood of Make-Believe”中使用木偶，分享与本集主题有关的故事。",
       "start": 735.98,
-      "end": 748.0
+      "end": 748
     },
     {
       "speaker": "Megan Nollet",
@@ -1027,8 +1027,9 @@
       "en": "Goodbye.",
       "zh": "再见。",
       "start": 1149.62,
-      "end": 1150.0
+      "end": 1150
     }
   ],
-  "duration": 1161.74
+  "duration": 1161.74,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/11/10/11c87dec-c4b8-4573-b885-398c6b2f94a0.mp3"
 }

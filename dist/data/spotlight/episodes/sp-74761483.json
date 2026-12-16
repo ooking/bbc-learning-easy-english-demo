@@ -691,7 +691,7 @@
       "en": "Singapore Airlines has multiple trips between Asia and New York every day.",
       "zh": "新加坡航空每天在亚洲和纽约之间有多次航班。",
       "start": 707.96,
-      "end": 717.0
+      "end": 717
     },
     {
       "speaker": "Megan Nollet",
@@ -827,5 +827,6 @@
       "end": 853.91
     }
   ],
-  "duration": 865.96
+  "duration": 865.96,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/09/01/369a2c96-827b-4306-9de8-c60d819cd1bd.mp3"
 }

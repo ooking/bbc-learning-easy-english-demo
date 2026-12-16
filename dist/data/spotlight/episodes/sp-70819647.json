@@ -202,7 +202,7 @@
       "speaker": "Gillian Woodward",
       "en": "And now, they are traveling to the ceremonial area.",
       "zh": "现在，他们正在前往举行仪式的区域。",
-      "start": 128.0,
+      "start": 128,
       "end": 133.22
     },
     {
@@ -350,7 +350,7 @@
       "en": "They may enjoy adult freedoms, such as driving a car or voting in elections.",
       "zh": "他们可以享受成年人的自由，比如开车或在选举中投票。",
       "start": 272.6,
-      "end": 279.0
+      "end": 279
     },
     {
       "speaker": "Gillian Woodward",
@@ -545,7 +545,7 @@
       "speaker": "Roger Basick",
       "en": "The festival of Seijin No Hi happens on the second Monday in January.",
       "zh": "Seijin No Hi 节日在每年一月的第二个星期一举行。",
-      "start": 464.0,
+      "start": 464,
       "end": 469.36
     },
     {
@@ -815,5 +815,6 @@
       "end": 719.39
     }
   ],
-  "duration": 731.66
+  "duration": 731.66,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/24/696b79bb-1e0a-45d1-b324-b788540680f1.mp3"
 }

@@ -340,7 +340,7 @@
       "speaker": "Andrew Devis",
       "en": "The two robbers, or thieves, were just acting like policemen.",
       "zh": "两名强盗，或者说小偷，只是在假装警察。",
-      "start": 281.0,
+      "start": 281,
       "end": 286.16
     },
     {
@@ -432,7 +432,7 @@
       "en": "Christ in the Storm on the Sea of Galilee is Rembrandt’s only seascape painting.",
       "zh": "《Christ in the Storm on the Sea of Galilee》是 Rembrandt 唯一的海景画。",
       "start": 384.28,
-      "end": 393.0
+      "end": 393
     },
     {
       "speaker": "Megan Nollet",
@@ -459,7 +459,7 @@
       "speaker": "Andrew Devis",
       "en": "He is considered a master.",
       "zh": "他被认为是一位大师。",
-      "start": 418.0,
+      "start": 418,
       "end": 420.3
     },
     {
@@ -522,7 +522,7 @@
       "speaker": "Megan Nollet",
       "en": "They carried the stolen artwork through the museum’s side door to their car.",
       "zh": "他们把被盗艺术品通过博物馆侧门搬到车上。",
-      "start": 477.0,
+      "start": 477,
       "end": 484.84
     },
     {
@@ -543,7 +543,7 @@
       "speaker": "Andrew Devis",
       "en": "The thieves spent 81 minutes in the museum.",
       "zh": "小偷在博物馆里待了 81 分钟。",
-      "start": 499.0,
+      "start": 499,
       "end": 503.02
     },
     {
@@ -865,7 +865,7 @@
       "speaker": "Andrew Devis",
       "en": "It has been more than 35 years since the robbery at the Isabella Stewart Gardner Museum, but the FBI still has not arrested anyone.",
       "zh": "自 Isabella Stewart Gardner Museum 抢劫案以来已经超过 35 年，但 FBI 仍未逮捕任何人。",
-      "start": 883.0,
+      "start": 883,
       "end": 896.94
     },
     {
@@ -1058,5 +1058,6 @@
       "end": 1086.42
     }
   ],
-  "duration": 1097.8
+  "duration": 1097.8,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/13/82c387e6-24c3-44bd-9a07-491c5caf7b0a.mp3"
 }

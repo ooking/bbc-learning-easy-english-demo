@@ -488,13 +488,13 @@
       "en": "Paul McCartney, one of the members of The Beatles, sang with Jackson on a song called “The Girl is Mine.”",
       "zh": "Paul McCartney，披头士乐队成员之一，与 Jackson 合唱了一首叫做《The Girl is Mine》的歌。",
       "start": 546.62,
-      "end": 558.0
+      "end": 558
     },
     {
       "speaker": "Colin Lowther",
       "en": "Several members of the popular group Toto helped write and record other songs like “Human Nature.”",
       "zh": "受欢迎组合 Toto 的几名成员帮助创作和录制了其他歌曲，如《Human Nature》。",
-      "start": 558.0,
+      "start": 558,
       "end": 570.12
     },
     {
@@ -950,7 +950,7 @@
       "en": "He often talked about the African American musicians he looked up to.",
       "zh": "他经常谈论他敬仰的非洲裔美国音乐家。",
       "start": 1091.8,
-      "end": 1098.0
+      "end": 1098
     },
     {
       "speaker": "Colin Lowther",
@@ -977,7 +977,7 @@
       "speaker": "Colin Lowther",
       "en": "Jackson died in his sleep.",
       "zh": "Jackson 在睡梦中去世。",
-      "start": 1126.0,
+      "start": 1126,
       "end": 1128.6
     },
     {
@@ -1111,7 +1111,7 @@
       "en": "The kind of history that does not come along often.",
       "zh": "那种不经常出现的历史。",
       "start": 1264.88,
-      "end": 1271.0
+      "end": 1271
     },
     {
       "speaker": "Colin Lowther",
@@ -1226,5 +1226,6 @@
       "end": 1388.41
     }
   ],
-  "duration": 1400.29
+  "duration": 1400.29,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/07/07/c1801e80-b1ea-4681-8230-81d0540f96a6.mp3"
 }

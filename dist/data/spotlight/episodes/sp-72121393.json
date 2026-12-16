@@ -531,7 +531,7 @@
       "speaker": "Andrew Devis",
       "en": "Other people also filmed the event.",
       "zh": "其他人也拍摄了这一事件。",
-      "start": 389.0,
+      "start": 389,
       "end": 391.66
     },
     {
@@ -567,7 +567,7 @@
       "en": "The reporter told a top law enforcement officer.",
       "zh": "记者告诉了一位高级执法官员。",
       "start": 411.32,
-      "end": 416.0
+      "end": 416
     },
     {
       "speaker": "Andrew Devis",
@@ -728,7 +728,7 @@
       "en": "“Zapruder was very worried that the film would be used in an offensive way.",
       "zh": "“Zapruder 非常担心这部影片会被以冒犯的方式使用。",
       "start": 541.84,
-      "end": 549.0
+      "end": 549
     },
     {
       "speaker": "Voice 4",
@@ -805,7 +805,7 @@
       "en": "They offered various opinions about why the President had been killed.",
       "zh": "他们对总统为何被杀提出了各种看法。",
       "start": 618.82,
-      "end": 625.0
+      "end": 625
     },
     {
       "speaker": "Alice Irizarry",
@@ -923,14 +923,14 @@
       "speaker": "Andrew Devis",
       "en": "What he filmed was much less important to them.",
       "zh": "他拍了什么对他们来说远没有那么重要。",
-      "start": 718.0,
+      "start": 718,
       "end": 722.28
     },
     {
       "speaker": "Andrew Devis",
       "en": "The stress of living with what he had seen became unbearable.",
       "zh": "带着亲眼所见生活的压力变得难以承受。",
-      "start": 723.0,
+      "start": 723,
       "end": 727.36
     },
     {
@@ -1046,5 +1046,6 @@
       "end": 836.2
     }
   ],
-  "duration": 847.57
+  "duration": 847.57,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/05/26/274841dc-e8b1-432a-9545-a781f1c7a0bd.mp3"
 }

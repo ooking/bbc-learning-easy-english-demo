@@ -390,7 +390,7 @@
       "en": "Tintin was famous in France.",
       "zh": "《Tintin》在法国很有名。",
       "start": 270.6,
-      "end": 273.0
+      "end": 273
     },
     {
       "speaker": "Roger Basick",
@@ -782,13 +782,13 @@
       "en": "Schulz became one of the highest-paid entertainers in America, making 30,000,000 to $40,000,000 a year.",
       "zh": "Schulz 成为美国收入最高的艺人之一，每年赚 30,000,000 到 40,000,000 美元。",
       "start": 596.82,
-      "end": 607.0
+      "end": 607
     },
     {
       "speaker": "Gillian Woodward",
       "en": "Peanuts was translated into over twenty languages in seventy-five countries.",
       "zh": "《Peanuts》被翻译成七十五个国家的二十多种语言。",
-      "start": 608.0,
+      "start": 608,
       "end": 615.52
     },
     {
@@ -1002,5 +1002,6 @@
       "end": 795.2
     }
   ],
-  "duration": 807.16
+  "duration": 807.16,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/04/21/45be3da6-5b17-49e7-a6d5-70fcf30a47d3.mp3"
 }

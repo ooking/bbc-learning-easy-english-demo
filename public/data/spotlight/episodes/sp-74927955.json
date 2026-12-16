@@ -600,7 +600,7 @@
       "en": "Ohtani then received the biggest job offer in sports history.",
       "zh": "然后大谷收到了体育史上最大的工作邀请。",
       "start": 525.56,
-      "end": 531.0
+      "end": 531
     },
     {
       "speaker": "Alice Irizarry",
@@ -929,7 +929,7 @@
       "en": "Have you seen any of Ohtani’s games?",
       "zh": "你看过大谷的任何比赛吗？",
       "start": 895.38,
-      "end": 898.0
+      "end": 898
     },
     {
       "speaker": "Roger Basick",
@@ -1044,5 +1044,6 @@
       "end": 994.7
     }
   ],
-  "duration": 1007.33
+  "duration": 1007.33,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/09/08/f3685898-8e4f-485b-9d73-7a884fa2e992.mp3"
 }

@@ -207,7 +207,7 @@
       "speaker": "Patrick Woodward",
       "en": "That means they carry letters or other papers from one place to another across the city.",
       "zh": "这意味着他们把信件或其他文件从一个地方带到城市的另一个地方。",
-      "start": 118.0,
+      "start": 118,
       "end": 126.06
     },
     {
@@ -341,14 +341,14 @@
       "en": "He soon understood that the boy faced many problems in life.",
       "zh": "他很快明白，这个男孩在生活中面临许多问题。",
       "start": 212.78,
-      "end": 218.0
+      "end": 218
     },
     {
       "speaker": "Patrick Woodward",
       "en": "Dhruv wondered if he could help other deaf people with similar problems.",
       "zh": "Dhruv 想知道他是否能帮助其他有类似问题的聋人。",
-      "start": 219.0,
-      "end": 224.0
+      "start": 219,
+      "end": 224
     },
     {
       "speaker": "Patrick Woodward",
@@ -635,7 +635,7 @@
       "en": "They treat him with respect because he is doing a good job.",
       "zh": "他们尊重他，因为他做得很好。",
       "start": 480.9,
-      "end": 488.0
+      "end": 488
     },
     {
       "speaker": "Patrick Woodward",
@@ -932,5 +932,6 @@
       "end": 776.67
     }
   ],
-  "duration": 787.72
+  "duration": 787.72,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/06/30/3e0caad4-8eef-4e49-a54c-1eeeb19f6a94.mp3"
 }

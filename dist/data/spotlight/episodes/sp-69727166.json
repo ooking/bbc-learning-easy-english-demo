@@ -179,7 +179,7 @@
       "speaker": "Roger Basick",
       "en": "And if so, why have we not seen them?",
       "zh": "如果有，为什么我们还没有见过他们？",
-      "start": 111.0,
+      "start": 111,
       "end": 114.46
     },
     {
@@ -397,7 +397,7 @@
       "en": "Imre Friedmann is a scientist with the National Aeronautics and Space Administration, or NASA.",
       "zh": "Imre Friedmann 是美国国家航空航天局，也就是 NASA 的一位科学家。",
       "start": 297.4,
-      "end": 305.0
+      "end": 305
     },
     {
       "speaker": "Gillian Woodward",
@@ -648,7 +648,7 @@
       "speaker": "Roger Basick",
       "en": "If there is complex alien life, it may not be able to reach us.",
       "zh": "如果有复杂的外星生命，它可能无法到达我们这里。",
-      "start": 531.0,
+      "start": 531,
       "end": 536.06
     },
     {
@@ -901,8 +901,9 @@
       "en": "Goodbye.",
       "zh": "再见。",
       "start": 748.76,
-      "end": 749.0
+      "end": 749
     }
   ],
-  "duration": 760.42
+  "duration": 760.42,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/02/03/e2f5fa28-306d-43f9-b69b-aab8238ee415.mp3"
 }

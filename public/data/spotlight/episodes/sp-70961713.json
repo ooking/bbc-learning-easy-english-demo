@@ -109,7 +109,7 @@
       "speaker": "Colin Lowther",
       "en": "To have a big, healthy family.",
       "zh": "拥有一个大家庭，健康。",
-      "start": 43.0,
+      "start": 43,
       "end": 46.52
     },
     {
@@ -572,13 +572,13 @@
       "en": "Gambling means playing games for money.",
       "zh": "赌博意味着玩游戏赢钱。",
       "start": 489.62,
-      "end": 494.0
+      "end": 494
     },
     {
       "speaker": "Colin Lowther",
       "en": "He could not stop, no matter how he tried.",
       "zh": "无论他如何尝试，他都无法停止。",
-      "start": 494.0,
+      "start": 494,
       "end": 500.18
     },
     {
@@ -922,7 +922,7 @@
       "en": "He moved back to Cambodia.",
       "zh": "他搬回了柬埔寨。",
       "start": 772.84,
-      "end": 775.0
+      "end": 775
     },
     {
       "speaker": "Megan Nollet",
@@ -1069,7 +1069,7 @@
       "en": "He tells everyone not to gamble.",
       "zh": "他告诉每个人不要赌博。",
       "start": 890.28,
-      "end": 895.0
+      "end": 895
     },
     {
       "speaker": "Megan Nollet",
@@ -1212,5 +1212,6 @@
       "end": 1022.12
     }
   ],
-  "duration": 1033.69
+  "duration": 1033.69,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/31/81b97598-d1ba-4897-9286-4e56fc0a0746.mp3"
 }

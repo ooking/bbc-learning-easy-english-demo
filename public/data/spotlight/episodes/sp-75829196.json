@@ -60,7 +60,7 @@
       "speaker": "Megan Nollet",
       "en": "I’m Megan Nollet.",
       "zh": "我是 Megan Nollet。",
-      "start": 7.0,
+      "start": 7,
       "end": 7.24
     },
     {
@@ -319,7 +319,7 @@
       "speaker": "Patrick Woodward",
       "en": "However, the women of the 588 th faced difficulties even before they began to fly.",
       "zh": "然而，第 588 团的女性甚至在开始飞行之前就面临困难。",
-      "start": 253.0,
+      "start": 253,
       "end": 261.06
     },
     {
@@ -439,7 +439,7 @@
       "en": "These could turn more quickly than modern planes and could land anywhere.",
       "zh": "这些飞机可以比现代飞机转弯更快，可以在任何地方降落。",
       "start": 373.36,
-      "end": 379.0
+      "end": 379
     },
     {
       "speaker": "Patrick Woodward",
@@ -859,7 +859,7 @@
       "en": "No AI or artificial intelligence was used in this episode.",
       "zh": "本集没有使用 AI 或人工智能。",
       "start": 768.26,
-      "end": 776.0
+      "end": 776
     },
     {
       "speaker": "Megan Nollet",
@@ -886,9 +886,10 @@
       "speaker": "Patrick Woodward",
       "en": "Goodbye.",
       "zh": "再见。",
-      "start": 799.0,
+      "start": 799,
       "end": 799.3
     }
   ],
-  "duration": 815.12
+  "duration": 815.12,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/20/e17c192a-0149-4ab6-9221-4d2172f7d9d5.mp3"
 }

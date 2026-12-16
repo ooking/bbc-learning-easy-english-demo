@@ -200,7 +200,7 @@
       "speaker": "Gillian Woodward",
       "en": "But doctors are already coming to understand their negative influence on our health.",
       "zh": "但医生已经开始了解它们对我们健康的负面影响。",
-      "start": 160.0,
+      "start": 160,
       "end": 168.1
     },
     {
@@ -897,5 +897,6 @@
       "end": 849.77
     }
   ],
-  "duration": 862.59
+  "duration": 862.59,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/10/06/a5fd9e35-a30e-4eaa-a636-dad5bc568d92.mp3"
 }

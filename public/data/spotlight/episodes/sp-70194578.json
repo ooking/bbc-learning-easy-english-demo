@@ -245,7 +245,7 @@
       "en": "Or in a town like Waco, Texas.",
       "zh": "或者像得克萨斯州 Waco 这样的城镇。",
       "start": 178.16,
-      "end": 181.0
+      "end": 181
     },
     {
       "speaker": "Roger Basick",
@@ -301,13 +301,13 @@
       "en": "Only 145,000 people live in Waco.",
       "zh": "只有 145,000 人住在 Waco。",
       "start": 222.44,
-      "end": 228.0
+      "end": 228
     },
     {
       "speaker": "Marina Santee",
       "en": "By comparison, over 1,000,000 people live in Dallas.",
       "zh": "相比之下，超过 1,000,000 人住在达拉斯。",
-      "start": 228.0,
+      "start": 228,
       "end": 234.34
     },
     {
@@ -966,7 +966,7 @@
       "en": "You can also find us on YouTube, Facebook, TikTok, Instagram, and X. You can also get Spotlight episodes delivered directly to your Android or Apple device through our free official Spotlight English app.",
       "zh": "你也可以在 YouTube、Facebook、TikTok、Instagram 和 X 上找到我们。你还可以通过我们免费的官方 Spotlight English 应用，把 Spotlight 节目直接送到你的 Android 或 Apple 设备上。",
       "start": 750.32,
-      "end": 767.0
+      "end": 767
     },
     {
       "speaker": "Marina Santee",
@@ -1032,5 +1032,6 @@
       "end": 816.12
     }
   ],
-  "duration": 827.53
+  "duration": 827.53,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/02/24/dbd5334e-0624-4673-b5b1-1cf39b49fe11.mp3"
 }

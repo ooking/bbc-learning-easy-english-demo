@@ -209,7 +209,7 @@
       "speaker": "Megan Nollet",
       "en": "The teacher of the winning group was Hatef Doostar.",
       "zh": "获胜团体的老师是 Hatef Doostar。",
-      "start": 133.0,
+      "start": 133,
       "end": 136.86
     },
     {
@@ -581,7 +581,7 @@
       "en": "The art therapist, Hatef Doostar, works in different places across Tehran.",
       "zh": "艺术治疗师 Hatef Doostar 在德黑兰的不同地方工作。",
       "start": 440.72,
-      "end": 447.0
+      "end": 447
     },
     {
       "speaker": "Patrick Woodward",
@@ -735,7 +735,7 @@
       "en": "For some people, the best thing you can do is to control their condition.",
       "zh": "对一些人来说，你能做的最好的事情就是控制他们的病情。",
       "start": 545.66,
-      "end": 551.0
+      "end": 551
     },
     {
       "speaker": "Voice 8",
@@ -846,7 +846,7 @@
       "speaker": "Megan Nollet",
       "en": "His desire is to enable them to lead fuller, happier lives.",
       "zh": "他的愿望是让他们过上更充实、更快乐的生活。",
-      "start": 646.0,
+      "start": 646,
       "end": 651.08
     },
     {
@@ -948,5 +948,6 @@
       "end": 729.33
     }
   ],
-  "duration": 740.86
+  "duration": 740.86,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/03/12/99cf5e74-14bd-44b1-81f5-0504e211f80b.mp3"
 }

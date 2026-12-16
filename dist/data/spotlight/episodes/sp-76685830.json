@@ -635,13 +635,13 @@
       "en": "The cat held the shoemaker’s bird in his mouth.",
       "zh": "猫嘴里叼着鞋匠的鸟。",
       "start": 642.32,
-      "end": 647.0
+      "end": 647
     },
     {
       "speaker": "Alice Irizarry",
       "en": "The cat held the bird with the bird’s wings over its back so that the bird would not be hurt.",
       "zh": "猫叼着鸟，让鸟的翅膀搭在它背上，这样鸟就不会受伤。",
-      "start": 647.0,
+      "start": 647,
       "end": 657.74
     },
     {
@@ -690,8 +690,8 @@
       "speaker": "Andrew Devis",
       "en": "But as with dogs, owners must deal with problems.",
       "zh": "但和狗一样，主人必须处理问题。",
-      "start": 708.0,
-      "end": 713.0
+      "start": 708,
+      "end": 713
     },
     {
       "speaker": "Andrew Devis",
@@ -852,7 +852,7 @@
       "en": "If someone wants a pet but works or travels a lot, cats could be perfect.",
       "zh": "如果有人想要宠物但工作或旅行很多，猫可能很完美。",
       "start": 871.22,
-      "end": 879.0
+      "end": 879
     },
     {
       "speaker": "Andrew Devis",
@@ -929,13 +929,13 @@
       "en": "They want or need to be able to take trips.",
       "zh": "他们想或需要能去旅行。",
       "start": 969.02,
-      "end": 973.0
+      "end": 973
     },
     {
       "speaker": "Andrew Devis",
       "en": "They do not want to find someone to care for their pet while they are away.",
       "zh": "他们不想在自己离开时找人照顾宠物。",
-      "start": 973.0,
+      "start": 973,
       "end": 980.14
     },
     {
@@ -1212,5 +1212,6 @@
       "end": 1239.21
     }
   ],
-  "duration": 1265.48
+  "duration": 1265.48,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/01/f6ef0793-4f07-4b22-923b-7d1ad066390b.mp3"
 }

@@ -77,13 +77,13 @@
       "en": "It is easier for people to understand, no matter where in the world they live.",
       "zh": "无论人们住在世界哪个地方，都更容易听懂。",
       "start": 16.74,
-      "end": 23.0
+      "end": 23
     },
     {
       "speaker": "Paula Devis",
       "en": "Mike, Will, Dustin, and Lucas sit in the basement of a house playing a game.",
       "zh": "Mike、Will、Dustin 和 Lucas 坐在房子地下室里玩游戏。",
-      "start": 33.0,
+      "start": 33,
       "end": 40.78
     },
     {
@@ -217,14 +217,14 @@
       "en": "Will runs into the woods.",
       "zh": "Will 跑进树林。",
       "start": 144.82,
-      "end": 147.0
+      "end": 147
     },
     {
       "speaker": "Roger Basick",
       "en": "The creature chases him.",
       "zh": "那个生物追赶他。",
-      "start": 147.0,
-      "end": 150.0
+      "start": 147,
+      "end": 150
     },
     {
       "speaker": "Roger Basick",
@@ -342,7 +342,7 @@
       "speaker": "Roger Basick",
       "en": "The Upside Down is another dimension.",
       "zh": "Upside Down 是另一个维度。",
-      "start": 265.0,
+      "start": 265,
       "end": 267.94
     },
     {
@@ -496,7 +496,7 @@
       "speaker": "Paula Devis",
       "en": "A film usually only lasts two hours.",
       "zh": "电影通常只持续两小时。",
-      "start": 431.0,
+      "start": 431,
       "end": 436.08
     },
     {
@@ -539,7 +539,7 @@
       "en": "It did not matter that the actors were not famous when Stranger Things started.",
       "zh": "《怪奇物语》开始时演员不出名，这并不重要。",
       "start": 477.02,
-      "end": 485.0
+      "end": 485
     },
     {
       "speaker": "Paula Devis",
@@ -1116,5 +1116,6 @@
       "end": 1077.67
     }
   ],
-  "duration": 1089.46
+  "duration": 1089.46,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/06/16/da2ee521-1fa6-47f3-be1c-842c177d474f.mp3"
 }

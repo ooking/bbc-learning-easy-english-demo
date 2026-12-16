@@ -207,7 +207,7 @@
       "speaker": "Voice 3",
       "en": "If there had not been Elvis, there would not have been the Beatles.”",
       "zh": "如果没有 Elvis，就不会有披头士乐队。”",
-      "start": 175.0,
+      "start": 175,
       "end": 181.24
     },
     {
@@ -649,7 +649,7 @@
       "en": "It was the first time that music writers considered Rock and Roll great art.",
       "zh": "这是音乐作家第一次认为摇滚乐是伟大的艺术。",
       "start": 639.02,
-      "end": 647.0
+      "end": 647
     },
     {
       "speaker": "Alice Irizarry",
@@ -816,7 +816,7 @@
       "speaker": "Colin Lowther",
       "en": "The Beatles were the first rock band to become globally successful.",
       "zh": "披头士乐队是第一支在全球取得成功的摇滚乐队。",
-      "start": 818.0,
+      "start": 818,
       "end": 825.78
     },
     {
@@ -1065,5 +1065,6 @@
       "end": 1062.76
     }
   ],
-  "duration": 1073.84
+  "duration": 1073.84,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/01/20/31fb55d4-b90e-4e3e-9c9f-9e23258d7861.mp3"
 }
