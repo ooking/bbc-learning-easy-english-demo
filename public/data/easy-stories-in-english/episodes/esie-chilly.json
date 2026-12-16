@@ -1,0 +1,3431 @@
+{
+  "id": "esie-chilly",
+  "pid": "c2ca83ce-0d13-11ef-b2c9-bb6e2990f57c",
+  "title": "A Visitor from Chilly Bottom",
+  "date": "2024-05-14",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS6495788125.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/chilly/",
+  "vocab": [
+    {
+      "term": "penguin",
+      "definition": "a black and white sea bird that cannot fly",
+      "zh": "企鹅"
+    },
+    {
+      "term": "worship",
+      "definition": "to love and pray to a god",
+      "zh": "崇拜"
+    },
+    {
+      "term": "waddle",
+      "definition": "to walk with short steps, rocking side to side",
+      "zh": "摇摇摆摆地走"
+    },
+    {
+      "term": "butler",
+      "definition": "the main male servant in a large house",
+      "zh": "管家"
+    },
+    {
+      "term": "seal",
+      "definition": "a sea animal with flippers; also an official stamp",
+      "zh": "海豹；印章"
+    },
+    {
+      "term": "zoo",
+      "definition": "a park where animals are kept for people to see",
+      "zh": "动物园"
+    },
+    {
+      "term": "regurgitate",
+      "definition": "to bring swallowed food back up",
+      "zh": "反刍"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "欢迎收听 Easy Stories in English，这个播客会让你的英语从 OK 变成 Good，再从 Good 变成 Great。",
+      "start": 71.0,
+      "end": 79.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 80.0,
+      "end": 84.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s story is for intermediate learners.",
+      "zh": "今天的故事是为中级学习者准备的。",
+      "start": 85.0,
+      "end": 88.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The name of the story is A Visitor from Chilly Bottom.",
+      "zh": "故事的名字叫《A Visitor from Chilly Bottom》（来自寒冷底部的访客）。",
+      "start": 88.0,
+      "end": 93.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can find a transcript of the episode at EasyStoriesInEnglish.com/Chilly, where you can also download the episode as a PDF.",
+      "zh": "你可以在 EasyStoriesInEnglish.com/Chilly 找到本集的文字稿，在那里你也可以把这一集下载成 PDF。",
+      "start": 93.0,
+      "end": 107.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This is a story I wrote with Alastair from English Learning for Curious Minds.",
+      "zh": "这是我与 English Learning for Curious Minds 的 Alastair 一起写的故事。",
+      "start": 108.0,
+      "end": 115.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Last week, we came up with a story idea and worked on it together.",
+      "zh": "上周，我们想出故事想法，一起工作。",
+      "start": 115.0,
+      "end": 120.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then Alastair went away and wrote the story, we edited it together, and today you’re going to hear the final version with both of our voices!",
+      "zh": "然后 Alastair 离开写故事，我们一起编辑它，今天你将听到我们两个声音的最终版本！",
+      "start": 120.0,
+      "end": 130.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "After the episode, there’ll be a discussion between me and Alastair about the story – what we think went well, what surprised us and our thoughts on the experience – so do keep listening.",
+      "zh": "剧集后，将有我和 Alastair 关于故事的讨论——我们认为什么进展顺利，什么让我们惊讶，我们对体验的想法——所以继续听。",
+      "start": 131.0,
+      "end": 145.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can go back and listen to the brainstorming session where we came up with the story at EasyStoriesInEnglish.com/Together.",
+      "zh": "你可以回去听我们在 EasyStoriesInEnglish.com/Together 想出故事的头脑风暴会议。",
+      "start": 146.0,
+      "end": 155.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, we’ll just explain some words that are in today’s story.",
+      "zh": "好，我们解释今天故事中的一些单词。",
+      "start": 157.0,
+      "end": 162.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Chilly means a bit cold.",
+      "zh": "Chilly 意味着有点冷。",
+      "start": 163.0,
+      "end": 165.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you go outside and the wind is blowing and making things cold, it’s chilly.",
+      "zh": "当你出去，风吹着让东西变冷时，它 chilly（寒冷）。",
+      "start": 166.0,
+      "end": 170.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When it’s chilly, you might not turn the heating on.",
+      "zh": "当它 chilly（寒冷）时，你可能不打开暖气。",
+      "start": 171.0,
+      "end": 174.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You might just put on some extra clothes.",
+      "zh": "你可能只是穿一些额外的衣服。",
+      "start": 174.0,
+      "end": 177.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the UK, in winter it’s rarely freezing cold, but often chilly.",
+      "zh": "在英国，冬天很少 freezing cold（极冷），但经常 chilly（寒冷）。",
+      "start": 177.0,
+      "end": 181.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A seal is a tool you use to mark a document or letter to prevent others from opening it or copying it.",
+      "zh": "Seal 是你用来 mark（标记）document（文件）或 letter（信件）prevent others from opening it or copying it（防止他人打开或复制）的 tool（工具）。",
+      "start": 183.0,
+      "end": 194.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Traditionally, seals were made of metal.",
+      "zh": "Traditionally（传统上），seals（印章）made of metal（由金属制成）。",
+      "start": 194.0,
+      "end": 198.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You poured out some wax onto an envelope and pressed the seal into it while the wax was still wet, so that it would dry into the shape of the seal.",
+      "zh": "你 poured out some wax onto an envelope（把一些 wax（蜡）倒在 envelope（信封）上），pressed the seal into it while the wax was still wet（当蜡还湿时把 seal（印章）压进去），so that it would dry into the shape of the seal（这样它 dry into the shape of the seal（干成印章形状））。",
+      "start": 198.0,
+      "end": 209.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "These days, it is usually only very old institutions that use these seals.",
+      "zh": "These days（如今），it is usually only very old institutions that use these seals（通常只有 very old institutions（非常旧的机构）使用这些 seals（印章））。",
+      "start": 210.0,
+      "end": 216.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A royal seal is a seal used for the royal family, the king and queen and so on.",
+      "zh": "Royal seal 是 used for the royal family, the king and queen and so on（用于 royal family（皇室）、king and queen（国王王后）等等的 seal（印章））。",
+      "start": 217.0,
+      "end": 227.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, ‘seal’ can also refer to the animal that makes the sound [seal noise], which can lead to all sorts of funny puns…",
+      "zh": "Of course（当然），“seal”can also refer to the animal that makes the sound [seal noise]（也可以 refer to（指）makes the sound [seal noise]（发出声音 [海豹声音]）的 animal（动物）），which can lead to all sorts of funny puns（这可以 lead to all sorts of funny puns（导致各种 funny puns（有趣双关）））……",
+      "start": 228.0,
+      "end": 243.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Bonkers is British slang meaning ‘crazy’ or ‘stupid’.",
+      "zh": "Bonkers 是 British slang（英国俚语），meaning ‘crazy’ or ‘stupid’（意味着“crazy（疯狂）”或“stupid（愚蠢）”）。",
+      "start": 244.0,
+      "end": 248.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If someone is bonkers, you probably don’t want to talk to them.",
+      "zh": "If someone is bonkers, you probably don't want to talk to them（如果某人 bonkers（疯狂），你 probably don't want to talk to them（可能不想与他们交谈））。",
+      "start": 248.0,
+      "end": 252.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you’re in a bonkers situation, you probably want to get out of it!",
+      "zh": "If you're in a bonkers situation, you probably want to get out of it（如果你在 bonkers situation（疯狂情况），你 probably want to get out of it（可能想 get out of it（摆脱它）））！",
+      "start": 253.0,
+      "end": 256.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A butler is the most important servant in a house.",
+      "zh": "Butler 是 house 中 most important servant（最重要的仆人）。",
+      "start": 257.0,
+      "end": 265.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, these days most people don’t have servants, but in the past rich people would have many servants, and the butler would be in charge of the other servants.",
+      "zh": "Of course（当然），these days most people don't have servants（如今大多数人没有 servants（仆人）），but in the past rich people would have many servants（但过去 rich people（富人）would have many servants（会有许多仆人）），the butler would be in charge of the other servants（butler（管家）would be in charge of the other servants（负责其他仆人））。",
+      "start": 266.0,
+      "end": 278.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Jeeves is a character from a series of novels by P.",
+      "zh": "Jeeves 是 P. 的 series of novels 中的 character（人物）。",
+      "start": 279.0,
+      "end": 282.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "G.",
+      "zh": "G.",
+      "start": 282.5,
+      "end": 283.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Wodehouse.",
+      "zh": "Wodehouse.",
+      "start": 283.0,
+      "end": 284.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Jeeves is technically not a butler, he is a valet, but popular culture Jeeves is often thought of as the stereotypical butler.",
+      "zh": "Jeeves is technically not a butler, he is a valet, but popular culture Jeeves is often thought of as the stereotypical butler（Jeeves technically not a butler（技术上不是管家），he is a valet（他是 valet（贴身男仆）），but popular culture Jeeves is often thought of as the stereotypical butler（但 popular culture（流行文化）Jeeves is often thought of as the stereotypical butler（Jeeves 经常被认为是 stereotypical butler（刻板管家）））。",
+      "start": 285.0,
+      "end": 297.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In murder mysteries, there is an idea that it is often the butler who commits the murder, and so the phrase ‘The butler did it!’",
+      "zh": "In murder mysteries, there is an idea that it is often the butler who commits the murder, and so the phrase ‘The butler did it!’（In murder mysteries（在谋杀悬疑中），there is an idea that it is often the butler who commits the murder（有想法 it is often the butler who commits the murder（经常是管家 commits the murder（犯谋杀））），so the phrase ‘The butler did it!’（所以 phrase（短语）“The butler did it!（管家做的！）”）",
+      "start": 297.0,
+      "end": 307.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "appears in many parodies of these stories.",
+      "zh": "appears in many parodies of these stories（appears in many parodies of these stories（出现在这些故事的许多 parodies（戏仿）中））。",
+      "start": 307.0,
+      "end": 310.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A tailcoat is an old-fashioned piece of clothing for men.",
+      "zh": "Tailcoat 是 old-fashioned piece of clothing for men（男人的 old-fashioned piece of clothing（老式服装））。",
+      "start": 311.0,
+      "end": 316.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Tailcoats are worn as part of a suit.",
+      "zh": "Tailcoats are worn as part of a suit（Tailcoats（燕尾服）are worn as part of a suit（作为 suit（西装）part（部分）worn（穿））。",
+      "start": 316.0,
+      "end": 319.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They are waist-length at the front and lower in the back.",
+      "zh": "They are waist-length at the front and lower in the back（They are waist-length at the front（它们 front（前面）waist-length（腰长）），lower in the back（back（后面）lower（更低））。",
+      "start": 319.0,
+      "end": 323.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The back part is divided into two parts, or ‘tails’, and so tailcoats are often referred to as ‘tails’.",
+      "zh": "The back part is divided into two parts, or ‘tails’, and so tailcoats are often referred to as ‘tails’（The back part is divided into two parts（back part（后部）is divided into two parts（分成两部分）），or ‘tails’（或“tails（尾巴）”），so tailcoats are often referred to as ‘tails’（所以 tailcoats（燕尾服）often referred to as ‘tails’（经常 referred to as ‘tails’（被称为“tails”））））。",
+      "start": 323.0,
+      "end": 332.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "These days, tailcoats are usually only worn for very formal occasions.",
+      "zh": "These days, tailcoats are usually only worn for very formal occasions（These days（如今），tailcoats（燕尾服）usually only worn for very formal occasions（通常只 worn for very formal occasions（为非常正式场合穿）））。",
+      "start": 333.0,
+      "end": 338.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Worship means to show respect to God by doing certain actions.",
+      "zh": "Worship means to show respect to God by doing certain actions（Worship（崇拜）means to show respect to God by doing certain actions（意味着 by doing certain actions（通过做某些行动）show respect to God（显示对上帝尊重）））。",
+      "start": 340.0,
+      "end": 348.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, Christians worship by going to church and sharing in the Eucharist, the body and blood of Christ.",
+      "zh": "For example, Christians worship by going to church and sharing in the Eucharist, the body and blood of Christ（For example（比如），Christians worship by going to church and sharing in the Eucharist（基督徒 by going to church and sharing in the Eucharist（通过去教堂分享 Eucharist（圣餐））worship（崇拜）），the body and blood of Christ（the body and blood of Christ（基督的身体和血）））。",
+      "start": 348.0,
+      "end": 357.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Muslims worship Allah by praying five times a day.",
+      "zh": "Muslims worship Allah by praying five times a day（Muslims worship Allah by praying five times a day（穆斯林 by praying five times a day（通过每天祈祷五次）worship Allah（崇拜安拉）））。",
+      "start": 358.0,
+      "end": 362.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Jewish people worship God by going to synagogue and studying the Torah.",
+      "zh": "Jewish people worship God by going to synagogue and studying the Torah（Jewish people worship God by going to synagogue and studying the Torah（犹太人 by going to synagogue and studying the Torah（通过去 synagogue（犹太会堂）studying the Torah（学习 Torah（托拉）））worship God（崇拜上帝）））。",
+      "start": 362.0,
+      "end": 369.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you spit, and the past tense is spat, you throw water or saliva out of your mouth.",
+      "zh": "When you spit, and the past tense is spat, you throw water or saliva out of your mouth（When you spit（当你 spit（吐）时），past tense is spat（past tense（过去时）是 spat），you throw water or saliva out of your mouth（你 throw water or saliva out of your mouth（把水或 saliva（唾液）throw out of your mouth（扔出口））））。",
+      "start": 370.0,
+      "end": 377.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the UK, it is very rude to spit outside, but in the past, people used to chew tobacco and spit it out.",
+      "zh": "In the UK, it is very rude to spit outside, but in the past, people used to chew tobacco and spit it out（In the UK（在英国），it is very rude to spit outside（在外面 spit（吐）very rude（非常粗鲁）），but in the past, people used to chew tobacco and spit it out（但过去，人们 used to chew tobacco and spit it out（过去 chew tobacco（嚼烟草）spit it out（吐它））））。",
+      "start": 378.0,
+      "end": 386.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you eat some very bad food, you might spit it out.",
+      "zh": "If you eat some very bad food, you might spit it out（If you eat some very bad food（如果你吃 very bad food（非常糟糕食物）），you might spit it out（你 might spit it out（可能 spit it out（吐它））））。",
+      "start": 386.0,
+      "end": 390.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you talk very angrily, you spit your words out.",
+      "zh": "If you talk very angrily, you spit your words out（If you talk very angrily（如果你 talk very angrily（非常愤怒说话）），you spit your words out（你 spit your words out（spit your words out（吐出话））））。",
+      "start": 390.0,
+      "end": 394.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Regurgitate means to bring food up from your stomach and spit it out.",
+      "zh": "Regurgitate means to bring food up from your stomach and spit it out（Regurgitate（反刍）means to bring food up from your stomach and spit it out（意味着 bring food up from your stomach（从胃 bring food up（带食物上来）），spit it out（spit it out（吐它））））。",
+      "start": 395.0,
+      "end": 405.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Certain birds go and hunt food, partially digest it and then regurgitate the food to feed their young.",
+      "zh": "Certain birds go and hunt food, partially digest it and then regurgitate the food to feed their young（Certain birds go and hunt food（Certain birds（某些鸟）go and hunt food（去 hunt food（猎食物））），partially digest it（partially digest it（partially digest it（部分 digest it（消化它）））），then regurgitate the food to feed their young（then regurgitate the food to feed their young（然后 regurgitate the food（反刍食物）to feed their young（喂 young（幼崽）））））。",
+      "start": 406.0,
+      "end": 415.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, penguins make use of regurgitation.",
+      "zh": "For example, penguins make use of regurgitation（For example（比如），penguins make use of regurgitation（penguins（企鹅）make use of regurgitation（make use of regurgitation（利用反刍））））。",
+      "start": 416.0,
+      "end": 420.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A colony is a country or area that is controlled by another country.",
+      "zh": "Colony 是 country or area that is controlled by another country（country or area that is controlled by another country（被另一个国家 controlled（控制）的 country or area（国家或地区））。",
+      "start": 421.0,
+      "end": 426.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Colonies are used to increase a country’s resources.",
+      "zh": "Colonies are used to increase a country's resources（Colonies（殖民地）are used to increase a country's resources（are used to increase a country's resources（用于 increase a country's resources（增加国家资源））））。",
+      "start": 427.0,
+      "end": 430.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the past, many European countries colonised other parts of the world, for example in order to get more gold and in order to sell slaves.",
+      "zh": "In the past, many European countries colonised other parts of the world, for example in order to get more gold and in order to sell slaves（In the past（过去），many European countries colonised other parts of the world（许多 European countries（欧洲国家）colonised other parts of the world（colonised other parts of the world（殖民世界其他部分））），for example in order to get more gold and in order to sell slaves（for example in order to get more gold（比如为了 get more gold（得到更多黄金）），in order to sell slaves（in order to sell slaves（为了 sell slaves（卖奴隶）））））。",
+      "start": 431.0,
+      "end": 440.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We also use the word ‘colony’ to refer to groups of certain animals.",
+      "zh": "We also use the word ‘colony’ to refer to groups of certain animals（We also use the word ‘colony’ to refer to groups of certain animals（我们 also use the word ‘colony’（也使用“colony”这个词）to refer to groups of certain animals（refer to groups of certain animals（指 certain animals（某些动物）groups（群体））））。",
+      "start": 440.0,
+      "end": 446.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, penguins live in colonies.",
+      "zh": "For example, penguins live in colonies（For example（比如），penguins live in colonies（penguins（企鹅）live in colonies（live in colonies（生活在 colonies（群体）））））。",
+      "start": 446.0,
+      "end": 450.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A crumb is a small piece of bread, cake or biscuit.",
+      "zh": "Crumb 是 small piece of bread, cake or biscuit（small piece of bread, cake or biscuit（bread, cake or biscuit（面包、蛋糕或饼干）small piece（小块））。",
+      "start": 450.0,
+      "end": 458.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you eat bread, little bits of the bread break off and fall on your plate.",
+      "zh": "When you eat bread, little bits of the bread break off and fall on your plate（When you eat bread（当你 eat bread（吃面包）时），little bits of the bread break off and fall on your plate（little bits of the bread（面包 little bits（小块））break off and fall on your plate（break off and fall on your plate（断掉 fall on your plate（落在盘子）））））。",
+      "start": 458.0,
+      "end": 465.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "These are crumbs.",
+      "zh": "These are crumbs（These are crumbs（这些是 crumbs（碎屑）））。",
+      "start": 465.0,
+      "end": 467.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "With some food you have to eat carefully or you get crumbs all over yourself.",
+      "zh": "With some food you have to eat carefully or you get crumbs all over yourself（With some food you have to eat carefully（With some food（有些食物）you have to eat carefully（你必须 eat carefully（小心吃））），or you get crumbs all over yourself（or you get crumbs all over yourself（否则你 get crumbs all over yourself（全身 crumbs（碎屑）））））。",
+      "start": 468.0,
+      "end": 474.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Poo is a childish word for something that we all make, but which is very horrible.",
+      "zh": "Poo 是 childish word for something that we all make, but which is very horrible（childish word for something that we all make（我们 all make（都做）的 childish word（幼稚词）），but which is very horrible（但 which is very horrible（它 very horrible（非常 horrible（可怕）））））。",
+      "start": 476.0,
+      "end": 481.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Poo comes out of your behind when you go to the toilet.",
+      "zh": "Poo comes out of your behind when you go to the toilet（Poo comes out of your behind when you go to the toilet（Poo（便便）comes out of your behind（comes out of your behind（从 behind（后面）出来））when you go to the toilet（when you go to the toilet（当你 go to the toilet（去厕所）时））））。",
+      "start": 482.0,
+      "end": 484.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you go to the park, you should be careful that you don’t step on dog poo, because then you will have to clean your shoes.",
+      "zh": "When you go to the park, you should be careful that you don't step on dog poo, because then you will have to clean your shoes（When you go to the park（当你 go to the park（去公园）时），you should be careful that you don't step on dog poo（you should be careful that you don't step on dog poo（你应该 be careful that you don't step on dog poo（小心不 step on dog poo（踩狗便便）））），because then you will have to clean your shoes（because then you will have to clean your shoes（因为 then you will have to clean your shoes（然后你必须 clean your shoes（清洁鞋子）））））。",
+      "start": 486.0,
+      "end": 492.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Furrow your brow means to frown, to make deep lines in your forehead.",
+      "zh": "Furrow your brow means to frown, to make deep lines in your forehead（Furrow your brow（皱眉）means to frown（means to frown（意味着 frown（皱眉））），to make deep lines in your forehead（to make deep lines in your forehead（在 forehead（额头）make deep lines（做 deep lines（深线）））））。",
+      "start": 494.0,
+      "end": 503.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "People furrow their brows when they are confused, angry or just thinking very hard.",
+      "zh": "People furrow their brows when they are confused, angry or just thinking very hard（People furrow their brows when they are confused, angry or just thinking very hard（人们 furrow their brows（furrow their brows（皱眉））when they are confused, angry or just thinking very hard（when they are confused, angry or just thinking very hard（当他们 confused, angry or just thinking very hard（困惑、愤怒或只是 thinking very hard（非常努力思考））时））））。",
+      "start": 503.0,
+      "end": 510.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you furrow your brows very often, you’ll get wrinkles.",
+      "zh": "If you furrow your brows very often, you'll get wrinkles（If you furrow your brows very often（如果你 furrow your brows very often（经常 furrow your brows（皱眉））），you'll get wrinkles（you'll get wrinkles（你将 get wrinkles（得到 wrinkles（皱纹）））））。",
+      "start": 510.0,
+      "end": 516.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A captive is a prisoner, someone who is trapped and cannot escape.",
+      "zh": "Captive 是 prisoner, someone who is trapped and cannot escape（prisoner（囚犯），someone who is trapped and cannot escape（someone who is trapped and cannot escape（被 trapped（困住）cannot escape（不能 escape（逃脱））的人））。",
+      "start": 517.0,
+      "end": 522.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you are being held captive, you will need someone to come and rescue you.",
+      "zh": "If you are being held captive, you will need someone to come and rescue you（If you are being held captive（如果你 being held captive（被 held captive（囚禁））），you will need someone to come and rescue you（you will need someone to come and rescue you（你将 need someone to come and rescue you（需要有人 come and rescue you（来 rescue you（营救你））））））。",
+      "start": 522.0,
+      "end": 527.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A press release is a statement written to put in newspapers and official publications.",
+      "zh": "Press release 是 statement written to put in newspapers and official publications（statement written to put in newspapers and official publications（written to put in newspapers and official publications（写 put in newspapers and official publications（放在报纸官方出版物））的 statement（声明））。",
+      "start": 528.0,
+      "end": 534.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Artists often have press releases written when they release new work, but companies and sections of the government will also issue press releases when something important happens.",
+      "zh": "Artists often have press releases written when they release new work, but companies and sections of the government will also issue press releases when something important happens（Artists often have press releases written when they release new work（Artists（艺术家）often have press releases written when they release new work（经常 have press releases written when they release new work（在 release new work（发布新作品）时 have press releases written（写 press releases（新闻稿）））），but companies and sections of the government will also issue press releases when something important happens（但 companies and sections of the government（公司政府部门）will also issue press releases when something important happens（也 will issue press releases when something important happens（在 something important happens（重要事情发生）时 issue press releases（发布新闻稿）））））。",
+      "start": 535.0,
+      "end": 547.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Waddle means to move with very short steps, usually with the body swaying from one side to another.",
+      "zh": "Waddle means to move with very short steps, usually with the body swaying from one side to another（Waddle（摇摆）means to move with very short steps（means to move with very short steps（意味着 move with very short steps（以 very short steps（非常短步）move（移动）））），usually with the body swaying from one side to another（usually with the body swaying from one side to another（通常 body swaying from one side to another（身体 swaying from one side to another（从一侧 swaying（摇摆）到另一侧）））））。",
+      "start": 548.0,
+      "end": 556.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Penguins waddle as they walk, because they have very short legs.",
+      "zh": "Penguins waddle as they walk, because they have very short legs（Penguins waddle as they walk（Penguins（企鹅）waddle as they walk（waddle as they walk（走时 waddle（摇摆）））），because they have very short legs（because they have very short legs（因为他们 have very short legs（有 very short legs（非常短腿）））））。",
+      "start": 557.0,
+      "end": 560.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ducks also waddle for the same reason.",
+      "zh": "Ducks also waddle for the same reason（Ducks also waddle for the same reason（Ducks（鸭子）also waddle for the same reason（也 for the same reason（出于相同原因）waddle（摇摆））））。",
+      "start": 561.0,
+      "end": 563.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Waddling animals are usually very cute.",
+      "zh": "Waddling animals are usually very cute（Waddling animals are usually very cute（Waddling animals（摇摆动物）are usually very cute（通常 very cute（非常可爱）））。",
+      "start": 564.0,
+      "end": 567.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "OK, so listen and enjoy（OK, so listen and enjoy（好，所以 listen and enjoy（听并享受）））！",
+      "start": 569.0,
+      "end": 571.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘My gosh,’ said the oddly-dressed man, as he looked out of the aeroplane window, ‘what foul weather!",
+      "zh": "“My gosh,” said the oddly-dressed man, as he looked out of the aeroplane window, ‘what foul weather（“My gosh（我的天）”，oddly-dressed man（oddly-dressed man（穿着奇怪男人））说，as he looked out of the aeroplane window（as he looked out of the aeroplane window（当他 looked out of the aeroplane window（看 aeroplane window（飞机窗户）外）时），“what foul weather（what foul weather（什么 foul weather（恶劣天气）））！",
+      "start": 580.0,
+      "end": 587.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I would have been better off staying at home.’",
+      "zh": "I would have been better off staying at home（I would have been better off staying at home（我 would have been better off staying at home（staying at home（留在家里）better off（更好）））。”",
+      "start": 588.0,
+      "end": 590.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This was the gentleman’s first trip to England.",
+      "zh": "This was the gentleman's first trip to England（This was the gentleman's first trip to England（这是 gentleman's first trip to England（绅士 first trip to England（第一次去英格兰旅行））））。",
+      "start": 591.0,
+      "end": 594.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In fact, it was the first time he had stepped outside the snowy continent of Antarctica.",
+      "zh": "In fact, it was the first time he had stepped outside the snowy continent of Antarctica（In fact（事实上），it was the first time he had stepped outside the snowy continent of Antarctica（it was the first time he had stepped outside the snowy continent of Antarctica（这是他 first time he had stepped outside the snowy continent of Antarctica（第一次 stepped outside（走出）snowy continent of Antarctica（南极洲 snowy continent（雪大陆））））））。",
+      "start": 595.0,
+      "end": 600.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For hundreds of years, people had lived very happily in the village of Chilly Bottom, three kilometres east (or was it north?)",
+      "zh": "For hundreds of years, people had lived very happily in the village of Chilly Bottom, three kilometres east (or was it north?（For hundreds of years（几百年来），people had lived very happily in the village of Chilly Bottom（people had lived very happily in the village of Chilly Bottom（人们在 Chilly Bottom village（村庄）lived very happily（生活非常快乐））），three kilometres east (or was it north?（three kilometres east (or was it north?（三公里 east（东）（or was it north?（还是 north（北）？）））））",
+      "start": 601.0,
+      "end": 611.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "of the South Pole.",
+      "zh": "of the South Pole（of the South Pole（of the South Pole（南极）））。",
+      "start": 611.0,
+      "end": 612.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Robert Falcon Scott, Bobby to his friends, was the first ever Antarctican to go abroad.",
+      "zh": "Robert Falcon Scott, Bobby to his friends, was the first ever Antarctican to go abroad（Robert Falcon Scott（Robert Falcon Scott），Bobby to his friends（Bobby to his friends（朋友叫 Bobby）），was the first ever Antarctican to go abroad（was the first ever Antarctican to go abroad（是 first ever Antarctican to go abroad（有史以来第一个 Antarctican（南极人）go abroad（出国）））））。",
+      "start": 613.0,
+      "end": 619.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When he arrived at passport control, he was met by a gruff voice from the border control officer.",
+      "zh": "When he arrived at passport control, he was met by a gruff voice from the border control officer（When he arrived at passport control（当他 arrived at passport control（到达 passport control（护照控制））时），he was met by a gruff voice from the border control officer（he was met by a gruff voice from the border control officer（他 was met by a gruff voice（被 gruff voice（粗鲁声音）met（迎接））from the border control officer（from the border control officer（来自 border control officer（边境控制官员））））））。",
+      "start": 620.0,
+      "end": 627.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Passport, please.’",
+      "zh": "“Passport, please（Passport, please（护照，请））。”",
+      "start": 627.0,
+      "end": 629.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Goodness gracious me, Bobby thought to himself.",
+      "zh": "Goodness gracious me, Bobby thought to himself（Goodness gracious me（Goodness gracious me（天哪）），Bobby thought to himself（Bobby thought to himself（Bobby thought to himself（Bobby 想自己））））。",
+      "start": 630.0,
+      "end": 633.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Where are this man’s manners?",
+      "zh": "Where are this man's manners（Where are this man's manners（Where are this man's manners（这个男人的 manners（礼貌）在哪里））？",
+      "start": 634.0,
+      "end": 636.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘My good sir,’ he replied, ‘I have an important message to pass on to your king.",
+      "zh": "“My good sir,” he replied, ‘I have an important message to pass on to your king（“My good sir（我的好先生）”，he replied（他 replied（回复）），“I have an important message to pass on to your king（I have an important message to pass on to your king（我有 important message to pass on to your king（重要信息 pass on to your king（传递给你的国王）））））。",
+      "start": 637.0,
+      "end": 643.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I trust you will grant me safe passage.’",
+      "zh": "I trust you will grant me safe passage（I trust you will grant me safe passage（我 trust you will grant me safe passage（相信你 will grant me safe passage（将 grant me safe passage（授予我 safe passage（安全通行）））））。”",
+      "start": 644.0,
+      "end": 647.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The officer looked over his glasses.",
+      "zh": "The officer looked over his glasses（The officer looked over his glasses（officer looked over his glasses（官员 looked over his glasses（透过眼镜看）））。",
+      "start": 648.0,
+      "end": 650.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You what, mate?",
+      "zh": "“You what, mate（You what, mate（你什么，mate（伙计）））？",
+      "start": 650.0,
+      "end": 651.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Where you from, the 18th century?",
+      "zh": "Where you from, the 18th century（Where you from, the 18th century（Where you from（你来自哪里），the 18th century（18世纪）））？",
+      "start": 652.0,
+      "end": 655.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I need to see a passport.’",
+      "zh": "I need to see a passport（I need to see a passport（我 need to see a passport（需要 see a passport（看护照））））。”",
+      "start": 655.0,
+      "end": 657.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Fortunately, the traveller had been told that he might run into a few problems at Heathrow, and he was well prepared.",
+      "zh": "Fortunately, the traveller had been told that he might run into a few problems at Heathrow, and he was well prepared（Fortunately（幸运地），the traveller had been told that he might run into a few problems at Heathrow（traveller had been told that he might run into a few problems at Heathrow（旅行者 had been told（被告知）he might run into a few problems at Heathrow（他 might run into a few problems at Heathrow（可能在 Heathrow（希思罗）run into a few problems（遇到几个问题））））），he was well prepared（he was well prepared（他 well prepared（准备充分））））。",
+      "start": 658.0,
+      "end": 666.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Sir, let me explain.",
+      "zh": "“Sir, let me explain（Sir, let me explain（先生，let me explain（让我解释）））。",
+      "start": 667.0,
+      "end": 669.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I come from the village of Chilly Bottom, in BAT, or British Antarctic Territory.",
+      "zh": "I come from the village of Chilly Bottom, in BAT, or British Antarctic Territory（I come from the village of Chilly Bottom（我 come from the village of Chilly Bottom（来自 Chilly Bottom village（村庄））），in BAT, or British Antarctic Territory（in BAT, or British Antarctic Territory（在 BAT，或 British Antarctic Territory（英属南极领地））））。",
+      "start": 669.0,
+      "end": 677.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am, like your good self, I presume, a British citizen.",
+      "zh": "I am, like your good self, I presume, a British citizen（I am, like your good self, I presume, a British citizen（我，like your good self（像你的 good self（好自己）），I presume（I presume（我 presume（推测））），a British citizen（British citizen（英国公民））））。",
+      "start": 678.0,
+      "end": 683.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Here are my papers.",
+      "zh": "Here are my papers（Here are my papers（Here are my papers（这是我的 papers（文件））））。",
+      "start": 684.0,
+      "end": 685.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have an important message for your king.’",
+      "zh": "I have an important message for your king（I have an important message for your king（我 have an important message for your king（有 important message for your king（给国王的重要信息））））。”",
+      "start": 686.0,
+      "end": 689.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The man slid a pile of old papers under the glass window, and waited patiently while the passport officer thumbed through them.",
+      "zh": "The man slid a pile of old papers under the glass window, and waited patiently while the passport officer thumbed through them（The man slid a pile of old papers under the glass window（男人 slid a pile of old papers under the glass window（slid a pile of old papers（一堆旧文件）under the glass window（在 glass window（玻璃窗）下））），waited patiently while the passport officer thumbed through them（waited patiently while the passport officer thumbed through them（waited patiently（耐心等待）while the passport officer thumbed through them（while the passport officer thumbed through them（当 passport officer（护照官员）thumbed through them（翻它们）时）））））。",
+      "start": 689.0,
+      "end": 698.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I’m going to need to show these to my boss.",
+      "zh": "“I'm going to need to show these to my boss（I'm going to need to show these to my boss（我 going to need to show these to my boss（将 need to show these to my boss（需要 show these to my boss（向老板展示这些）））））。",
+      "start": 699.0,
+      "end": 702.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Wait here a minute, will ya?’",
+      "zh": "Wait here a minute, will ya（Wait here a minute, will ya（Wait here a minute（在这里等一分钟），will ya（will ya（好吗）））？”",
+      "start": 702.0,
+      "end": 704.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Several minutes passed before a woman emerged from behind a glass door, indicating for Bobby to follow her.",
+      "zh": "Several minutes passed before a woman emerged from behind a glass door, indicating for Bobby to follow her（Several minutes passed before a woman emerged from behind a glass door（Several minutes passed（几分钟过去）before a woman emerged from behind a glass door（before a woman emerged from behind a glass door（在女人 emerged from behind a glass door（从 glass door（玻璃门）后 emerged（出现））之前））），indicating for Bobby to follow her（indicating for Bobby to follow her（indicating for Bobby to follow her（indicating（示意）Bobby to follow her（Bobby follow her（跟随她）））））。",
+      "start": 704.0,
+      "end": 711.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Mr…",
+      "zh": "“斯科特先生……",
+      "start": 712.0,
+      "end": 713.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Robert Falcon Scott, correct?",
+      "zh": "罗伯特·法尔肯·斯科特，对吗？",
+      "start": 713.0,
+      "end": 715.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This is all rather unusual, I have to say, but your papers do bear the royal seal.’",
+      "zh": "我得说，这一切相当不寻常，但你的文件确实盖有皇家印章。”",
+      "start": 717.0,
+      "end": 722.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘The royal seal?",
+      "zh": "“皇家印章？",
+      "start": 723.0,
+      "end": 724.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "From the South Pole?",
+      "zh": "来自南极？",
+      "start": 725.0,
+      "end": 726.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I had no idea one of my countrymen had come here already!’",
+      "zh": "我完全不知道我的一个同胞已经来过这里了！”",
+      "start": 726.0,
+      "end": 730.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Err,’ said the woman.",
+      "zh": "“呃，”女人说。",
+      "start": 731.0,
+      "end": 732.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Moving on.",
+      "zh": "“继续吧。",
+      "start": 733.0,
+      "end": 733.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve run this up to my superiors – it’s gone all the way up to Buckingham Palace – and I am told that the king will be happy to receive you.",
+      "zh": "我已经把这件事上报给我的上级——它一直上报到白金汉宫——我被告知国王将很高兴接待你。",
+      "start": 734.0,
+      "end": 743.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A car is waiting for you outside.’",
+      "zh": "外面有一辆车在等你。”",
+      "start": 743.0,
+      "end": 745.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Smashing,’ replied Mr Scott, raising his hat to the woman.",
+      "zh": "“太棒了，”斯科特先生回答，向女人举起帽子。",
+      "start": 746.0,
+      "end": 750.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘This is bonkers,’ muttered the border control officer, shaking his head.",
+      "zh": "“这太疯狂了，”边境管制官员嘟囔着，摇了摇头。",
+      "start": 751.0,
+      "end": 755.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mr Scott could only assume ‘bonkers’ was some modern slang used to describe situations of great importance.",
+      "zh": "斯科特先生只能假设“bonkers”是某种现代俚语，用来形容非常重要的情况。",
+      "start": 755.0,
+      "end": 764.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He smiled to himself as they moved him through security.",
+      "zh": "他们带他通过安检时，他暗自微笑。",
+      "start": 764.0,
+      "end": 768.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It must be quite a rare occasion to see someone invited by the king himself.",
+      "zh": "看到有人被国王亲自邀请，一定是相当罕见的场合。",
+      "start": 768.0,
+      "end": 774.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They arrived outside and guided him towards a sleek black limousine, and he wondered when he was going to meet the royal seal.",
+      "zh": "他们到达外面，引导他走向一辆 光亮的黑色豪华轿车，他想知道他什么时候会见到皇家海豹。",
+      "start": 774.0,
+      "end": 784.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As the car made its way through the streets of London, the man leant forward and started to engage the driver in conversation.",
+      "zh": "当汽车穿过伦敦街道时，男人探身向前，开始和司机交谈。",
+      "start": 785.0,
+      "end": 793.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Sir, may I ask you a question?’",
+      "zh": "“先生，我可以问你一个问题吗？”",
+      "start": 794.0,
+      "end": 797.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The driver remained silent, but the man continued anyway.",
+      "zh": "司机保持沉默，但男人还是继续说。",
+      "start": 797.0,
+      "end": 801.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Is it true that your king is holding penguins prisoners?",
+      "zh": "“你的国王真的把企鹅当囚犯关押吗？",
+      "start": 802.0,
+      "end": 806.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That he has locked them up in cages for the amusement of the public?’",
+      "zh": "他把它们锁在笼子里供公众娱乐？”",
+      "start": 807.0,
+      "end": 810.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Looking at him in the rear view mirror, the driver’s eyes met his, but they quickly turned back to the road and a stony expression covered his face.",
+      "zh": "司机从后视镜里看着他，眼睛与他相遇，但很快又转回路面，脸上覆盖着石一般的表情。",
+      "start": 811.0,
+      "end": 822.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Don’t know about any prisoners, sir,’ said the driver in a peculiar accent.",
+      "zh": "“不知道什么囚犯，先生，”司机用一种奇特的口音说。",
+      "start": 822.0,
+      "end": 827.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘And is it always such bad weather here?",
+      "zh": "“这里天气总是这么糟糕吗？",
+      "start": 827.0,
+      "end": 831.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The sky is grey, and it’s pouring with rain.",
+      "zh": "天空灰蒙蒙的，倾盆大雨。",
+      "start": 831.0,
+      "end": 834.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It might be a tad cold where I’m from, but at least we have blue skies!’",
+      "zh": "我来自的地方可能有点冷，但至少我们有蓝天！”",
+      "start": 834.0,
+      "end": 840.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Well yes, you didn’t come to Mallorca, sir.’",
+      "zh": "“嗯是的，你没有来马略卡，先生。”",
+      "start": 840.0,
+      "end": 844.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The pair continued in silence, until the car pulled up at the gates of Buckingham Palace.",
+      "zh": "两人继续沉默，直到汽车停在白金汉宫大门前。",
+      "start": 844.0,
+      "end": 850.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The door swung open, and a red carpet rolled down to greet them.",
+      "zh": "车门打开，一条红地毯滚下来迎接他们。",
+      "start": 851.0,
+      "end": 856.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "At the top of a flight of stairs, a man stood dressed in black formal wear.",
+      "zh": "在一段楼梯顶端，一个男人穿着黑色正式服装站着。",
+      "start": 857.0,
+      "end": 862.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mr Scott climbed up and bowed politely.",
+      "zh": "斯科特先生爬上去，礼貌地鞠躬。",
+      "start": 863.0,
+      "end": 866.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘A pleasure to meet you, your majesty.’",
+      "zh": "“很高兴见到你，陛下。”",
+      "start": 867.0,
+      "end": 869.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Mr Scott, I am Sir John Fitzwilliam-Patrick.",
+      "zh": "“斯科特先生，我是约翰·菲茨威廉-帕特里克爵士。",
+      "start": 870.0,
+      "end": 874.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am His Royal Majesty’s butler,’ the man replied, his voice emotionless and cold.",
+      "zh": "我是国王陛下的管家，”男人回答，声音毫无感情、冷冰冰的。",
+      "start": 874.0,
+      "end": 881.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘The butler?",
+      "zh": "“管家？",
+      "start": 882.0,
+      "end": 883.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Why are you dressed as a penguin then?",
+      "zh": "那你为什么打扮成企鹅？",
+      "start": 883.0,
+      "end": 886.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And if I’m not mistaken, a king penguin, with that tailcoat of yours.",
+      "zh": "如果我没弄错的话，是一只帝企鹅，穿着你的燕尾服。",
+      "start": 886.0,
+      "end": 891.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Surely such dress would be reserved for the king?’",
+      "zh": "这种服装肯定是为国王保留的吧？”",
+      "start": 891.0,
+      "end": 895.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The butler smiled.",
+      "zh": "管家微笑了。",
+      "start": 896.0,
+      "end": 897.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Mr Scott, his majesty is looking forward to receiving you.",
+      "zh": "“斯科特先生，陛下期待接待你。",
+      "start": 898.0,
+      "end": 902.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He will do so tomorrow morning, at 9 o’clock sharp.",
+      "zh": "他将在明天早上 9 点整这样做。",
+      "start": 902.0,
+      "end": 905.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the meantime, I have been told to make you comfortable, and to show you around.",
+      "zh": "与此同时，我被告知要让你舒适，并带你参观。",
+      "start": 905.0,
+      "end": 910.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A footman will take your belongings up to your room.",
+      "zh": "一个男仆会把你的行李带到你的房间。",
+      "start": 910.0,
+      "end": 913.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Please, follow me, we will sit a little and take tea.’",
+      "zh": "请跟我来，我们坐一会儿，喝茶。”",
+      "start": 914.0,
+      "end": 917.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They settled into armchairs in a carpeted drawing room and servants worked around them, pouring tea and offering plates of some snow-coloured food.",
+      "zh": "他们在铺着地毯的客厅里的扶手椅上安顿下来，仆人在他们周围工作，倒茶，提供一盘盘雪白色的食物。",
+      "start": 918.0,
+      "end": 928.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Mr Scott, could I be so bold as to ask you to tell me a little bit about life in…",
+      "zh": "“斯科特先生，我可以大胆地请你告诉我一点关于……的生活吗？",
+      "start": 928.0,
+      "end": 935.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Chilly Bottom, was it not?’",
+      "zh": "寒冷底部，是吗？”",
+      "start": 936.0,
+      "end": 937.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The Antarctican took a bite of the food – how odd, it tasted nothing like snow!",
+      "zh": "南极人咬了一口食物——多奇怪，它尝起来一点也不像雪！",
+      "start": 937.0,
+      "end": 943.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "– and crossed his legs.",
+      "zh": "——他翘起二郎腿。",
+      "start": 943.0,
+      "end": 944.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Well, where do I start?",
+      "zh": "“嗯，我从哪里开始呢？",
+      "start": 945.0,
+      "end": 947.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Chilly Bottom is a small village in Antarctica, as I mentioned before.",
+      "zh": "寒冷底部是南极洲的一个小村庄，正如我之前提到的。",
+      "start": 948.0,
+      "end": 951.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We are about 5 kilometres from the South Pole, and my parents, their parents – all of our ancestors, in fact – have lived there for as long as anyone can remember.",
+      "zh": "我们距离南极大约 5 公里，我的父母，他们的父母——事实上我们所有的祖先——自从任何人记得以来就住在那里。",
+      "start": 951.0,
+      "end": 963.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We live a pretty normal and unremarkable life, really.",
+      "zh": "我们过着相当正常、不引人注目的生活，真的。",
+      "start": 964.0,
+      "end": 967.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I can’t imagine it is so different from yours.",
+      "zh": "我无法想象它和你的生活有什么不同。",
+      "start": 967.0,
+      "end": 970.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We get up, we have breakfast, we sing songs, we worship the penguin Gods, we drink tea with seal oil, it really isn’t as remarkable as you –’",
+      "zh": "我们起床，吃早餐，唱歌，崇拜企鹅神，喝加海豹油的茶，它真的不像你——”",
+      "start": 970.0,
+      "end": 981.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Hang on a minute,’ the butler interrupted.",
+      "zh": "“等一下，”管家打断道。",
+      "start": 981.0,
+      "end": 983.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You worship the penguin Gods?’",
+      "zh": "“你们崇拜企鹅神？”",
+      "start": 984.0,
+      "end": 986.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Precisely,’ the man replied.",
+      "zh": "“正是如此，”男人回答。",
+      "start": 987.0,
+      "end": 989.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘They bring us our food: delicious regurgitated fish; they stand around us when we’re cold, and they allow us to ride on their backs when it is slightly warmer and we want to take a dip in the ocean.",
+      "zh": "“它们给我们带来食物：美味的反刍鱼；当我们冷时，它们站在我们周围，当天气稍微暖和、我们想在海里游泳时，它们允许我们骑在它们背上。",
+      "start": 989.0,
+      "end": 1002.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Without the penguins, life in Chilly Bottom simply wouldn’t be possible!’",
+      "zh": "没有企鹅，寒冷底部的生活根本不可能！”",
+      "start": 1003.0,
+      "end": 1007.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The butler looked straight at him, astonished.",
+      "zh": "管家直视着他，惊讶不已。",
+      "start": 1008.0,
+      "end": 1011.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Sir, I want to know all about Chilly Bottom, but before that I simply must ask you something.",
+      "zh": "“先生，我想了解寒冷底部的一切，但在此之前我必须问你一件事。",
+      "start": 1011.0,
+      "end": 1018.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Your voice, your manner of speaking…",
+      "zh": "你的声音，你的说话方式……",
+      "start": 1019.0,
+      "end": 1022.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is, how can I put it?",
+      "zh": "它是，我该怎么说呢？",
+      "start": 1023.0,
+      "end": 1025.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is like mine, it is like His Majesty’s.",
+      "zh": "它像我的，像陛下的。",
+      "start": 1026.0,
+      "end": 1029.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You speak English like a true gentleman.",
+      "zh": "你说英语像一个真正的绅士。",
+      "start": 1029.0,
+      "end": 1032.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But am I correct in that neither you nor anyone from Chilly Bottom has ever left Antarctica, nor had any contact with anyone outside your village?’",
+      "zh": "但我是否正确，你和寒冷底部的任何人都没有离开过南极洲，也没有与村外任何人有过任何接触？”",
+      "start": 1032.0,
+      "end": 1041.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Well, my uncle did come across an African penguin once who had taken an unfortunate wrong turn.",
+      "zh": "“嗯，我叔叔曾经遇到过一只非洲企鹅，它不幸走错了路。",
+      "start": 1043.0,
+      "end": 1049.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But yes, I am the first Chilly Bottomer to ever “break the ice”, as we put it.",
+      "zh": "但，是的，我是第一个“打破坚冰”的寒冷底部人，正如我们所说。",
+      "start": 1050.0,
+      "end": 1057.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I mean, the first to leave Antarctica.",
+      "zh": "我的意思是，第一个离开南极洲的人。",
+      "start": 1057.0,
+      "end": 1060.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you are wondering why I sound so English, it all comes down to a book.",
+      "zh": "如果你想知道为什么我听起来这么英国，这一切都归结于一本书。",
+      "start": 1060.0,
+      "end": 1066.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, this goes back to the time of my great grandfather, 1912 to be precise.",
+      "zh": "现在，这要追溯到我曾祖父的时代，确切地说是 1912 年。",
+      "start": 1067.0,
+      "end": 1073.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Our methods of communication were different.",
+      "zh": "我们的交流方式不同。",
+      "start": 1073.0,
+      "end": 1077.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Predominantly we conversed in the Penguin tongue – a terribly harsh language, but beautifully poetic – and one day my great grandfather found a book in the snow, next to a little device with a man’s voice trapped inside it.",
+      "zh": "我们主要用企鹅语交谈——一种非常 刺耳的语言，但美丽而富有诗意——一天，我曾祖父在雪地里发现了一本书，旁边有一个小装置，里面困着一个男人的声音。",
+      "start": 1077.0,
+      "end": 1093.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We never found out who left it, but my ancestors studied the book, listened to the recordings, and started to adopt the language we heard there as our language.",
+      "zh": "我们从未发现是谁留下的，但我的祖先研究了这本书，听了录音，开始采用我们在那里听到的语言作为我们的语言。",
+      "start": 1094.0,
+      "end": 1107.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is, if I am not mistaken, English that we are speaking now, correct?’",
+      "zh": "如果我没弄错的话，我们现在说的正是英语，对吗？”",
+      "start": 1108.0,
+      "end": 1113.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The butler nodded.",
+      "zh": "管家点了点头。",
+      "start": 1114.0,
+      "end": 1115.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Excellent.",
+      "zh": "“太好了。",
+      "start": 1115.0,
+      "end": 1116.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, anyway, we found it to be a delightful language, and much easier to pronounce than the penguin tongue.",
+      "zh": "嗯，不管怎样，我们发现它是一种 令人愉快的语言，比企鹅语更容易发音。",
+      "start": 1117.0,
+      "end": 1123.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For one thing, we have the same vocal organs.",
+      "zh": "首先，我们有相同的发声器官。",
+      "start": 1124.0,
+      "end": 1127.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I was brought up speaking English by my parents.",
+      "zh": "所以我从小由父母教说英语长大。",
+      "start": 1127.0,
+      "end": 1131.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And as a little nod to the author of the book, I am called Robert Falcon Scott, as is my brother, my sister, and in fact everyone in Chilly Bottom.",
+      "zh": "作为对这本书作者的一点致敬，我被叫做罗伯特·法尔肯·斯科特，我的兄弟、我的姐妹，事实上寒冷底部的每个人都叫这个名字。",
+      "start": 1132.0,
+      "end": 1142.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We have a real respect for tradition, you know.’",
+      "zh": "我们真的尊重传统，你知道。”",
+      "start": 1143.0,
+      "end": 1146.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Doesn’t that get a little confusing?’",
+      "zh": "“这不会有点令人困惑吗？”",
+      "start": 1146.0,
+      "end": 1148.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Not at all.",
+      "zh": "“一点也不。",
+      "start": 1148.0,
+      "end": 1150.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We know who we are referring to because we use slightly different tones.",
+      "zh": "我们知道我们在指谁，因为我们使用稍微不同的语调。",
+      "start": 1151.0,
+      "end": 1155.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m Robert Falcon Scott, my sister is Robert Falcon Scott and my brother is Robert Falcon Scott.",
+      "zh": "我是罗伯特·法尔肯·斯科特，我姐姐是罗伯特·法尔肯·斯科特，我哥哥是罗伯特·法尔肯·斯科特。",
+      "start": 1156.0,
+      "end": 1164.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Is that confusing for you?’",
+      "zh": "这对你来说令人困惑吗？”",
+      "start": 1165.0,
+      "end": 1167.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Well, I guess you get an ear for it.",
+      "zh": "“嗯，我想你会习惯的。",
+      "start": 1167.0,
+      "end": 1170.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But let me ask one more question.",
+      "zh": "但让我再问一个问题。",
+      "start": 1171.0,
+      "end": 1172.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Why exactly are you here, sir?",
+      "zh": "你到底为什么来这里，先生？",
+      "start": 1173.0,
+      "end": 1175.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The driver told me you were talking about penguins.’",
+      "zh": "司机告诉我你在谈论企鹅。”",
+      "start": 1176.0,
+      "end": 1179.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Bingo,’ Mr Scott replied.",
+      "zh": "“宾果，”斯科特先生回答。",
+      "start": 1179.0,
+      "end": 1183.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘We heard – in fact from that same South African penguin, who had heard it from a cousin of his who had spent some time on a nature reserve in Botswana – that your king has something called a “zoo”, where he keeps penguins locked up for the amusement of the public.",
+      "zh": "“我们听说——事实上是从那只南非企鹅那里听说的，它从它的一个表亲那里听说，那个表亲在博茨瓦纳的一个自然保护区待过一段时间——你的国王有一种叫做“动物园”的东西，他在那里把企鹅锁起来供公众娱乐。",
+      "start": 1183.0,
+      "end": 1201.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As a British citizen, I have come to demand that he release them.’",
+      "zh": "作为英国公民，我来要求他释放它们。”",
+      "start": 1201.0,
+      "end": 1207.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Sir,’ Fitzwilliam-Patrick interrupted, ‘I’m not sure that you are a British citizen.’",
+      "zh": "“先生，”菲茨威廉-帕特里克打断道，“我不确定你是英国公民。”",
+      "start": 1208.0,
+      "end": 1214.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘How dare you!’",
+      "zh": "“你怎么敢！”",
+      "start": 1214.0,
+      "end": 1216.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried Mr Scott.",
+      "zh": "斯科特先生喊道。",
+      "start": 1216.0,
+      "end": 1217.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Chilly Bottom is a British Antarctic Territory.",
+      "zh": "“寒冷底部是英国南极领地。",
+      "start": 1218.0,
+      "end": 1221.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Your king – our king – or some ancestor of his claimed it.",
+      "zh": "你的国王——我们的国王——或他的某个祖先声称拥有它。",
+      "start": 1222.0,
+      "end": 1229.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have grown up all my life knowing that I am a British citizen, and the suggestion that I am not quite offends me!",
+      "zh": "我一生都知道我是英国公民，暗示我不是公民让我很生气！",
+      "start": 1229.0,
+      "end": 1238.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Besides, that South African penguin told my uncle that people in Britain have quite a reputation for overseas territories.",
+      "zh": "此外，那只南非企鹅告诉我叔叔，英国人在海外领地方面很有名声。",
+      "start": 1239.0,
+      "end": 1248.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "What is it you call them…",
+      "zh": "你们称它们为什么……",
+      "start": 1249.0,
+      "end": 1250.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "colonies, yes?",
+      "zh": "殖民地，是吗？",
+      "start": 1251.0,
+      "end": 1252.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Well, do you know who else has colonies?",
+      "zh": "嗯，你知道还有谁有殖民地吗？",
+      "start": 1253.0,
+      "end": 1255.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Penguins.",
+      "zh": "企鹅。",
+      "start": 1256.0,
+      "end": 1257.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But at least we have the decency to not to come to Britain and put your citizens in cages.’",
+      "zh": "但至少我们有体面，不会来英国把你的公民关在笼子里。”",
+      "start": 1257.0,
+      "end": 1262.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The Antarctican brushed some crumbs off his lap and crossed his arms.",
+      "zh": "南极人刷掉膝盖上的面包屑，交叉双臂。",
+      "start": 1263.0,
+      "end": 1267.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For a moment, he said nothing, and the pair sat in silence.",
+      "zh": "一时间，他什么也没说，两人沉默地坐着。",
+      "start": 1267.0,
+      "end": 1272.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Fitzwilliam-Patrick was the first to speak, taking on a peaceful tone.",
+      "zh": "菲茨威廉-帕特里克是第一个说话的人，语气平和。",
+      "start": 1273.0,
+      "end": 1277.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Sir, I do apologise for the offence caused.",
+      "zh": "“先生，我确实为造成的冒犯道歉。",
+      "start": 1278.0,
+      "end": 1282.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Let me reassure you that the king is looking forward to meeting with you tomorrow.",
+      "zh": "让我向你保证，国王期待明天与你见面。",
+      "start": 1283.0,
+      "end": 1286.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the meantime, let me show you something of the city.",
+      "zh": "与此同时，让我带你看看这座城市的一些东西。",
+      "start": 1287.0,
+      "end": 1290.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is your first time in your home country, after all.’",
+      "zh": "毕竟，这是你第一次来到你的祖国。”",
+      "start": 1290.0,
+      "end": 1295.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Very well.’",
+      "zh": "“好吧。”",
+      "start": 1295.0,
+      "end": 1296.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Their first stop was The Royal Oak, a pub a couple of minutes away from the palace.",
+      "zh": "他们的第一站是皇家橡树，一家距离宫殿几分钟路程的酒吧。",
+      "start": 1297.0,
+      "end": 1302.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You must be hungry after your journey, and those sandwiches weren’t much.",
+      "zh": "“旅途后你一定饿了，那些三明治不算什么。",
+      "start": 1303.0,
+      "end": 1307.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Fitzwillliam-Patrick placed two pints of beer on the table.",
+      "zh": "菲茨威廉-帕特里克把两品脱啤酒放在桌子上。",
+      "start": 1308.0,
+      "end": 1311.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Shall we grab a bite to eat as well?",
+      "zh": "“我们也吃点东西好吗？",
+      "start": 1312.0,
+      "end": 1313.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Have you ever tasted fish and chips?",
+      "zh": "你尝过炸鱼薯条吗？",
+      "start": 1314.0,
+      "end": 1316.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is something of a cliché, but they do it rather well here.",
+      "zh": "这有点陈词滥调，但他们在这里做得相当好。",
+      "start": 1316.0,
+      "end": 1320.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "His Majesty will pay for it.’",
+      "zh": "陛下会付钱的。”",
+      "start": 1320.0,
+      "end": 1322.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The Antarctican nodded, took a large sip of beer and immediately spat it out.",
+      "zh": "南极人点了点头，喝了一大口啤酒，立刻吐了出来。",
+      "start": 1322.0,
+      "end": 1328.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What rubbish is this!’",
+      "zh": "“这是什么垃圾！”",
+      "start": 1328.0,
+      "end": 1330.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he exclaimed.",
+      "zh": "他喊道。",
+      "start": 1331.0,
+      "end": 1331.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It has no fizz, it is completely flat!’",
+      "zh": "“它没有气泡，完全平淡！”",
+      "start": 1332.0,
+      "end": 1335.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s English beer,’ Fitzwilliam-Patrick explained.",
+      "zh": "“这是英国啤酒，”菲茨威廉-帕特里克解释道。",
+      "start": 1336.0,
+      "end": 1339.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I’m guessing you are more of a lager man?",
+      "zh": "“我猜你更喜欢拉格啤酒？",
+      "start": 1340.0,
+      "end": 1341.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Henry, could you pour my friend a pint of Kronenbourg?",
+      "zh": "亨利，你能给我朋友倒一品脱克伦堡吗？",
+      "start": 1344.0,
+      "end": 1345.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is French,’ he whispered, ‘and His Majesty has a bit of a thing about us not buying British, but I don’t see a problem as long as we keep this between the two of us, don’t you agree?",
+      "zh": "它是法国的，”他低声说，“陛下对我们不买英国产品有点介意，但只要我们两人保密，我看不出问题，你同意吗？",
+      "start": 1347.0,
+      "end": 1359.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now, where was I?",
+      "zh": "现在，我说到哪了？",
+      "start": 1359.0,
+      "end": 1360.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ah yes, Henry, two fish and chips, too, please.",
+      "zh": "啊是的，亨利，也来两份炸鱼薯条，拜托。",
+      "start": 1362.0,
+      "end": 1364.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And make it snappy.’",
+      "zh": "快点。”",
+      "start": 1364.0,
+      "end": 1366.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Snappy’ – that was another new word, and from the way Fitzwilliam-Patrick snapped his fingers, he could see it meant ‘fast’.",
+      "zh": "“Snappy”——那是另一个新词，从菲茨威廉-帕特里克打响指的方式，他能看出它意味着“快”。",
+      "start": 1367.0,
+      "end": 1375.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now that they’d settled down, Mr Scott looked around with interest.",
+      "zh": "现在他们安顿下来，斯科特先生饶有兴趣地环顾四周。",
+      "start": 1375.0,
+      "end": 1381.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "All around, there was ugly carpet, sticky furniture and drunk old men.",
+      "zh": "周围是丑陋的地毯、黏糊糊的家具和醉醺醺的老人。",
+      "start": 1381.0,
+      "end": 1387.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This must have been what the book was referring to when it said ‘can’t wait to get back to the pub and have a pint!’",
+      "zh": "这一定是书中提到的“等不及回到酒吧喝一品脱！”的意思。",
+      "start": 1388.0,
+      "end": 1394.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For a moment, he was overtaken by emotion at the thought of this rich cultural tradition, and tears started to form in his eyes.",
+      "zh": "一时间，他被这种丰富文化传统的想法感动，眼睛里开始形成泪水。",
+      "start": 1395.0,
+      "end": 1404.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Before he knew it, a waitress had brought out two plates.",
+      "zh": "在他意识到之前，一个女服务员端来了两盘食物。",
+      "start": 1405.0,
+      "end": 1408.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The man from Antarctica stared in complete astonishment.",
+      "zh": "来自南极洲的男人完全惊讶地盯着。",
+      "start": 1409.0,
+      "end": 1413.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Fish and chips,’ Fitzwilliam-Patrick repeated.",
+      "zh": "“炸鱼薯条，”菲茨威廉-帕特里克重复道。",
+      "start": 1414.0,
+      "end": 1417.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You’ll like fish, that’s the big long thing covered in batter.",
+      "zh": "“你会喜欢鱼的，那是裹着面糊的大长东西。",
+      "start": 1418.0,
+      "end": 1422.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m sure you’ll like chips – I mean, who doesn’t?",
+      "zh": "我确信你会喜欢薯条——我的意思是，谁不喜欢呢？",
+      "start": 1422.0,
+      "end": 1425.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "– and that green thing on the side there is –’",
+      "zh": "——旁边那个绿色的东西是——”",
+      "start": 1426.0,
+      "end": 1428.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘My dear man,’ Mr Scott interrupted, ‘I know very well what this is!’",
+      "zh": "“我亲爱的先生，”斯科特先生打断道，“我很清楚这是什么！”",
+      "start": 1428.0,
+      "end": 1434.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And he took a big spoonful of the stuff.",
+      "zh": "他舀了一大勺那东西。",
+      "start": 1434.0,
+      "end": 1437.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A moment later, it met the same fate as the beer: spat out all over the table.",
+      "zh": "一会儿后，它遭遇了和啤酒同样的命运：吐得满桌都是。",
+      "start": 1438.0,
+      "end": 1443.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I don’t believe it!’",
+      "zh": "“我不敢相信！”",
+      "start": 1445.0,
+      "end": 1447.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he said.",
+      "zh": "他说。",
+      "start": 1447.0,
+      "end": 1447.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘This has to be the worst rotten penguin poo I’ve ever tasted.’",
+      "zh": "“这一定是我尝过最糟糕的腐烂企鹅粪便。”",
+      "start": 1448.0,
+      "end": 1452.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Rotten…",
+      "zh": "“腐烂的……",
+      "start": 1452.0,
+      "end": 1453.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "penguin poo?",
+      "zh": "企鹅粪便？",
+      "start": 1453.0,
+      "end": 1455.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sir, I’m sorry to disappoint, but that’s mushy peas.",
+      "zh": "先生，我很抱歉让你失望，但那是豌豆泥。",
+      "start": 1455.0,
+      "end": 1459.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is a small green vegetable that’s been mushed up.",
+      "zh": "它是一种被捣碎的小绿色蔬菜。",
+      "start": 1460.0,
+      "end": 1463.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s something of a delicacy around here.’",
+      "zh": "它在这一带算是一种美食。”",
+      "start": 1464.0,
+      "end": 1467.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Pah!",
+      "zh": "“呸！",
+      "start": 1468.0,
+      "end": 1469.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’d take rotten penguin droppings over this any day of the week.",
+      "zh": "我任何时候都宁愿要腐烂的企鹅粪便，也不愿要这个。",
+      "start": 1469.0,
+      "end": 1472.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m sorry, sir, but I think I’d like to go back to my room now.",
+      "zh": "对不起，先生，但我想我现在想回房间了。",
+      "start": 1473.0,
+      "end": 1477.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve come a long way, and I need to rest before meeting His Royal Highness tomorrow morning.’",
+      "zh": "我走了很远的路，我需要在明天早上见殿下之前休息。”",
+      "start": 1478.0,
+      "end": 1483.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Fitzwilliam-Patrick nodded, and the pair returned to the palace.",
+      "zh": "菲茨威廉-帕特里克点了点头，两人返回宫殿。",
+      "start": 1483.0,
+      "end": 1487.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mr Scott slept poorly that night.",
+      "zh": "斯科特先生那天晚上睡得很不好。",
+      "start": 1488.0,
+      "end": 1490.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He wasn’t worried about the meeting the following day, rather, he couldn’t get comfortable in his bed.",
+      "zh": "他不是担心第二天的会面，而是他在床上无法舒适。",
+      "start": 1491.0,
+      "end": 1496.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They had given him some thin useless piece of cloth, rather than a nice warm seal skin, and he missed the sound of the sea in the distance.",
+      "zh": "他们给了他一块薄薄的无用布，而不是一张温暖的海豹皮，他想念远处大海的声音。",
+      "start": 1497.0,
+      "end": 1507.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The following morning, the man from Antarctica was already showered, shaved and dressed by the time Fitzwilliam-Patrick knocked on his door.",
+      "zh": "第二天早上，当菲茨威廉-帕特里克敲他的门时，来自南极洲的男人已经洗完澡、剃完胡子、穿好衣服了。",
+      "start": 1508.0,
+      "end": 1516.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Good morning, Mr Scott.",
+      "zh": "“早上好，斯科特先生。",
+      "start": 1517.0,
+      "end": 1518.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I shall now take you to His Majesty, King Charles III.’",
+      "zh": "我现在带你去见陛下，查尔斯三世国王。”",
+      "start": 1519.0,
+      "end": 1523.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Jolly good.’",
+      "zh": "“太好了。”",
+      "start": 1524.0,
+      "end": 1525.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They walked for what seemed like miles through identical-looking corridors, until they reached a door and Fitzwilliam-Patrick said, ‘May I present to you His Royal Highness, the King.’",
+      "zh": "他们走了似乎几英里，穿过看起来一模一样的走廊，直到他们到达一扇门，菲茨威廉-帕特里克说：“请允许我向你介绍殿下，国王。”",
+      "start": 1525.0,
+      "end": 1538.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The door opened to reveal an old man sitting at a table, dipping toast into a boiled egg and getting crumbs on his trousers.",
+      "zh": "门打开，露出一个老人坐在桌边，把吐司蘸进煮鸡蛋里，面包屑弄到裤子上。",
+      "start": 1539.0,
+      "end": 1547.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Call me Charlie, please,’ the man said, extending his hand.",
+      "zh": "“请叫我查理，”男人说，伸出手。",
+      "start": 1548.0,
+      "end": 1552.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I really am thrilled to see you.’",
+      "zh": "“我真的很高兴见到你。”",
+      "start": 1552.0,
+      "end": 1554.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mr Scott looked at the hand suspiciously.",
+      "zh": "斯科特先生怀疑地看着那只手。",
+      "start": 1555.0,
+      "end": 1558.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Excuse me, sir, is this some kind of joke?",
+      "zh": "“对不起，先生，这是某种玩笑吗？",
+      "start": 1559.0,
+      "end": 1562.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m here to see the king.",
+      "zh": "我是来见国王的。",
+      "start": 1563.0,
+      "end": 1564.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You have no crown, you’re dressed like a factory worker, and you’d rather I call you Charlie?",
+      "zh": "你没有王冠，你穿得像工厂工人，你宁愿我叫你查理？",
+      "start": 1565.0,
+      "end": 1571.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I beg of you, please take me to see the king immediately.’",
+      "zh": "我恳求你，请立刻带我去见国王。”",
+      "start": 1572.0,
+      "end": 1576.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Mr Scott,’ the man said, his tone becoming friendlier still.",
+      "zh": "“斯科特先生，”男人说，语气变得更加友好。",
+      "start": 1576.0,
+      "end": 1580.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I am the king.",
+      "zh": "“我就是国王。",
+      "start": 1581.0,
+      "end": 1582.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "How can I prove it to you?",
+      "zh": "我如何向你证明呢？",
+      "start": 1583.0,
+      "end": 1584.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hmm, I know!",
+      "zh": "嗯，我知道了！",
+      "start": 1586.0,
+      "end": 1587.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Wilkins,’ he said, motioning to one of the men guarding the door.",
+      "zh": "威尔金斯，”他说，向守门的人之一示意。",
+      "start": 1587.0,
+      "end": 1591.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Come over here for a minute, would you?",
+      "zh": "“过来一分钟，好吗？",
+      "start": 1592.0,
+      "end": 1593.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Wilkins, please open your wallet and show the gentleman a banknote.’",
+      "zh": "威尔金斯，请打开你的钱包，给这位先生看一张钞票。”",
+      "start": 1593.0,
+      "end": 1598.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The man carefully took his wallet out of his pocket, and pulled out a piece of paper, handing it to his master.",
+      "zh": "男人小心地从口袋里拿出钱包，抽出一张纸，递给他的主人。",
+      "start": 1599.0,
+      "end": 1606.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘This is a ten pound note.",
+      "zh": "“这是一张十英镑的钞票。",
+      "start": 1607.0,
+      "end": 1609.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Take a good look at it.’",
+      "zh": "仔细看看。”",
+      "start": 1609.0,
+      "end": 1611.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He passed it to his guest.",
+      "zh": "他把它递给客人。",
+      "start": 1611.0,
+      "end": 1612.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Notice anyone familiar?’",
+      "zh": "“注意到熟悉的人了吗？”",
+      "start": 1613.0,
+      "end": 1614.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he added with an artificial smile.",
+      "zh": "他补充道，带着人工的微笑。",
+      "start": 1615.0,
+      "end": 1617.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mr Scott furrowed his brow, looking down at the note and then up at the man standing opposite him.",
+      "zh": "斯科特先生皱起眉头，低头看着钞票，然后抬头看着站在他对面的男人。",
+      "start": 1617.0,
+      "end": 1625.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You do look very similar to the fellow on there, I have to admit.",
+      "zh": "“我不得不承认，你确实和上面那个家伙非常相似。",
+      "start": 1625.0,
+      "end": 1629.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s just all a bit unexpected.",
+      "zh": "只是这一切有点出乎意料。",
+      "start": 1629.0,
+      "end": 1633.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I thought you would be…",
+      "zh": "我以为你会……",
+      "start": 1633.0,
+      "end": 1635.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "how can I say?",
+      "zh": "我该怎么说呢？",
+      "start": 1635.0,
+      "end": 1637.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Different.",
+      "zh": "不一样。",
+      "start": 1637.0,
+      "end": 1638.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "No matter.",
+      "zh": "没关系。",
+      "start": 1639.0,
+      "end": 1640.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Your Majesty, I am from the village of Chilly Bottom.",
+      "zh": "陛下，我来自寒冷底部村。",
+      "start": 1640.0,
+      "end": 1645.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am one of your loyal subjects, and I am here with an important request to make of you.’",
+      "zh": "我是你忠诚的臣民之一，我来向你提出一个重要的请求。”",
+      "start": 1645.0,
+      "end": 1651.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "With this, his voice grew sterner.",
+      "zh": "说到这里，他的声音变得更严厉。",
+      "start": 1652.0,
+      "end": 1654.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Release the penguins!’",
+      "zh": "“释放企鹅！”",
+      "start": 1655.0,
+      "end": 1658.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The king looked surprised, and then gave a small laugh.",
+      "zh": "国王看起来很惊讶，然后小笑了一下。",
+      "start": 1658.0,
+      "end": 1662.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Release the penguins?",
+      "zh": "“释放企鹅？",
+      "start": 1663.0,
+      "end": 1665.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And which penguins might you be referring to?’",
+      "zh": "你指的是哪些企鹅？”",
+      "start": 1667.0,
+      "end": 1669.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Your majesty, do you or do you not have a park in the city called Regent’s Park?’",
+      "zh": "“陛下，你在城里有没有一个叫做摄政公园的公园？”",
+      "start": 1670.0,
+      "end": 1676.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Well, there is a park called Regent’s Park, but it isn’t exactly mine.’",
+      "zh": "“嗯，有一个叫做摄政公园的公园，但它不完全是我的。”",
+      "start": 1677.0,
+      "end": 1682.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘And in this park, are there or are there not penguins being held captive, forced to do tricks for the amusement of the common man?’",
+      "zh": "“在这个公园里，有没有企鹅被囚禁，被迫表演技巧供普通人娱乐？”",
+      "start": 1682.0,
+      "end": 1692.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The king looked puzzled, and turned again to one of the footmen.",
+      "zh": "国王看起来很困惑，再次转向其中一个男仆。",
+      "start": 1693.0,
+      "end": 1697.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Wilkins, didn’t you take your son to the zoo for his birthday a few weeks ago?",
+      "zh": "“威尔金斯，你几周前不是带你儿子去动物园过生日了吗？",
+      "start": 1698.0,
+      "end": 1702.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Do you know if there are any penguins there?’",
+      "zh": "你知道那里有企鹅吗？”",
+      "start": 1702.0,
+      "end": 1705.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Yes, sir, there are.",
+      "zh": "“是的，先生，有。",
+      "start": 1705.0,
+      "end": 1707.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They feed them twice a day – wonderful show they put on, my son absolutely loved it,’ the footman responded, evidently pleased to be involved in something other than opening and closing doors.",
+      "zh": "他们每天喂它们两次——它们表演得很精彩，我儿子非常喜欢，”男仆回答，显然很高兴能参与开门关门以外的事情。",
+      "start": 1707.0,
+      "end": 1719.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Well, Mr Scott, there’s your answer.",
+      "zh": "“嗯，斯科特先生，这就是你的答案。",
+      "start": 1720.0,
+      "end": 1722.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There are penguins, but I think it’s a bit much to say that I am keeping them captive.",
+      "zh": "有企鹅，但我认为说我囚禁它们有点过分。",
+      "start": 1723.0,
+      "end": 1728.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The zoo really isn’t anything to do with me.",
+      "zh": "动物园真的和我没什么关系。",
+      "start": 1729.0,
+      "end": 1732.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Why is it that you are so concerned about them, may I ask?",
+      "zh": "请问，你为什么如此关心它们？",
+      "start": 1732.0,
+      "end": 1736.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Have you really come all this way to ask me this question?",
+      "zh": "你真的走了这么远来问我这个问题吗？",
+      "start": 1737.0,
+      "end": 1740.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you have, I am awfully sorry that there is nothing I can do.’",
+      "zh": "如果你是这样，我非常抱歉我无能为力。”",
+      "start": 1740.0,
+      "end": 1745.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mr Scott then proceeded to tell the king the same story he had told Fitzwilliam-Patrick the previous evening: how they worshipped the penguins as gods, how they had learned English from a book found in the snow, and how the news of the penguins at London Zoo had made it all the way to Chilly Bottom.",
+      "zh": "斯科特先生随后向国王讲述了他前一天晚上告诉菲茨威廉-帕特里克的同样故事：他们如何崇拜企鹅为神，他们如何从雪地里发现的一本书中学习英语，以及伦敦动物园企鹅的消息如何一路传到寒冷底部。",
+      "start": 1746.0,
+      "end": 1764.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The king was very interested.",
+      "zh": "国王非常感兴趣。",
+      "start": 1764.0,
+      "end": 1767.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As he listened, he furrowed his brows and stroked his chin.",
+      "zh": "他听着，皱起眉头，抚摸下巴。",
+      "start": 1768.0,
+      "end": 1772.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You know, my dear Mr Scott,’ he said, smiling, ‘I think there might be something we can do.",
+      "zh": "“你知道，我亲爱的斯科特先生，”他微笑着说，“我认为可能有我们可以做的事情。",
+      "start": 1772.0,
+      "end": 1780.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m going to have to speak with my legal advisors, naturally, but I just think I might know a way to resolve this problem.",
+      "zh": "当然，我必须和我的法律顾问谈谈，但我只是认为我可能知道解决这个问题的方法。",
+      "start": 1781.0,
+      "end": 1788.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Leave it with me, but we must meet again tomorrow, 8am sharp.’",
+      "zh": "交给我吧，但我们必须明天早上 8 点整再次见面。”",
+      "start": 1789.0,
+      "end": 1793.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The following morning, the Antarctic traveller rose bright and early, and made his way to the king’s breakfast room through a maze of corridors.",
+      "zh": "第二天早上，南极旅行者早早起床，穿过迷宫般的走廊，来到国王的早餐室。",
+      "start": 1794.0,
+      "end": 1803.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When he opened the door, he saw the king wearing the same clothes, unshaven, with a mad look in his eyes.",
+      "zh": "当他打开门时，他看到国王穿着同样的衣服，没有剃胡子，眼睛里有疯狂的神色。",
+      "start": 1803.0,
+      "end": 1811.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Papers covered the table, and several old leather-bound books were piled up on chairs nearby.",
+      "zh": "文件覆盖了桌子，几本旧的皮面书堆在附近的椅子上。",
+      "start": 1811.0,
+      "end": 1817.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The king spoke quickly.",
+      "zh": "国王快速说道。",
+      "start": 1818.0,
+      "end": 1820.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘My dear Mr Scott – may I call you Bobby?",
+      "zh": "“我亲爱的斯科特先生——我可以叫你鲍比吗？",
+      "start": 1821.0,
+      "end": 1823.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Bobby, I think we have it.",
+      "zh": "鲍比，我想我们找到了。",
+      "start": 1823.0,
+      "end": 1825.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You may know that the king is the legal owner of all swans in the country, but did you know that he also can grant himself ownership over any bird in the British Empire if there is a valid ecological or theological reason for it?",
+      "zh": "你可能知道国王是全国所有天鹅的合法所有者，但你知道他也可以授予自己对大英帝国任何鸟类的所有权，如果有有效的生态或神学理由的话？",
+      "start": 1826.0,
+      "end": 1839.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The law dates back to 1314, but my advisors have told me that it has never been changed.",
+      "zh": "这项法律可以追溯到 1314 年，但我的顾问告诉我它从未改变过。",
+      "start": 1840.0,
+      "end": 1845.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This means, my dear boy, that we have a solution.",
+      "zh": "这意味着，我亲爱的孩子，我们有了解决方案。",
+      "start": 1846.0,
+      "end": 1849.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You and the residents of Chilly Bottom are my subjects.",
+      "zh": "你和寒冷底部的居民是我的臣民。",
+      "start": 1850.0,
+      "end": 1853.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I might not have known about you, I mean, nobody knew about you, but Chilly Bottom is British Antarctic Territory, and that makes you one of us.",
+      "zh": "我可能不知道你们，我的意思是，没有人知道你们，但寒冷底部是英国南极领地，这使你们成为我们的一员。",
+      "start": 1854.0,
+      "end": 1861.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As king, it is my duty to ensure that your religious beliefs are protected, and if your god – gods I should probably say – are being held in a zoo, then this is certainly a valid theological reason to call up Statute 1408, Point A Section 49.",
+      "zh": "作为国王，我有责任确保你的宗教信仰受到保护，如果你的神——我应该说诸神——被关在动物园里，那么这肯定是援引第 1408 号法规 A 点第 49 节的有效神学理由。",
+      "start": 1862.0,
+      "end": 1879.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ll have my team write a press release immediately.’",
+      "zh": "我会让我的团队立即写一份新闻稿。”",
+      "start": 1880.0,
+      "end": 1882.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Throughout this speech, Robert Falcon Scott had been nodding away, mm-ing in agreement with the king’s every word.",
+      "zh": "在整个演讲中，罗伯特·法尔肯·斯科特一直在点头，嗯嗯地同意国王的每一句话。",
+      "start": 1883.0,
+      "end": 1891.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When the king finally finished, all the man from Antarctica could manage was a quiet ‘Thank you, Your Majesty’.",
+      "zh": "当国王终于说完时，来自南极洲的男人只能说一句安静的“谢谢你，陛下”。",
+      "start": 1892.0,
+      "end": 1899.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He could hardly believe his ears.",
+      "zh": "他几乎不敢相信自己的耳朵。",
+      "start": 1899.0,
+      "end": 1901.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And so it was that, 48 hours later, all 73 penguins from London Zoo waddled onto a specially-adapted aeroplane and made the long journey back to Chilly Bottom.",
+      "zh": "就这样，48 小时后，伦敦动物园的所有 73 只企鹅摇摇摆摆地登上一架特别改装的飞机，踏上返回寒冷底部的漫长旅程。",
+      "start": 1901.0,
+      "end": 1914.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "73 penguins and one man, that is, for right behind them was Robert Falcon Scott, the man who had rescued his gods.",
+      "zh": "73 只企鹅和一个男人，也就是说，因为紧跟在它们后面的是罗伯特·法尔肯·斯科特，那个拯救了他的神的人。",
+      "start": 1915.0,
+      "end": 1924.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mr Scott kept a diary throughout his trip.",
+      "zh": "斯科特先生在整个旅途中写日记。",
+      "start": 1925.0,
+      "end": 1928.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The final entry reads as follows:",
+      "zh": "最后一篇如下：",
+      "start": 1928.0,
+      "end": 1932.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "London, April 2024.",
+      "zh": "伦敦，2024 年 4 月。",
+      "start": 1933.0,
+      "end": 1935.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Leaving now.",
+      "zh": "现在离开。",
+      "start": 1936.0,
+      "end": 1937.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The people speak with a horrible accent, the weather is worse than a sick seal’s bottom and they’ve never even heard of rotten penguin poo.",
+      "zh": "人们说话口音可怕，天气比生病海豹的屁股还糟糕，他们甚至从未听说过腐烂的企鹅粪便。",
+      "start": 1937.0,
+      "end": 1946.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I enjoyed my time in London, but I’m glad to be waddling home.",
+      "zh": "我享受了在伦敦的时光，但我很高兴摇摇摆摆地回家。",
+      "start": 1946.0,
+      "end": 1951.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Discussion of the process",
+      "zh": "讨论这个过程",
+      "start": 1952.0,
+      "end": 1953.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hi Alistair, good to talk to you again.",
+      "zh": "你好，阿拉斯泰尔，很高兴再次和你交谈。",
+      "start": 1960.0,
+      "end": 1962.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So how did you find the whole process of writing and recording the story together?",
+      "zh": "那么你觉得一起写作和录制故事的整个过程怎么样？",
+      "start": 1963.0,
+      "end": 1967.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I really enjoyed it.",
+      "zh": "我真的很享受。",
+      "start": 1968.0,
+      "end": 1969.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was a huge amount of fun.",
+      "zh": "它非常有趣。",
+      "start": 1970.0,
+      "end": 1971.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was challenging in ways that I hadn’t necessarily imagined.",
+      "zh": "它以我不一定想象到的方式具有挑战性。",
+      "start": 1972.0,
+      "end": 1977.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But I really thought it came together really nicely.",
+      "zh": "但我真的认为它结合得非常好。",
+      "start": 1977.0,
+      "end": 1981.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was kind of fun to document the whole process too.",
+      "zh": "记录整个过程也很有趣。",
+      "start": 1981.0,
+      "end": 1985.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And I hope that people have perhaps enjoyed watching us go through it, watching me struggle, watching me being taught by you, and that they enjoyed the final results.",
+      "zh": "我希望人们也许喜欢看我们经历它，看我挣扎，看我被你教导，他们喜欢最终结果。",
+      "start": 1985.0,
+      "end": 1997.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Yeah, well, I think my favourite moment was after we did the brainstorming session and you went away and wrote the story and then I read through the first draft – I actually went and sat in the park near my house to read it and I was sitting there like, laughing out loud, because I was finding it so funny, and it’s so satisfying to do that collaborative process and then to see the result from the other end.",
+      "zh": "是的，嗯，我想我最喜欢的时刻是在我们进行了头脑风暴会议后，你离开写了故事，然后我读了第一稿——我实际上去我家附近的公园坐着读它，我坐在那里大笑，因为我觉得它非常有趣，做那个协作过程然后从另一端看到结果是如此令人满足。",
+      "start": 1997.0,
+      "end": 2024.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I felt really, I don’t want to sound patronising, but I felt really proud of you, like, oh wow, like, this is really great work, and it was really great to see how that process went back and forth with suggestions and changes.",
+      "zh": "我感到真的，我不想听起来居高临下，但我真的为你感到自豪，就像，哦哇，这真的是很棒的工作，看到这个过程如何来回提出建议和改变真的很棒。",
+      "start": 2024.0,
+      "end": 2038.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then it was so interesting to record a story that I had had some hand in, some work in, but then also it was a lot of, you know, original work from someone else.",
+      "zh": "然后录制一个我参与过、做过一些工作，但也有很多，你知道，来自别人的原创工作的故事，是如此有趣。",
+      "start": 2038.0,
+      "end": 2049.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Yeah, it was a really fun process for me, and although it was different from my normal process, it didn’t feel like really difficult, or I don’t think we had any real disagreements over anything, which was really fantastic, so yeah.",
+      "zh": "是的，这对我来说真的是一个有趣的过程，尽管它与我正常的过程不同，但它感觉并不真的很难，或者我认为我们对任何事情都没有真正的分歧，这真的很棒，所以是的。",
+      "start": 2050.0,
+      "end": 2065.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I’m glad you enjoyed the bits there.",
+      "zh": "我很高兴你喜欢那里的部分。",
+      "start": 2066.0,
+      "end": 2068.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I also really enjoyed the writing of it.",
+      "zh": "我也真的很喜欢写作它。",
+      "start": 2069.0,
+      "end": 2071.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I kind of found myself laughing at some of the jokes as well.",
+      "zh": "我发现自己也在笑一些笑话。",
+      "start": 2072.0,
+      "end": 2075.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I hope that there were enough jokes on different levels there that people who are non-native English speakers will have been able to appreciate – perhaps some of them, perhaps all of them – and even if you didn’t necessarily get all of the jokes in the story, that you will have enjoyed the narrative anyway.",
+      "zh": "我希望有足够多不同层次的笑话，非英语母语者能够欣赏——也许其中一些，也许全部——即使你不一定理解故事中的所有笑话，你也会喜欢叙事。",
+      "start": 2075.0,
+      "end": 2093.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Hopefully other people are sitting in parks chuckling or at least kind of smiling when they’re listening to the story.",
+      "zh": "希望其他人坐在公园里咯咯笑，或者至少在听故事时有点微笑。",
+      "start": 2094.0,
+      "end": 2099.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Absolutely.",
+      "zh": "绝对。",
+      "start": 2100.0,
+      "end": 2100.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I actually had a listener message me the other day and say that they listen to the stories in bed before they go to sleep.",
+      "zh": "我实际上前几天有一个听众给我发消息，说他们在睡觉前在床上听故事。",
+      "start": 2101.0,
+      "end": 2108.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So they were asking if I could make some of the sound effects a bit quieter because it was waking them up.",
+      "zh": "所以他们问我是否可以让一些音效小一点，因为它会吵醒他们。",
+      "start": 2108.0,
+      "end": 2115.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So hopefully this story, there’s not too much like…",
+      "zh": "所以希望这个故事，没有太多像……",
+      "start": 2115.0,
+      "end": 2118.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Because I know when I recorded it, I got really into doing the character voices, and quite often I do like different accents for different characters in my stories, but because this was, you know, very specifically British, set in London, and then King Charles was in it, I got to do a lot of fun character voices.",
+      "zh": "因为我知道当我录制它时，我真的投入到做角色声音中，我经常为故事中的不同角色做不同的口音，但因为这个，你知道，非常具体是英国的，背景设在伦敦，然后查尔斯国王在里面，我得以做很多有趣的角色声音。",
+      "start": 2119.0,
+      "end": 2140.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I did this very exaggerated, ridiculous, kind of old-school voice received pronunciation accent for our hero, Bobby.",
+      "zh": "我为我们的英雄鲍比做了这种非常夸张、荒谬、有点老派的声音，标准发音口音。",
+      "start": 2140.0,
+      "end": 2149.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And that was really fun, and I enjoyed playing up the theatricality of it.",
+      "zh": "那真的很有趣，我喜欢发挥它的戏剧性。",
+      "start": 2150.0,
+      "end": 2155.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So yeah, hopefully even if people don’t quite understand all the references, it’s still fun for them, and hopefully it won’t wake them up just as they’re falling asleep!",
+      "zh": "所以，是的，希望即使人们不太理解所有引用，它对他们来说仍然有趣，希望它不会在他们刚要睡着时吵醒他们！",
+      "start": 2156.0,
+      "end": 2165.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "For people listening to this, Ariel and I were deciding how we would split the narration of the story.",
+      "zh": "对于听这个的人，Ariel 和我在决定我们如何分割故事的叙述。",
+      "start": 2167.0,
+      "end": 2173.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Ariel said, I’ve got some ideas about some of these voices.",
+      "zh": "Ariel 说，我对其中一些声音有一些想法。",
+      "start": 2173.0,
+      "end": 2176.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So if you don’t mind, I would like to narrate them.",
+      "zh": "所以如果你不介意，我想叙述它们。",
+      "start": 2177.0,
+      "end": 2179.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And I was very happy for that because I didn’t have any particular fixed ideas about how these characters might sound.",
+      "zh": "我非常高兴，因为我对这些角色可能听起来如何没有任何特别固定的想法。",
+      "start": 2180.0,
+      "end": 2187.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I was thinking, I wonder what Ariel’s gonna come up with.",
+      "zh": "所以我在想，我想知道 Ariel 会想出什么。",
+      "start": 2187.0,
+      "end": 2191.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When I first listened to the version that you did, I laughed because I thought, wow, this is amazing.",
+      "zh": "当我第一次听你做的版本时，我笑了，因为我想，哇，这太棒了。",
+      "start": 2191.0,
+      "end": 2197.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I hadn’t necessarily imagined the character like that, but the final version was much better than anything that I could have possibly imagined.",
+      "zh": "我不一定想象过角色是那样的，但最终版本比我可能想象的任何东西都要好得多。",
+      "start": 2197.0,
+      "end": 2204.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I thought it was great.",
+      "zh": "所以我认为它很棒。",
+      "start": 2205.0,
+      "end": 2206.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Oh, thank you.",
+      "zh": "哦，谢谢你。",
+      "start": 2206.0,
+      "end": 2207.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s really Interesting when you write something and then seeing someone else interpret it in a different way And I think that went both ways, like there were certain things that I guess I would read out in a certain way and then hearing your reading I was like, oh interesting, okay, so there’s like different emphasis or…",
+      "zh": "当你写某样东西，然后看到别人以不同的方式诠释它时，真的很有趣，我认为这是双向的，就像有些事情我猜我会以某种方式读出来，然后听到你的阅读，我就像，哦有趣，好吧，所以有不同的强调或……",
+      "start": 2208.0,
+      "end": 2225.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think maybe you have like a very nice kind of like dry sense of humour as well, whereas I tend to go for much more kind of loud, but I think hopefully they complemented each other quite nicely.",
+      "zh": "我想也许你有一种非常好的干式幽默感，而我倾向于更响亮，但我想希望它们互补得很好。",
+      "start": 2225.0,
+      "end": 2239.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The main character’s voice was quite a strain, like it was quite a vocal workout.",
+      "zh": "主角的声音相当费力，就像它是一次声乐锻炼。",
+      "start": 2240.0,
+      "end": 2245.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I went for quite, I guess like an over the top, hysterical character voice.",
+      "zh": "我选择了相当，我猜像夸张、歇斯底里的角色声音。",
+      "start": 2246.0,
+      "end": 2250.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But fortunately, it was okay.",
+      "zh": "但幸运的是，它还好。",
+      "start": 2251.0,
+      "end": 2253.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve done character voices before in episodes, like, especially if it’s like an old man or someone very gruff and angry, where I really, like, strain my voice doing it.",
+      "zh": "我以前在剧集中做过角色声音，比如，尤其是如果它是一个老人或非常粗鲁愤怒的人，我真的，像，费力地做它。",
+      "start": 2253.0,
+      "end": 2265.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "It was great.",
+      "zh": "它很棒。",
+      "start": 2265.0,
+      "end": 2266.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I was always a little bit concerned with, you know, making sure that there were the right speech tags, you know, the kind of, he said, she said, they said, you said, type thing; so that the listener was able to properly understand who is speaking.",
+      "zh": "我总是有点担心，你知道，确保有正确的对话标签，你知道，他说，她说，他们说，你说那种事情；这样听众能够正确理解谁在说话。",
+      "start": 2266.0,
+      "end": 2279.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "But I think it worked very nicely with obviously the accents that you were doing, meaning that people knew very clearly who was speaking.",
+      "zh": "但我认为它运作得非常好，显然你做的口音，意味着人们非常清楚谁在说话。",
+      "start": 2280.0,
+      "end": 2287.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Yeah, it’s interesting.",
+      "zh": "是的，这很有趣。",
+      "start": 2288.0,
+      "end": 2289.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Because I’ve been telling stories in this way for quite a while, I’ve learned to just – even if they’re quite similar characters – find some way to distinguish the voices so that it’s clearer to the listener.",
+      "zh": "因为我已经以这种方式讲故事相当长一段时间了，我学会了——即使它们是相当相似的角色——找到某种方法来区分声音，这样对听众来说更清晰。",
+      "start": 2289.0,
+      "end": 2300.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I’ve actually been performing storytelling in person more recently, and it’s quite interesting how also every time you do a character, you tend to kind of adopt a certain physicality.",
+      "zh": "我实际上最近更多地亲自表演讲故事，这也很有趣，每次你扮演一个角色，你倾向于采用某种身体姿态。",
+      "start": 2301.0,
+      "end": 2313.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "At first, I had the temptation to kind of stand to one side for one character, and then move to the other side for another character, like you’re two actors playing two parts.",
+      "zh": "起初，我有冲动站在一个角色的一边，然后移动到另一边扮演另一个角色，就像你是两个演员扮演两个角色。",
+      "start": 2313.0,
+      "end": 2324.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then I realised it’s a bit silly: you’re the one storyteller, you just stand in the same place, but you change your voice and how you hold your body to represent each character.",
+      "zh": "然后我意识到这有点傻：你是一个讲故事者，你就站在同一个地方，但你改变你的声音和你如何保持身体来代表每个角色。",
+      "start": 2324.0,
+      "end": 2335.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I could very much feel how Bobby would stand versus the King versus, you know, a passport officer or whatever.",
+      "zh": "我非常能感受到鲍比会如何站立，与国王相比，与，你知道，护照官员或什么相比。",
+      "start": 2335.0,
+      "end": 2344.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But one question that I really want to ask you that I’m very curious about is, after this, are you going to do more writing?",
+      "zh": "但有一个问题我真的想问你，我非常好奇，在这之后，你会做更多写作吗？",
+      "start": 2344.0,
+      "end": 2352.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Are you thinking of doing more stories?",
+      "zh": "你考虑做更多故事吗？",
+      "start": 2353.0,
+      "end": 2354.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I really enjoyed the process.",
+      "zh": "我真的很享受这个过程。",
+      "start": 2354.0,
+      "end": 2356.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Certainly I think it could be a really fun thing to do.",
+      "zh": "当然，我认为这可能是一件非常有趣的事情。",
+      "start": 2356.0,
+      "end": 2358.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "If people like this story, then we could go for another collaboration of some sort or continue the adventures of the man from Chilly Bottom.",
+      "zh": "如果人们喜欢这个故事，那么我们可以进行另一种合作，或者继续寒冷底部人的冒险。",
+      "start": 2358.0,
+      "end": 2366.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Although, it seemed to me that there was a satisfying-ish conclusion, and that we don’t want to get into the trap of those kind of series that just roll out their main characters and just try and get them to go into even more unlikely scenarios.",
+      "zh": "尽管，在我看来，有一个令人满意的结论，我们不想陷入那种系列的陷阱，它们只是推出主角，试图让他们进入更不可能的场景。",
+      "start": 2366.0,
+      "end": 2381.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That kind of story that is either very long-term or sometimes, I guess people talk about a ‘forever story’ where it can just keep continuing with the characters in new situations, right?",
+      "zh": "那种故事要么是非常长期的，要么有时，我猜人们谈论“永远的故事”，它可以继续让角色处于新情况中，对吧？",
+      "start": 2382.0,
+      "end": 2393.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s a very different thing to write.",
+      "zh": "那是一种非常不同的写作。",
+      "start": 2394.0,
+      "end": 2397.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And honestly, I don’t know if I could even write that because I don’t have experience with that kind of story, like that kind of comic book story, I guess, where there’s a new situation every week.",
+      "zh": "老实说，我不知道我是否能写那个，因为我没有那种故事的经验，就像那种漫画书故事，我猜，每周都有新情况。",
+      "start": 2397.0,
+      "end": 2408.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I’m definitely open to more collaborations.",
+      "zh": "但我绝对对更多合作持开放态度。",
+      "start": 2408.0,
+      "end": 2410.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think that would be really, really fun.",
+      "zh": "我认为那会真的、真的很有趣。",
+      "start": 2411.0,
+      "end": 2412.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I think now that we’ve got a good idea of how the creative process could go, that opens up a lot of possibilities.",
+      "zh": "我想现在我们对创作过程如何进行有了很好的想法，这打开了很多可能性。",
+      "start": 2412.0,
+      "end": 2420.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "How did you find the whole brainstorming process?",
+      "zh": "你觉得整个头脑风暴过程怎么样？",
+      "start": 2421.0,
+      "end": 2423.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Was it challenging, or?",
+      "zh": "它有挑战性吗，还是？",
+      "start": 2424.0,
+      "end": 2426.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So, it was challenging!",
+      "zh": "所以，它有挑战性！",
+      "start": 2426.0,
+      "end": 2427.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "To be honest, one of the struggles I had when writing was wondering to what extent we should be true to what we talked about in the brainstorming.",
+      "zh": "老实说，我写作时的挣扎之一是想知道我们应该在多大程度上忠于我们在头脑风暴中谈论的内容。",
+      "start": 2427.0,
+      "end": 2436.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I know we started by talking about someone coming over from kind of France or Italy or Germany or Spain or something like that to the UK and talking about unusual cultural aspects.",
+      "zh": "我知道我们开始谈论某人从法国或意大利或德国或西班牙之类的地方来到英国，谈论不寻常的文化方面。",
+      "start": 2437.0,
+      "end": 2447.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And of course the final story is very different.",
+      "zh": "当然，最终故事非常不同。",
+      "start": 2447.0,
+      "end": 2451.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think in terms of the brainstorming, I found it super useful to do because you’re kind of working through ideas but then when it came to the writing, I sort of thought, I wonder if there’s a suitable place to fit this in, or if I’m just trying to fit in this idea or this episode just because we talked about it.",
+      "zh": "我想在头脑风暴方面，我发现它非常有用，因为你正在梳理想法，但当涉及到写作时，我有点想，我想知道是否有合适的地方把这个放进去，或者我是否只是试图把这个想法或这一集放进去只是因为我们谈论过它。",
+      "start": 2451.0,
+      "end": 2468.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mainly because I also felt that if we added them in then it might seem a little bit artificial in terms of where the story was going.",
+      "zh": "主要是因为我也觉得如果我们把它们加进去，那么在故事走向方面它可能看起来有点人为。",
+      "start": 2468.0,
+      "end": 2475.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I was also conscious that it was getting a little bit long, and I didn’t want the characters to go and visit lots of different places and do lots of different things without those things being properly developed.",
+      "zh": "我也意识到它变得有点长，我不想让角色去参观很多不同的地方，做很多不同的事情，而这些事情没有得到适当的展开。",
+      "start": 2475.0,
+      "end": 2488.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Are you familiar with the phrase ‘kill your darlings’?",
+      "zh": "你熟悉“杀死你的宝贝”这个短语吗？",
+      "start": 2488.0,
+      "end": 2491.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Uh, I think I’ve heard it.",
+      "zh": "呃，我想我听说过。",
+      "start": 2492.0,
+      "end": 2493.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Yeah.",
+      "zh": "是的。",
+      "start": 2493.0,
+      "end": 2493.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So don’t be too fixated on something that you initially show an interest in.",
+      "zh": "所以不要太执着于你最初表现出兴趣的东西。",
+      "start": 2493.0,
+      "end": 2498.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Is that broadly what it means?",
+      "zh": "这大致是它的意思吗？",
+      "start": 2498.0,
+      "end": 2499.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Yeah, so it’s one of those phrases people use about writing and the idea is you write something in your story that you think is so beautiful or so interesting and you really want it to be in the final version, but actually it’s not really adding anything to the story or it’s making it too long and too distracted.",
+      "zh": "是的，所以这是人们谈论写作时使用的短语之一，想法是你写了故事中你认为如此美丽或如此有趣的东西，你真的想让它在最终版本中，但实际上它并没有为故事增添任何东西，或者它让它太长、太分散。",
+      "start": 2500.0,
+      "end": 2518.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So you have to kill your darlings, you have to get rid of the parts that you really like that aren’t maybe adding to the overall structure.",
+      "zh": "所以你必须杀死你的宝贝，你必须摆脱你真的喜欢但可能没有为整体结构增添东西的部分。",
+      "start": 2518.0,
+      "end": 2527.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I think with my own writing, I’ve kind of learned to do that in the brainstorming process before I get into writing too much.",
+      "zh": "我想就我自己的写作而言，我已经学会在头脑风暴过程中这样做，然后再深入写作。",
+      "start": 2527.0,
+      "end": 2536.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or like you say, you’re writing the story and you think actually it’s going in this direction and that idea is pulling it in another direction and I don’t want to make it confusing.",
+      "zh": "或者正如你所说，你正在写故事，你认为实际上它正朝着这个方向发展，那个想法正把它拉向另一个方向，我不想让它令人困惑。",
+      "start": 2537.0,
+      "end": 2548.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "That’s very good advice.",
+      "zh": "那是非常好的建议。",
+      "start": 2549.0,
+      "end": 2549.2
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "With writing my more non-fictional podcast, I guess, I often have that where there’s some idea or quote or episode from someone’s life that you think, this would be a really good thing to include and I really would like to include it.",
+      "zh": "就我写更非虚构的播客而言，我猜，我经常有那种情况，有某种想法或引用或某人生活中的一集，你认为，这会是包含的非常好的东西，我真的很想包含它。",
+      "start": 2549.0,
+      "end": 2563.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I sometimes find myself trying to find a place to put it in, even if I know it’s not really the best place for it.",
+      "zh": "我有时发现自己试图找到一个地方把它放进去，即使我知道它不是最好的地方。",
+      "start": 2563.0,
+      "end": 2568.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or similarly, almost before I start writing, saying like, this has to be in there, this episode, or this quote from someone.",
+      "zh": "或者同样，几乎在我开始写作之前，说这必须在那里，这一集，或者那个人的引用。",
+      "start": 2568.0,
+      "end": 2575.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I do occasionally fall into the trap of structuring everything around that, to the detriment of the rest of the episode, I think.",
+      "zh": "我偶尔会陷入围绕它构建一切的陷阱，损害播客的其余部分，我想。",
+      "start": 2575.0,
+      "end": 2583.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So for example, when they went to the pub, and they had some fish and chips and blah, blah, blah.",
+      "zh": "所以比如，当他们去酒吧，他们吃了炸鱼薯条等等。",
+      "start": 2583.0,
+      "end": 2588.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I was kind of in two minds there because I thought, have we just forced the characters to go into a pub because it is a traditional British thing to do and we want them to have fish and chips and so on?",
+      "zh": "我有点左右为难，因为我想，我们是否只是强迫角色去酒吧，因为这是传统的英国事情，我们想让他们吃炸鱼薯条等等？",
+      "start": 2588.0,
+      "end": 2599.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Is it really adding anything to the story?",
+      "zh": "它真的为故事增添了什么吗？",
+      "start": 2599.0,
+      "end": 2601.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the end, we left it in.",
+      "zh": "最终，我们把它留下了。",
+      "start": 2601.0,
+      "end": 2603.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I think you made some really good edits, to tidy things up and make it fit in nicely.",
+      "zh": "我想你做了一些非常好的编辑，把事情整理好，让它很好地融入。",
+      "start": 2603.0,
+      "end": 2609.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I think in the first version that I had written, I think it was not nearly as smooth.",
+      "zh": "但我想在我写的第一个版本中，我认为它远没有那么流畅。",
+      "start": 2609.0,
+      "end": 2615.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s a really interesting point that sometimes you have scenes that in isolation are interesting, but you have to find a nice way to sew them together to give them a nice transition.",
+      "zh": "那真的是一个有趣的点，有时你有孤立起来有趣的场景，但你必须找到一种很好的方式把它们缝合在一起，给它们一个很好的过渡。",
+      "start": 2615.0,
+      "end": 2628.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And then also I think that scene, yeah, it just needed like maybe a few more jokes.",
+      "zh": "然后我想那个场景，是的，它只是需要也许更多笑话。",
+      "start": 2628.0,
+      "end": 2633.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In writing people talk about ‘punching something up’, which is basically just kind of giving it that boost in like humour or drama to make it clear that it has a place in the story, right?",
+      "zh": "在写作中，人们谈论“punching something up”，这基本上只是给它那种幽默或戏剧的提升，清楚地表明它有它的位置，对吧？",
+      "start": 2633.0,
+      "end": 2645.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That it deserves to stay there.",
+      "zh": "它值得留在那里。",
+      "start": 2645.0,
+      "end": 2646.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I think, you know, all the underlying structure was really good and I was just kind of adding some things on top.",
+      "zh": "但我想，你知道，所有底层结构真的很好，我只是添加了一些东西。",
+      "start": 2646.0,
+      "end": 2652.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And also it’s really interesting because there were jokes that I would have never thought of myself.",
+      "zh": "这也真的很有趣，因为有些笑话我自己永远想不到。",
+      "start": 2653.0,
+      "end": 2659.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m not a massive beer drinker, so the whole thing about people complaining about, like, British beer, it just didn’t occur to me because it’s not something that…",
+      "zh": "我不是一个大量的啤酒饮用者，所以人们抱怨英国啤酒的整件事，它根本没有出现在我脑海中，因为它不是那种……",
+      "start": 2659.0,
+      "end": 2666.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m from Somerset, which is the cider-producing region of the UK, and I do get very annoyed at how bad the cider is in London, like you can’t get good cider almost anywhere in London, and then a lot of people don’t like cider because they’ve only had bad cider, and I get very annoyed about that, but yeah!",
+      "zh": "我来自萨默塞特，那是英国的苹果酒产区，我确实对伦敦的苹果酒有多糟糕感到非常恼火，就像你几乎在伦敦任何地方都买不到好的苹果酒，然后很多人不喜欢苹果酒，因为他们只喝过糟糕的苹果酒，我对此非常恼火，但，是的！",
+      "start": 2666.0,
+      "end": 2684.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Is there anything else you want to add about the experience?",
+      "zh": "关于这次经历，你还有什么要补充的吗？",
+      "start": 2684.0,
+      "end": 2689.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Any questions or anything?",
+      "zh": "有什么问题或什么吗？",
+      "start": 2689.0,
+      "end": 2690.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "My last thought probably is to someone listening to this: if you have ever thought, I wonder if I can write a story in English, you probably can.",
+      "zh": "我最后的想法可能是对听这个的人：如果你曾经想过，我想知道我是否能用英语写故事，你可能可以。",
+      "start": 2690.0,
+      "end": 2701.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "And if you follow Ariel’s advice and just start doing it, it can also be a really fun way to engage with language in a way that you might never have done in your own native language.",
+      "zh": "如果你遵循 Ariel 的建议，开始做它，它也可以是一种非常有趣的方式，以你可能从未在母语中做过的方式参与语言。",
+      "start": 2701.0,
+      "end": 2713.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I always found writing fictional stuff, even if it’s just like mini-stories in the languages that I was learning, I thought that was really a fun thing to do.",
+      "zh": "我总是发现写虚构的东西，即使只是我正在学习的语言中的迷你故事，我认为那是一件非常有趣的事情。",
+      "start": 2713.0,
+      "end": 2723.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It’s a kind of exercise that most people probably won’t do because you think no one’s going to mark it, and what if I make a mistake, and it’s not going to sound very good and blah, blah.",
+      "zh": "这是一种大多数人可能不会做的练习，因为你认为没有人会批改它，如果我犯了错误怎么办，它听起来不会很好等等。",
+      "start": 2723.0,
+      "end": 2731.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I think it could be a really fun thing to do.",
+      "zh": "但我认为这可能是一件非常有趣的事情。",
+      "start": 2732.0,
+      "end": 2735.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Clearly you can use any words, any kind of structures you like.",
+      "zh": "显然，你可以使用任何单词，任何你喜欢的结构。",
+      "start": 2735.0,
+      "end": 2739.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You don’t have to worry about someone thinking that you have made mistakes or anything like that.",
+      "zh": "你不必担心有人认为你犯了错误之类的。",
+      "start": 2739.0,
+      "end": 2743.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So my last comment is just to encourage people listening to this to go out and start writing.",
+      "zh": "所以我最后的评论只是鼓励听众出去开始写作。",
+      "start": 2743.0,
+      "end": 2749.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Yeah, absolutely.",
+      "zh": "是的，绝对。",
+      "start": 2749.0,
+      "end": 2751.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think that’s a really good point.",
+      "zh": "我想那真的是一个很好的点。",
+      "start": 2751.0,
+      "end": 2752.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I will also say I really enjoyed the process and generally I love working with people who are writing or creating any kind of artistic work.",
+      "zh": "我也会说我真的很享受这个过程，一般来说，我喜欢与正在写作或创作任何艺术作品的人合作。",
+      "start": 2752.0,
+      "end": 2763.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So if you listened and you were like, wow, I’d love to do a similar thing with Ariel, do reach out to me.",
+      "zh": "所以如果你听了，觉得哇，我很想和 Ariel 做类似的事情，请联系我。",
+      "start": 2763.0,
+      "end": 2769.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s something I’m very interested in doing more of, whether that be us brainstorming together, me helping you write or edit your work, or what I often do with my teaching is kind of a reverse of the process where I ask the student questions, get their ideas, and then I write a story that’s a learning resource for them that still has all their ideas that they can then take away and read as homework.",
+      "zh": "那是我非常感兴趣做更多的事情，无论是我们一起头脑风暴，我帮助你写作或编辑你的作品，还是我经常用我的教学做的一种逆过程，我问学生问题，得到他们的想法，然后我为他们写一个故事，作为学习资源，仍然有他们所有的想法，他们可以带走并作为作业阅读。",
+      "start": 2769.0,
+      "end": 2796.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I create some exercises based on the story and so on.",
+      "zh": "我根据故事创建一些练习等等。",
+      "start": 2796.0,
+      "end": 2800.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So if that’s something that interests you, definitely send me a message, book a class.",
+      "zh": "所以如果那是你感兴趣的事情，肯定给我发消息，预订课程。",
+      "start": 2800.0,
+      "end": 2805.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I would love to work with you.",
+      "zh": "我很乐意与你合作。",
+      "start": 2805.0,
+      "end": 2807.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Awesome.",
+      "zh": "太棒了。",
+      "start": 2807.0,
+      "end": 2808.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Okay, I think we’ll wrap up there then.",
+      "zh": "好吧，我想我们就在这里结束吧。",
+      "start": 2808.0,
+      "end": 2811.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So, thank you to everyone who’s listened throughout the process.",
+      "zh": "所以，感谢所有在整个过程中收听的人。",
+      "start": 2811.0,
+      "end": 2815.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We would love to hear your comments.",
+      "zh": "我们很想听到你的评论。",
+      "start": 2815.0,
+      "end": 2817.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Alastair, is there anything you want to plug or mention before we finish?",
+      "zh": "阿拉斯泰尔，在我们结束之前，你有什么想宣传或提及的吗？",
+      "start": 2818.0,
+      "end": 2823.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I just want to say a final thank you to you for allowing me to be part of this process.",
+      "zh": "我只想最后感谢你允许我成为这个过程的一部分。",
+      "start": 2823.0,
+      "end": 2828.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "I have learned a lot, I’ve had a huge amount of fun, and it’s been an honour to write this story.",
+      "zh": "我学到了很多，我玩得很开心，写这个故事是一种荣誉。",
+      "start": 2828.0,
+      "end": 2834.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "So thank you, Ariel.",
+      "zh": "所以谢谢你，Ariel。",
+      "start": 2834.0,
+      "end": 2835.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "No, thank you so much, and I really appreciate you reaching out in the first place.",
+      "zh": "不，非常感谢你，我真的很感谢你首先联系我。",
+      "start": 2835.0,
+      "end": 2839.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was a fantastic idea.",
+      "zh": "那是一个绝妙的想法。",
+      "start": 2839.0,
+      "end": 2841.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So I’m very excited for people’s reactions and for future work together!",
+      "zh": "所以我对人们的反应和未来的合作感到非常兴奋！",
+      "start": 2841.0,
+      "end": 2848.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So thank you so much, and have a great day.",
+      "zh": "所以非常感谢你，祝你有美好的一天。",
+      "start": 2848.0,
+      "end": 2850.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Thanks, Ariel.",
+      "zh": "谢谢，Ariel。",
+      "start": 2850.0,
+      "end": 2851.0
+    },
+    {
+      "speaker": "Alastair Budge",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 2851.0,
+      "end": 2851.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Bye.",
+      "zh": "再见。",
+      "start": 2851.0,
+      "end": 2851.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thank you for listening to this experimental episode of Easy Stories in English!",
+      "zh": "感谢你收听这一集实验性的 Easy Stories in English！",
+      "start": 2851.0,
+      "end": 2863.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Make sure to go and listen to Alastair’s podcast, English Learning for Curious Minds, at LeonardoEnglish.com/Podcasts.",
+      "zh": "一定要去听阿拉斯泰尔的播客，English Learning for Curious Minds，在 LeonardoEnglish.com/Podcasts。",
+      "start": 2863.0,
+      "end": 2872.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you’d like to hear more episodes like this in future, leave a comment at EasyStoriesInEnglish.com/Chilly, or email me at Ariel@EasyStoriesInEnglish.com.",
+      "zh": "如果你想在未来听到更多这样的剧集，请在 EasyStoriesInEnglish.com/Chilly 留下评论，或给我发邮件 Ariel@EasyStoriesInEnglish.com。",
+      "start": 2872.0,
+      "end": 2883.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "See you soon, and don’t forget to pray to the penguin gods!",
+      "zh": "很快见，不要忘记向企鹅神祈祷！",
+      "start": 2886.0,
+      "end": 2891.0
+    }
+  ],
+  "duration": 2895,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/05/20/f2d98e7a-0a74-465f-9eba-67a1291c15c0.mp3"
+}

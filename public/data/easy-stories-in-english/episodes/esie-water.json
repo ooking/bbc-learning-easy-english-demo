@@ -1,0 +1,1499 @@
+{
+  "id": "esie-water",
+  "pid": "56a9fd4a-8493-11ee-9ad0-bfd03790c632",
+  "title": "The Water Monster",
+  "date": "2023-11-21",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS6141073808.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/water/",
+  "vocab": [
+    {
+      "term": "swirl",
+      "definition": "to move around in a fast spinning movement",
+      "zh": "旋转"
+    },
+    {
+      "term": "froth",
+      "definition": "bubbles on top of a liquid",
+      "zh": "泡沫"
+    },
+    {
+      "term": "pearl",
+      "definition": "a white jewel that comes from a clam",
+      "zh": "珍珠"
+    },
+    {
+      "term": "seaweed",
+      "definition": "a green plant that grows in the sea",
+      "zh": "海藻"
+    },
+    {
+      "term": "mild",
+      "definition": "gentle and kind; not spicy",
+      "zh": "温和的；清淡的"
+    },
+    {
+      "term": "brine",
+      "definition": "water with a lot of salt in it",
+      "zh": "盐水"
+    },
+    {
+      "term": "flesh",
+      "definition": "the parts of the body under the skin",
+      "zh": "肉；血肉"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "欢迎收听 Easy Stories in English，这个播客会让你的英语从“还行”变成“不错”，再从“不错”变成“出色”。",
+      "start": 15.0,
+      "end": 24.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 24.0,
+      "end": 27.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s story is for intermediate learners.",
+      "zh": "今天的故事是为中级学习者准备的。",
+      "start": 28.0,
+      "end": 30.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The name of the story is The Water Monster.",
+      "zh": "故事的名字叫《水怪》。",
+      "start": 31.0,
+      "end": 34.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can find a transcript of the episode at EasyStoriesInEnglish.com/Water.",
+      "zh": "你可以在 EasyStoriesInEnglish.com/Water 找到本集的文字稿。",
+      "start": 34.0,
+      "end": 41.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s EasyStoriesInEnglish.com/Water.",
+      "zh": "网址是 EasyStoriesInEnglish.com/Water。",
+      "start": 42.0,
+      "end": 49.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There, you can also download the episode as a PDF.",
+      "zh": "在那里，你还可以把本集下载为 PDF。",
+      "start": 49.0,
+      "end": 53.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m just going to start by reading out some reviews from listeners.",
+      "zh": "我先读几条听众的评论。",
+      "start": 54.0,
+      "end": 58.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "adelan12 from the Czech Republic says: Hello, I am from Czech republic.",
+      "zh": "来自捷克共和国的 adelan12 说：你好，我来自捷克共和国。",
+      "start": 59.0,
+      "end": 64.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And I just want to say..",
+      "zh": "我只想说……",
+      "start": 65.0,
+      "end": 66.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "thank you so much for you help!!!",
+      "zh": "非常感谢你的帮助！！！",
+      "start": 66.0,
+      "end": 68.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am really in love with your podcasts!!",
+      "zh": "我真的爱上你的播客了！！",
+      "start": 68.0,
+      "end": 71.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "😀",
+      "zh": "😀",
+      "start": 71.0,
+      "end": 71.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thank you so much, adelan12!",
+      "zh": "非常感谢你，adelan12！",
+      "start": 71.0,
+      "end": 72.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s story is actually based on a Czech poem – but more about that later!",
+      "zh": "今天的故事实际上是基于一首捷克诗歌——但稍后再详细说！",
+      "start": 73.0,
+      "end": 79.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "隔壁班老師 from Taiwan says: Fun and easy to understand 😆💗 Thanks for making these podcasts!",
+      "zh": "来自台湾的隔壁班老師说：有趣又容易理解 😆💗 谢谢你制作这些播客！",
+      "start": 81.0,
+      "end": 88.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thank YOU, 隔壁班老師!",
+      "zh": "谢谢你，隔壁班老師！",
+      "start": 88.0,
+      "end": 89.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I think your name is maybe supposed to be a joke in Mandarin?",
+      "zh": "我觉得你的名字在普通话里可能是一个玩笑？",
+      "start": 91.0,
+      "end": 95.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Google translates it as ‘the teacher in the next class’.",
+      "zh": "谷歌把它翻译成“隔壁班的老师”。",
+      "start": 96.0,
+      "end": 100.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Are you a teacher, too?",
+      "zh": "你也是老师吗？",
+      "start": 101.0,
+      "end": 102.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "lltomll – which I guess is pronounced ‘Tom’?",
+      "zh": "lltomll——我猜读作“Tom”？",
+      "start": 103.0,
+      "end": 108.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "– from Saudi Arabia says: I really like your voice it is clear and smooth and the music by the end I really love it don’t change it please thank you for everything 🤍🤍",
+      "zh": "——来自沙特阿拉伯的他说：我真的很喜欢你的声音，它清晰流畅，结尾的音乐我真的很喜欢，请不要改变它，谢谢你所做的一切 🤍🤍",
+      "start": 108.0,
+      "end": 120.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Aww, thank you so much, lltomll!",
+      "zh": "啊，非常感谢你，lltomll！",
+      "start": 121.0,
+      "end": 122.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I hope you’re still enjoying the show.",
+      "zh": "我希望你仍然喜欢这个节目。",
+      "start": 123.0,
+      "end": 125.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Here’s a hint for everyone else: if you’d like me to read your words out on the podcast, you can also leave a review on Apple Podcasts, but preferably leave a name that’s easy to pronounce!",
+      "zh": "给其他所有人一个提示：如果你想让我在播客中读出你的话，你也可以在 Apple Podcasts 上留评论，但最好留一个容易发音的名字！",
+      "start": 126.0,
+      "end": 138.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so onto today’s episode.",
+      "zh": "好，那么进入今天的这一集。",
+      "start": 139.0,
+      "end": 141.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As I mentioned before, this story is my version of a Czech poem called Vodník.",
+      "zh": "正如我之前提到的，这个故事是我改编的一首名为 Vodník 的捷克诗歌。",
+      "start": 141.0,
+      "end": 146.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was written by Karel Jaromír Erben, a folklorist from the 19th century.",
+      "zh": "它由 19 世纪的民俗学家卡雷尔·亚罗米尔·埃尔本创作。",
+      "start": 148.0,
+      "end": 154.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A folklorist is someone who studies and preserves folklore – folk stories and fairy tales.",
+      "zh": "民俗学家是研究和保存民间传说的人——民间故事和童话。",
+      "start": 154.0,
+      "end": 161.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The famous Czech composer, Antonín Dvořák, also wrote a musical version of the poem, which is how I found out about the story.",
+      "zh": "著名的捷克作曲家安东宁·德沃夏克也创作了这首诗的音乐版，我就是这样了解到这个故事的。",
+      "start": 162.0,
+      "end": 171.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So yes, today’s story is a poem!",
+      "zh": "所以是的，今天的故事是一首诗！",
+      "start": 172.0,
+      "end": 174.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve done that once before, when I adapted Sir Gawain and the Green Knight for the Christmas episodes last year.",
+      "zh": "我以前做过一次，那时我为去年的圣诞集改编了《高文爵士与绿衣骑士》。",
+      "start": 175.0,
+      "end": 182.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can listen to that at EasyStoriesInEnglish.com/Gawain1.",
+      "zh": "你可以在 EasyStoriesInEnglish.com/Gawain1 收听。",
+      "start": 182.0,
+      "end": 184.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Poetry is obviously quite a difficult form of language to understand, but I really enjoy reading and writing poetry, and I don’t think being a learner should mean that you don’t get to experience poetry in English.",
+      "zh": "诗歌显然是一种相当难以理解的语言形式，但我真的很喜欢阅读和写作诗歌，我不认为作为学习者就意味着你不能体验英语诗歌。",
+      "start": 189.0,
+      "end": 202.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So to make it easier to understand, I’m going to give a summary of the story first, so that you know more or less what happens before you listen to the poem.",
+      "zh": "所以为了更容易理解，我先给出故事的概要，这样你在听诗之前就或多或少知道发生了什么。",
+      "start": 202.0,
+      "end": 212.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "My version is quite a bit shorter than the original, and I changed some details, just so you know.",
+      "zh": "我的版本比原版短很多，我改变了一些细节，只是让你知道。",
+      "start": 212.0,
+      "end": 219.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So: a water monster, or goblin, is sitting by a lake at night, making clothes while singing to himself.",
+      "zh": "故事是这样的：一个水怪，或者说妖怪，夜里坐在湖边，一边做衣服一边自言自语地唱歌。",
+      "start": 220.0,
+      "end": 227.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He’s making clothes for his own wedding, because he plans to marry a human woman.",
+      "zh": "他在为自己的婚礼做衣服，因为他计划娶一个人类女子。",
+      "start": 228.0,
+      "end": 233.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That night, a mother dreams about her daughter.",
+      "zh": "那天晚上，一位母亲梦见了她的女儿。",
+      "start": 234.0,
+      "end": 236.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She dreams that her daughter will wear beautiful wedding clothes, but that actually the dress and jewellery will be made out of water and tears.",
+      "zh": "她梦见女儿会穿着美丽的婚服，但实际上裙子和珠宝将由水和眼泪制成。",
+      "start": 237.0,
+      "end": 247.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The next morning, the woman’s daughter decides that she wants to go to the lake to do laundry, and her mother tells her not to and explains the dream.",
+      "zh": "第二天早上，女人的女儿决定她想去湖边洗衣服，她的母亲告诉她不要去，并解释了那个梦。",
+      "start": 247.0,
+      "end": 256.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The girl goes anyway, and the water monster captures her and pulls her down to his underwater world.",
+      "zh": "女孩还是去了，水怪抓住了她，把她拉到他的水下世界。",
+      "start": 256.0,
+      "end": 263.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He feeds her weeds which make her sleep, marries her, and has a child with her.",
+      "zh": "他喂她让她睡觉的杂草，娶了她，并和她生了一个孩子。",
+      "start": 263.0,
+      "end": 268.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mother loves her baby, but she is very sad in the monster’s house and wants to leave.",
+      "zh": "母亲爱她的宝宝，但她在怪物的房子里非常悲伤，想离开。",
+      "start": 269.0,
+      "end": 274.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She begs him to let her go, and he agrees that she can visit her mother for one day, but there are three rules: one, she cannot hug anyone; two, she has to leave her baby behind; and three, she has to come back when the church bells ring in the evening.",
+      "zh": "她恳求他让她走，他同意她可以去看望母亲一天，但有三条规则：一，她不能拥抱任何人；二，她必须把宝宝留下；三，她必须在晚上教堂钟声响起时回来。",
+      "start": 275.0,
+      "end": 294.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Naturally, the girl breaks all three of these rules, and the monster comes and bangs on the door to tell her to come back.",
+      "zh": "自然，女孩打破了这三条规则，怪物过来敲门，告诉她回来。",
+      "start": 294.0,
+      "end": 302.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Her mother tells her to stay, and the monster threatens her and says that if she does not come back, he will kill their child.",
+      "zh": "她的母亲告诉她留下来，怪物威胁她，说如果她不回来，他会杀死他们的孩子。",
+      "start": 302.0,
+      "end": 309.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The girl stays with her mother, and they hear an awful noise and loud thunder.",
+      "zh": "女孩和母亲待在一起，她们听到可怕的噪音和响亮的雷声。",
+      "start": 310.0,
+      "end": 315.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the morning, they find the remains of the child’s body, and they never see the water monster again.",
+      "zh": "早上，她们发现了孩子尸体的残骸，她们再也没有见过水怪。",
+      "start": 315.0,
+      "end": 322.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, I’ll just explain some words that are in today’s story.",
+      "zh": "好，我先解释今天故事里的几个词。",
+      "start": 323.0,
+      "end": 326.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Swirl means to move around in a fast spinning movement.",
+      "zh": "swirl 的意思是快速旋转移动。",
+      "start": 328.0,
+      "end": 334.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When your sink is full of water and you let the water out, it swirls away.",
+      "zh": "当你的水槽装满水，你把水放掉时，它会旋转着流走。",
+      "start": 334.0,
+      "end": 339.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you’re making soup and you stir it, you turn it, really fast, it swirls around the pot.",
+      "zh": "当你做汤并搅拌它，快速转动它时，它会在锅里旋转。",
+      "start": 339.0,
+      "end": 347.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Latte art has been quite popular in the past few years, which involves adding frothy milk to coffee and then swirling it to make interesting patterns on top.",
+      "zh": "拉花在过去几年里相当流行，它涉及将泡沫牛奶加入咖啡，然后旋转它，在上面制作有趣的图案。",
+      "start": 348.0,
+      "end": 358.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Froth is bubbles that sit on top of a liquid.",
+      "zh": "froth 是漂浮在液体顶部的泡沫。",
+      "start": 360.0,
+      "end": 365.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you pour water into a cup very quickly, there will be some froth on top.",
+      "zh": "如果你非常快地把水倒进杯子里，上面会有一些泡沫。",
+      "start": 365.0,
+      "end": 370.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beer makes a large froth when you pour it, but there are ways to pour it to reduce the froth so that less of the beer is wasted.",
+      "zh": "啤酒倒出时会产生大量泡沫，但有方法可以减少泡沫，这样啤酒浪费得更少。",
+      "start": 370.0,
+      "end": 378.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Pearls are white jewels that are very expensive.",
+      "zh": "珍珠是白色珠宝，非常昂贵。",
+      "start": 378.0,
+      "end": 384.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A necklace of pearls is often referred to as a string of pearls, as pearls are worn on a string around the neck.",
+      "zh": "珍珠项链常被称为一串珍珠，因为珍珠穿在绳子上戴在脖子上。",
+      "start": 385.0,
+      "end": 393.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Pearls come from a sea creature called a clam.",
+      "zh": "珍珠来自一种叫做蛤蜊的海洋生物。",
+      "start": 393.0,
+      "end": 396.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Seaweed is a green plant that grows in the sea.",
+      "zh": "海藻是一种生长在海里的绿色植物。",
+      "start": 397.0,
+      "end": 403.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Seaweed looks like long, thick grass, but it is much harder than grass.",
+      "zh": "海藻看起来像长而厚的草，但它比草硬得多。",
+      "start": 404.0,
+      "end": 409.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In many Asian countries, seaweed is used in cooking.",
+      "zh": "在许多亚洲国家，海藻被用于烹饪。",
+      "start": 409.0,
+      "end": 413.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, many sushi rolls are wrapped in a kind of dried seaweed called nori.",
+      "zh": "比如，许多寿司卷都包裹在一种叫做海苔的干海藻里。",
+      "start": 413.0,
+      "end": 419.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Someone who is mild is gentle and kind.",
+      "zh": "mild 的人温和善良。",
+      "start": 420.0,
+      "end": 425.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, a mild baby does not cry a lot and is very sweet.",
+      "zh": "比如，一个温和的宝宝不怎么哭，非常可爱。",
+      "start": 426.0,
+      "end": 430.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We can also talk about food being mild.",
+      "zh": "我们也可以说食物是 mild 的。",
+      "start": 431.0,
+      "end": 434.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Mild food is not spicy.",
+      "zh": "清淡的食物不辣。",
+      "start": 434.0,
+      "end": 436.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Brine is a kind of water that has a lot of salt in it, usually from the sea.",
+      "zh": "brine 是一种含有大量盐的水，通常来自大海。",
+      "start": 437.0,
+      "end": 444.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Brine is used to pickle foods, to ferment foods, for example cucumbers and beetroot.",
+      "zh": "盐水用于腌制食物，发酵食物，比如黄瓜和甜菜根。",
+      "start": 445.0,
+      "end": 451.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You fill a jar with the food you want to pickle, add brine, seal the jar and leave it for several weeks.",
+      "zh": "你把想腌制的食物装满罐子，加入盐水，密封罐子，放置几周。",
+      "start": 452.0,
+      "end": 458.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you bend someone’s will, you make them do what you want them to do.",
+      "zh": "当你 bend someone's will 时，你让他们做你想让他们做的事。",
+      "start": 459.0,
+      "end": 464.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Bending someone’s will usually means you are doing something quite horrible.",
+      "zh": "扭曲某人的意志通常意味着你在做相当可怕的事情。",
+      "start": 464.0,
+      "end": 468.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You are literally forcing the person to do what you want.",
+      "zh": "你实际上是在强迫这个人做你想做的事。",
+      "start": 469.0,
+      "end": 472.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We can also talk about bending our own will.",
+      "zh": "我们也可以谈论扭曲我们自己的意志。",
+      "start": 473.0,
+      "end": 475.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you really do not want to do something that someone else is trying to get you to do, then you can say that you won’t bend your will.",
+      "zh": "如果你真的不想做别人试图让你做的事，那么你可以说你不会屈服。",
+      "start": 475.0,
+      "end": 484.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Tea is, of course, a hot drink, but in certain parts of the UK ‘tea’ can also mean ‘dinner’ or ‘supper’.",
+      "zh": "茶当然是一种热饮，但在英国某些地区，“tea”也可以指“晚餐”或“晚饭”。",
+      "start": 485.0,
+      "end": 495.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So when someone says ‘I’m just about to cook tea’ or ‘I haven’t had my tea yet,’ they’re probably talking about cooking dinner.",
+      "zh": "所以当有人说“我正要做 tea”或“我还没吃 tea”时，他们可能是在谈论做晚饭。",
+      "start": 496.0,
+      "end": 504.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you make to do something, you are about to do something but someone interrupts you or stops you from doing it.",
+      "zh": "当你 make to do something 时，你正要做某事，但有人打断你或阻止你做。",
+      "start": 504.0,
+      "end": 512.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, maybe you are making to leave in the morning when your husband calls you back inside and tells you he’s sick.",
+      "zh": "比如，也许你早上正要离开时，你的丈夫把你叫回屋里，告诉你他生病了。",
+      "start": 513.0,
+      "end": 520.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or maybe you’re at a boring party and you make to leave, but then someone pulls you into a long, boring conversation.",
+      "zh": "或者也许你在一个无聊的派对上，你正要离开，但有人把你拉进一场漫长无聊的谈话。",
+      "start": 521.0,
+      "end": 528.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Flesh is the parts of our body under our skin.",
+      "zh": "flesh 是我们皮肤下的身体部分。",
+      "start": 529.0,
+      "end": 533.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Usually, flesh includes muscle and fat.",
+      "zh": "通常，肉包括肌肉和脂肪。",
+      "start": 533.0,
+      "end": 536.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, pork is pig flesh, and beef is cow flesh.",
+      "zh": "比如，猪肉是猪的肉，牛肉是牛的肉。",
+      "start": 537.0,
+      "end": 541.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The phrase ‘flesh and blood’ is used to emphasise our physical form, basically our body, instead of the spirit or our soul.",
+      "zh": "短语“血肉”用于强调我们的物理形态，基本上是我们的身体，而不是精神或灵魂。",
+      "start": 542.0,
+      "end": 551.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When we talk about our ‘own flesh and blood’, it refers to our immediate family.",
+      "zh": "当我们谈论我们的“亲骨肉”时，它指的是我们的直系亲属。",
+      "start": 552.0,
+      "end": 557.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, someone might say that they would never hurt their own flesh and blood.",
+      "zh": "比如，有人可能会说他们永远不会伤害自己的亲骨肉。",
+      "start": 558.0,
+      "end": 563.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "好，那就听下去，好好享受吧！",
+      "start": 564.0,
+      "end": 566.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Beneath a tree beside a lake",
+      "zh": "在湖边的一棵树下",
+      "start": 573.0,
+      "end": 575.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "a monster sat, his clothes to make",
+      "zh": "一个怪物坐着，做他的衣服",
+      "start": 576.0,
+      "end": 578.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A shirt of green and boots of red",
+      "zh": "一件绿衬衫和一双红靴子",
+      "start": 578.0,
+      "end": 581.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "a cheerful cap upon his head",
+      "zh": "头上戴着一顶欢快的帽子",
+      "start": 581.0,
+      "end": 584.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Shine, moonlight, shine!",
+      "zh": "“照耀吧，月光，照耀吧！",
+      "start": 585.0,
+      "end": 587.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Tomorrow, she’ll be mine",
+      "zh": "明天，她将属于我",
+      "start": 587.0,
+      "end": 590.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A gorgeous human wife",
+      "zh": "一个美丽的人类妻子",
+      "start": 590.0,
+      "end": 593.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "who’ll love me all my life.’",
+      "zh": "她将爱我一生。”",
+      "start": 593.0,
+      "end": 595.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And in the night, a mother dreamed",
+      "zh": "夜里，一位母亲做梦了",
+      "start": 596.0,
+      "end": 599.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She saw her daughter walk in streams",
+      "zh": "她看到女儿在溪流中行走",
+      "start": 599.0,
+      "end": 602.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A swirl of froth made up her dress",
+      "zh": "一团泡沫旋涡构成了她的裙子",
+      "start": 603.0,
+      "end": 605.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A string of pearls lay on her chest",
+      "zh": "一串珍珠躺在她的胸前",
+      "start": 606.0,
+      "end": 608.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But in the froth, there sat a sadness",
+      "zh": "但在泡沫中，坐着一份悲伤",
+      "start": 610.0,
+      "end": 611.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In her eyes, there shone a madness",
+      "zh": "她的眼睛里，闪耀着疯狂",
+      "start": 613.0,
+      "end": 615.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The pearls were only made of tears",
+      "zh": "珍珠只是由眼泪制成的",
+      "start": 616.0,
+      "end": 619.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "the beauty drowned in lakes of fear",
+      "zh": "美丽淹没在恐惧的湖泊中",
+      "start": 620.0,
+      "end": 623.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The morning came, the daughter rose",
+      "zh": "早晨来临，女儿起床了",
+      "start": 623.0,
+      "end": 626.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She filled a basket full of clothes",
+      "zh": "她装满了一篮子衣服",
+      "start": 627.0,
+      "end": 629.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I’m off to wash these in the lake.’",
+      "zh": "“我要去湖里洗这些衣服。”",
+      "start": 630.0,
+      "end": 632.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Don’t go!’",
+      "zh": "“别去！”",
+      "start": 632.0,
+      "end": 633.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said Mum.",
+      "zh": "妈妈说。",
+      "start": 633.0,
+      "end": 634.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘My heart will break!’",
+      "zh": "“我的心会碎的！”",
+      "start": 635.0,
+      "end": 636.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She told the girl about the dream",
+      "zh": "她告诉女孩那个梦",
+      "start": 637.0,
+      "end": 639.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "about the dangers in the stream",
+      "zh": "关于溪流中的危险",
+      "start": 639.0,
+      "end": 641.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But Daughter heard the frothy call",
+      "zh": "但女儿听到了泡沫的呼唤",
+      "start": 642.0,
+      "end": 644.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She promised that she wouldn’t fall",
+      "zh": "她保证她不会掉下去",
+      "start": 645.0,
+      "end": 647.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She found the lake and got to work",
+      "zh": "她找到了湖，开始工作",
+      "start": 648.0,
+      "end": 651.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "began to wash her favourite shirt",
+      "zh": "开始洗她最喜欢的衬衫",
+      "start": 651.0,
+      "end": 654.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But then the water swirled and frothed",
+      "zh": "但随后水旋转起泡",
+      "start": 655.0,
+      "end": 657.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The water monster grabbed her cloth",
+      "zh": "水怪抓住了她的布",
+      "start": 658.0,
+      "end": 661.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He pulled her into watery deeps",
+      "zh": "他把她拉进水深处",
+      "start": 662.0,
+      "end": 664.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He gave her herbs so she would sleep",
+      "zh": "他给她草药让她睡觉",
+      "start": 665.0,
+      "end": 667.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He married her with crabs and fish",
+      "zh": "他娶了她，螃蟹和鱼",
+      "start": 668.0,
+      "end": 671.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "for guests; had seaweed as a dish",
+      "zh": "作为客人；海藻作为菜肴",
+      "start": 671.0,
+      "end": 674.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The girl woke up; she had a child",
+      "zh": "女孩醒来；她有了一个孩子",
+      "start": 674.0,
+      "end": 679.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "His hair was green, but he was mild",
+      "zh": "他的头发是绿色的，但他很温和",
+      "start": 679.0,
+      "end": 683.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "His eyes were red, but he was bright",
+      "zh": "他的眼睛是红色的，但他很聪明",
+      "start": 684.0,
+      "end": 687.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "and still, the girl cried every night",
+      "zh": "然而，女孩每晚都哭",
+      "start": 688.0,
+      "end": 691.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She cried for Mother, Father, Brother",
+      "zh": "她为母亲、父亲、兄弟哭泣",
+      "start": 692.0,
+      "end": 695.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She wished that they could see each other",
+      "zh": "她希望他们能见到彼此",
+      "start": 696.0,
+      "end": 698.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She wished she lay inside a grave",
+      "zh": "她希望自己躺在坟墓里",
+      "start": 699.0,
+      "end": 703.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Better dead than a monster’s slave",
+      "zh": "死了也比做怪物的奴隶好",
+      "start": 703.0,
+      "end": 706.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She held her child and made a wish",
+      "zh": "她抱着孩子，许下愿望",
+      "start": 708.0,
+      "end": 711.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "that one day he might leave the fish",
+      "zh": "希望有一天他能离开鱼",
+      "start": 711.0,
+      "end": 714.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "and crabs and seaweed, darkened depths",
+      "zh": "和螃蟹、海藻、黑暗的深处",
+      "start": 715.0,
+      "end": 717.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy was all the bride had left",
+      "zh": "这个男孩是新娘剩下的全部",
+      "start": 719.0,
+      "end": 722.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The water monster made her cook",
+      "zh": "水怪让她做饭",
+      "start": 723.0,
+      "end": 725.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "and clean and dance until she shook",
+      "zh": "打扫、跳舞，直到她颤抖",
+      "start": 725.0,
+      "end": 729.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He captured human souls in cups",
+      "zh": "他把人类的灵魂捕获在杯子里",
+      "start": 729.0,
+      "end": 732.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He added brine and drank them up",
+      "zh": "他加入盐水，把它们喝掉",
+      "start": 733.0,
+      "end": 736.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She asked if she could leave; she prayed",
+      "zh": "她问她是否可以离开；她祈祷",
+      "start": 737.0,
+      "end": 740.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "to see her mother just one day",
+      "zh": "只看母亲一天",
+      "start": 740.0,
+      "end": 743.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She begged a hundred times and still",
+      "zh": "她恳求了一百次，然而",
+      "start": 743.0,
+      "end": 746.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "the monster would not bend his will",
+      "zh": "怪物不肯屈服",
+      "start": 746.0,
+      "end": 750.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She said, ‘Destroy me, make me stone!",
+      "zh": "她说：“毁了我，把我变成石头！",
+      "start": 750.0,
+      "end": 754.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Drink my soul and eat my bones!",
+      "zh": "喝我的灵魂，吃我的骨头！",
+      "start": 754.0,
+      "end": 757.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Turn me into crabs and fish!",
+      "zh": "把我变成螃蟹和鱼！",
+      "start": 757.0,
+      "end": 759.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Make me heartless; that’s my wish!’",
+      "zh": "让我无心；那是我的愿望！”",
+      "start": 760.0,
+      "end": 763.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The monster could not bear to see",
+      "zh": "怪物不忍心看到",
+      "start": 764.0,
+      "end": 767.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "his pretty wife disturbed by grief",
+      "zh": "他漂亮的妻子被悲伤困扰",
+      "start": 767.0,
+      "end": 770.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He said, ‘Alright, you have one day",
+      "zh": "他说：“好吧，你有一天时间",
+      "start": 771.0,
+      "end": 775.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "but these three rules you must obey:",
+      "zh": "但你必须遵守这三条规则：",
+      "start": 776.0,
+      "end": 779.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You must not hug another, not even your dear mother",
+      "zh": "你不能拥抱别人，甚至不能拥抱你亲爱的母亲",
+      "start": 780.0,
+      "end": 784.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Your son will stay behind to keep me on your mind",
+      "zh": "你的儿子将留下来，让你想着我",
+      "start": 784.0,
+      "end": 788.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And when your time is past, you must come running fast",
+      "zh": "当你的时间过去，你必须快跑回来",
+      "start": 788.0,
+      "end": 792.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "before the midnight bell has rung its last.",
+      "zh": "在午夜钟声敲响最后一声之前。",
+      "start": 792.0,
+      "end": 796.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Understood?’",
+      "zh": "明白吗？”",
+      "start": 797.0,
+      "end": 798.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The girl said yes and kissed her boy",
+      "zh": "女孩说是，亲吻了她的男孩",
+      "start": 799.0,
+      "end": 802.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She walked upon the land with joy",
+      "zh": "她快乐地走在陆地上",
+      "start": 803.0,
+      "end": 806.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She saw her mother and they hugged",
+      "zh": "她看到母亲，她们拥抱了",
+      "start": 806.0,
+      "end": 809.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For without touching, what is love?",
+      "zh": "因为没有触摸，爱是什么？",
+      "start": 810.0,
+      "end": 813.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "All day they sat and cried and sang",
+      "zh": "她们整天坐着哭泣歌唱",
+      "start": 814.0,
+      "end": 817.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "until those awful church bells rang",
+      "zh": "直到那些可怕的教堂钟声响起",
+      "start": 818.0,
+      "end": 821.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mother said, ‘Ignore the ring!",
+      "zh": "母亲说：“别管钟声！",
+      "start": 822.0,
+      "end": 825.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "On land that beast can’t do a thing.’",
+      "zh": "在陆地上，那头野兽什么都做不了。”",
+      "start": 825.0,
+      "end": 828.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But when the ringing rang no more",
+      "zh": "但当钟声不再响起",
+      "start": 828.0,
+      "end": 830.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "the monster came and hit the door",
+      "zh": "怪物来了，敲打着门",
+      "start": 830.0,
+      "end": 833.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Wife!’",
+      "zh": "“妻子！”",
+      "start": 834.0,
+      "end": 834.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he cried.",
+      "zh": "他喊道。",
+      "start": 835.0,
+      "end": 835.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Come back to me!",
+      "zh": "“回到我身边！",
+      "start": 835.0,
+      "end": 837.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You know it’s time to make my tea!’",
+      "zh": "你知道是时候给我做茶了！”",
+      "start": 837.0,
+      "end": 840.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The daughter sighed and made to stand",
+      "zh": "女儿叹了口气，正要站起来",
+      "start": 841.0,
+      "end": 843.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "but mother dearest grabbed her hand",
+      "zh": "但亲爱的母亲抓住了她的手",
+      "start": 844.0,
+      "end": 846.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mother cried, ‘Ignore the beast!",
+      "zh": "母亲喊道：“别管那头野兽！",
+      "start": 846.0,
+      "end": 849.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Stay with me one more day at least!’",
+      "zh": "至少再陪我一天！”",
+      "start": 849.0,
+      "end": 851.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And still the ringing rang no more",
+      "zh": "钟声依然不再响起",
+      "start": 852.0,
+      "end": 854.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "and still the monster hit the door",
+      "zh": "怪物依然敲打着门",
+      "start": 855.0,
+      "end": 857.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Wife!’",
+      "zh": "“妻子！”",
+      "start": 857.0,
+      "end": 858.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he cried.",
+      "zh": "他喊道。",
+      "start": 859.0,
+      "end": 859.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘The day is dead!",
+      "zh": "“白天已经死了！",
+      "start": 860.0,
+      "end": 861.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now boil my brine and make my bread!’",
+      "zh": "现在煮我的盐水，做我的面包！”",
+      "start": 861.0,
+      "end": 864.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The daughter sobbed and made to leave",
+      "zh": "女儿抽泣着，正要离开",
+      "start": 865.0,
+      "end": 868.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "but mother dearest grabbed her sleeve",
+      "zh": "但亲爱的母亲抓住了她的袖子",
+      "start": 868.0,
+      "end": 871.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mother cried, ‘Ignore the beast!",
+      "zh": "母亲喊道：“别管那头野兽！",
+      "start": 872.0,
+      "end": 874.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Stay with me one more hour at least!’",
+      "zh": "至少再陪我一小时！”",
+      "start": 875.0,
+      "end": 877.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And still the ringing rang no more",
+      "zh": "钟声依然不再响起",
+      "start": 878.0,
+      "end": 881.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "and still the monster hit the door",
+      "zh": "怪物依然敲打着门",
+      "start": 881.0,
+      "end": 883.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What happened to my wife so mild?",
+      "zh": "“我温和的妻子发生了什么？",
+      "start": 883.0,
+      "end": 886.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you don’t come I’ll kill our child!’",
+      "zh": "如果你不来，我就杀了我们的孩子！”",
+      "start": 887.0,
+      "end": 891.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The daughter screamed and shook and begged",
+      "zh": "女儿尖叫、颤抖、恳求",
+      "start": 893.0,
+      "end": 895.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "as mother dearest held her head",
+      "zh": "亲爱的母亲抱着她的头",
+      "start": 895.0,
+      "end": 898.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘The monster lies, his words are mud!",
+      "zh": "“怪物在撒谎，他的话是泥巴！",
+      "start": 898.0,
+      "end": 901.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He would not kill his flesh and blood!’",
+      "zh": "他不会杀死自己的亲骨肉！”",
+      "start": 902.0,
+      "end": 904.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then lightning struck and water fell",
+      "zh": "然后闪电击中，水落下",
+      "start": 905.0,
+      "end": 908.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The daughter screamed like bloody hell",
+      "zh": "女儿像血腥地狱一样尖叫",
+      "start": 911.0,
+      "end": 913.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "as tears of pain cut through the rain",
+      "zh": "痛苦的眼泪穿透雨水",
+      "start": 914.0,
+      "end": 917.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "and everything went quiet again",
+      "zh": "一切又安静下来",
+      "start": 919.0,
+      "end": 922.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And in the morning by the door",
+      "zh": "早上，在门边",
+      "start": 924.0,
+      "end": 927.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "a swirl of blood lay on the floor",
+      "zh": "一团血旋涡躺在地板上",
+      "start": 928.0,
+      "end": 931.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For a body, he had salt",
+      "zh": "作为身体，他有盐",
+      "start": 934.0,
+      "end": 936.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For hair, he had seaweed",
+      "zh": "作为头发，他有海藻",
+      "start": 937.0,
+      "end": 940.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For eyes, he had rubies",
+      "zh": "作为眼睛，他有红宝石",
+      "start": 941.0,
+      "end": 944.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For a heart, he had nothing",
+      "zh": "作为心脏，他什么都没有",
+      "start": 944.0,
+      "end": 947.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The lady’s tears: a string of pearls",
+      "zh": "女士的眼泪：一串珍珠",
+      "start": 949.0,
+      "end": 953.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mother’s sadness: froths and swirls",
+      "zh": "母亲的悲伤：泡沫和旋涡",
+      "start": 954.0,
+      "end": 958.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you enjoyed the story and want to say thank you, you can buy me a coffee.",
+      "zh": "如果你喜欢这个故事，想说谢谢，你可以请我喝杯咖啡。",
+      "start": 972.0,
+      "end": 976.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just go to EasyStoriesInEnglish.com and click the orange button that says Buy me a coffee!",
+      "zh": "只需去 EasyStoriesInEnglish.com，点击那个写着“Buy me a coffee”的橙色按钮！",
+      "start": 976.0,
+      "end": 983.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or you can write me a nice review on Apple Podcasts, or follow me on Instagram @arielgoodbody.",
+      "zh": "或者你可以在 Apple Podcasts 上给我写一篇好评，或者在 Instagram 上关注我 @arielgoodbody。",
+      "start": 983.0,
+      "end": 988.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thank you for listening, and see you in two weeks!",
+      "zh": "感谢收听，两周后见！",
+      "start": 990.0,
+      "end": 993.0
+    }
+  ],
+  "duration": 1010,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/04/29/f5946112-0864-40f6-a811-f6bf41a54918.mp3"
+}

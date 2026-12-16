@@ -1,0 +1,2654 @@
+{
+  "id": "esie-tusk",
+  "pid": "804cc570-9504-11ee-9d23-6f1b65cb6916",
+  "title": "How the Narwhal Got Its Tusk",
+  "date": "2023-12-19",
+  "status": "ready",
+  "audioUrl": "https://traffic.megaphone.fm/GLSS5132558784.mp3",
+  "pageUrl": "https://easystoriesinenglish.com/tusk/",
+  "vocab": [
+    {
+      "term": "narwhal",
+      "definition": "a whale with a long spiral tusk",
+      "zh": "独角鲸"
+    },
+    {
+      "term": "tusk",
+      "definition": "a long pointed tooth that sticks out of an animal's mouth",
+      "zh": "长牙"
+    },
+    {
+      "term": "grumble",
+      "definition": "to complain in a low voice",
+      "zh": "抱怨"
+    },
+    {
+      "term": "yank",
+      "definition": "to pull something hard and suddenly",
+      "zh": "猛拉"
+    },
+    {
+      "term": "migrate",
+      "definition": "to move to another place, usually with the seasons",
+      "zh": "迁徙"
+    },
+    {
+      "term": "rot",
+      "definition": "to decay and go bad",
+      "zh": "腐烂"
+    },
+    {
+      "term": "iceberg",
+      "definition": "a huge piece of ice floating in the sea",
+      "zh": "冰山"
+    }
+  ],
+  "sentences": [
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Welcome to Easy Stories in English, the podcast that will take your English from OK to Good, and from Good to Great.",
+      "zh": "欢迎收听 Easy Stories in English，这个播客会让你的英语从“还行”变成“不错”，再从“不错”变成“很棒”。",
+      "start": 39.0,
+      "end": 47.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am Ariel Goodbody, your host for this show.",
+      "zh": "我是 Ariel Goodbody，本节目的主持人。",
+      "start": 48.0,
+      "end": 51.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Today’s story is for intermediate learners.",
+      "zh": "今天的故事是为中级学习者准备的。",
+      "start": 52.0,
+      "end": 55.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The name of the story is How the Narwhal Got Its Tusk.",
+      "zh": "故事的名字叫《独角鲸如何得到它的獠牙》。",
+      "start": 55.0,
+      "end": 60.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You can find a transcript of the episode at EasyStoriesInEnglish.com/Tusk.",
+      "zh": "你可以在 EasyStoriesInEnglish.com/Tusk 找到本集的文字稿。",
+      "start": 60.0,
+      "end": 67.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That’s EasyStoriesInEnglish.com/Tusk.",
+      "zh": "就是 EasyStoriesInEnglish.com/Tusk。",
+      "start": 67.0,
+      "end": 74.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There, you can also download the episode as a PDF.",
+      "zh": "在那里，你还可以把这一集下载成 PDF。",
+      "start": 74.0,
+      "end": 78.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I apologise for the bad audio quality in today’s episode.",
+      "zh": "我为今天剧集的糟糕音质道歉。",
+      "start": 79.0,
+      "end": 83.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am recording it as I sit on my mattress on the floor of my new apartment.",
+      "zh": "我坐在新公寓地板上的床垫上录制它。",
+      "start": 84.0,
+      "end": 91.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have just moved in and I don’t have most of my furniture yet.",
+      "zh": "我刚搬进来，还没有大多数家具。",
+      "start": 91.0,
+      "end": 96.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the recording situation is pretty basic.",
+      "zh": "所以录音情况相当 basic（简陋）。",
+      "start": 96.0,
+      "end": 100.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m just going to start today by reading out some reviews from listeners.",
+      "zh": "我今天先读一些听众的评论。",
+      "start": 100.0,
+      "end": 105.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "MingInWorld from Hong Kong says: Good Structure and funny story.",
+      "zh": "来自香港的 MingInWorld 说：结构好，故事有趣。",
+      "start": 107.0,
+      "end": 111.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Like it!",
+      "zh": "喜欢它！",
+      "start": 111.0,
+      "end": 111.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thanks, Ming!",
+      "zh": "谢谢，Ming！",
+      "start": 112.0,
+      "end": 113.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We love a short and sweet review.",
+      "zh": "我们喜欢简短甜美的评论。",
+      "start": 113.0,
+      "end": 115.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sabolauyy from Colombia says: I can believe the quality of this podcast.",
+      "zh": "来自哥伦比亚的 Sabolauyy 说：我不敢相信这个播客的质量。",
+      "start": 117.0,
+      "end": 122.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The host is a real professional person and I could say that is the best,",
+      "zh": "主持人是一个真正的专业人士，我可以说这是最好的，",
+      "start": 123.0,
+      "end": 127.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Wow, thank you so much, Sabolauyy!",
+      "zh": "哇，非常感谢你，Sabolauyy！",
+      "start": 128.0,
+      "end": 129.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That is the highest of praise.",
+      "zh": "那是最高的赞美。",
+      "start": 132.0,
+      "end": 134.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And Hsieh Sunny from Taiwan says: The digital fugitive.",
+      "zh": "来自台湾的 Hsieh Sunny 说：The digital fugitive（数字逃犯）。",
+      "start": 134.0,
+      "end": 139.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Love it really!",
+      "zh": "真的很喜欢它！",
+      "start": 139.0,
+      "end": 140.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thanks!",
+      "zh": "谢谢！",
+      "start": 140.0,
+      "end": 141.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The Digital Fugitive was an episode that came out last year, so thank you for the feedback.",
+      "zh": "《The Digital Fugitive》是去年推出的一集，所以感谢反馈。",
+      "start": 141.0,
+      "end": 147.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hsieh!",
+      "zh": "Hsieh！",
+      "start": 148.0,
+      "end": 149.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "God, I thought it was this year.",
+      "zh": "天哪，我以为是今年。",
+      "start": 149.0,
+      "end": 150.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Time passes so quickly!",
+      "zh": "时间过得太快了！",
+      "start": 151.0,
+      "end": 152.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Anyway, today’s story is a Christmas story!",
+      "zh": "总之，今天的故事是圣诞故事！",
+      "start": 153.0,
+      "end": 156.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sort of…",
+      "zh": "算是吧……",
+      "start": 156.0,
+      "end": 158.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You see, I sometimes do a Christmas-themed story at the end of the year for Easy Stories in English.",
+      "zh": "你看，我有时在年底为 Easy Stories in English 做圣诞主题的故事。",
+      "start": 158.0,
+      "end": 164.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, last year I did Sir Gawain and the Green Knight.",
+      "zh": "比如，去年我做了《高文爵士与绿骑士》。",
+      "start": 164.0,
+      "end": 168.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But to be honest, I don’t love Christmas as a holiday, and I usually find Christmas stories too cheesy – not very good and too emotional.",
+      "zh": "但老实说，我不喜欢圣诞节这个节日，我通常觉得圣诞故事太 cheesy——不太好，太情绪化。",
+      "start": 169.0,
+      "end": 180.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But I know people like having Christmassy things around Christmastime, so…",
+      "zh": "但我知道人们喜欢在圣诞节期间有圣诞气氛的东西，所以……",
+      "start": 181.0,
+      "end": 186.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "here’s a story with lots of ice and snow!",
+      "zh": "这里有一个有很多冰雪的故事！",
+      "start": 186.0,
+      "end": 189.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Of course, not everyone celebrates Christmas, and in some parts of the world Christmas happens in the middle of summer.",
+      "zh": "当然，不是每个人都庆祝圣诞节，在世界某些地方，圣诞节发生在盛夏。",
+      "start": 190.0,
+      "end": 197.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So this isn’t perfect, either.",
+      "zh": "所以这也不完美。",
+      "start": 197.0,
+      "end": 199.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But hopefully, wherever you are and however you celebrate this time of year, this story will be the right mood for you.",
+      "zh": "但希望，无论你在哪里，无论你如何庆祝一年中的这个时候，这个故事都会适合你的心情。",
+      "start": 199.0,
+      "end": 207.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I found this story in a book called The Girl Who Dreamed Only Geese, and other tales of the Far North, which is a collection of folk tales from Inuit, Greenlandic and Siberian peoples.",
+      "zh": "我在一本叫《The Girl Who Dreamed Only Geese, and other tales of the Far North》的书中找到了这个故事，它是因纽特人、格陵兰人和西伯利亚民族民间故事的集子。",
+      "start": 208.0,
+      "end": 221.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This covers a huge geographic area, but these indigenous groups are linked in their cultural and hunting traditions.",
+      "zh": "这覆盖了巨大的地理区域，但这些原住民群体在文化和狩猎传统上是相连的。",
+      "start": 222.0,
+      "end": 230.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I thought this story in particular was beautiful, and I wanted to share it with you all, so I decided to adapt it for the podcast.",
+      "zh": "我觉得这个故事特别美丽，我想与你们所有人分享，所以我决定为播客改编它。",
+      "start": 231.0,
+      "end": 239.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Anyway, don’t worry, this won’t be the last episode of the year!",
+      "zh": "总之，别担心，这不会是今年的最后一集！",
+      "start": 240.0,
+      "end": 245.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’m going to release a new year’s story as well.",
+      "zh": "我也将发布一个新年故事。",
+      "start": 245.0,
+      "end": 248.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So enjoy your holidays and keep warm…",
+      "zh": "所以享受你的假期，保持温暖……",
+      "start": 249.0,
+      "end": 251.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "if it’s cold where you are.",
+      "zh": "如果你的地方很冷。",
+      "start": 252.0,
+      "end": 253.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If it’s nice and sunny there, just know that I’m very jealous!",
+      "zh": "如果你的地方阳光明媚，要知道我非常嫉妒！",
+      "start": 254.0,
+      "end": 258.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, I’ll just explain some words that are in today’s story.",
+      "zh": "好，我来解释一下今天故事里的一些单词。",
+      "start": 260.0,
+      "end": 263.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A narwhal is a small whale with a long horn.",
+      "zh": "Narwhal 是有长角的小鲸鱼。",
+      "start": 264.0,
+      "end": 271.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This is actually a tusk, which is a type of long tooth that comes out of an animal’s mouth.",
+      "zh": "这实际上是 tusk，是一种从动物嘴里出来的长牙。",
+      "start": 272.0,
+      "end": 280.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Although it looks like a horn, narwhals’ tusks are actually one of their teeth.",
+      "zh": "尽管它看起来像角，narwhals（独角鲸）的 tusks（獠牙）实际上是它们的一颗牙齿。",
+      "start": 281.0,
+      "end": 286.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Imagine if one of your teeth was so long you could hunt with it!",
+      "zh": "想象一下，如果你的一颗牙齿长到你可以用它狩猎！",
+      "start": 287.0,
+      "end": 290.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Narwhals live in the sea around Greenland, Canada and Russia.",
+      "zh": "Narwhals（独角鲸）生活在格陵兰、加拿大和俄罗斯周围的海里。",
+      "start": 291.0,
+      "end": 296.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Narwhals’ tusks can grow as long as eight feet, or over two metres!",
+      "zh": "Narwhals（独角鲸）的 tusks（獠牙）可以长到八英尺，或超过两米！",
+      "start": 297.0,
+      "end": 301.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you have a keen ear, it means you can hear very well.",
+      "zh": "如果你有 keen ear（敏锐的耳朵），意味着你听得非常好。",
+      "start": 303.0,
+      "end": 309.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A keen ear might be able to hear a certain kind of bird when hundreds of different birds are singing, for example.",
+      "zh": "Keen ear（敏锐的耳朵）可能能够听到某种鸟，当数百只不同的鸟在唱歌时，比如。",
+      "start": 310.0,
+      "end": 317.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Generally, ‘keen’ means ‘sharp’, and we also talk about keen intelligence, someone who is very clever.",
+      "zh": "一般来说，“keen”意味着“sharp”（敏锐），我们也谈论 keen intelligence，非常聪明的人。",
+      "start": 318.0,
+      "end": 325.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A raven is a black bird with a big black beak, a big black nose.",
+      "zh": "Raven 是有大黑 beak（喙）、大黑鼻子的黑鸟。",
+      "start": 326.0,
+      "end": 333.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ravens are very intelligent.",
+      "zh": "Ravens（渡鸦）非常聪明。",
+      "start": 334.0,
+      "end": 335.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, they can tell each other about where to find food, and can learn to talk.",
+      "zh": "比如，它们可以互相告诉在哪里找到食物，并可以学会说话。",
+      "start": 336.0,
+      "end": 341.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ravens are very important in myths and legends from northern Europe.",
+      "zh": "Ravens（渡鸦）在北欧神话和传说中非常重要。",
+      "start": 342.0,
+      "end": 346.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "People often think ravens are linked to death.",
+      "zh": "人们经常认为 ravens（渡鸦）与死亡有关。",
+      "start": 347.0,
+      "end": 349.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Ravens open their beaks to make a loud sound, [caws], which we call a caw.",
+      "zh": "Ravens（渡鸦）张开 beaks（喙）发出响亮的声音，[caws（呱呱叫）]，我们称之为 caw。",
+      "start": 350.0,
+      "end": 358.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The caw of a raven is usually a sign of death or danger in a film, for example.",
+      "zh": "Raven（渡鸦）的 caw（叫声）通常是电影中死亡或危险的征兆，比如。",
+      "start": 359.0,
+      "end": 366.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Grumble means to complain in a low voice.",
+      "zh": "Grumble 的意思是低声抱怨。",
+      "start": 368.0,
+      "end": 373.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, if I grumbled about the weather, it might sound like this: [grumbling].",
+      "zh": "比如，如果我 grumbled（抱怨）天气，它可能听起来像这样：[grumbling（咕哝）]。",
+      "start": 374.0,
+      "end": 379.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Usually, you grumble when you want to complain but you don’t actually want other people to hear what you’re saying.",
+      "zh": "通常，当你想抱怨但实际上不想让其他人听到你说的话时，你 grumble（咕哝）。",
+      "start": 388.33,
+      "end": 390.33
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When someone is exiled, they are forced to live away from their home.",
+      "zh": "当某人被 exiled（流放）时，他们被迫远离家乡生活。",
+      "start": 397.67,
+      "end": 399.67
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "People are usually exiled for political reasons.",
+      "zh": "人们通常因政治原因被 exiled（流放）。",
+      "start": 407.0,
+      "end": 410.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Exiles are not allowed to return home, or they will be killed or put in prison.",
+      "zh": "Exiles（流放者）不允许回家，否则他们会被杀或入狱。",
+      "start": 410.0,
+      "end": 416.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, Napoleon Bonaparte was exiled on the island of Saint Helena in 1815, and Imelda Marcos, the wife of the president of the Phillipines, was exiled in 1986 when the revolution started.",
+      "zh": "比如，拿破仑·波拿巴在 1815 年被 exiled（流放）到圣赫勒拿岛，菲律宾总统的妻子 Imelda Marcos 在 1986 年革命开始时被 exiled。",
+      "start": 417.0,
+      "end": 434.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Yank means to pull something hard and quickly.",
+      "zh": "Yank 的意思是用力快速地拉某物。",
+      "start": 435.0,
+      "end": 441.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, some people get very stressed and yank their hair out.",
+      "zh": "比如，有些人非常 stressed（有压力），yank（猛拉）他们的头发出来。",
+      "start": 441.0,
+      "end": 446.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Or you might yank your child out of the road if they’re about to be hit by a car.",
+      "zh": "或者如果你孩子即将被车撞，你可能会 yank（猛拉）你的孩子离开道路。",
+      "start": 446.0,
+      "end": 452.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A bolt of lightning is a long, thin piece of lightning that flies from the sky when lightning strikes.",
+      "zh": "Bolt of lightning 是闪电击中时从天上飞下的长而薄的闪电。",
+      "start": 452.0,
+      "end": 459.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It is usually accompanied by thunder.",
+      "zh": "它通常伴随着雷声。",
+      "start": 460.0,
+      "end": 463.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A bolt is a kind of arrow, and generally, we can talk about a bolt of fear, a bolt of excitement and so on.",
+      "zh": "Bolt 是一种箭，一般来说，我们可以谈论 bolt of fear（恐惧的闪电）、bolt of excitement（兴奋的闪电）等等。",
+      "start": 464.0,
+      "end": 471.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you get struck by a bolt of lightning, you will probably die.",
+      "zh": "如果你被 bolt of lightning（闪电）击中，你可能会死。",
+      "start": 472.0,
+      "end": 476.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So if there is a lightning storm, make sure to stay away from high places!",
+      "zh": "所以如果有雷暴，确保远离高处！",
+      "start": 477.0,
+      "end": 482.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Migrate means to move from one country to another, but we also use it to talk about illnesses.",
+      "zh": "Migrate 的意思是从一个国家移动到另一个国家，但我们也用它谈论疾病。",
+      "start": 483.0,
+      "end": 493.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, a fever might migrate from one part of the body to another, or an infection or parasite might migrate through the body.",
+      "zh": "比如，发烧可能从身体的一部分 migrate（迁移）到另一部分，或者感染或寄生虫可能 migrate 穿过身体。",
+      "start": 494.0,
+      "end": 504.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Rot means for food to go bad.",
+      "zh": "Rot 的意思是食物变坏。",
+      "start": 505.0,
+      "end": 509.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If food rots, you should not eat it, because you will get sick.",
+      "zh": "如果食物 rots（腐烂），你不应该吃它，因为你会生病。",
+      "start": 510.0,
+      "end": 514.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Rotten food should be thrown away.",
+      "zh": "Rotten（腐烂的）食物应该扔掉。",
+      "start": 515.0,
+      "end": 517.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "However, fermentation is really just letting something rot a bit, but doing it in a way where it’s safe to eat.",
+      "zh": "然而，发酵真的只是让某物 rot（腐烂）一点，但以安全食用的方式进行。",
+      "start": 518.0,
+      "end": 525.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In Iceland, for example, they eat fermented shark, shark meat that has rotten in the ground for several months.",
+      "zh": "在冰岛，比如，他们吃发酵鲨鱼，在地下 rotten（腐烂）几个月的鲨鱼肉。",
+      "start": 526.0,
+      "end": 533.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Delicious!",
+      "zh": "美味！",
+      "start": 533.0,
+      "end": 534.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Flesh is the parts of our body under our skin.",
+      "zh": "Flesh 是我们皮肤下面的身体部分。",
+      "start": 536.0,
+      "end": 541.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Usually, flesh includes muscle and fat.",
+      "zh": "通常，flesh（肉）包括肌肉和脂肪。",
+      "start": 542.0,
+      "end": 545.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We also use flesh to talk about kinds of animal muscle and fat that we eat.",
+      "zh": "我们也用 flesh 谈论我们吃的各种动物肌肉和脂肪。",
+      "start": 546.0,
+      "end": 550.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For example, pork is pig flesh, beef is cow flesh and mutton is sheep flesh.",
+      "zh": "比如，猪肉是猪的 flesh（肉），牛肉是牛的 flesh，羊肉是羊的 flesh。",
+      "start": 551.0,
+      "end": 557.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Though I’ve recently gone vegan, so the only ‘flesh’ I’m eating is tofu flesh!",
+      "zh": "尽管我最近成为 vegan（纯素食者），所以我吃的唯一“flesh”是豆腐肉！",
+      "start": 558.0,
+      "end": 564.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Whittling is when you use a small knife to cut pieces of wood off a large piece of wood.",
+      "zh": "Whittling 是当你用小刀从大块木头上切下木片时。",
+      "start": 566.0,
+      "end": 574.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "By whittling a piece of wood, you can shape it into different objects: a toy, a cane, a sculpture and so on.",
+      "zh": "通过 whittling（削）一块木头，你可以把它塑造成不同的物体：玩具、手杖、雕塑等等。",
+      "start": 575.0,
+      "end": 584.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Whittling is not a very popular practice these days.",
+      "zh": "Whittling（削木）如今不是很流行的活动。",
+      "start": 585.0,
+      "end": 588.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A harpoon is a weapon that is used to hunt fish.",
+      "zh": "Harpoon 是用于猎鱼的武器。",
+      "start": 589.0,
+      "end": 595.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Harpoons are spears that have ropes attached.",
+      "zh": "Harpoons（鱼叉）是附有绳索的矛。",
+      "start": 596.0,
+      "end": 599.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You throw a harpoon and it goes through an animal’s flesh.",
+      "zh": "你扔 harpoon（鱼叉），它穿过动物的 flesh（肉）。",
+      "start": 600.0,
+      "end": 603.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then you can pull on the rope to bring the animal towards you.",
+      "zh": "然后你可以拉绳子把动物带向你。",
+      "start": 604.0,
+      "end": 608.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "An igloo is a house made of snow or ice.",
+      "zh": "Igloo 是由雪或冰制成的房子。",
+      "start": 608.0,
+      "end": 615.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Igloos are built by certain indigenous groups in Canada and Greenland.",
+      "zh": "Igloos（冰屋）由加拿大和格陵兰的某些原住民群体建造。",
+      "start": 616.0,
+      "end": 621.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Igloos work because snow traps air in small pockets which insulates the inside of the house.",
+      "zh": "Igloos（冰屋）之所以有效，是因为雪在小口袋中 trapped（困住）空气，insulates（隔热）房子内部。",
+      "start": 622.0,
+      "end": 629.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "OK, so listen and enjoy!",
+      "zh": "好，那就听下去，享受吧！",
+      "start": 631.0,
+      "end": 633.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Once upon a time in Greenland, there lived a little boy with his parents and his aunt.",
+      "zh": "从前在格陵兰，有一个小男孩和父母、姑姑住在一起。",
+      "start": 641.0,
+      "end": 646.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He was blind from birth, but he had an extraordinary ear, and standing on the beach by his house he could hear a whale singing deep in the ocean or a seagull crying hundreds of miles away.",
+      "zh": "他天生失明，但他有非凡的耳朵，站在他家旁边的海滩上，他可以听到鲸鱼在海洋深处唱歌或海鸥在数百英里外哭泣。",
+      "start": 647.0,
+      "end": 661.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy’s parents adored him, and his keen ear saved their lives many times, but the boy’s aunt – his mother’s sister – was a strange old woman, who shouted at ravens and grumbled at dinnertime.",
+      "zh": "男孩的父母 adored（宠爱）他，他的 keen ear（敏锐的耳朵）多次救了他们的命，但男孩的姑姑——他母亲的姐姐——是一个奇怪的老妇人，她对 ravens（渡鸦）喊叫，晚餐时 grumbled（咕哝）。",
+      "start": 662.0,
+      "end": 676.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s alright for some,’ the aunt muttered at her sister.",
+      "zh": "“对有些人来说没关系，”姑姑对姐姐 muttered（嘟囔）。",
+      "start": 677.0,
+      "end": 681.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You have a fine husband and a decent son, while I have nothing.’",
+      "zh": "“你有一个好丈夫和一个 decent（不错）的儿子，而我什么都没有。”",
+      "start": 681.0,
+      "end": 686.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What was that, Sister?’",
+      "zh": "“你说什么，姐姐？”",
+      "start": 687.0,
+      "end": 688.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Nothing!’",
+      "zh": "“没什么！”",
+      "start": 689.0,
+      "end": 689.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This grumbling went on night after night, until one day the boy’s mother had had enough.",
+      "zh": "这种 grumbling（咕哝）夜复一夜，直到有一天男孩的母亲受够了。",
+      "start": 690.0,
+      "end": 696.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Sister, I can’t deal with your jealousy anymore!",
+      "zh": "“姐姐，我再也无法忍受你的嫉妒了！",
+      "start": 697.0,
+      "end": 700.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Get out!",
+      "zh": "出去！",
+      "start": 701.0,
+      "end": 702.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Find some rock to sleep under.",
+      "zh": "找块岩石睡在下面。",
+      "start": 702.0,
+      "end": 704.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Surely it will be more comfortable than the bed you’re always complaining about.’",
+      "zh": "肯定比你总是抱怨的床更舒服。”",
+      "start": 705.0,
+      "end": 709.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So the aunt left, grumbling and kicking rocks along the beach.",
+      "zh": "所以姑姑离开了，grumbling（咕哝）着，沿着海滩踢岩石。",
+      "start": 710.0,
+      "end": 714.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She walked for days, following the edge of the sea, shouting at any ravens she saw and spreading her miserable words along the coast.",
+      "zh": "她走了几天，沿着海边，对她看到的任何 ravens（渡鸦）喊叫，沿着海岸传播她 miserable（悲惨）的话语。",
+      "start": 715.0,
+      "end": 724.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Finally, she returned to her sister’s house, and for a while they had peace, but it wasn’t long before the aunt’s constant grumbling became too much and she was exiled again.",
+      "zh": "最后，她回到姐姐的房子，有一段时间他们和平相处，但不久姑姑不断的 grumbling（咕哝）变得太多了，她再次被 exiled（流放）。",
+      "start": 725.0,
+      "end": 738.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy tried to talk to his aunt, but while he heard her words as keenly as knives, he could never follow their meaning.",
+      "zh": "男孩试图和姑姑说话，但虽然他像刀子一样 keenly（敏锐地）听到她的话，他永远无法理解它们的含义。",
+      "start": 738.0,
+      "end": 746.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Her sentences, like her feet, wandered without purpose, and the more the boy tried to understand her, the angrier she got.",
+      "zh": "她的句子，像她的脚一样，wandered（漫游）没有目的，男孩越试图理解她，她就越生气。",
+      "start": 746.0,
+      "end": 755.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "One day in late summer, during one of the aunt’s periods of exile, the boy and his parents sat near the mouth of the river.",
+      "zh": "夏末的一天，在姑姑 exile（流放）期间，男孩和父母坐在河口附近。",
+      "start": 756.0,
+      "end": 763.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The father had seen that the whales had come in to eat in the distant sea.",
+      "zh": "父亲看到鲸鱼来到远处的海里吃东西。",
+      "start": 764.0,
+      "end": 767.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘There’s five of them, I think…’",
+      "zh": "“我想有五只……”",
+      "start": 769.0,
+      "end": 771.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the father, trying to see as best as he could.",
+      "zh": "父亲说，尽力看。",
+      "start": 772.0,
+      "end": 774.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy sat down and listened with his keen ear and counted exactly six whales shooting their water into the air.",
+      "zh": "男孩坐下来，用 keen ear（敏锐的耳朵）听，准确地数了六只鲸鱼把水喷到空中。",
+      "start": 775.0,
+      "end": 783.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Are you sure?’",
+      "zh": "“你确定吗？”",
+      "start": 783.0,
+      "end": 784.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the father.",
+      "zh": "父亲说。",
+      "start": 784.0,
+      "end": 785.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Very sure,’ said the boy.",
+      "zh": "“非常确定，”男孩说。",
+      "start": 786.0,
+      "end": 788.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You’ve never been wrong before,’ said the mother, and she kissed her son on the head.",
+      "zh": "“你以前从未错过，”母亲说，她亲吻了儿子的头。",
+      "start": 789.0,
+      "end": 794.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Meanwhile, the aunt sat behind a rock and watched them.",
+      "zh": "与此同时，姑姑坐在一块岩石后面看着他们。",
+      "start": 794.0,
+      "end": 798.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "How easily she could’ve come and sat with them!",
+      "zh": "她本可以多么容易地过来和他们坐在一起！",
+      "start": 799.0,
+      "end": 802.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They would have been happy for her to join them.",
+      "zh": "他们会很高兴她加入他们。",
+      "start": 803.0,
+      "end": 805.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But instead she stared, and grew so angry that she yanked at her hair, picked up rocks and chewed on them.",
+      "zh": "但相反，她盯着，变得如此生气，她 yanked（猛拉）她的头发，捡起岩石咀嚼它们。",
+      "start": 805.0,
+      "end": 813.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What’s that noise?’",
+      "zh": "“那是什么声音？”",
+      "start": 814.0,
+      "end": 815.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the boy.",
+      "zh": "男孩说。",
+      "start": 815.0,
+      "end": 816.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s probably just a raven,’ said the mother.",
+      "zh": "“可能只是一只 raven（渡鸦），”母亲说。",
+      "start": 817.0,
+      "end": 819.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘No, it sounds like someone chewing.’",
+      "zh": "“不，听起来像有人在咀嚼。”",
+      "start": 820.0,
+      "end": 823.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They followed the boy, and saw the aunt running away, yanking at her hair, as pebbles fell from her mouth.",
+      "zh": "他们跟随男孩，看到姑姑跑开，yanking（猛拉）她的头发，鹅卵石从她嘴里掉出来。",
+      "start": 823.0,
+      "end": 831.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That night, there was a great storm.",
+      "zh": "那天晚上，有一场大风暴。",
+      "start": 831.0,
+      "end": 834.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The aunt was still wandering the coast, and the storm came in so quickly that she had no time to find shelter.",
+      "zh": "姑姑仍在海岸 wandering（漫游），风暴来得如此之快，她没有时间找 shelter（庇护所）。",
+      "start": 834.0,
+      "end": 841.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy lay in bed, woken up by the thunder.",
+      "zh": "男孩躺在床上，被雷声唤醒。",
+      "start": 841.0,
+      "end": 845.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "His hearing was so keen that he could hear each individual bolt of lightning, as well as the sound they made upon hitting the ground.",
+      "zh": "他的听力如此 keen（敏锐），他可以听到每一个 bolt of lightning（闪电），以及它们击中地面时发出的声音。",
+      "start": 845.0,
+      "end": 854.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "BZZT – whap!",
+      "zh": "BZZT – whap！",
+      "start": 855.5,
+      "end": 857.5
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "BZZT – whap!",
+      "zh": "BZZT – whap！",
+      "start": 857.0,
+      "end": 859.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "BZZT – BAM!",
+      "zh": "BZZT – BAM！",
+      "start": 858.5,
+      "end": 860.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy shook.",
+      "zh": "男孩颤抖。",
+      "start": 860.0,
+      "end": 861.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "That last bolt of lightning hadn’t hit the ground.",
+      "zh": "最后一道 bolt of lightning（闪电）没有击中地面。",
+      "start": 862.0,
+      "end": 864.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It had struck something small and weak.",
+      "zh": "它击中了某种小而弱的东西。",
+      "start": 865.0,
+      "end": 868.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh!’",
+      "zh": "“哦！”",
+      "start": 869.0,
+      "end": 869.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he cried.",
+      "zh": "他喊道。",
+      "start": 869.0,
+      "end": 870.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘My aunt has been struck by lightning!",
+      "zh": "“我的姑姑被闪电击中了！",
+      "start": 871.0,
+      "end": 873.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "My aunt is lying alone on the beach!’",
+      "zh": "我的姑姑独自躺在海滩上！”",
+      "start": 873.0,
+      "end": 875.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "His parents woke up and listened to his words.",
+      "zh": "他的父母醒来，听他的话。",
+      "start": 876.0,
+      "end": 878.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When he had announced such things in the past, he had always been right.",
+      "zh": "当他过去宣布这样的事情时，他总是对的。",
+      "start": 879.0,
+      "end": 883.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And sure enough, when they came to the beach the next morning, they saw a horrible sight.",
+      "zh": "果然，当他们第二天早上来到海滩时，他们看到可怕的景象。",
+      "start": 884.0,
+      "end": 889.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Along the rocks lay a dead seal.",
+      "zh": "沿着岩石躺着一只死海豹。",
+      "start": 890.0,
+      "end": 892.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "No, not a dead seal – it was the aunt, wrapped in a sealskin coat!",
+      "zh": "不，不是死海豹——那是姑姑，裹在海豹皮外套里！",
+      "start": 893.0,
+      "end": 898.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Her skin was covered in black marks and she moaned in pain.",
+      "zh": "她的皮肤布满黑 marks（痕迹），她痛苦地呻吟。",
+      "start": 899.0,
+      "end": 903.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They ran to her, picked her up and carried her home.",
+      "zh": "他们跑向她，把她抱起来带回家。",
+      "start": 908.0,
+      "end": 911.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Son,’ said the father.",
+      "zh": "“儿子，”父亲说。",
+      "start": 912.0,
+      "end": 914.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You must look after your aunt all day and night.",
+      "zh": "“你必须日夜照顾你的姑姑。",
+      "start": 914.0,
+      "end": 917.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Here is a bowl of water.",
+      "zh": "这里有一碗水。",
+      "start": 918.0,
+      "end": 919.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If any part of her coat or her skin catches fire, put it out.’",
+      "zh": "如果她的外套或皮肤的任何部分着火，把它扑灭。”",
+      "start": 920.0,
+      "end": 924.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Yes, Father.’",
+      "zh": "“是的，父亲。”",
+      "start": 925.0,
+      "end": 926.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy stayed by his aunt’s side without moving.",
+      "zh": "男孩一动不动地待在姑姑身边。",
+      "start": 926.0,
+      "end": 930.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When she grumbled and moaned, he sang her songs.",
+      "zh": "当她 grumbled（咕哝）和呻吟时，他给她唱歌。",
+      "start": 930.0,
+      "end": 933.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When she tried to get up, he gently held her down.",
+      "zh": "当她试图起床时，他轻轻地把她按住。",
+      "start": 934.0,
+      "end": 937.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He brushed her hair, which was stiff and burnt like raven’s feathers.",
+      "zh": "他梳理她的头发，头发僵硬烧焦，像 raven's（渡鸦的）羽毛。",
+      "start": 938.0,
+      "end": 942.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When he touched her forehead, it burned with a fever, so he put a damp cloth on it.",
+      "zh": "当他触摸她的额头时，它因发烧而燃烧，所以他把湿布放在上面。",
+      "start": 943.0,
+      "end": 948.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Later, he brushed past her arm, and felt a strong heat coming from her elbow.",
+      "zh": "后来，他擦过她的手臂，感觉到从她肘部传来的强烈热量。",
+      "start": 949.0,
+      "end": 954.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He checked her forehead, and the fever was gone.",
+      "zh": "他检查她的额头，发烧消失了。",
+      "start": 954.0,
+      "end": 957.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It had migrated to her elbow!",
+      "zh": "它 migrated（迁移）到了她的肘部！",
+      "start": 958.0,
+      "end": 959.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So he moved the damp cloth to the old woman’s elbow and called out to his parents: ‘Mother, Father – my aunt’s fever is migrating!’",
+      "zh": "所以他把湿布移到老妇人的肘部，呼唤父母：“母亲，父亲——我姑姑的发烧在 migrating（迁移）！”",
+      "start": 960.0,
+      "end": 970.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Yes, Son, that happens sometimes,’ said his mother.",
+      "zh": "“是的，儿子，有时会发生这种情况，”他的母亲说。",
+      "start": 970.0,
+      "end": 974.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Sometimes, a lightning-struck person has a migrating fever.",
+      "zh": "“有时，被闪电击中的人有 migrating（迁移的）发烧。",
+      "start": 975.0,
+      "end": 979.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Sometimes, a lightning-struck person also gets very thirsty.",
+      "zh": "有时，被闪电击中的人也变得非常口渴。",
+      "start": 980.0,
+      "end": 984.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There is no thirst as deep.",
+      "zh": "没有如此深的口渴。",
+      "start": 985.0,
+      "end": 987.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In fact, if you’re not careful, my sister may try to drink seawater.’",
+      "zh": "事实上，如果你不小心，我的姐姐可能会试图喝海水。”",
+      "start": 988.0,
+      "end": 993.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mother and father went back to sleep, and the boy fed his aunt some water.",
+      "zh": "母亲和父亲回去睡觉，男孩喂姑姑一些水。",
+      "start": 993.0,
+      "end": 998.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then he touched the elbow, and found that the fever was gone – it had migrated to her feet.",
+      "zh": "然后他触摸肘部，发现发烧消失了——它 migrated（迁移）到了她的脚。",
+      "start": 999.0,
+      "end": 1004.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "So he tore the cloth in half and wrapped his aunt’s feet in the pieces of damp cloth.",
+      "zh": "所以他把布撕成两半，用湿布块包裹姑姑的脚。",
+      "start": 1005.0,
+      "end": 1010.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "All throughout the night, the fever migrated, and by the morning, the boy had bathed his aunt’s entire body.",
+      "zh": "整个晚上，发烧 migrated（迁移），到早上，男孩已经给姑姑的整个身体洗了澡。",
+      "start": 1011.0,
+      "end": 1019.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy, tired from caring for her, fell asleep, and the aunt woke up to the morning light.",
+      "zh": "男孩因照顾她而疲惫，睡着了，姑姑在晨光中醒来。",
+      "start": 1020.0,
+      "end": 1026.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Ah, it’s good to smell a cooking fire first thing!’",
+      "zh": "“啊，一大早闻到烹饪火的味道真好！”",
+      "start": 1027.0,
+      "end": 1031.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "she said.",
+      "zh": "她说。",
+      "start": 1032.0,
+      "end": 1033.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘That’s not a cooking fire,’ said the boy, slowly waking up.",
+      "zh": "“那不是烹饪火，”男孩慢慢醒来说。",
+      "start": 1034.0,
+      "end": 1039.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘That’s your coat – you’ve been struck by lightning.’",
+      "zh": "“那是你的外套——你被闪电击中了。”",
+      "start": 1039.0,
+      "end": 1043.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy put out the aunt’s coat, but the woman reacted with rage.",
+      "zh": "男孩扑灭了姑姑的外套，但女人愤怒地反应。",
+      "start": 1044.0,
+      "end": 1048.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Struck by lightning?!",
+      "zh": "“被闪电击中？！",
+      "start": 1049.0,
+      "end": 1051.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I don’t believe it!",
+      "zh": "我不相信！",
+      "start": 1052.0,
+      "end": 1053.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I could never be struck by lightning!’",
+      "zh": "我永远不可能被闪电击中！”",
+      "start": 1053.0,
+      "end": 1056.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She jumped out of bed, tore her coat apart, dipped the pieces in fish oil and threw them to the ravens.",
+      "zh": "她跳下床，撕开外套，把碎片蘸鱼油，扔给 ravens（渡鸦）。",
+      "start": 1058.0,
+      "end": 1065.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then she ran away, screaming into the cold morning air.",
+      "zh": "然后她跑开了，在寒冷的晨空气中尖叫。",
+      "start": 1065.0,
+      "end": 1069.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Aunt!",
+      "zh": "“姑姑！",
+      "start": 1070.0,
+      "end": 1071.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Come back!’",
+      "zh": "回来！”",
+      "start": 1071.0,
+      "end": 1071.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the boy.",
+      "zh": "男孩喊道。",
+      "start": 1072.0,
+      "end": 1073.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But the old woman did not listen.",
+      "zh": "但老妇人不听。",
+      "start": 1074.0,
+      "end": 1076.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy woke his parents and explained what had happened, and they searched along the coast for the aunt.",
+      "zh": "男孩唤醒父母，解释发生了什么，他们沿着海岸寻找姑姑。",
+      "start": 1076.0,
+      "end": 1082.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They searched all day but could not find her.",
+      "zh": "他们找了一整天，但找不到她。",
+      "start": 1083.0,
+      "end": 1086.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "In the night, they heard a windstorm blowing.",
+      "zh": "夜里，他们听到风暴在吹。",
+      "start": 1087.0,
+      "end": 1089.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Finally, the next morning, as they stood by the mouth of the river, the boy heard something.",
+      "zh": "最后，第二天早上，当他们站在河口时，男孩听到了什么。",
+      "start": 1090.0,
+      "end": 1096.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I hear someone walking along a rocky beach!’",
+      "zh": "“我听到有人沿着岩石海滩行走！”",
+      "start": 1097.0,
+      "end": 1100.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he cried.",
+      "zh": "他喊道。",
+      "start": 1100.0,
+      "end": 1101.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It is my aunt.",
+      "zh": "“是我的姑姑。",
+      "start": 1101.0,
+      "end": 1102.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Let’s go!’",
+      "zh": "让我们走！”",
+      "start": 1103.0,
+      "end": 1103.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They ran towards the beach, but when they came near, the boy’s parents held him back.",
+      "zh": "他们跑向海滩，但当他们走近时，男孩的父母拉住了他。",
+      "start": 1104.0,
+      "end": 1110.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What’s happening?!’",
+      "zh": "“发生了什么？！”",
+      "start": 1111.0,
+      "end": 1111.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he cried.",
+      "zh": "他喊道。",
+      "start": 1112.0,
+      "end": 1113.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh, Son,’ said the father.",
+      "zh": "“哦，儿子，”父亲说。",
+      "start": 1114.0,
+      "end": 1117.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘The beach is covered with animals that the storm pulled in from the sea last night.",
+      "zh": "“海滩上覆盖着昨晚风暴从海里拉进来的动物。",
+      "start": 1117.0,
+      "end": 1123.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There are rotting seals, rotting fish and a huge rotting whale.’",
+      "zh": "有 rotting（腐烂的）海豹、rotting（腐烂的）鱼和一头巨大的 rotting（腐烂的）鲸鱼。”",
+      "start": 1124.0,
+      "end": 1129.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Something is eating them,’ said the boy.",
+      "zh": "“有什么在吃它们，”男孩说。",
+      "start": 1129.0,
+      "end": 1130.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘The ravens?",
+      "zh": "“Ravens（渡鸦）？",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Only ravens would eat such disgusting food.’",
+      "zh": "只有 ravens（渡鸦）会吃如此 disgusting（恶心）的食物。”",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘No,’ said the mother.",
+      "zh": "“不，”母亲说。",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It is my sister.’",
+      "zh": "“是我的姐姐。”",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For a long time, they stood in silence, and the only sound was the aunt eating the rotten flesh in the distance.",
+      "zh": "很长一段时间，他们沉默地站着，唯一的声音是姑姑在远处吃 rotten flesh（腐烂的肉）。",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Leave her,’ said the mother, and turned to walk away.",
+      "zh": "“离开她，”母亲说，转身走开。",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But it is your sister!’",
+      "zh": "“但她是你的姐姐！”",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the father.",
+      "zh": "父亲说。",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Let her be exiled forever.",
+      "zh": "“让她永远 exiled（流放）。",
+      "start": 1130.0,
+      "end": 1130.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "We cannot live with a monster that eats rotten flesh.’",
+      "zh": "我们不能和吃 rotten flesh（腐烂的肉）的怪物生活在一起。”",
+      "start": 1130.0,
+      "end": 1132.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But she is my aunt!’",
+      "zh": "“但她是我的姑姑！”",
+      "start": 1133.0,
+      "end": 1134.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the boy.",
+      "zh": "男孩喊道。",
+      "start": 1135.0,
+      "end": 1136.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The mother hesitated, then nodded.",
+      "zh": "母亲犹豫了，然后点了点头。",
+      "start": 1137.0,
+      "end": 1139.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Then you two capture her.",
+      "zh": "“那么你们两个抓住她。",
+      "start": 1140.0,
+      "end": 1142.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I know she will not come easily.’",
+      "zh": "我知道她不会轻易来。”",
+      "start": 1143.0,
+      "end": 1144.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And so it was.",
+      "zh": "事情就是这样。",
+      "start": 1145.0,
+      "end": 1147.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy and his father walked slowly up to the aunt and they tied ropes around her and dragged her home.",
+      "zh": "男孩和父亲慢慢走向姑姑，他们用绳子绑住她，把她拖回家。",
+      "start": 1148.0,
+      "end": 1155.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Let me go!",
+      "zh": "“放开我！",
+      "start": 1156.0,
+      "end": 1157.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Let me go!’",
+      "zh": "放开我！”",
+      "start": 1157.0,
+      "end": 1158.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "she cried.",
+      "zh": "她喊道。",
+      "start": 1159.0,
+      "end": 1159.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But they did not listen.",
+      "zh": "但他们不听。",
+      "start": 1160.0,
+      "end": 1161.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "By the time they got her inside, the aunt had fallen asleep, exhausted from her wanderings.",
+      "zh": "当他们把她带进屋时，姑姑已经睡着了，因 wanderings（漫游）而筋疲力尽。",
+      "start": 1162.0,
+      "end": 1168.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She stank of rotten flesh.",
+      "zh": "她散发着 rotten flesh（腐烂的肉）的臭味。",
+      "start": 1168.0,
+      "end": 1170.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She slept all afternoon and into the evening.",
+      "zh": "她睡了整个下午直到晚上。",
+      "start": 1172.0,
+      "end": 1175.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Over supper, the boy asked what they could do.",
+      "zh": "晚餐时，男孩问他们能做什么。",
+      "start": 1175.0,
+      "end": 1178.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "His father sighed.",
+      "zh": "他的父亲叹了口气。",
+      "start": 1179.0,
+      "end": 1181.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Lightning-struck people are unpredictable.’",
+      "zh": "“被闪电击中的人 unpredictable（不可预测）。”",
+      "start": 1183.0,
+      "end": 1186.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘All we can do is feed her soup and put her out if she catches fire again,’ said the mother.",
+      "zh": "“我们所能做的就是喂她汤，如果她再次着火就把她扑灭，”母亲说。",
+      "start": 1188.0,
+      "end": 1194.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But I smell winter in the air,’ said the boy.",
+      "zh": "“但我闻到空气中的冬天，”男孩说。",
+      "start": 1195.0,
+      "end": 1198.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Yes,’ said the father, ‘the edges of the river are beginning to freeze, and soon the sea will, too.’",
+      "zh": "“是的，”父亲说，“河流边缘开始结冰，很快海也会结冰。”",
+      "start": 1202.0,
+      "end": 1207.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy, the father and the mother eventually fell asleep, but in the middle of the night, the aunt woke up.",
+      "zh": "男孩、父亲和母亲最终睡着了，但半夜，姑姑醒了。",
+      "start": 1208.0,
+      "end": 1215.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She muttered and grumbled to herself, chewed her shirt, and finally got up to go outside.",
+      "zh": "她 muttered（嘟囔）和 grumbled（咕哝）自言自语，咀嚼她的衬衫，最后起床出去。",
+      "start": 1215.0,
+      "end": 1222.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy heard her chewing and woke up.",
+      "zh": "男孩听到她咀嚼，醒了过来。",
+      "start": 1223.0,
+      "end": 1225.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He saw his aunt leave, and got up to go follow her.",
+      "zh": "他看到姑姑离开，起床跟随她。",
+      "start": 1226.0,
+      "end": 1229.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Whether or not this strange behaviour was due to the bolt of lightning that had struck her, or simply the coming of winter, the boy could not leave his aunt to wander alone in the night.",
+      "zh": "无论这种奇怪的行为是由于击中她的 bolt of lightning（闪电），还是仅仅是冬天的到来，男孩不能让姑姑独自在夜里 wander（漫游）。",
+      "start": 1229.0,
+      "end": 1240.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Before he left, he grabbed a stick he had been whittling for days.",
+      "zh": "离开前，他抓起一根他 whittling（削）了几天的棍子。",
+      "start": 1241.0,
+      "end": 1245.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He was whittling it to make a harpoon, but for now, it would make a good walking stick.",
+      "zh": "他 whittling（削）它来制作 harpoon（鱼叉），但现在，它将是一根好的手杖。",
+      "start": 1246.0,
+      "end": 1251.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He followed his aunt towards the mouth of the river, and it began to snow.",
+      "zh": "他跟随姑姑走向河口，开始下雪。",
+      "start": 1252.0,
+      "end": 1256.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The old woman stayed close to the water, and the boy followed her with his walking stick, keeping as quiet as he could.",
+      "zh": "老妇人靠近水，男孩用手杖跟随她，尽可能保持安静。",
+      "start": 1257.0,
+      "end": 1263.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Not that it mattered; only the boy could hear anything over the wind and the snow.",
+      "zh": "这并不重要；只有男孩能在风雪声中听到任何东西。",
+      "start": 1264.0,
+      "end": 1269.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They walked until morning, to the mouth of the river, then along the beach, back to the river, and then south along the riverbank.",
+      "zh": "他们走到早上，到河口，然后沿着海滩，回到河流，然后沿着河岸向南。",
+      "start": 1269.0,
+      "end": 1278.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Finally, the aunt sat down to rest, and the boy sat down not too far from her.",
+      "zh": "最后，姑姑坐下来休息，男孩在离她不远的地方坐下。",
+      "start": 1279.0,
+      "end": 1284.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The snow grew thicker and thicker, until the boy could no longer be sure if his aunt was there.",
+      "zh": "雪越来越厚，直到男孩不再确定姑姑是否在那里。",
+      "start": 1284.0,
+      "end": 1290.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Aunt!",
+      "zh": "“姑姑！",
+      "start": 1291.0,
+      "end": 1291.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Aunt!’",
+      "zh": "姑姑！”",
+      "start": 1292.0,
+      "end": 1292.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he cried.",
+      "zh": "他喊道。",
+      "start": 1293.0,
+      "end": 1293.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Are you there?’",
+      "zh": "“你在那里吗？”",
+      "start": 1294.0,
+      "end": 1295.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The aunt was shocked to hear her nephew, and pushed about in the snow until she found him.",
+      "zh": "姑姑听到侄子很震惊，在雪中推来推去直到找到他。",
+      "start": 1296.0,
+      "end": 1301.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She was equal parts glad and furious.",
+      "zh": "她一半高兴一半愤怒。",
+      "start": 1302.0,
+      "end": 1305.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Why did you follow me?’",
+      "zh": "“你为什么跟随我？”",
+      "start": 1306.0,
+      "end": 1307.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "she cried.",
+      "zh": "她喊道。",
+      "start": 1308.0,
+      "end": 1309.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You could have died!’",
+      "zh": "“你可能会死！”",
+      "start": 1309.0,
+      "end": 1311.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I came to take you home, where a warm bed and soup waits for you.",
+      "zh": "“我来带你回家，那里有温暖的床和汤等着你。",
+      "start": 1312.0,
+      "end": 1316.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Why did you leave?’",
+      "zh": "你为什么离开？”",
+      "start": 1317.0,
+      "end": 1317.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Nephew, don’t you understand?",
+      "zh": "“侄子，你不明白吗？",
+      "start": 1318.0,
+      "end": 1321.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I’ve been kissed by a bolt of lightning.",
+      "zh": "我被 bolt of lightning（闪电）亲吻了。",
+      "start": 1322.0,
+      "end": 1325.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Now my mind turns like a snowstorm and I eat rotten flesh.",
+      "zh": "现在我的头脑像暴风雪一样旋转，我吃 rotten flesh（腐烂的肉）。",
+      "start": 1326.0,
+      "end": 1331.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "This is terrible for me, and even worse for all of you.",
+      "zh": "这对我来说很可怕，对你们所有人来说更糟。",
+      "start": 1332.0,
+      "end": 1336.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And my thirst – oh, the thirst!",
+      "zh": "我的口渴——哦，口渴！",
+      "start": 1337.0,
+      "end": 1341.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have had my mouth open this whole time to eat the snow, but it is not enough.",
+      "zh": "我一直张着嘴吃雪，但这不够。",
+      "start": 1342.0,
+      "end": 1347.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I am going to walk to the thickest ice, cut open a hole and drink the water inside.",
+      "zh": "我将走到最厚的冰，割开一个洞，喝里面的水。",
+      "start": 1348.0,
+      "end": 1354.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Only that water will cure my thirst.’",
+      "zh": "只有那水能治愈我的口渴。”",
+      "start": 1355.0,
+      "end": 1358.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But it is winter.",
+      "zh": "“但现在是冬天。",
+      "start": 1360.0,
+      "end": 1361.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "How will you survive?’",
+      "zh": "你如何生存？”",
+      "start": 1361.0,
+      "end": 1362.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I do not know,’ said the aunt.",
+      "zh": "“我不知道，”姑姑说。",
+      "start": 1363.0,
+      "end": 1365.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘And now I must take care of you, too.",
+      "zh": "“现在我也必须照顾你。",
+      "start": 1366.0,
+      "end": 1368.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For we have gone far further from the village than you might think.",
+      "zh": "因为我们离村庄比你想象的远得多。",
+      "start": 1369.0,
+      "end": 1373.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There is no way you or I could find the way back in this thick snow.",
+      "zh": "你或我都不可能在这厚雪中找到回家的路。",
+      "start": 1374.0,
+      "end": 1378.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Come, your aunt will protect you, though she can barely protect herself.",
+      "zh": "来，你的姑姑会保护你，尽管她几乎无法保护自己。",
+      "start": 1379.0,
+      "end": 1384.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have a seal-oil lamp, and I will build an igloo, and we will wait until the ice breaks up and you can find your way home.’",
+      "zh": "我有一盏海豹油灯，我将建造 igloo（冰屋），我们将等待冰破裂，你可以找到回家的路。”",
+      "start": 1385.0,
+      "end": 1394.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy was shocked.",
+      "zh": "男孩很震惊。",
+      "start": 1395.0,
+      "end": 1396.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He hadn’t realised how far they had gone, how much danger they were in.",
+      "zh": "他没有意识到他们走了多远，他们处于多大的危险中。",
+      "start": 1397.0,
+      "end": 1401.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And still, his aunt insisted on saying things like ‘you will find your way home’, as if she wasn’t going to come back with him.",
+      "zh": "姑姑仍然坚持说“你将找到回家的路”之类的话，仿佛她不会和他一起回来。",
+      "start": 1402.0,
+      "end": 1411.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The aunt took the boy’s hand and walked onto the river ice.",
+      "zh": "姑姑握住男孩的手，走上河冰。",
+      "start": 1412.0,
+      "end": 1415.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She used the boy’s harpoon, and, although it wasn’t finished, she was able to cut out some pieces of ice to make an igloo.",
+      "zh": "她使用男孩的 harpoon（鱼叉），尽管它还没有完成，她能够切出一些冰块来建造 igloo（冰屋）。",
+      "start": 1416.0,
+      "end": 1424.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They sat together in the igloo, staying close for warmth, and lit the seal-oil lamp above them.",
+      "zh": "他们一起坐在 igloo（冰屋）里，靠近取暖，在他们上方点亮海豹油灯。",
+      "start": 1424.0,
+      "end": 1430.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Day after day the snow fell.",
+      "zh": "日复一日雪落下。",
+      "start": 1431.0,
+      "end": 1433.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "There was little food, only what the boy had in his pockets and a rotten fish that the aunt had hidden in her coat.",
+      "zh": "食物很少，只有男孩口袋里的东西和姑姑藏在外套里的 rotten（腐烂的）鱼。",
+      "start": 1434.0,
+      "end": 1440.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Fortunately, the boy had his knife with him, so he spent his time whittling away at the harpoon.",
+      "zh": "幸运的是，男孩随身带着刀，所以他花时间 whittling（削）harpoon（鱼叉）。",
+      "start": 1441.0,
+      "end": 1447.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He was so bored that he whittled the faces of seals, birds and whales into the harpoon, and even whittled in the faces of his mother, father and himself.",
+      "zh": "他太无聊了，他把海豹、鸟和鲸鱼的脸 whittled（削）进 harpoon（鱼叉），甚至把母亲、父亲和他自己的脸 whittled 进去。",
+      "start": 1448.0,
+      "end": 1459.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I see you did not whittle my face in,’ said the aunt.",
+      "zh": "“我看到你没有 whittle（削）我的脸进去，”姑姑说。",
+      "start": 1460.0,
+      "end": 1464.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘You know I do not belong.’",
+      "zh": "“你知道我不属于这里。”",
+      "start": 1464.0,
+      "end": 1466.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I did not whittle your face in because I am going to give you this harpoon.",
+      "zh": "“我没有 whittle（削）你的脸进去，因为我要把这个 harpoon（鱼叉）给你。",
+      "start": 1467.0,
+      "end": 1471.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "You will be able to see the faces of your family wherever you go.’",
+      "zh": "无论你去哪里，你都能看到家人的脸。”",
+      "start": 1472.0,
+      "end": 1476.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Hmm!’",
+      "zh": "“嗯！”",
+      "start": 1476.5,
+      "end": 1477.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the aunt, and said no more.",
+      "zh": "姑姑说，不再说话。",
+      "start": 1477.0,
+      "end": 1480.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "For the rest of the winter, they caught and ate fish, although the aunt let her piece rot before she ate it, and finally, one day, the boy heard the sound of the ice breaking up.",
+      "zh": "在冬天剩下的时间里，他们捕鱼吃鱼，尽管姑姑让她的那块 rot（腐烂）后才吃，最后，有一天，男孩听到冰破裂的声音。",
+      "start": 1481.0,
+      "end": 1493.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It’s finally spring!’",
+      "zh": "“终于春天了！”",
+      "start": 1494.0,
+      "end": 1495.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "he cried.",
+      "zh": "他喊道。",
+      "start": 1495.0,
+      "end": 1496.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Let us walk to the edge of the sea.’",
+      "zh": "“让我们走到海边。”",
+      "start": 1497.0,
+      "end": 1499.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And so they did, and sat and listened to the ice breaking up, as loud and as clear as thunder.",
+      "zh": "他们这样做了，坐下来听冰破裂，像雷声一样响亮清晰。",
+      "start": 1500.0,
+      "end": 1507.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Tears filled the boy’s eyes, because he knew his time with his aunt was coming to an end.",
+      "zh": "泪水充满男孩的眼睛，因为他知道他与姑姑的时间即将结束。",
+      "start": 1508.0,
+      "end": 1513.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "As much as he loved her, it was clear that she did not belong with them.",
+      "zh": "尽管他爱她，很明显她不属于他们。",
+      "start": 1514.0,
+      "end": 1519.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Oh!’",
+      "zh": "“哦！”",
+      "start": 1520.0,
+      "end": 1520.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the aunt, jumping to her feet.",
+      "zh": "姑姑喊道，跳起来。",
+      "start": 1521.0,
+      "end": 1523.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I can’t wait, I can’t wait!",
+      "zh": "“我等不及了，我等不及了！",
+      "start": 1524.0,
+      "end": 1525.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Goodbye, Nephew!’",
+      "zh": "再见，侄子！”",
+      "start": 1526.0,
+      "end": 1527.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "She jumped into the sea!",
+      "zh": "她跳进海里！",
+      "start": 1527.0,
+      "end": 1529.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy moved quickly, tying a rope to his harpoon.",
+      "zh": "男孩迅速行动，把绳子系在 harpoon（鱼叉）上。",
+      "start": 1529.0,
+      "end": 1533.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He listened carefully to his aunt swimming about, then he threw the harpoon into the water.",
+      "zh": "他仔细听姑姑游泳，然后把 harpoon（鱼叉）扔进水里。",
+      "start": 1533.0,
+      "end": 1538.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He hoped that it would strike his aunt’s coat, that he could pull her to safety, but instead it went straight through her lip!",
+      "zh": "他希望它会击中姑姑的外套，他可以把她拉到安全的地方，但相反它直接穿过她的嘴唇！",
+      "start": 1539.0,
+      "end": 1546.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The aunt cried with pain and shouted, ‘Nephew, Nephew!",
+      "zh": "姑姑痛苦地哭喊：“侄子，侄子！",
+      "start": 1547.0,
+      "end": 1551.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Why have you done this?’",
+      "zh": "你为什么这样做？”",
+      "start": 1551.0,
+      "end": 1553.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy panicked and cried, ‘Aunt!",
+      "zh": "男孩惊慌失措，喊道：“姑姑！",
+      "start": 1553.0,
+      "end": 1556.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Where are you?’",
+      "zh": "你在哪里？”",
+      "start": 1556.0,
+      "end": 1557.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then, suddenly, a wave rolled in and the boy felt a pair of old hands around his ankles.",
+      "zh": "然后，突然，一波浪涌来，男孩感觉到一双老手绕着他的脚踝。",
+      "start": 1557.0,
+      "end": 1564.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "His aunt pulled him into the water!",
+      "zh": "他的姑姑把他拉进水里！",
+      "start": 1564.0,
+      "end": 1566.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Down they went, swimming deep below the surface, and the boy was sure that he would drown.",
+      "zh": "他们向下，在水面下深处游泳，男孩确信他会淹死。",
+      "start": 1567.0,
+      "end": 1572.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "But just then, his aunt swung upward and headed towards the air.",
+      "zh": "但就在那时，他的姑姑向上摆动，朝空气方向前进。",
+      "start": 1573.0,
+      "end": 1577.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Something happened in the water.",
+      "zh": "水里发生了什么。",
+      "start": 1578.0,
+      "end": 1579.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy could not see it, of course, but he felt it, stronger than any bolt of lightning.",
+      "zh": "男孩当然看不到它，但他感觉到了，比任何 bolt of lightning（闪电）都强。",
+      "start": 1580.0,
+      "end": 1586.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "A power ran through his aunt and made his skin shake.",
+      "zh": "一种力量穿过他的姑姑，让他的皮肤颤抖。",
+      "start": 1587.0,
+      "end": 1591.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The harpoon shook as well, growing longer, changing, until –",
+      "zh": "Harpoon（鱼叉）也颤抖，变得更长，改变，直到——",
+      "start": 1591.0,
+      "end": 1595.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "They burst out of the water!",
+      "zh": "他们冲出水面！",
+      "start": 1595.0,
+      "end": 1597.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The cold air hit the boy’s face and he gasped.",
+      "zh": "冷空气击中男孩的脸，他喘气。",
+      "start": 1598.0,
+      "end": 1601.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "He grabbed for the harpoon, and instead held onto something hard and rocky.",
+      "zh": "他抓 harpoon（鱼叉），相反抓住了某种坚硬岩石的东西。",
+      "start": 1602.0,
+      "end": 1608.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was a tusk!",
+      "zh": "那是 tusk（獠牙）！",
+      "start": 1609.0,
+      "end": 1610.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Where the harpoon had struck his aunt’s lip, there was now a long, beautiful tusk.",
+      "zh": "Harpoon（鱼叉）击中姑姑嘴唇的地方，现在有一根长而美丽的 tusk（獠牙）。",
+      "start": 1610.0,
+      "end": 1617.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy felt the beach was near and let go, dragging himself towards the sound of the ravens.",
+      "zh": "男孩感觉海滩很近，放手，拖着自己朝 ravens（渡鸦）的声音方向前进。",
+      "start": 1617.0,
+      "end": 1623.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When he had caught his breath, he heard a strange noise.",
+      "zh": "当他喘过气来时，他听到奇怪的声音。",
+      "start": 1624.0,
+      "end": 1627.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was like a knife kissing rock.",
+      "zh": "它像刀亲吻岩石。",
+      "start": 1628.0,
+      "end": 1630.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘What is that sound?’",
+      "zh": "“那是什么声音？”",
+      "start": 1631.0,
+      "end": 1632.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘It is I!’",
+      "zh": "“是我！”",
+      "start": 1633.0,
+      "end": 1634.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "cried the aunt, although her voice sounded different.",
+      "zh": "姑姑喊道，尽管她的声音听起来不同。",
+      "start": 1635.0,
+      "end": 1637.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I am rubbing my tusk against the rocks to make it sharp.",
+      "zh": "“我在岩石上摩擦我的 tusk（獠牙）使它锋利。",
+      "start": 1638.0,
+      "end": 1642.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Oh, how wonderful this tusk feels!",
+      "zh": "哦，这根 tusk（獠牙）感觉多么 wonderful（美妙）！",
+      "start": 1642.0,
+      "end": 1646.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Come, Nephew, and feel what I have become.’",
+      "zh": "来，侄子，感受我变成了什么。”",
+      "start": 1647.0,
+      "end": 1650.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Slowly the boy crawled towards the water and reached out to his aunt.",
+      "zh": "男孩慢慢爬向水，伸手摸姑姑。",
+      "start": 1650.0,
+      "end": 1655.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Where he expected old, hard skin, he felt the smooth skin of a whale!",
+      "zh": "在他期望老而硬的皮肤的地方，他感觉到鲸鱼光滑的皮肤！",
+      "start": 1656.0,
+      "end": 1661.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Yes, I am no longer human!’",
+      "zh": "“是的，我不再是人类了！”",
+      "start": 1662.0,
+      "end": 1665.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "said the aunt.",
+      "zh": "姑姑说。",
+      "start": 1666.0,
+      "end": 1666.2
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I have become a narwhal, and I am the first of my kind: a narwhal with a tusk.",
+      "zh": "“我变成了 narwhal（独角鲸），我是我的种类中的第一个：有 tusk（獠牙）的 narwhal（独角鲸）。",
+      "start": 1667.0,
+      "end": 1675.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just as the lightning struck my body, this magic will strike my species.",
+      "zh": "就像闪电击中我的身体一样，这种魔法将击中我的物种。",
+      "start": 1675.0,
+      "end": 1681.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "From now on, all my kind will have tusks!’",
+      "zh": "从现在起，我的所有同类都将有 tusks（獠牙）！”",
+      "start": 1682.0,
+      "end": 1686.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But, Aunt,’ said the boy, feeling the shapes whittled into her tusk, ‘will they all be so beautiful?’",
+      "zh": "“但，姑姑，”男孩说，感觉 whittled（削）进她 tusk（獠牙）的形状，“它们都会如此美丽吗？”",
+      "start": 1686.0,
+      "end": 1694.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘No,’ said the aunt softly.",
+      "zh": "“不，”姑姑轻声说。",
+      "start": 1694.0,
+      "end": 1697.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Only I will have a tusk bearing the faces of my family.",
+      "zh": "“只有我将有 bearing（带有）家人面孔的 tusk（獠牙）。",
+      "start": 1698.0,
+      "end": 1702.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "And that is how you will know me.",
+      "zh": "那就是你如何认识我。",
+      "start": 1703.0,
+      "end": 1705.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "When you see me swimming through the waters, look for this tusk, and you will know that I am home.’",
+      "zh": "当你看到我在水中游泳时，寻找这根 tusk（獠牙），你就会知道我回家了。”",
+      "start": 1706.0,
+      "end": 1714.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘But, Aunt,’ said the boy.",
+      "zh": "“但，姑姑，”男孩说。",
+      "start": 1715.0,
+      "end": 1717.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘I am blind.",
+      "zh": "“我是盲人。",
+      "start": 1718.0,
+      "end": 1719.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I cannot see.’",
+      "zh": "我看不见。”",
+      "start": 1719.0,
+      "end": 1720.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The aunt laughed.",
+      "zh": "姑姑笑了。",
+      "start": 1721.0,
+      "end": 1722.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Nothing is impossible, Nephew.",
+      "zh": "“没有什么是不可能的，侄子。",
+      "start": 1725.0,
+      "end": 1727.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Listen.’",
+      "zh": "听。”",
+      "start": 1728.0,
+      "end": 1729.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The aunt rubbed her tusk against a rock, slowly and gently, and the faces of the family made a wonderful sound.",
+      "zh": "姑姑慢慢轻轻地在岩石上摩擦 tusk（獠牙），家人的面孔发出 wonderful（美妙）的声音。",
+      "start": 1730.0,
+      "end": 1739.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was almost music, a song of their history.",
+      "zh": "它几乎是音乐，他们历史的歌曲。",
+      "start": 1740.0,
+      "end": 1744.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Just as it was filled with joy, it also rang with pain and sadness.",
+      "zh": "就像它充满喜悦一样，它也响着痛苦和悲伤。",
+      "start": 1745.0,
+      "end": 1751.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "It was no real tune, and yet the boy had never music so sweet.",
+      "zh": "它不是真正的曲调，然而男孩从未听过如此甜美的音乐。",
+      "start": 1752.0,
+      "end": 1759.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Goodbye, Nephew,’ said the aunt, disappearing into the water.",
+      "zh": "“再见，侄子，”姑姑说，消失在水里。",
+      "start": 1760.0,
+      "end": 1765.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘The spring lightning storms will be coming soon, and I do not wish to feel its kiss again.",
+      "zh": "“春季雷暴即将来临，我不想再次感受到它的亲吻。",
+      "start": 1766.0,
+      "end": 1772.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I must go and find my people.’",
+      "zh": "我必须去寻找我的人民。”",
+      "start": 1773.0,
+      "end": 1776.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘Goodbye, Aunt!’",
+      "zh": "“再见，姑姑！”",
+      "start": 1777.0,
+      "end": 1778.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "the boy cried into the sea.",
+      "zh": "男孩对着海喊道。",
+      "start": 1779.0,
+      "end": 1781.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "‘And may you always swim quickly!’",
+      "zh": "“愿你总是游得快！”",
+      "start": 1781.0,
+      "end": 1784.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "The boy listened to his aunt swim away until he only heard the cry of the ravens.",
+      "zh": "男孩听姑姑游走，直到他只听到 ravens（渡鸦）的叫声。",
+      "start": 1786.0,
+      "end": 1792.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Then he ran home and told his parents all about the beautiful creature his aunt had become.",
+      "zh": "然后他跑回家，告诉父母姑姑变成的美丽生物的一切。",
+      "start": 1793.0,
+      "end": 1800.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "If you enjoyed today’s episode and want to be able to read my stories in a physical format, then good news!",
+      "zh": "如果你喜欢今天的剧集，想以实体格式阅读我的故事，那么好消息！",
+      "start": 1804.0,
+      "end": 1815.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "I have a book of ten short stories called Easy Stories in English.",
+      "zh": "我有一本十个短篇故事的书叫 Easy Stories in English。",
+      "start": 1815.0,
+      "end": 1820.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Get it on Amazon, Apple Books or Google Books, or go to EasyStoriesInEnglish.com/Book to find out all the places it’s available.",
+      "zh": "在 Amazon、Apple Books 或 Google Books 上获取它，或去 EasyStoriesInEnglish.com/Book 找出它可用的所有地方。",
+      "start": 1821.0,
+      "end": 1830.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Hey, it could be a fantastic Christmas present, or just a gift to yourself!",
+      "zh": "嘿，它可以是 fantastic（极好的）圣诞礼物，或只是给自己的礼物！",
+      "start": 1831.0,
+      "end": 1836.0
+    },
+    {
+      "speaker": "Ariel Goodbody",
+      "en": "Thank you for listening, and see you soon!",
+      "zh": "谢谢收听，很快见！",
+      "start": 1837.0,
+      "end": 1839.0
+    }
+  ],
+  "duration": 1847,
+  "mirrorUrl": "https://static.listenleap.com/oss/nas/2024/04/29/6de8f016-a162-4283-9c59-2be3d45e54b2.mp3"
+}
