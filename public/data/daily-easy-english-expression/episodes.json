@@ -3,9 +3,34 @@
   "source": "https://www.letsmasterenglish.com/",
   "rss": "https://rss.libsyn.com/shows/54133/destinations/197908.xml",
   "cover": "https://static.libsyn.com/p/assets/a/b/d/d/abdd123b8ad18413/FLAG_ECUBED_DONE.jpg",
-  "updatedAt": "2026-12-16T06:29:12.055Z",
-  "count": 20,
+  "updatedAt": "2026-12-19T07:07:11.280Z",
+  "count": 22,
   "episodes": [
+    {
+      "id": "deee-1204",
+      "pid": "1204",
+      "title": "1204 — A Sure Sign!",
+      "date": "2026-12-17",
+      "duration": 274,
+      "description": "Is smoke coming from the kitchen? Why is there a fire extinguisher on the table?! Learn \"a sure sign,\" a common phrase for a strong clue, in a funny dinner-time conversation. Includes natural grammar patterns, practice examples and the complete transcript in our Let's Master English community at skool.com/lme.",
+      "category": "日常表达",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1204.mp3?dest-id=197908",
+      "pageUrl": "https://dailyeasyenglish.libsyn.com/1204-a-sure-sign-daily-easy-english-expression",
+      "status": "skeleton"
+    },
+    {
+      "id": "deee-1203",
+      "pid": "1203",
+      "title": "1203 — What a Letdown!",
+      "date": "2026-12-16",
+      "duration": 325,
+      "description": "A gigantic Christmas present, box after box, and... socks?! Learn the useful American expression \"What a letdown!\" and the difference between \"a letdown\" and \"let someone down.\" Coach Shane also shares a real holiday joke involving Mikey and Jimmy. Complete transcript and conversation practice available in the Let's Master English community at skool.com/lme.",
+      "category": "日常表达",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1203.mp3?dest-id=197908",
+      "pageUrl": "https://dailyeasyenglish.libsyn.com/1203-what-a-letdown-daily-easy-english-expression",
+      "status": "skeleton",
+      "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/18/9e642b36-541d-4223-8cad-97c95e409674.mp3"
+    },
     {
       "id": "deee-1202",
       "pid": "1202",
@@ -16,7 +41,8 @@
       "category": "天气变化",
       "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/dailyeasyenglish/Ecubed_1202.mp3?dest-id=197908",
       "pageUrl": "https://dailyeasyenglish.libsyn.com/1202-let-up-daily-easy-english-expression",
-      "status": "ready"
+      "status": "ready",
+      "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/17/56aee6db-51ec-42dd-930d-4becf475c906.mp3"
     },
     {
       "id": "deee-1201",

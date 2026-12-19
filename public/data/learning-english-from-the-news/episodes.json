@@ -4,9 +4,22 @@
   "source": "https://www.bbc.co.uk/programmes/p05hw4bq/episodes/downloads",
   "rss": "https://podcasts.files.bbci.co.uk/p05hw4bq.rss",
   "cover": "https://ichef.bbci.co.uk/images/ic/672x672/p0hvw5fz.jpg",
-  "updatedAt": "2026-12-16T03:38:04.390Z",
-  "count": 20,
+  "updatedAt": "2026-12-19T07:07:07.022Z",
+  "count": 21,
   "episodes": [
+    {
+      "id": "news-261216",
+      "pid": "p0ptk28m",
+      "title": "A healthy diet can include some ultra-processed foods, research suggests",
+      "date": "2026-12-16",
+      "duration": 576,
+      "description": "Researchers from Harvard University have found that a healthy diet can include some ultra-processed foods, which are foods with lots of ingredients and that go through many changes in a factory. Scientists are concerned about ultra-processed foods, because lots of research suggests that they are associated with health problems such as obesity, heart disease and diabetes. However, this latest resea",
+      "category": "健康",
+      "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/261216_LEFTN_ultra-processed_foods_not_so_bad_download.mp3",
+      "vpid": "p0ptjv6x",
+      "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261216",
+      "status": "skeleton"
+    },
     {
       "id": "news-261209",
       "pid": "p0ps8y33",

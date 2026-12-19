@@ -354,7 +354,7 @@
       "speaker": "Coach Shane",
       "en": "Things became less busy.",
       "zh": "事情没那么忙了。",
-      "start": 187.0,
+      "start": 187,
       "end": 188.28
     },
     {
@@ -375,7 +375,7 @@
       "speaker": "Coach Shane",
       "en": "This use is more direct.",
       "zh": "这种用法更直接。",
-      "start": 196.0,
+      "start": 196,
       "end": 197.54
     },
     {
@@ -438,7 +438,7 @@
       "speaker": "Coach Shane",
       "en": "Tell us.",
       "zh": "告诉我们吧。",
-      "start": 225.0,
+      "start": 225,
       "end": 225.74
     },
     {
@@ -459,14 +459,14 @@
       "speaker": "Man",
       "en": "Ah, I wish this snow would let up.",
       "zh": "啊，真希望这雪能停一停。",
-      "start": 236.0,
+      "start": 236,
       "end": 238.94
     },
     {
       "speaker": "Wife",
       "en": "Good news. It just did.",
       "zh": "好消息，刚停了。",
-      "start": 239.0,
+      "start": 239,
       "end": 241.08
     },
     {
@@ -624,5 +624,6 @@
       "end": 317.48
     }
   ],
-  "duration": 323.0
+  "duration": 323,
+  "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/17/56aee6db-51ec-42dd-930d-4becf475c906.mp3"
 }
