@@ -3,9 +3,22 @@
   "source": "https://www.leonardoenglish.com/",
   "rss": "https://feeds.transistor.fm/leonardo-english-english-language-learning-for-curious-minds",
   "cover": "covers/curious-minds.jpg",
-  "updatedAt": "2026-12-19T07:07:32.626Z",
-  "count": 20,
+  "updatedAt": "2026-12-26T07:54:50.566Z",
+  "count": 21,
   "episodes": [
+    {
+      "id": "cm-649",
+      "pid": "7de6a99e854daaa8bcf9fb8aa2b92219",
+      "title": "#649 | A Short History of Feminism",
+      "date": "2026-12-18",
+      "duration": 1516,
+      "description": "Nearly 3,000 years ago, a teenage boy told his mother to go back upstairs and leave the talking to the men. This is the story of the simple idea that women are just as valuable as men, and of the arguments, protests, hunger strikes and daily courage it took to get that idea accepted. Penelope, Telemachus and what Mary Beard calls the first recorded example of a man telling a woman to shut up How e",
+      "category": "历史",
+      "audioUrl": "https://p.podderapp.com/7325297561/dts.podtrac.com/redirect.mp3/media.transistor.fm/4abe7b58/25978120.mp3",
+      "pageUrl": "https://www.leonardoenglish.com/podcasts/feminism-history",
+      "status": "skeleton",
+      "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/19/7ce3cdee-3488-4487-820b-26def468756c.mp3"
+    },
     {
       "id": "cm-646",
       "pid": "1b9ee8f614ea2475a31dd86f0d241a2c",

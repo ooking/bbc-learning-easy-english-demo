@@ -4,9 +4,22 @@
   "source": "https://www.bbc.co.uk/programmes/p05hw4bq/episodes/downloads",
   "rss": "https://podcasts.files.bbci.co.uk/p05hw4bq.rss",
   "cover": "https://ichef.bbci.co.uk/images/ic/672x672/p0hvw5fz.jpg",
-  "updatedAt": "2026-12-19T07:07:07.022Z",
-  "count": 21,
+  "updatedAt": "2026-12-26T07:54:26.529Z",
+  "count": 22,
   "episodes": [
+    {
+      "id": "news-261223",
+      "pid": "p0pvfn1c",
+      "title": "Top news stories of 2026",
+      "date": "2026-12-23",
+      "duration": 529,
+      "description": "In this special episode, Neil and Pippa look back at some of the big headlines from the year. In February 2026, we reported on the start of the US-Israel war with Iran. In September 2026, we looked at stories about the dangers of AI. And in October 2026, we looked at protests by young people across Europe and around the world. Find the headlines and vocabulary from the episode, as well as a free w",
+      "category": "国际新闻",
+      "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/LEFTN/261223_LEFTN_2026_top_stories_download.mp3",
+      "vpid": "p0pvfkcl",
+      "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/learning-english-from-the-news_2026/261223",
+      "status": "skeleton"
+    },
     {
       "id": "news-261216",
       "pid": "p0ptk28m",

@@ -3,9 +3,22 @@
   "source": "https://www.bbc.co.uk/programmes/p02pc9zn",
   "rss": "https://podcasts.files.bbci.co.uk/p02pc9zn.rss",
   "cover": "https://ichef.bbci.co.uk/images/ic/672x672/p0hxql2c.jpg",
-  "updatedAt": "2026-12-19T07:06:59.592Z",
-  "count": 20,
+  "updatedAt": "2026-12-26T07:54:19.021Z",
+  "count": 21,
   "episodes": [
+    {
+      "id": "tews-261221",
+      "pid": "p0pvf4qj",
+      "title": "That old chestnut",
+      "date": "2026-12-22",
+      "duration": 121,
+      "description": "Learn an expression for when someone repeats something so much that it becomes boring.",
+      "category": "地道表达",
+      "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/tews/261221_tews_that_old_chestnut_download.mp3",
+      "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261221",
+      "status": "skeleton",
+      "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/23/6eace448-82fb-4bb9-b67d-6187e79f7bec.mp3"
+    },
     {
       "id": "tews-261214",
       "pid": "p0ptb93d",

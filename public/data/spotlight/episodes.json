@@ -3,9 +3,34 @@
   "source": "https://spotlightenglish.com/",
   "rss": "https://www.spreaker.com/show/4065149/episodes/feed",
   "cover": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ab79d671442724fe801d228ee44f77e5.jpg",
-  "updatedAt": "2026-12-19T07:06:53.625Z",
-  "count": 50,
+  "updatedAt": "2026-12-26T07:54:11.882Z",
+  "count": 52,
   "episodes": [
+    {
+      "id": "sp-77240050",
+      "pid": "77240050",
+      "title": "Silent Night: Why Millions of People Need Someone at Christmas",
+      "date": "2026-12-25",
+      "duration": 1010,
+      "description": "Each Christmas the world celebrates with their families and friends. But there are those less fortunate who have no one to talk to. https://spotlightenglish.com/uncategorized/silent-night-why-millions-of-people-need-someone-at-christmas/ Download our app for Android at http://bit.ly/spotlight-android Download our app for iOS at http://bit.ly/spotlight-apple Facebook: https://www.facebook.com/spotl",
+      "category": "圣诞",
+      "audioUrl": "https://api.spreaker.com/v2/episodes/77240050/download.mp3",
+      "pageUrl": "https://spotlightenglish.com/holidays/christmas/silent-night-why-millions-of-people-need-someone-at-christmas/",
+      "status": "skeleton"
+    },
+    {
+      "id": "sp-77131377",
+      "pid": "77131377",
+      "title": "Home Alone",
+      "date": "2026-12-21",
+      "duration": 825,
+      "description": "Home Alone is a movie that tells the story of a young boy who was accidentally left behind when his family traveled to Paris, France, for Christmas. The film has become a Christmas favorite around the world because of its non-stop humor. https://spotlightenglish.com/uncategorized/home-alone/ Download our app for Android at http://bit.ly/spotlight-android Download our app for iOS at http://bit.ly/s",
+      "category": "圣诞",
+      "audioUrl": "https://api.spreaker.com/v2/episodes/77131377/download.mp3",
+      "pageUrl": "https://spotlightenglish.com/film-television/home-alone/",
+      "status": "skeleton",
+      "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/22/8e02c54e-fa65-45ff-9254-24b707049290.mp3"
+    },
     {
       "id": "sp-77012941",
       "pid": "77012941",
