@@ -3,9 +3,22 @@
   "source": "https://www.bbc.co.uk/programmes/p02pc9zn",
   "rss": "https://podcasts.files.bbci.co.uk/p02pc9zn.rss",
   "cover": "https://ichef.bbci.co.uk/images/ic/672x672/p0hxql2c.jpg",
-  "updatedAt": "2026-12-26T07:54:19.021Z",
-  "count": 21,
+  "updatedAt": "2027-01-02T08:37:07.930Z",
+  "count": 22,
   "episodes": [
+    {
+      "id": "tews-261228",
+      "pid": "p0pvfjtc",
+      "title": "Take the L",
+      "date": "2026-12-29",
+      "duration": 169,
+      "description": "Learn a modern expression all about losing. Feifei and Georgie explain how to use it in everyday speech.",
+      "category": "地道表达",
+      "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/tews/261228_tews_take_the_L_download_.mp3",
+      "pageUrl": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261228",
+      "status": "skeleton",
+      "mirrorUrl": "https://static.listenleap.com/uploadPath/upload/2026/12/30/0fe4832d-dd5a-4a49-882b-4806eca998dc.mp3"
+    },
     {
       "id": "tews-261221",
       "pid": "p0pvf4qj",

@@ -4,9 +4,24 @@
  "source": "https://www.bbc.co.uk/programmes/p0hsrwv5/episodes/downloads",
  "rss": "https://podcasts.files.bbci.co.uk/p0hsrwv5.rss",
  "cover": "https://ichef.bbci.co.uk/images/ic/672x672/p0hsrvhm.jpg",
- "updatedAt": "2026-12-26T07:53:51.352Z",
- "count": 134,
+ "updatedAt": "2027-01-02T08:36:33.197Z",
+ "count": 135,
  "episodes": [
+  {
+   "id": "270101",
+   "pid": "p0pvl6cd",
+   "title": "Real Easy English: Talking about our year's successes and failures",
+   "date": "2027-01-01",
+   "duration": 589,
+   "description": "Last year, Georgie and Neil made some New Year's resolutions. But did they keep them? At New Year, it's common to make resolutions, or promises, about things you're going to do in the year ahead. Find out whether Neil and Georgie have achieved their goals in this real conversation in easy English. Test the vocabulary from this episode with the free worksheet: https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/270101 Is your New Year's resolution to improve your English skills? Start by subscribing to our email newsletter for weekly videos, tips and quiz questions: https://www.bbc.co.uk/send/u178220599",
+   "audioUrl": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0pvl2mz.mp3",
+   "vpid": "p0pvl2mz",
+   "bbcUrl": "https://www.bbc.co.uk/programmes/p0pvl6cd",
+   "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/270101",
+   "image": null,
+   "status": "catalog",
+   "xyzUrl": "https://media.xyzcdn.net/698849233d3f4318c5193955/nmubxVqBE6YCrbueEmXhZ61Lwi49.m4a"
+  },
   {
    "id": "261225",
    "pid": "p0pvl2fs",
@@ -19,7 +34,8 @@
    "bbcUrl": "https://www.bbc.co.uk/programmes/p0pvl2fs",
    "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261225",
    "image": null,
-   "status": "catalog"
+   "status": "catalog",
+   "xyzUrl": "https://media.xyzcdn.net/698849233d3f4318c5193955/nnhsToqU7Kbc6Zl8r49zJMCRHASU.m4a"
   },
   {
    "id": "261218",
@@ -33,7 +49,8 @@
    "bbcUrl": "https://www.bbc.co.uk/programmes/p0ptyz9b",
    "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261218",
    "image": null,
-   "status": "catalog"
+   "status": "catalog",
+   "xyzUrl": "https://media.xyzcdn.net/698849233d3f4318c5193955/ntblRpJe1ZhDPWQVgKXZS2MUbOqV.m4a"
   },
   {
    "id": "261211",
@@ -47,7 +64,8 @@
    "bbcUrl": "https://www.bbc.co.uk/programmes/p0psqbxy",
    "learnUrl": "https://www.bbc.co.uk/learningenglish/english/features/real-easy-english/261211",
    "image": null,
-   "status": "ready"
+   "status": "ready",
+   "xyzUrl": "https://media.xyzcdn.net/698849233d3f4318c5193955/nnd8dEsarI53MajmPZsQl3dXYAIx.m4a"
   },
   {
    "id": "261204",
